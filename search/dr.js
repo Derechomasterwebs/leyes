@@ -187,6 +187,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-67",
       "Artículo 67. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-106",
+      "Artículo 106. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-88",
+      "Artículo 88. Prevención y lucha contra la contaminación"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-90",
+      "Artículo 90. Obras de dragado."
     ]
   ],
   "drogas": [
@@ -1783,6 +1801,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-87",
+      "Artículo 87. Cuota variable reducida aplicable a determ"
     ]
   ],
   "dragados": [
@@ -1947,6 +1971,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-48",
       "Artículo 48. Obras de dragado."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-52",
+      "Artículo 52. Autorizaciones de actividades arqueológica"
     ]
   ],
   "dramaticas": [
@@ -2933,6 +2963,84 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-15",
       "Artículo 15. Atención a la salud mental y los trastorno"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos generales."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-37",
+      "Artículo 37. Consejo Asesor."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-38",
+      "Artículo 38. Funciones del Consejo Asesor."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-40",
+      "Artículo 40. Funciones de la iniciativa privada."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-42",
+      "Artículo 42. Comisiones de participación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-43",
+      "Artículo 43. Investigación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-44",
+      "Artículo 44. Formación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión parlamentaria."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title6",
+      "art-46",
+      "Artículo 46. Competencias del Gobierno de Cantabria."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title6",
+      "art-47",
+      "Artículo 47. Competencias de la Consejería de Sanidad, "
     ]
   ],
   "drogodependientes": [
@@ -3097,6 +3205,96 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-15",
       "Artículo 15. Colectivos específicos."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-8",
+      "Artículo 8. Objetivos generales."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-11",
+      "Artículo 11. Ámbito judicial y penitenciario."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-12",
+      "Artículo 12. Ámbito laboral."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-16",
+      "Artículo 16. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-17",
+      "Artículo 17. Primer nivel."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-18",
+      "Artículo 18. Segundo nivel."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-19",
+      "Artículo 19. Tercer nivel."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-40",
+      "Artículo 40. Funciones de la iniciativa privada."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-44",
+      "Artículo 44. Formación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title6",
+      "art-46",
+      "Artículo 46. Competencias del Gobierno de Cantabria."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title6",
+      "art-47",
+      "Artículo 47. Competencias de la Consejería de Sanidad, "
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title6",
+      "art-48",
+      "Artículo 48. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "droga": [
@@ -3475,6 +3673,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-59",
       "Artículo 59. Prevención de las consecuencias asociadas "
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-41",
+      "Artículo 41. Voluntariado."
     ]
   ],
   "drogadiccion": [
@@ -3541,6 +3757,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "articulo-decimonoveno-beneficios-fiscales-aplicables-al-prog",
       "Artículo decimonoveno. Beneficios fiscales apli­cables "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-97",
+      "Artículo 97. Otras operaciones relacionadas con la ins­"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-159",
+      "Artículo 159. Selección del Programa de Actuación Urban"
     ]
   ],
   "drogueria": [
@@ -3587,6 +3815,84 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-37",
       "Artículo 37. Los programas de incorporación social."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-8",
+      "Artículo 8. Objetivos generales."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-11",
+      "Artículo 11. Ámbito judicial y penitenciario."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-12",
+      "Artículo 12. Ámbito laboral."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-14",
+      "Artículo 14. Garantías de los derechos."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-15",
+      "Artículo 15. Características generales."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-16",
+      "Artículo 16. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-39",
+      "Artículo 39. Colaboración de la iniciativa privada."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-41",
+      "Artículo 41. Voluntariado."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-44",
+      "Artículo 44. Formación."
     ]
   ],
   "dramaturgia": [
@@ -3675,6 +3981,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-3",
       "Artículo 3. Prohibición de podas drásticas e indiscrimi"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-113",
+      "Artículo 113. Criterios de intervención en el patrimoni"
     ]
   ],
   "drastica": [
@@ -3793,6 +4105,26 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas para la reducción de la contaminaci"
+    ]
+  ],
+  "dran": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-94",
+      "Artículo 94. Planes de iniciativa particular."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-155",
+      "Artículo 155. El sistema de agente urbanizador."
     ]
   ]
 };

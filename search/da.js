@@ -7039,6 +7039,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-12",
       "Artículo 12. Límite de las ayudas."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-110",
+      "Artículo 110. Responsabilidad por daños causados al dom"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-16",
+      "Artículo 16. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "dato": [
@@ -11357,6 +11387,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-81",
       "Artículo 81. Aprobación y efectos de los instrumentos d"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimiento de la tasación pericial cont"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "dada": [
@@ -12663,6 +12705,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-106",
       "Artículo 106. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos relacionados con la autonomía de d"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "danoso": [
@@ -12737,6 +12797,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
       "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "danza": [
@@ -13861,6 +13927,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-49",
       "Artículo 49. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-18",
+      "Artículo 18. Elaboración, implantación, modificación y "
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-41",
+      "Artículo 41. Compatibilidad con el ejercicio de la doce"
     ]
   ],
   "dandosele": [
@@ -15213,6 +15291,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Acción de cazar."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title4",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "dacion": [
@@ -15617,6 +15701,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-76",
       "Artículo 76. Autoliquidación e ingreso de la deuda trib"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-62",
+      "Artículo 62. Presupuesto de explotación y capital."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title11",
+      "art-86",
+      "Artículo 86. Dación en pago."
     ]
   ],
   "danosa": [
@@ -15765,6 +15861,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-119",
       "Artículo 119. Suficiencia financiera de las entidades v"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del servicio público en materia"
     ]
   ],
   "dane": [
@@ -16315,6 +16417,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "danando": [
@@ -17547,6 +17661,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la información clínica en el proc"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-35",
+      "Artículo 35. Solicitudes imprecisas."
     ]
   ],
   "danen": [
@@ -17731,6 +17857,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-56-bis",
       "Artículo 56 bis. Restauración del medio natural."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de realojamiento de titulares de vi"
     ]
   ],
   "danado": [
@@ -17901,6 +18033,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-17",
       "Artículo 17. Cuantía."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-164",
+      "Artículo 164. Inicio y medidas provisionales."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-16",
+      "Artículo 16. Deducciones y bonificaciones en la cuota í"
     ]
   ],
   "damasquinados": [
@@ -18139,6 +18283,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-40",
       "Artículo 40. Ayudas que no se integran en la base impon"
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title2",
+      "art-11",
+      "Artículo 11. Efectos."
     ]
   ],
   "dades": [
@@ -18177,6 +18327,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-53",
       "Artículo 53. Competencias."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-15",
+      "Artículo 15. Intereses de demora."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-17",
+      "Artículo 17. Extinción por prescripción de los créditos"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-46",
+      "Artículo 46. Temporalidad de los créditos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-131",
+      "Artículo 131. Procedimiento de rendición de cuentas."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-140",
+      "Artículo 140. Definición y modalidades."
     ]
   ],
   "danadas": [
@@ -19229,6 +19415,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title3",
+      "art-18",
+      "Artículo 18. Salud en el trabajo."
     ]
   ],
   "damnificado": [
@@ -19645,6 +19837,60 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-51",
       "Artículo 51. Sanciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento administrativo de apremio: t"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-58",
+      "Artículo 58. Competencias del Gobierno de Cantabria."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-67",
+      "Artículo 67. Principios de funcionamiento de la gestión"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-78",
+      "Artículo 78. Gestión del Presupuesto de ingresos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-92",
+      "Artículo 92. Operaciones relativas a la Deuda."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-101",
+      "Artículo 101. Prescripción."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-139",
+      "Artículo 139. Protección de documentos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-134",
+      "Artículo 134. Gastos de urbanización."
     ]
   ],
   "dakar": [
@@ -19749,6 +19995,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-109",
+      "Artículo 109. Los bienes muebles del patrimonio etnológ"
     ]
   ],
   "danes": [
@@ -20307,6 +20559,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-156",
+      "Artículo 156. Formas de ejercicio."
     ]
   ],
   "danaus": [
@@ -20455,6 +20713,132 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-2",
+      "Artículo 2. Sector público de la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de la Hacienda Pública de la Comu­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites a que están sujetos los derechos de"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-38",
+      "Artículo 38. Prórroga de los Presupuestos Generales de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-54",
+      "Artículo 54. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-62",
+      "Artículo 62. Presupuesto de explotación y capital."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-96",
+      "Artículo 96. Instrumentos financieros vinculados a la D"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-108",
+      "Artículo 108. De las operaciones de endeudamiento de lo"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-114",
+      "Artículo 114. Aplicación de los principios contables."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias de la Intervención General d"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-147",
+      "Artículo 147. Discrepancias."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-151",
+      "Artículo 151. Contenido del control financiero perma­ne"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-152",
+      "Artículo 152. Informes de control financiero perma­nent"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-159",
+      "Artículo 159. Definición."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-162",
+      "Artículo 162. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-163",
+      "Artículo 163. Auditoría de contratos-programa y de segu"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-167",
+      "Artículo 167. Hechos que pueden generar responsabili­da"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de aprobación de una Zona de"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-120",
+      "Artículo 120. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-132",
+      "Artículo 132. Sustitución del sistema de compensación."
     ]
   ],
   "datacion": [
@@ -20613,6 +20997,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
     ]
   ],
   "darlas": [
@@ -20683,6 +21073,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-72",
       "Artículo 72. Obligación de realizar ajustes razonables "
+    ]
+  ],
+  "dadoras": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-15",
+      "Artículo 15. Intereses de demora."
+    ]
+  ],
+  "dario": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-97",
+      "Artículo 97. Otras operaciones relacionadas con la ins­"
+    ]
+  ],
+  "dancisticas": [
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-109",
+      "Artículo 109. Los bienes muebles del patrimonio etnológ"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
     ]
   ]
 };

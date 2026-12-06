@@ -2183,6 +2183,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-92",
+      "Artículo 92. Operaciones relativas a la Deuda."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-103",
+      "Artículo 103. Competencias para autorizar, otorgar y fo"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "uso": [
@@ -5377,6 +5395,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-35",
       "Artículo 35. Promoción pública de viviendas."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-43",
+      "Artículo 43. Actuaciones protegibles."
     ]
   ],
   "usados": [
@@ -9083,6 +9107,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-66",
       "Artículo 66. Condiciones de publicidad."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-54",
+      "Artículo 54. Criterios generales de intervención del pr"
     ]
   ],
   "usuaria": [
@@ -11027,6 +11057,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-90",
       "Artículo 90. Plazos de presentación."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-16",
+      "Artículo 16. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
     ]
   ],
   "usufructos": [
@@ -11693,6 +11741,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-14",
+      "Artículo 14. Tipo de gravamen en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-76",
+      "Artículo 76. Base imponible."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-77",
+      "Artículo 77. Determinación del uso de agua."
     ]
   ],
   "usual": [
@@ -11983,6 +12049,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-108",
       "Artículo 108. Delegación de firma."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title2",
+      "art-25",
+      "Artículo 25. Delegación de firma."
     ]
   ],
   "usura": [
@@ -12935,6 +13007,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-108",
+      "Artículo 108. Desahucio administrativo."
     ]
   ],
   "usarlas": [
@@ -13363,6 +13441,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title2",
+      "art-10",
+      "Artículo 10. Ayudas económicas compensatorias."
     ]
   ],
   "usufructuarias": [
@@ -13395,6 +13485,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-112",
       "Artículo 112. Requisitos."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "usufructuaria": [

@@ -4049,6 +4049,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-57",
       "Artículo 57. Organización y gestión de los procesos de "
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title2",
+      "art-36-bis",
+      "Artículo 36 bis. Del Instituto Valenciano de Estadístic"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-138",
+      "Artículo 138. Actos sujetos a declaración responsable o"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-65",
+      "Artículo 65. Convenios."
     ]
   ],
   "ajena": [
@@ -11127,6 +11157,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho de participación y acceso de los g"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
     ]
   ],
   "ajustandose": [
@@ -16209,6 +16245,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-4",
       "Artículo 4. La dimensión local de la política de empleo"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-34",
+      "Artículo 34. Intervenciones públicas sobre actividades,"
     ]
   ],
   "ajustandolo": [
@@ -16223,6 +16265,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title8",
       "art-188",
       "Artículo 188. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-47",
+      "Artículo 47. Compromisos de gasto de carácter pluri­anu"
     ]
   ],
   "ajustaria": [
@@ -16561,6 +16609,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-96",
+      "Artículo 96. Proyecto de urbanización."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-236",
+      "Artículo 236. Contenido de los Planes Especiales de Reg"
     ]
   ],
   "ajustadores": [
@@ -16675,6 +16735,22 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-11",
       "Artículo 11. Atribuciones de la Administración local."
+    ]
+  ],
+  "ajus": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-17",
+      "Artículo 17. Extinción por prescripción de los créditos"
+    ]
+  ],
+  "ajeneidad": [
+    [
+      "BOE-A-1993-13437",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ]
 };

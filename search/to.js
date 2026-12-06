@@ -523,6 +523,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-87",
+      "Artículo 87. Deuda de la Comunidad Autónoma de Can­tabr"
     ]
   ],
   "totalidad": [
@@ -2989,6 +2995,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-17",
       "Artículo 17. Graduación de las multas."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "toxicas": [
@@ -3879,6 +3891,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title12",
       "art-129",
       "Artículo 129. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "totalmente": [
@@ -6411,6 +6429,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-41",
+      "Artículo 41. Voluntariado."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-23",
+      "Artículo 23. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title5",
+      "art-29",
+      "Artículo 29. La promoción del voluntariado en el sistem"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-20",
+      "Artículo 20. Sensibilización, divulgación sobre las act"
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "torax": [
@@ -13723,6 +13777,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-79",
       "Artículo 79. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "toxinicas": [
@@ -13871,6 +13931,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "totalitarismos": [
@@ -19117,6 +19189,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-29",
       "Artículo 29. Deber de secreto."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-37",
+      "Artículo 37. Toma de posesión provisional y reclamacion"
     ]
   ],
   "toxicomanos": [
@@ -19433,6 +19511,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-54",
       "Artículo 54. Del procedimiento de deslinde de montes ve"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "toneladas": [
@@ -20451,6 +20535,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
     ]
   ],
   "toga": [
@@ -21089,6 +21179,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-63",
       "Artículo 63. Tratamientos a personas con adicciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
     ]
   ],
   "torres": [
@@ -21265,6 +21361,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-42",
       "Artículo 42. Usos autorizables entre la calzada y la lí"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-43",
+      "Artículo 43. Base imponible."
     ]
   ],
   "toxico": [
@@ -21417,6 +21519,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-6",
+      "Artículo 6. Reducciones de carácter subjetivo."
     ]
   ],
   "tormentas": [
@@ -22045,6 +22153,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación de la tasa de gestión final d"
     ]
   ],
   "toponimia": [
@@ -22343,6 +22457,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-54",
       "Artículo 54. Del procedimiento de deslinde de montes ve"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-25",
+      "Artículo 25. Montes vecinales en mancomún."
     ]
   ],
   "topograficas": [
@@ -22513,6 +22633,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "torneo": [
@@ -22883,6 +23009,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-78",
+      "Artículo 78. Base imponible."
     ]
   ],
   "toxicos": [
@@ -24091,6 +24223,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-59-sexies",
       "Artículo 59 sexies. Umbral máximo de gastos destinados "
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title1",
+      "art-14",
+      "Artículo 14. Límite salarial en el sector público empre"
     ]
   ],
   "toxicidad": [
@@ -26081,6 +26219,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificación de la Ley 6/1988."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto de paisaje y criterios de integra"
     ]
   ],
   "tocante": [
@@ -26253,6 +26397,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-137",
       "Artículo 137. Planes Especiales de protección y gestión"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-69",
+      "Artículo 69. Determinaciones de protección de conjuntos"
     ]
   ],
   "topograficamente": [
@@ -26443,6 +26593,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-18",
+      "Artículo 18. Ayudas públicas."
     ]
   ],
   "torre": [
@@ -26649,6 +26811,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-46",
+      "Artículo 46. Cuota tributaria."
     ]
   ],
   "tomarlos": [
@@ -28543,6 +28711,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "totalizadas": [
@@ -29495,6 +29669,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-96",
       "Artículo 96. Gestión y recaudación."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-19",
+      "Artículo 19. Tasa sobre rifas, tómbolas, apuestas y com"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-30",
+      "Artículo 30. Liquidación y pago de la tasa fiscal sobre"
     ]
   ],
   "torremolinos": [
@@ -30181,6 +30367,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-8",
       "Artículo 8. Lugares a los que se debe facilitar el acce"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-136",
+      "Artículo 136. Principios de actuación y prerrogativas."
     ]
   ],
   "tolvas": [
@@ -30441,6 +30633,102 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-29",
       "Artículo 29. Derechos del público."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-10",
+      "Artículo 10. Normas generales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento administrativo de apremio: t"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-43",
+      "Artículo 43. Vinculación en los Presupuestos de la Comu"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-50",
+      "Artículo 50. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-57",
+      "Artículo 57. Anticipos de Tesorería."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-62",
+      "Artículo 62. Presupuesto de explotación y capital."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-63",
+      "Artículo 63. Programa de actuación plurianual."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-64",
+      "Artículo 64. Tramitación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-98",
+      "Artículo 98. Procedimiento de concertación de operacio­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-111",
+      "Artículo 111. Información a suministrar por organismos "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-130",
+      "Artículo 130. Cuentadantes."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-140",
+      "Artículo 140. Definición y modalidades."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-17",
+      "Artículo 17. Efectos y ejecutividad."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-78",
+      "Artículo 78. Finalidades de los planes especiales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-82",
+      "Artículo 82. Suspensión de la tramitación del planeamie"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-113",
+      "Artículo 113. Norma Técnica de Planeamiento."
     ]
   ],
   "torrent": [
@@ -33185,6 +33473,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipos de gravamen específicos en las trans"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-14",
+      "Artículo 14. Tipo de gravamen en la modalidad de transm"
     ]
   ],
   "tonal": [
@@ -33367,6 +33661,78 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-39",
       "Artículo 39. Normas para las modalidades de caza menor."
+    ]
+  ],
+  "tor": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-127",
+      "Artículo 127. Remisión de información al Parlamento de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-170",
+      "Artículo 170. Órgano competente y procedimiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-128",
+      "Artículo 128. Atribución del aprovechamiento subjetivo."
+    ]
+  ],
+  "torias": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-155",
+      "Artículo 155. Ámbito."
+    ]
+  ],
+  "tora": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-155",
+      "Artículo 155. Ámbito."
+    ]
+  ],
+  "tonelerias": [
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ]
+  ],
+  "torico": [
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-79",
+      "Artículo 79. Patrimonio histórico y artístico."
+    ]
+  ],
+  "tonoma": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de la Estrategia Territorial de "
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de aprobación de una Zona de"
     ]
   ]
 };

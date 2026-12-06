@@ -3549,6 +3549,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-124",
       "Artículo 124. Régimen fiscal del canje de valores."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-146",
+      "Artículo 146. Servicios especiales."
     ]
   ],
   "pierdan": [
@@ -3911,6 +3917,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-101",
       "Artículo 101. Inclusión o exclusión de entidades en el "
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "piden": [
@@ -4233,6 +4251,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "pisos": [
@@ -4577,6 +4601,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-249",
       "Artículo 249. Proyecto de reparcelación edificatoria."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-75",
+      "Artículo 75. Modificación del Decreto 347/2002, de 5 de"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-19",
+      "Artículo 19. Tercer nivel."
     ]
   ],
   "pignoraticios": [
@@ -5459,6 +5495,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-92",
       "Artículo 92. Fianza definitiva."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title2",
+      "art-19",
+      "Artículo 19. Concepto y clases de personal directivo pú"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-7",
+      "Artículo 7. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "pignoracion": [
@@ -5927,6 +5993,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-73",
       "Artículo 73. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación de la tasa de gestión final d"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-79",
+      "Artículo 79. Intervenciones sobre bienes de interés cul"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-83",
+      "Artículo 83. Autorización de intervenciones sobre biene"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-33",
+      "Artículo 33. Autorización de intervenciones, prohibicio"
     ]
   ],
   "pinturas": [
@@ -6931,6 +7021,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "pinos": [
@@ -6957,6 +7053,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "pirateria": [
@@ -8373,6 +8475,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "piezometros": [
@@ -8707,6 +8815,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-23",
       "Artículo 23. Disposiciones generales en materia presupu"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-22",
+      "Artículo 22. Información económica, presupuestaria y fi"
     ]
   ],
   "piscinas": [
@@ -11259,6 +11373,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-32",
+      "Artículo 32. Deducciones en parcelas únicas."
     ]
   ],
   "pilas": [
@@ -12013,6 +12133,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-214",
       "Artículo 214. Medidas no privativas de libertad."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-58",
+      "Artículo 58. Acceso del personal técnico e investigador"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de las personas titulares."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de las personas titulares."
     ]
   ],
   "pide": [
@@ -12309,6 +12447,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-154",
       "Artículo 154. Eficacia temporal y caducidad de la licen"
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación de las zonas de gran afluenci"
     ]
   ],
   "pidiera": [
@@ -13035,6 +13179,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-67",
       "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "pii": [
@@ -14433,6 +14583,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-60",
+      "Artículo 60. El plan de obras."
     ]
   ],
   "pignorado": [
@@ -19327,6 +19489,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-109",
+      "Artículo 109. Los bienes muebles del patrimonio etnológ"
     ]
   ],
   "pierden": [
@@ -22377,6 +22545,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación parcial de la Ley 8/2005, de "
+    ]
+  ],
+  "pio": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-111",
+      "Artículo 111. Información a suministrar por organismos "
+    ]
+  ],
+  "pios": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-151",
+      "Artículo 151. Contenido del control financiero perma­ne"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-37",
+      "Artículo 37. Efectos."
+    ]
+  ],
+  "piense": [
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
     ]
   ]
 };

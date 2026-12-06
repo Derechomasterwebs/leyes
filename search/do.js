@@ -17711,6 +17711,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-29",
       "Artículo 29. Contratos para personas investigadoras dis"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-101",
+      "Artículo 101. Grupos de clasificación profesional del p"
     ]
   ],
   "docente": [
@@ -23331,6 +23337,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-31",
       "Artículo 31. Justificación de las subvenciones públicas"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-84",
+      "Artículo 84. Cuentas de la Tesorería y operaciones para"
     ]
   ],
   "domingos": [
@@ -23705,6 +23717,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de domingos y días festivos."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de determinación de los domin"
     ]
   ],
   "domingo": [
@@ -23929,6 +23953,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-62",
       "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title10",
+      "art-61",
+      "Artículo 61. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title5",
+      "art-13",
+      "Artículo 13. Infracciones graves."
     ]
   ],
   "domiciliario": [
@@ -24381,6 +24417,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Atención especializada."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "dotados": [
@@ -26173,6 +26215,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-50",
       "Artículo 50. Delimitación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-2",
+      "Artículo 2. Sector público de la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title2",
+      "art-9",
+      "Artículo 9. Los documentos de titularidad pública."
     ]
   ],
   "dota": [
@@ -26613,6 +26667,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Fondo de compensación interinsular."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-50",
+      "Artículo 50. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-67",
+      "Artículo 67. Principios de funcionamiento de la gestión"
     ]
   ],
   "dotada": [
@@ -27413,6 +27479,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-17",
       "Artículo 17. De los centros de distribución de servicio"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-162",
+      "Artículo 162. Reingreso al servicio activo."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-34",
+      "Artículo 34. Dirección del Plan Regional sobre Drogas."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "dolor": [
@@ -27733,6 +27823,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-35",
       "Artículo 35. Derechos del enfermo afectado por un proce"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos relacionados con grupos especiale"
     ]
   ],
   "domestico": [
@@ -30851,6 +30947,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Denominación y objetivo."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title3",
+      "art-25",
+      "Artículo 25. Programas y presupuestos."
     ]
   ],
   "documentar": [
@@ -31615,6 +31717,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-16",
       "Artículo 16. Continuidad de los niveles de actuación so"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-90",
+      "Artículo 90. Definición y clasificación de las activida"
     ]
   ],
   "domiciliado": [
@@ -32205,6 +32313,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos del titular de la autorización."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-11",
+      "Artículo 11. Exención del pago de las tasas de la Comun"
     ]
   ],
   "domiciliados": [
@@ -33381,6 +33495,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-67",
       "Artículo 67. Actuaciones relacionadas con la asistencia"
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-57",
+      "Artículo 57. Productos dietéticos."
     ]
   ],
   "domiciliada": [
@@ -34807,6 +34933,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-53",
       "Artículo 53. Documentación de las actuaciones de contro"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-151",
+      "Artículo 151. Contenido del control financiero perma­ne"
+    ],
+    [
+      "BOE-A-2002-14840",
+      "title2",
+      "art-28",
+      "Artículo 28. Transferencias de documentos."
     ]
   ],
   "doloso": [
@@ -37053,6 +37191,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-57",
       "Artículo 57. Actas de inspección."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-14",
+      "Artículo 14. Tipo de gravamen en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipo de gravamen en la modalidad de actos "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-16",
+      "Artículo 16. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
     ]
   ],
   "dotar": [
@@ -39231,6 +39393,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-149",
       "Artículo 149."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-43",
+      "Artículo 43. Seguridad en materia de administración ele"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-127",
+      "Artículo 127. Remisión de información al Parlamento de "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-29",
+      "Artículo 29. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-15",
+      "Artículo 15. Deberes."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-56",
+      "Artículo 56. Derecho de tanteo."
     ]
   ],
   "dolosa": [
@@ -39779,6 +39971,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-111",
+      "Artículo 111. Responsables."
     ]
   ],
   "dotandola": [
@@ -40157,6 +40355,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-52",
+      "Artículo 52. Modelos de intervención."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-54",
+      "Artículo 54. Criterios generales de intervención del pr"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de conservación."
     ]
   ],
   "donativos": [
@@ -40651,6 +40867,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-23",
       "Artículo 23. Gastos fiscalmente no deducibles."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "documenten": [
@@ -41055,6 +41283,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-80",
       "Artículo 80. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipo de gravamen en la modalidad de actos "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-58",
+      "Artículo 58. Elevación a escritura Pública, inscripción"
     ]
   ],
   "dominante": [
@@ -44147,6 +44393,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-92",
       "Artículo 92. Convocatoria de la asamblea general de fus"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-5",
+      "Artículo 5. Adopción de medidas en garantía de la segur"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-50",
+      "Artículo 50. Atención primaria."
     ]
   ],
   "doctrinal": [
@@ -45409,6 +45667,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-155",
+      "Artículo 155. El sistema de agente urbanizador."
     ]
   ],
   "dopaje": [
@@ -46541,6 +46805,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-43",
       "Artículo 43. Cartografía."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-45",
+      "Artículo 45. Iniciativa."
     ]
   ],
   "dominada": [
@@ -46761,6 +47037,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-90",
       "Artículo 90. La cooperación y las alianzas para el desa"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-36",
+      "Artículo 36. Educación universitaria e investigación."
     ]
   ],
   "doctores": [
@@ -47003,6 +47291,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Los estudios de doctorado."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-9",
+      "Artículo 9. Universidades, institutos de investigación "
     ]
   ],
   "doctoras": [
@@ -47071,6 +47365,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-15",
       "Artículo 15. Mención Internacional en el título de Doct"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-9",
+      "Artículo 9. Universidades, institutos de investigación "
     ]
   ],
   "dolosos": [
@@ -47289,6 +47589,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-32",
       "Artículo 32. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de carácter subjetivo."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-29",
+      "Artículo 29. Acceso al Cuerpo."
     ]
   ],
   "domesticos": [
@@ -48295,6 +48613,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de la Administración portuaria."
     ]
   ],
   "donatario": [
@@ -48927,6 +49251,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-50",
       "Artículo 50. Reducción en las donaciones dinerarias a f"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
     ]
   ],
   "donativo": [
@@ -49159,6 +49489,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-45",
       "Artículo 45. Reducción en las donaciones dinerarias de "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
     ]
   ],
   "donataria": [
@@ -49263,6 +49599,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-45-ter",
       "Artículo 45 ter. Reducción en las donaciones dinerarias"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
     ]
   ],
   "doblemente": [
@@ -49717,6 +50059,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-107",
       "Artículo 107. Abono de las tasas y otras cantidades."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-32",
+      "Artículo 32. Liquidación y pago."
     ]
   ],
   "dolencias": [
@@ -50021,6 +50369,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-19",
+      "Artículo 19. Anejos."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-52",
+      "Artículo 52. Autopromotor."
     ]
   ],
   "documentes": [
@@ -50363,6 +50723,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-54",
       "Artículo 54. Deducciones autonómicas en las adquisicion"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-53",
+      "Artículo 53. Requisitos y contenido del proyecto de con"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-152",
+      "Artículo 152. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos generales."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-14",
+      "Artículo 14. Tipo de gravamen en la modalidad de transm"
     ]
   ],
   "dolosas": [
@@ -50425,6 +50809,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-49",
       "Artículo 49. Infracciones y régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-48",
+      "Artículo 48. Tipicidad."
     ]
   ],
   "documentandose": [
@@ -50529,6 +50919,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-74",
       "Artículo 74. Transferencia de documentos por traspaso d"
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title2",
+      "art-13",
+      "Artículo 13. Transferencia de documentos por traspaso d"
     ]
   ],
   "dondequiera": [
@@ -50641,6 +51037,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-92-ter",
       "Artículo 92 ter. Actas, informes y certificaciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title6",
+      "art-125",
+      "Artículo 125. Concepto."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de museo y de colección museográ"
     ]
   ],
   "domiciliarias": [
@@ -52283,6 +52691,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-71",
+      "Artículo 71. Definiciones."
     ]
   ],
   "donantes": [
@@ -53597,6 +54017,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-24",
       "Artículo 24. Documentos que deben acompañar a la solici"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-137",
+      "Artículo 137. Deberes y facultades del personal control"
     ]
   ],
   "doe": [
@@ -54075,6 +54501,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas específicas para la protección del"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-61",
+      "Artículo 61. Criterios para la ordenación urbanística."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-128",
+      "Artículo 128. Bienes y recursos integrantes de los patr"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-161",
+      "Artículo 161. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-30",
+      "Artículo 30. Objeto."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-169",
+      "Artículo 169. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-235",
+      "Artículo 235. Plan Especial para la Regularización Urba"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-43",
+      "Artículo 43. Actuaciones protegibles."
     ]
   ],
   "doctoradas": [
@@ -54235,6 +54709,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-115",
       "Artículo 115. Instrucción del procedimiento de creación"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-17",
+      "Artículo 17. Clasificación de los bienes del patrimonio"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-96",
+      "Artículo 96. Proyecto de urbanización."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title5",
+      "art-35",
+      "Artículo 35. Realización de obras de adecuación."
     ]
   ],
   "dotacional": [
@@ -54651,6 +55143,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-228",
       "Artículo 228. Bienes integrantes."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-84",
+      "Artículo 84. Efectos de la entrada en vigor."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-86",
+      "Artículo 86. Innovación de los instrumentos de ordenaci"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-52",
+      "Artículo 52. Viviendas protegidas o alojamientos compar"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-53",
+      "Artículo 53. Viviendas protegidas o alojamientos compar"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-147",
+      "Artículo 147. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-181",
+      "Artículo 181. Destino."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-189",
+      "Artículo 189. Constitución y fines."
     ]
   ],
   "dorado": [
@@ -56015,6 +56549,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "domain": [
@@ -56289,6 +56829,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-26",
       "Artículo 26. Aprobación del Documento de Regulación Aer"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-73",
+      "Artículo 73. Ordenación de pagos."
     ]
   ],
   "dorsal": [
@@ -56811,6 +57357,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-31",
       "Artículo 31. Objeto de programas de investigación."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas."
     ]
   ],
   "dominios": [
@@ -57035,6 +57587,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación parcial de la Ley 7/2005, de 2"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo rústico."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-44",
+      "Artículo 44. Contenido y documentación."
     ]
   ],
   "dorso": [
@@ -57417,6 +57981,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-395",
       "Artículo 395. Personas responsables."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "dominacion": [
@@ -57807,6 +58377,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-19",
       "Artículo 19. Contenido y efectos de la incoación del pr"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-29",
+      "Artículo 29. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-39",
+      "Artículo 39. Especialidades en el procedimiento de decl"
     ]
   ],
   "donasen": [
@@ -60667,6 +61249,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Devoluciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-192",
+      "Artículo 192. Actos sujetos."
     ]
   ],
   "dodro": [
@@ -60839,6 +61427,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-156",
+      "Artículo 156. Formas de ejercicio."
     ]
   ],
   "documentandolas": [
@@ -60985,6 +61579,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores e informadores."
     ]
   ],
   "dotarle": [
@@ -61487,6 +62087,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-56",
       "Artículo 56. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
     ]
   ],
   "doneztebeko": [
@@ -61787,6 +62393,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "dose": [
@@ -61795,6 +62413,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-16",
       "Artículo 16. Licencias municipales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-90",
+      "Artículo 90. Aplicación íntegra de los ingresos y gasto"
     ]
   ],
   "dores": [
@@ -61809,6 +62433,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-63",
+      "Artículo 63. Programa de actuación plurianual."
     ]
   ],
   "domici": [
@@ -61873,6 +62503,60 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "docu": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-137",
+      "Artículo 137. Deberes y facultades del personal control"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-139",
+      "Artículo 139. Protección de documentos."
+    ]
+  ],
+  "dous": [
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ]
+  ],
+  "donadora": [
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
+    ]
+  ],
+  "dotacio": [
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes de los propietarios en suelo urban"
+    ]
+  ],
+  "documentadamente": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-161",
+      "Artículo 161. Facultades y obligaciones del agente urba"
+    ]
+  ],
+  "dotandole": [
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de las entidades de voluntariado."
     ]
   ]
 };

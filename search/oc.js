@@ -5641,6 +5641,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-102",
+      "Artículo 102. Medidas para garantizar la seguridad en l"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "ocasion": [
@@ -10081,6 +10099,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-37",
       "Artículo 37. Atención prioritaria."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-42",
+      "Artículo 42. Igualdad en el empleo."
     ]
   ],
   "ocupaciones": [
@@ -12295,6 +12331,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-132-octies",
       "Artículo 132 octies."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-octies",
+      "Artículo 51 octies. Funciones del Pleno y de la persona"
     ]
   ],
   "ocupados": [
@@ -14749,6 +14791,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-15",
       "Artículo 15. Nombramiento de personal funcionario inter"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-14",
+      "Artículo 14. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-143",
+      "Artículo 143. Movilidad por razones de violencia de gén"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-151",
+      "Artículo 151. Excedencia por cuidado de familiares."
     ]
   ],
   "ocupe": [
@@ -16175,6 +16235,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "ochenta": [
@@ -17697,6 +17775,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-63",
       "Artículo 63. Prohibiciones e incompatibilidades comunes"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ocurra": [
@@ -20749,6 +20845,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-252",
       "Artículo 252. Adjudicaciones y tomas de posesión."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-31",
+      "Artículo 31. Convocatorias de pruebas selectivas."
     ]
   ],
   "ocasionar": [
@@ -22787,6 +22889,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-62",
       "Artículo 62. La dirección o gerencia."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones legales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-101",
+      "Artículo 101. Edificios fuera de ordenación."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-19",
+      "Artículo 19. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "ocupando": [
@@ -23425,6 +23551,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-54",
       "Artículo 54. Duración del cargo."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-138",
+      "Artículo 138. Comisión de servicios interadministrativa"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-139",
+      "Artículo 139. Comisión de servicios en programas de coo"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "oculten": [
@@ -26281,6 +26425,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-20-bis",
       "Artículo 20 bis. Empresas de servicios."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-42",
+      "Artículo 42. Competencias y funciones del Instituto de "
     ]
   ],
   "ocde": [
@@ -27575,6 +27725,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen de prohibiciones."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "octiesdecies": [
@@ -28319,6 +28475,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-149",
+      "Artículo 149. Visitas y actas de inspección."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title12",
+      "art-97",
+      "Artículo 97. Funciones."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones de carácter disciplinario."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones de otras personas y entidades"
     ]
   ],
   "ocasionan": [
@@ -28387,6 +28567,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-28",
       "Artículo 28. Igualdad y no discriminación en el acceso "
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "ocupare": [
@@ -28547,6 +28733,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "ocuparan": [
@@ -28897,6 +29095,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-22",
       "Artículo 22. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-114",
+      "Artículo 114. Definición y alcance de salvaguardia."
     ]
   ],
   "ocuparen": [
@@ -30043,6 +30247,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-62",
       "Artículo 62. Sistema de Vigilancia en Salud."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-12",
+      "Artículo 12. Red Autonómica de Información sobre Protec"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-28",
+      "Artículo 28. Tipología de respuestas ante los diferente"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-32",
+      "Artículo 32. Registro Autonómico de Datos sobre Emergen"
     ]
   ],
   "ocasionada": [
@@ -30567,6 +30795,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas tributarias y de compensación de l"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title5",
+      "art-65",
+      "Artículo 65. Concreción y graduación de las sanciones."
     ]
   ],
   "ocultando": [
@@ -31791,6 +32037,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Seguro de responsabilidad."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-157",
+      "Artículo 157. Restablecimiento de la legalidad ante act"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-20",
+      "Artículo 20. Tramitación."
     ]
   ],
   "ocupaba": [
@@ -31973,6 +32231,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-67",
       "Artículo 67. Jubilación del personal funcionario de las"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-75",
+      "Artículo 75. Retribuciones del personal funcionario pen"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-159",
+      "Artículo 159. Expectativa de destino."
     ]
   ],
   "ocurrido": [
@@ -32521,6 +32791,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "octanaje": [
@@ -35057,6 +35333,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligaciones específicas con respecto a lo"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-146",
+      "Artículo 146. Servicios especiales."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-45",
+      "Artículo 45. Limitaciones al ejercicio de actividades p"
     ]
   ],
   "octavilla": [
@@ -35281,6 +35569,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Censo."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo de víctimas."
     ]
   ],
   "octogesima": [
@@ -35595,6 +35889,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-119",
       "Artículo 119. Reembolso de aportaciones."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-37",
+      "Artículo 37. Naturaleza y objeto del impuesto."
     ]
   ],
   "oct": [
@@ -35701,6 +36001,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-39",
       "Artículo 39. Comisión de servicios."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "ocuparla": [
@@ -36213,6 +36519,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-50",
       "Artículo 50. Reglas para el nombramiento o la contratac"
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "ochos": [
@@ -36795,6 +37107,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-20",
       "Artículo 20. Prohibiciones."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "ocupables": [

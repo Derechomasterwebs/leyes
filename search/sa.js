@@ -13157,6 +13157,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-89",
+      "Artículo 89. Infracciones graves."
     ]
   ],
   "salido": [
@@ -21401,6 +21413,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-129",
       "Artículo 129. Reposición de animales."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "salado": [
@@ -26769,6 +26787,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-33",
       "Artículo 33. Reactivación y diversificación de la activ"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-118",
+      "Artículo 118. Clasificación del patrimonio industrial."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title7",
+      "art-63",
+      "Artículo 63. Especial protección."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas sobre el patrimonio cultural."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-28",
+      "Artículo 28. Empoderamiento de las mujeres del mundo ru"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-53",
+      "Artículo 53. Cooperación al desarrollo y proyectos de a"
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title3",
+      "art-17",
+      "Artículo 17. Trabajo autónomo y emprendimiento."
     ]
   ],
   "salariales": [
@@ -30221,6 +30281,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-354",
       "Artículo 354. Término comarcal."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-72",
+      "Artículo 72. Competencias en materia de gestión de gast"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title11",
+      "art-86",
+      "Artículo 86. Dación en pago."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-197",
+      "Artículo 197. Deber de conservación."
     ]
   ],
   "salario": [
@@ -31695,6 +31773,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-16",
       "Artículo 16. Bases reguladoras de la concesión de las s"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones ilegales."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title12",
+      "art-172",
+      "Artículo 172. Principio de proporcionalidad, criterios "
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "satisfaga": [
@@ -37151,6 +37247,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-43",
       "Artículo 43. Sucesores."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-77",
+      "Artículo 77. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-105",
+      "Artículo 105. Apremio sobre el patrimonio."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-62",
+      "Artículo 62. Ocupación y expropiación."
     ]
   ],
   "sancionarse": [
@@ -37693,6 +37813,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-37",
       "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-71",
+      "Artículo 71. Concurrencia de sanciones e instrucción de"
     ]
   ],
   "satisfactoria": [
@@ -38229,6 +38355,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen jurídico y retributivo del persona"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title2",
+      "art-25",
+      "Artículo 25. Acreditación de competencias directivas pa"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "sancionaran": [
@@ -42475,6 +42625,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-46",
       "Artículo 46. Derecho a la información."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos de las personas voluntarias."
     ]
   ],
   "satisfacerla": [
@@ -43211,6 +43367,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "saldos": [
@@ -44925,6 +45093,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-10-2",
       "Artículo 10. Funciones del Director Gerente."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-124",
+      "Artículo 124. Formación y remisión de la Cuenta General"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-158",
+      "Artículo 158. Informes de auditoría."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
     ]
   ],
   "satisfacerlas": [
@@ -45457,6 +45643,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-103",
       "Artículo 103. Condiciones comunes de los usos autorizab"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-62",
+      "Artículo 62. Criterios de graduación de las sanciones."
     ]
   ],
   "satisface": [
@@ -48417,6 +48609,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-22",
       "Artículo 22. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title1",
+      "art-15",
+      "Artículo 15. Ámbito territorial de actuación."
     ]
   ],
   "sake": [
@@ -50137,6 +50335,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-275",
       "Artículo 275. Actuaciones sin título habilitante o incu"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-147",
+      "Artículo 147. Reglas para la reparcelación."
     ]
   ],
   "sano": [
@@ -50211,6 +50415,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-36",
       "Artículo 36. Actuaciones en materia de salud ambiental."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "santa": [
@@ -50831,6 +51041,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Colaboración con las confesiones religiosas"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
     ]
   ],
   "salvoconductos": [
@@ -52981,6 +53197,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-164",
       "Artículo 164. Vacaciones."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title3",
+      "art-39",
+      "Artículo 39. Vacaciones del personal funcionario."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "sancione": [
@@ -55983,6 +56217,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-56",
       "Artículo 56. Concepto y clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-87",
+      "Artículo 87. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-48",
+      "Artículo 48. Tipicidad."
     ]
   ],
   "salvado": [
@@ -56291,6 +56537,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-58",
       "Artículo 58. Supuestos de exención de responsabilidad."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-169",
+      "Artículo 169. Responsabilidad de los interventores y or"
     ]
   ],
   "saneen": [
@@ -58713,6 +58965,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-64",
       "Artículo 64. Actuaciones relacionadas con la salud públ"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con la prestación de"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-32",
+      "Artículo 32. Principios rectores del Sistema Público de"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-49",
+      "Artículo 49. Salud pública."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos generales."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones en el ámbito de la salud."
     ]
   ],
   "sancionen": [
@@ -58865,6 +59165,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title13",
       "art-132",
       "Artículo 132. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-92",
+      "Artículo 92. Graduación de las sanciones."
     ]
   ],
   "sad": [
@@ -59365,6 +59671,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "saturacion": [
@@ -60231,6 +60543,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-15",
       "Artículo 15. Dación en pago de viviendas protegidas de "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-106",
+      "Artículo 106. Características del sistema de actuación "
     ]
   ],
   "salvamentos": [
@@ -60707,6 +61025,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-59",
       "Artículo 59. Obligaciones de información."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "sabor": [
@@ -61237,6 +61561,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivo central."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-68",
+      "Artículo 68. Sanciones."
     ]
   ],
   "satisficiera": [
@@ -61251,6 +61581,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-168",
+      "Artículo 168. Muerte o extinción de los responsables."
     ]
   ],
   "sacros": [
@@ -61643,6 +61979,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación de la Ley de Cantabria 2/2002"
     ]
   ],
   "salvaguardas": [
@@ -61825,6 +62167,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-21",
       "Artículo 21. Categorías de tramos de playa."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-2",
+      "Artículo 2. El conocimiento y la ciencia como bienes pú"
     ]
   ],
   "sabores": [
@@ -62699,6 +63047,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. El derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "sanas": [
@@ -62951,6 +63317,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones en el ámbito de la salud."
     ]
   ],
   "salvando": [
@@ -63243,6 +63615,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos relacionados con la igualdad y la"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-34",
+      "Artículo 34. Intervenciones públicas sobre actividades,"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas preventivas en materia de salud pú"
     ]
   ],
   "satisfacen": [
@@ -65429,6 +65813,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "articulo-veintitres",
       "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-46",
+      "Artículo 46. Temporalidad de los créditos."
     ]
   ],
   "sacara": [
@@ -65473,6 +65863,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-240",
       "Artículo 240. Venta forzosa."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-203",
+      "Artículo 203. Venta forzosa."
     ]
   ],
   "sabadell": [
@@ -65837,6 +66233,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Naturaleza y personalidad."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-68",
+      "Artículo 68. Áreas sanitarias."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-69",
+      "Artículo 69. Distritos sanitarios."
     ]
   ],
   "salamanca": [
@@ -66117,6 +66525,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-20",
       "Artículo 20. Régimen de financiación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-147",
+      "Artículo 147. Reglas para la reparcelación."
     ]
   ],
   "sardina": [
@@ -66915,6 +67329,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-119",
       "Artículo 119. Retribución a la persona o entidad que os"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-162",
+      "Artículo 162. Retribución del agente urbanizador."
     ]
   ],
   "salsas": [
@@ -67223,6 +67643,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-63",
+      "Artículo 63. Determinaciones generales."
     ]
   ],
   "sacadas": [
@@ -67597,6 +68023,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-60",
       "Artículo 60. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title4",
+      "art-80",
+      "Artículo 80. Competencias de la Administración local."
     ]
   ],
   "saturados": [
@@ -68561,6 +68993,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "salarlo": [
@@ -71533,6 +71971,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-16",
       "Artículo 16. Competencias sanitarias."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "sacando": [
@@ -71561,6 +72017,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-262",
       "Artículo 262."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "saxofon": [
@@ -71721,6 +72183,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-50",
       "Artículo 50. Deberes."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-36",
+      "Artículo 36. Deberes específicos."
     ]
   ],
   "sanchez": [
@@ -71839,6 +72307,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-16",
+      "Artículo 16. Extinción de deudas por compensación."
     ]
   ],
   "safe": [
@@ -74087,6 +74561,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-41",
       "Artículo 41. Animales de producción y otros animales en"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "sabina": [
@@ -74257,6 +74737,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "sapidus": [
@@ -74303,6 +74789,98 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "sables": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-69",
+      "Artículo 69. Balance de resultados e informe de gestión"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-218",
+      "Artículo 218. Tipificación de las infracciones urbaníst"
+    ]
+  ],
+  "sariamente": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-74",
+      "Artículo 74. Embargo de derechos de cobro."
+    ]
+  ],
+  "sarial": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-114",
+      "Artículo 114. Aplicación de los principios contables."
+    ]
+  ],
+  "salnes": [
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-68",
+      "Artículo 68. Áreas sanitarias."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-69",
+      "Artículo 69. Distritos sanitarios."
+    ]
+  ],
+  "sarios": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de la Estrategia Territorial de "
+    ]
+  ],
+  "sados": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-150",
+      "Artículo 150. Normalización de fincas."
+    ]
+  ],
+  "sarrollar": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-156",
+      "Artículo 156. Programa de Actuación Urbanizadora."
+    ]
+  ],
+  "sario": [
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-209",
+      "Artículo 209. Procedimiento."
+    ]
+  ],
+  "santes": [
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-236",
+      "Artículo 236. Contenido de los Planes Especiales de Reg"
+    ]
+  ],
+  "saneado": [
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ]
 };

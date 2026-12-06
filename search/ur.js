@@ -12341,6 +12341,54 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-124",
       "Artículo 124. Régimen económico."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-13",
+      "Artículo 13. Suelo urbano."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-66",
+      "Artículo 66. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-67",
+      "Artículo 67. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-70",
+      "Artículo 70. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-71",
+      "Artículo 71. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-41",
+      "Artículo 41. Suelo urbano."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-56",
+      "Artículo 56. Suelo urbanizable delimitado."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes de los propietarios en suelo urban"
     ]
   ],
   "url": [
@@ -13029,6 +13077,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-21",
       "Artículo 21. Accesos."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-161",
+      "Artículo 161. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-197",
+      "Artículo 197. Deber de conservación."
     ]
   ],
   "urbanas": [
@@ -14697,6 +14757,48 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-67",
       "Artículo 67. Actuaciones relacionadas con la asistencia"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos relacionados con la documentación"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-48",
+      "Artículo 48. Prestaciones sanitarias."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-50",
+      "Artículo 50. Atención primaria."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-51",
+      "Artículo 51. Atención hospitalaria."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-52",
+      "Artículo 52. Atención a urgencias y emergencias."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-18",
+      "Artículo 18. Segundo nivel."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-44",
+      "Artículo 44. Formación."
     ]
   ],
   "urbanizado": [
@@ -15275,6 +15377,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-28",
       "Artículo 28. Condiciones para el acceso y la utilizació"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de la promoción de las actuaciones"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de recuperación en materia de indu"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-11",
+      "Artículo 11. Derechos del ciudadano."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-44",
+      "Artículo 44. Derechos y deberes en suelo urbano."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-44",
+      "Artículo 44. Concepto de vivienda protegida."
     ]
   ],
   "urbanizables": [
@@ -15685,6 +15817,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-26",
       "Artículo 26. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-29",
+      "Artículo 29. Instrumentos de ordenación y planes con in"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-54",
+      "Artículo 54. Proyectos de interés autonómico para la cr"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-23",
+      "Artículo 23. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación de la ley."
     ]
   ],
   "urbanisticamente": [
@@ -15795,6 +15951,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title8",
       "art-177",
       "Artículo 177. Publicidad de los planes. Cédula Urbaníst"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-13",
+      "Artículo 13. Suelo urbano."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title7",
+      "art-72",
+      "Artículo 72. División y segregación de fincas de reempl"
     ]
   ],
   "urbanizadas": [
@@ -15917,6 +16085,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-24",
       "Artículo 24. Espacios públicos urbanizados."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-43",
+      "Artículo 43. Solar."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-162",
+      "Artículo 162. Retribución del agente urbanizador."
     ]
   ],
   "urbanizada": [
@@ -15985,6 +16165,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-24",
       "Artículo 24. Espacios públicos urbanizados."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-71",
+      "Artículo 71. Tipo de gravamen."
     ]
   ],
   "urbanizar": [
@@ -16257,6 +16443,54 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-122",
       "Artículo 122. Objeto."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-176",
+      "Artículo 176. Incorporación al planeamiento urbanístico"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-66",
+      "Artículo 66. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-67",
+      "Artículo 67. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-70",
+      "Artículo 70. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-71",
+      "Artículo 71. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-58",
+      "Artículo 58. Derechos de los propietarios en suelo urba"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-129",
+      "Artículo 129. Diferencias de aprovechamiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-162",
+      "Artículo 162. Retribución del agente urbanizador."
     ]
   ],
   "urbanizador": [
@@ -16769,6 +17003,138 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title10",
       "art-250",
       "Artículo 250. Retribución del urbanizador mediante cesi"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-89",
+      "Artículo 89. Esferas de actuación pública y privada."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-94",
+      "Artículo 94. Agente urbanizador."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-95",
+      "Artículo 95. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-102",
+      "Artículo 102. Iniciativa para el establecimiento del si"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-103",
+      "Artículo 103. La Junta de Compensación."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-104",
+      "Artículo 104. Sustitución del sistema de compensación p"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-105",
+      "Artículo 105. Características del sistema de actuación "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-107",
+      "Artículo 107. Pago de los gastos de urbanización por la"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-108",
+      "Artículo 108. Disposición de los bienes y derechos en e"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-126",
+      "Artículo 126. Los beneficiarios de la expropiación forz"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-129",
+      "Artículo 129. Diferencias de aprovechamiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-130",
+      "Artículo 130. Clases de sistemas."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-132",
+      "Artículo 132. Sustitución del sistema de compensación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-155",
+      "Artículo 155. El sistema de agente urbanizador."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-156",
+      "Artículo 156. Programa de Actuación Urbanizadora."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-159",
+      "Artículo 159. Selección del Programa de Actuación Urban"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-160",
+      "Artículo 160. El contrato de agente urbanizador."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-161",
+      "Artículo 161. Facultades y obligaciones del agente urba"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-162",
+      "Artículo 162. Retribución del agente urbanizador."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-163",
+      "Artículo 163. El agente urbanizador de titularidad pú­b"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-180",
+      "Artículo 180. Reservas de terrenos."
     ]
   ],
   "urbanizarse": [
@@ -16929,6 +17295,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "art-208",
       "Artículo 208. Adhesión a la Junta."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de la actividad urbanística."
     ]
   ],
   "urgentemente": [
@@ -17389,6 +17761,102 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title10",
       "art-247",
       "Artículo 247. Relaciones entre el edificador y las pers"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo rústico."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-57",
+      "Artículo 57. Efectos de la Declaración de Interés Auton"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-89",
+      "Artículo 89. Esferas de actuación pública y privada."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-102",
+      "Artículo 102. Iniciativa para el establecimiento del si"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-103",
+      "Artículo 103. La Junta de Compensación."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-111",
+      "Artículo 111. Entidad de Urbanización."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-113",
+      "Artículo 113. Liquidación de la actuación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-155",
+      "Artículo 155. El sistema de agente urbanizador."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-156",
+      "Artículo 156. Programa de Actuación Urbanizadora."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-157",
+      "Artículo 157. Presentación del Programa de Actuación Ur"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-158",
+      "Artículo 158. Información pública y alternativas técnic"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-159",
+      "Artículo 159. Selección del Programa de Actuación Urban"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-160",
+      "Artículo 160. El contrato de agente urbanizador."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-161",
+      "Artículo 161. Facultades y obligaciones del agente urba"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-162",
+      "Artículo 162. Retribución del agente urbanizador."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-163",
+      "Artículo 163. El agente urbanizador de titularidad pú­b"
     ]
   ],
   "urgel": [
@@ -18075,6 +18543,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-174",
       "Artículo 174. Características del sistema de expropiaci"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-155",
+      "Artículo 155. El sistema de agente urbanizador."
     ]
   ],
   "ureico": [
@@ -18251,6 +18725,50 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "urbanidad": [
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
+    ]
+  ],
+  "urbanisti": [
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-7",
+      "Artículo 7. Municipios."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-113",
+      "Artículo 113. Norma Técnica de Planeamiento."
+    ]
+  ],
+  "urba": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-76",
+      "Artículo 76. Determinaciones para la incorporación de s"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-223",
+      "Artículo 223. Multas coercitivas."
+    ]
+  ],
+  "urbani": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-159",
+      "Artículo 159. Selección del Programa de Actuación Urban"
     ]
   ]
 };

@@ -404,5 +404,25 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
     ]
+  ],
+  "yecto": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-53",
+      "Artículo 53. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-57",
+      "Artículo 57. Anticipos de Tesorería."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-127",
+      "Artículo 127. Remisión de información al Parlamento de "
+    ]
   ]
 };

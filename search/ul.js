@@ -4761,6 +4761,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-32",
       "Artículo 32. Régimen jurídico de las encomiendas de ges"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-47",
+      "Artículo 47. Compromisos de gasto de carácter pluri­anu"
     ]
   ],
   "ulteriores": [
@@ -5973,6 +5979,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-76",
       "Artículo 76. Acuerdos previos de valoración."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-17",
+      "Artículo 17. Carácter vinculante de la publicidad."
     ]
   ],
   "ultimacion": [

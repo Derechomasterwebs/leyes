@@ -2929,6 +2929,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-47",
       "Artículo 47. Forma de constitución."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-15",
+      "Artículo 15. La junta de titulares."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-35",
+      "Artículo 35. Declaración inicial de datos."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-50",
+      "Artículo 50. Declaración de alta."
     ]
   ],
   "editar": [
@@ -9313,6 +9331,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-29",
+      "Artículo 29. Empoderamiento y participación en el ámbit"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-35",
+      "Artículo 35. Definición, causas y características de la"
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Segunda actividad por razón de edad."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-35-ter",
+      "Artículo 35 ter. Segunda actividad por disminución de a"
     ]
   ],
   "edificio": [
@@ -10499,6 +10547,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-69",
+      "Artículo 69. Determinaciones de protección de conjuntos"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-31",
+      "Artículo 31. Contenido de protección de los planes."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-44",
+      "Artículo 44. Derechos y deberes en suelo urbano."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-147",
+      "Artículo 147. Reglas para la reparcelación."
     ]
   ],
   "edificar": [
@@ -11335,6 +11407,72 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-244",
       "Artículo 244. Definición, objeto y función de los Progr"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-119",
+      "Artículo 119. Supuestos expropiatorios por razón de urb"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-132",
+      "Artículo 132. Derechos de tanteo y retracto. Delimitaci"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-134",
+      "Artículo 134. Actuaciones edificatorias en suelo urbano"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-66",
+      "Artículo 66. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-67",
+      "Artículo 67. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-70",
+      "Artículo 70. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-71",
+      "Artículo 71. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-44",
+      "Artículo 44. Derechos y deberes en suelo urbano."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes de los propietarios en suelo urban"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-176",
+      "Artículo 176. Destino de la edificación."
     ]
   ],
   "edificaciones": [
@@ -12761,6 +12899,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-61",
+      "Artículo 61. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-133",
+      "Artículo 133. Bienes de dominio público."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-134",
+      "Artículo 134. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-162",
+      "Artículo 162. Retribución del agente urbanizador."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-207",
+      "Artículo 207. Indivisibilidad de parcelas."
     ]
   ],
   "editores": [
@@ -16307,6 +16475,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. Envíos postales."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-14",
+      "Artículo 14. Naturaleza y funciones."
     ]
   ],
   "editoriales": [
@@ -16513,6 +16687,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-161",
       "Artículo 161. Cooperativas de industrias culturales y c"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ],
   "editara": [
@@ -17197,6 +17377,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title11",
       "art-263",
       "Artículo 263. Licencia urbanística y licencia básica."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-108",
+      "Artículo 108. Disposición de los bienes y derechos en e"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-61",
+      "Artículo 61. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-147",
+      "Artículo 147. Reglas para la reparcelación."
     ]
   ],
   "editando": [
@@ -17585,6 +17783,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-62",
       "Artículo 62. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-84",
+      "Artículo 84. Efectos de la entrada en vigor."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-174",
+      "Artículo 174. Efectos de la declaración de asimilado a "
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones legales."
     ]
   ],
   "edificatorio": [
@@ -17743,6 +17965,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title11",
       "art-279",
       "Artículo 279. Legalización de actuaciones con disconfor"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-95",
+      "Artículo 95. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de la calidad de la edificación"
     ]
   ],
   "editado": [
@@ -17965,6 +18199,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-14840",
+      "title1",
+      "art-3",
+      "Artículo 3. Documento."
     ]
   ],
   "educador": [
@@ -18305,6 +18545,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-72",
       "Artículo 72. Consejo Asesor de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title5",
+      "art-41",
+      "Artículo 41. Del grupo de trabajo o comisión independie"
     ]
   ],
   "ede": [
@@ -18837,6 +19083,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-253",
       "Artículo 253. Culminación del proceso de ejecución de l"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-133",
+      "Artículo 133. Actuaciones edificatorias."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-113",
+      "Artículo 113. Norma Técnica de Planeamiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-124-bis",
+      "Artículo 124 bis. Delimitación de ámbitos de actuación "
     ]
   ],
   "editen": [
@@ -19233,6 +19497,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-190",
       "Artículo 190. Edificación directa."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-134",
+      "Artículo 134. Actuaciones edificatorias en suelo urbano"
     ]
   ],
   "edificarlos": [
@@ -19259,6 +19529,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-86",
       "Artículo 86. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-44",
+      "Artículo 44. Derechos y deberes en suelo urbano."
     ]
   ],
   "edificare": [
@@ -19491,6 +19767,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación parcial de la Ley 8/2005, de "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-132",
+      "Artículo 132. Derechos de tanteo y retracto. Delimitaci"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-175",
+      "Artículo 175. Plan Especial de adecuación ambiental y t"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-41",
+      "Artículo 41. Suelo urbano."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-149",
+      "Artículo 149. Reparcelación económica."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-230",
+      "Artículo 230. Delimitación del área objeto de regulariz"
     ]
   ],
   "edifica": [
@@ -19523,6 +19835,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-214",
       "Artículo 214. Extinción del derecho de superficie."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-11",
+      "Artículo 11. Derechos del ciudadano."
     ]
   ],
   "edafoclimaticas": [
@@ -19837,6 +20155,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación parcial de la Ley 8/2005, de "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title3",
+      "art-28",
+      "Artículo 28. Deberes de las actuaciones de mejora."
     ]
   ],
   "edifico": [
@@ -20361,6 +20685,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-243",
       "Artículo 243. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-96",
+      "Artículo 96. Proyecto de urbanización."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-133",
+      "Artículo 133. Actuaciones edificatorias."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-134",
+      "Artículo 134. Actuaciones edificatorias en suelo urbano"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-135",
+      "Artículo 135. Actuaciones edificatorias en suelo rústic"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-137",
+      "Artículo 137. Actos sujetos a licencia urbanística muni"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de la actividad urbanística."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-65",
+      "Artículo 65. Determinaciones en suelo urbano no consoli"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto y determinaciones."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title5",
+      "art-37",
+      "Artículo 37. Planes de actuación."
     ]
   ],
   "edafologia": [
@@ -20419,6 +20797,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "educacionfpydeportes": [
@@ -20727,6 +21111,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-4",
       "Artículo 4. Deducción por gastos de adquisición de libr"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-39",
+      "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-43",
+      "Artículo 43. Depósito patrimonial obligatorio."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones de la publicidad."
     ]
   ],
   "edifact": [
@@ -20927,6 +21335,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "edita": [
@@ -21505,6 +21919,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "edulcorado": [
@@ -21621,6 +22041,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-254",
       "Artículo 254. Responsabilidad del edificador e incumpli"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-143",
+      "Artículo 143. Información y publicidad en obras."
     ]
   ],
   "edafologicos": [
@@ -21647,6 +22073,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-36",
+      "Artículo 36. Recursos contra el acuerdo de reestructura"
     ]
   ],
   "educacional": [
@@ -21675,6 +22107,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-49",
       "Artículo 49. Investigación en ciencias de la salud."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones en el ámbito de la salud."
     ]
   ],
   "edificatorios": [
@@ -21821,6 +22259,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-555-8",
       "Artículo 555-8. Medianería de vallado."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-207",
+      "Artículo 207. Indivisibilidad de parcelas."
     ]
   ],
   "edafoclimaticos": [

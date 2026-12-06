@@ -145,6 +145,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido y formalización documental del P"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "olite": [

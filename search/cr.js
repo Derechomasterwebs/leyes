@@ -12691,6 +12691,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-71",
       "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "criticos": [
@@ -14989,6 +14995,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-44",
       "Artículo 44. Modalidades."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-89",
+      "Artículo 89. Cobertura presupuestaria de los gastos der"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-97",
+      "Artículo 97. Otras operaciones relacionadas con la ins­"
     ]
   ],
   "criterio": [
@@ -16607,6 +16625,60 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-18",
       "Artículo 18. Creación, modificación y supresión."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-9",
+      "Artículo 9. Museos y colecciones museográficas de titul"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-32",
+      "Artículo 32. Participación social."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-33",
+      "Artículo 33. Comisiones técnicas."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title5",
+      "art-60",
+      "Artículo 60. Sistemas y criterios de valoración."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-110",
+      "Artículo 110. Órganos de selección."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title10",
+      "art-131",
+      "Artículo 131. Principios generales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-201",
+      "Artículo 201. Registro de Solares."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title3",
+      "art-17",
+      "Artículo 17. Trabajo autónomo y emprendimiento."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "crearse": [
@@ -19241,6 +19313,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-97",
       "Artículo 97. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "creados": [
@@ -21551,6 +21629,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-20",
       "Artículo 20. Prohibiciones."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "creencias": [
@@ -22267,6 +22351,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-42",
       "Artículo 42. Derechos relacionados con la calidad asist"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos relacionados con la confidencialid"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con la prestación de"
+    ],
+    [
+      "BOE-A-2002-549",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos de las personas voluntarias."
     ]
   ],
   "creatividad": [
@@ -22887,6 +22995,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de las personas prestadoras del serv"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title10",
+      "art-131",
+      "Artículo 131. Principios generales."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "crimen": [
@@ -24195,6 +24333,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-83",
       "Artículo 83. Rentas imputables."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "criticas": [
@@ -25291,6 +25435,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-60",
       "Artículo 60. De la caza intensiva."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "crudos": [
@@ -25601,6 +25751,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-56",
       "Artículo 56. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas preventivas en materia de salud pú"
     ]
   ],
   "crisis": [
@@ -26877,6 +27033,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas preventivas."
     ]
   ],
   "crmf": [
@@ -27597,6 +27759,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-95",
       "Artículo 95. Evaluación y planificación."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title11",
+      "art-136",
+      "Artículo 136. Principios generales."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones prioritarias."
     ]
   ],
   "criminalidad": [
@@ -28375,6 +28549,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-37",
+      "Artículo 37. Derecho a un espacio personalizado."
     ]
   ],
   "creaciones": [
@@ -28557,6 +28737,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-15",
       "Artículo 15. Categorías de Bienes inmuebles de Interés "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-19",
+      "Artículo 19. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-26",
+      "Artículo 26. Conceptos."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "creibles": [
@@ -29031,6 +29229,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-103",
       "Artículo 103. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-42",
+      "Artículo 42. Instrumentos de los fondos museográficos."
     ]
   ],
   "creciente": [
@@ -30353,6 +30557,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-240",
       "Artículo 240."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ],
   "crecidas": [
@@ -32423,6 +32633,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-24",
       "Artículo 24. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-61",
+      "Artículo 61. Criterios para la ordenación urbanística."
     ]
   ],
   "crecimientoyalamejora": [
@@ -32745,6 +32961,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-92",
       "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-58",
+      "Artículo 58. Competencias del Gobierno de Cantabria."
     ]
   ],
   "creativa": [
@@ -33185,6 +33407,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos relacionados con grupos especiale"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title8",
+      "art-107",
+      "Artículo 107. La organización de la salud pública."
     ]
   ],
   "crece": [
@@ -33429,6 +33663,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title7",
+      "art-134",
+      "Artículo 134. Intérpretes del patrimonio."
     ]
   ],
   "cruzamientos": [
@@ -33949,6 +34189,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "criminalizacion": [
@@ -34351,6 +34597,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-22",
       "Artículo 22. Dirección General de Españoles en el Exter"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-35",
+      "Artículo 35. Los Programas Presupuestarios."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-37",
+      "Artículo 37. Remisión al Parlamento de Cantabria."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-50",
+      "Artículo 50. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-80",
+      "Artículo 80. La Tesorería de la Comunidad Autónoma de C"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-85",
+      "Artículo 85. Relación con entidades de crédito."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-89",
+      "Artículo 89. Cobertura presupuestaria de los gastos der"
     ]
   ],
   "cribados": [
@@ -36453,6 +36735,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-161",
       "Artículo 161. Cooperativas de industrias culturales y c"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-115",
+      "Artículo 115. Las comunidades portadoras."
     ]
   ],
   "crien": [
@@ -38455,6 +38743,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "crecida": [
@@ -39059,6 +39353,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-70",
       "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-53",
+      "Artículo 53. Atención sociosanitaria."
     ]
   ],
   "cristianas": [
@@ -39197,6 +39497,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-59",
       "Artículo 59. Tasa por suministro de crotales."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "crioscopico": [
@@ -39389,6 +39695,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-25",
       "Artículo 25. Animal doméstico de renta."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title4",
+      "art-23",
+      "Artículo 23. Medidas de promoción."
     ]
   ],
   "crc": [
@@ -40113,6 +40425,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-23",
+      "Artículo 23. Contenido y documentación."
     ]
   ],
   "creyere": [
@@ -40323,6 +40641,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-89",
       "Artículo 89. Figuras de protección."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-87",
+      "Artículo 87. Definición y naturaleza del patrimonio arq"
     ]
   ],
   "crt": [
@@ -40987,6 +41311,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-47",
       "Artículo 47. Normas específicas de intervención en bien"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-56",
+      "Artículo 56. Criterios de intervención en entornos de p"
     ]
   ],
   "credios": [
@@ -41377,6 +41707,44 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "cripcion": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos de naturaleza privada de la Hacie"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-25",
+      "Artículo 25. Prescripción de las obligaciones."
+    ]
+  ],
+  "credi": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-50",
+      "Artículo 50. Transferencias de crédito."
+    ]
+  ],
+  "cretas": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-96",
+      "Artículo 96. Instrumentos financieros vinculados a la D"
+    ]
+  ],
+  "crite": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-138",
+      "Artículo 138. Proyecto de compensación."
     ]
   ]
 };

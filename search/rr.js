@@ -170,5 +170,43 @@ window.BOE_SEARCH_SHARDS["rr"] = {
       "art-8",
       "Artículo 8. Seguros."
     ]
+  ],
+  "rrollo": [
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-18",
+      "Artículo 18. Concepto y finalidad."
+    ]
+  ],
+  "rrafo": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-33",
+      "Artículo 33. Efectos de la aprobación de una Zona de In"
+    ]
+  ],
+  "rritorial": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto y determinaciones."
+    ]
+  ],
+  "rrollar": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto y determinaciones."
+    ]
   ]
 };

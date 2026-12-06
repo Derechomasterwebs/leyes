@@ -4449,6 +4449,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-19",
+      "Artículo 19. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-26",
+      "Artículo 26. Conceptos."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "hundimiento": [
@@ -4631,6 +4649,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-40",
       "Artículo 40. Ayudas que no se integran en la base impon"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-101",
+      "Artículo 101. Medidas relativas a embarcaciones, vehícu"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-102",
+      "Artículo 102. Medidas para garantizar la seguridad en l"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-114",
+      "Artículo 114. Causas de retirada."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-130",
+      "Artículo 130. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-45",
+      "Artículo 45. Suelo no urbanizable especial."
     ]
   ],
   "hundido": [
@@ -4657,6 +4705,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-129",
       "Artículo 129. Medidas para garantizar la seguridad en l"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-102",
+      "Artículo 102. Medidas para garantizar la seguridad en l"
     ]
   ],
   "hundidos": [
@@ -10177,6 +10231,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-14",
       "Artículo 14. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los agentes de ejecución de"
     ]
   ],
   "huelga": [
@@ -10755,6 +10815,66 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-10-2",
       "Artículo 10. Funciones del Director Gerente."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen competencial."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title10",
+      "art-58",
+      "Artículo 58. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title3",
+      "art-29",
+      "Artículo 29. Derechos individuales ejercidos colectivam"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-77",
+      "Artículo 77. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title4",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "huespedes": [
@@ -11999,6 +12119,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Titulares del derecho de acceso a los servi"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-31",
+      "Artículo 31. Concurso."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-53",
+      "Artículo 53. Cooperación al desarrollo y proyectos de a"
     ]
   ],
   "huelgas": [
@@ -12211,6 +12343,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-8",
       "Artículo 8. Suspensión de los plazos máximos de respues"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "humanitarias": [
@@ -12633,6 +12771,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-29",
       "Artículo 29. Ayudas económicas."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-30",
+      "Artículo 30. Servicios de intervención y asistencia en "
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-146",
+      "Artículo 146. Servicios especiales."
     ]
   ],
   "huevos": [
@@ -13331,6 +13481,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-62",
       "Artículo 62. Comercialización de la caza."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "humanidades": [
@@ -13453,6 +13609,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-20",
       "Artículo 20. Titulaciones de acceso a las escalas del c"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title7",
+      "art-134",
+      "Artículo 134. Intérpretes del patrimonio."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los agentes de ejecución de"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-9",
+      "Artículo 9. Universidades, institutos de investigación "
     ]
   ],
   "humanitarios": [
@@ -13961,6 +14135,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-29",
       "Artículo 29. Concesión directa."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title5",
+      "art-41",
+      "Artículo 41. Del grupo de trabajo o comisión independie"
     ]
   ],
   "humanidad": [
@@ -14257,6 +14437,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-19",
+      "Artículo 19. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-45",
+      "Artículo 45. Requisitos de las candidaturas del patrimo"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-87",
+      "Artículo 87. Definición y naturaleza del patrimonio arq"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-26",
+      "Artículo 26. Conceptos."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-47",
+      "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ],
   "humillen": [
@@ -15581,6 +15797,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-56",
       "Artículo 56. Unidad de atención al usuario del Sistema "
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con la prestación de"
     ]
   ],
   "humanisticos": [
@@ -15721,6 +15943,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-123",
       "Artículo 123. Currículum educativo."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "humanistica": [
@@ -18255,6 +18483,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-70",
       "Artículo 70. Régimen jurídico de los valores de la Deud"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-99",
+      "Artículo 99. Régimen de los valores representativos de "
     ]
   ],
   "humillantes": [
@@ -19159,6 +19393,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-25",
       "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-32",
+      "Artículo 32. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "huerfana": [
@@ -19377,6 +19617,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-17",
       "Artículo 17. Licencia municipal de funcionamiento."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-127",
+      "Artículo 127. Remisión de información al Parlamento de "
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-93",
+      "Artículo 93. Subrogación de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-97",
+      "Artículo 97. Publicación y publicidad de los instrument"
     ]
   ],
   "humanista": [
@@ -19695,6 +19953,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-84",
       "Artículo 84. Suelo urbanizable."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-46",
+      "Artículo 46. Requisitos mínimos."
     ]
   ],
   "huso": [
@@ -20291,6 +20561,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de las Gerencias de Atención San"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-32",
+      "Artículo 32. Principios rectores del Sistema Público de"
     ]
   ],
   "humectadores": [
@@ -20599,6 +20875,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-114",
       "Artículo 114. Medidas de protección."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-100",
+      "Artículo 100. Medidas que garantizan la actividad portu"
+    ]
+  ],
+  "hundidas": [
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-101",
+      "Artículo 101. Medidas relativas a embarcaciones, vehícu"
+    ]
+  ],
+  "hundirlo": [
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-102",
+      "Artículo 102. Medidas para garantizar la seguridad en l"
+    ]
+  ],
+  "hundida": [
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-114",
+      "Artículo 114. Causas de retirada."
     ]
   ]
 };

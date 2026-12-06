@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["lc"] = {
       "title2",
       "art-5",
       "Artículo 5. Cooperación, coordinación administrativa y "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-57",
+      "Artículo 57. Intervenciones de emergencia."
     ]
   ],
   "lci": [

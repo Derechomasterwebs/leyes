@@ -950,5 +950,13 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "art-4",
       "Artículo 4. Entidades que perciben transferencias de fi"
     ]
+  ],
+  "iebt": [
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ]
   ]
 };

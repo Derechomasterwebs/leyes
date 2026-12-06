@@ -15791,6 +15791,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-53",
       "Artículo 53. Modificación de la delimitación de los esp"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-104",
+      "Artículo 104. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-68",
+      "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-15",
+      "Artículo 15. La junta de titulares."
     ]
   ],
   "afiliado": [
@@ -16075,6 +16093,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. El director o directora."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-33",
+      "Artículo 33. Elección, nombramiento, incompatibilidades"
     ]
   ],
   "afianzado": [
@@ -18043,6 +18067,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "afronta": [
@@ -18889,6 +18919,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-100",
       "Artículo 100. Definición del grupo fiscal. Entidad domi"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-10",
+      "Artículo 10. La participación ciudadana."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-64",
+      "Artículo 64. Entrega y recepción de las obras."
     ]
   ],
   "afectaran": [
@@ -19671,6 +19713,48 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-74",
       "Artículo 74. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-50",
+      "Artículo 50. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-78",
+      "Artículo 78. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-23",
+      "Artículo 23. Reglas generales."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-18",
+      "Artículo 18. Supuestos de no tramitación."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-20",
+      "Artículo 20. Afectación de los ingresos del impuesto."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-38",
+      "Artículo 38. Afectación de los ingresos del impuesto."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title7",
+      "art-46",
+      "Artículo 46. Forma de las disposiciones y resoluciones "
     ]
   ],
   "afectiva": [
@@ -19943,6 +20027,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-27",
       "Artículo 27. Acompañamiento de las personas al final de"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-34",
+      "Artículo 34. Formación del profesorado."
     ]
   ],
   "afloren": [
@@ -20527,6 +20623,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-92",
       "Artículo 92. Órgano competente."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-78",
+      "Artículo 78. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-81",
+      "Artículo 81. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title4",
+      "art-97",
+      "Artículo 97. Infracciones y sanciones."
     ]
   ],
   "afectarle": [
@@ -20655,6 +20769,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-55",
       "Artículo 55. Perímetro de protección de las masas de ag"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión parlamentaria."
     ]
   ],
   "afectividad": [
@@ -22033,6 +22159,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-21",
       "Artículo 21. Régimen de prestación de los servicios del"
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación de las zonas de gran afluenci"
     ]
   ],
   "afirmada": [
@@ -25897,6 +26035,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title11",
       "art-178",
       "Artículo 178. Protección y defensa del patrimonio."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-96",
+      "Artículo 96. Tramitación."
     ]
   ],
   "afirmadas": [
@@ -26133,6 +26277,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-62",
       "Artículo 62. Supuestos especiales de cambio de activida"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-ter",
+      "Artículo 38 ter. Adopción de medidas preventivas en mat"
     ]
   ],
   "afirmativas": [
@@ -27035,6 +27185,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title11",
       "art-112-bis",
       "Artículo 112 bis. Graduación de las sanciones en materi"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-31",
+      "Artículo 31. Deducciones generales."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-8",
+      "Artículo 8. Función de evaluación."
     ]
   ],
   "afianzar": [
@@ -27277,6 +27451,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-58",
       "Artículo 58. Las agencias de viajes."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-102",
+      "Artículo 102. Objeto de los avales."
     ]
   ],
   "afinidades": [
@@ -27863,6 +28043,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-17",
+      "Artículo 17. Primer nivel."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ],
   "afectivas": [
@@ -28081,6 +28279,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ],
   "afianzando": [
@@ -30467,6 +30671,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-31",
       "Artículo 31. El voluntariado en salud."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-27",
+      "Artículo 27. Del voluntariado."
     ]
   ],
   "afeitado": [
@@ -30733,6 +30943,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-32",
+      "Artículo 32. Alcance subjetivo y contenido."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-59",
+      "Artículo 59. Competencias de quien sea titular de la Co"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-148",
+      "Artículo 148. Efectos del acuerdo aprobatorio de la rep"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-162",
+      "Artículo 162. Retribución del agente urbanizador."
     ]
   ],
   "afinar": [
@@ -30871,6 +31105,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-104",
       "Artículo 104. La formación en el empleo público."
+    ]
+  ],
+  "afrontarla": [
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ]
 };

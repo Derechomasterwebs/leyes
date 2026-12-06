@@ -2453,6 +2453,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-127",
       "Artículo 127. Inspección y vigilancia."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos permitidos."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-71",
+      "Artículo 71. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-76",
+      "Artículo 76. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-79",
+      "Artículo 79. Tipo de gravamen."
     ]
   ],
   "nacional": [
@@ -4325,6 +4349,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-81",
       "Artículo 81. Concesiones de obra pública portuaria."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-120",
+      "Artículo 120. Infracciones graves."
     ]
   ],
   "navegaciones": [
@@ -9111,6 +9141,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-114",
       "Artículo 114. Medidas de protección."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-100",
+      "Artículo 100. Medidas que garantizan la actividad portu"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-101",
+      "Artículo 101. Medidas relativas a embarcaciones, vehícu"
     ]
   ],
   "nacionalidad": [
@@ -10725,6 +10767,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-96",
       "Artículo 96. Criterios de otorgamiento y concursos."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-76",
+      "Artículo 76. Hecho imponible."
     ]
   ],
   "naval": [
@@ -12033,6 +12081,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-238",
       "Artículo 238. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos generales."
     ]
   ],
   "naufragados": [
@@ -16619,6 +16673,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-107",
       "Artículo 107. Proceso de disolución."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-47",
+      "Artículo 47. Compromisos de gasto de carácter pluri­anu"
     ]
   ],
   "nacido": [
@@ -19097,6 +19157,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-33",
       "Artículo 33. Consejo de administración."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo Andaluz de Bibliotecas y Centros d"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-14",
+      "Artículo 14. El comité técnico asesor de reestructuraci"
     ]
   ],
   "nauticos": [
@@ -19495,6 +19567,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-23",
       "Artículo 23. Gastos fiscalmente no deducibles."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title2",
+      "art-5",
+      "Artículo 5. Bienes del dominio público portuario."
     ]
   ],
   "naciones": [
@@ -21367,6 +21445,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas."
     ]
   ],
   "navarro": [
@@ -21957,6 +22041,276 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-70",
       "Artículo 70. Índice de Entidades."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title4",
+      "art-26",
+      "Artículo 26. Mesa Técnica del Voluntariado."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title6",
+      "art-31",
+      "Artículo 31. Elaboración y aprobación del Plan de Volun"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title6",
+      "art-32",
+      "Artículo 32. Distinción de persona voluntaria de Navarr"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title7",
+      "art-42",
+      "Artículo 42. Consejo Navarro del Voluntariado."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title7",
+      "art-43",
+      "Artículo 43. Composición."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema Navarro de I+D+i, SINAI."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los agentes de ejecución de"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones de los agentes de e"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-9",
+      "Artículo 9. Universidades, institutos de investigación "
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-10",
+      "Artículo 10. Unidades de I+D+i empresarial."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-11",
+      "Artículo 11. Entidades singulares: agentes de dinamizac"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinador de agentes de ejecución del Si"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro de agentes de ejecución del Siste"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-14",
+      "Artículo 14. Personal y grupos o líneas de investigació"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones del Consejo Asesor en I+D+i de N"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-17",
+      "Artículo 17. Composición del Consejo Asesor en I+D+i de"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-18",
+      "Artículo 18. Observatorio de Innovación de Navarra."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-19",
+      "Artículo 19. Registro especial de licencias de tecnolog"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-20",
+      "Artículo 20. Sensibilización, divulgación sobre las act"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-22",
+      "Artículo 22. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-28",
+      "Artículo 28. Convocatorias de ayudas por rendimiento pa"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-29",
+      "Artículo 29. Gestión de ayudas y subvenciones a la inve"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title4",
+      "art-32",
+      "Artículo 32. Objetivos del Plan de ciencia, tecnología "
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title4",
+      "art-33",
+      "Artículo 33. Contenidos mínimos del Plan de ciencia, te"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title4",
+      "art-34",
+      "Artículo 34. Áreas prioritarias y tecnologías estratégi"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title4",
+      "art-36",
+      "Artículo 36. Ejecución y seguimiento del Plan de cienci"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-6",
+      "Artículo 6. El Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-7",
+      "Artículo 7. Superior competencia de las políticas de ig"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-8",
+      "Artículo 8. El Instituto Navarro para la Igualdad/Nafar"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-9",
+      "Artículo 9. Los departamentos de la Administración de l"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Navarro de Igualdad."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-12",
+      "Artículo 12. Entidades Locales de Navarra."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan Estratégico para la igualdad entre mu"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-15",
+      "Artículo 15. Colaboración y coordinación entre Administ"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-22",
+      "Artículo 22. Informe de impacto de género."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-23",
+      "Artículo 23. Presupuestos con perspectiva de género."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-33",
+      "Artículo 33. Consejos escolares."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-36",
+      "Artículo 36. Educación universitaria e investigación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-41",
+      "Artículo 41. Publicidad."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-43",
+      "Artículo 43. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title5",
+      "art-59",
+      "Artículo 59. Competencia y procedimiento."
     ]
   ],
   "nacionalidades": [
@@ -24829,6 +25183,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-96",
       "Artículo 96. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
     ]
   ],
   "nacionalizado": [
@@ -25153,6 +25513,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a la identidad, al nombre, a la na"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos relacionados con la autonomía de d"
     ]
   ],
   "naturalmente": [
@@ -25767,6 +26133,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-75",
+      "Artículo 75. Reintegros y pagos indebidos."
     ]
   ],
   "narraran": [
@@ -26261,6 +26633,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-37",
       "Artículo 37. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-20",
+      "Artículo 20. Fuentes de las obligaciones."
     ]
   ],
   "naceran": [
@@ -26595,6 +26973,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-245",
       "Artículo 245. Convocatorias para obtención habilitación"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinador de agentes de ejecución del Si"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento de las asociaciones para la "
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-29",
+      "Artículo 29. Empoderamiento y participación en el ámbit"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
     ]
   ],
   "nafo": [
@@ -27049,6 +27457,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-27",
       "Articulo 27. Mozos Arrumbadores"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-28",
+      "Artículo 28. Escenarios presupuestarios plurianuales y "
     ]
   ],
   "naves": [
@@ -27921,6 +28335,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-48",
       "Artículo 48. Acciones de divulgación, reconocimiento y "
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
     ]
   ],
   "nativas": [
@@ -28039,6 +28459,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-71",
       "Artículo 71. Tenencia, cría en cautividad y comercio de"
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "naturalezas": [
@@ -28669,6 +29095,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-88",
       "Artículo 88. Políticas de prevención en materia de salu"
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "naufragada": [
@@ -28699,6 +29131,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "napas": [
@@ -28965,6 +29403,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-54",
       "Artículo 54. Infracciones penales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-83",
+      "Artículo 83. Criterios de ordenación de pagos."
     ]
   ],
   "nal": [
@@ -28991,6 +29435,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-42",
       "Artículo 42. Supuestos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-136",
+      "Artículo 136. Principios de actuación y prerrogativas."
     ]
   ],
   "narraciones": [
@@ -29589,6 +30039,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Informes de situación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-28",
+      "Artículo 28. Escenarios presupuestarios plurianuales y "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-125",
+      "Artículo 125. Las cuentas económicas del sector público"
     ]
   ],
   "navicular": [
@@ -29715,6 +30177,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-51",
+      "Artículo 51. Generaciones de crédito."
     ]
   ],
   "naharro": [
@@ -29747,6 +30215,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-112",
+      "Artículo 112. Principios generales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-22",
+      "Artículo 22. Concepto y ámbito."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-79",
+      "Artículo 79. Patrimonio histórico y artístico."
     ]
   ],
   "navegante": [
@@ -29849,6 +30335,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-39",
       "Artículo 39. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-136",
+      "Artículo 136. Principios de actuación y prerrogativas."
     ]
   ],
   "nalisimas": [
@@ -30003,6 +30495,148 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-7",
+      "Artículo 7. Superior competencia de las políticas de ig"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-8",
+      "Artículo 8. El Instituto Navarro para la Igualdad/Nafar"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-9",
+      "Artículo 9. Los departamentos de la Administración de l"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Navarro de Igualdad."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-12",
+      "Artículo 12. Entidades Locales de Navarra."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan Estratégico para la igualdad entre mu"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-15",
+      "Artículo 15. Colaboración y coordinación entre Administ"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-19",
+      "Artículo 19. Estadística y estudios."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-22",
+      "Artículo 22. Informe de impacto de género."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-23",
+      "Artículo 23. Presupuestos con perspectiva de género."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-41",
+      "Artículo 41. Publicidad."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title5",
+      "art-59",
+      "Artículo 59. Competencia y procedimiento."
+    ]
+  ],
+  "nadas": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-57",
+      "Artículo 57. Anticipos de Tesorería."
+    ]
+  ],
+  "nando": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-64",
+      "Artículo 64. Tramitación."
+    ]
+  ],
+  "namientos": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
+    ]
+  ],
+  "naria": [
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-166",
+      "Artículo 166. Principio general."
+    ]
+  ],
+  "naturale": [
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-49",
+      "Artículo 49. Actividades y usos prohibidos."
+    ]
+  ],
+  "nale": [
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-211",
+      "Artículo 211. Obras y usos en curso de ejecución, sin l"
+    ]
+  ],
+  "nastat": [
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-19",
+      "Artículo 19. Estadística y estudios."
+    ]
+  ],
+  "nafar": [
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-43",
+      "Artículo 43. Políticas de empleo."
     ]
   ]
 };

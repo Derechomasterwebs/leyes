@@ -1199,6 +1199,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-26",
       "Artículo 26. Gestión."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimiento de la tasación pericial cont"
     ]
   ],
   "girarse": [
@@ -2399,6 +2405,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-90",
       "Artículo 90. Caducidad."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-101",
+      "Artículo 101. Características del sistema de actuación "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-106",
+      "Artículo 106. Características del sistema de actuación "
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-47",
+      "Artículo 47. Caducidad."
     ]
   ],
   "girona": [
@@ -3839,6 +3863,60 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ]
+  ],
+  "gidos": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-114",
+      "Artículo 114. Aplicación de los principios contables."
+    ]
+  ],
+  "gida": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-116",
+      "Artículo 116. Destinatarios de la información contable."
+    ]
+  ],
+  "gico": [
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
+    ]
+  ],
+  "ginarias": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-162",
+      "Artículo 162. Retribución del agente urbanizador."
+    ]
+  ],
+  "gional": [
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-190",
+      "Artículo 190. Bienes integrantes."
+    ]
+  ],
+  "gimen": [
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-202",
+      "Artículo 202. Inclusión en el Registro."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-209",
+      "Artículo 209. Procedimiento."
     ]
   ]
 };

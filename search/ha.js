@@ -13079,6 +13079,66 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-81",
       "Artículo 81. Aprobación y efectos de los instrumentos d"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-103",
+      "Artículo 103. Uso de detectores de metales y otros inst"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-152",
+      "Artículo 152. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-153",
+      "Artículo 153. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-50",
+      "Artículo 50. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-60",
+      "Artículo 60. Uso de detectores de metales y otros instr"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-110",
+      "Artículo 110. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolos de actuación para las localizac"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-14",
+      "Artículo 14. Denuncia y personación ante los órganos ju"
     ]
   ],
   "halle": [
@@ -17981,6 +18041,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-30",
+      "Artículo 30. Servicios de intervención y asistencia en "
     ]
   ],
   "haciendo": [
@@ -24417,6 +24489,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-23",
+      "Artículo 23. Prohibiciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-25",
+      "Artículo 25. Limitaciones a la venta."
     ]
   ],
   "habilitadas": [
@@ -32047,6 +32131,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-126",
+      "Artículo 126. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-116-bis",
+      "Artículo 116 bis. Itinerarios profesionales."
     ]
   ],
   "habilita": [
@@ -33107,6 +33203,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-58",
       "Artículo 58. Reincidencia."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-90",
+      "Artículo 90. Repercusión por entidades suministradoras."
     ]
   ],
   "haberla": [
@@ -33529,6 +33631,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-67",
+      "Artículo 67. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-69",
+      "Artículo 69. Circunstancias mixtas."
     ]
   ],
   "habil": [
@@ -35763,6 +35877,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-22",
       "Artículo 22. Convocatoria."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-147",
+      "Artículo 147. Servicio en otras Administraciones públic"
     ]
   ],
   "habituales": [
@@ -38921,6 +39041,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-88",
       "Artículo 88. Decomisos."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-57",
+      "Artículo 57. Dirección de la actividad arqueológica o P"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-9",
+      "Artículo 9. Deberes de las personas voluntarias."
     ]
   ],
   "habidas": [
@@ -39301,6 +39433,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-21",
       "Artículo 21. Provisiones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-66",
+      "Artículo 66. Convenios con la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-121",
+      "Artículo 121. Contenido de las cuentas anuales de las e"
     ]
   ],
   "haberle": [
@@ -39477,6 +39621,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-68-quater",
       "Artículo 68 quáter. Actuación administrativa relativa a"
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title4",
+      "art-27",
+      "Artículo 27. Abstención y recusación de los Síndicos."
     ]
   ],
   "habitantes": [
@@ -41465,6 +41615,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-161",
+      "Artículo 161. Clases de infracciones."
     ]
   ],
   "hallados": [
@@ -41719,6 +41875,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-63",
       "Artículo 63. Descubrimiento de bienes arqueológicos."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-87",
+      "Artículo 87. Definición y naturaleza del patrimonio arq"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-99",
+      "Artículo 99. Revocación del título habilitante para la "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-101",
+      "Artículo 101. Documentación y materiales resultantes de"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-153",
+      "Artículo 153. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-50",
+      "Artículo 50. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-55",
+      "Artículo 55. Revocación de autorizaciones. Responsabili"
     ]
   ],
   "habilitada": [
@@ -49317,6 +49515,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-37",
       "Artículo 37. Resolución de la solicitud de acceso a la "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-42",
+      "Artículo 42. Resolución."
     ]
   ],
   "hacerlas": [
@@ -49577,6 +49787,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-101",
+      "Artículo 101. Régimen jurídico del patrimonio."
     ]
   ],
   "habersela": [
@@ -50753,6 +50969,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-39",
       "Artículo 39. Evaluación de repercusiones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-147",
+      "Artículo 147. Reglas para la reparcelación."
     ]
   ],
   "habrian": [
@@ -52649,6 +52871,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-13",
       "Artículo 13. Campañas de información."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title3",
+      "art-24",
+      "Artículo 24. Vehículos."
     ]
   ],
   "hayanse": [
@@ -53455,6 +53683,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-80",
       "Artículo 80. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-68",
+      "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-70",
+      "Artículo 70. Competencia y procedimiento."
     ]
   ],
   "habiendolos": [
@@ -53891,6 +54131,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-109",
       "Artículo 109. Órganos competentes y procedimiento."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-121",
+      "Artículo 121. Contenido de las cuentas anuales de las e"
     ]
   ],
   "habria": [
@@ -55299,6 +55545,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-53",
       "Artículo 53. Rendición social de cuentas."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas de información ec"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-63",
+      "Artículo 63. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-104",
+      "Artículo 104. Modificación de planeamiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-181",
+      "Artículo 181. Destino."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-22",
+      "Artículo 22. Información económica, presupuestaria y fi"
     ]
   ],
   "hallada": [
@@ -56547,6 +56823,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-27",
+      "Artículo 27. Del voluntariado."
     ]
   ],
   "habilitaran": [
@@ -57233,6 +57515,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-89",
+      "Artículo 89. Cobertura presupuestaria de los gastos der"
     ]
   ],
   "habilitaba": [
@@ -58437,6 +58725,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-139",
       "Artículo 139. Servicio en otras administraciones públic"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title12",
+      "art-71",
+      "Artículo 71. Situaciones."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-144",
+      "Artículo 144. Situaciones administrativas del personal "
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-145",
+      "Artículo 145. Servicio activo."
     ]
   ],
   "habilitarlos": [
@@ -61005,6 +61311,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-24",
       "Artículo 24. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title2",
+      "art-17",
+      "Artículo 17. Memoria anual."
     ]
   ],
   "habilito": [
@@ -62033,6 +62345,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Municipios que pueden acogerse."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-47",
+      "Artículo 47. Procedimiento de calificación de viviendas"
     ]
   ],
   "habilitare": [
@@ -62813,6 +63131,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-63",
       "Artículo 63. Deberes en el acceso y uso de los servicio"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-25",
+      "Artículo 25. Limitaciones a la venta."
     ]
   ],
   "hacerle": [
@@ -63339,6 +63675,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-64",
       "Artículo 64. Premio por descubrimiento."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-50",
+      "Artículo 50. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-12",
+      "Artículo 12. Hallazgo casual de restos humanos."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-13",
+      "Artículo 13. Traslado de los restos y pruebas genéticas"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title7",
+      "art-52",
+      "Artículo 52. Infracciones."
     ]
   ],
   "hablen": [
@@ -63795,6 +64161,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-81",
       "Artículo 81. Definición de viviendas deshabitadas."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos que debe reunir una vivienda pa"
     ]
   ],
   "hac": [
@@ -63973,6 +64345,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-27",
       "Artículo 27. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-129",
+      "Artículo 129. Destino y disposición de los bienes integ"
     ]
   ],
   "hacerlos": [
@@ -65671,6 +66049,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-63",
       "Artículo 63. El descubridor de hallazgos casuales y pre"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de los hallazgos casuales."
     ]
   ],
   "habitasen": [
@@ -66049,6 +66433,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones legales."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title5",
+      "art-39",
+      "Artículo 39. Obras de rehabilitación."
     ]
   ],
   "habitaculos": [
@@ -66179,6 +66575,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-40",
       "Artículo 40. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "hablado": [
@@ -66477,6 +66879,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-27",
       "Artículo 27. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-25",
+      "Artículo 25. Prescripción de las obligaciones."
     ]
   ],
   "habilitase": [
@@ -66821,6 +67229,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-53",
       "Artículo 53. Supresión de la cédula de habitabilidad de"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "haces": [
@@ -67043,6 +67457,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-55",
+      "Artículo 55. Obligaciones de servicio público."
     ]
   ],
   "hacemos": [
@@ -67865,6 +68285,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
     ]
   ],
   "harmonizacion": [

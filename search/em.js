@@ -2979,6 +2979,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-46",
       "Artículo 46. Prevención y lucha contra la contaminación"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-49",
+      "Artículo 49. Efectos del proceso."
     ]
   ],
   "empresario": [
@@ -16221,6 +16227,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-18",
       "Artículo 18. Representación y defensa en juicio y aseso"
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-45",
+      "Artículo 45. Actos que ponen fin a la vía administrativ"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-98",
+      "Artículo 98. Régimen jurídico de los actos."
     ]
   ],
   "emanadas": [
@@ -17039,6 +17057,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-10-2",
       "Artículo 10. Funciones del Director Gerente."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-35",
+      "Artículo 35. Consejería competente en materia de protec"
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-36",
+      "Artículo 36. Obligaciones de las personas titulares de "
     ]
   ],
   "embargo": [
@@ -22393,6 +22423,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-106",
+      "Artículo 106. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones del personal directivo público p"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-200",
+      "Artículo 200. Obligación de edificar."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso al crédito."
     ]
   ],
   "empleabilidad": [
@@ -23945,6 +23999,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-164",
       "Artículo 164. Objeto."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "emprendedoras": [
@@ -24199,6 +24259,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-178",
       "Artículo 178. Formación en el cooperativismo."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-82",
+      "Artículo 82. Bonificaciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-28",
+      "Artículo 28. Empoderamiento de las mujeres del mundo ru"
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title3",
+      "art-17",
+      "Artículo 17. Trabajo autónomo y emprendimiento."
     ]
   ],
   "emprendimiento": [
@@ -31463,6 +31541,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-123",
       "Artículo 123. Contratos temporales de gestión pública."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-119-ter",
+      "Artículo 119 ter. Registro gallego de actos de violenci"
     ]
   ],
   "emplean": [
@@ -36799,6 +36883,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-34",
       "Artículo 34. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-26",
+      "Artículo 26. Valoración previa de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-36",
+      "Artículo 36. Modificación de datos y cese."
     ]
   ],
   "emitio": [
@@ -40007,6 +40103,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-72",
       "Artículo 72. Obligación de realizar ajustes razonables "
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-47",
+      "Artículo 47. Rol de persona cuidadora."
     ]
   ],
   "embarazadas": [
@@ -40453,6 +40555,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-70",
       "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "embriaguez": [
@@ -54131,6 +54251,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-44",
+      "Artículo 44. Depósito patrimonial voluntario."
     ]
   ],
   "emisor": [
@@ -57049,6 +57175,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-75",
       "Artículo 75. Desarrollo de la función inspectora."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-22",
+      "Artículo 22. Venta de viviendas en proyecto o en constr"
     ]
   ],
   "emanaron": [
@@ -57161,6 +57293,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-49",
+      "Artículo 49. Declaración de lesividad de actos anulable"
     ]
   ],
   "empleadora": [
@@ -57439,6 +57577,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-18",
       "Artículo 18. Retribuciones del personal laboral."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-74",
+      "Artículo 74. El contrato de servicios sanitarios."
     ]
   ],
   "empatado": [
@@ -58537,6 +58681,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-179",
       "Artículo 179. Sujeción a autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-27",
+      "Artículo 27. Los catálogos de bienes y espacios protegi"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyectos de obras portuarias"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-61",
+      "Artículo 61. Obras de acondicionamiento y mejora de la "
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-63",
+      "Artículo 63. Proyectos de obras."
     ]
   ],
   "emano": [
@@ -59069,6 +59237,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-32",
+      "Artículo 32. Publicidad y control."
     ]
   ],
   "eminentemente": [
@@ -59349,6 +59529,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Turisme Comunitat Valenciana."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title2",
+      "art-36-bis",
+      "Artículo 36 bis. Del Instituto Valenciano de Estadístic"
     ]
   ],
   "embarcar": [
@@ -60371,6 +60557,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-342",
       "Artículo 342."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-101",
+      "Artículo 101. Prescripción."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-169",
+      "Artículo 169. Prescripción."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-123",
+      "Artículo 123. Prescripción."
     ]
   ],
   "emitiendose": [
@@ -61095,6 +61299,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas."
     ]
   ],
   "emana": [
@@ -61643,6 +61859,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-84",
       "Artículo 84. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-28",
+      "Artículo 28. Foro de Participación Institucional de San"
     ]
   ],
   "empezada": [
@@ -63351,6 +63573,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares del derecho a la protección de la"
     ]
   ],
   "empadronada": [
@@ -64279,6 +64513,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-170",
       "Artículo 170. Clasificación y tipo de centros de acogid"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title7",
+      "art-134",
+      "Artículo 134. Intérpretes del patrimonio."
     ]
   ],
   "emblemas": [
@@ -64877,6 +65117,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title1",
+      "art-9",
+      "Artículo 9. Uniformidad."
     ]
   ],
   "emprestito": [
@@ -67201,6 +67447,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-52",
       "Artículo 52. El profesorado emérito."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen competencial."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title6",
+      "art-26",
+      "Artículo 26. Personal emérito."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title14",
+      "art-90",
+      "Artículo 90. Normas específicas."
     ]
   ],
   "embarazada": [
@@ -67571,6 +67835,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-48",
       "Artículo 48. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-45",
+      "Artículo 45. Requisitos básicos de acceso a viviendas p"
     ]
   ],
   "embotellado": [
@@ -68461,6 +68731,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de movilidad de nuevas áreas genera"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-22",
+      "Artículo 22. Venta de viviendas en proyecto o en constr"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-29",
+      "Artículo 29. Fincas de reemplazo."
     ]
   ],
   "emplazada": [
@@ -69715,6 +69997,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-63",
       "Artículo 63. Prohibiciones e incompatibilidades comunes"
+    ],
+    [
+      "BOE-A-2002-549",
+      "title2",
+      "art-6",
+      "Artículo 6. Voluntario."
     ]
   ],
   "emplazando": [
@@ -70361,6 +70649,114 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-87",
       "Artículo 87. Profesionales y salud pública."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios de la acción voluntaria."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Navarro de Igualdad."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-12",
+      "Artículo 12. Entidades Locales de Navarra."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-25",
+      "Artículo 25. Ciudadanía activa."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-26",
+      "Artículo 26. Empoderamiento y participación política de"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-27",
+      "Artículo 27. Empoderamiento y participación social de l"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-28",
+      "Artículo 28. Empoderamiento de las mujeres del mundo ru"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-29",
+      "Artículo 29. Empoderamiento y participación en el ámbit"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-40",
+      "Artículo 40. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-52",
+      "Artículo 52. Actuaciones en materia de inclusión social"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-53",
+      "Artículo 53. Cooperación al desarrollo y proyectos de a"
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title2",
+      "art-5",
+      "Artículo 5. Planificación para la igualdad de oportunid"
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title3",
+      "art-15",
+      "Artículo 15. Formación de mujeres rurales."
     ]
   ],
   "empadronadas": [
@@ -70639,6 +71035,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de acceso y mantenimiento de la "
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "emprendidas": [
@@ -70997,6 +71399,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-31",
       "Artículo 31. Tipicidad y prescripción."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-18",
+      "Artículo 18. Supuestos de no tramitación."
     ]
   ],
   "embarazos": [
@@ -71107,6 +71515,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones en el ámbito de la salud."
     ]
   ],
   "emigracion": [
@@ -71559,6 +71973,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Titulares de derecho."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-19",
+      "Artículo 19. Ámbito de actuación."
     ]
   ],
   "ema": [
@@ -71769,6 +72189,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos medioambientales en materia de ag"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-9",
+      "Artículo 9. Función de protección."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de la persona denunciante."
     ]
   ],
   "embajador": [
@@ -72627,6 +73059,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-106",
       "Artículo 106. Rótulos o carteles de actividades mercant"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-29",
+      "Artículo 29. Fincas de reemplazo."
     ]
   ],
   "empaquetados": [
@@ -72709,6 +73147,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-34",
       "Artículo 34. Inscripción de bienes."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-25",
+      "Artículo 25. Montes vecinales en mancomún."
     ]
   ],
   "emitirlos": [
@@ -73083,6 +73527,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-96",
       "Artículo 96. Construcción de infraestructuras públicas "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-22",
+      "Artículo 22. Actuaciones extraordinarias."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de nueva urbanización."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-51",
+      "Artículo 51. Actividades y usos autorizables."
     ]
   ],
   "emolumentos": [
@@ -73237,6 +73699,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-164",
       "Artículo 164. Dominio público y zonas de protección."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "empalme": [
@@ -75481,6 +75949,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-79",
       "Artículo 79. Documentación específica de los Planes Par"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-23",
+      "Artículo 23. Resolución."
     ]
   ],
   "embriotoxicidad": [
@@ -75625,6 +76099,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-36",
       "Artículo 36. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan Estratégico para la igualdad entre mu"
     ]
   ],
   "embalen": [
@@ -76481,6 +76967,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Concepto de establecimiento comercial."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-21",
+      "Artículo 21. Hecho imponible."
     ]
   ],
   "empleare": [
@@ -77285,6 +77783,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-20",
       "Artículo 20. Particularidades de la evaluación ambienta"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-41",
+      "Artículo 41. Plazos para resolver la solicitud y sentid"
     ]
   ],
   "emues": [
@@ -77367,6 +77871,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones reservadas al personal funcionari"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-15",
+      "Artículo 15. Funciones del personal funcionario y labor"
     ]
   ],
   "empirico": [
@@ -77733,6 +78243,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title6",
+      "art-125",
+      "Artículo 125. Concepto."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title10",
+      "art-76",
+      "Artículo 76. Concepto."
     ]
   ],
   "emsa": [
@@ -78069,6 +78591,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-93",
+      "Artículo 93. Operaciones a largo plazo."
     ]
   ],
   "empuries": [
@@ -78367,6 +78895,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-97",
       "Artículo 97. Prioridad y desarrollo de la actuación pre"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-28",
+      "Artículo 28. Empoderamiento de las mujeres del mundo ru"
     ]
   ],
   "embolado": [
@@ -78603,6 +79137,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ]
+  ],
+  "empre": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-114",
+      "Artículo 114. Aplicación de los principios contables."
+    ]
+  ],
+  "emanaran": [
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ]
+  ],
+  "emerjan": [
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-47",
+      "Artículo 47. Rol de persona cuidadora."
     ]
   ]
 };

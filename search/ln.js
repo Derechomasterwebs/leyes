@@ -123,6 +123,18 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title8",
       "art-99",
       "Artículo 99. Servicios sociales comunitarios básicos y "
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title2",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "lnr": [

@@ -4267,6 +4267,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title6",
       "art-55",
       "Artículo 55. Mal uso de «1·1·2 Comunitat Valenciana»."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-56",
+      "Artículo 56. Sujetos responsables."
     ]
   ],
   "jocosas": [
@@ -4287,6 +4293,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title11",
       "art-76",
       "Artículo 76. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones leves."
     ]
   ],
   "jove": [

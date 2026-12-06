@@ -4467,6 +4467,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-13-2",
       "Artículo 13. Vocales."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-29",
+      "Artículo 29. Sistemas de selección."
     ]
   ],
   "ostentada": [
@@ -7067,6 +7073,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "ostentaria": [
@@ -7145,6 +7157,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-10",
       "Artículo 10. El pleno."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-50",
+      "Artículo 50. Libre designación de puestos de jefatura d"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-51",
+      "Artículo 51. Concurso específico de méritos de puestos "
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-52",
+      "Artículo 52. Provisión de puestos de jefatura de servic"
     ]
   ],
   "ostentadas": [
@@ -7425,6 +7455,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-100",
       "Artículo 100. Gobierno de los municipios en caso de seg"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-56",
+      "Artículo 56. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title2",
+      "art-13",
+      "Artículo 13. Emisión de informes provisionales y trámit"
     ]
   ],
   "oscilara": [
@@ -7523,6 +7565,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad por la gestión: evaluación"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-128",
+      "Artículo 128. Atribución del aprovechamiento subjetivo."
     ]
   ],
   "ostensiblemente": [
@@ -7831,6 +7879,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-31",
       "Artículo 31. Órganos de selección."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-110",
+      "Artículo 110. Órganos de selección."
     ]
   ],
   "ostentaban": [
@@ -8243,6 +8297,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-80",
       "Artículo 80. Requisitos."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-79",
+      "Artículo 79. Diferencias entre caudal consumido y el ve"
     ]
   ],
   "oscile": [
@@ -8257,6 +8317,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos para la coproducción."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "osos": [
@@ -8345,6 +8411,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-244-bis",
       "Artículo 244 bis. Clasificación de los puestos de Inter"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal."
     ]
   ],
   "oscuridad": [
@@ -8455,6 +8527,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-14",
       "Artículo 14. Traslado de restos y pruebas genéticas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-13",
+      "Artículo 13. Traslado de los restos y pruebas genéticas"
     ]
   ],
   "oscuras": [

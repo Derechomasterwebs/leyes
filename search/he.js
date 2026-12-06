@@ -6449,6 +6449,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-27",
       "Artículo 27. Composición del Consejo Canario de Cultura"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "herederos": [
@@ -13521,6 +13527,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-19",
       "Artículo 19. Montes denominados de varas, abertales, de"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-7",
+      "Artículo 7. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-95",
+      "Artículo 95. Responsabilidad."
     ]
   ],
   "hereditaria": [
@@ -13883,6 +13901,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-15",
       "Artículo 15. Indicios de falta de uso habitacional."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-7",
+      "Artículo 7. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-43",
+      "Artículo 43. Conflicto de intereses."
     ]
   ],
   "hereditario": [
@@ -18047,6 +18077,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title11",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "herido": [
@@ -18547,6 +18583,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-74",
       "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "herbacea": [
@@ -18591,6 +18633,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "heterogeneo": [
@@ -19651,6 +19699,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "herbaceas": [
@@ -19845,6 +19899,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-55",
       "Artículo 55. Del Presidente."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "hemeroteca": [
@@ -20247,6 +20307,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-245",
       "Artículo 245. Contenido de los Programas de Actuación E"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-115",
+      "Artículo 115. Las comunidades portadoras."
     ]
   ],
   "heterosexual": [
@@ -20567,6 +20633,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-109",
       "Artículo 109. Deber de conservación y protección."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-14",
+      "Artículo 14. Naturaleza y funciones."
     ]
   ],
   "hematologicos": [
@@ -20975,6 +21047,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-11",
       "Artículo 11. Transmisión de las autorizaciones de taxi."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-6",
+      "Artículo 6. Reducciones de carácter subjetivo."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal."
     ]
   ],
   "heniles": [
@@ -21003,6 +21087,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-82",
       "Artículo 82. Definición, catálogo y depósito de bienes "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-122",
+      "Artículo 122. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title9",
+      "art-72",
+      "Artículo 72. Concepto y régimen jurídico."
     ]
   ],
   "heredante": [

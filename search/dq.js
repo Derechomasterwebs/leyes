@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["dq"] = {
       "title4",
       "art-4-8",
       "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación de la Ley de Cantabria 2/2002"
     ]
   ],
   "dqb1": [

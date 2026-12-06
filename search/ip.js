@@ -415,6 +415,30 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-23",
       "Artículo 23. Importe de la renta social garantizada."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-43",
+      "Artículo 43. Rescate."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-84",
+      "Artículo 84. Actualización de las tasas."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-21",
+      "Artículo 21. Reserva de viviendas de futura construcció"
     ]
   ],
   "iprem": [
@@ -1071,6 +1095,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-32",
       "Artículo 32. Fijación de la cuantía."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "ipeem": [

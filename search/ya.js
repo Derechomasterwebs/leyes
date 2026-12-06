@@ -835,6 +835,66 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-60",
       "Artículo 60. Otros servicios de difusión y exposición d"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-87",
+      "Artículo 87. Definición y naturaleza del patrimonio arq"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-92",
+      "Artículo 92. Realización de actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-102",
+      "Artículo 102. Criterios de conservación del patrimonio "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-106",
+      "Artículo 106. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-153",
+      "Artículo 153. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-154",
+      "Artículo 154. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas previas a la int"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-109",
+      "Artículo 109. Infracciones graves."
     ]
   ],
   "yacentes": [
@@ -1041,6 +1101,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-26",
       "Artículo 26. Socios colaboradores."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-122",
+      "Artículo 122. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-95",
+      "Artículo 95. Responsabilidad."
     ]
   ],
   "yacente": [
@@ -1471,6 +1543,54 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-71",
+      "Artículo 71. Determinaciones de protección de zonas arq"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-97",
+      "Artículo 97. Dirección y equipo de la actividad arqueol"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-99",
+      "Artículo 99. Revocación del título habilitante para la "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-102",
+      "Artículo 102. Criterios de conservación del patrimonio "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-149",
+      "Artículo 149. Especialidades de la inspección en patrim"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-55",
+      "Artículo 55. Revocación de autorizaciones. Responsabili"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-56",
+      "Artículo 56. Colaboración con la inspección de la activ"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-109",
+      "Artículo 109. Infracciones graves."
     ]
   ],
   "yacijas": [

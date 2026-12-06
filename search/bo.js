@@ -5161,6 +5161,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-32",
+      "Artículo 32. Informes y trámite de audiencia."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-39",
+      "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "bolsa": [
@@ -6009,6 +6027,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-187",
       "Artículo 187. Modos de constitución de garantías."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-115",
+      "Artículo 115. Selección de personal funcionario interin"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "bolsas": [
@@ -8813,6 +8849,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-15",
       "Artículo 15. Categorías de Bienes inmuebles de Interés "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-19",
+      "Artículo 19. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-26",
+      "Artículo 26. Conceptos."
     ]
   ],
   "botella": [
@@ -9609,6 +9657,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-144",
       "Artículo 144. Objeto."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "botanica": [
@@ -10411,6 +10465,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-35",
       "Artículo 35. Causas de inadmisión de la solicitud de ac"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-65",
+      "Artículo 65. Desarrollo territorial de la Estrategia ga"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-37",
+      "Artículo 37. Causas de inadmisión de las solicitudes."
     ]
   ],
   "borrara": [
@@ -11075,6 +11141,60 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-39",
       "Artículo 39. Planes especiales de ordenación de los pue"
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-28-ter",
+      "Artículo 28 ter. Memoria de Análisis de Impacto Normati"
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-33-bis",
+      "Artículo 33 bis. Resolución de inicio."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-34",
+      "Artículo 34. Elaboración del borrador inicial y Memoria"
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-35",
+      "Artículo 35. Formación del expediente."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-36",
+      "Artículo 36. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-45",
+      "Artículo 45. Procedimiento y tramitación."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-77",
+      "Artículo 77. Avance y consulta pública."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-63",
+      "Artículo 63. Tramitación de la Estrategia gallega de sa"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-50",
+      "Artículo 50. Ejecución de los trabajos técnicos."
     ]
   ],
   "bonificara": [
@@ -11167,6 +11287,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-34",
       "Artículo 34. Prohibición para obtener ayudas públicas p"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas y subvenciones."
     ]
   ],
   "bombeo": [
@@ -12123,6 +12249,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-35",
       "Artículo 35. Exenciones."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-73",
+      "Artículo 73. Supuestos de no sujeción."
     ]
   ],
   "bonificada": [
@@ -13327,6 +13459,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title11",
       "art-76",
       "Artículo 76. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title2",
+      "art-10",
+      "Artículo 10. Bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-15",
+      "Artículo 15. Funciones del personal funcionario y labor"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-102",
+      "Artículo 102. Cuerpos generales y especiales."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-44",
+      "Artículo 44. Planes de igualdad de mujeres y hombres en"
     ]
   ],
   "borde": [
@@ -15873,6 +16029,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-60",
       "Artículo 60. Usos, actividades y construcciones ordinar"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-88",
+      "Artículo 88. Prevención y lucha contra la contaminación"
     ]
   ],
   "bolsos": [
@@ -16149,6 +16317,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen de usos en las zonas de recuperació"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title8",
+      "art-59",
+      "Artículo 59. Derechos de los usuarios."
     ]
   ],
   "boyas": [
@@ -16965,6 +17139,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-33",
       "Artículo 33. Impuesto sobre viviendas vacías."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
     ]
   ],
   "bolonia": [
@@ -17847,6 +18027,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-62",
       "Artículo 62. Base imponible."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-19",
+      "Artículo 19. Tasa sobre rifas, tómbolas, apuestas y com"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
     ]
   ],
   "bocadillos": [
@@ -18119,6 +18311,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto de paisaje y criterios de integra"
     ]
   ],
   "bordillo": [
@@ -20707,6 +20905,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-8",
       "Artículo 8. Número internacional de libros y publicacio"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-45",
+      "Artículo 45. Número de ejemplares del Depósito Patrimon"
     ]
   ],
   "bombear": [
@@ -21441,6 +21645,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "bozketa": [
@@ -21463,6 +21673,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ]
+  ],
+  "boradoras": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-73",
+      "Artículo 73. Ordenación de pagos."
+    ]
+  ],
+  "bolsista": [
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ]
 };

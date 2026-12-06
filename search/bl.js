@@ -2865,6 +2865,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-10",
       "Artículo 10. Cultivos abandonados."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "bloqueo": [
@@ -5381,6 +5387,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "articulo-decimoctavo-beneficios-fiscales-aplicables-al-iv-ce",
       "Artículo decimoctavo. Beneficios fiscales aplica­bles a"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-28",
+      "Artículo 28. Escenarios presupuestarios plurianuales y "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
     ]
   ],
   "blason": [
@@ -5775,6 +5793,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-35",
       "Artículo 35. Competencia municipal sobre horarios."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-15",
+      "Artículo 15. Intereses de demora."
     ]
   ],
   "ble": [
@@ -5783,6 +5807,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-55",
       "Artículo 55. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-159",
+      "Artículo 159. Selección del Programa de Actuación Urban"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-212",
+      "Artículo 212. Obras y usos terminados, sin licencia o s"
     ]
   ],
   "blastocito": [
@@ -5807,6 +5849,52 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "blecera": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-66",
+      "Artículo 66. Convenios con la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-85",
+      "Artículo 85. Relación con entidades de crédito."
+    ]
+  ],
+  "blecido": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-148",
+      "Artículo 148. Omisión de fiscalización."
+    ]
+  ],
+  "blicacion": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-17",
+      "Artículo 17. Efectos y ejecutividad."
+    ]
+  ],
+  "blemas": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de la Estrategia Territorial de "
+    ]
+  ],
+  "blica": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-163",
+      "Artículo 163. El agente urbanizador de titularidad pú­b"
     ]
   ]
 };

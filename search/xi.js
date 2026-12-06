@@ -2117,6 +2117,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-19",
       "Artículo 19. Contratos de arrendamiento financiero."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title7",
+      "art-69",
+      "Artículo 69. Concepto."
     ]
   ],
   "xiphias": [

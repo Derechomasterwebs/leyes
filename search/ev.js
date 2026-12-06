@@ -841,6 +841,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-42",
       "Artículo 42. Construcción de nuevos puertos o instalaci"
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title3",
+      "art-17",
+      "Artículo 17. Plazo para la emisión de informes y dictám"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyectos de obras portuarias"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-196",
+      "Artículo 196. Actos u obras promovidos por Administraci"
     ]
   ],
   "evaluacion": [
@@ -7943,6 +7961,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias municipales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-35",
+      "Artículo 35. Principios básicos para la ordenación del "
     ]
   ],
   "evaluara": [
@@ -11619,6 +11643,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-68-bis",
       "Artículo 68 bis."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-28",
+      "Artículo 28. Tipología de respuestas ante los diferente"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-17",
+      "Artículo 17. El acuerdo de compromiso."
     ]
   ],
   "evaluado": [
@@ -13727,6 +13769,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-25",
       "Artículo 25. Estabilidad laboral y calidad del empleo d"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title2",
+      "art-9",
+      "Artículo 9. El voluntariado de protección civil."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title2",
+      "art-10",
+      "Artículo 10. Bomberos voluntarios."
     ]
   ],
   "evidencia": [
@@ -17083,6 +17137,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-37",
       "Artículo 37. Aves de cetrería."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan de actuación en materia social."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ],
   "evaluada": [
@@ -17845,6 +17911,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-12",
       "Artículo 12. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-101",
+      "Artículo 101. Medidas relativas a embarcaciones, vehícu"
     ]
   ],
   "evaluen": [
@@ -18425,6 +18497,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-72",
       "Artículo 72. Plan forestal de Galicia."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-4",
+      "Artículo 4. Cobertura del sistema."
     ]
   ],
   "evacuar": [
@@ -19021,6 +19099,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-142",
       "Artículo 142. Garantías especiales."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-5",
+      "Artículo 5. Adopción de medidas en garantía de la segur"
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-31",
+      "Artículo 31. Comisión Andaluza de Valoración de Documen"
     ]
   ],
   "evaluadas": [
@@ -19521,6 +19611,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-24",
       "Artículo 24. Instrucción."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title13",
+      "art-180",
+      "Artículo 180. Comisión de Coordinación y Supervisión de"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-63",
+      "Artículo 63. Tramitación de la Estrategia gallega de sa"
     ]
   ],
   "evaluables": [
@@ -19847,6 +19949,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-22",
       "Artículo 22. Ayudas extraordinarias."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios de actuación."
     ]
   ],
   "evacuados": [
@@ -20179,6 +20287,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-51",
       "Artículo 51. Procedimiento de elaboración de normas con"
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-39",
+      "Artículo 39. Integración del expediente y finalización "
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title7",
+      "art-45",
+      "Artículo 45. Procedimiento de elaboración de los reglam"
     ]
   ],
   "evacuara": [
@@ -20987,6 +21107,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-40",
+      "Artículo 40. Supuestos de no sujeción."
     ]
   ],
   "evaporada": [
@@ -22045,6 +22171,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-151",
+      "Artículo 151. Contenido del control financiero perma­ne"
     ]
   ],
   "evasion": [
@@ -23425,6 +23557,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-25",
       "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-57",
+      "Artículo 57. Intervenciones de emergencia."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title3",
+      "art-24",
+      "Artículo 24. Intervenciones de emergencia."
     ]
   ],
   "evaluarle": [
@@ -26063,6 +26207,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-50",
       "Artículo 50. Deberes."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-39",
+      "Artículo 39. Concepto y procedimiento."
     ]
   ],
   "evacuen": [
@@ -26925,6 +27081,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-160",
       "Artículo 160. Evaluación de los centros educativos."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title5",
+      "art-60",
+      "Artículo 60. Sistemas y criterios de valoración."
     ]
   ],
   "evaluarlos": [
@@ -27161,6 +27323,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-109",
       "Artículo 109. Prevención y detección de la obesidad."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evaluando": [
@@ -27529,6 +27697,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-104",
       "Artículo 104. Comercio responsable de productos foresta"
+    ],
+    [
+      "BOE-A-2002-549",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "evacue": [
@@ -28129,6 +28303,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-69",
       "Artículo 69. Turismo."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-40",
+      "Artículo 40. Contenido."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-44",
+      "Artículo 44. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-63",
+      "Artículo 63. Tramitación de la Estrategia gallega de sa"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title10",
+      "art-131",
+      "Artículo 131. Principios generales."
     ]
   ],
   "evaluadoras": [
@@ -28791,6 +28989,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-90",
       "Artículo 90. Subvenciones a entidades de iniciativa soc"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-54",
+      "Artículo 54. Criterios generales de intervención del pr"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de conservación."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-32",
+      "Artículo 32. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "eventualidad": [
@@ -29053,6 +29269,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-160",
       "Artículo 160. Tramitación del Plan General Municipal de"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-37",
+      "Artículo 37. Instrucción."
     ]
   ],
   "evaluativa": [
@@ -29649,6 +29871,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title13",
       "art-179",
       "Artículo 179. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title12",
+      "art-169",
+      "Artículo 169. Faltas graves."
     ]
   ],
   "evalua": [
@@ -29921,6 +30149,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-72",
       "Artículo 72. Plan forestal de Galicia."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de elaboración y aprobación."
     ]
   ],
   "evisceracion": [
@@ -30107,6 +30341,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-30",
       "Artículo 30. Modalidades de determinación."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-79",
+      "Artículo 79. Diferencias entre caudal consumido y el ve"
     ]
   ],
   "evocacion": [
@@ -30909,6 +31149,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-71",
       "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-90",
+      "Artículo 90. Definición y clasificación de las activida"
     ]
   ],
   "evitandose": [
@@ -31697,6 +31943,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-23",
       "Artículo 23. Medios técnicos y armamento."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con la prestación de"
     ]
   ],
   "evocando": [
@@ -32125,6 +32377,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ]
+  ],
+  "evo": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-96",
+      "Artículo 96. Instrumentos financieros vinculados a la D"
     ]
   ]
 };

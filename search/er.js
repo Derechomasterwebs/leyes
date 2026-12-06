@@ -3379,6 +3379,42 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title13",
       "art-132",
       "Artículo 132. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas de aplicación directa."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-173",
+      "Artículo 173. La situación de asimilado a fuera de orde"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-45",
+      "Artículo 45. Suelo no urbanizable especial."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-47",
+      "Artículo 47. Deberes y derechos en suelo no urbanizable"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas específicas de Investigación, Desa"
     ]
   ],
   "erradicar": [
@@ -3939,6 +3975,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de promoción, prevención y sensibil"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-43",
+      "Artículo 43. Actuaciones protegibles."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-12",
+      "Artículo 12. Entidades Locales de Navarra."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión del personal."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "eran": [
@@ -4205,6 +4265,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "articulos-55-infracciones-especificas-en-materia-de-activida",
       "Artículos 55. Infracciones específicas en materia de ac"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-12",
+      "Artículo 12. Exención del pago del canon del agua y del"
     ]
   ],
   "erupciones": [
@@ -4503,6 +4569,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-7",
       "Artículo 7. Subvención de los medios de comunicación pr"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-43",
+      "Artículo 43. Forma o formato de la información."
     ]
   ],
   "erroneas": [
@@ -4867,6 +4939,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-49",
+      "Artículo 49. Clases de infracciones."
     ]
   ],
   "eruptivos": [
@@ -6241,6 +6319,156 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-9",
       "Artículo 9. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios aplicables al proceso de reconst"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos de audiencia y de participación de"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-6",
+      "Artículo 6. Declaración de interés público."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a la reconstrucción."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de realojamiento de titulares de vi"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title2",
+      "art-10",
+      "Artículo 10. Ayudas económicas compensatorias."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de recuperación de las explotacio"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de recuperación en materia de indu"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de recuperación en materia de turi"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-14",
+      "Artículo 14. Incentivos a la inversión turística."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas sanitarias."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en materia económica."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas en materia laboral."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas en materia educativa."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas en materia de patrimonio."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan de actuación en materia social."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas en materia de vivienda."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas de recuperación medioambiental."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas de acción y sensibilización en mat"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de agilización administrativa para"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas en materia constructiva y de soste"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas tributarias y de compensación de l"
     ]
   ],
   "erigidos": [
@@ -6279,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-112",
       "Artículo 112. Régimen de fuera de ordenación o de norma"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-101",
+      "Artículo 101. Edificios fuera de ordenación."
     ]
   ],
   "erizos": [
@@ -6907,6 +7141,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-159",
       "Artículo 159. Clases de situaciones legales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-84",
+      "Artículo 84. Efectos de la entrada en vigor."
     ]
   ],
   "erosiones": [
@@ -7709,6 +7949,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-11",
       "Artículo 11. El patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "erts89": [
@@ -7961,6 +8207,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "erakundea": [
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-19",
+      "Artículo 19. Estadística y estudios."
     ]
   ]
 };

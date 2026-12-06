@@ -8009,6 +8009,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-171",
       "Artículo 171. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-21",
+      "Artículo 21. Planes de protección civil."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-37",
+      "Artículo 37. El Centro de Atención de Emergencias."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "llevando": [
@@ -8821,6 +8857,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-164",
       "Artículo 164. Objeto."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title7",
+      "art-133",
+      "Artículo 133. Difusión y educación patrimonial."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-11",
+      "Artículo 11. Efectos del proceso de reestructuración pa"
     ]
   ],
   "llevan": [
@@ -10529,6 +10577,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-41",
       "Artículo 41. Ocupación de puestos de trabajo con caráct"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-101",
+      "Artículo 101. Prescripción."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-78",
+      "Artículo 78. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-115",
+      "Artículo 115. Selección de personal funcionario interin"
     ]
   ],
   "llegue": [
@@ -13831,6 +13897,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-31",
       "Artículo 31. Daños al dominio público viario."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-9",
+      "Artículo 9. Los departamentos de la Administración de l"
     ]
   ],
   "llegasen": [
@@ -17393,6 +17465,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title13",
       "art-186",
       "Artículo 186. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-27",
+      "Artículo 27. Procedimientos de pública concurrencia."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-38",
+      "Artículo 38. Procedimientos de pública concurrencia."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-160",
+      "Artículo 160. Suspensión de funciones."
     ]
   ],
   "llengua": [
@@ -17691,6 +17781,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-102",
       "Artículo 102. Disolución."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-18",
+      "Artículo 18. Elaboración, implantación, modificación y "
     ]
   ],
   "llamada": [
@@ -18473,6 +18569,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Suplencia y sustitución."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-56",
+      "Artículo 56. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-101",
+      "Artículo 101. Prescripción."
     ]
   ],
   "llamamientos": [
@@ -19563,6 +19677,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-59",
       "Artículo 59. Responsabilidad."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-63",
+      "Artículo 63. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación y comunicación de las bases de "
     ]
   ],
   "llamados": [
@@ -20171,6 +20297,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-101",
+      "Artículo 101. Prescripción."
     ]
   ],
   "llamando": [
@@ -21005,6 +21137,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-110",
       "Artículo 110. Conflictos de atribuciones."
+    ],
+    [
+      "BOE-A-1990-15456",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto social."
     ]
   ],
   "llamaran": [
@@ -21747,6 +21885,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-189",
       "Artículo 189. Permutas."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-39",
+      "Artículo 39. Funciones del inspector."
     ]
   ],
   "llevarlos": [
@@ -21905,6 +22049,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title1",
+      "art-6",
+      "Artículo 6. Programación de la gestión administrativa."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones leves."
     ]
   ],
   "llenado": [
@@ -23583,6 +23739,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-36",
       "Artículo 36. Utilización de aves de cetrería y hurones."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-49",
+      "Artículo 49. Obligaciones del promotor de viviendas pro"
     ]
   ],
   "llevo": [
@@ -23681,6 +23843,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-105",
       "Artículo 105. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-34",
+      "Artículo 34. Masa común."
     ]
   ],
   "llama": [
@@ -24051,6 +24219,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-45",
       "Artículo 45. Declaración de ruina y demolición."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-172",
+      "Artículo 172. Constitución de servidumbres."
     ]
   ],
   "llegarse": [
@@ -24443,6 +24617,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-37",
       "Artículo 37. Obligaciones de las personas prestadoras d"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones leves."
     ]
   ],
   "lluvias": [
@@ -24937,6 +25117,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title6",
+      "art-51",
+      "Artículo 51. Definición."
     ]
   ],
   "lleida": [
@@ -26521,6 +26707,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-108",
       "Artículo 108. Funciones de la inspección de turismo."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "llegaron": [
@@ -26959,6 +27151,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-71",
       "Artículo 71."
+    ]
+  ],
+  "llandose": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-64",
+      "Artículo 64. Tramitación."
     ]
   ]
 };

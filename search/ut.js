@@ -15737,6 +15737,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title7",
+      "art-135",
+      "Artículo 135. Accesibilidad universal al patrimonio cul"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de la calidad de la edificación"
     ]
   ],
   "utensilios": [
@@ -16631,6 +16649,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-34",
       "Artículo 34. Infraestructuras."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones leves."
     ]
   ],
   "utiliza": [
@@ -17807,6 +17831,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-33",
       "Artículo 33. Turno libre."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-122",
+      "Artículo 122. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title6",
+      "art-54",
+      "Artículo 54. Ubicación."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-29",
+      "Artículo 29. Acceso al Cuerpo."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-36",
+      "Artículo 36. Deberes específicos."
     ]
   ],
   "utilidades": [
@@ -18219,6 +18267,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilizaciones": [
@@ -18779,6 +18833,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-140",
+      "Artículo 140. Competencia y procedimiento de otorgamien"
     ]
   ],
   "utillaje": [
@@ -19147,6 +19207,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-23",
       "Artículo 23. Reparación por trabajos forzados y/o priva"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-19",
+      "Artículo 19. Reparación por trabajos forzados."
     ]
   ],
   "utcuts": [
@@ -19571,6 +19637,14 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantía del suministro."
+    ]
+  ],
+  "utili": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-85",
+      "Artículo 85. Relación con entidades de crédito."
     ]
   ]
 };

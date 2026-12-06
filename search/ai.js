@@ -5927,6 +5927,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-13",
       "Artículo 13. Venta en puestos en la vía pública."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-7",
+      "Artículo 7. Reducciones de carácter objetivo."
     ]
   ],
   "aires": [

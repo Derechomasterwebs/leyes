@@ -23053,6 +23053,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-67",
       "Artículo 67. Control financiero mediante procedimientos"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-78",
+      "Artículo 78. Devengo de retribuciones."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-91",
+      "Artículo 91. Procedimiento recaudatorio y autoliquidaci"
     ]
   ],
   "efectuarla": [
@@ -23577,6 +23589,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-24",
       "Artículo 24. Instrucción."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-32",
+      "Artículo 32. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "eficazmente": [
@@ -24257,6 +24275,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-43",
       "Artículo 43. Corregulación y fomento de la autorregulac"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-127",
+      "Artículo 127. Clases y constitución de los patrimonios "
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "eficientes": [
@@ -25999,6 +26029,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "efectuo": [
@@ -26565,6 +26601,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-52",
       "Artículo 52. Del procedimiento de control financiero de"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "efluente": [
@@ -27461,6 +27503,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-244-bis",
       "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-78",
+      "Artículo 78. Contaminación visual."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title2",
+      "art-19",
+      "Artículo 19. Contaminación visual o perceptiva."
     ]
   ],
   "efectuare": [
@@ -27825,6 +27879,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis. Ventas ocasionales o efímeras."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-109",
+      "Artículo 109. Los bienes muebles del patrimonio etnológ"
     ]
   ],
   "efg": [
@@ -28009,6 +28069,14 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title11",
       "art-361",
       "Artículo 361."
+    ]
+  ],
+  "efica": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-66",
+      "Artículo 66. Convenios con la Comunidad Autónoma."
     ]
   ]
 };

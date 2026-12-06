@@ -1622,5 +1622,67 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "art-11",
       "Artículo 11. Formación en las Universidades."
     ]
+  ],
+  "lgt": [
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-6",
+      "Artículo 6. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-13",
+      "Artículo 13. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-23",
+      "Artículo 23. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-36",
+      "Artículo 36. Modificación de datos y cese."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-42",
+      "Artículo 42. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-75",
+      "Artículo 75. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title4",
+      "art-94",
+      "Artículo 94. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title4",
+      "art-95",
+      "Artículo 95. Impugnación y revisión de actos."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title4",
+      "art-96",
+      "Artículo 96. Prescripción."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title4",
+      "art-97",
+      "Artículo 97. Infracciones y sanciones."
+    ]
   ]
 };

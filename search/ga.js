@@ -2147,6 +2147,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del Título IV «Ordenación del "
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ganancias": [
@@ -6423,6 +6429,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-37",
       "Artículo 37. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-119",
+      "Artículo 119. Infracciones leves."
     ]
   ],
   "garantizan": [
@@ -11799,6 +11811,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title3",
+      "art-37",
+      "Artículo 37. Teletrabajo y modalidades de prestación de"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-76",
+      "Artículo 76. Retribuciones en situación de permiso por "
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "garantizando": [
@@ -21193,6 +21223,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-124",
       "Artículo 124. Determinaciones."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-18",
+      "Artículo 18. Tributos propios para la financiación del "
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-18",
+      "Artículo 18. Superficie."
     ]
   ],
   "ganaderia": [
@@ -22211,6 +22253,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-25-bis",
       "Artículo 25 bis. Derechos en relación con la atención s"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title5",
+      "art-82",
+      "Artículo 82. Relación con otros países e instituciones "
     ]
   ],
   "gases": [
@@ -26619,6 +26667,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-14",
       "Artículo 14. Información para la venta en primera trans"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-20",
+      "Artículo 20. Información para la venta."
     ]
   ],
   "garantes": [
@@ -26845,6 +26899,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-93",
       "Artículo 93. Responsabilidad de las entidades gestora y"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-35",
+      "Artículo 35. Contenido."
     ]
   ],
   "ganador": [
@@ -28373,6 +28433,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones legales."
     ]
   ],
   "galvanicos": [
@@ -29677,6 +29749,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-92",
       "Artículo 92. Entidades dedicadas al arrendamiento de vi"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title6",
+      "art-51",
+      "Artículo 51. Definición."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-19",
+      "Artículo 19. Anejos."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-55",
+      "Artículo 55. Políticas de ordenación territorial, urban"
     ]
   ],
   "gaseosas": [
@@ -29715,6 +29805,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title11",
       "art-54-bis",
       "Artículo 54 bis. Tipo de gravamen reducido del 5 %."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-88",
+      "Artículo 88. Prevención y lucha contra la contaminación"
     ]
   ],
   "galenicas": [
@@ -31329,6 +31425,234 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title1",
+      "art-2",
+      "Artículo 2. Alcance."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos relacionados con la confidencialid"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-23",
+      "Artículo 23. Órganos de participación social."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-24",
+      "Artículo 24. Consejo Gallego de Salud."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-26-bis",
+      "Artículo 26 bis. Los consejos asesores de pacientes."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-45",
+      "Artículo 45. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-60",
+      "Artículo 60. Cartera de servicios."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-63",
+      "Artículo 63. Tramitación de la Estrategia gallega de sa"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-71",
+      "Artículo 71. Sistema de Información de Salud de Galicia"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-74",
+      "Artículo 74. El contrato de servicios sanitarios."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title4",
+      "art-75",
+      "Artículo 75. Consejo de la Xunta de Galicia."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title4",
+      "art-76",
+      "Artículo 76. Consellería de Sanidad."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title4",
+      "art-77",
+      "Artículo 77. Instrumentos de gestión de la Consellería "
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title4",
+      "art-80",
+      "Artículo 80. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title6",
+      "art-90",
+      "Artículo 90. Gestión de los contratos de servicios con "
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-92",
+      "Artículo 92. Naturaleza."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-93",
+      "Artículo 93. Centros y servicios."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-94",
+      "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-95",
+      "Artículo 95. Instrumentos de prestación de servicios sa"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-96",
+      "Artículo 96. Órganos de administración."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-98",
+      "Artículo 98. Régimen jurídico de los actos."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-99",
+      "Artículo 99. Medios materiales."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-100",
+      "Artículo 100. Patrimonio."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-101",
+      "Artículo 101. Régimen jurídico del patrimonio."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-102",
+      "Artículo 102. Inventario."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-103",
+      "Artículo 103. Régimen financiero."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-104",
+      "Artículo 104. Presupuesto."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-105",
+      "Artículo 105. Contabilidad."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-106",
+      "Artículo 106. Régimen de control."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title8",
+      "art-107",
+      "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-109",
+      "Artículo 109. Régimen jurídico del empleado público y e"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-113",
+      "Artículo 113. Clasificación del personal."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-116-bis",
+      "Artículo 116 bis. Itinerarios profesionales."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-119",
+      "Artículo 119. Salud laboral."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-119-bis",
+      "Artículo 119 bis. Plan gallego de prevención contra la "
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-119-ter",
+      "Artículo 119 ter. Registro gallego de actos de violenci"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-121",
+      "Artículo 121. Función directiva."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title10",
+      "art-125",
+      "Artículo 125. Principios generales"
     ]
   ],
   "gallega": [
@@ -31745,6 +32069,252 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-49",
       "Artículo 49. Planes de emergencia y seguridad."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-22",
+      "Artículo 22. Aspectos generales."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-28",
+      "Artículo 28. Foro de Participación Institucional de San"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis. Sanciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-59",
+      "Artículo 59. Prestaciones y servicios sanitarios financ"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-61",
+      "Artículo 61. La estrategia gallega de salud."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenidos de la Estrategia gallega de sal"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-63",
+      "Artículo 63. Tramitación de la Estrategia gallega de sa"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-64",
+      "Artículo 64. Desarrollo sectorial de la Estrategia gall"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-65",
+      "Artículo 65. Desarrollo territorial de la Estrategia ga"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-66",
+      "Artículo 66. Los planes locales de salud."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title8",
+      "art-107",
+      "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-110",
+      "Artículo 110. Interrelaciones entre los distintos regím"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-112",
+      "Artículo 112. Planificación de recursos humanos."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title10",
+      "art-125-bis",
+      "Artículo 125 bis. Medidas de formación y capacitación e"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title11",
+      "art-136",
+      "Artículo 136. Principios generales."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-7",
+      "Artículo 7. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-14",
+      "Artículo 14. Tipo de gravamen en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipo de gravamen en la modalidad de actos "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-27",
+      "Artículo 27. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-33",
+      "Artículo 33. La Comisión de la Transparencia."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-quinquies",
+      "Artículo 51 quinquies. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-sexies",
+      "Artículo 51 sexies. Creación de la Autoridad Gallega de"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-septies",
+      "Artículo 51 septies. Composición y funciones de la Auto"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-2",
+      "Artículo 51 nonies. Colaboración con la Autoridad Galle"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 2/2012, de 28 de ma"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-39",
+      "Artículo 39. Acta de reorganización de la propiedad."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title4",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title4",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "gallegos": [
@@ -31831,6 +32401,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title11",
       "art-119",
       "Artículo 119. De las acciones de fomento forestal."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "gallegas": [
@@ -31923,6 +32511,72 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-109",
       "Artículo 109. Investigación."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title1",
+      "art-2",
+      "Artículo 2. Alcance."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-28",
+      "Artículo 28. Foro de Participación Institucional de San"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title5",
+      "art-82",
+      "Artículo 82. Relación con otros países e instituciones "
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title5",
+      "art-86",
+      "Artículo 86. De las relaciones de cooperación con las c"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-14",
+      "Artículo 14. Tipo de gravamen en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipo de gravamen en la modalidad de actos "
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title2",
+      "art-7",
+      "Artículo 7. Días de las Letras Gallegas."
     ]
   ],
   "galleguidad": [
@@ -32125,6 +32779,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-30",
       "Artículo 30. Gabinetes de los miembros del Gobierno."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-37",
+      "Artículo 37. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "garantista": [
@@ -33435,6 +34107,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-41",
       "Artículo 41. Arrendamiento."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-95",
+      "Artículo 95. Responsabilidad."
     ]
   ],
   "gastronomia": [
@@ -33533,6 +34211,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-35",
       "Artículo 35. Promoción del turismo sostenible."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-14",
+      "Artículo 14. Incentivos a la inversión turística."
     ]
   ],
   "ganados": [
@@ -38973,6 +39657,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-95",
       "Artículo 95. Competencia para el otorgamiento de autori"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-98",
+      "Artículo 98. Procedimiento de concertación de operacio­"
     ]
   ],
   "ganarse": [
@@ -40047,6 +40737,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-28",
       "Artículo 28. Asignación inicial de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
     ]
   ],
   "gasogenos": [
@@ -41003,6 +41699,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-47",
       "Artículo 47. Cese en puestos de libre designación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
     ]
   ],
   "gasolinera": [
@@ -41437,6 +42139,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-51",
       "Artículo 51. Distintivos, premios y reconocimientos."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title6",
+      "art-33",
+      "Artículo 33. Otros reconocimientos e iniciativas."
     ]
   ],
   "gargantillo": [
@@ -41545,6 +42259,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-181",
       "Artículo 181. Base imponible."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-15",
+      "Artículo 15. Devengo."
     ]
   ],
   "gaseta": [
@@ -41599,6 +42319,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-623-11",
       "Artículo 623-11. Derechos y obligaciones de las partes."
+    ],
+    [
+      "BOE-A-2002-549",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos."
     ]
   ],
   "gastronomico": [
@@ -42289,6 +43015,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ]
+  ],
+  "gar": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos de naturaleza pública y procesos "
+    ]
+  ],
+  "gado": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-38",
+      "Artículo 38. Prórroga de los Presupuestos Generales de "
+    ]
+  ],
+  "gacion": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-137",
+      "Artículo 137. Deberes y facultades del personal control"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-106",
+      "Artículo 106. Modificaciones del planeamiento general m"
     ]
   ]
 };

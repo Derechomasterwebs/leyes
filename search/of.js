@@ -4119,6 +4119,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos de las personas con discapacidad."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-27",
+      "Artículo 27. Procedimientos de pública concurrencia."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-38",
+      "Artículo 38. Procedimientos de pública concurrencia."
     ]
   ],
   "ofrecer": [
@@ -5095,6 +5107,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de concesión de autorizacione"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-147",
+      "Artículo 147. Potestades públicas."
     ]
   ],
   "oficinas": [
@@ -6881,6 +6899,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-20",
       "Artículo 20. Prohibiciones."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-38",
+      "Artículo 38. Ofrecimiento proactivo de servicios públic"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-120",
+      "Artículo 120. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-22",
+      "Artículo 22. Promoción."
     ]
   ],
   "oficiales": [
@@ -11385,6 +11421,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Áreas de Salud."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title5",
+      "art-57",
+      "Artículo 57. Criterios generales."
     ]
   ],
   "oficina": [
@@ -13667,6 +13709,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-5",
       "Artículo 5. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-22",
+      "Artículo 22. Promoción."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-18",
+      "Artículo 18. Superficie."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-19",
+      "Artículo 19. Anejos."
     ]
   ],
   "ofertadas": [
@@ -14485,6 +14545,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-90-bis",
       "Artículo 90 bis. Convenios singulares de vinculación."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-28",
+      "Artículo 28. Oferta de empleo público de personal estat"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-91",
+      "Artículo 91. Objeto y contenido."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "ofertada": [
@@ -15251,6 +15329,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-22",
       "Artículo 22. Régimen de prestación del servicio del tax"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title8",
+      "art-107",
+      "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-2002-549",
+      "title3",
+      "art-15",
+      "Artículo 15. Subvenciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-39",
+      "Artículo 39. Igualdad en la cultura."
     ]
   ],
   "ofrecido": [
@@ -17995,6 +18091,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-92",
       "Artículo 92. Entidades dedicadas al arrendamiento de vi"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-9",
+      "Artículo 9. Deberes de las personas voluntarias."
     ]
   ],
   "ofrecen": [
@@ -20951,6 +21053,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-28",
       "Artículo 28. Derechos relacionados con el acceso a la a"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-28",
+      "Artículo 28. Sistema de Información del Patrimonio Cult"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-34",
+      "Artículo 34. Solicitud de información pública."
     ]
   ],
   "ofreciera": [
@@ -21923,6 +22037,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-141",
       "Artículo 141. Convenios intercooperativos."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title12",
+      "art-76",
+      "Artículo 76. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-15",
+      "Artículo 15. Deberes."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-31",
+      "Artículo 31. Dirección del Sistema Público de Salud de "
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-31",
+      "Artículo 31. Modificaciones concesionales."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-17",
+      "Artículo 17. Carácter vinculante de la publicidad."
     ]
   ],
   "oficinales": [
@@ -22825,6 +22969,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-32",
       "Artículo 32. Clasificación."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-31",
+      "Artículo 31. Convocatorias de pruebas selectivas."
     ]
   ],
   "ofendido": [
@@ -23341,6 +23491,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-41",
       "Artículo 41. Libre iniciativa económica."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title4",
+      "art-33",
+      "Artículo 33. Libre iniciativa económica."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-31",
+      "Artículo 31. Convocatorias de pruebas selectivas."
     ]
   ],
   "oficios": [
@@ -23937,6 +24099,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-15",
+      "Artículo 15. Funciones del personal funcionario y labor"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 8/1987, de 25 de no"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title1",
+      "art-7",
+      "Artículo 7. Adscripción de personal de apoyo."
     ]
   ],
   "ofimaticos": [
@@ -24727,6 +24925,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-217",
       "Artículo 217. Aprobación del Programa de Actuación y co"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-159",
+      "Artículo 159. Selección del Programa de Actuación Urban"
     ]
   ],
   "ofreciendo": [
@@ -25107,6 +25311,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-12",
       "Artículo 12. Funciones de la consejería competente en m"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-18",
+      "Artículo 18. Concepto y finalidad."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-21",
+      "Artículo 21. Comunicación inclusiva y no sexista."
     ]
   ],
   "ofrecerla": [
@@ -25697,6 +25913,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "off": [
@@ -25753,6 +25975,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-26",
       "Artículo 26. Formación profesional, universidades e inv"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title10",
+      "art-131",
+      "Artículo 131. Principios generales."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "ofertantes": [
@@ -27015,6 +27249,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del cuerpo administrativo."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-102",
+      "Artículo 102. Cuerpos generales y especiales."
     ]
   ],
   "ofendan": [

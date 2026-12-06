@@ -4125,6 +4125,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias municipales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de nueva urbanización."
     ]
   ],
   "ubicaciones": [
@@ -6081,6 +6087,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-132-ter",
       "Artículo 132 ter. Medios materiales de las Mesas y oper"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-61",
+      "Artículo 61. Desplazamiento de bienes."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo rústico."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-174",
+      "Artículo 174. Efectos de la declaración de asimilado a "
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-33",
+      "Artículo 33. Autorización de intervenciones, prohibicio"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-25",
+      "Artículo 25. Base imponible corregida."
     ]
   ],
   "ubicada": [
@@ -7221,6 +7257,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-82",
       "Artículo 82. Establecimientos de acuicultura."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title7",
+      "art-80",
+      "Artículo 80. Incoación y medidas cautelares."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas de aplicación directa."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-61",
+      "Artículo 61. Criterios para la ordenación urbanística."
     ]
   ],
   "ubicado": [
@@ -8649,6 +8709,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes de los propietarios en suelo urban"
     ]
   ],
   "ubicara": [

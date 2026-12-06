@@ -715,6 +715,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones técnicas de los establecimiento"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-55",
+      "Artículo 55. Políticas de ordenación territorial, urban"
     ]
   ],
   "ilicitas": [
@@ -4213,6 +4225,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-106",
       "Artículo 106. Responsabilidad por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-169",
+      "Artículo 169. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-147",
+      "Artículo 147. Potestades públicas."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-151",
+      "Artículo 151. Restablecimiento de la legalidad ante act"
     ]
   ],
   "ilimitada": [
@@ -5331,6 +5361,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-75",
       "Artículo 75. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-167",
+      "Artículo 167. Concurso de normas punitivas y de infracc"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-31",
+      "Artículo 31. Limitaciones del derecho de acceso a la in"
     ]
   ],
   "ilustrisima": [
@@ -8009,6 +8051,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-178",
       "Artículo 178."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-68",
+      "Artículo 68. Sanciones."
     ]
   ],
   "ilustrada": [
@@ -8287,6 +8335,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones en el ámbito del sector público d"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-108",
+      "Artículo 108. Desahucio administrativo."
     ]
   ],
   "ilimitado": [
@@ -9679,6 +9733,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-49",
       "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-19",
+      "Artículo 19. Categorías de protección del patrimonio cu"
     ]
   ]
 };

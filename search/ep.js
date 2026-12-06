@@ -903,6 +903,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentos del Patrimonio Documental de An"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2002-14840",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido del Patrimonio Documental."
     ]
   ],
   "epidemiologica": [
@@ -1613,6 +1631,48 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-68",
       "Artículo 68. Actuaciones relacionadas con el uso de los"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos relacionados con la confidencialid"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-35",
+      "Artículo 35. Intervenciones públicas sanitarias en mate"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Intervención de centros de servicios s"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42-bis",
+      "Artículo 42 bis. Infracciones graves en materia de salu"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title8",
+      "art-107",
+      "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-30",
+      "Artículo 30. Contenido del Plan."
     ]
   ],
   "epigrafes": [
@@ -3935,6 +3995,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-54",
+      "Artículo 54. Criterios generales de intervención del pr"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de conservación."
     ]
   ],
   "epidemiologicas": [
@@ -4093,6 +4165,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-54",
       "Artículo 54. Gestión y conservación de la historia clín"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42",
+      "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-67",
+      "Artículo 67. Ordenación territorial."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-70",
+      "Artículo 70. Zonas sanitarias."
     ]
   ],
   "epidemiologicos": [
@@ -4389,6 +4479,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-72",
       "Artículo 72. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-35",
+      "Artículo 35. Intervenciones públicas sanitarias en mate"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-49",
+      "Artículo 49. Salud pública."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title8",
+      "art-107",
+      "Artículo 107. La organización de la salud pública."
     ]
   ],
   "epizootias": [
@@ -4811,6 +4919,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title10",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "episiotomia": [
@@ -5003,6 +5123,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos relacionados con la documentación"
     ]
   ],
   "epidemiologia": [
@@ -5925,6 +6051,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-40",
       "Artículo 40. Ayudas que no se integran en la base impon"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-33",
+      "Artículo 33. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-37",
+      "Artículo 37. De la inspección de servicios sanitarios y"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Intervención de centros de servicios s"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-quinquies",
+      "Artículo 38 quinquies. Cooperación y colaboración admin"
     ]
   ],
   "epitome": [
@@ -6369,6 +6519,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-quater",
+      "Artículo 38 quater. Protección de la salud pública a tr"
     ]
   ],
   "epidermales": [
@@ -6811,6 +6967,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ]
+  ],
+  "epizooticos": [
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ]
 };

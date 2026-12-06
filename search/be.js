@@ -6875,6 +6875,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-17",
       "Artículo 17. Cuantía."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-42",
+      "Artículo 42. Compatibilidad con actividades privadas."
     ]
   ],
   "benefico": [
@@ -7165,6 +7171,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-41",
       "Artículo 41. Obra benéfico-social de las cajas de ahorr"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-129",
+      "Artículo 129. Destino y disposición de los bienes integ"
     ]
   ],
   "becas": [
@@ -8939,6 +8951,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-16",
       "Artículo 16. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-11",
+      "Artículo 11. Exención del pago de las tasas de la Comun"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-60",
+      "Artículo 60. El plan de obras."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-65",
+      "Artículo 65. Convenios."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-10",
+      "Artículo 10. Unidades de I+D+i empresarial."
     ]
   ],
   "bebidas": [
@@ -11605,6 +11641,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-165",
+      "Artículo 165. Decomiso de las ganancias provenientes de"
     ]
   ],
   "beneficencia": [
@@ -13533,6 +13575,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-100",
       "Artículo 100. Creación, naturaleza y regulación."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-46",
+      "Artículo 46. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-119",
+      "Artículo 119. Supuestos expropiatorios por razón de urb"
     ]
   ],
   "beneficiadas": [
@@ -13709,6 +13763,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-16",
       "Artículo 16. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-109",
+      "Artículo 109. Ámbito de las actuaciones asistemáticas."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-112",
+      "Artículo 112. Proyecto de distribución de cargas de urb"
     ]
   ],
   "benefactores": [
@@ -13819,6 +13885,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-61",
       "Artículo 61. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
     ]
   ],
   "beneficos": [
@@ -13881,6 +13953,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-101",
+      "Artículo 101. Régimen jurídico del patrimonio."
     ]
   ],
   "beca": [
@@ -14687,6 +14765,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title14",
       "art-14-14",
       "Artículo 14.2-7 Especialidades."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "becarios": [
@@ -15387,6 +15471,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-148",
       "Artículo 148. Confederación de Cooperativas de Cataluña"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-62",
+      "Artículo 62. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44",
+      "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis. Sanciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-51",
+      "Artículo 51. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -15623,6 +15731,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-59",
+      "Artículo 59. Prestaciones y servicios sanitarios financ"
     ]
   ],
   "belleza": [
@@ -18881,6 +18995,96 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ]
+  ],
+  "beran": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-23",
+      "Artículo 23. Contenido y documentación."
+    ]
+  ],
+  "benefi": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido."
+    ]
+  ],
+  "berdintasunerako": [
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-7",
+      "Artículo 7. Superior competencia de las políticas de ig"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-8",
+      "Artículo 8. El Instituto Navarro para la Igualdad/Nafar"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-9",
+      "Artículo 9. Los departamentos de la Administración de l"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Navarro de Igualdad."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-12",
+      "Artículo 12. Entidades Locales de Navarra."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan Estratégico para la igualdad entre mu"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-15",
+      "Artículo 15. Colaboración y coordinación entre Administ"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-22",
+      "Artículo 22. Informe de impacto de género."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-23",
+      "Artículo 23. Presupuestos con perspectiva de género."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-41",
+      "Artículo 41. Publicidad."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title5",
+      "art-59",
+      "Artículo 59. Competencia y procedimiento."
     ]
   ]
 };

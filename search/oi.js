@@ -4653,6 +4653,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-265",
       "Artículo 265. Incumplimiento de la persona adjudicatari"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-123",
+      "Artículo 123. Bienes integrantes del patrimonio bibliog"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title9",
+      "art-73",
+      "Artículo 73. Bienes integrantes del Patrimonio Bibliogr"
     ]
   ],
   "oirle": [

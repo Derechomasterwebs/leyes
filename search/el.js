@@ -6983,6 +6983,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-251",
       "Artículo 251. Tribunales."
+    ],
+    [
+      "BOE-A-2015-3183",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "elaboracion": [
@@ -17269,6 +17275,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title12",
       "art-203",
       "Artículo 203. Tutela financiera."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-38",
+      "Artículo 38. Municipios."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-21",
+      "Artículo 21. Reutilización de la información del sector"
     ]
   ],
   "eliminar": [
@@ -27847,6 +27865,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-30",
       "Artículo 30. Subcontratación de las actividades subvenc"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-156",
+      "Artículo 156. Restablecimiento de la legalidad frente a"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-157",
+      "Artículo 157. Restablecimiento de la legalidad ante act"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "elegiran": [
@@ -28455,6 +28491,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-17",
+      "Artículo 17. El grupo auxiliar de trabajo."
     ]
   ],
   "electorales": [
@@ -34729,6 +34771,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-66",
       "Artículo 66. Elección de los miembros de los órganos de"
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección."
     ]
   ],
   "electos": [
@@ -37021,6 +37069,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title13",
       "art-186",
       "Artículo 186. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-139",
+      "Artículo 139. Actos promovidos por Administraciones Púb"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-160",
+      "Artículo 160. Suspensión de funciones."
     ]
   ],
   "eluda": [
@@ -37677,6 +37737,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-33",
       "Artículo 33. Duración de los programas."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-62",
+      "Artículo 62. Presupuesto de explotación y capital."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-64",
+      "Artículo 64. Tramitación."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones legales."
     ]
   ],
   "elevada": [
@@ -39373,6 +39457,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-373",
       "Artículo 373. Presidencia."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-131",
+      "Artículo 131. Elección del sistema."
     ]
   ],
   "els": [
@@ -39667,6 +39757,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-26",
       "Artículo 26. Constitución del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "electricidad": [
@@ -41695,6 +41791,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-34",
       "Artículo 34. Votaciones y Acuerdos."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento."
     ]
   ],
   "elegible": [
@@ -43139,6 +43241,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-55",
       "Artículo 55. Estatutos."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-41",
+      "Artículo 41. Aprobación y publicación."
     ]
   ],
   "elevado": [
@@ -44169,6 +44277,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-152",
+      "Artículo 152. Determinaciones generales."
     ]
   ],
   "elija": [
@@ -44543,6 +44657,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-46",
       "Artículo 46. Constitución de la asamblea."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen jurídico y retributivo del persona"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
     ]
   ],
   "electivos": [
@@ -45157,6 +45283,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-146",
+      "Artículo 146. Servicios especiales."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-163",
+      "Artículo 163. Situaciones administrativas del personal "
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-39",
+      "Artículo 39. Principios generales."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "elaborarlo": [
@@ -45305,6 +45461,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-45",
       "Artículo 45. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-53",
+      "Artículo 53. Requisitos y contenido del proyecto de con"
     ]
   ],
   "elementales": [
@@ -48035,6 +48197,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-18-2",
       "Artículo 18. Asesores y expertos externos."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-160",
+      "Artículo 160. Suspensión de funciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-197",
+      "Artículo 197. Deber de conservación."
     ]
   ],
   "elegidas": [
@@ -48673,6 +48847,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-132",
       "Artículo 132. Suspensión de la relación de trabajo."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-24",
+      "Artículo 24. Consejo Gallego de Salud."
+    ],
+    [
+      "BOE-A-2002-549",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-16",
+      "Artículo 16. La junta local."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-17",
+      "Artículo 17. Composición del Consejo Asesor en I+D+i de"
     ]
   ],
   "elevados": [
@@ -49413,6 +49617,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
     ]
   ],
   "elevando": [
@@ -49751,6 +49961,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-84",
       "Artículo 84. Garantía provisional y garantía definitiva"
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones de los Síndicos."
     ]
   ],
   "electas": [
@@ -50283,6 +50499,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Financiación pública de gastos electorales"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-37",
+      "Artículo 37. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title2",
+      "art-6",
+      "Artículo 6. Toma de posesión."
     ]
   ],
   "eliminatorias": [
@@ -50617,6 +50845,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-131",
       "Artículo 131. Planes de infraestructuras y servicios."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-60",
+      "Artículo 60. El plan de obras."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title9",
+      "art-81",
+      "Artículo 81. Plan de actuación integral."
     ]
   ],
   "electrico": [
@@ -52663,6 +52903,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-129",
       "Artículo 129. Aplicación del régimen fiscal."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title5",
+      "art-41",
+      "Artículo 41. Del grupo de trabajo o comisión independie"
     ]
   ],
   "elevaciones": [
@@ -53937,6 +54183,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-36",
+      "Artículo 36. Funciones de la dirección de la Oficina de"
     ]
   ],
   "elusion": [
@@ -54613,6 +54865,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-50",
       "Artículo 50. Estatutos."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title1",
+      "art-9",
+      "Artículo 9. Personal eventual."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title4",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-21",
+      "Artículo 21. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-83",
+      "Artículo 83. Cuota tributaria."
     ]
   ],
   "eliminarse": [
@@ -56351,6 +56627,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-104",
       "Artículo 104. Determinación de la base imponible del gr"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-32",
+      "Artículo 32. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "eliminado": [
@@ -57221,6 +57503,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-65",
       "Artículo 65. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-112",
+      "Artículo 112. Contenido y características de los proces"
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-30",
+      "Artículo 30. Pruebas selectivas para el acceso al Cuerp"
     ]
   ],
   "elaborandose": [
@@ -57241,6 +57535,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-17",
       "Artículo 17. Unidades de referencia para la identidad d"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-28",
+      "Artículo 28. Actuaciones previas al acuerdo de reestruc"
     ]
   ],
   "elimine": [
@@ -57497,6 +57797,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Información para la venta."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-20",
+      "Artículo 20. Información para la venta."
     ]
   ],
   "elevan": [
@@ -58409,6 +58715,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-27",
       "Artículo 27. Los planes de autoprotección."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
     ]
   ],
   "eligiendo": [
@@ -59809,6 +60121,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-281",
       "Artículo 281. Estadística forestal extremeña."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title5",
+      "art-48",
+      "Artículo 48. Clases de servicios de transporte a la dem"
     ]
   ],
   "electa": [
@@ -59925,6 +60249,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-373",
       "Artículo 373. Presidencia."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title2",
+      "art-6",
+      "Artículo 6. Toma de posesión."
     ]
   ],
   "elche": [
@@ -60739,6 +61069,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-82",
       "Artículo 82. Modificación del Decreto 50/2009, de 18 de"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-10",
+      "Artículo 10. Tasas."
     ]
   ],
   "eligio": [
@@ -60859,6 +61195,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-25",
       "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-32",
+      "Artículo 32. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "eludirlo": [
@@ -60949,6 +61291,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-67",
       "Artículo 67. Modificación de la Ley 5/2018, de 22 de no"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-165",
+      "Artículo 165. Decomiso de las ganancias provenientes de"
     ]
   ],
   "elevadora": [
@@ -61415,6 +61763,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-139",
       "Artículo 139. Permuta."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de elaboración y aprobación."
     ]
   ],
   "elevador": [
@@ -61453,6 +61807,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación del artículo 67 del texto ref"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-78",
+      "Artículo 78. Determinación de la base imponible."
     ]
   ],
   "eligiendose": [
@@ -62273,6 +62633,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-112-quater",
       "Artículo 112 quater. Prescripción de infracciones y san"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-98",
+      "Artículo 98. Prescripción de las infracciones y sancion"
     ]
   ],
   "eligiese": [
@@ -62833,6 +63199,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto y determinaciones."
     ]
   ],
   "elucion": [
@@ -63081,6 +63453,20 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "elabo": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-28",
+      "Artículo 28. Escenarios presupuestarios plurianuales y "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-125",
+      "Artículo 125. Las cuentas económicas del sector público"
     ]
   ]
 };

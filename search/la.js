@@ -6009,6 +6009,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-88",
+      "Artículo 88. Prevención y lucha contra la contaminación"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
     ]
   ],
   "laboratorios": [
@@ -9795,6 +9807,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-21",
       "Artículo 21. Regulación de horarios."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title2",
+      "art-4",
+      "Artículo 4. Horario general."
     ]
   ],
   "laborable": [
@@ -14129,6 +14147,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Suspensión de los lanzamientos sobre vivien"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-42",
+      "Artículo 42. Competencias y funciones del Instituto de "
     ]
   ],
   "laterales": [
@@ -15207,6 +15231,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-23",
       "Artículo 23. Derechos de las personas usuarias del taxi"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "laminados": [
@@ -17051,6 +17081,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-147",
       "Artículo 147. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-223",
+      "Artículo 223. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-94",
+      "Artículo 94. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración y coordinación."
     ]
   ],
   "laboratoriales": [
@@ -19043,6 +19091,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-74",
       "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "lambert": [
@@ -19639,6 +19693,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-30",
       "Artículo 30. Artes menores de enmalle y/o enredo."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-88",
+      "Artículo 88. Prevención y lucha contra la contaminación"
     ]
   ],
   "langostinos": [
@@ -19933,6 +19993,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-170",
       "Artículo 170."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "lavadoras": [
@@ -20575,6 +20641,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-9",
       "Artículo 9. Toma de muestras y análisis."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con la prestación de"
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "lanzados": [
@@ -21881,6 +21959,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-48",
       "Artículo 48. Medidas para el análisis del régimen juríd"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de realojamiento de titulares de vi"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de recuperación en materia de turi"
     ]
   ],
   "laicidad": [
@@ -22323,6 +22419,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-62",
       "Artículo 62. Cobertura de necesidades."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title6",
+      "art-90",
+      "Artículo 90. Gestión de los contratos de servicios con "
     ]
   ],
   "lavadero": [
@@ -23977,6 +24079,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-23",
       "Artículo 23. Autorizaciones autonómicas."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-99",
+      "Artículo 99. Régimen de los valores representativos de "
     ]
   ],
   "laringe": [
@@ -24269,6 +24377,86 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "laran": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-69",
+      "Artículo 69. Balance de resultados e informe de gestión"
+    ]
+  ],
+  "latesoreria": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-97",
+      "Artículo 97. Otras operaciones relacionadas con la ins­"
+    ]
+  ],
+  "ladoras": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-151",
+      "Artículo 151. Contenido del control financiero perma­ne"
+    ]
+  ],
+  "lara": [
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-171",
+      "Artículo 171. Régimen jurídico del importe de los perju"
+    ]
+  ],
+  "lagares": [
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ]
+  ],
+  "lapices": [
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ]
+  ],
+  "lando": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-64",
+      "Artículo 64. Determinaciones en suelo urbano consolidad"
+    ]
+  ],
+  "laciones": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-78",
+      "Artículo 78. Finalidades de los planes especiales."
+    ]
+  ],
+  "lau": [
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-29",
+      "Artículo 29. Registro de contratos de arrendamientos de"
+    ]
+  ],
+  "lansare": [
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-43",
+      "Artículo 43. Políticas de empleo."
     ]
   ]
 };

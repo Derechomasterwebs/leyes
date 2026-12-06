@@ -85,6 +85,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-55",
       "Artículo 55. Actividades, instalaciones y construccione"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos permitidos."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-52",
+      "Artículo 52. Servicios prestados en los puertos de comp"
     ]
   ],
   "ferroviarias": [
@@ -3983,6 +4001,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-42",
+      "Artículo 42. Comisiones de participación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-43",
+      "Artículo 43. Investigación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión parlamentaria."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-55",
+      "Artículo 55. Políticas de ordenación territorial, urban"
     ]
   ],
   "fermentacion": [
@@ -6883,6 +6925,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-44",
+      "Artículo 44. Bienes del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-19",
+      "Artículo 19. Tasa sobre rifas, tómbolas, apuestas y com"
+    ],
+    [
+      "BOE-A-2012-12814",
+      "title3",
+      "art-6",
+      "Artículo 6. Libertad de apertura comercial en días fest"
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de domingos y días festivos."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de determinación de los domin"
     ]
   ],
   "fenomenos": [
@@ -13735,6 +13813,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "ferroviarios": [
@@ -15885,6 +15975,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fedatario": [
@@ -16307,6 +16403,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-80",
       "Artículo 80. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-100",
+      "Artículo 100. Régimen de transmisión de la Deuda."
     ]
   ],
   "federal": [
@@ -20555,6 +20657,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de promoción, prevención y sensibil"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-27",
+      "Artículo 27. Empoderamiento y participación social de l"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-29",
+      "Artículo 29. Empoderamiento y participación en el ámbit"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-43",
+      "Artículo 43. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title3",
+      "art-16",
+      "Artículo 16. Trabajo por cuenta ajena."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title3",
+      "art-17",
+      "Artículo 17. Trabajo autónomo y emprendimiento."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title4",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "fehacientes": [
@@ -21099,6 +21243,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-62",
       "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title10",
+      "art-61",
+      "Artículo 61. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-109",
+      "Artículo 109. Los bienes muebles del patrimonio etnológ"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen general de acceso de los museos y "
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-66",
+      "Artículo 66. Retribuciones complementarias del personal"
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title5",
+      "art-13",
+      "Artículo 13. Infracciones graves."
     ]
   ],
   "ferreas": [
@@ -21885,6 +22059,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-62",
       "Artículo 62. Integración de la perspectiva de género en"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-19",
+      "Artículo 19. Estadística y estudios."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
     ]
   ],
   "fernando": [
@@ -22633,6 +22819,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-27",
+      "Artículo 27. Empoderamiento y participación social de l"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-53",
+      "Artículo 53. Cooperación al desarrollo y proyectos de a"
     ]
   ],
   "fetales": [
@@ -25733,6 +25937,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-68",
+      "Artículo 68. Áreas sanitarias."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-69",
+      "Artículo 69. Distritos sanitarios."
     ]
   ],
   "fecharla": [
@@ -26251,6 +26467,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-44",
       "Artículo 44. Entidades juveniles."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-39",
+      "Artículo 39. Igualdad en la cultura."
     ]
   ],
   "festividad": [
@@ -26533,6 +26761,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-18",
       "Artículo 18. Creación de un órgano de vigilancia."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-8",
+      "Artículo 8. El Instituto Navarro para la Igualdad/Nafar"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Navarro de Igualdad."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-12",
+      "Artículo 12. Entidades Locales de Navarra."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-25",
+      "Artículo 25. Ciudadanía activa."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-27",
+      "Artículo 27. Empoderamiento y participación social de l"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-30",
+      "Artículo 30. Tecnologías de la información y sociedad d"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-36",
+      "Artículo 36. Educación universitaria e investigación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-53",
+      "Artículo 53. Cooperación al desarrollo y proyectos de a"
     ]
   ],
   "fenosa": [
@@ -27679,6 +27955,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-47",
       "Artículo 47. Políticas de bienestar social y familia."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-52",
+      "Artículo 52. Actuaciones en materia de inclusión social"
     ]
   ],
   "fenecido": [
@@ -27975,6 +28257,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "ferrosos": [
@@ -29129,6 +29417,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "ferritina": [
@@ -29271,6 +29565,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "fegamp": [
+    [
+      "BOE-A-2015-9230",
+      "title9",
+      "art-84",
+      "Artículo 84. El comité de asesoramiento."
     ]
   ]
 };

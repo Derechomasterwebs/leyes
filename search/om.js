@@ -3009,6 +3009,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación parcial de la Ley 6/2001, de "
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-17",
+      "Artículo 17. Carácter vinculante de la publicidad."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones de carácter disciplinario."
     ]
   ],
   "omitido": [
@@ -3587,6 +3599,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-127",
       "Artículo 127. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-148",
+      "Artículo 148. Omisión de fiscalización."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-57",
+      "Artículo 57. Derecho de retracto."
     ]
   ],
   "omitida": [
@@ -3863,6 +3893,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-31",
       "Artículo 31. Acceso parcial."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-120",
+      "Artículo 120. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-25",
+      "Artículo 25. Limitaciones del derecho de acceso a la in"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-49",
+      "Artículo 49. Registro de Actividades de Altos Cargos y "
     ]
   ],
   "omita": [
@@ -4265,6 +4313,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-33",
       "Artículo 33. Procedimiento para el acceso a la informac"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-46",
+      "Artículo 46. Medidas provisionales previas a la apertur"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-46-ter",
+      "Artículo 46 ter. Medidas provisionales durante el proce"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-29-bis",
+      "Artículo 29 bis. Supervisión de incumplimientos de las "
     ]
   ],
   "omfn": [
@@ -4491,6 +4557,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-10",
       "Artículo 10. Principios generales del etiquetado, la pr"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-20",
+      "Artículo 20. Información sobre altos cargos y personal "
     ]
   ],
   "omc": [
@@ -4859,6 +4931,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-218",
       "Artículo 218. Ejercicio del retracto."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-132",
+      "Artículo 132. Derechos de tanteo y retracto. Delimitaci"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-188",
+      "Artículo 188. Procedimiento."
     ]
   ],
   "omitieren": [

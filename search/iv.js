@@ -915,6 +915,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title3",
       "art-6",
       "Artículo 6. Información previa al consentimiento en los"
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title2",
+      "art-36-bis",
+      "Artículo 36 bis. Del Instituto Valenciano de Estadístic"
     ]
   ],
   "ivai": [

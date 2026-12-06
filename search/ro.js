@@ -457,6 +457,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title2",
+      "art-9",
+      "Artículo 9. El voluntariado de protección civil."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-30",
+      "Artículo 30. Servicios de intervención y asistencia en "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-19",
+      "Artículo 19. Tasa sobre rifas, tómbolas, apuestas y com"
     ]
   ],
   "rol": [
@@ -801,6 +819,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-87",
       "Artículo 87. Profesionales y salud pública."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-36",
+      "Artículo 36. Educación universitaria e investigación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-47",
+      "Artículo 47. Rol de persona cuidadora."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y actuaciones."
     ]
   ],
   "rojo": [
@@ -1319,6 +1355,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-25",
       "Artículo 25. Pesca de coral."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "rotacion": [
@@ -1879,6 +1921,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-161",
       "Artículo 161."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-18",
+      "Artículo 18. Tributos propios para la financiación del "
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-181",
+      "Artículo 181. Destino."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-189",
+      "Artículo 189. Constitución y fines."
     ]
   ],
   "roles": [
@@ -2205,6 +2265,60 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-9",
+      "Artículo 9. Universidades, institutos de investigación "
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinador de agentes de ejecución del Si"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-19",
+      "Artículo 19. Estadística y estudios."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-21",
+      "Artículo 21. Comunicación inclusiva y no sexista."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-31",
+      "Artículo 31. Disposición general."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-47",
+      "Artículo 47. Rol de persona cuidadora."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-49",
+      "Artículo 49. Corresponsabilidad."
     ]
   ],
   "rodeado": [
@@ -2529,6 +2643,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-112",
       "Artículo 112. Comisión de declaración de riesgo."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-61",
+      "Artículo 61. Criterios para la ordenación urbanística."
     ]
   ],
   "robos": [
@@ -3543,6 +3663,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-128",
       "Artículo 128. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
     ]
   ],
   "ropas": [
@@ -5755,6 +5887,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-78",
+      "Artículo 78. Contaminación visual."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title2",
+      "art-19",
+      "Artículo 19. Contaminación visual o perceptiva."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title9",
+      "art-62",
+      "Artículo 62. Documentos de control y distintivos."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones leves."
     ]
   ],
   "rodadura": [
@@ -5901,6 +6057,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-117",
       "Artículo 117. Definición."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rodante": [
@@ -6895,6 +7057,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-44",
       "Artículo 44. Obras que afectan a la zona de servicio de"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-13",
+      "Artículo 13. Suelo urbano."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-82",
+      "Artículo 82. Bonificaciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-41",
+      "Artículo 41. Suelo urbano."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-32",
+      "Artículo 32. Deducciones en parcelas únicas."
     ]
   ],
   "rotulo": [
@@ -7191,6 +7377,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-79",
+      "Artículo 79. Intervenciones sobre bienes de interés cul"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-83",
+      "Artículo 83. Autorización de intervenciones sobre biene"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-33",
+      "Artículo 33. Autorización de intervenciones, prohibicio"
     ]
   ],
   "rotaciones": [
@@ -7913,6 +8117,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-70",
       "Artículo 70. Régimen jurídico de los valores de la Deud"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-99",
+      "Artículo 99. Régimen de los valores representativos de "
     ]
   ],
   "roma": [
@@ -8943,6 +9153,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-65",
       "Artículo 65. Automatización de la actividad administrat"
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-42",
+      "Artículo 42. Inteligencia artificial y robotización apl"
     ]
   ],
   "roac": [
@@ -9109,6 +9325,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
     ]
   ],
   "roque": [
@@ -9573,6 +9795,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-176",
       "Artículo 176."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-61",
+      "Artículo 61. Obras de acondicionamiento y mejora de la "
     ]
   ],
   "romfea": [
@@ -9907,6 +10135,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-164",
+      "Artículo 164. Auditoría de los Planes iniciales de actu"
     ]
   ],
   "rovellones": [
@@ -10575,6 +10809,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-92",
+      "Artículo 92. Operaciones relativas a la Deuda."
     ]
   ],
   "rois": [
@@ -12137,6 +12377,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-71",
       "Artículo 71. Acreditación administrativa."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-80",
+      "Artículo 80. Estudios de detalle."
     ]
   ],
   "robot": [

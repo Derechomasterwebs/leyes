@@ -1215,6 +1215,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title11",
       "art-97",
       "Artículo 97. Facultades y funciones de inspección."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-120",
+      "Artículo 120. Infracciones graves."
     ]
   ],
   "fletes": [
@@ -1819,6 +1825,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-88",
+      "Artículo 88. Prevención y lucha contra la contaminación"
     ]
   ],
   "flote": [
@@ -4841,6 +4853,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-15",
+      "Artículo 15. Sistema tarifario integrado."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-61",
+      "Artículo 61. Criterios para la ordenación urbanística."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "flora": [
@@ -6827,6 +6857,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title11",
       "art-111",
       "Artículo 111. Denuncias."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "flujo": [
@@ -9041,6 +9077,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "fletadores": [
@@ -9895,6 +9937,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-12814",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "flexibles": [
@@ -10293,6 +10341,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Denominación y objetivo."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios regulares permanentes y de uso g"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-5",
+      "Artículo 5. Fomento de la participación de la ciudadaní"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-48",
+      "Artículo 48. Conciliación."
     ]
   ],
   "fluye": [
@@ -11721,6 +11793,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-93",
+      "Artículo 93. Operaciones a largo plazo."
     ]
   ],
   "fluctuacion": [
@@ -12161,6 +12239,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Materias obligatorias de la especialidad, c"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
     ]
   ],
   "flegt": [
@@ -12581,6 +12665,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-63",
       "Artículo 63. Renovación flotas de vehículos."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-87",
+      "Artículo 87. Obligaciones de los concesionarios en mate"
     ]
   ],
   "flojamente": [
@@ -14013,6 +14103,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "fluorescentes": [
@@ -14499,6 +14595,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-102",
       "Artículo 102. Responsabilidad."
+    ]
+  ],
+  "flexibilizarlos": [
+    [
+      "BOE-A-2026-10117",
+      "title4",
+      "art-33",
+      "Artículo 33. Libre iniciativa económica."
     ]
   ]
 };

@@ -565,6 +565,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen de prohibiciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones legales."
     ]
   ],
   "rias": [
@@ -735,6 +747,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-23",
       "Artículo 23. Limitaciones al empleo de armas de caza."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-95",
+      "Artículo 95. Emisiones de valores."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-138",
+      "Artículo 138. Informes generales de control financiero "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-161",
+      "Artículo 161. Auditoría de cumplimiento."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-164",
+      "Artículo 164. Auditoría de los Planes iniciales de actu"
     ]
   ],
   "ria": [
@@ -1127,6 +1163,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-12",
       "Artículo 12. Racionalización en la gestión del Registro"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos de naturaleza pública y procesos "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-39",
+      "Artículo 39. Estructura de los Presupuestos del sector "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-41",
+      "Artículo 41. Estructura de los estados de ingresos de l"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-91",
+      "Artículo 91. Información al Parlamento sobre las opera­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-100",
+      "Artículo 100. Régimen de transmisión de la Deuda."
     ]
   ],
   "rios": [
@@ -3631,6 +3703,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de subvención."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "rinones": [
@@ -4999,6 +5077,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-73",
       "Artículo 73. Uso de tecnologías de inteligencia artific"
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolos de actuación para las localizac"
     ]
   ],
   "ritmo": [
@@ -5427,6 +5517,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento de aprobación del gasto y de"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-51",
+      "Artículo 51. Generaciones de crédito."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-65",
+      "Artículo 65. Convenios."
     ]
   ],
   "rigen": [
@@ -8121,6 +8223,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-23",
       "Artículo 23. Recursos económicos."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-149",
+      "Artículo 149. Especialidades de la inspección en patrim"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencias de la Administración de la Ju"
     ]
   ],
   "riego": [
@@ -9651,6 +9765,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-56",
       "Artículo 56. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-117",
+      "Artículo 117. Retribuciones y jornada."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-153",
+      "Artículo 153. Formas de gestión."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-43",
+      "Artículo 43. Presupuesto y contabilidad."
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title1",
+      "art-3",
+      "Artículo 3. Organización y régimen jurídico."
     ]
   ],
   "rite": [
@@ -10333,6 +10471,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-24",
+      "Artículo 24. Definición y contenido de los planes terri"
     ]
   ],
   "rigiendo": [
@@ -11479,6 +11623,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-3",
+      "Artículo 3. Sector público administrativo, empresarial "
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-10",
+      "Artículo 10. El Espacio Digital del Gobierno Abierto."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1990-15456",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto social."
     ]
   ],
   "riadas": [
@@ -12893,6 +13073,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de elaboración y aprobación."
     ]
   ],
   "riberenos": [
@@ -14159,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-130",
       "Artículo 130. Entidades parcialmente exentas."
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración y coordinación."
     ]
   ],
   "rinv": [
@@ -14769,6 +14961,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-151",
       "Artículo 151. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-19",
+      "Artículo 19. Tasa sobre rifas, tómbolas, apuestas y com"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-30",
+      "Artículo 30. Liquidación y pago de la tasa fiscal sobre"
     ]
   ],
   "rinda": [
@@ -16069,6 +16273,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-83",
       "Artículo 83. Suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-46",
+      "Artículo 46. Suelo no urbanizable genérico."
     ]
   ],
   "rioseco": [
@@ -16653,6 +16869,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-44",
+      "Artículo 44. Bienes del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
     ]
   ],
   "riola": [
@@ -17163,6 +17397,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-546-8",
       "Artículo 546-8. Márgenes entre fincas en cotas diferent"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido de las bases de reestructuración"
     ]
   ],
   "rigio": [
@@ -17215,6 +17455,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-44",
+      "Artículo 44. Concepto de vivienda protegida."
     ]
   ],
   "riojanas": [
@@ -17477,6 +17729,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-42",
+      "Artículo 42. Inteligencia artificial y robotización apl"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-60",
+      "Artículo 60. Actuación inspectora."
     ]
   ],
   "riojano": [
@@ -17569,6 +17839,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-54",
       "Artículo 54. Fines y funciones."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title5",
+      "art-39",
+      "Artículo 39. Obras de rehabilitación."
     ]
   ],
   "rivadedeva": [
@@ -17841,6 +18117,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-51",
       "Artículo 51. La política de juventud como pieza clave d"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de las entidades de voluntariado."
     ]
   ],
   "rigidizadas": [
@@ -17977,6 +18259,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-20",
       "Artículo 20. Licencia en patrimonio cultural."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-47",
+      "Artículo 47. Deberes y derechos en suelo no urbanizable"
     ]
   ],
   "rior": [
@@ -17985,6 +18279,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Informes de situación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites a que están sujetos los derechos de"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-37",
+      "Artículo 37. Remisión al Parlamento de Cantabria."
     ]
   ],
   "ribamontan": [
@@ -18137,6 +18443,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-111",
+      "Artículo 111. Información a suministrar por organismos "
     ]
   ],
   "rieras": [
@@ -18323,6 +18635,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title11",
       "art-106",
       "Artículo 106. Infracciones sobre el dominio público hid"
+    ]
+  ],
+  "riza": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-71",
+      "Artículo 71. Fases del procedimiento de la gestión de l"
     ]
   ]
 };

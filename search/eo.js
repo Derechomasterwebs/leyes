@@ -733,6 +733,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 8/2009, de 22 de di"
     ]
   ],
   "eot": [

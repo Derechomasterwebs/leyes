@@ -1447,6 +1447,30 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title7",
       "art-135",
       "Artículo 135. Base imponible."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-32",
+      "Artículo 32. Informes y trámite de audiencia."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-53",
+      "Artículo 53. Requisitos y contenido del proyecto de con"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-79",
+      "Artículo 79. Intervenciones sobre bienes de interés cul"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-79",
+      "Artículo 79. Patrimonio histórico y artístico."
     ]
   ],
   "jardineria": [
@@ -1893,6 +1917,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-20",
       "Artículo 20. Modificación de la Ley 20/2009."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-134",
+      "Artículo 134. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos de no sujeción."
     ]
   ],
   "jaen": [

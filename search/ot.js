@@ -7015,6 +7015,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-97",
       "Artículo 97. Condiciones del otorgamiento."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-91",
+      "Artículo 91. Parcelación urbanística."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-106",
+      "Artículo 106. Características del sistema de actuación "
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "otorgue": [
@@ -8899,6 +8929,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "otorgara": [
@@ -11351,6 +11387,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-90",
       "Artículo 90. Elaboración."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-37",
+      "Artículo 37. Toma de posesión provisional y reclamacion"
     ]
   ],
   "otorgantes": [
@@ -11977,6 +12019,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-97",
       "Artículo 97. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-9",
+      "Artículo 9. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-10",
+      "Artículo 10. La participación ciudadana."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-91",
+      "Artículo 91. Parcelación urbanística."
     ]
   ],
   "otorgaran": [
@@ -14255,6 +14315,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
     ]
   ],
   "otorgando": [
@@ -14725,6 +14791,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-106",
       "Artículo 106. Carácter y plazo de vigencia de las autor"
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "otorgaren": [
@@ -14757,6 +14829,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-177",
       "Artículo 177. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-216",
+      "Artículo 216. Revisión de oficio."
     ]
   ],
   "otorgarla": [
@@ -14957,6 +15035,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-56",
       "Artículo 56. Licencia para la prestación del servicio."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-46",
+      "Artículo 46. Copias y reproducciones."
     ]
   ],
   "otorgandose": [
@@ -15091,6 +15175,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-52",
       "Artículo 52. Prestación de servicios comerciales y otra"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-146",
+      "Artículo 146. Situación legal de ruina urbanística."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-143",
+      "Artículo 143. Movilidad por razones de violencia de gén"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-136",
+      "Artículo 136. Tramitación de los estatutos y bases de l"
     ]
   ],
   "otc": [
@@ -15599,6 +15701,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-226",
       "Artículo 226. Procedimiento de ocupación."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-18",
+      "Artículo 18. Elaboración, implantación, modificación y "
     ]
   ],
   "otorgaba": [
@@ -15759,6 +15867,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-11",
+      "Artículo 11. Exención del pago de las tasas de la Comun"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-12",
+      "Artículo 12. Exención del pago del canon del agua y del"
     ]
   ],
   "otonales": [

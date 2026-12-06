@@ -674,5 +674,21 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "art-128",
       "Artículo 128. Contenidos generales."
     ]
+  ],
+  "rcds": [
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación de la tasa de gestión final d"
+    ]
+  ],
+  "rchiva": [
+    [
+      "BOE-A-2011-18654",
+      "title4",
+      "art-60",
+      "Artículo 60. El Sistema de Información de Archivos de l"
+    ]
   ]
 };

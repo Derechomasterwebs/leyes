@@ -268,5 +268,31 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "art-107",
       "Artículo 107. Tipología de centros públicos."
     ]
+  ],
+  "ifapa": [
+    [
+      "BOE-A-2010-12891",
+      "title3",
+      "art-16",
+      "Artículo 16. Investigación sobre la Dehesa."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación sobre la Dehesa."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas específicas de Investigación, Desa"
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title3",
+      "art-19",
+      "Artículo 19. Unidades de Investigación de la Dehesa."
+    ]
   ]
 };

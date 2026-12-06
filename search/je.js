@@ -2675,6 +2675,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title5",
+      "art-50",
+      "Artículo 50. Organización y funcionamiento de la inspec"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title3",
+      "art-28",
+      "Artículo 28. Derechos individuales."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-66",
+      "Artículo 66. Retribuciones complementarias del personal"
     ]
   ],
   "jerarquicamente": [
@@ -6741,6 +6765,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-25",
       "Artículo 25. Ordenación jerárquica."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-36",
+      "Artículo 36. Órganos competentes para la resolución del"
     ]
   ],
   "jefa": [
@@ -7011,6 +7041,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-4",
       "Artículo 4. Denominación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza Jurídica."
     ]
   ],
   "jeep": [
@@ -7633,6 +7669,72 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-27",
+      "Artículo 27. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-52",
+      "Artículo 52. Provisión de puestos de jefatura de servic"
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de las consejerías."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-33",
+      "Artículo 33. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title8",
+      "art-107",
+      "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-21",
+      "Artículo 21. Presentación de declaraciones."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title9",
+      "art-82",
+      "Artículo 82. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title9",
+      "art-84",
+      "Artículo 84. El comité de asesoramiento."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title9",
+      "art-85",
+      "Artículo 85. La junta de zona."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-27",
+      "Artículo 27. Jefatura del Cuerpo."
     ]
   ],
   "jerez": [
@@ -7859,6 +7961,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-34",
       "Artículo 34. Instrumentos de planeamiento."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-52",
+      "Artículo 52. Provisión de puestos de jefatura de servic"
     ]
   ],
   "jei": [
@@ -7937,6 +8045,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title13",
       "art-180",
       "Artículo 180. Faltas leves."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios generales."
     ]
   ],
   "jeringuillas": [
@@ -8123,6 +8237,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-38",
       "Artículo 38. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-16",
+      "Artículo 16. Niveles asistenciales."
     ]
   ],
   "jerarquizaran": [
@@ -8189,6 +8309,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-81",
       "Artículo 81. Aceptación de herencias, legados y donacio"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-54",
+      "Artículo 54. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-85",
+      "Artículo 85. Relación con entidades de crédito."
     ]
   ],
   "jerarquizandolas": [
@@ -8213,6 +8345,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de los presupuestos de las entid"
+    ]
+  ],
+  "jero": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos de naturaleza pública y procesos "
+    ]
+  ],
+  "jenados": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-51",
+      "Artículo 51. Generaciones de crédito."
+    ]
+  ],
+  "jetivos": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de elaboración y aprobación."
     ]
   ]
 };

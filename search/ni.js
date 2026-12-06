@@ -11299,6 +11299,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "nicotina": [
@@ -11687,6 +11693,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-45",
       "Artículo 45. Límites y excepciones al consentimiento in"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-11",
+      "Artículo 11. Deber de colaboración."
     ]
   ],
   "niepi": [
@@ -11735,6 +11747,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-6",
       "Artículo 6. De la actividad promocional y de la publici"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-110",
+      "Artículo 110. Gestión de la tesorería de los organismos"
     ]
   ],
   "nima": [
@@ -12711,6 +12729,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación de la Ley de Cantabria 2/2002"
     ]
   ],
   "niif": [
@@ -13053,6 +13077,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "nitrico": [
@@ -13625,6 +13655,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido, elaboración y difusión."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-61",
+      "Artículo 61. Obras de acondicionamiento y mejora de la "
     ]
   ],
   "nival": [
@@ -13673,6 +13709,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-89",
+      "Artículo 89. Cobertura presupuestaria de los gastos der"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-137",
+      "Artículo 137. Deberes y facultades del personal control"
     ]
   ],
   "nio": [
@@ -13681,6 +13729,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-5",
       "Artículo 5. Devoluciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-192",
+      "Artículo 192. Actos sujetos."
     ]
   ],
   "nismos": [
@@ -13689,6 +13743,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-6",
       "Artículo 6. Gestión."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-94",
+      "Artículo 94. Planes de iniciativa particular."
     ]
   ],
   "nizadas": [
@@ -14011,6 +14077,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title15",
       "art-25-2",
       "Artículo 25. Operación, mantenimiento y revisiones peri"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-179",
+      "Artículo 179. Bienes integrantes."
     ]
   ],
   "nir": [
@@ -14117,6 +14189,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-74",
+      "Artículo 74. Embargo de derechos de cobro."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-117",
+      "Artículo 117. Competencias de quien sea titular de la C"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
     ]
   ],
   "nitarias": [
@@ -14219,6 +14309,54 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de la Hacienda Pública de la Comu­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios y reglas de gestión presupuesta"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-28",
+      "Artículo 28. Escenarios presupuestarios plurianuales y "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-71",
+      "Artículo 71. Fases del procedimiento de la gestión de l"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-81",
+      "Artículo 81. Funciones de la Tesorería."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-92",
+      "Artículo 92. Operaciones relativas a la Deuda."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-139",
+      "Artículo 139. Protección de documentos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-231",
+      "Artículo 231. Solicitud para la declaración de área de "
     ]
   ],
   "ninera": [
@@ -14243,6 +14381,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-21",
       "Artículo 21. Otras licencias municipales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-95",
+      "Artículo 95. Emisiones de valores."
     ]
   ],
   "nilo": [
@@ -14275,6 +14419,76 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ]
+  ],
+  "nientes": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-41",
+      "Artículo 41. Estructura de los estados de ingresos de l"
+    ]
+  ],
+  "nibilidades": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-81",
+      "Artículo 81. Funciones de la Tesorería."
+    ]
+  ],
+  "nistrativo": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-114",
+      "Artículo 114. Aplicación de los principios contables."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-162",
+      "Artículo 162. Auditoría operativa."
+    ]
+  ],
+  "nicipal": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-23",
+      "Artículo 23. Contenido y documentación."
+    ]
+  ],
+  "nidas": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos."
+    ]
+  ],
+  "nin": [
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-39",
+      "Artículo 39. Clasificación del suelo en municipios sin "
+    ]
+  ],
+  "nizable": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-76",
+      "Artículo 76. Determinaciones para la incorporación de s"
+    ]
+  ],
+  "nisticas": [
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-223",
+      "Artículo 223. Multas coercitivas."
     ]
   ]
 };

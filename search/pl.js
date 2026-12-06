@@ -12543,6 +12543,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-97",
       "Artículo 97. Condiciones del otorgamiento."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-26",
+      "Artículo 26. Limitaciones al consumo."
     ]
   ],
   "pleno": [
@@ -17301,6 +17307,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios de actuación."
     ]
   ],
   "planteadas": [
@@ -20387,6 +20399,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-21",
       "Artículo 21. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title4",
+      "art-32",
+      "Artículo 32. Objetivos del Plan de ciencia, tecnología "
     ]
   ],
   "planteara": [
@@ -20725,6 +20743,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-54",
       "Artículo 54. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-147",
+      "Artículo 147. Discrepancias."
     ]
   ],
   "planteados": [
@@ -21791,6 +21815,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-159",
       "Artículo 159. Jurisdicción y competencia."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title1",
+      "art-12",
+      "Artículo 12. Contenido y requisitos de los convenios."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-8",
+      "Artículo 8. Cooperación, colaboración y coordinación in"
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración y coordinación."
     ]
   ],
   "planteamiento": [
@@ -22687,6 +22735,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-331",
       "Artículo 331."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-63",
+      "Artículo 63. Programa de actuación plurianual."
     ]
   ],
   "planteada": [
@@ -23313,6 +23367,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-147",
+      "Artículo 147. Discrepancias."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-76",
+      "Artículo 76. Determinaciones para la incorporación de s"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title4",
+      "art-95",
+      "Artículo 95. Impugnación y revisión de actos."
     ]
   ],
   "pluralidad": [
@@ -25565,6 +25637,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-115",
       "Artículo 115. Resolución de recursos y reclamaciones."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-13",
+      "Artículo 13. Abstención y recusación."
     ]
   ],
   "plenitud": [
@@ -26023,6 +26101,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-132",
       "Artículo 132. Suspensión de la relación de trabajo."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-76",
+      "Artículo 76. Retribuciones en situación de permiso por "
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-160",
+      "Artículo 160. Suspensión de funciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos relacionados con grupos especiale"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title11",
+      "art-136",
+      "Artículo 136. Principios generales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-103",
+      "Artículo 103. Revisión del planeamiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-115",
+      "Artículo 115. Convenios de planeamiento."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "plenaria": [
@@ -27083,6 +27203,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-132-octies",
       "Artículo 132 octies."
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title1",
+      "art-3",
+      "Artículo 3. Organización y régimen jurídico."
     ]
   ],
   "pluralismo": [
@@ -27559,6 +27685,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "plen": [
@@ -30945,6 +31077,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-15",
       "Artículo 15. Funcionamiento."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-147",
+      "Artículo 147. Discrepancias."
     ]
   ],
   "planos": [
@@ -32191,6 +32329,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-92-bis",
       "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "platino": [
@@ -33163,6 +33307,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos y principios de la educación infa"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-88",
+      "Artículo 88. Prevención y lucha contra la contaminación"
     ]
   ],
   "plasma": [
@@ -38935,6 +39085,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-100",
       "Artículo 100. Transformación de una sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividades y fines de la ordenación territ"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-9",
+      "Artículo 9. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-88",
+      "Artículo 88. La ejecución urbanística. Alcance y princi"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de la actividad urbanística."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-11",
+      "Artículo 11. Derechos del ciudadano."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-127",
+      "Artículo 127. Aprovechamiento medio."
     ]
   ],
   "planchas": [
@@ -40209,6 +40395,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-63",
       "Artículo 63. Planes especiales de actuación en situacio"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title4",
+      "art-45",
+      "Artículo 45. Conceptos de formación, aprendizaje y acre"
     ]
   ],
   "pluripatologias": [
@@ -43475,6 +43667,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-257",
       "Artículo 257. Puesto de Tesorero."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-52",
+      "Artículo 52. Viviendas protegidas o alojamientos compar"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-53",
+      "Artículo 53. Viviendas protegidas o alojamientos compar"
     ]
   ],
   "plural": [
@@ -43945,6 +44149,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-136",
       "Artículo 136. Cooperativa integral."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-9",
+      "Artículo 9. Universidades, institutos de investigación "
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-30",
+      "Artículo 30. Tecnologías de la información y sociedad d"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-40",
+      "Artículo 40. Medios de comunicación social."
     ]
   ],
   "plenarias": [
@@ -44229,6 +44451,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-323",
       "Artículo 323."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-septies",
+      "Artículo 51 septies. Composición y funciones de la Auto"
     ]
   ],
   "plenarios": [
@@ -44351,6 +44579,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-80",
       "Artículo 80. Procedimiento de constitución de los conso"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-29",
+      "Artículo 29. Dirección de la emergencia."
     ]
   ],
   "plurianualidad": [
@@ -44401,6 +44635,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-35",
       "Artículo 35. Principios de la programación presupuestar"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-26",
+      "Artículo 26. Principios y reglas de programación presu­"
     ]
   ],
   "plagas": [
@@ -45485,6 +45725,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-93",
       "Artículo 93. Definiciones."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-42",
+      "Artículo 42. Evaluación y revisión normativa."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ],
   "planificadas": [
@@ -45829,6 +46081,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-25",
       "Artículo 25. Funciones de las Escalas."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-12",
+      "Artículo 12. Financiación de las infraestructuras de tr"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-116",
+      "Artículo 116. Planes de salvaguardia de bienes de inter"
     ]
   ],
   "pluviales": [
@@ -46233,6 +46497,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title11",
       "art-106",
       "Artículo 106. Infracciones sobre el dominio público hid"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-78",
+      "Artículo 78. Determinación de la base imponible."
     ]
   ],
   "planificaciones": [
@@ -46403,6 +46679,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-42",
       "Artículo 42. Informes de la Administración hidraúlica."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-55",
+      "Artículo 55. Políticas de ordenación territorial, urban"
     ]
   ],
   "planificador": [
@@ -48529,6 +48811,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-86",
       "Artículo 86. Educación para el cambio climático."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-5",
+      "Artículo 5. Fomento de la participación de la ciudadaní"
     ]
   ],
   "plurilingues": [
@@ -48729,6 +49017,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-79",
       "Artículo 79. De los instrumentos de ordenación o gestió"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-104",
+      "Artículo 104. Relaciones de puestos de trabajo."
     ]
   ],
   "plenipotenciarios": [
@@ -48765,6 +49059,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-38",
       "Artículo 38. Cultura científica y tecnológica."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title4",
+      "art-33",
+      "Artículo 33. Contenidos mínimos del Plan de ciencia, te"
     ]
   ],
   "planas": [
@@ -48847,6 +49147,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-120",
       "Artículo 120. Planificación de los servicios ferroviari"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-29",
+      "Artículo 29. Empoderamiento y participación en el ámbit"
     ]
   ],
   "plantada": [
@@ -49735,6 +50041,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-63",
       "Artículo 63. La estrategia de gobernanza de los activos"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-117",
+      "Artículo 117. Retribuciones y jornada."
     ]
   ],
   "pleamar": [
@@ -50815,6 +51127,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-31",
       "Artículo 31. Baja voluntaria."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
     ]
   ],
   "platica": [
@@ -51445,6 +51763,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-85",
       "Artículo 85. La carrera profesional. Concepto."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title4",
+      "art-45",
+      "Artículo 45. Conceptos de formación, aprendizaje y acre"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones de los agentes de e"
     ]
   ],
   "plasencia": [
@@ -51515,6 +51845,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-201",
+      "Artículo 201. Registro de Solares."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-224",
+      "Artículo 224. Competencias."
     ]
   ],
   "plasmado": [
@@ -51875,6 +52217,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-19",
       "Artículo 19. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "pluridisciplinares": [
@@ -52231,6 +52579,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-24",
       "Artículo 24. Programas de prevención."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de las can­"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto y determinaciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-115",
+      "Artículo 115. Convenios de planeamiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-195",
+      "Artículo 195. Plazo de resolución y efectos del silenci"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-212",
+      "Artículo 212. Obras y usos terminados, sin licencia o s"
     ]
   ],
   "pluviometrica": [
@@ -52791,6 +53175,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-34",
       "Artículo 34. Acreditación y Registro de entidades colab"
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title3",
+      "art-25",
+      "Artículo 25. Acreditación y registro de entidades colab"
     ]
   ],
   "plurilingue": [
@@ -53221,6 +53611,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-55",
       "Artículo 55. Reordenación normativa del Parque Balear d"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-161",
+      "Artículo 161. Facultades y obligaciones del agente urba"
     ]
   ],
   "plantearen": [
@@ -53471,6 +53867,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-80",
+      "Artículo 80. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-196",
+      "Artículo 196. Actos u obras promovidos por Administraci"
     ]
   ],
   "plurinsular": [
@@ -53743,6 +54151,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-47",
       "Artículo 47. Documentación."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-53",
+      "Artículo 53. Requisitos y contenido del proyecto de con"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-70",
+      "Artículo 70. Determinaciones de protección de zonas pat"
     ]
   ],
   "pluralista": [
@@ -53771,6 +54191,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-175",
       "Artículo 175. Base imponible y cuota."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-29",
+      "Artículo 29. Fincas de reemplazo."
     ]
   ],
   "pluviometrico": [
@@ -54001,6 +54433,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-22",
       "Artículo 22. Perspectiva climática."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-78",
+      "Artículo 78. Procedimiento."
     ]
   ],
   "planimetria": [
@@ -54009,6 +54447,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de declaración."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-69",
+      "Artículo 69. Determinaciones de protección de conjuntos"
     ]
   ],
   "pluriinsular": [
@@ -54517,6 +54961,74 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-40",
       "Artículo 40. Ayudas que no se integran en la base impon"
+    ]
+  ],
+  "pluri": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-35",
+      "Artículo 35. Los Programas Presupuestarios."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-47",
+      "Artículo 47. Compromisos de gasto de carácter pluri­anu"
+    ]
+  ],
+  "plementaria": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-62",
+      "Artículo 62. Presupuesto de explotación y capital."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-64",
+      "Artículo 64. Tramitación."
+    ]
+  ],
+  "plateando": [
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividades y fines de la ordenación territ"
+    ]
+  ],
+  "plotacion": [
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
+    ]
+  ],
+  "planifi": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-22",
+      "Artículo 22. Concepto y ámbito."
+    ]
+  ],
+  "plados": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-97",
+      "Artículo 97. Publicación y publicidad de los instrument"
+    ]
+  ],
+  "placentero": [
+    [
+      "BOE-A-2007-6609",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones legales."
     ]
   ]
 };

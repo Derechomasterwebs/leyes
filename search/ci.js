@@ -22973,6 +22973,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-46",
       "Artículo 46. Consentimiento por sustitución."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-115",
+      "Artículo 115. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-21",
+      "Artículo 21. Reserva de viviendas de futura construcció"
     ]
   ],
   "citara": [
@@ -24537,6 +24549,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-42",
       "Artículo 42. Eficacia en la Comunidad Autónoma de Canta"
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title4",
+      "art-34",
+      "Artículo 34. Eficacia en la Comunidad Autónoma de La Ri"
     ]
   ],
   "circunscrita": [
@@ -28505,6 +28523,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-33",
       "Artículo 33. Zona de protección."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-21",
+      "Artículo 21. Integración en el Plan de ordenación de fi"
     ]
   ],
   "cine": [
@@ -29185,6 +29209,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-25",
       "Artículo 25. Promoción de la marca «Cine andaluz»."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "cigarritos": [
@@ -31391,6 +31421,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-67",
       "Artículo 67. Deberes relativos al ámbito social."
+    ],
+    [
+      "BOE-A-2002-549",
+      "title3",
+      "art-15",
+      "Artículo 15. Subvenciones."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de la persona denunciante."
     ]
   ],
   "civica": [
@@ -33215,6 +33257,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-122",
+      "Artículo 122. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title9",
+      "art-72",
+      "Artículo 72. Concepto y régimen jurídico."
     ]
   ],
   "circo": [
@@ -33683,6 +33737,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-91",
       "Artículo 91. Actuaciones iniciales."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-23",
+      "Artículo 23. Acceso de las personas investigadoras."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-188",
+      "Artículo 188. Procedimiento."
     ]
   ],
   "circular": [
@@ -34845,6 +34917,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-51",
+      "Artículo 51. Atención hospitalaria."
     ]
   ],
   "circulares": [
@@ -35959,6 +36037,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-39",
       "Artículo 39. Concesiones de uso de terrenos de vías pec"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-80",
+      "Artículo 80. Plazos de prescripción."
     ]
   ],
   "citacion": [
@@ -36995,6 +37079,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-73",
       "Artículo 73. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-14",
+      "Artículo 14. Tipo de gravamen en la modalidad de transm"
     ]
   ],
   "citan": [
@@ -41113,6 +41203,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-42",
+      "Artículo 42. Centros depositarios."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-45",
+      "Artículo 45. Número de ejemplares del Depósito Patrimon"
     ]
   ],
   "cientificas": [
@@ -42839,6 +42941,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Principios rectores de la publicidad activ"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-71",
+      "Artículo 71. Fases del procedimiento de la gestión de l"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
     ]
   ],
   "circos": [
@@ -44641,6 +44755,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-65",
       "Artículo 65. Auditorios, teatros, cines y salones de ac"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "cif": [
@@ -44987,6 +45107,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y catálogo."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-171",
+      "Artículo 171. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-78",
+      "Artículo 78. Finalidades de los planes especiales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-122",
+      "Artículo 122. Proyectos de urbanización."
     ]
   ],
   "civicos": [
@@ -45157,6 +45301,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-16",
       "Artículo 16. Modificación de la Ley 4/2003, de 28 de fe"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza jurídica."
     ]
   ],
   "circuito": [
@@ -45843,6 +45993,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-21",
       "Artículo 21. Exenciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-16",
+      "Artículo 16. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-30",
+      "Artículo 30. Contenido del Plan."
     ]
   ],
   "circunstanciada": [
@@ -46121,6 +46283,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-55-bis",
       "Artículo 55 bis."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas de información de "
     ]
   ],
   "cincos": [
@@ -46457,6 +46625,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-32",
       "Artículo 32. Protección del menor."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-66",
+      "Artículo 66. Convenios con la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-144",
+      "Artículo 144. Régimen especial de fiscalización e inter"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-170",
+      "Artículo 170. Órgano competente y procedimiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de aprobación de una Zona de"
     ]
   ],
   "citarlos": [
@@ -46925,6 +47117,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-267",
       "Artículo 267."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title4",
+      "art-12",
+      "Artículo 12. Plantillas orgánicas."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de las can­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-31",
+      "Artículo 31. Definición."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-114",
+      "Artículo 114. Estructura de los puestos de trabajo."
     ]
   ],
   "circulo": [
@@ -47227,6 +47443,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-33",
       "Artículo 33. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "cinematografia": [
@@ -47975,6 +48197,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-44",
       "Artículo 44. Reserva de funciones públicas. Excepciones"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-quinquies",
+      "Artículo 51 quinquies. Ámbito de aplicación."
     ]
   ],
   "ciclista": [
@@ -48097,6 +48325,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-61",
       "Artículo 61. Movilidad sostenible en las áreas generado"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-61",
+      "Artículo 61. Criterios para la ordenación urbanística."
     ]
   ],
   "ciberneticos": [
@@ -48637,6 +48871,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-45",
       "Artículo 45. Puestos de trabajo de naturaleza laboral."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-41",
+      "Artículo 41. Voluntariado."
     ]
   ],
   "circulen": [
@@ -49419,6 +49659,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-63",
       "Artículo 63. Establecimientos comerciales de venta o su"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circenses": [
@@ -51795,6 +52041,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de personal."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-147",
+      "Artículo 147. Discrepancias."
     ]
   ],
   "cite": [
@@ -53537,6 +53795,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-161",
       "Artículo 161. Normas generales para establecer nuevas l"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "circunscriba": [
@@ -54721,6 +54985,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42-ter",
+      "Artículo 42 ter. Infracciones graves en materia de viol"
     ]
   ],
   "cinta": [
@@ -55153,6 +55423,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación de las zonas de gran afluenci"
     ]
   ],
   "cierres": [
@@ -56257,6 +56533,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-87",
       "Artículo 87. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-157",
+      "Artículo 157. Plan anual de auditorías."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-221",
+      "Artículo 221. Reglas para determinar la cuantía de las "
     ]
   ],
   "circunscritas": [
@@ -57069,6 +57357,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Causas de cese del personal funcionario in"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-101",
+      "Artículo 101. Edificios fuera de ordenación."
     ]
   ],
   "cinegetico": [
@@ -58865,6 +59159,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title3",
+      "art-16",
+      "Artículo 16. Ahorro energético y fomento de materiales "
     ]
   ],
   "citarle": [
@@ -58989,6 +59289,102 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-57",
       "Artículo 57. Registro de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-21",
+      "Artículo 21. Exigibilidad y cumplimiento de las obliga­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-33",
+      "Artículo 33. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-34",
+      "Artículo 34. Los créditos presupuestarios."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-50",
+      "Artículo 50. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-71",
+      "Artículo 71. Fases del procedimiento de la gestión de l"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-73",
+      "Artículo 73. Ordenación de pagos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-91",
+      "Artículo 91. Información al Parlamento sobre las opera­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias de la Intervención General d"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-130",
+      "Artículo 130. Cuentadantes."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-140",
+      "Artículo 140. Definición y modalidades."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-144",
+      "Artículo 144. Régimen especial de fiscalización e inter"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-167",
+      "Artículo 167. Hechos que pueden generar responsabili­da"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de la actividad urbanística."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-97",
+      "Artículo 97. Publicación y publicidad de los instrument"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-111",
+      "Artículo 111. Documentación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-160",
+      "Artículo 160. El contrato de agente urbanizador."
     ]
   ],
   "circunstancialmente": [
@@ -61613,6 +62009,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title8",
+      "art-60",
+      "Artículo 60. Deberes de los usuarios."
     ]
   ],
   "cianogeno": [
@@ -62519,6 +62921,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-57",
       "Artículo 57. Registro de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-109",
+      "Artículo 109. De las operaciones de endeudamiento de la"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-130",
+      "Artículo 130. Cuentadantes."
     ]
   ],
   "ciclicos": [
@@ -62611,6 +63025,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-19",
       "Artículo 19. Zona de protección."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento."
     ]
   ],
   "ciberdefensa": [
@@ -63075,6 +63495,306 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites a que están sujetos los derechos de"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-11",
+      "Artículo 11. Prerrogativas en la gestión de los derecho"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento administrativo de apremio: t"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos de naturaleza privada de la Hacie"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios y reglas de gestión presupuesta"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-30",
+      "Artículo 30. Asignación presupuestaria y objetivos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-34",
+      "Artículo 34. Los créditos presupuestarios."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-49",
+      "Artículo 49. Modificación de los créditos iniciales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-64",
+      "Artículo 64. Tramitación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-66",
+      "Artículo 66. Convenios con la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-67",
+      "Artículo 67. Principios de funcionamiento de la gestión"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-74",
+      "Artículo 74. Embargo de derechos de cobro."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-90",
+      "Artículo 90. Aplicación íntegra de los ingresos y gasto"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-92",
+      "Artículo 92. Operaciones relativas a la Deuda."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-93",
+      "Artículo 93. Operaciones a largo plazo."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-97",
+      "Artículo 97. Otras operaciones relacionadas con la ins­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-108",
+      "Artículo 108. De las operaciones de endeudamiento de lo"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-112",
+      "Artículo 112. Principios generales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-124",
+      "Artículo 124. Formación y remisión de la Cuenta General"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-127",
+      "Artículo 127. Remisión de información al Parlamento de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-129",
+      "Artículo 129. Obligación de rendir cuentas."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-130",
+      "Artículo 130. Cuentadantes."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-131",
+      "Artículo 131. Procedimiento de rendición de cuentas."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-144",
+      "Artículo 144. Régimen especial de fiscalización e inter"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-148",
+      "Artículo 148. Omisión de fiscalización."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-151",
+      "Artículo 151. Contenido del control financiero perma­ne"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-161",
+      "Artículo 161. Auditoría de cumplimiento."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-162",
+      "Artículo 162. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-163",
+      "Artículo 163. Auditoría de contratos-programa y de segu"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-164",
+      "Artículo 164. Auditoría de los Planes iniciales de actu"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-11",
+      "Artículo 11. Derechos del ciudadano."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-12",
+      "Artículo 12. Deberes del ciudadano."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-17",
+      "Artículo 17. Efectos y ejecutividad."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-29",
+      "Artículo 29. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-47",
+      "Artículo 47. Deberes y derechos en suelo no urbanizable"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-65",
+      "Artículo 65. Determinaciones en suelo urbano no consoli"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto y determinaciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-146",
+      "Artículo 146. Tramitación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-149",
+      "Artículo 149. Reparcelación económica."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-152",
+      "Artículo 152. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-159",
+      "Artículo 159. Selección del Programa de Actuación Urban"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-162",
+      "Artículo 162. Retribución del agente urbanizador."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-174",
+      "Artículo 174. Plazo."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-180",
+      "Artículo 180. Reservas de terrenos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-226",
+      "Artículo 226. Facultades de los inspectores urbanístico"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-230",
+      "Artículo 230. Delimitación del área objeto de regulariz"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-232",
+      "Artículo 232. Tramitación de la declaración."
     ]
   ],
   "circunscribirse": [
@@ -63107,6 +63827,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title3",
+      "art-15",
+      "Artículo 15. Limitaciones y restricciones en el acceso "
     ]
   ],
   "cicera": [
@@ -63177,6 +63903,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-94",
       "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-221",
+      "Artículo 221. Reglas para determinar la cuantía de las "
     ]
   ],
   "cifica": [
@@ -63473,6 +64205,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias de la Intervención General d"
     ]
   ],
   "cional": [
@@ -63499,6 +64237,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
     ]
   ],
   "ciembre": [
@@ -63775,6 +64519,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-48",
       "Artículo 48. Solar."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-21",
+      "Artículo 21. Entornos de protección subsidiarios."
     ]
   ],
   "circunstanciadas": [
@@ -63803,6 +64553,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title16",
       "art-6-6",
       "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-21",
+      "Artículo 21. Entornos de protección subsidiarios."
     ]
   ],
   "circunferencias": [
@@ -64569,6 +65325,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-50",
       "Artículo 50. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-7",
+      "Artículo 7. Administración de los derechos de la Hacien"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-126",
+      "Artículo 126. Seguimiento de la situación de desequili­"
     ]
   ],
   "circundada": [
@@ -64845,6 +65613,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Resolución sobre la inscripción en el Regis"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-43",
+      "Artículo 43. Vinculación en los Presupuestos de la Comu"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-172",
+      "Artículo 172. Diligencias previas."
     ]
   ],
   "citud": [
@@ -65103,6 +65883,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-98",
+      "Artículo 98. Procedimiento de concertación de operacio­"
     ]
   ],
   "ciprinidos": [
@@ -65257,6 +66043,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-39",
       "Artículo 39. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-38",
+      "Artículo 38. Prórroga de los Presupuestos Generales de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-88",
+      "Artículo 88. Habilitación legal para la creación de Deu"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-123",
+      "Artículo 123. Contenido de la Cuenta General de la Comu"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-169",
+      "Artículo 169. Responsabilidad de los interventores y or"
     ]
   ],
   "cionamiento": [
@@ -65265,6 +66075,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-20",
       "Artículo 20. Licencia en patrimonio cultural."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-117",
+      "Artículo 117. Aprobación, publicación y registro de los"
     ]
   ],
   "ciente": [
@@ -65273,6 +66089,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-36",
       "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-98",
+      "Artículo 98. Procedimiento de concertación de operacio­"
     ]
   ],
   "ciante": [
@@ -65597,6 +66419,170 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "cialmente": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-16",
+      "Artículo 16. Extinción de deudas por compensación."
+    ]
+  ],
+  "ciada": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-40",
+      "Artículo 40. Estructura de los estados de gastos de los"
+    ]
+  ],
+  "ciarla": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-59",
+      "Artículo 59. Competencias de quien sea titular de la Co"
+    ]
+  ],
+  "cionar": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-68",
+      "Artículo 68. Sistema de objetivos."
+    ]
+  ],
+  "cieros": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-96",
+      "Artículo 96. Instrumentos financieros vinculados a la D"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-111",
+      "Artículo 111. Información a suministrar por organismos "
+    ]
+  ],
+  "cientes": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-108",
+      "Artículo 108. De las operaciones de endeudamiento de lo"
+    ]
+  ],
+  "cieras": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-113",
+      "Artículo 113. Fines de la contabilidad del sector públi"
+    ]
+  ],
+  "cidos": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias de la Intervención General d"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-237",
+      "Artículo 237. Formulación y tramitación de los Planes E"
+    ]
+  ],
+  "cipios": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-123",
+      "Artículo 123. Contenido de la Cuenta General de la Comu"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-117",
+      "Artículo 117. Aprobación, publicación y registro de los"
+    ]
+  ],
+  "ciera": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-132",
+      "Artículo 132. Del control de la gestión económico-finan"
+    ]
+  ],
+  "citacio": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-137",
+      "Artículo 137. Deberes y facultades del personal control"
+    ]
+  ],
+  "cionada": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
+    ]
+  ],
+  "cipal": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos."
+    ]
+  ],
+  "ciario": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido."
+    ]
+  ],
+  "cial": [
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-45",
+      "Artículo 45. Suelo no urbanizable especial."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto y determinaciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-82",
+      "Artículo 82. Suspensión de la tramitación del planeamie"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-212",
+      "Artículo 212. Obras y usos terminados, sin licencia o s"
+    ]
+  ],
+  "ciso": [
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-58",
+      "Artículo 58. Derechos de los propietarios en suelo urba"
     ]
   ]
 };

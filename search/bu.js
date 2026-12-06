@@ -7459,6 +7459,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title12",
       "art-144",
       "Artículo 144. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-119",
+      "Artículo 119. Infracciones leves."
     ]
   ],
   "bursatil": [
@@ -7847,6 +7853,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-59",
       "Artículo 59. Obligaciones de la Administración regional"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title4",
+      "art-32",
+      "Artículo 32. Recomendaciones."
     ]
   ],
   "buscador": [
@@ -7873,6 +7891,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-18",
       "Artículo 18. Información sobre subvenciones y ayudas pú"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-10",
+      "Artículo 10. El Espacio Digital del Gobierno Abierto."
     ]
   ],
   "busingen": [
@@ -10497,6 +10521,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-67",
       "Artículo 67. Actuaciones relacionadas con la asistencia"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-50",
+      "Artículo 50. Atención primaria."
     ]
   ],
   "buscando": [
@@ -10829,6 +10859,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho de las personas en situación de in"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios aplicables al proceso de reconst"
+    ],
+    [
+      "BOE-A-2002-549",
+      "title1",
+      "art-3",
+      "Artículo 3. Voluntariado."
+    ],
+    [
+      "BOE-A-2002-549",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones legales."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios de la acción voluntaria."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos específicos de los Planes de Gest"
     ]
   ],
   "buscaran": [
@@ -10945,6 +11011,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-33",
       "Artículo 33. Concurrencia de declaraciones demaniales."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios básicos y objetivos."
     ]
   ],
   "burunduky": [
@@ -12235,6 +12307,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-20",
       "Artículo 20. Información sobre la actividad pública."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-12",
+      "Artículo 12. Buzón."
     ]
   ],
   "buscadores": [
@@ -13323,6 +13401,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-22",
+      "Artículo 22. Promoción."
     ]
   ],
   "bubalus": [
@@ -13909,6 +13993,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "bukatzera": [
@@ -13925,6 +14015,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "burocratica": [
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-42",
+      "Artículo 42. Inteligencia artificial y robotización apl"
+    ]
+  ],
+  "buida": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-144",
+      "Artículo 144. Régimen especial de fiscalización e inter"
+    ]
+  ],
+  "buchones": [
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ]
 };

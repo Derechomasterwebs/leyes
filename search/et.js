@@ -5775,6 +5775,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-101",
       "Artículo 101. La calidad y excelencia de las actividade"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-6",
+      "Artículo 6. Función de prevención."
     ]
   ],
   "etnologico": [
@@ -6089,6 +6101,198 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-19",
+      "Artículo 19. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-27",
+      "Artículo 27. Los catálogos de bienes y espacios protegi"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-32",
+      "Artículo 32. Informes y trámite de audiencia."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-53",
+      "Artículo 53. Requisitos y contenido del proyecto de con"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-55",
+      "Artículo 55. Criterios específicos de intervención."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-66",
+      "Artículo 66. Demoliciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-68",
+      "Artículo 68. Protección del patrimonio cultural en los "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-69",
+      "Artículo 69. Determinaciones de protección de conjuntos"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-73",
+      "Artículo 73. Delegación de competencias en los municipi"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-79",
+      "Artículo 79. Intervenciones sobre bienes de interés cul"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-107",
+      "Artículo 107. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-109",
+      "Artículo 109. Los bienes muebles del patrimonio etnológ"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-111",
+      "Artículo 111. Instrumentos específicos de documentación"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-112",
+      "Artículo 112. Protección del patrimonio etnológico."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-113",
+      "Artículo 113. Criterios de intervención en el patrimoni"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title2",
+      "art-13",
+      "Artículo 13. Inventario de Bienes Reconocidos del Patri"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-26",
+      "Artículo 26. Conceptos."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-27",
+      "Artículo 27. Contenido de la inscripción."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-30",
+      "Artículo 30. Planeamiento urbanístico de protección."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-31",
+      "Artículo 31. Contenido de protección de los planes."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-33",
+      "Artículo 33. Autorización de intervenciones, prohibicio"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-38",
+      "Artículo 38. Demoliciones."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-40",
+      "Artículo 40. Delegación de competencias en los municipi"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title7",
+      "art-61",
+      "Artículo 61. Concepto y ámbito."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title7",
+      "art-62",
+      "Artículo 62. Bienes muebles de interés etnológico."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title7",
+      "art-63",
+      "Artículo 63. Especial protección."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title7",
+      "art-64",
+      "Artículo 64. Adecuación del planeamiento."
     ]
   ],
   "eticos": [
@@ -9055,6 +9259,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "etilico": [
@@ -9581,6 +9797,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-71",
       "Artículo 71. Empresas de turismo activo y ecoturismo."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-22",
+      "Artículo 22. Sendero de Memoria Democrática de Andalucí"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
     ]
   ],
   "etias": [
@@ -10927,6 +11155,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-60",
       "Artículo 60. Las prestaciones de salud pública."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos relacionados con la confidencialid"
     ]
   ],
   "etnicidad": [
@@ -11153,6 +11387,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "etanol": [
@@ -11695,6 +11935,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de las personas en relación con lo"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-27",
+      "Artículo 27. Empoderamiento y participación social de l"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-52",
+      "Artículo 52. Actuaciones en materia de inclusión social"
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "etnicos": [
@@ -12729,6 +12999,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-26",
       "Artículo 26. Carreteras o tramos de especial protección"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-28",
+      "Artículo 28. Régimen de protección y conservación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-63",
+      "Artículo 63. Determinaciones generales."
     ]
   ],
   "etcs": [
@@ -13593,6 +13875,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-47",
       "Artículo 47. Formación de los Catálogos de Bienes y Esp"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title12",
+      "art-98",
+      "Artículo 98. Comisiones Andaluzas de Bienes Culturales."
     ]
   ],
   "eticamente": [
@@ -13745,6 +14033,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Protección de las actividades salineras, ag"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-29",
+      "Artículo 29. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-38",
+      "Artículo 38. Especialidades para la declaración de los "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-53",
+      "Artículo 53. Requisitos y contenido del proyecto de con"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de museo y de colección museográ"
     ]
   ],
   "etaria": [

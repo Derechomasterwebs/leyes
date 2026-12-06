@@ -549,6 +549,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-18",
       "Artículo 18. Efectos de la designación de ZAR."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-58",
+      "Artículo 58. Competencias del Gobierno de Cantabria."
     ]
   ],
   "zahorras": [
@@ -887,6 +893,42 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title4",
       "art-41",
       "Artículo 41. Subsanación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-71",
+      "Artículo 71. Fases del procedimiento de la gestión de l"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-85",
+      "Artículo 85. Relación con entidades de crédito."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-130",
+      "Artículo 130. Cuentadantes."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-53",
+      "Artículo 53. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-159",
+      "Artículo 159. Selección del Programa de Actuación Urban"
     ]
   ],
   "zapato": [
@@ -1093,6 +1135,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title4",
       "art-55",
       "Artículo 55. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-78",
+      "Artículo 78. Gestión del Presupuesto de ingresos."
     ]
   ],
   "zahorra": [
@@ -1163,6 +1211,36 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "zarse": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-50",
+      "Artículo 50. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-86",
+      "Artículo 86. Medios de pago."
+    ]
+  ],
+  "zan": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-135",
+      "Artículo 135. Definición."
+    ]
+  ],
+  "zaap": [
+    [
+      "BOE-A-2015-9230",
+      "title9",
+      "art-80",
+      "Artículo 80. Determinación de las zonas de actuación in"
     ]
   ]
 };

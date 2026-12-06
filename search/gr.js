@@ -6139,6 +6139,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title1",
+      "art-3",
+      "Artículo 3. Bibliotecas y centros de documentación. Def"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-39",
+      "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-42",
+      "Artículo 42. Centros depositarios."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-44",
+      "Artículo 44. Depósito patrimonial voluntario."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-15",
+      "Artículo 15. Deberes."
     ]
   ],
   "gravemente": [
@@ -11769,6 +11805,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
     ]
   ],
   "grafica": [
@@ -15249,6 +15297,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-101",
+      "Artículo 101. Grupos de clasificación profesional del p"
     ]
   ],
   "grados": [
@@ -19049,6 +19103,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-68",
       "Artículo 68. Desarrollo reglamentario del régimen de in"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-160",
+      "Artículo 160. Principio de legalidad, requisitos de inf"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "gravedad": [
@@ -20253,6 +20325,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-62",
       "Artículo 62. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-56",
+      "Artículo 56. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-164",
+      "Artículo 164. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-221",
+      "Artículo 221. Reglas para determinar la cuantía de las "
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title5",
+      "art-65",
+      "Artículo 65. Concreción y graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title5",
+      "art-15",
+      "Artículo 15. Sanciones."
     ]
   ],
   "graduaran": [
@@ -20735,6 +20837,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-64",
       "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-68",
+      "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-51",
+      "Artículo 51. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -24909,6 +25023,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza del impuesto."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-30",
+      "Artículo 30. Liquidación y pago de la tasa fiscal sobre"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-31",
+      "Artículo 31. Liquidación y pago de la tasa fiscal sobre"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-2",
+      "Artículo 2. Naturaleza y objeto del impuesto."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-11",
+      "Artículo 11. Naturaleza y objeto del impuesto."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-19",
+      "Artículo 19. Naturaleza y objeto del impuesto."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-37",
+      "Artículo 37. Naturaleza y objeto del impuesto."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-69",
+      "Artículo 69. Naturaleza y objeto del impuesto."
     ]
   ],
   "gratuitas": [
@@ -25781,6 +25937,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-108",
+      "Artículo 108. Disposición de los bienes y derechos en e"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-101",
+      "Artículo 101. Régimen jurídico del patrimonio."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-23",
+      "Artículo 23. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-183",
+      "Artículo 183. Cesiones gratuitas."
     ]
   ],
   "graficos": [
@@ -26083,6 +26263,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-78",
       "Artículo 78. Reconversión y cambio de uso a residencial"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-109",
+      "Artículo 109. Los bienes muebles del patrimonio etnológ"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de la Estrategia Territorial de "
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-23",
+      "Artículo 23. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido."
     ]
   ],
   "gratuitos": [
@@ -26787,6 +26991,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-27",
       "Artículo 27. Derechos relacionados con la educación par"
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-17",
+      "Artículo 17. Gratuidad de los servicios bibliotecarios."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones generales de los usuarios."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos relacionados con la documentación"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con la prestación de"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-44",
+      "Artículo 44. Gratuidad del acceso in situ y tasas y pre"
     ]
   ],
   "gramos": [
@@ -28467,6 +28707,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-130",
       "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-39",
+      "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-43",
+      "Artículo 43. Depósito patrimonial obligatorio."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-20",
+      "Artículo 20. Tramitación."
     ]
   ],
   "gravados": [
@@ -29953,6 +30211,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-43",
       "Artículo 43. Corregulación y fomento de la autorregulac"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-87",
+      "Artículo 87. Obligaciones de los concesionarios en mate"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-89",
+      "Artículo 89. Recepción de residuos."
     ]
   ],
   "grano": [
@@ -30869,6 +31139,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-12",
       "Artículo 12. Devolución."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación de la tasa de gestión final d"
     ]
   ],
   "gravado": [
@@ -31947,6 +32223,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-246",
       "Artículo 246. Procedimiento para la aprobación y adjudi"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-18",
+      "Artículo 18. Tributos propios para la financiación del "
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-19",
+      "Artículo 19. Cesión y participación en tributos estatal"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title8",
+      "art-141",
+      "Artículo 141. Aceptación de herencias, donaciones y leg"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-20",
+      "Artículo 20. Información para la venta."
     ]
   ],
   "granalla": [
@@ -33423,6 +33723,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-132-2",
       "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la integridad e i"
     ]
   ],
   "graduara": [
@@ -33911,6 +34217,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-75",
       "Artículo 75. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-62",
+      "Artículo 62. Criterios de graduación de las sanciones."
     ]
   ],
   "grabado": [
@@ -34941,6 +35253,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-49",
       "Artículo 49. Periodo impositivo."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Cuota íntegra."
     ]
   ],
   "grandezas": [
@@ -36397,6 +36715,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. Potestades públicas."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-ter",
+      "Artículo 38 ter. Adopción de medidas preventivas en mat"
     ]
   ],
   "gravosas": [
@@ -37031,6 +37355,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicidad."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-62",
+      "Artículo 62. Contenido documental de los instrumentos d"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-15",
+      "Artículo 15. Funciones del personal funcionario y labor"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "grande": [
@@ -37213,6 +37561,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-99",
       "Artículo 99. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
     ]
   ],
   "graneles": [
@@ -37649,6 +38003,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-53",
+      "Artículo 53. Requisitos y contenido del proyecto de con"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-138",
+      "Artículo 138. Actos sujetos a declaración responsable o"
+    ],
+    [
+      "BOE-A-2002-14840",
+      "title1",
+      "art-3",
+      "Artículo 3. Documento."
     ]
   ],
   "granada": [
@@ -37987,6 +38359,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-22",
       "Artículo 22. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-41",
+      "Artículo 41. Archivos de la Junta de Andalucía."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-47",
+      "Artículo 47. Archivo de la Real Chancillería de Granada"
     ]
   ],
   "graciable": [
@@ -40511,6 +40895,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-27",
       "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-59",
+      "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title7",
+      "art-77",
+      "Artículo 77. Sanciones."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-114",
+      "Artículo 114. Multas y sanciones accesorias."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis. Sanciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44-ter",
+      "Artículo 44 ter. Sanciones en materia de violencia en e"
     ]
   ],
   "grifos": [
@@ -40945,6 +41359,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-32",
       "Artículo 32. La ayuda mutua."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
     ]
   ],
   "grupaje": [
@@ -41373,6 +41793,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-7",
       "Artículo 7. Monitor deportivo o monitora deportiva."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones en el ámbito de la salud."
     ]
   ],
   "grafes": [
@@ -43247,6 +43673,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-33",
       "Artículo 33. Zona de protección."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones de la publicidad."
     ]
   ],
   "graveras": [
@@ -43263,6 +43695,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-47",
       "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-64",
+      "Artículo 64. Tramitación."
     ]
   ],
   "granillas": [
@@ -46073,6 +46517,68 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-68",
       "Artículo 68. La promoción de la salud."
+    ]
+  ],
+  "grantes": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-18",
+      "Artículo 18. Gestión de derechos de naturaleza pública "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-65",
+      "Artículo 65. Modificaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-112",
+      "Artículo 112. Principios generales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-137",
+      "Artículo 137. Deberes y facultades del personal control"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-76",
+      "Artículo 76. Determinaciones para la incorporación de s"
+    ]
+  ],
+  "grama": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-66",
+      "Artículo 66. Convenios con la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-160",
+      "Artículo 160. El contrato de agente urbanizador."
+    ]
+  ],
+  "gro": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-90",
+      "Artículo 90. Aplicación íntegra de los ingresos y gasto"
+    ]
+  ],
+  "grafiadas": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-82",
+      "Artículo 82. Suspensión de la tramitación del planeamie"
     ]
   ]
 };

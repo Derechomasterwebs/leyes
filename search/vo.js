@@ -12545,6 +12545,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-98",
       "Artículo 98. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-128",
+      "Artículo 128. Prescripción."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-80",
+      "Artículo 80. Plazos de prescripción."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-53",
+      "Artículo 53. Prescripción de las infracciones y sancion"
     ]
   ],
   "votado": [
@@ -16111,6 +16129,222 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-76",
       "Artículo 76. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Tratamiento fiscal de las uniones estab"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de procesos de mejora de la estructur"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-6",
+      "Artículo 6. Iniciativa."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación del cumplimiento de los objetivo"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas titulares."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-18",
+      "Artículo 18. Fases y actuaciones complementarias de la "
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-19",
+      "Artículo 19. Bases de reestructuración parcelaria."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-20",
+      "Artículo 20. El Plan de ordenación de fincas de especia"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-21",
+      "Artículo 21. Integración en el Plan de ordenación de fi"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-27",
+      "Artículo 27. Recursos y firmeza de las bases de reestru"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-28",
+      "Artículo 28. Actuaciones previas al acuerdo de reestruc"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-31",
+      "Artículo 31. Deducciones generales."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-33",
+      "Artículo 33. Contenido del acuerdo de reestructuración "
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-34",
+      "Artículo 34. Masa común."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-38",
+      "Artículo 38. Firmeza del acuerdo de reestructuración pa"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-45",
+      "Artículo 45. Iniciativa."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-46",
+      "Artículo 46. Requisitos mínimos."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-48",
+      "Artículo 48. Tramitación."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-49",
+      "Artículo 49. Efectos del proceso."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-52",
+      "Artículo 52. Financiación."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-53",
+      "Artículo 53. Responsabilidades de la agrupación."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-54",
+      "Artículo 54. Procedimiento simplificado."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-60",
+      "Artículo 60. El plan de obras."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-61",
+      "Artículo 61. Obras de acondicionamiento y mejora de la "
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-62",
+      "Artículo 62. Ocupación y expropiación."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title7",
+      "art-68",
+      "Artículo 68. Efectos del proceso de mejora de la estruc"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title8",
+      "art-73",
+      "Artículo 73. Financiación de la reestructuración parcel"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title8",
+      "art-75",
+      "Artículo 75. Financiación de las obras de acondicionami"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title8",
+      "art-76",
+      "Artículo 76. Ayudas a explotaciones, agrupaciones e ini"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title9",
+      "art-81",
+      "Artículo 81. Plan de actuación integral."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-86",
+      "Artículo 86. La actuación inspectora."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas."
     ]
   ],
   "volcanicas": [
@@ -16757,6 +16991,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-88",
       "Artículo 88. Provisión de puestos de trabajo mediante c"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-132",
+      "Artículo 132. Movilidad forzosa definitiva."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-133",
+      "Artículo 133. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-136",
+      "Artículo 136. Atribución temporal de funciones."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios de la acción voluntaria."
     ]
   ],
   "volado": [
@@ -17459,6 +17729,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-75",
       "Artículo 75. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-67",
+      "Artículo 67. Ordenación territorial y urbanística y pla"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-29",
+      "Artículo 29. Instrumentos de ordenación y planes con in"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen jurídico y retributivo del persona"
     ]
   ],
   "voluntarios": [
@@ -20357,6 +20645,138 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios aplicables al proceso de reconst"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos de audiencia y de participación de"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-6",
+      "Artículo 6. Declaración de interés público."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a la reconstrucción."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title2",
+      "art-10",
+      "Artículo 10. Ayudas económicas compensatorias."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de recuperación de las explotacio"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de recuperación en materia de indu"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de recuperación en materia de turi"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-14",
+      "Artículo 14. Incentivos a la inversión turística."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas sanitarias."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en materia económica."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas en materia laboral."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas en materia educativa."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas en materia de patrimonio."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas en materia de vivienda."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas de recuperación medioambiental."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas de acción y sensibilización en mat"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de agilización administrativa para"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas en materia constructiva y de soste"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas tributarias y de compensación de l"
     ]
   ],
   "volumenes": [
@@ -21485,6 +21905,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-78",
       "Artículo 78. Cultura, educación científica y capacidad "
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title4",
+      "art-32",
+      "Artículo 32. Objetivos del Plan de ciencia, tecnología "
     ]
   ],
   "voladizas": [
@@ -22469,6 +22895,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-117",
       "Artículo 117. Organización y funcionamiento de las enti"
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title2",
+      "art-36-bis",
+      "Artículo 36 bis. Del Instituto Valenciano de Estadístic"
     ]
   ],
   "voluminosos": [
@@ -23309,6 +23741,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-243",
       "Artículo 243. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-66",
+      "Artículo 66. Demoliciones."
     ]
   ],
   "vota": [
@@ -24165,6 +24603,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-264",
       "Artículo 264. Declaración responsable en materia de urb"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-78",
+      "Artículo 78. Contaminación visual."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title2",
+      "art-19",
+      "Artículo 19. Contaminación visual o perceptiva."
     ]
   ],
   "voladizos": [
@@ -24305,6 +24755,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-6",
+      "Artículo 6. Declaración de interés público."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de realojamiento de titulares de vi"
     ]
   ],
   "volcanico": [
@@ -24313,6 +24781,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-49",
       "Artículo 49. Medidas organizativas en materia notarial "
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas de acción y sensibilización en mat"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas en materia constructiva y de soste"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title4",
+      "art-28",
+      "Artículo 28. Seguros."
     ]
   ],
   "volcara": [
@@ -24721,6 +25207,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-34",
       "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-11",
+      "Artículo 11. Prerrogativas en la gestión de los derecho"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-30",
+      "Artículo 30. Asignación presupuestaria y objetivos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-68",
+      "Artículo 68. Sistema de objetivos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias de la Intervención General d"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-164",
+      "Artículo 164. Auditoría de los Planes iniciales de actu"
     ]
   ],
   "volara": [

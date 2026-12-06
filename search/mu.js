@@ -9393,6 +9393,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-58",
       "Artículo 58. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "muladares": [
@@ -11207,6 +11219,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-5",
       "Artículo 5. Regulación de la modalidad de control poste"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-27",
+      "Artículo 27. Recursos y firmeza de las bases de reestru"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-37",
+      "Artículo 37. Toma de posesión provisional y reclamacion"
     ]
   ],
   "multidisciplinar": [
@@ -11959,6 +11983,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-23",
       "Artículo 23. Red de Recursos para víctimas de violencia"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios de ordenación del personal."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title5",
+      "art-18",
+      "Artículo 18. Formación."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-53",
+      "Artículo 53. Requisitos y contenido del proyecto de con"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-9",
+      "Artículo 9. Universidades, institutos de investigación "
     ]
   ],
   "multilingues": [
@@ -12347,6 +12401,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos de las personas con discapacidad."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-101",
+      "Artículo 101. Medidas relativas a embarcaciones, vehícu"
     ]
   ],
   "multidisciplinares": [
@@ -12637,6 +12703,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-15",
       "Artículo 15. Atención a la salud mental y los trastorno"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-30",
+      "Artículo 30. Servicios de intervención y asistencia en "
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos del proyecto de conservación."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title5",
+      "art-52",
+      "Artículo 52. Concepto."
     ]
   ],
   "mundial": [
@@ -14189,6 +14273,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-65-ter",
       "Artículo 65 ter. Deducción por inversiones en espectácu"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-109",
+      "Artículo 109. Los bienes muebles del patrimonio etnológ"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-39",
+      "Artículo 39. Obra bibliográfica. Concepto."
     ]
   ],
   "mutuo": [
@@ -23903,6 +24005,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-18",
       "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-80",
+      "Artículo 80. Plazos de prescripción."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido de las bases de reestructuración"
     ]
   ],
   "multilaterales": [
@@ -26399,6 +26519,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title15",
       "art-191",
       "Artículo 191. Principios generales para la ordenación d"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title7",
+      "art-84",
+      "Artículo 84. Proceso negociador."
     ]
   ],
   "mutua": [
@@ -29651,6 +29777,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y régimen jurídico de vivienda de "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-10",
+      "Artículo 10. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-12",
+      "Artículo 12. Donaciones en contratos de vitalicio."
     ]
   ],
   "mutual": [
@@ -31531,6 +31669,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Bonificaciones."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-43",
+      "Artículo 43. Rescate."
     ]
   ],
   "multiplo": [
@@ -31931,6 +32075,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Fomento del sector audiovisual."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title1",
+      "art-3",
+      "Artículo 3. Bibliotecas y centros de documentación. Def"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-14",
+      "Artículo 14. Naturaleza y funciones."
     ]
   ],
   "murales": [
@@ -31951,6 +32113,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-21",
+      "Artículo 21. Hecho imponible."
     ]
   ],
   "multiplicando": [
@@ -35479,6 +35647,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-25",
       "Artículo 25. Horario general de las actividades permane"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-109",
+      "Artículo 109. Los bienes muebles del patrimonio etnológ"
+    ],
+    [
+      "BOE-A-1990-15456",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto social."
     ]
   ],
   "municipalizacion": [
@@ -36679,6 +36859,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consell Assessor del Mecenatge."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisiones andaluzas del patrimonio cultur"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title6",
+      "art-127",
+      "Artículo 127. Creación de los espacios culturales."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios de fomento y colaboración."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title3",
+      "art-20",
+      "Artículo 20. Efectos de la pertenencia al Sistema andal"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-35",
+      "Artículo 35. Ordenación de fondos de las instituciones "
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-39",
+      "Artículo 39. Constitución de depósitos de bienes de la "
     ]
   ],
   "mueble": [
@@ -37269,6 +37485,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-61",
       "Artículo 61. Deducción por la realización de actividade"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-22",
+      "Artículo 22. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-39",
+      "Artículo 39. Especialidades en el procedimiento de decl"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-113",
+      "Artículo 113. Criterios de intervención en el patrimoni"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title7",
+      "art-62",
+      "Artículo 62. Bienes muebles de interés etnológico."
     ]
   ],
   "mutualista": [
@@ -38475,6 +38715,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "muface": [
@@ -40171,6 +40417,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-89",
       "Artículo 89. Valores publicados por la Administración A"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-27",
+      "Artículo 27. Comprobación de valores."
     ]
   ],
   "multigrupo": [
@@ -43307,6 +43559,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-120",
       "Artículo 120. Creación de los museos y colecciones muse"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-26",
+      "Artículo 26. Plan museológico."
     ]
   ],
   "museologicos": [
@@ -43345,6 +43603,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de los museos y colecciones museo"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-26",
+      "Artículo 26. Plan museológico."
     ]
   ],
   "museologia": [
@@ -43593,6 +43863,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones del cuerpo facultativo técnico y"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title3",
+      "art-20",
+      "Artículo 20. Efectos de la pertenencia al Sistema andal"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-34",
+      "Artículo 34. Colección Museística de Andalucía."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-35",
+      "Artículo 35. Ordenación de fondos de las instituciones "
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-36",
+      "Artículo 36. Salida de fondos museísticos."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-39",
+      "Artículo 39. Constitución de depósitos de bienes de la "
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-45",
+      "Artículo 45. Intervenciones de conservación y restaurac"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-46",
+      "Artículo 46. Copias y reproducciones."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title6",
+      "art-50",
+      "Artículo 50. Régimen de protección aplicable a los muse"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "museisticos": [
@@ -43739,6 +44063,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-73",
       "Artículo 73. Conservación, protección y fomento."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title3",
+      "art-20",
+      "Artículo 20. Efectos de la pertenencia al Sistema andal"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-36",
+      "Artículo 36. Salida de fondos museísticos."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-38",
+      "Artículo 38. Admisión de depósitos."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-44",
+      "Artículo 44. Principio de conservación preventiva."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-45",
+      "Artículo 45. Intervenciones de conservación y restaurac"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title6",
+      "art-50",
+      "Artículo 50. Régimen de protección aplicable a los muse"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "museistico": [
@@ -43833,6 +44205,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de los museos y colecciones museo"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-41",
+      "Artículo 41. El sistema de gestión documental."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-42",
+      "Artículo 42. Instrumentos de los fondos museográficos."
     ]
   ],
   "muchos": [
@@ -43901,6 +44291,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
     ]
   ],
   "multiculturales": [
@@ -45751,6 +46147,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-73",
       "Artículo 73. Comisos."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "multidivisa": [
@@ -46513,6 +46915,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-15",
+      "Artículo 15. Sistema tarifario integrado."
     ]
   ],
   "multinacional": [
@@ -48875,6 +49283,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "multipantalla": [
@@ -50793,6 +51219,330 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title6",
+      "art-124",
+      "Artículo 124. Clasificación y régimen aplicable."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de museo y de colección museográ"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de los museos y colecciones museo"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes generales de los museos y coleccion"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias generales de la Junta de Andal"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios de fomento y colaboración."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-9",
+      "Artículo 9. Museos y colecciones museográficas de titul"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-10",
+      "Artículo 10. Museos y colecciones museográficas de titu"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-11",
+      "Artículo 11. Convenios con la Administración General de"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-12",
+      "Artículo 12. Disolución de museos y colecciones museogr"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro andaluz de museos y colecciones m"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido del Registro."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-15",
+      "Artículo 15. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen jurídico del Registro."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title3",
+      "art-17",
+      "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición del Sistema."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title3",
+      "art-19",
+      "Artículo 19. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title3",
+      "art-20",
+      "Artículo 20. Efectos de la pertenencia al Sistema andal"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen general de acceso de los museos y "
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-22",
+      "Artículo 22. Derechos económicos por visita pública."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-23",
+      "Artículo 23. Acceso de las personas investigadoras."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-24",
+      "Artículo 24. Bibliotecas de los museos y colecciones mu"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-25",
+      "Artículo 25. Servicios complementarios y otros usos de "
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-26",
+      "Artículo 26. Plan museológico."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-27",
+      "Artículo 27. Plan de seguridad."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-28",
+      "Artículo 28. Plan anual de actividades y memoria de ges"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-29",
+      "Artículo 29. Régimen general."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-30",
+      "Artículo 30. Dirección y funciones técnicas."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-31",
+      "Artículo 31. Incompatibilidades específicas."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-34",
+      "Artículo 34. Colección Museística de Andalucía."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-36",
+      "Artículo 36. Salida de fondos museísticos."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-37",
+      "Artículo 37. Préstamo para exposiciones temporales."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-38",
+      "Artículo 38. Admisión de depósitos."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-39",
+      "Artículo 39. Constitución de depósitos de bienes de la "
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-41",
+      "Artículo 41. El sistema de gestión documental."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-42",
+      "Artículo 42. Instrumentos de los fondos museográficos."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-43",
+      "Artículo 43. Fondos documentales y bibliográficos."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-44",
+      "Artículo 44. Principio de conservación preventiva."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-45",
+      "Artículo 45. Intervenciones de conservación y restaurac"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-46",
+      "Artículo 46. Copias y reproducciones."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title6",
+      "art-48",
+      "Artículo 48. Depósito forzoso."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title6",
+      "art-49",
+      "Artículo 49. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title6",
+      "art-50",
+      "Artículo 50. Régimen de protección aplicable a los muse"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title6",
+      "art-51",
+      "Artículo 51. Expropiación."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title6",
+      "art-52",
+      "Artículo 52. Expropiación por incumplimiento de deberes"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-57",
+      "Artículo 57. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-59",
+      "Artículo 59. Sanciones."
     ]
   ],
   "muera": [
@@ -51023,6 +51773,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-47-bis",
       "Artículo 47 bis. Reducción por adquisiciones de terreno"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "multidisciplinaria": [
@@ -51107,6 +51863,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-182",
       "Artículo 182. Objetivos."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-11",
+      "Artículo 11. Intermodalidad entre el transporte público"
     ]
   ],
   "murallas": [
@@ -51515,6 +52283,102 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-84",
       "Artículo 84. Concepto de museo y de colección museográf"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de museo y de colección museográ"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-12",
+      "Artículo 12. Disolución de museos y colecciones museogr"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-15",
+      "Artículo 15. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición del Sistema."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen general de acceso de los museos y "
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-23",
+      "Artículo 23. Acceso de las personas investigadoras."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-24",
+      "Artículo 24. Bibliotecas de los museos y colecciones mu"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-35",
+      "Artículo 35. Ordenación de fondos de las instituciones "
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-37",
+      "Artículo 37. Préstamo para exposiciones temporales."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-39",
+      "Artículo 39. Constitución de depósitos de bienes de la "
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-42",
+      "Artículo 42. Instrumentos de los fondos museográficos."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title6",
+      "art-47",
+      "Artículo 47. Clausura temporal."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-57",
+      "Artículo 57. Responsables de las infracciones."
     ]
   ],
   "mutualizar": [
@@ -52589,6 +53453,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos específicos de los Planes de Gest"
     ]
   ],
   "multilingue": [
@@ -53061,6 +53931,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Servicios sociales comentarios básicos."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-66",
+      "Artículo 66. Creación de la categoría estatutaria de in"
     ]
   ],
   "multicausal": [
@@ -53157,6 +54033,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos."
     ]
   ],
   "munici": [
@@ -53171,6 +54053,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-53",
       "Artículo 53. Competencias."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-37",
+      "Artículo 37. Efectos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-61",
+      "Artículo 61. Consideraciones generales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-91",
+      "Artículo 91. Tramitación de planes especiales independi"
     ]
   ],
   "munsel": [
@@ -53457,6 +54357,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-218",
       "Artículo 218."
+    ]
+  ],
+  "mulada": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-54",
+      "Artículo 54. Créditos extraordinarios y suplementos de "
+    ]
+  ],
+  "museologica": [
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-26",
+      "Artículo 26. Plan museológico."
+    ]
+  ],
+  "munidad": [
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
     ]
   ]
 };

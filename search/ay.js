@@ -2959,6 +2959,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-33",
       "Artículo 33. Funciones del cuerpo ayudante facultativo "
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación de la denominación ayudante t"
     ]
   ],
   "ayudar": [
@@ -3651,6 +3657,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-19",
       "Artículo 19. Obligaciones de las personas y entidades t"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinador de agentes de ejecución del Si"
     ]
   ],
   "ayuntamiento": [
@@ -5083,6 +5095,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-99",
       "Artículo 99. Actividad inspectora."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-102",
+      "Artículo 102. Cuerpos generales y especiales."
     ]
   ],
   "ayudarse": [
@@ -5463,6 +5481,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-16",
+      "Artículo 16. Atención a las minorías y personas en situ"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-52",
+      "Artículo 52. Actuaciones en materia de inclusión social"
     ]
   ],
   "ayude": [
@@ -5639,6 +5669,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de las personas prestadoras del serv"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title4",
+      "art-32",
+      "Artículo 32. Objetivos del Plan de ciencia, tecnología "
     ]
   ],
   "ayudara": [
@@ -5665,6 +5701,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-30",
       "Artículo 30. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-44",
+      "Artículo 44. Asistencia en el uso de medios electrónico"
     ]
   ],
   "ayudarles": [

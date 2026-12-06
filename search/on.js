@@ -3575,6 +3575,66 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title8",
       "art-133",
       "Artículo 133. Rentas exentas."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-19",
+      "Artículo 19. Cesión y participación en tributos estatal"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title6",
+      "art-49",
+      "Artículo 49. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones de las personas privadas, fís"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-16",
+      "Artículo 16. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-188",
+      "Artículo 188. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-55",
+      "Artículo 55. Visado de los contratos de enajenación y a"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-92",
+      "Artículo 92. Graduación de las sanciones."
     ]
   ],
   "onomastica": [
@@ -3711,6 +3771,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-78",
       "Artículo 78. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-164",
+      "Artículo 164. Inicio y medidas provisionales."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-46-ter",
+      "Artículo 46 ter. Medidas provisionales durante el proce"
     ]
   ],
   "onda": [
@@ -5137,6 +5209,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos relacionados con grupos especiale"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios aplicables al proceso de reconst"
     ]
   ],
   "onobrychis": [
@@ -5585,6 +5669,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-3",
       "Artículo 3. Normas de protección del ámbito terrestre d"
+    ]
+  ],
+  "ondee": [
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ]
 };

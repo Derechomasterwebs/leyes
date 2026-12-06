@@ -1569,6 +1569,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-148",
       "Artículo 148. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-93",
+      "Artículo 93. Medidas de seguridad pública en el recinto"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-108",
+      "Artículo 108. Desahucio administrativo."
     ]
   ],
   "guias": [
@@ -4471,6 +4483,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones generales de los usuarios."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44",
+      "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis. Sanciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44-ter",
+      "Artículo 44 ter. Sanciones en materia de violencia en e"
+    ],
+    [
+      "BOE-A-2002-549",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes."
     ]
   ],
   "guardadoras": [
@@ -4941,6 +4983,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-162",
       "Artículo 162. Guarda familiar con fines de adopción."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Sujetos responsables de las infraccion"
     ]
   ],
   "guardadores": [
@@ -5363,6 +5411,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-17",
       "Artículo 17. Prestación en materia de estudios."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos relacionados con el acompañamiento"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Sujetos responsables de las infraccion"
     ]
   ],
   "guardador": [
@@ -6161,6 +6221,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-6-ter",
       "Artículo 6 ter."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-106",
+      "Artículo 106. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-112",
+      "Artículo 112. Contenido y características de los proces"
     ]
   ],
   "guardar": [
@@ -8935,6 +9007,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-123",
       "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-27",
+      "Artículo 27. Recursos y firmeza de las bases de reestru"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección de datos personales."
     ]
   ],
   "guie": [
@@ -11477,6 +11561,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-45",
+      "Artículo 45. Número de ejemplares del Depósito Patrimon"
     ]
   ],
   "guarderia": [
@@ -13935,6 +14025,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title5",
+      "art-59",
+      "Artículo 59. Concepto."
     ]
   ],
   "guiada": [
@@ -16289,6 +16385,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Normas aplicables a las actividades de adua"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 2/2015, de 29 de ab"
     ]
   ],
   "guinea": [
@@ -17079,6 +17181,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-3",
       "Artículo 3. Víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
     ]
   ],
   "guerrillera": [
@@ -17991,6 +18099,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "guardasen": [
@@ -18551,6 +18665,60 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "guardarlo": [
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-21",
+      "Artículo 21."
+    ]
+  ],
+  "guiran": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-41",
+      "Artículo 41. Estructura de los estados de ingresos de l"
+    ]
+  ],
+  "guira": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-79",
+      "Artículo 79. Devoluciones de ingresos."
+    ]
+  ],
+  "guna": [
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-39",
+      "Artículo 39. Clasificación del suelo en municipios sin "
+    ]
+  ],
+  "guientes": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-76",
+      "Artículo 76. Determinaciones para la incorporación de s"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-93",
+      "Artículo 93. Subrogación de la Comunidad Autónoma."
+    ]
+  ],
+  "guridad": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-78",
+      "Artículo 78. Finalidades de los planes especiales."
     ]
   ]
 };

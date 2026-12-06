@@ -2315,6 +2315,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-8",
       "Artículo 8. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "zoologia": [
@@ -2535,6 +2553,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-38",
       "Artículo 38. Acciones para el impulso de la competitivi"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-33",
+      "Artículo 33. Concesiones zonales. Definición y ámbito."
     ]
   ],
   "zonificacion": [
@@ -3245,6 +3269,48 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-39",
       "Artículo 39. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-16",
+      "Artículo 16. Integración tarifaria, zonificación e inte"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-69",
+      "Artículo 69. Determinaciones de protección de conjuntos"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-31",
+      "Artículo 31. Contenido de protección de los planes."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de aprobación de una Zona de"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-104",
+      "Artículo 104. Modificación de planeamiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-216",
+      "Artículo 216. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y actuaciones."
     ]
   ],
   "zonificaran": [
@@ -3549,6 +3615,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-69",
       "Artículo 69. Condiciones de ejercicio."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto de paisaje y criterios de integra"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-33",
+      "Artículo 33. Concesiones zonales. Definición y ámbito."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-34",
+      "Artículo 34. Concesiones zonales. Plan de explotación."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-35",
+      "Artículo 35. Concesiones zonales. Concesiones y servici"
     ]
   ],
   "zoonosis": [
@@ -4439,6 +4529,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-47",
       "Artículo 47. Movimiento de ganado indocumentado."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "zootecnicas": [
@@ -5965,6 +6067,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title8",
       "art-141",
       "Artículo 141. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "zoonoticos": [
@@ -6253,6 +6361,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "zonificaciones": [
@@ -6345,6 +6471,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "zooterapia": [

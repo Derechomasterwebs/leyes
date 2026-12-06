@@ -2947,6 +2947,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-18",
       "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-105",
+      "Artículo 105. Naturaleza de los derechos derivados de l"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-27",
+      "Artículo 27. Contenido de la inscripción."
     ]
   ],
   "gozar": [
@@ -3711,6 +3729,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de la Administración de la Jun"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-36",
+      "Artículo 36. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-44",
+      "Artículo 44. Depósito patrimonial voluntario."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title2",
+      "art-8",
+      "Artículo 8. Efectos de la inscripción."
     ]
   ],
   "gobiernos": [
@@ -4595,6 +4637,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-43",
+      "Artículo 43. Comisión de servicios."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-139",
+      "Artículo 139. Comisión de servicios en programas de coo"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-146",
+      "Artículo 146. Servicios especiales."
     ]
   ],
   "goce": [
@@ -5473,6 +5533,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-126",
       "Artículo 126. Subrogación en los derechos y las obligac"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title7",
+      "art-135",
+      "Artículo 135. Accesibilidad universal al patrimonio cul"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gozara": [
@@ -11901,6 +11973,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-16",
+      "Artículo 16. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-17",
+      "Artículo 17. Día de recuerdo y homenaje a las víctimas "
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de Memoria Democrática de Andalucía."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-32",
+      "Artículo 32. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "gomero": [
@@ -12841,6 +12949,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-21",
+      "Artículo 21. Hecho imponible."
     ]
   ],
   "goverment": [
@@ -13229,6 +13343,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "gozo": [
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-95",
+      "Artículo 95. Responsabilidad."
     ]
   ]
 };

@@ -4935,6 +4935,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-92-bis",
       "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración con la Iglesia católica y otra"
     ]
   ],
   "ignorancia": [
@@ -5323,6 +5329,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-21",
+      "Artículo 21. Comunicación inclusiva y no sexista."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-40",
+      "Artículo 40. Medios de comunicación social."
     ]
   ],
   "igc": [
@@ -6247,6 +6277,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-41",
       "Artículo 41. Líneas de acción institucional para atende"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-143",
+      "Artículo 143. Movilidad por razones de violencia de gén"
     ]
   ],
   "igualen": [
@@ -6415,6 +6451,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-68",
       "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title2",
+      "art-5",
+      "Artículo 5. Planificación para la igualdad de oportunid"
     ]
   ],
   "igualitarias": [
@@ -6489,6 +6531,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos del sistema público de servicios "
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ],
   "igps": [
@@ -7851,6 +7899,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "ignoraran": [
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-80",
+      "Artículo 80. Plazos de prescripción."
     ]
   ]
 };

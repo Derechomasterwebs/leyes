@@ -6241,6 +6241,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-58",
       "Artículo 58. Deducciones por inversiones en elementos n"
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de las can­"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-10",
+      "Artículo 10. La participación ciudadana."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-66",
+      "Artículo 66. Retribuciones complementarias del personal"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-37",
+      "Artículo 37. De la inspección de servicios sanitarios y"
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "gestores": [
@@ -11023,6 +11065,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-5-2",
       "Artículo 5. Órganos."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title1",
+      "art-14",
+      "Artículo 14. Límite salarial en el sector público empre"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-36",
+      "Artículo 36. Órganos competentes para la resolución del"
     ]
   ],
   "geograficos": [
@@ -20227,6 +20281,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-51",
       "Artículo 51. Conservación del hábitat."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "genetica": [
@@ -23043,6 +23103,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-64-bis",
       "Artículo 64 bis. Deducción por inversiones en inmoviliz"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes específicos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-15",
+      "Artículo 15. Intereses de demora."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-62",
+      "Artículo 62. Presupuesto de explotación y capital."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los agentes de ejecución de"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-19",
+      "Artículo 19. Naturaleza y objeto del impuesto."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "generador": [
@@ -24135,6 +24231,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-59",
+      "Artículo 59. Competencias de quien sea titular de la Co"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title13",
+      "art-105",
+      "Artículo 105. Plan de Inspección y actuaciones inspecto"
     ]
   ],
   "gestionado": [
@@ -25843,6 +25951,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-67",
       "Artículo 67. Normas comunes a las deducciones previstas"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-19",
+      "Artículo 19. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title4",
+      "art-23",
+      "Artículo 23. Medidas de promoción."
     ]
   ],
   "geolocalizacion": [
@@ -25983,6 +26103,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-19",
       "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title3",
+      "art-28",
+      "Artículo 28. Derechos individuales."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-quater",
+      "Artículo 38 quater. Protección de la salud pública a tr"
     ]
   ],
   "generasen": [
@@ -26093,6 +26225,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-144",
       "Artículo 144. Excedencia voluntaria por cuidado de fami"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title12",
+      "art-79",
+      "Artículo 79. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-151",
+      "Artículo 151. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-57",
+      "Artículo 57. Excedencia voluntaria."
     ]
   ],
   "gestora": [
@@ -28061,6 +28211,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-23",
       "Artículo 23. Derechos de las personas usuarias del taxi"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "generalizada": [
@@ -28297,6 +28459,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-361",
       "Artículo 361."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title5",
+      "art-41",
+      "Artículo 41. Del grupo de trabajo o comisión independie"
     ]
   ],
   "generalizado": [
@@ -28773,6 +28941,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-72",
       "Artículo 72. Plan forestal de Galicia."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-199",
+      "Artículo 199. Declaración de ruina."
     ]
   ],
   "generada": [
@@ -34289,6 +34463,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Situaciones con necesidad de atención prior"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-56",
+      "Artículo 56. Transporte sanitario."
     ]
   ],
   "generado": [
@@ -35565,6 +35745,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-23",
       "Artículo 23. Planes individuales de autoevaluación del "
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-19",
+      "Artículo 19. Estadística y estudios."
     ]
   ],
   "generadora": [
@@ -36679,6 +36871,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-21",
       "Artículo 21. Subvenciones crediticias."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-37",
+      "Artículo 37. Derecho a un espacio personalizado."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title4",
+      "art-77",
+      "Artículo 77. Instrumentos de gestión de la Consellería "
     ]
   ],
   "generica": [
@@ -40281,6 +40485,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title4",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "geotecnico": [
@@ -40501,6 +40711,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-17",
       "Artículo 17. Estudio informativo."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title3",
+      "art-10",
+      "Artículo 10. Replanteo de la obra y documentación de la"
     ]
   ],
   "generalizar": [
@@ -45241,6 +45457,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-45",
       "Artículo 45. Archivo Contemporáneo de Navarra."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-quater",
+      "Artículo 51 quater. El Sistema interno de información e"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-34",
+      "Artículo 34. Padrón de contribuyentes."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-49",
+      "Artículo 49. Padrón de contribuyentes."
     ]
   ],
   "geograficamente": [
@@ -47099,6 +47333,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas de transparencia, acceso a la info"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos superiores y directivos."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title4",
+      "art-12",
+      "Artículo 12. Plantillas orgánicas."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title5",
+      "art-21",
+      "Artículo 21. Salud laboral."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title8",
+      "art-107",
+      "Artículo 107. La organización de la salud pública."
     ]
   ],
   "gestionaran": [
@@ -47635,6 +47893,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-77",
       "Artículo 77. Finalidades y principios de la gestión del"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-27",
+      "Artículo 27. Formas de gestión."
     ]
   ],
   "gestoria": [
@@ -47999,6 +48263,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-28",
       "Artículo 28. El empoderamiento de la ciudadanía en salu"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos generales."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley foral."
     ]
   ],
   "generaria": [
@@ -48339,6 +48615,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-3-2",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "genericamente": [
@@ -49249,6 +49537,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-57",
       "Artículo 57. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-90",
+      "Artículo 90. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-52",
+      "Artículo 52. Autorizaciones de actividades arqueológica"
     ]
   ],
   "geomagnetismo": [
@@ -50603,6 +50903,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-87",
+      "Artículo 87. Definición y naturaleza del patrimonio arq"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "geologico": [
@@ -51639,6 +51951,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-34",
       "Artículo 34. Garantía para la prestación de los servici"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title8",
+      "art-55",
+      "Artículo 55. De la financiación del Gobierno de Cantabr"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "generarse": [
@@ -51905,6 +52235,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimiento para la declaración."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes específicos."
     ]
   ],
   "generaron": [
@@ -52893,6 +53229,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-51",
       "Artículo 51. El servicio público de comunicación audiov"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "germenes": [
@@ -53027,6 +53369,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-79",
       "Artículo 79. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "generase": [
@@ -54461,6 +54809,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-40",
+      "Artículo 40. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title7",
+      "art-51",
+      "Artículo 51. Clasificación de las infracciones."
     ]
   ],
   "generalizaran": [
@@ -54503,6 +54863,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos y principios de la educación infa"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-119",
+      "Artículo 119. Sistemas adicionales de control de obje­t"
     ]
   ],
   "geologia": [
@@ -55051,6 +55417,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-71",
       "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-13",
+      "Artículo 13. Traslado de los restos y pruebas genéticas"
     ]
   ],
   "gerontologica": [
@@ -56537,6 +56909,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-69",
       "Artículo 69. Calificación rústica."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-98",
+      "Artículo 98. Obligaciones de la dirección de la activid"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo rústico."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-44",
+      "Artículo 44. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-132",
+      "Artículo 132. Derechos de tanteo y retracto. Delimitaci"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-140",
+      "Artículo 140. Competencia y procedimiento de otorgamien"
     ]
   ],
   "gespro": [
@@ -57261,6 +57663,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-45",
+      "Artículo 45. Suelo no urbanizable especial."
     ]
   ],
   "generalidades": [
@@ -57965,6 +58373,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title9",
+      "art-62",
+      "Artículo 62. Documentos de control y distintivos."
     ]
   ],
   "gestionarlo": [
@@ -58117,6 +58531,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos instrumentales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-91",
+      "Artículo 91. Parcelación urbanística."
     ]
   ],
   "geodiversidad": [
@@ -59491,6 +59911,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-90",
+      "Artículo 90. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-52",
+      "Artículo 52. Autorizaciones de actividades arqueológica"
     ]
   ],
   "geriatricas": [
@@ -60279,6 +60711,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimientos simplificado."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos relacionados con la confidencialid"
     ]
   ],
   "genealogia": [
@@ -61339,6 +61777,66 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-33",
+      "Artículo 33. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-49",
+      "Artículo 49. Modificación de los créditos iniciales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-74",
+      "Artículo 74. Embargo de derechos de cobro."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-82",
+      "Artículo 82. Presupuesto monetario."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias de la Intervención General d"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-136",
+      "Artículo 136. Principios de actuación y prerrogativas."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-158",
+      "Artículo 158. Informes de auditoría."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-162",
+      "Artículo 162. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-106",
+      "Artículo 106. Modificaciones del planeamiento general m"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-113",
+      "Artículo 113. Norma Técnica de Planeamiento."
     ]
   ],
   "geotecnia": [
@@ -61643,6 +62141,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias de los municipios."
     ]
   ],
   "gec": [
@@ -61871,6 +62375,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Patrimonio."
+    ]
+  ],
+  "ges": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos de naturaleza pública y procesos "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-113",
+      "Artículo 113. Fines de la contabilidad del sector públi"
+    ]
+  ],
+  "generacionalmente": [
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ]
+  ],
+  "geopolitico": [
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-39",
+      "Artículo 39. Objeto y finalidad."
+    ]
+  ],
+  "genomicas": [
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con la prestación de"
+    ]
+  ],
+  "geolocalizarse": [
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-16",
+      "Artículo 16. Reutilización de la información pública."
+    ]
+  ],
+  "georreferenciarse": [
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-16",
+      "Artículo 16. Reutilización de la información pública."
     ]
   ]
 };

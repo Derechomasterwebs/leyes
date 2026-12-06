@@ -973,6 +973,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title2",
       "art-35",
       "Artículo 35. Exenciones."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación de la Ley de Cantabria 2/2002"
     ]
   ],
   "oxidante": [

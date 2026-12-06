@@ -17813,6 +17813,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-10",
       "Artículo 10. Extinción de la relación laboral."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-25",
+      "Artículo 25. Información sobre convenios de colaboració"
     ]
   ],
   "operara": [
@@ -18439,6 +18451,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-20",
       "Artículo 20. Información sobre la gestión de subvencion"
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title4",
+      "art-33",
+      "Artículo 33. Libre iniciativa económica."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-39",
+      "Artículo 39. Gobernanza e intermediación de datos."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-109",
+      "Artículo 109. Ámbito de las actuaciones asistemáticas."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-66",
+      "Artículo 66. Retribuciones complementarias del personal"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title8",
+      "art-107",
+      "Artículo 107. La organización de la salud pública."
     ]
   ],
   "optara": [
@@ -18735,6 +18777,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Prestaciones en vivienda."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-25",
+      "Artículo 25. Venta de viviendas terminadas."
     ]
   ],
   "optar": [
@@ -22181,6 +22229,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-106",
       "Artículo 106. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-35",
+      "Artículo 35. Requisitos de participación."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "opte": [
@@ -31283,6 +31355,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Denominación y objetivo."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title8",
+      "art-107",
+      "Artículo 107. La organización de la salud pública."
     ]
   ],
   "optarse": [
@@ -31983,6 +32061,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-36",
       "Artículo 36. Exención de las rentas obtenidas en el ext"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-50",
+      "Artículo 50. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-91",
+      "Artículo 91. Información al Parlamento sobre las opera­"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto y alcance de la ordenación territ"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-78",
+      "Artículo 78. Procedimiento."
     ]
   ],
   "operarse": [
@@ -33747,6 +33849,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-249",
       "Artículo 249. Procedimiento."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-60",
+      "Artículo 60. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title2",
+      "art-16",
+      "Artículo 16. Ejecución forzosa."
     ]
   ],
   "opticos": [
@@ -38695,6 +38815,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-10-2",
       "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-36",
+      "Artículo 36. La Gestión de Emergencias. El Centro de Ge"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-37",
+      "Artículo 37. El Centro de Atención de Emergencias."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-32",
+      "Artículo 32. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-42",
+      "Artículo 42. Comisiones de participación."
     ]
   ],
   "optimicen": [
@@ -38793,6 +38937,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-21",
       "Artículo 21. Funciones de las Gerencias de Servicios So"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-96",
+      "Artículo 96. Proyecto de urbanización."
     ]
   ],
   "operadoras": [
@@ -39089,6 +39239,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Suspensión de los plazos de caducidad de au"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-16",
+      "Artículo 16. Integración tarifaria, zonificación e inte"
     ]
   ],
   "operadora": [
@@ -40131,6 +40287,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-56",
       "Artículo 56. Licencia para la prestación del servicio."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-116",
+      "Artículo 116. Medidas administrativas."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-90",
+      "Artículo 90. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "oponible": [
@@ -41085,6 +41259,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivo."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto y alcance de la ordenación territ"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-4",
+      "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-7",
+      "Artículo 7. Base imponible."
     ]
   ],
   "opusieron": [
@@ -41135,6 +41339,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-15",
       "Artículo 15. Responsabilidad de las asociaciones inscri"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-16",
+      "Artículo 16. Reconocimiento de las víctimas."
     ]
   ],
   "optasen": [
@@ -41531,6 +41741,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-25",
       "Artículo 25. Aportación de documentación."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title3",
+      "art-13",
+      "Artículo 13. Aportación de documentos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento administrativo de apremio: t"
     ]
   ],
   "opuesto": [
@@ -41971,6 +42193,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-38",
       "Artículo 38. Formalización del acceso y entrega de la i"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-42",
+      "Artículo 42. Resolución."
     ]
   ],
   "opuestas": [
@@ -42365,6 +42593,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-100",
       "Artículo 100. Transformación de una sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-39",
+      "Artículo 39. Intervención de terceros."
     ]
   ],
   "optare": [
@@ -43655,6 +43889,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-44",
       "Artículo 44. Modificación de la Ley 5/2001, de 10 de ma"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-65",
+      "Artículo 65. Retribuciones básicas personales del perso"
     ]
   ],
   "operantes": [
@@ -43719,6 +43959,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-23",
       "Artículo 23. Competencia municipal para la determinació"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-101",
+      "Artículo 101. Características del sistema de actuación "
     ]
   ],
   "oponibilidad": [
@@ -44095,6 +44341,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-4-bis",
       "Artículo 4 bis. Deducción autonómica por gastos de apre"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-107",
+      "Artículo 107. Pago de los gastos de urbanización por la"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "opuestos": [
@@ -44205,6 +44463,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-67",
       "Artículo 67. Incapacidades, inhabilitaciones e incompat"
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-31",
+      "Artículo 31. Principio de jerarquía e inderogabilidad s"
     ]
   ],
   "opi": [
@@ -44443,6 +44707,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-5",
+      "Artículo 5. Exenciones."
     ]
   ],
   "opiaceos": [
@@ -44457,6 +44727,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-18",
+      "Artículo 18. Segundo nivel."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-32",
+      "Artículo 32. Instrumentos de coordinación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-36",
+      "Artículo 36. Comisión Regional de Acreditación, Evaluac"
     ]
   ],
   "optimiza": [
@@ -45425,6 +45719,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores e informadores."
     ]
   ],
   "opinables": [
@@ -46201,6 +46501,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-165",
+      "Artículo 165. Auditoría de privatizaciones."
     ]
   ],
   "oper": [
@@ -46269,6 +46575,80 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-162",
       "Artículo 162. Funciones de las direcciones territoriale"
+    ]
+  ],
+  "operacio": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-41",
+      "Artículo 41. Estructura de los estados de ingresos de l"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-50",
+      "Artículo 50. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-98",
+      "Artículo 98. Procedimiento de concertación de operacio­"
+    ]
+  ],
+  "opor": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-52",
+      "Artículo 52. Ampliaciones de créditos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-59",
+      "Artículo 59. Consulta urbanística."
+    ]
+  ],
+  "opusculos": [
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-39",
+      "Artículo 39. Obra bibliográfica. Concepto."
+    ]
+  ],
+  "oportu": [
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-231",
+      "Artículo 231. Solicitud para la declaración de área de "
+    ]
+  ],
+  "opto": [
+    [
+      "BOE-A-2015-9230",
+      "title5",
+      "art-59",
+      "Artículo 59. Procedimiento de ejecución."
+    ]
+  ],
+  "opendata": [
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-10",
+      "Artículo 10. El Espacio Digital del Gobierno Abierto."
+    ]
+  ],
+  "openprocess": [
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-10",
+      "Artículo 10. El Espacio Digital del Gobierno Abierto."
     ]
   ]
 };

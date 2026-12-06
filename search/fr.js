@@ -331,6 +331,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto y clases de servicios portuarios."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-74",
+      "Artículo 74. Base imponible."
     ]
   ],
   "frecuencias": [
@@ -3231,6 +3243,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto y clases de servicios portuarios."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "frondosas": [
@@ -3299,6 +3323,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title13",
       "art-141",
       "Artículo 141. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido de las bases de reestructuración"
     ]
   ],
   "fraccion": [
@@ -7197,6 +7227,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-27",
       "Artículo 27. Reglas de valoración en los supuestos de o"
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación de la tasa de gestión final d"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-10",
+      "Artículo 10. Tasas."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "fraccionada": [
@@ -7451,6 +7511,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-27",
       "Artículo 27. Reglas de valoración en los supuestos de o"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de las can­"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-151",
+      "Artículo 151. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "fraccionaria": [
@@ -8165,6 +8243,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-64",
       "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "francas": [
@@ -8775,6 +8859,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-9",
       "Artículo 9. Países terceros autorizados."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "fraudulentas": [
@@ -8939,6 +9029,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-127",
       "Artículo 127. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-14",
+      "Artículo 14. Iniciación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-49",
+      "Artículo 49. Clases de infracciones."
     ]
   ],
   "fraudes": [
@@ -9187,6 +9295,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-42",
+      "Artículo 42. Inteligencia artificial y robotización apl"
     ]
   ],
   "frecuencia": [
@@ -10495,6 +10609,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-76",
       "Artículo 76. Declaración y autoliquidación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de las can­"
     ]
   ],
   "fraccionarse": [
@@ -10815,6 +10935,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-30",
       "Artículo 30. Subcontratación de las actividades subvenc"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de las can­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos de naturaleza privada de la Hacie"
     ]
   ],
   "frecuentes": [
@@ -11147,6 +11279,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-43",
       "Artículo 43. Información previa al consentimiento infor"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-23",
+      "Artículo 23. Información sobre contratación pública."
     ]
   ],
   "francesa": [
@@ -14291,6 +14429,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas específicas para la protección del"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-97",
+      "Artículo 97. Instrumentos de organización y gestión."
     ]
   ],
   "frutas": [
@@ -19787,6 +19937,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-136",
       "Artículo 136. Cooperativa integral."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-32",
+      "Artículo 32. Liquidación y pago."
     ]
   ],
   "franjas": [
@@ -20317,6 +20479,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación parcial de la Ley 8/2005, de "
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title5",
+      "art-48",
+      "Artículo 48. Clases de servicios de transporte a la dem"
     ]
   ],
   "frustrar": [
@@ -21607,6 +21787,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-10",
       "Artículo 10. Pago."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-209",
+      "Artículo 209. Procedimiento."
     ]
   ],
   "fraccionamientos": [
@@ -21843,6 +22029,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-107",
       "Artículo 107. Régimen de parcelación en suelo no urbani"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-24",
+      "Artículo 24. Aplazamientos y fraccionamientos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-49",
+      "Artículo 49. Actividades y usos prohibidos."
     ]
   ],
   "fraudulento": [
@@ -22177,6 +22375,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-87",
       "Artículo 87. Políticas de prevención y equidad en mater"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones prioritarias."
     ]
   ],
   "framework": [
@@ -23257,6 +23461,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-61",
       "Artículo 61. Usos, actividades y construcciones complem"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fructificaciones": [
@@ -23431,6 +23641,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-24",
       "Artículo 24. El juego patológico."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-23",
+      "Artículo 23. Prohibiciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-25",
+      "Artículo 25. Limitaciones a la venta."
     ]
   ],
   "fruto": [
@@ -23847,6 +24069,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-100",
       "Artículo 100. Transformación de una sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-97",
+      "Artículo 97. Instrumentos de organización y gestión."
     ]
   ],
   "fracturacion": [
@@ -24007,6 +24235,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-95",
+      "Artículo 95. Emisiones de valores."
     ]
   ],
   "frob": [
@@ -25657,6 +25891,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-59",
       "Artículo 59. Seguros y garantías."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-92",
+      "Artículo 92. Naturaleza."
     ]
   ],
   "fruncirse": [
@@ -26015,6 +26255,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-35",
       "Artículo 35. Operaciones de endeudamiento financiero a "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-132",
+      "Artículo 132. Derechos de tanteo y retracto. Delimitaci"
     ]
   ],
   "frasco": [
@@ -27003,6 +27249,66 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-16",
+      "Artículo 16. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de Memoria Democrática de Andalucía."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-32",
+      "Artículo 32. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-34",
+      "Artículo 34. Destino de los elementos que ensalcen la D"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title4",
+      "art-35",
+      "Artículo 35. Documentos de la Memoria Democrática de An"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title5",
+      "art-41",
+      "Artículo 41. Del grupo de trabajo o comisión independie"
     ]
   ],
   "franquistas": [
@@ -27115,6 +27421,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-32",
+      "Artículo 32. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "fragiles": [
@@ -27379,6 +27697,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-55",
       "Artículo 55. Conservación y mejora del hábitat cinegéti"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-22",
+      "Artículo 22. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title5",
+      "art-42",
+      "Artículo 42. Bienes muebles integrantes del Patrimonio "
     ]
   ],
   "friccion": [
@@ -27717,6 +28047,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-24",
       "Artículo 24. Espacios públicos urbanizados."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-12",
+      "Artículo 12. Exención del pago del canon del agua y del"
     ]
   ],
   "freatica": [
@@ -28991,6 +29327,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de recuperación en materia de turi"
     ]
   ],
   "franquiciador": [
@@ -29803,6 +30145,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Restauración ambiental de las zonas degrada"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title10",
+      "art-61",
+      "Artículo 61. Retribuciones complementarias."
     ]
   ],
   "fruniz": [
@@ -29827,6 +30175,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "fracciona": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de las can­"
     ]
   ]
 };

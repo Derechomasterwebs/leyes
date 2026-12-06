@@ -41,6 +41,18 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-11",
+      "Artículo 11. Entidades singulares: agentes de dinamizac"
     ]
   ],
   "sts": [
@@ -207,6 +219,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "sta": [
@@ -1013,6 +1031,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-45",
+      "Artículo 45. Número de ejemplares del Depósito Patrimon"
     ]
   ],
   "state": [

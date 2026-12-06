@@ -7213,6 +7213,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title7",
+      "art-83",
+      "Artículo 83. Tipología de las Mesas de Negociación."
     ]
   ],
   "nulo": [
@@ -17455,6 +17461,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-33",
+      "Artículo 33. Contenido del acuerdo de reestructuración "
     ]
   ],
   "numericas": [
@@ -18493,6 +18505,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title7",
+      "art-50",
+      "Artículo 50. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-5",
+      "Artículo 5. Fomento de la participación de la ciudadaní"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-55",
+      "Artículo 55. Políticas de ordenación territorial, urban"
     ]
   ],
   "nucleares": [
@@ -19649,6 +19691,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title4",
+      "art-12",
+      "Artículo 12. Plantillas orgánicas."
     ]
   ],
   "num": [
@@ -20299,6 +20347,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-43",
       "Artículo 43. Corregulación y fomento de la autorregulac"
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas específicas de Investigación, Desa"
     ]
   ],
   "number": [
@@ -20343,6 +20397,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-8",
       "Artículo 8. Número internacional de libros y publicacio"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-45",
+      "Artículo 45. Número de ejemplares del Depósito Patrimon"
     ]
   ],
   "nutrira": [
@@ -20743,6 +20803,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-23",
       "Artículo 23. Reducción por adquisición de la vivienda h"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-14",
+      "Artículo 14. Tipo de gravamen en la modalidad de transm"
     ]
   ],
   "nudo": [
@@ -21365,6 +21431,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-20",
+      "Artículo 20. Tramitación."
     ]
   ],
   "numerales": [
@@ -21963,6 +22035,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-23",
       "Artículo 23. Pesca de cerco."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-119",
+      "Artículo 119. Infracciones leves."
     ]
   ],
   "numericamente": [
@@ -22423,6 +22501,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-118",
+      "Artículo 118. Clasificación del patrimonio industrial."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-19",
+      "Artículo 19. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "nube": [
@@ -24831,6 +24927,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-79",
       "Artículo 79. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42",
+      "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-57",
+      "Artículo 57. Productos dietéticos."
     ]
   ],
   "nutritivas": [

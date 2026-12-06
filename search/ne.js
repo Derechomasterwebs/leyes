@@ -15769,6 +15769,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title15",
       "art-192",
       "Artículo 192. Principios orientadores de la actividad n"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title15",
+      "art-93",
+      "Artículo 93. Pactos y acuerdos."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-29",
+      "Artículo 29. Derechos y deberes en el ejercicio de la p"
     ]
   ],
   "negociadoras": [
@@ -16101,6 +16113,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-26",
       "Artículo 26. Atribuciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
     ]
   ],
   "negociacion": [
@@ -19783,6 +19801,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "negocios": [
@@ -23483,6 +23507,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones específicas en materia de con"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-19",
+      "Artículo 19. Información institucional, organizativa y "
     ]
   ],
   "negociaran": [
@@ -23629,6 +23665,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title15",
       "art-191",
       "Artículo 191. Principios generales para la ordenación d"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title7",
+      "art-85",
+      "Artículo 85. Materias objeto de negociación en relación"
     ]
   ],
   "negociador": [
@@ -23667,6 +23709,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-17",
       "Artículo 17. Sesión inicial."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title7",
+      "art-84",
+      "Artículo 84. Proceso negociador."
     ]
   ],
   "necesitaran": [
@@ -24149,6 +24197,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-80",
+      "Artículo 80. Intervenciones en entornos de bienes de in"
     ]
   ],
   "negociadores": [
@@ -24303,6 +24357,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-100",
+      "Artículo 100. Régimen de transmisión de la Deuda."
     ]
   ],
   "negara": [
@@ -24533,6 +24593,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-49",
       "Artículo 49. Deber de firmar la negativa a las actuacio"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-68",
+      "Artículo 68. Sanciones."
     ]
   ],
   "necesitados": [
@@ -24751,6 +24817,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-47",
       "Artículo 47. Instrumentos complementarios de ordenación"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title5",
+      "art-85",
+      "Artículo 85. De las relaciones de cooperación con otras"
     ]
   ],
   "negociara": [
@@ -25081,6 +25153,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-93",
       "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-36",
+      "Artículo 36. Funciones de la dirección de la Oficina de"
     ]
   ],
   "negocian": [
@@ -29637,6 +29715,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-40",
       "Artículo 40. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "negase": [
@@ -31245,6 +31329,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title15",
       "art-197",
       "Artículo 197. Negociación colectiva por asociaciones mu"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title7",
+      "art-82",
+      "Artículo 82. Negociación colectiva."
     ]
   ],
   "necesitan": [
@@ -31889,6 +31979,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-84",
       "Artículo 84. De los productos y servicios del monte."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-28",
+      "Artículo 28. Tipología de respuestas ante los diferente"
     ]
   ],
   "negar": [
@@ -32299,6 +32395,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-64",
       "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "negociable": [
@@ -32403,6 +32505,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-100",
+      "Artículo 100. Régimen de transmisión de la Deuda."
     ]
   ],
   "negociadas": [
@@ -32591,6 +32699,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-79",
       "Artículo 79. Bases de la convocatoria."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios de ordenación del personal."
     ]
   ],
   "neutralizacion": [
@@ -32799,6 +32913,150 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-52",
       "Artículo 52. Graduación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de las can­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento administrativo de apremio: t"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios y reglas de gestión presupuesta"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-41",
+      "Artículo 41. Estructura de los estados de ingresos de l"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-50",
+      "Artículo 50. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-59",
+      "Artículo 59. Competencias de quien sea titular de la Co"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-60",
+      "Artículo 60. Competencias de quienes sean titulares de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-61",
+      "Artículo 61. Competencias de quienes sean titulares de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-68",
+      "Artículo 68. Sistema de objetivos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-76",
+      "Artículo 76. Anticipos de caja fija."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-98",
+      "Artículo 98. Procedimiento de concertación de operacio­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-137",
+      "Artículo 137. Deberes y facultades del personal control"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-144",
+      "Artículo 144. Régimen especial de fiscalización e inter"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-155",
+      "Artículo 155. Ámbito."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-27",
+      "Artículo 27. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-35",
+      "Artículo 35. Contenido."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes de los propietarios en suelo urban"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto y determinaciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-82",
+      "Artículo 82. Suspensión de la tramitación del planeamie"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-131",
+      "Artículo 131. Elección del sistema."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-154",
+      "Artículo 154. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-184",
+      "Artículo 184. Cesiones entre Administraciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-218",
+      "Artículo 218. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-224",
+      "Artículo 224. Competencias."
     ]
   ],
   "new": [
@@ -33379,6 +33637,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones de la sindicatura con terceros."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "negros": [
@@ -34185,6 +34449,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-77",
       "Artículo 77. Criterios de selección del personal funcio"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title4",
+      "art-47",
+      "Artículo 47. La formación como derecho."
     ]
   ],
   "neutro": [
@@ -35823,6 +36093,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-74",
+      "Artículo 74. Embargo de derechos de cobro."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de la Estrategia Territorial de "
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-209",
+      "Artículo 209. Procedimiento."
     ]
   ],
   "nematodo": [
@@ -35985,6 +36273,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-117",
       "Artículo 117. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-55",
+      "Artículo 55. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "necesitado": [
@@ -36411,6 +36711,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-361",
       "Artículo 361."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación de la tasa de gestión final d"
     ]
   ],
   "network": [
@@ -38879,6 +39185,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-4",
       "Artículo 4. Gestores de las redes de distribución."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-38",
+      "Artículo 38. Prórroga de los Presupuestos Generales de "
     ]
   ],
   "nerviosos": [
@@ -38935,6 +39247,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-55",
       "Artículo 55. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-76",
+      "Artículo 76. Anticipos de caja fija."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-151",
+      "Artículo 151. Contenido del control financiero perma­ne"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-152",
+      "Artículo 152. Informes de control financiero perma­nent"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-116",
+      "Artículo 116. Convenios de gestión."
     ]
   ],
   "negatoscopios": [
@@ -39023,6 +39359,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-37",
       "Artículo 37. Entradas."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios y reglas de gestión presupuesta"
     ]
   ],
   "nega": [
@@ -39331,6 +39673,76 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-40",
       "Artículo 40. Ayudas que no se integran en la base impon"
+    ]
+  ],
+  "necesi": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-54",
+      "Artículo 54. Créditos extraordinarios y suplementos de "
+    ]
+  ],
+  "necesa": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-91",
+      "Artículo 91. Información al Parlamento sobre las opera­"
+    ]
+  ],
+  "neamente": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-99",
+      "Artículo 99. Régimen de los valores representativos de "
+    ]
+  ],
+  "neral": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-76",
+      "Artículo 76. Determinaciones para la incorporación de s"
+    ]
+  ],
+  "neamiento": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-115",
+      "Artículo 115. Convenios de planeamiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-212",
+      "Artículo 212. Obras y usos terminados, sin licencia o s"
+    ]
+  ],
+  "necropsias": [
+    [
+      "BOE-A-1992-11685",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ]
+  ],
+  "neonata": [
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
+    ]
+  ],
+  "necesariedad": [
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación de las zonas de gran afluenci"
     ]
   ]
 };

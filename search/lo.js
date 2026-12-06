@@ -1575,6 +1575,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-66",
+      "Artículo 66. Creación de la categoría estatutaria de in"
     ]
   ],
   "lograr": [
@@ -3099,6 +3105,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-23",
       "Artículo 23. Actuaciones urbanísticas."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title10",
+      "art-61",
+      "Artículo 61. Retribuciones complementarias."
     ]
   ],
   "localizacion": [
@@ -8141,6 +8153,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-8",
       "Artículo 8. Transparencia, rendición de cuentas y evalu"
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-43",
+      "Artículo 43. Seguridad en materia de administración ele"
     ]
   ],
   "logicos": [
@@ -11051,6 +11069,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-66",
       "Artículo 66. Sistema Integral de Alerta en Salud Públic"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title4",
+      "art-78",
+      "Artículo 78. Asesoramiento y consulta."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas."
     ]
   ],
   "localizarse": [
@@ -11119,6 +11155,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias municipales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-21",
+      "Artículo 21. Actuaciones ordinarias."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-7",
+      "Artículo 7. Mapas de localización de restos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-64",
+      "Artículo 64. Determinaciones en suelo urbano consolidad"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-236",
+      "Artículo 236. Contenido de los Planes Especiales de Reg"
     ]
   ],
   "lonjas": [
@@ -11457,6 +11517,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-124",
       "Artículo 124. Régimen general aplicable a las actividad"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "localizados": [
@@ -11843,6 +11909,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-45",
       "Artículo 45. Valoración de los recursos."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-123",
+      "Artículo 123. Justiprecio y pago en especie, órgano com"
     ]
   ],
   "localizadas": [
@@ -12175,6 +12259,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-109",
       "Artículo 109. Competencia."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-66",
+      "Artículo 66. Retribuciones complementarias del personal"
     ]
   ],
   "logra": [
@@ -12413,6 +12503,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de organización y actu"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivo."
     ]
   ],
   "logisticas": [
@@ -12763,6 +12859,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-55",
       "Artículo 55. Actividades, instalaciones y construccione"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos permitidos."
     ]
   ],
   "logren": [
@@ -14571,6 +14673,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-56",
       "Artículo 56. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-106",
+      "Artículo 106. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-23",
+      "Artículo 23. Actuaciones sobre el hábitat rural disemin"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title3",
+      "art-27",
+      "Artículo 27. Actuaciones de mejora urbana."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-176",
+      "Artículo 176. Incorporación al planeamiento urbanístico"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-7",
+      "Artículo 7. Mapas de localización de restos."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización, exhumación e identificación d"
     ]
   ],
   "lograre": [
@@ -14827,6 +14965,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-58",
       "Artículo 58. Coordinación administrativa."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-112",
+      "Artículo 112. Causas de inmovilización."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title7",
+      "art-88",
+      "Artículo 88. Solución extrajudicial de conflictos de ca"
     ]
   ],
   "longitudinal": [
@@ -15359,6 +15509,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones del personal directivo público p"
     ]
   ],
   "locomocion": [
@@ -17105,6 +17261,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-115",
       "Artículo 115. De los expedientes en materia de abandono"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-9",
+      "Artículo 9. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-117",
+      "Artículo 117. Obtención de terrenos destinados a sistem"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-123",
+      "Artículo 123. Justiprecio y pago en especie, órgano com"
     ]
   ],
   "losas": [
@@ -17741,6 +17915,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-7",
+      "Artículo 7. Mapas de localización de restos."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolos de actuación para las localizac"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-14",
+      "Artículo 14. Denuncia y personación ante los órganos ju"
     ]
   ],
   "lo3": [
@@ -18375,6 +18567,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-33",
       "Artículo 33. Puesta a disposición de instrumentos de in"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-145",
+      "Artículo 145. Reparcelación."
     ]
   ],
   "logo": [
@@ -18731,6 +18935,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-121",
       "Artículo 121. Estructura de las retribuciones."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-114",
+      "Artículo 114. Causas de retirada."
     ]
   ],
   "localiza": [
@@ -19187,6 +19397,48 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-17",
       "Artículo 17. Procedimiento de declaración."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-87",
+      "Artículo 87. Tramitación del Plan General Municipal."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-88",
+      "Artículo 88. Aprobación definitiva del Plan General Mun"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-105",
+      "Artículo 105. Tramitación de las revisiones o modificac"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-222",
+      "Artículo 222. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios básicos y objetivos."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación y ordenación."
     ]
   ],
   "longitudes": [
@@ -20221,6 +20473,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-62",
       "Artículo 62. Base imponible."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
     ]
   ],
   "locuciones": [
@@ -20439,6 +20697,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto y determinaciones."
     ]
   ],
   "localizase": [
@@ -20537,6 +20807,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios específicos."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title7",
+      "art-134",
+      "Artículo 134. Intérpretes del patrimonio."
     ]
   ],
   "localizables": [
@@ -20593,6 +20869,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-79",
       "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
     ]
   ],
   "lobon": [
@@ -20835,6 +21117,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-13",
+      "Artículo 13. Análisis de riesgos."
     ]
   ],
   "localizaron": [
@@ -22131,6 +22425,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificaciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-84",
+      "Artículo 84. Formulación del Plan General Municipal."
     ]
   ],
   "localida": [
@@ -22235,6 +22535,22 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "logar": [
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-30",
+      "Artículo 30."
+    ]
+  ],
+  "locali": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido."
     ]
   ]
 };

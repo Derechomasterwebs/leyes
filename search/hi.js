@@ -679,6 +679,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-90",
       "Artículo 90. Caducidad."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-41",
+      "Artículo 41. Inscripción registral."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-47",
+      "Artículo 47. Caducidad."
     ]
   ],
   "historico": [
@@ -7957,6 +7969,84 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-69",
       "Artículo 69. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title12",
+      "art-79",
+      "Artículo 79. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title3",
+      "art-39",
+      "Artículo 39. Vacaciones del personal funcionario."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title4",
+      "art-47",
+      "Artículo 47. La formación como derecho."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-76",
+      "Artículo 76. Retribuciones en situación de permiso por "
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-151",
+      "Artículo 151. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-152",
+      "Artículo 152. Excedencia por razón de violencia de géne"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-160",
+      "Artículo 160. Suspensión de funciones."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-161",
+      "Artículo 161. Suspensión de funciones por razón de proc"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos generales."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-39",
+      "Artículo 39. Principios generales."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-57",
+      "Artículo 57. Excedencia voluntaria."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "historica": [
@@ -10351,6 +10441,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de las personas prestadoras del serv"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-25",
+      "Artículo 25. Plan Territorial de Protección Civil de Ca"
     ]
   ],
   "hidraulicos": [
@@ -11603,6 +11699,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-161",
       "Artículo 161."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "higiene": [
@@ -12801,6 +12903,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-10",
       "Artículo 10. Identificación."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "historia": [
@@ -21149,6 +21269,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-57",
       "Artículo 57. Responsabilidad por daños. Presupuestos y "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-168",
+      "Artículo 168. Muerte o extinción de los responsables."
     ]
   ],
   "hipotecaria": [
@@ -23711,6 +23837,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-123",
       "Artículo 123. Auditorías públicas específicas."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-63",
+      "Artículo 63. Programa de actuación plurianual."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-66",
+      "Artículo 66. Convenios con la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-163",
+      "Artículo 163. Auditoría de contratos-programa y de segu"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-91",
+      "Artículo 91. Proyectos generales de investigación."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-52",
+      "Artículo 52. Autorizaciones de actividades arqueológica"
     ]
   ],
   "hipotecados": [
@@ -26303,6 +26459,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-275",
       "Artículo 275. Actuaciones sin título habilitante o incu"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-172",
+      "Artículo 172. Reducción de sanciones por reconocimiento"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-68",
+      "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title3",
+      "art-9",
+      "Artículo 9. Control de la obra."
     ]
   ],
   "hipotecarias": [
@@ -27617,6 +27791,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-53",
       "Artículo 53. Competencias para el ejercicio de la potes"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "hicieran": [
@@ -30915,6 +31095,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-23",
       "Artículo 23. Principios generales."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "hidrologico": [
@@ -33435,6 +33627,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-112-undecies",
       "Artículo 112 undecies. Daños irreparables por infraccio"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-69",
+      "Artículo 69. Naturaleza y objeto del impuesto."
     ]
   ],
   "hidrogeologicas": [
@@ -34581,6 +34779,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-30",
       "Artículo 30. Energía hidroeléctrica."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-87",
+      "Artículo 87. Cuota variable reducida aplicable a determ"
     ]
   ],
   "hilos": [
@@ -34897,6 +35101,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-112",
       "Artículo 112. Las entidades de gestión descentralizada."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-64",
+      "Artículo 64. Entrega y recepción de las obras."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "hibridadas": [
@@ -37719,6 +37935,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "higienica": [
@@ -38543,6 +38765,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-14",
       "Artículo 14. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title7",
+      "art-135",
+      "Artículo 135. Accesibilidad universal al patrimonio cul"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
     ]
   ],
   "hito": [
@@ -40977,6 +41211,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-49",
       "Artículo 49. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title6",
+      "art-47",
+      "Artículo 47. Actuaciones en materia de enseñanza."
     ]
   ],
   "historiograficas": [
@@ -41033,6 +41273,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-31",
+      "Artículo 31. Modificaciones concesionales."
     ]
   ],
   "hidrogeologia": [
@@ -44015,6 +44261,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-50",
       "Artículo 50. Deberes."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-36",
+      "Artículo 36. Deberes específicos."
     ]
   ],
   "historiae": [
@@ -44699,6 +44951,28 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title12",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ]
+  ],
+  "his": [
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-79",
+      "Artículo 79. Patrimonio histórico y artístico."
+    ]
+  ],
+  "histori": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-63",
+      "Artículo 63. Determinaciones generales."
     ]
   ]
 };

@@ -6537,6 +6537,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-105",
+      "Artículo 105. Naturaleza de los derechos derivados de l"
     ]
   ],
   "quedara": [
@@ -8833,6 +8839,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-49",
+      "Artículo 49. Actividades y usos prohibidos."
     ]
   ],
   "quality": [
@@ -9571,6 +9583,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-50",
       "Artículo 50. Asambleas generales mediante delegados."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-115",
+      "Artículo 115. Órganos sancionadores."
     ]
   ],
   "quorum": [
@@ -14589,6 +14607,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-27",
       "Artículo 27. Reglas de valoración en los supuestos de o"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-35",
+      "Artículo 35. Cese."
     ]
   ],
   "queja": [
@@ -17005,6 +17029,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-10",
       "Artículo 10. La Comisión Canaria de Acción Climática y "
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title4",
+      "art-23",
+      "Artículo 23. Elección de los Síndicos."
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title4",
+      "art-25",
+      "Artículo 25. Duración del mandato y pérdida de la condi"
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title4",
+      "art-30",
+      "Artículo 30. Elección y mandato del Síndico Mayor."
     ]
   ],
   "quieran": [
@@ -18035,6 +18077,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
     ]
   ],
   "quebrados": [
@@ -18411,6 +18459,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-166",
       "Artículo 166."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-203",
+      "Artículo 203. Venta forzosa."
     ]
   ],
   "quedado": [
@@ -23139,6 +23193,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-40",
       "Artículo 40. Derechos relacionados con la información a"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-49",
+      "Artículo 49. Actividades y usos prohibidos."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Segunda actividad por razón de edad."
     ]
   ],
   "quisiera": [
@@ -24375,6 +24441,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-31",
       "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
     ]
   ],
   "quebrantado": [
@@ -27525,6 +27603,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-80",
       "Artículo 80. Sanciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44",
+      "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis. Sanciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title7",
+      "art-52",
+      "Artículo 52. Sanciones."
     ]
   ],
   "quincena": [
@@ -28051,6 +28147,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-72",
       "Artículo 72. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-51",
+      "Artículo 51. Atención hospitalaria."
     ]
   ],
   "quirurgicas": [
@@ -28323,6 +28425,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-30",
       "Artículo 30. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos relacionados con la autonomía de d"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-55",
+      "Artículo 55. Prestaciones ortoprotésicas."
     ]
   ],
   "queriendo": [
@@ -28945,6 +29059,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-182",
+      "Artículo 182. Cesiones onerosas."
     ]
   ],
   "quita": [
@@ -30461,6 +30581,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-16",
       "Artículo 16. Objetivos de reducción de emisiones de gas"
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición."
     ]
   ],
   "quinquenio": [
@@ -31525,6 +31651,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-16",
       "Artículo 16. Competencias de las Comisiones de Garantía"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-37",
+      "Artículo 37. Formas de prestación de los servicios bibl"
     ]
   ],
   "quedarian": [
@@ -32215,6 +32347,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "queserias": [
@@ -32461,6 +32599,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-49",
+      "Artículo 49. Actividades y usos prohibidos."
     ]
   ],
   "quemada": [
@@ -33627,6 +33771,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-97",
+      "Artículo 97. Otras operaciones relacionadas con la ins­"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-147",
+      "Artículo 147. Reglas para la reparcelación."
     ]
   ],
   "qualificadora": [
@@ -33777,6 +33933,38 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-86",
       "Artículo 86. Pastoreo."
+    ]
+  ],
+  "quiosco": [
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-82",
+      "Artículo 82. Bonificaciones."
+    ]
+  ],
+  "quie": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-82",
+      "Artículo 82. Suspensión de la tramitación del planeamie"
+    ]
+  ],
+  "quisitos": [
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-52",
+      "Artículo 52. Autopromotor."
+    ]
+  ],
+  "quejigos": [
+    [
+      "BOE-A-2010-12891",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

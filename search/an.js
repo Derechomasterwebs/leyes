@@ -3843,6 +3843,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title15",
       "art-199",
       "Artículo 199. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-157",
+      "Artículo 157. Restablecimiento de la legalidad ante act"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-138",
+      "Artículo 138. Comisión de servicios interadministrativa"
     ]
   ],
   "anchura": [
@@ -9391,6 +9403,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-49",
       "Artículo 49. Planes de emergencia y seguridad."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-91",
+      "Artículo 91. Planes de autoprotección."
     ]
   ],
   "anteriormente": [
@@ -17683,6 +17701,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-73",
       "Artículo 73. Uso de tecnologías de inteligencia artific"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-44",
+      "Artículo 44. Contenido y documentación."
     ]
   ],
   "animo": [
@@ -20269,6 +20293,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Modalidades de atención a la infancia y la "
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-12",
+      "Artículo 12. Red Autonómica de Información sobre Protec"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-138",
+      "Artículo 138. Informes generales de control financiero "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-115",
+      "Artículo 115. Formas de obtención del suelo destinado a"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-119",
+      "Artículo 119. Supuestos expropiatorios por razón de urb"
     ]
   ],
   "animales": [
@@ -25755,6 +25803,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-153",
       "Artículo 153. Descalificación de las cooperativas."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title5",
+      "art-61",
+      "Artículo 61. Efectos de la evaluación del desempeño par"
     ]
   ],
   "anotadas": [
@@ -27213,6 +27267,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Publicidad de las actuaciones."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-23",
+      "Artículo 23. Información sobre contratación pública."
     ]
   ],
   "anulados": [
@@ -28431,6 +28491,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-11",
+      "Artículo 11. Entidades singulares: agentes de dinamizac"
     ]
   ],
   "anexos": [
@@ -32353,6 +32419,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-311",
       "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-33",
+      "Artículo 33. Ámbito temporal."
     ]
   ],
   "anticipos": [
@@ -35693,6 +35765,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-210",
       "Artículo 210."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-68",
+      "Artículo 68. Sanciones."
     ]
   ],
   "analogica": [
@@ -36285,6 +36363,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-65",
+      "Artículo 65. Principios generales."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-37",
+      "Artículo 37. De la inspección de servicios sanitarios y"
     ]
   ],
   "anualidades": [
@@ -38277,6 +38367,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "analogas": [
@@ -47447,6 +47543,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-132-3",
       "Artículo 132 nonies."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-115",
+      "Artículo 115. Formas de obtención del suelo destinado a"
+    ],
+    [
+      "BOE-A-2015-3183",
+      "title2",
+      "art-3",
+      "Artículo 3. Presidente en funciones y Presidente sustit"
     ]
   ],
   "analogo": [
@@ -48501,6 +48609,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Temporalidad de los créditos."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-29",
+      "Artículo 29. Gestión de ayudas y subvenciones a la inve"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title4",
+      "art-32",
+      "Artículo 32. Objetivos del Plan de ciencia, tecnología "
     ]
   ],
   "anticipado": [
@@ -49525,6 +49645,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de vías pecuarias."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "anonimas": [
@@ -50669,6 +50795,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-128",
       "Artículo 128. Estatuto profesional."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "anticipo": [
@@ -54117,6 +54255,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title6",
+      "art-67",
+      "Artículo 67. Control y vigilancia."
     ]
   ],
   "analizadas": [
@@ -54539,6 +54683,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-248",
       "Artículo 248. Procedimiento previo a las convocatorias "
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-45",
+      "Artículo 45. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-9",
+      "Artículo 9. El estudio previo de iniciación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-19",
+      "Artículo 19. Estadística y estudios."
     ]
   ],
   "antieconomica": [
@@ -54637,6 +54799,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-83",
       "Artículo 83. Rescate de las concesiones."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-43",
+      "Artículo 43. Rescate."
     ]
   ],
   "anulables": [
@@ -55131,6 +55299,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-30",
       "Artículo 30. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-49",
+      "Artículo 49. Declaración de lesividad de actos anulable"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-75",
+      "Artículo 75. Reintegros y pagos indebidos."
     ]
   ],
   "anormalmente": [
@@ -55897,6 +56077,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-83",
+      "Artículo 83. Avance de planeamiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-107",
+      "Artículo 107. Revisión del programa de actuación."
     ]
   ],
   "anadido": [
@@ -59661,6 +59853,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-55",
       "Artículo 55. Acceso y uso de la historia clínica por lo"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de la persona denunciante."
     ]
   ],
   "anualizado": [
@@ -60175,6 +60373,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-35",
       "Artículo 35. Documentación de los planes directores de "
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-28-ter",
+      "Artículo 28 ter. Memoria de Análisis de Impacto Normati"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la ordenación y de "
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-5",
+      "Artículo 5. Fomento de la cultura de la transparencia."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión del personal."
     ]
   ],
   "antiguedades": [
@@ -61327,6 +61549,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento de aprobación del gasto y de"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-89",
+      "Artículo 89. Cobertura presupuestaria de los gastos der"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-25",
+      "Artículo 25. Venta de viviendas terminadas."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-26",
+      "Artículo 26. Información sobre la actividad subvenciona"
     ]
   ],
   "anticipadas": [
@@ -61803,6 +62043,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-65",
       "Artículo 65. Sanciones por infracciones leves."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-23",
+      "Artículo 23. Garantía de devolución de cantidades antic"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-24",
+      "Artículo 24. Aplicación de las cantidades anticipadas p"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "anomalo": [
@@ -62203,6 +62461,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-9",
+      "Artículo 9. Los departamentos de la Administración de l"
     ]
   ],
   "anadidos": [
@@ -62445,6 +62709,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-257",
       "Artículo 257. Puesto de Tesorero."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-52",
+      "Artículo 52. Modelos de intervención."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-52",
+      "Artículo 52. Actuaciones en materia de inclusión social"
     ]
   ],
   "anticonceptivos": [
@@ -63115,6 +63397,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title13",
       "art-65",
       "Artículo 65. Contenido del régimen simplificado."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "anatomia": [
@@ -64103,6 +64391,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Concepto de pequeña empresa y de microempr"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-31",
+      "Artículo 31. Deducciones generales."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-50",
+      "Artículo 50. Ejecución de los trabajos técnicos."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "anadirla": [
@@ -64111,6 +64417,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-137",
       "Artículo 137. La base imponible."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-39",
+      "Artículo 39. Funciones del inspector."
     ]
   ],
   "analitica": [
@@ -64785,6 +65097,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-75",
       "Artículo 75. Fines de la contabilidad pública."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias de la Intervención General d"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-112",
+      "Artículo 112. Contenido y características de los proces"
     ]
   ],
   "angulo": [
@@ -64991,6 +65315,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-546-10",
       "Artículo 546-10. Luces, vistas y ventanas."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "andorra": [
@@ -66363,6 +66693,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. De la actuación de las entidades mediadora"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-26",
+      "Artículo 26. Efectos de la inscripción y anotación prev"
     ]
   ],
   "antiguos": [
@@ -66971,6 +67307,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-76",
       "Artículo 76. Prestaciones y financiación que no integra"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-24",
+      "Artículo 24. Normas en materia de conservación y reprod"
     ]
   ],
   "andalucia": [
@@ -68049,6 +68391,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-49-ter",
       "Artículo 49 ter. Tratamiento de datos personales en la "
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-93",
+      "Artículo 93. Registro de personal de la Administración "
     ]
   ],
   "anularse": [
@@ -68193,6 +68541,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-54",
+      "Artículo 54. Criterios generales de intervención del pr"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de conservación."
     ]
   ],
   "anunciada": [
@@ -68579,6 +68939,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "anuncie": [
@@ -69429,6 +69795,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-115",
       "Artículo 115. Extinción. Activo y pasivo sobrevenidos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-147",
+      "Artículo 147. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-148",
+      "Artículo 148. Efectos del acuerdo aprobatorio de la rep"
     ]
   ],
   "animacion": [
@@ -70899,6 +71277,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-36",
       "Artículo 36. Disciplina social."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del servicio público en materia"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-12",
+      "Artículo 12. Exención del pago del canon del agua y del"
     ]
   ],
   "ancianidad": [
@@ -71901,6 +72291,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-33",
       "Artículo 33. La responsabilidad social por la salud."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance de la función fiscalizadora."
     ]
   ],
   "anticipen": [
@@ -72355,6 +72757,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4-ter",
       "Artículo 4 ter. Protección de la integridad de la funci"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-ter",
+      "Artículo 51 ter. El Sistema autonómico de integridad in"
     ]
   ],
   "antarticas": [
@@ -73953,6 +74361,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-65",
       "Artículo 65. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-87",
+      "Artículo 87. Definición y naturaleza del patrimonio arq"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo rústico."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-40",
+      "Artículo 40. Contenido."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-44",
+      "Artículo 44. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-173",
+      "Artículo 173. La situación de asimilado a fuera de orde"
     ]
   ],
   "anomalas": [
@@ -74865,6 +75303,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-50",
+      "Artículo 50. Atención primaria."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-28",
+      "Artículo 28. Empoderamiento de las mujeres del mundo ru"
     ]
   ],
   "anonimizar": [
@@ -76131,6 +76581,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-25",
       "Artículo 25. Regla general y reglas especiales de valor"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-16",
+      "Artículo 16. Extinción de deudas por compensación."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Infracciones leves en materia de salud"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42-bis",
+      "Artículo 42 bis. Infracciones graves en materia de salu"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-43-bis",
+      "Artículo 43 bis. Infracciones muy graves en materia de "
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-12",
+      "Artículo 12. Exención del pago del canon del agua y del"
     ]
   ],
   "andamios": [
@@ -76581,6 +77061,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 2/2015, de 29 de ab"
     ]
   ],
   "antieconomicos": [
@@ -76777,6 +77263,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-50",
       "Artículo 50. Generaciones de crédito y anulaciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-47",
+      "Artículo 47. Compromisos de gasto de carácter pluri­anu"
     ]
   ],
   "analiticos": [
@@ -77565,6 +78057,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-173",
       "Artículo 173. Tipificación y sanción de infracciones gr"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-27",
+      "Artículo 27. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-80",
+      "Artículo 80. Base imponible."
     ]
   ],
   "analcoholica": [
@@ -78613,6 +79117,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-21",
       "Artículo 21. Enajenación y destrucción."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1990-16902",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "antepuestos": [
@@ -79195,6 +79711,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-7-2",
       "Artículo 7. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-23",
+      "Artículo 23. Prohibiciones."
     ]
   ],
   "anulando": [
@@ -79663,6 +80185,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-39",
+      "Artículo 39. Principios generales."
     ]
   ],
   "antivertido": [
@@ -79823,6 +80351,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-5",
       "Artículo 5. Sistema de garantías."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-23",
+      "Artículo 23. Garantía de devolución de cantidades antic"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "anhidro": [
@@ -80307,6 +80853,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-54",
       "Artículo 54. Información e investigación cinegéticas."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "anadidas": [
@@ -81133,6 +81685,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-70",
       "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones en el ámbito de la salud."
     ]
   ],
   "anticipatoria": [
@@ -81497,6 +82055,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-84",
       "Artículo 84. Entidades colaboradoras de la Administraci"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-38",
+      "Artículo 38. Catálogos de Paisaje."
     ]
   ],
   "antropologico": [
@@ -81595,6 +82159,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-29",
       "Artículo 29. Plan de uso y gestión."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-19",
+      "Artículo 19. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-53",
+      "Artículo 53. Requisitos y contenido del proyecto de con"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-22",
+      "Artículo 22. Sendero de Memoria Democrática de Andalucí"
     ]
   ],
   "antenas": [
@@ -81849,6 +82431,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-77",
+      "Artículo 77. Prohibición de publicidad comercial y cond"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-80",
+      "Artículo 80. Intervenciones en entornos de bienes de in"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-153",
+      "Artículo 153. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-33",
+      "Artículo 33. Autorización de intervenciones, prohibicio"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-28",
+      "Artículo 28. Régimen de protección y conservación."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-43",
+      "Artículo 43. Base imponible."
     ]
   ],
   "anilla": [
@@ -82887,6 +83505,96 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-65",
       "Artículo 65. Competencias para el ejercicio de las pote"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo del Patrimonio Cultural de Andaluc"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title2",
+      "art-16",
+      "Artículo 16. Otras instituciones consultivas."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-19",
+      "Artículo 19. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-50",
+      "Artículo 50. Comercio de bienes muebles."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-106",
+      "Artículo 106. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-107",
+      "Artículo 107. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-109",
+      "Artículo 109. Los bienes muebles del patrimonio etnológ"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-123",
+      "Artículo 123. Bienes integrantes del patrimonio bibliog"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title6",
+      "art-124",
+      "Artículo 124. Clasificación y régimen aplicable."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title8",
+      "art-138",
+      "Artículo 138. Porcentaje destinado a la conservación, r"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title8",
+      "art-142",
+      "Artículo 142. Cesión de bienes inmuebles y muebles de t"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "andaluces": [
@@ -83117,6 +83825,54 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-26",
       "Artículo 26. Fomento de los festivales andaluces."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-14",
+      "Artículo 14. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-22",
+      "Artículo 22. Bibliotecas municipales."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividades y fines de la ordenación territ"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title5",
+      "art-41",
+      "Artículo 41. Del grupo de trabajo o comisión independie"
     ]
   ],
   "andaluza": [
@@ -83455,6 +84211,276 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de las personas prestadoras del serv"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisiones andaluzas del patrimonio cultur"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title2",
+      "art-14",
+      "Artículo 14. Comisiones Provinciales de Patrimonio Cult"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-42",
+      "Artículo 42. Tramitación de propuestas de candidaturas "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-46",
+      "Artículo 46. Tramitación de candidaturas a patrimonio c"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-110",
+      "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-119",
+      "Artículo 119. Protección del patrimonio industrial."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-123",
+      "Artículo 123. Bienes integrantes del patrimonio bibliog"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title8",
+      "art-139",
+      "Artículo 139. Pago de deudas con bienes culturales."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title8",
+      "art-141",
+      "Artículo 141. Aceptación de herencias, donaciones y leg"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title8",
+      "art-142",
+      "Artículo 142. Cesión de bienes inmuebles y muebles de t"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-12",
+      "Artículo 12. Disolución de museos y colecciones museogr"
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-31",
+      "Artículo 31. Comisión Andaluza de Valoración de Documen"
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión del Sistema Archivístico de Andal"
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-36",
+      "Artículo 36. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-38",
+      "Artículo 38. Los archivos de oficina."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-43",
+      "Artículo 43. Archivos centrales."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-44",
+      "Artículo 44. Archivos provinciales intermedios."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-45",
+      "Artículo 45. El Archivo General de Andalucía."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-48",
+      "Artículo 48. Los archivos de la Administración de Justi"
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title4",
+      "art-60",
+      "Artículo 60. El Sistema de Información de Archivos de l"
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title5",
+      "art-62",
+      "Artículo 62. Derecho de acceso a los documentos de titu"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-43",
+      "Artículo 43. Depósito patrimonial obligatorio."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividades y fines de la ordenación territ"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title7",
+      "art-63",
+      "Artículo 63. Especial protección."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title8",
+      "art-67",
+      "Artículo 67. Especial protección."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title9",
+      "art-73",
+      "Artículo 73. Bienes integrantes del Patrimonio Bibliogr"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title11",
+      "art-86",
+      "Artículo 86. Dación en pago."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title11",
+      "art-89",
+      "Artículo 89. Cesión de inmuebles de titularidad autonóm"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title12",
+      "art-98",
+      "Artículo 98. Comisiones Andaluzas de Bienes Culturales."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title12",
+      "art-99",
+      "Artículo 99. Comisiones Provinciales de Patrimonio Hist"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title5",
+      "art-41",
+      "Artículo 41. Del grupo de trabajo o comisión independie"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-3",
+      "Artículo 3. Personal con legislación específica."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title3",
+      "art-38",
+      "Artículo 38. Permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-150",
+      "Artículo 150. Excedencia voluntaria por agrupación fami"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-151",
+      "Artículo 151. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title13",
+      "art-179",
+      "Artículo 179. Comisión de Coordinación del Empleo Públi"
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title2",
+      "art-15",
+      "Artículo 15. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title3",
+      "art-19",
+      "Artículo 19. Unidades de Investigación de la Dehesa."
     ]
   ],
   "andaluzas": [
@@ -84231,6 +85257,132 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-68",
       "Artículo 68. El personal inspector."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisiones andaluzas del patrimonio cultur"
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title1",
+      "art-7",
+      "Artículo 7. Promoción de las tecnologías de la informac"
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title4",
+      "art-55",
+      "Artículo 55. Aplicación de la gestión documental en los"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo Andaluz de Bibliotecas y Centros d"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-14",
+      "Artículo 14. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-24",
+      "Artículo 24. Normas en materia de conservación y reprod"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-34",
+      "Artículo 34. Plan de Servicios Bibliotecarios de Andalu"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-35",
+      "Artículo 35. Cooperación económica y técnica."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-38",
+      "Artículo 38. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title12",
+      "art-96",
+      "Artículo 96. Consejo Andaluz del Patrimonio Histórico."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title12",
+      "art-98",
+      "Artículo 98. Comisiones Andaluzas de Bienes Culturales."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-16",
+      "Artículo 16. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-17",
+      "Artículo 17. Día de recuerdo y homenaje a las víctimas "
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-30",
+      "Artículo 30. Difusión e interpretación."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title5",
+      "art-41",
+      "Artículo 41. Del grupo de trabajo o comisión independie"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title6",
+      "art-47",
+      "Artículo 47. Actuaciones en materia de enseñanza."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title6",
+      "art-49",
+      "Artículo 49. Colaboración con las entidades locales."
     ]
   ],
   "anotando": [
@@ -85107,6 +86259,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "anada": [
@@ -86061,6 +87219,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-26",
       "Artículo 26. Procedimiento de defensa de los derechos e"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title1",
+      "art-3",
+      "Artículo 3. Bibliotecas y centros de documentación. Def"
     ]
   ],
   "antropogenicos": [
@@ -86565,6 +87729,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-20",
       "Artículo 20. Titulaciones de acceso a las escalas del c"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-116",
+      "Artículo 116. Planes de salvaguardia de bienes de inter"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title7",
+      "art-134",
+      "Artículo 134. Intérpretes del patrimonio."
     ]
   ],
   "anualizados": [
@@ -87441,6 +88617,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-64",
       "Artículo 64. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-156",
+      "Artículo 156. Restablecimiento de la legalidad frente a"
     ]
   ],
   "anualizadas": [
@@ -88293,6 +89475,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Comité de Coordinación."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-5",
+      "Artículo 5. Fomento de la cultura de la transparencia."
     ]
   ],
   "antropozoonosis": [
@@ -89201,6 +90389,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-48",
       "Artículo 48. Municipios de más de 15.000 habitantes."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-39",
+      "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-7",
+      "Artículo 7. Mapas de localización de restos."
     ]
   ],
   "anticipe": [
@@ -89233,6 +90433,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-47",
       "Artículo 47. Régimen económico de la delegación."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-116",
+      "Artículo 116. Ocupación y expropiación de los terrenos "
     ]
   ],
   "anonimo": [
@@ -89379,6 +90585,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
     ]
   ],
   "antropologicos": [
@@ -89423,6 +90635,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-28",
+      "Artículo 28. Régimen de protección y conservación."
     ]
   ],
   "anomalos": [
@@ -89929,6 +91147,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Objetivos en el ámbito de la producción fo"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-13",
+      "Artículo 13. Análisis de riesgos."
     ]
   ],
   "antella": [
@@ -91069,6 +92299,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Transparencia en las decisiones y actuacio"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-19",
+      "Artículo 19. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-21",
+      "Artículo 21. Información de relevancia jurídica."
     ]
   ],
   "antisocial": [
@@ -91153,6 +92395,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-74",
+      "Artículo 74. Modificación del Decreto 291/2001, de 8 de"
     ]
   ],
   "anulatoria": [
@@ -91285,6 +92533,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación de los artículos 19 y 20 del "
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-46",
+      "Artículo 46. Cuota tributaria."
     ]
   ],
   "antefirma": [
@@ -91403,6 +92657,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivos de calidad."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-93",
+      "Artículo 93. Registro de personal de la Administración "
     ]
   ],
   "antropica": [
@@ -91493,6 +92753,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-13",
       "Artículo 13. Participación y representación en órganos "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-46",
+      "Artículo 46. Temporalidad de los créditos."
     ]
   ],
   "anastomosado": [
@@ -91529,6 +92795,282 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-53",
       "Artículo 53. Sistema de archivo de la Oficina de Buenas"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones de los agentes de e"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de actuación de la Oficina."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-6",
+      "Artículo 6. Función de prevención."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-7",
+      "Artículo 7. Función de investigación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-8",
+      "Artículo 8. Función de evaluación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-9",
+      "Artículo 9. Función de protección."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-10",
+      "Artículo 10. Límites."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-11",
+      "Artículo 11. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-12",
+      "Artículo 12. Buzón."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-13",
+      "Artículo 13. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-14",
+      "Artículo 14. Iniciación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-17",
+      "Artículo 17. Denuncias y comunicaciones."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-18",
+      "Artículo 18. Supuestos de no tramitación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-19",
+      "Artículo 19. Acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-20",
+      "Artículo 20. Tramitación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-21",
+      "Artículo 21. Caducidad."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-22",
+      "Artículo 22. Reserva de datos."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-23",
+      "Artículo 23. Resolución."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de la persona denunciante."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title3",
+      "art-26",
+      "Artículo 26. Cámara de Comptos y Defensor del Pueblo de"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title3",
+      "art-27",
+      "Artículo 27. El Parlamento de Navarra."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title3",
+      "art-28",
+      "Artículo 28. Otros organismos."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title3",
+      "art-29",
+      "Artículo 29. Sociedad Civil."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title4",
+      "art-30",
+      "Artículo 30. Memoria anual."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title4",
+      "art-31",
+      "Artículo 31. Rendición de cuentas a la ciudadanía."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-33",
+      "Artículo 33. Elección, nombramiento, incompatibilidades"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-34",
+      "Artículo 34. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-35",
+      "Artículo 35. Cese."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-36",
+      "Artículo 36. Funciones de la dirección de la Oficina de"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-37",
+      "Artículo 37. Del nombramiento, principios, incompatibil"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-38",
+      "Artículo 38. Inspectores."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-40",
+      "Artículo 40. Formador/Asesor."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-41",
+      "Artículo 41. Funciones del formador."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-42",
+      "Artículo 42. Personal de la Oficina."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-43",
+      "Artículo 43. Presupuesto y contabilidad."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-44",
+      "Artículo 44. Contrataciones externas."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-46",
+      "Artículo 46. Formación y prevención."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-49",
+      "Artículo 49. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencia sancionadora y procedimiento."
     ]
   ],
   "angustifolius": [
@@ -91699,6 +93241,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-27",
       "Artículo 27. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-38",
+      "Artículo 38. Catálogos de Paisaje."
     ]
   ],
   "antiterrorista": [
@@ -93343,6 +94891,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Autorización y registro."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "antirradar": [
@@ -93573,6 +95127,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-43",
       "Artículo 43. Derecho a un espacio personalizado."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-37",
+      "Artículo 37. Derecho a un espacio personalizado."
     ]
   ],
   "antirreglamentarios": [
@@ -94261,6 +95821,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-115",
+      "Artículo 115. Las comunidades portadoras."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-118",
+      "Artículo 118. Clasificación del patrimonio industrial."
     ]
   ],
   "anciano": [
@@ -94633,6 +96205,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-28",
       "Artículo 28. Universidades e investigación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ],
   "androcentrista": [
@@ -94829,6 +96407,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-111",
+      "Artículo 111. Instrumentos específicos de documentación"
     ]
   ],
   "antropizados": [
@@ -95011,6 +96595,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-49",
       "Artículo 49. Investigación en ciencias de la salud."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "anularlo": [
@@ -95667,6 +97257,58 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2002-14840",
+      "title2",
+      "art-13",
+      "Artículo 13. El Archivo de la Comunidad Autónoma de Can"
+    ]
+  ],
+  "anali": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-113",
+      "Artículo 113. Fines de la contabilidad del sector públi"
+    ]
+  ],
+  "anua": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-122",
+      "Artículo 122. Contenido de las cuentas anuales del rest"
+    ]
+  ],
+  "anterio": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
+    ]
+  ],
+  "antropologos": [
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-97",
+      "Artículo 97. Dirección y equipo de la actividad arqueol"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title5",
+      "art-41",
+      "Artículo 41. Del grupo de trabajo o comisión independie"
+    ]
+  ],
+  "anegadas": [
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-106",
+      "Artículo 106. Naturaleza y régimen jurídico."
     ]
   ]
 };

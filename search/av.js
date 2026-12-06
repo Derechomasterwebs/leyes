@@ -4033,6 +4033,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title14",
       "art-138",
       "Artículo 138. Protección de los recursos genéticos pesq"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos de las personas voluntarias."
     ]
   ],
   "avocacion": [
@@ -4257,6 +4263,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-104",
       "Artículo 104. Régimen jurídico de la avocación."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title2",
+      "art-17",
+      "Artículo 17. Irrenunciabilidad de la competencia."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title2",
+      "art-23",
+      "Artículo 23. Avocación."
     ]
   ],
   "avocado": [
@@ -4465,6 +4483,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-103",
       "Artículo 103. Avocación."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title2",
+      "art-23",
+      "Artículo 23. Avocación."
     ]
   ],
   "avalada": [
@@ -4803,6 +4827,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title11",
       "art-376",
       "Artículo 376. Designación en atención al número de voto"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-107",
+      "Artículo 107. De los avales prestados por sociedades me"
     ]
   ],
   "avalados": [
@@ -5153,6 +5183,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de Financiación, Aseguramiento y"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-103",
+      "Artículo 103. Competencias para autorizar, otorgar y fo"
     ]
   ],
   "avanza": [
@@ -5547,6 +5583,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-7",
       "Artículo 7. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-107",
+      "Artículo 107. De los avales prestados por sociedades me"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title3",
+      "art-8",
+      "Artículo 8. La fase de ejecución de las obras de constr"
     ]
   ],
   "avalar": [
@@ -6375,6 +6423,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-105",
+      "Artículo 105. Naturaleza de los derechos derivados de l"
     ]
   ],
   "avances": [
@@ -10787,6 +10841,54 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Misión y funciones."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title6",
+      "art-46",
+      "Artículo 46. Colaboración en investigación y divulgació"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-34",
+      "Artículo 34. Intervenciones públicas sobre actividades,"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-65",
+      "Artículo 65. Desarrollo territorial de la Estrategia ga"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-23",
+      "Artículo 23. Presupuestos con perspectiva de género."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "averiguacion": [
@@ -11473,6 +11575,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-61",
+      "Artículo 61. Iniciación."
     ]
   ],
   "avenidas": [
@@ -13207,6 +13315,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-58",
       "Artículo 58. Biocombustibles."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "avisar": [
@@ -13559,6 +13673,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-12",
       "Artículo 12. Acuerdo de justiprecio."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-123",
+      "Artículo 123. Justiprecio y pago en especie, órgano com"
     ]
   ],
   "avenamiento": [
@@ -13933,6 +14053,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-133",
       "Artículo 133. Actas de inspección."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title5",
+      "art-52",
+      "Artículo 52. Colaboración con la inspección de protecci"
     ]
   ],
   "averiguar": [
@@ -14229,6 +14355,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-154",
       "Artículo 154. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones ilegales."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones ilegales."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title5",
+      "art-46",
+      "Artículo 46. Actuaciones ilegales."
     ]
   ],
   "avalistas": [
@@ -15409,6 +15553,72 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-33",
       "Artículo 33. Obligaciones ante la Administración audiov"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-37",
+      "Artículo 37. El Centro de Atención de Emergencias."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-quater",
+      "Artículo 38 quater. Protección de la salud pública a tr"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-19",
+      "Artículo 19. Bases de reestructuración parcelaria."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-30",
+      "Artículo 30. Encuesta previa al acuerdo de reestructura"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-41",
+      "Artículo 41. Tramitación de la documentación."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-42",
+      "Artículo 42. Comunicaciones y avisos a las personas int"
     ]
   ],
   "avisado": [
@@ -18565,6 +18775,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-48",
       "Artículo 48. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "averiada": [
@@ -19677,6 +19893,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-31",
       "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title9",
+      "art-80",
+      "Artículo 80. Determinación de las zonas de actuación in"
     ]
   ],
   "avancen": [
@@ -19721,6 +19943,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-141",
       "Artículo 141. Atención educativa inclusiva."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-27",
+      "Artículo 27. Empoderamiento y participación social de l"
     ]
   ],
   "avisador": [

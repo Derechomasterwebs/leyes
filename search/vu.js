@@ -751,6 +751,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-177",
       "Artículo 177."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-7",
+      "Artículo 7. Invalidez de los instrumentos de ordenación"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-158",
+      "Artículo 158. Competencias de los Municipios y de la Co"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-217",
+      "Artículo 217. Definición."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-218",
+      "Artículo 218. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2002-14840",
+      "title4",
+      "art-36",
+      "Artículo 36. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title7",
+      "art-44",
+      "Artículo 44. Potestad reglamentaria."
     ]
   ],
   "vulnerar": [
@@ -1323,6 +1359,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-31",
+      "Artículo 31. Principio de jerarquía e inderogabilidad s"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title7",
+      "art-44",
+      "Artículo 44. Potestad reglamentaria."
     ]
   ],
   "vulnerado": [
@@ -1637,6 +1691,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la información de las personas u"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-166",
+      "Artículo 166. Relación con el orden jurisdiccional pena"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-124",
+      "Artículo 124. Principios generales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-220",
+      "Artículo 220. Personas responsables."
     ]
   ],
   "vuelva": [
@@ -2029,6 +2101,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-59",
       "Artículo 59. Declaración de utilidad pública del derrib"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title13",
+      "art-84",
+      "Artículo 84. Principios del régimen disciplinario."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
     ]
   ],
   "vulnera": [
@@ -2121,6 +2211,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-117",
       "Artículo 117. Remisión de actuaciones."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-45",
+      "Artículo 45. Limitaciones al ejercicio de actividades p"
     ]
   ],
   "vulneracion": [
@@ -3187,6 +3283,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-87",
       "Artículo 87. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones leves."
     ]
   ],
   "vulnerables": [
@@ -7839,6 +7941,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas sobre el patrimonio cultural."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas tributarias y de compensación de l"
     ]
   ],
   "vulnere": [
@@ -8183,6 +8297,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-25",
       "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-115",
+      "Artículo 115. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title7",
+      "art-68",
+      "Artículo 68. Régimen jurídico."
     ]
   ],
   "vuelvan": [
@@ -9137,6 +9269,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-52",
       "Artículo 52. Derecho a la educación y garantías para la"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-39",
+      "Artículo 39. Objeto y finalidad."
     ]
   ],
   "vui": [
@@ -9891,6 +10029,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-67",
       "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-166",
+      "Artículo 166. Responsables de las infracciones."
     ]
   ],
   "vuelto": [

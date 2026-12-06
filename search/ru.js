@@ -2129,6 +2129,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación parcial de la Ley 20/1998, de"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title6",
+      "art-30",
+      "Artículo 30. Plan de Voluntariado de Navarra."
     ]
   ],
   "ruct": [
@@ -5753,6 +5759,72 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title11",
       "art-271",
       "Artículo 271. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-65",
+      "Artículo 65. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-152",
+      "Artículo 152. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-154",
+      "Artículo 154. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-146",
+      "Artículo 146. Situación legal de ruina urbanística."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-161",
+      "Artículo 161. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-37",
+      "Artículo 37. Expedientes de ruina."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-186",
+      "Artículo 186. Objeto."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-199",
+      "Artículo 199. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-200",
+      "Artículo 200. Obligación de edificar."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-201",
+      "Artículo 201. Registro de Solares."
     ]
   ],
   "ruptura": [
@@ -6259,6 +6331,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-15",
+      "Artículo 15. Deberes."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-41-ter",
+      "Artículo 41 ter. Infracciones leves en materia de viole"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-27",
+      "Artículo 27. Empoderamiento y participación social de l"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-35",
+      "Artículo 35. Educación profesional."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-49",
+      "Artículo 49. Corresponsabilidad."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title3",
+      "art-16",
+      "Artículo 16. Trabajo por cuenta ajena."
     ]
   ],
   "ruinosas": [
@@ -6309,6 +6423,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-31",
       "Artículo 31. Determinaciones de la ordenación de los en"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-136",
+      "Artículo 136. Ejecución mediante sustitución por incump"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-146",
+      "Artículo 146. Situación legal de ruina urbanística."
     ]
   ],
   "rustica": [
@@ -7043,6 +7169,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-21",
+      "Artículo 21. Actuaciones ordinarias."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-137",
+      "Artículo 137. Actos sujetos a licencia urbanística muni"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-7",
+      "Artículo 7. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-58",
+      "Artículo 58. Derechos de los propietarios en suelo urba"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title7",
+      "art-72",
+      "Artículo 72. División y segregación de fincas de reempl"
     ]
   ],
   "rusticos": [
@@ -7813,6 +7975,54 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-83",
       "Artículo 83. Rentas imputables."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos y deberes de la propiedad del sue"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-35",
+      "Artículo 35. Principios básicos para la ordenación del "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-158",
+      "Artículo 158. Competencias de los Municipios y de la Co"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-161",
+      "Artículo 161. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-13-ter",
+      "Artículo 13 ter. Deducciones en la cuota del impuesto s"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-40",
+      "Artículo 40. Los suelos de núcleo rural en el proceso d"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title7",
+      "art-72",
+      "Artículo 72. División y segregación de fincas de reempl"
     ]
   ],
   "ruedas": [
@@ -10389,6 +10599,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title11",
       "art-122-bis",
       "Artículo 122 bis. Objeto de las agrupaciones forestales"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-7",
+      "Artículo 7. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-16",
+      "Artículo 16. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-95",
+      "Artículo 95. Responsabilidad."
     ]
   ],
   "ruinas": [
@@ -10433,6 +10679,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-59",
       "Artículo 59. Declaración de utilidad pública del derrib"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-16",
+      "Artículo 16. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
     ]
   ],
   "rubricas": [
@@ -11241,6 +11499,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-60",
       "Artículo 60. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title4",
+      "art-80",
+      "Artículo 80. Competencias de la Administración local."
     ]
   ],
   "rumania": [
@@ -11373,6 +11637,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-58",
       "Artículo 58. Intervenciones arqueológicas."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-21",
+      "Artículo 21. Entornos de protección subsidiarios."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-90",
+      "Artículo 90. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-93",
+      "Artículo 93. Actividades arqueológicas sometidas a auto"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-52",
+      "Artículo 52. Autorizaciones de actividades arqueológica"
     ]
   ],
   "ruralidad": [
@@ -11393,6 +11681,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-42",
       "Artículo 42. Protección civil."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-52",
+      "Artículo 52. Actuaciones en materia de inclusión social"
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos."
     ]
   ],
   "russvi": [
@@ -11421,6 +11727,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title15",
       "art-389",
       "Artículo 389."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-132",
+      "Artículo 132. Derechos de tanteo y retracto. Delimitaci"
     ]
   ],
   "rusia": [
@@ -11679,6 +11991,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title11",
       "art-271",
       "Artículo 271. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title7",
+      "art-199",
+      "Artículo 199. Declaración de ruina."
     ]
   ],
   "rubricados": [
@@ -11879,6 +12197,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-61",
       "Artículo 61. Deducción por la realización de actividade"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-8",
+      "Artículo 8. Función de evaluación."
     ]
   ],
   "rutinarios": [
@@ -12637,6 +12961,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-42",
       "Artículo 42. Robotización de los procedimientos adminis"
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-42",
+      "Artículo 42. Inteligencia artificial y robotización apl"
     ]
   ],
   "ruices": [
@@ -13173,6 +13503,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-57",
       "Artículo 57. Sostenibilidad e integración paisajística."
+    ]
+  ],
+  "ruralidades": [
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y actuaciones."
     ]
   ]
 };

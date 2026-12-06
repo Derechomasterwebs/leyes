@@ -1059,6 +1059,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-7",
+      "Artículo 7. Mapas de localización de restos."
     ]
   ],
   "western": [

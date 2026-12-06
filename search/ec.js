@@ -8515,6 +8515,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-40",
       "Artículo 40. Ayudas que no se integran en la base impon"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-5",
+      "Artículo 5. La Hacienda Pública autonómica. Concepto."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-67",
+      "Artículo 67. Principios de funcionamiento de la gestión"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-151",
+      "Artículo 151. Contenido del control financiero perma­ne"
     ]
   ],
   "ecologicas": [
@@ -9015,6 +9033,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-46-bis",
       "Artículo 46 bis. Planes de gestión de especies cinegéti"
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos específicos de los Planes de Gest"
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de fomento."
     ]
   ],
   "ecologicos": [
@@ -10217,6 +10247,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2002-14840",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido del Patrimonio Documental."
     ]
   ],
   "eclesiastica": [
@@ -13369,6 +13405,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Misión y funciones."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title6",
+      "art-39",
+      "Artículo 39. Red Navarra del voluntariado."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los agentes de ejecución de"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-11",
+      "Artículo 11. Entidades singulares: agentes de dinamizac"
     ]
   ],
   "ecr": [
@@ -15135,6 +15189,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-80",
       "Artículo 80. Las entidades colaboradoras de certificaci"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "ecoturisticas": [
@@ -16119,6 +16179,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ecogeograficos": [
@@ -16327,6 +16393,42 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-63",
+      "Artículo 63. Programa de actuación plurianual."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-66",
+      "Artículo 66. Convenios con la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias de la Intervención General d"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-120",
+      "Artículo 120. Formulación de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-127",
+      "Artículo 127. Remisión de información al Parlamento de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-161",
+      "Artículo 161. Auditoría de cumplimiento."
     ]
   ],
   "ecotoxicologica": [
@@ -16935,6 +17037,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de simplificación administrativa."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de simplificación administrativa."
     ]
   ],
   "ecoeficientes": [
@@ -17047,6 +17155,22 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-15",
       "Artículo 15. Impugnación."
+    ]
+  ],
+  "ecosistemicas": [
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividades y fines de la ordenación territ"
+    ]
+  ],
+  "ecolo": [
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
     ]
   ]
 };

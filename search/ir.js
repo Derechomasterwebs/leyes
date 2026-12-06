@@ -391,6 +391,48 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-29",
       "Artículo 29. Sanciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-153",
+      "Artículo 153. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-154",
+      "Artículo 154. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title7",
+      "art-71",
+      "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-123",
+      "Artículo 123. Prescripción."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-109",
+      "Artículo 109. Infracciones graves."
     ]
   ],
   "iran": [
@@ -3469,6 +3511,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-68",
       "Artículo 68. Criterios generales."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-58",
+      "Artículo 58. Ejercicio de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title12",
+      "art-166",
+      "Artículo 166. Principios de la potestad disciplinaria."
     ]
   ],
   "irregulares": [
@@ -3843,6 +3897,90 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-56",
       "Artículo 56. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-39",
+      "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de nueva urbanización."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-70",
+      "Artículo 70. Los Planes Especiales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-142",
+      "Artículo 142. Acceso a los servicios por las empresas s"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-173",
+      "Artículo 173. La situación de asimilado a fuera de orde"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-174",
+      "Artículo 174. Efectos de la declaración de asimilado a "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-175",
+      "Artículo 175. Plan Especial de adecuación ambiental y t"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-176",
+      "Artículo 176. Incorporación al planeamiento urbanístico"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-7",
+      "Artículo 7. Función de investigación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-14",
+      "Artículo 14. Iniciación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-23",
+      "Artículo 23. Resolución."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-41",
+      "Artículo 41. Funciones del formador."
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title2",
+      "art-14",
+      "Artículo 14. Aprobación de los informes definitivos."
     ]
   ],
   "irregularidades": [
@@ -6337,6 +6475,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-22",
       "Artículo 22. Contribuciones a planes de pensiones y par"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-41",
+      "Artículo 41. Tramitación de la documentación."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Segunda actividad por razón de edad."
     ]
   ],
   "irse": [
@@ -6631,6 +6781,54 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones del Consejo Vasco de la Competen"
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-44",
+      "Artículo 44. Actos de trámite cualificados."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-37",
+      "Artículo 37. Procedimiento para dejar sin efecto o modi"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-153",
+      "Artículo 153. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-154",
+      "Artículo 154. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title7",
+      "art-52",
+      "Artículo 52. Infracciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-56",
+      "Artículo 56. Transporte sanitario."
     ]
   ],
   "irrelevante": [
@@ -6923,6 +7121,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-110",
       "Artículo 110. Régimen de los perjuicios causados."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-171",
+      "Artículo 171. Régimen jurídico del importe de los perju"
     ]
   ],
   "irregularmente": [
@@ -7111,6 +7315,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-81",
       "Artículo 81. Definición de viviendas deshabitadas."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-234",
+      "Artículo 234. Efectos de la declaración de área de regu"
     ]
   ],
   "irrecurribles": [
@@ -7665,6 +7875,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-57",
+      "Artículo 57. Intervenciones de emergencia."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-121",
+      "Artículo 121. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title3",
+      "art-24",
+      "Artículo 24. Intervenciones de emergencia."
     ]
   ],
   "irrogarian": [
@@ -7723,6 +7951,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-99",
       "Artículo 99. Irrenunciabilidad de la competencia."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title2",
+      "art-17",
+      "Artículo 17. Irrenunciabilidad de la competencia."
     ]
   ],
   "irreducibles": [
@@ -8039,6 +8273,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-41",
+      "Artículo 41. Resolución."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title2",
+      "art-17",
+      "Artículo 17. Irrenunciabilidad de la competencia."
     ]
   ],
   "irrelevantes": [
@@ -8307,6 +8553,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-128",
       "Artículo 128. Estructura organizativa."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-171",
+      "Artículo 171. Régimen jurídico del importe de los perju"
     ]
   ],
   "irresponsables": [
@@ -8703,6 +8955,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de las personas destinatarias"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-47",
+      "Artículo 47. Declaraciones de actividades y de bienes p"
     ]
   ],
   "irrogase": [
@@ -8881,6 +9151,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-33",
       "Artículo 33. Excepciones al derecho al consentimiento i"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "irrecuperable": [
@@ -10199,6 +10475,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-13",
       "Artículo 13. Excepciones a la obligación de facilitar l"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-37",
+      "Artículo 37. Causas de inadmisión de las solicitudes."
     ]
   ],
   "irion": [
@@ -10385,6 +10667,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title12",
+      "art-168",
+      "Artículo 168. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title12",
+      "art-169",
+      "Artículo 169. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title12",
+      "art-170",
+      "Artículo 170. Faltas leves."
     ]
   ],
   "irrepartibilidad": [
@@ -10443,6 +10749,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-10-bis",
       "Artículo 10 bis. Actuaciones administrativas inmediatas"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-120",
+      "Artículo 120. Criterios para la intervención en el patr"
     ]
   ],
   "irreformable": [
@@ -10491,6 +10803,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "irvi": [
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-42",
+      "Artículo 42. Competencias y funciones del Instituto de "
     ]
   ]
 };

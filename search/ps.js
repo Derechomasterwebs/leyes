@@ -853,6 +853,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-50",
       "Artículo 50. Deberes."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title12",
+      "art-169",
+      "Artículo 169. Faltas graves."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-27",
+      "Artículo 27. Estupefacientes y psicótropos."
     ]
   ],
   "psicologicos": [
@@ -2081,6 +2099,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-20",
       "Artículo 20. Subvenciones a entidades sin ánimo de lucr"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con la prestación de"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos relacionados con grupos especiale"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-51",
+      "Artículo 51. Atención hospitalaria."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "psiquiatricos": [
@@ -3251,6 +3293,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16. Prestación psicopedagógica."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title5",
+      "art-41",
+      "Artículo 41. Del grupo de trabajo o comisión independie"
     ]
   ],
   "psicologico": [
@@ -4653,6 +4701,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho de las personas en situación de in"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones en el ámbito de la salud."
     ]
   ],
   "psiquicamente": [
@@ -5065,6 +5125,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-202",
       "Artículo 202. Disponibilidad de medios y recursos."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
     ]
   ],
   "psiquicas": [
@@ -5541,6 +5607,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-131",
       "Artículo 131. Límites a la contratación."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-115",
+      "Artículo 115. Selección de personal funcionario interin"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-7",
+      "Artículo 7. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-29",
+      "Artículo 29. Acceso al Cuerpo."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-35",
+      "Artículo 35. Definición, causas y características de la"
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-35-ter",
+      "Artículo 35 ter. Segunda actividad por disminución de a"
     ]
   ],
   "psiquicos": [
@@ -5981,6 +6077,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-27",
       "Artículo 27. Iniciación."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-153",
+      "Artículo 153. Excedencia por razón de violencia terrori"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "psicotecnicas": [
@@ -6091,6 +6199,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-80",
       "Artículo 80. Instrumentos de selección."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-29",
+      "Artículo 29. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-112",
+      "Artículo 112. Contenido y características de los proces"
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-30",
+      "Artículo 30. Pruebas selectivas para el acceso al Cuerp"
     ]
   ],
   "ps40": [
@@ -6943,6 +7069,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-55",
       "Artículo 55. Segunda actividad por razón de las condici"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-120",
+      "Artículo 120. Prolongación de la permanencia en la situ"
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "psicofisicas": [
@@ -8533,6 +8671,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos relacionados con grupos especiale"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
     ]
   ],
   "psicofisico": [
@@ -10023,6 +10173,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-15",
       "Artículo 15. Atención a la salud mental y los trastorno"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-51",
+      "Artículo 51. Atención hospitalaria."
     ]
   ],
   "psiquiatria": [
@@ -10121,6 +10277,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title3",
+      "art-18",
+      "Artículo 18. Segundo nivel."
     ]
   ],
   "psicopedagogico": [
@@ -10471,6 +10633,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-45",
       "Artículo 45. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-27",
+      "Artículo 27. Estupefacientes y psicótropos."
     ]
   ],
   "psitacidas": [
@@ -10749,6 +10917,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-68",
       "Artículo 68. Provisión de puestos de trabajo mediante c"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-112",
+      "Artículo 112. Contenido y características de los proces"
     ]
   ],
   "psicotropica": [

@@ -867,6 +867,72 @@ window.BOE_SEARCH_SHARDS["xu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title1",
+      "art-2",
+      "Artículo 2. Alcance."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-19",
+      "Artículo 19. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-23",
+      "Artículo 23. Órganos de participación social."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-24",
+      "Artículo 24. Consejo Gallego de Salud."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-27",
+      "Artículo 27. Del voluntariado."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-31",
+      "Artículo 31. Dirección del Sistema Público de Salud de "
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-33",
+      "Artículo 33. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-35",
+      "Artículo 35. Intervenciones públicas sanitarias en mate"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44",
+      "Artículo 44. Sanciones."
     ]
   ],
   "xulo": [

@@ -3283,5 +3283,29 @@ window.BOE_DESCARTADAS = {
   "BOE-A-1992-19985": {
     "fechaAct": "20260518T125729Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2014-12334": {
+    "fechaAct": "20260511T103555Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1998-15526": {
+    "fechaAct": "20260429T081418Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1998-16489": {
+    "fechaAct": "20260429T081418Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1998-12734": {
+    "fechaAct": "20260427T071548Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1999-11699": {
+    "fechaAct": "20260421T065018Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1989-2072": {
+    "fechaAct": "20260420T121017Z",
+    "motivo": "sin fecha informada"
   }
 };

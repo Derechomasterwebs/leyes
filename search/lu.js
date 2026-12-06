@@ -5975,6 +5975,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-59-octies",
       "Artículo 59 octies. Objetivos de la dirección general c"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-28",
+      "Artículo 28. Empoderamiento de las mujeres del mundo ru"
     ]
   ],
   "lugano": [
@@ -6555,6 +6561,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title3",
+      "art-28",
+      "Artículo 28. Deberes de las actuaciones de mejora."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-83",
+      "Artículo 83. Exenciones."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
     ]
   ],
   "lubricantes": [
@@ -6831,6 +6855,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-68",
+      "Artículo 68. Áreas sanitarias."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-69",
+      "Artículo 69. Distritos sanitarios."
     ]
   ],
   "luz": [
@@ -8233,6 +8269,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-63",
       "Artículo 63. Prohibiciones e incompatibilidades comunes"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducciones de carácter objetivo en la base"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title6",
+      "art-40",
+      "Artículo 40. El Registro de entidades de voluntariado."
     ]
   ],
   "luminica": [
@@ -9649,6 +9697,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-148",
       "Artículo 148. Aprendizaje-servicio."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "lusitania": [
@@ -10027,6 +10081,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-20",
       "Artículo 20. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-16",
+      "Artículo 16. Reconocimiento de las víctimas."
     ]
   ],
   "ludico": [
@@ -11351,6 +11411,20 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-76",
       "Artículo 76. Otros trastornos adictivos."
+    ]
+  ],
+  "lucion": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-96",
+      "Artículo 96. Instrumentos financieros vinculados a la D"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-147",
+      "Artículo 147. Discrepancias."
     ]
   ]
 };

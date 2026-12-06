@@ -1301,6 +1301,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas."
     ]
   ],
   "icac": [
@@ -2747,6 +2753,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title14",
       "art-139",
       "Artículo 139. Cría de especies autóctonas."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-74",
+      "Artículo 74. Exenciones."
     ]
   ],
   "iconograficos": [
@@ -2771,6 +2783,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de Financiación, Aseguramiento y"
+    ]
+  ],
+  "ictiologicos": [
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-74",
+      "Artículo 74. Exenciones."
     ]
   ]
 };

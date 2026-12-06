@@ -2509,6 +2509,54 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-131",
       "Artículo 131. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones legales."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos permitidos."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto y clases de servicios portuarios."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-111",
+      "Artículo 111. Inmovilización y retirada."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-119",
+      "Artículo 119. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-120",
+      "Artículo 120. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-121",
+      "Artículo 121. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-126",
+      "Artículo 126. Sanciones accesorias."
     ]
   ],
   "atribuido": [
@@ -7513,6 +7561,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-18",
       "Artículo 18. Prestación laboral."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "ateniendose": [
@@ -9061,6 +9115,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-65",
       "Artículo 65. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-164",
+      "Artículo 164. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-221",
+      "Artículo 221. Reglas para determinar la cuantía de las "
     ]
   ],
   "atender": [
@@ -12893,6 +12971,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-33",
       "Artículo 33. Prestaciones de servicios intra-grupo y ac"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "atribucion": [
@@ -15167,6 +15251,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-62",
+      "Artículo 62. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title6",
+      "art-67",
+      "Artículo 67. Medidas cautelares y de ejecución."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title7",
+      "art-80",
+      "Artículo 80. Incoación y medidas cautelares."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-119-bis",
+      "Artículo 119 bis. Plan gallego de prevención contra la "
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-69",
+      "Artículo 69. Circunstancias mixtas."
     ]
   ],
   "atribuir": [
@@ -17401,6 +17515,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-376",
       "Artículo 376. Designación en atención al número de voto"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title3",
+      "art-20",
+      "Artículo 20. De las personas titulares de las Consejerí"
     ]
   ],
   "atribuyen": [
@@ -18959,6 +19091,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-4-2",
       "Artículo 4. Potestades administrativas generales."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title2",
+      "art-11",
+      "Artículo 11. Órganos interadministrativos de gestión."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title12",
+      "art-95",
+      "Artículo 95. Órganos interadministrativos de gestión."
     ]
   ],
   "atendera": [
@@ -21593,6 +21737,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-128",
       "Artículo 128. Abandono de barcos, vehículos y otros obj"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-43",
+      "Artículo 43. Vinculación en los Presupuestos de la Comu"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la integridad e i"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-50",
+      "Artículo 50. Atención primaria."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-51",
+      "Artículo 51. Atención hospitalaria."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-24",
+      "Artículo 24. Aplicación de las cantidades anticipadas p"
     ]
   ],
   "atribuirle": [
@@ -22943,6 +23117,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-69",
       "Artículo 69. Facultades de la Inspección."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "atmosferico": [
@@ -25205,6 +25391,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-134",
       "Artículo 134. Claustro del profesorado."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias de la Consejería competente en"
     ]
   ],
   "atiende": [
@@ -26441,6 +26633,60 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-75",
       "Artículo 75. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-58",
+      "Artículo 58. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-59",
+      "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title7",
+      "art-75",
+      "Artículo 75. Agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title7",
+      "art-77",
+      "Artículo 77. Sanciones."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-55",
+      "Artículo 55. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-164",
+      "Artículo 164. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-112",
+      "Artículo 112. Agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title14",
+      "art-114",
+      "Artículo 114. Multas y sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-68",
+      "Artículo 68. Circunstancias atenuantes."
     ]
   ],
   "atribuible": [
@@ -27923,6 +28169,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-26",
       "Artículo 26. Modificación parcial de la Ley 12/2001, de"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan de actuación en materia social."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-5",
+      "Artículo 5. Fomento de la participación de la ciudadaní"
     ]
   ],
   "atraido": [
@@ -28467,6 +28725,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-20",
       "Artículo 20. Subvenciones a entidades sin ánimo de lucr"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios y reglas de gestión presupuesta"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-33",
+      "Artículo 33. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-47",
+      "Artículo 47. Compromisos de gasto de carácter pluri­anu"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis. Sanciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "atribuyendola": [
@@ -29909,6 +30197,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-66",
       "Artículo 66. Retribución."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ateniendo": [
@@ -32037,6 +32331,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-30-bis",
+      "Artículo 30 bis."
     ]
   ],
   "atenten": [
@@ -32669,6 +32969,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-20",
       "Artículo 20. Prohibiciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-64",
+      "Artículo 64. Expropiación forzosa."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-102",
+      "Artículo 102. Criterios de conservación del patrimonio "
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title2",
+      "art-18",
+      "Artículo 18. Expropiación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-40",
+      "Artículo 40. Medios de comunicación social."
     ]
   ],
   "atendran": [
@@ -33241,6 +33565,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-22",
       "Artículo 22. Aplicación de los principios generales de "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-65",
+      "Artículo 65. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-37",
+      "Artículo 37. Expedientes de ruina."
     ]
   ],
   "atenuando": [
@@ -33791,6 +34127,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los Proyectos Empresariales "
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones de los agentes de e"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas."
     ]
   ],
   "atlas": [
@@ -33859,6 +34213,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-64",
       "Artículo 64. Medidas de protección."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-44",
+      "Artículo 44. Bienes del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-45",
+      "Artículo 45. Requisitos de las candidaturas del patrimo"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-111",
+      "Artículo 111. Instrumentos específicos de documentación"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-7",
+      "Artículo 7. Atlas de Recursos del Sistema Andaluz de Bi"
     ]
   ],
   "atlantica": [
@@ -35513,6 +35891,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-63",
       "Artículo 63. Negocios jurídicos sobre licencias de comu"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibición de acceso al voluntariado a pe"
     ]
   ],
   "atane": [
@@ -36001,6 +36391,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-78",
       "Artículo 78. Intervención administrativa en protección "
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "atraviesen": [
@@ -36855,6 +37251,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-23",
       "Artículo 23. Otras disposiciones en materia de personal"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-33",
+      "Artículo 33. Ámbito temporal."
     ]
   ],
   "atipicas": [
@@ -37065,6 +37467,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-60",
+      "Artículo 60. Órganos competentes."
     ]
   ],
   "atendible": [
@@ -37175,6 +37583,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-65",
       "Artículo 65. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-20",
+      "Artículo 20. Las bibliotecas públicas del Estado-biblio"
     ]
   ],
   "atendiere": [
@@ -38377,6 +38791,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "atenuacion": [
@@ -38667,6 +39087,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-72",
       "Artículo 72. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-35",
+      "Artículo 35. Consejería competente en materia de protec"
     ]
   ],
   "atenderlas": [
@@ -40525,6 +40951,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-129",
       "Artículo 129. Medidas para garantizar la seguridad en l"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos permitidos."
     ]
   ],
   "atraquen": [
@@ -41147,6 +41579,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-30",
       "Artículo 30. Comisión de Cuidados."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación de la denominación ayudante t"
     ]
   ],
   "atfm": [
@@ -41839,6 +42277,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-289",
       "Artículo 289. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-68",
+      "Artículo 68. Circunstancias atenuantes."
     ]
   ],
   "atribuyo": [
@@ -42435,6 +42879,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-118",
       "Artículo 118. Terminación convencional en procedimiento"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "atipicos": [
@@ -42641,6 +43091,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-15",
       "Artículo 15. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-7",
+      "Artículo 7. Ingresos del sistema."
     ]
   ],
   "atentados": [
@@ -43269,6 +43725,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-56",
       "Artículo 56. Apoyo a la bioeconomía."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "atrezo": [
@@ -43899,6 +44361,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-142",
       "Artículo 142. Gastos diversos resarcibles."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "atanen": [
@@ -43967,6 +44435,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes de las personas usuarias de los ser"
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title2",
+      "art-19",
+      "Artículo 19. Órgano de asesoramiento, participación y c"
     ]
   ],
   "atenido": [
@@ -44001,6 +44475,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-31",
       "Artículo 31. Incautaciones de bienes y sanciones económ"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "atipico": [
@@ -47101,6 +47581,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-23",
       "Artículo 23. Derechos de las personas usuarias del taxi"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro de solicitudes de acceso."
     ]
   ],
   "atxondo": [
@@ -47117,6 +47603,22 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Patrimonio."
+    ]
+  ],
+  "atribui": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-92",
+      "Artículo 92. Operaciones relativas a la Deuda."
+    ]
+  ],
+  "atri": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-144",
+      "Artículo 144. Régimen especial de fiscalización e inter"
     ]
   ]
 };

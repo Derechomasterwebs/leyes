@@ -2315,6 +2315,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-89",
       "Artículo 89. Revocación de las autorizaciones y concesi"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-29",
+      "Artículo 29. Revocación."
     ]
   ],
   "uniformes": [
@@ -2881,6 +2887,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-15",
+      "Artículo 15. Sistema tarifario integrado."
     ]
   ],
   "unicamente": [
@@ -5581,6 +5599,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-75",
       "Artículo 75. División y unificación de las concesiones."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-36",
+      "Artículo 36. Unificación de concesiones."
     ]
   ],
   "universal": [
@@ -15541,6 +15565,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-133",
       "Artículo 133. Período de prueba para la admisión de nue"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-15",
+      "Artículo 15. Funciones del personal funcionario y labor"
     ]
   ],
   "unilaterales": [
@@ -15973,6 +16003,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-14",
       "Artículo 14. Acto de deslinde."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title1",
+      "art-12",
+      "Artículo 12. Contenido y requisitos de los convenios."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-138",
+      "Artículo 138. Proyecto de compensación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-139",
+      "Artículo 139. Procedimiento conjunto."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
     ]
   ],
   "uniendose": [
@@ -17083,6 +17137,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-29",
       "Artículo 29. Convocatoria."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title1",
+      "art-12",
+      "Artículo 12. Contenido y requisitos de los convenios."
     ]
   ],
   "uniprovinciales": [
@@ -18943,6 +19003,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-22",
       "Artículo 22. Convocatoria."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-147",
+      "Artículo 147. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title2",
+      "art-12",
+      "Artículo 12. Cese."
     ]
   ],
   "unidas": [
@@ -21175,6 +21247,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-90-bis",
       "Artículo 90 bis. Convenios singulares de vinculación."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-32",
+      "Artículo 32. Principios rectores del Sistema Público de"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-34",
+      "Artículo 34. Intervenciones públicas sobre actividades,"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title11",
+      "art-136",
+      "Artículo 136. Principios generales."
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de recuperación de las explotacio"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de recuperación en materia de indu"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores e informadores."
     ]
   ],
   "unificacion": [
@@ -21837,6 +21945,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-75",
       "Artículo 75. División y unificación de las concesiones."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de simplificación administrativa."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-36",
+      "Artículo 36. Unificación de concesiones."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-37",
+      "Artículo 37. Extinción de las concesiones."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title2",
+      "art-18",
+      "Artículo 18. Coordinación."
     ]
   ],
   "unitario": [
@@ -22951,6 +23083,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-22",
       "Artículo 22. Órgano de armonización y coordinación del "
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de la Administración de la Jun"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-41",
+      "Artículo 41. Bienes del patrimonio mundial."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-43",
+      "Artículo 43. Actuaciones en relación con los bienes del"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-44",
+      "Artículo 44. Bienes del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-46",
+      "Artículo 46. Tramitación de candidaturas a patrimonio c"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-106",
+      "Artículo 106. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-111",
+      "Artículo 111. Instrumentos específicos de documentación"
     ]
   ],
   "univocamente": [
@@ -25257,6 +25431,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-53",
       "Artículo 53. Exigibilidad de la deuda."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-138",
+      "Artículo 138. Actos sujetos a declaración responsable o"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-32",
+      "Artículo 32. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-43",
+      "Artículo 43. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto y determinaciones."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "unido": [
@@ -25901,6 +26111,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-67",
       "Artículo 67. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-32",
+      "Artículo 32. Plazo de las concesiones."
     ]
   ],
   "unipersonales": [
@@ -28411,6 +28627,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-21",
       "Artículo 21. Carrera profesional."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title2",
+      "art-9",
+      "Artículo 9. El voluntariado de protección civil."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-115",
+      "Artículo 115. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title1",
+      "art-9",
+      "Artículo 9. Uniformidad."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title1",
+      "art-15",
+      "Artículo 15. Ámbito territorial de actuación."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title2",
+      "art-18",
+      "Artículo 18. Coordinación."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title2",
+      "art-19",
+      "Artículo 19. Órgano de asesoramiento, participación y c"
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-36",
+      "Artículo 36. Deberes específicos."
     ]
   ],
   "univoca": [
@@ -29299,6 +29557,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-37",
       "Artículo 37. Accesibilidad en las edificaciones de nuev"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-22",
+      "Artículo 22. Actuaciones extraordinarias."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-52",
+      "Artículo 52. Viviendas unifamiliares autónomas en suelo"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-22",
+      "Artículo 22. Venta de viviendas en proyecto o en constr"
     ]
   ],
   "unir": [
@@ -30395,6 +30677,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-33",
       "Artículo 33. Turno libre."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-36",
+      "Artículo 36. Unificación de concesiones."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-31",
+      "Artículo 31. Convocatorias de pruebas selectivas."
     ]
   ],
   "unit": [
@@ -31643,6 +31937,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones de las bibliotecas de la Red "
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-18",
+      "Artículo 18. Observatorio de Innovación de Navarra."
     ]
   ],
   "uniran": [
@@ -31909,6 +32215,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-82",
       "Artículo 82. Formación y aprobación de la Cuenta Genera"
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-62",
+      "Artículo 62. Instrucción."
     ]
   ],
   "uniforme": [
@@ -35335,6 +35647,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-144",
       "Artículo 144. Formas de ejercicio de la guarda."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-18",
+      "Artículo 18. Naturaleza de los bienes."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-21",
+      "Artículo 21. Hecho imponible."
     ]
   ],
   "unificadas": [
@@ -36419,6 +36743,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-60",
       "Artículo 60. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-166",
+      "Artículo 166. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-34",
+      "Artículo 34. Dirección del Plan Regional sobre Drogas."
     ]
   ],
   "unifican": [
@@ -36567,6 +36903,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-31",
       "Artículo 31. Justificación de las subvenciones públicas"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-170",
+      "Artículo 170. Procedimiento sancionador."
     ]
   ],
   "unificadora": [
@@ -36765,6 +37107,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-36",
+      "Artículo 36. Unificación de concesiones."
     ]
   ],
   "unitarias": [
@@ -37187,6 +37535,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-119",
       "Artículo 119. Régimen de acceso a la prestación de los "
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "unifilar": [
@@ -37257,6 +37611,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-17",
       "Artículo 17. Categorías de los bienes inmateriales."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-44",
+      "Artículo 44. Bienes del patrimonio cultural inmaterial."
     ]
   ],
   "unificador": [
@@ -37781,6 +38141,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-36",
       "Artículo 36. Autorización de actividades relacionadas c"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-51",
+      "Artículo 51. Actividades y usos autorizables."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-52",
+      "Artículo 52. Viviendas unifamiliares autónomas en suelo"
     ]
   ],
   "uniformados": [
@@ -38063,6 +38441,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-41",
       "Artículo 41. Unificación de los títulos habilitantes."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-36",
+      "Artículo 36. Unificación de concesiones."
     ]
   ],
   "unidireccionales": [
@@ -38223,6 +38607,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title19",
       "art-42-2",
       "Artículo 42. Directrices para el fomento de la transpar"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title6",
+      "art-37",
+      "Artículo 37. La Escuela de Acción Voluntaria de Navarra"
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title7",
+      "art-43",
+      "Artículo 43. De la iniciativa legislativa."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title7",
+      "art-45",
+      "Artículo 45. Procedimiento de elaboración de los reglam"
     ]
   ],
   "unitivos": [
@@ -38451,6 +38853,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-29",
       "Artículo 29. Admisión. Normas generales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-132",
+      "Artículo 132. Sustitución del sistema de compensación."
     ]
   ],
   "uniese": [
@@ -39039,6 +39447,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-34",
       "Artículo 34. Acreditación y Registro de entidades colab"
+    ]
+  ],
+  "universa": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios y reglas de gestión presupuesta"
     ]
   ]
 };

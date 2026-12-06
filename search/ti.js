@@ -14215,6 +14215,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-24",
       "Artículo 24. Instrucción."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Infracciones leves en materia de salud"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones leves."
     ]
   ],
   "titulados": [
@@ -16527,6 +16551,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-31",
       "Artículo 31. Tipicidad y prescripción."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-58",
+      "Artículo 58. Ejercicio de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title12",
+      "art-166",
+      "Artículo 166. Principios de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-48",
+      "Artículo 48. Tipicidad."
     ]
   ],
   "tipificar": [
@@ -16727,6 +16769,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-51",
       "Artículo 51. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title6",
+      "art-45",
+      "Artículo 45. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-51",
+      "Artículo 51. Graduación de las sanciones."
     ]
   ],
   "tir": [
@@ -16759,6 +16813,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-93",
+      "Artículo 93. Operaciones a largo plazo."
     ]
   ],
   "timbre": [
@@ -17373,6 +17433,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-15",
       "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "tiendas": [
@@ -17735,6 +17801,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-36",
       "Artículo 36. Exención de las rentas obtenidas en el ext"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-25",
+      "Artículo 25. Servicios complementarios y otros usos de "
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-82",
+      "Artículo 82. Bonificaciones."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-23",
+      "Artículo 23. Prohibiciones."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "tiendan": [
@@ -18193,6 +18283,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-111",
       "Artículo 111. Tramitación de los procedimientos adminis"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title4",
+      "art-47",
+      "Artículo 47. La formación como derecho."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title5",
+      "art-38",
+      "Artículo 38. Concepto."
     ]
   ],
   "ticu": [
@@ -20121,6 +20229,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-172",
       "Artículo 172. Adjudicación del servicio."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-166",
+      "Artículo 166. Responsables de las infracciones."
     ]
   ],
   "titulizaciones": [
@@ -20891,6 +21005,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-43",
+      "Artículo 43. Políticas de empleo."
     ]
   ],
   "tipifique": [
@@ -26227,6 +26347,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-13",
       "Artículo 13. Gestión."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title1",
+      "art-14",
+      "Artículo 14. Límite salarial en el sector público empre"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-164",
+      "Artículo 164. Graduación de las sanciones."
     ]
   ],
   "ticket": [
@@ -26587,6 +26719,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-11",
       "Artículo 11. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "tipologicas": [
@@ -26703,6 +26847,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-243",
       "Artículo 243. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas de aplicación directa."
     ]
   ],
   "tipifican": [
@@ -27005,6 +27155,78 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-79",
       "Artículo 79. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-49",
+      "Artículo 49. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Infracciones leves en materia de salud"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-41-ter",
+      "Artículo 41 ter. Infracciones leves en materia de viole"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42",
+      "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42-bis",
+      "Artículo 42 bis. Infracciones graves en materia de salu"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42-ter",
+      "Artículo 42 ter. Infracciones graves en materia de viol"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-43-bis",
+      "Artículo 43 bis. Infracciones muy graves en materia de "
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-43-ter",
+      "Artículo 43 ter. Infracciones muy graves en materia de "
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "titularidades": [
@@ -27559,6 +27781,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-117",
       "Artículo 117. Organización y funcionamiento de las enti"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-92",
+      "Artículo 92. Reparcelación."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-122",
+      "Artículo 122. Relación de personas propietarias y descr"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-52",
+      "Artículo 52. Autopromotor."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido de las bases de reestructuración"
     ]
   ],
   "tireostatico": [
@@ -27657,6 +27903,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Real Decreto 2402/1985, de"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-70",
+      "Artículo 70. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-71",
+      "Artículo 71. Tipo de gravamen."
     ]
   ],
   "tigre": [
@@ -27691,6 +27949,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-50",
       "Artículo 50. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-16",
+      "Artículo 16. Extinción de deudas por compensación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-62",
+      "Artículo 62. Presupuesto de explotación y capital."
     ]
   ],
   "tipico": [
@@ -27915,6 +28185,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-286",
       "Artículo 286. Sanciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-91",
+      "Artículo 91. Información al Parlamento sobre las opera­"
     ]
   ],
   "tinglados": [
@@ -27971,6 +28247,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-25",
       "Artículo 25. Espectáculos y actividades extraordinarios"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-66",
+      "Artículo 66. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-67",
+      "Artículo 67. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-70",
+      "Artículo 70. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-71",
+      "Artículo 71. Tipo de gravamen."
     ]
   ],
   "tiro": [
@@ -28321,6 +28621,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title1",
+      "art-11",
+      "Artículo 11. Armamento."
     ]
   ],
   "titeres": [
@@ -29287,6 +29593,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-75",
+      "Artículo 75. Reintegros y pagos indebidos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-125",
+      "Artículo 125. Las cuentas económicas del sector público"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-164",
+      "Artículo 164. Auditoría de los Planes iniciales de actu"
     ]
   ],
   "ticas": [
@@ -29961,6 +30285,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Mezclas de tipos de vinos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-40",
+      "Artículo 40. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-75",
+      "Artículo 75. Reintegros y pagos indebidos."
     ]
   ],
   "timple": [
@@ -30537,6 +30873,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-33",
       "Artículo 33. Horario de los espectáculos y actividades."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-162",
+      "Artículo 162. Auditoría operativa."
     ]
   ],
   "tipomorfologia": [
@@ -30571,6 +30913,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 2/1999, de 29 de mar"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-69",
+      "Artículo 69. Determinaciones de protección de conjuntos"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title4",
+      "art-31",
+      "Artículo 31. Contenido de protección de los planes."
     ]
   ],
   "tica": [
@@ -30579,6 +30933,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-51",
       "Artículo 51. Principios generales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-30",
+      "Artículo 30. Asignación presupuestaria y objetivos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-154",
+      "Artículo 154. Definición."
     ]
   ],
   "tiquets": [
@@ -30817,6 +31183,156 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ]
+  ],
+  "titulari": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de la Hacienda Pública de la Comu­"
+    ]
+  ],
+  "tion": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos de naturaleza pública y procesos "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-113",
+      "Artículo 113. Fines de la contabilidad del sector públi"
+    ]
+  ],
+  "tidades": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de las can­"
+    ]
+  ],
+  "tiles": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-23",
+      "Artículo 23. Inembargabilidad de los bienes patrimonial"
+    ]
+  ],
+  "ticamente": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-38",
+      "Artículo 38. Prórroga de los Presupuestos Generales de "
+    ]
+  ],
+  "tivos": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-40",
+      "Artículo 40. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-67",
+      "Artículo 67. Principios de funcionamiento de la gestión"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-119",
+      "Artículo 119. Sistemas adicionales de control de obje­t"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-134",
+      "Artículo 134. Objetivos del control."
+    ]
+  ],
+  "tinguiendo": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-41",
+      "Artículo 41. Estructura de los estados de ingresos de l"
+    ]
+  ],
+  "titu": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-45",
+      "Artículo 45. Limitación de los compromisos de gasto."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-130",
+      "Artículo 130. Cuentadantes."
+    ]
+  ],
+  "tia": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-71",
+      "Artículo 71. Fases del procedimiento de la gestión de l"
+    ]
+  ],
+  "tizacion": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-97",
+      "Artículo 97. Otras operaciones relacionadas con la ins­"
+    ]
+  ],
+  "tizaran": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-98",
+      "Artículo 98. Procedimiento de concertación de operacio­"
+    ]
+  ],
+  "tizara": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-98",
+      "Artículo 98. Procedimiento de concertación de operacio­"
+    ]
+  ],
+  "tivamente": [
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-172",
+      "Artículo 172. Diligencias previas."
+    ]
+  ],
+  "tinglado": [
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-66",
+      "Artículo 66. Base imponible."
+    ]
+  ],
+  "tividades": [
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
     ]
   ]
 };

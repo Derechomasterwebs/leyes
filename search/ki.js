@@ -2451,6 +2451,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación de la Ley de Cantabria 2/2002"
     ]
   ],
   "kioto": [
@@ -3279,6 +3285,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-14",
       "Artículo 14. Criterios generales para la ordenación pai"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title5",
+      "art-48",
+      "Artículo 48. Clases de servicios de transporte a la dem"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-46",
+      "Artículo 46. Cuota tributaria."
     ]
   ],
   "kilotoneladas": [
@@ -3749,6 +3767,22 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-122",
       "Artículo 122. Determinación de la base liquidable."
+    ]
+  ],
+  "kiloequitox": [
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación de la Ley de Cantabria 2/2002"
+    ]
+  ],
+  "kioscos": [
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-70",
+      "Artículo 70. Base imponible."
     ]
   ]
 };

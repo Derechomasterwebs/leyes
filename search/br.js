@@ -1711,6 +1711,72 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-10",
+      "Artículo 10. El Espacio Digital del Gobierno Abierto."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-27",
+      "Artículo 27. Convocatorias públicas de ayuda a la I+D+i"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title4",
+      "art-32",
+      "Artículo 32. Objetivos del Plan de ciencia, tecnología "
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Navarro de Igualdad."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-27",
+      "Artículo 27. Empoderamiento y participación social de l"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-28",
+      "Artículo 28. Empoderamiento de las mujeres del mundo ru"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-30",
+      "Artículo 30. Tecnologías de la información y sociedad d"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-45",
+      "Artículo 45. Igualdad laboral en el sector privado."
     ]
   ],
   "breve": [
@@ -5117,6 +5183,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones de documentación."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-70",
+      "Artículo 70. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-71",
+      "Artículo 71. Tipo de gravamen."
     ]
   ],
   "bruta": [
@@ -6345,6 +6423,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos de la ciudadanía."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-13",
+      "Artículo 13. La transversalidad del derecho de igualdad"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-43",
+      "Artículo 43. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title2",
+      "art-13",
+      "Artículo 13. Estudios, estadísticas e informes."
     ]
   ],
   "brinden": [
@@ -6733,6 +6835,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-33",
       "Artículo 33. Régimen de incentivos."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de transparencia de los prest"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-19",
+      "Artículo 19. Información institucional, organizativa y "
     ]
   ],
   "brazoladas": [
@@ -7047,6 +7161,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-59",
       "Artículo 59. Bibliotecas."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-45",
+      "Artículo 45. Número de ejemplares del Depósito Patrimon"
     ]
   ],
   "brea": [
@@ -7507,6 +7627,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-64",
       "Artículo 64. Actuaciones relacionadas con la salud públ"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42",
+      "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42-bis",
+      "Artículo 42 bis. Infracciones graves en materia de salu"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "bromo": [
@@ -8471,6 +8615,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-30",
       "Artículo 30. Forma de pago."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-40",
+      "Artículo 40. Régimen del subsuelo."
     ]
   ],
   "brion": [
@@ -9307,6 +9457,22 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-9-2",
       "Artículo 9. Estatuto jurídico del Director Gerente."
+    ]
+  ],
+  "brantos": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de las can­"
+    ]
+  ],
+  "brio": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-126",
+      "Artículo 126. Seguimiento de la situación de desequili­"
     ]
   ]
 };

@@ -7089,6 +7089,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de revocación y reintegro."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title1",
+      "art-12",
+      "Artículo 12. Contenido y requisitos de los convenios."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title5",
+      "art-59",
+      "Artículo 59. Concepto."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-63",
+      "Artículo 63. Principios del sistema retributivo."
     ]
   ],
   "futuro": [
@@ -23905,6 +23929,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-104",
       "Artículo 104. Resolución."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title4",
+      "art-52",
+      "Artículo 52. Medidas de aplicación en caso de incumplim"
     ]
   ],
   "fundamento": [
@@ -26201,6 +26231,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-343",
       "Artículo 343."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas plurianuales de las Consejerías."
     ]
   ],
   "funcionalmente": [
@@ -29391,6 +29427,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-12",
       "Artículo 12. Colaboración por razones interés general e"
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-28-ter",
+      "Artículo 28 ter. Memoria de Análisis de Impacto Normati"
     ]
   ],
   "futura": [
@@ -32933,6 +32975,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-45",
       "Artículo 45. Archivo Contemporáneo de Navarra."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-quater",
+      "Artículo 38 quater. Protección de la salud pública a tr"
     ]
   ],
   "funcionar": [
@@ -34489,6 +34537,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-24",
       "Artículo 24. Deberes de las personas usuarias del taxi."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-25",
+      "Artículo 25. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-26",
+      "Artículo 26. Limitaciones al consumo."
     ]
   ],
   "funiculares": [
@@ -34757,6 +34817,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-47",
       "Artículo 47. Fuero territorial."
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title4",
+      "art-71",
+      "Artículo 71. Especialidades procesales."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title2",
+      "art-17",
+      "Artículo 17. Del fuero procesal."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title3",
+      "art-26",
+      "Artículo 26. Del fuero procesal."
     ]
   ],
   "funcionara": [
@@ -37183,6 +37261,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Definición."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-2",
+      "Artículo 2. Sector público de la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-137",
+      "Artículo 137. Deberes y facultades del personal control"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-22",
+      "Artículo 22. Concepto y ámbito."
     ]
   ],
   "fundacional": [
@@ -40115,6 +40211,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-29",
       "Artículo 29. Límites al derecho de acceso a la informac"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones previas."
     ]
   ],
   "funde": [
@@ -41151,6 +41253,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-102",
       "Artículo 102. Solicitudes."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-88",
+      "Artículo 88. Zona de servidumbre arqueológica."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-48",
+      "Artículo 48. Declaración de Zona de Servidumbre Arqueol"
     ]
   ],
   "fundamente": [
@@ -41669,6 +41783,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-18",
       "Artículo 18. Enajenación de los terrenos de vías pecuar"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-45",
+      "Artículo 45. Reclamación ante el Consejo de Transparenc"
     ]
   ],
   "fundacionales": [
@@ -42175,6 +42295,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-29",
       "Artículo 29. Obras de interés de la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-159",
+      "Artículo 159. Definición."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title2",
+      "art-9",
+      "Artículo 9. Museos y colecciones museográficas de titul"
     ]
   ],
   "fusionadas": [
@@ -46417,6 +46555,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración del Princi"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title13",
+      "art-178",
+      "Artículo 178. Relaciones de cooperación entre las Admin"
     ]
   ],
   "fundamenten": [
@@ -46773,6 +46917,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Restauración ambiental de las zonas degrada"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-19",
+      "Artículo 19. Bases de reestructuración parcelaria."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-30",
+      "Artículo 30. Encuesta previa al acuerdo de reestructura"
     ]
   ],
   "fundamentadas": [
@@ -47057,6 +47213,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-60",
       "Artículo 60. Las prestaciones de salud pública."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los agentes de ejecución de"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-9",
+      "Artículo 9. Universidades, institutos de investigación "
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-16",
+      "Artículo 16. Representación equilibrada de mujeres y ho"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-36",
+      "Artículo 36. Educación universitaria e investigación."
     ]
   ],
   "fundamentarlo": [
@@ -48131,6 +48311,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-68",
       "Artículo 68. El personal inspector."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-110",
+      "Artículo 110. Órganos de selección."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-128",
+      "Artículo 128. Libre designación."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-134",
+      "Artículo 134. Adscripción provisional."
     ]
   ],
   "funcionarial": [
@@ -49575,6 +49773,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-337",
       "Artículo 337."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-86",
+      "Artículo 86. Innovación de los instrumentos de ordenaci"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-130",
+      "Artículo 130. Reservas de terrenos."
     ]
   ],
   "funcionado": [
@@ -49861,6 +50071,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-56",
+      "Artículo 56. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-54",
+      "Artículo 54. Criterios generales de intervención del pr"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de conservación."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-12",
+      "Artículo 12. Buzón."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones previas."
     ]
   ],
   "fusionado": [
@@ -50687,6 +50927,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-371",
       "Artículo 371. Garantías legales para el proceso de inte"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-19",
+      "Artículo 19. Información institucional, organizativa y "
     ]
   ],
   "fundamentaron": [
@@ -51245,6 +51491,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-26",
       "Artículo 26. Liquidación."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "fusiones": [
@@ -51859,6 +52111,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-118",
       "Artículo 118. Régimen de las rentas derivadas de la tra"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-40",
+      "Artículo 40. Transmisión y gravamen de las concesiones."
     ]
   ],
   "funcionariado": [
@@ -52341,6 +52599,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-15",
       "Artículo 15. Del depósito, traslado y destino de restos"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización, exhumación e identificación d"
     ]
   ],
   "fueloleos": [
@@ -52975,6 +53239,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Carácter de los informes."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title4",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "fundamentarlas": [
@@ -53523,6 +53799,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-33",
       "Artículo 33. Baja disciplinaria por expulsión."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema integral de información o de gestió"
     ]
   ],
   "funerarios": [
@@ -56745,6 +57027,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title5",
+      "art-41",
+      "Artículo 41. Del grupo de trabajo o comisión independie"
     ]
   ],
   "fusiona": [
@@ -58317,6 +58605,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Vigilancia de la cultura justa en la notifi"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-13",
+      "Artículo 13. Abstención y recusación."
     ]
   ],
   "fumigando": [
@@ -59387,6 +59681,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "fumante": [
@@ -59677,6 +59977,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-20",
       "Artículo 20. Licencia en patrimonio cultural."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-117",
+      "Artículo 117. Aprobación, publicación y registro de los"
     ]
   ],
   "funcio": [
@@ -59703,6 +60009,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-126",
       "Artículo 126. Responsabilidad patrimonial."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-59",
+      "Artículo 59. Competencias de quien sea titular de la Co"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-136",
+      "Artículo 136. Principios de actuación y prerrogativas."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-224",
+      "Artículo 224. Competencias."
     ]
   ],
   "furfural": [

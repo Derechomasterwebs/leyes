@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "izquierda": [
@@ -621,6 +627,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "izado": [

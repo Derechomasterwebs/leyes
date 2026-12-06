@@ -625,6 +625,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-26",
       "Artículo 26. De la plantilla presupuestaria."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-126",
+      "Artículo 126. Coeficientes de homogeneización."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinador de agentes de ejecución del Si"
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title2",
+      "art-18",
+      "Artículo 18. Coordinación."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title2",
+      "art-19",
+      "Artículo 19. Órgano de asesoramiento, participación y c"
     ]
   ],
   "horizonte": [
@@ -4283,6 +4313,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-67",
       "Artículo 67. Actuaciones relacionadas con la asistencia"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-51",
+      "Artículo 51. Atención hospitalaria."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-69",
+      "Artículo 69. Distritos sanitarios."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title10",
+      "art-126",
+      "Artículo 126. Colaboración en materia de educación y sa"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los agentes de ejecución de"
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "hora": [
@@ -7585,6 +7645,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title4",
+      "art-11",
+      "Artículo 11. Registro de Personal de Instituciones Sani"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title4",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title2",
+      "art-18",
+      "Artículo 18. Coordinación."
     ]
   ],
   "homogeneidad": [
@@ -9215,6 +9293,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-36",
+      "Artículo 36. Educación universitaria e investigación."
     ]
   ],
   "homologado": [
@@ -10155,6 +10275,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-14",
       "Artículo 14. De la actuación de la Generalitat."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-110",
+      "Artículo 110. Órganos de selección."
     ]
   ],
   "horarios": [
@@ -17029,6 +17155,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-67",
       "Artículo 67. Actuaciones relacionadas con la asistencia"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos relacionados con grupos especiale"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-51",
+      "Artículo 51. Atención hospitalaria."
     ]
   ],
   "hospitalizados": [
@@ -19077,6 +19221,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-30",
       "Artículo 30. Titulares de las Direcciones Generales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-95",
+      "Artículo 95. Emisiones de valores."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "homogenea": [
@@ -20245,6 +20401,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-27",
       "Artículo 27. Medidas relativas al personal de la Empres"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios generales de planificación."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title2",
+      "art-36-bis",
+      "Artículo 36 bis. Del Instituto Valenciano de Estadístic"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-112",
+      "Artículo 112. Planificación de recursos humanos."
     ]
   ],
   "hoteles": [
@@ -20661,6 +20841,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-60",
       "Artículo 60. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title4",
+      "art-80",
+      "Artículo 80. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "hostales": [
@@ -21481,6 +21673,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Suspensión de los plazos de caducidad de au"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-14",
+      "Artículo 14. Incentivos a la inversión turística."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-21",
+      "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos de no sujeción."
     ]
   ],
   "homofobia": [
@@ -22199,6 +22409,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-164",
       "Artículo 164."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "honorabilidad": [
@@ -23853,6 +24069,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-13",
       "Artículo 13. Atención especializada."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-44",
+      "Artículo 44. Formación."
     ]
   ],
   "honorables": [
@@ -27759,6 +27987,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-30",
       "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-30",
+      "Artículo 30. Pruebas selectivas para el acceso al Cuerp"
     ]
   ],
   "homologada": [
@@ -28475,6 +28709,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. Del depósito, traslado y destino de restos"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-17",
+      "Artículo 17. Día de recuerdo y homenaje a las víctimas "
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-32",
+      "Artículo 32. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "hoteleras": [
@@ -30911,6 +31157,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-25",
       "Artículo 25. Concesión."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-3183",
+      "title2",
+      "art-5",
+      "Artículo 5. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos inherentes al cargo."
     ]
   ],
   "horarias": [
@@ -31603,6 +31867,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title5",
+      "art-48",
+      "Artículo 48. Clases de servicios de transporte a la dem"
     ]
   ],
   "honorifica": [
@@ -31925,6 +32207,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-97",
       "Artículo 97. Las tecnologías de la información y comuni"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-6",
+      "Artículo 6. Función de prevención."
     ]
   ],
   "horizontales": [
@@ -32395,6 +32683,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-68",
       "Artículo 68. Concepto."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-35",
+      "Artículo 35. Los Programas Presupuestarios."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-91",
+      "Artículo 91. Parcelación urbanística."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-29",
+      "Artículo 29. Portal de transparencia y Gobierno abierto"
     ]
   ],
   "honorario": [
@@ -34097,6 +34403,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-65",
       "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "horticultura": [
@@ -34253,6 +34565,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-26",
+      "Artículo 26. Personal de las bibliotecas públicas de la"
     ]
   ],
   "honorificos": [
@@ -35155,6 +35473,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-28",
       "Artículo 28. Licencia de caza."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title2",
+      "art-24",
+      "Artículo 24. La formación profesional de las Policías L"
     ]
   ],
   "homologarse": [
@@ -35363,6 +35687,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-133",
       "Artículo 133. Límite de edificación."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-21",
+      "Artículo 21. Entornos de protección subsidiarios."
     ]
   ],
   "hormigon": [
@@ -36961,6 +37291,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-46",
       "Artículo 46. Enseñanza de formación de militares de com"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title9",
+      "art-56",
+      "Artículo 56. Carrera profesional."
     ]
   ],
   "honestamente": [
@@ -37181,6 +37517,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores del sistema educativo."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-8",
+      "Artículo 8. Función de evaluación."
     ]
   ],
   "hollin": [
@@ -37423,6 +37771,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen de prohibiciones."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "homogeneizados": [
@@ -37687,6 +38041,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-70",
       "Artículo 70. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-51",
+      "Artículo 51. Atención hospitalaria."
     ]
   ],
   "homonimas": [
@@ -37781,6 +38141,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-109",
       "Artículo 109. Prevención y detección de la obesidad."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
     ]
   ],
   "hostelero": [
@@ -38279,6 +38645,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title3",
+      "art-15",
+      "Artículo 15. Reparación."
     ]
   ],
   "hongos": [
@@ -39027,6 +39399,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-132",
       "Artículo 132. Planes especiales de ordenación urbana."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-61",
+      "Artículo 61. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "hormigonado": [
@@ -40023,6 +40401,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-47",
       "Artículo 47. Plan General Estructural."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-95",
+      "Artículo 95. Organización y funcionamiento del Registro"
     ]
   ],
   "homonimo": [
@@ -40283,6 +40667,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-19",
       "Artículo 19. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "honorificamente": [
@@ -40747,6 +41143,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-127",
       "Artículo 127. Aprovechamiento urbanístico privatizable."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-125",
+      "Artículo 125. Aprovechamiento objetivo y subjetivo."
     ]
   ],
   "homogenizada": [
@@ -40829,6 +41231,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "homonimos": [
@@ -41057,6 +41465,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-67",
       "Artículo 67. Actuaciones relacionadas con la asistencia"
+    ]
+  ],
+  "hostia": [
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "hornacinas": [
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ]
+  ],
+  "hoscos": [
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-71",
+      "Artículo 71. Tipo de gravamen."
     ]
   ]
 };

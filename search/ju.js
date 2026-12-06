@@ -23645,6 +23645,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-67",
       "Artículo 67. Cuotas fijas aplicables a las máquinas."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
     ]
   ],
   "jugadores": [
@@ -24109,6 +24115,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-98",
       "Artículo 98. Información adicional a incluir en las guí"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-19",
+      "Artículo 19. Tasa sobre rifas, tómbolas, apuestas y com"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-13",
+      "Artículo 13. Sujeto pasivo."
     ]
   ],
   "jugada": [
@@ -27379,6 +27403,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title6",
+      "art-26",
+      "Artículo 26. Personal emérito."
     ]
   ],
   "justifique": [
@@ -29923,6 +29953,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-60",
       "Artículo 60. Disolución, liquidación y extinción."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de las entidades colaboradora"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-63",
+      "Artículo 63. Determinaciones generales."
     ]
   ],
   "justificado": [
@@ -31463,6 +31511,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-65",
       "Artículo 65. Sanciones por infracciones leves."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-145",
+      "Artículo 145. Fiscalización previa e intervención de pa"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "juntas": [
@@ -37595,6 +37661,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title3",
+      "art-24",
+      "Artículo 24. Vehículos."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title4",
+      "art-19",
+      "Artículo 19. Anejos."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-29",
+      "Artículo 29. Fincas de reemplazo."
     ]
   ],
   "jueces": [
@@ -40259,6 +40343,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-16",
       "Artículo 16. Actos administrativos de la entidad públic"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-148",
+      "Artículo 148. Naturaleza y funciones de la inspección."
     ]
   ],
   "juvenil": [
@@ -42749,6 +42839,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "juventud": [
@@ -44893,6 +44995,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-132",
       "Artículo 132."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-105",
+      "Artículo 105. Características del sistema de actuación "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-116",
+      "Artículo 116. Ocupación y expropiación de los terrenos "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-121",
+      "Artículo 121. Aprobación y efectos de la tasación conju"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-123",
+      "Artículo 123. Justiprecio y pago en especie, órgano com"
     ]
   ],
   "judicialmente": [
@@ -46589,6 +46715,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-40",
       "Artículo 40. Garantías financieras."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas específicas para la protección del"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-17",
+      "Artículo 17. Efectos y ejecutividad."
     ]
   ],
   "justificandose": [
@@ -46711,6 +46849,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Encargos de los poderes adjudicadores "
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title7",
+      "art-72",
+      "Artículo 72. División y segregación de fincas de reempl"
     ]
   ],
   "justificarlo": [
@@ -47255,6 +47399,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorizaciones municipales."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title3",
+      "art-29",
+      "Artículo 29. Acceso al Cuerpo."
     ]
   ],
   "justificante": [
@@ -49821,6 +49971,54 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title3",
+      "art-30",
+      "Artículo 30. Deberes de las actuaciones de reforma inte"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-72",
+      "Artículo 72. Los Catálogos."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-76",
+      "Artículo 76. Colaboración Administrativa."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-98",
+      "Artículo 98. Deber de conservación de las obras de urba"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-141",
+      "Artículo 141. Eficacia temporal y caducidad de los medi"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-123",
+      "Artículo 123. Unidades de ejecución."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-126",
+      "Artículo 126. Coeficientes de homogeneización."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-163",
+      "Artículo 163. El agente urbanizador de titularidad pú­b"
     ]
   ],
   "jurado": [
@@ -50549,6 +50747,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-36",
       "Artículo 36. Naturaleza y régimen jurídico de Comunidad"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-170",
+      "Artículo 170. Indemnización por ocupación temporal."
     ]
   ],
   "justifica": [
@@ -53973,6 +54177,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-75",
       "Artículo 75. Desarrollo de la función inspectora."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-34",
+      "Artículo 34. Intervenciones públicas sobre actividades,"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-ter",
+      "Artículo 38 ter. Adopción de medidas preventivas en mat"
     ]
   ],
   "juezas": [
@@ -56413,6 +56629,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-50",
       "Artículo 50. Deberes."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "justificarla": [
@@ -56519,6 +56741,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-60",
       "Artículo 60. Jubilación."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "juntos": [
@@ -56919,6 +57147,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-344",
       "Artículo 344."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title9",
+      "art-174",
+      "Artículo 174. Efectos de la declaración de asimilado a "
     ]
   ],
   "jurisprudencial": [
@@ -57451,6 +57685,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-121",
       "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "juzguen": [
@@ -57849,6 +58089,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-16",
       "Artículo 16. Bases reguladoras de la concesión de las s"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-45",
+      "Artículo 45. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "jurados": [
@@ -58271,6 +58523,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-60",
       "Artículo 60. Medidas de fomento de la participación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-39",
+      "Artículo 39. Igualdad en la cultura."
     ]
   ],
   "juan": [
@@ -58581,6 +58839,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-19",
       "Artículo 19. Los departamentos del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen competencial."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis."
     ]
   ],
   "juzgada": [
@@ -59123,6 +59393,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimientos para la emisión y modificaci"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-157",
+      "Artículo 157. Restablecimiento de la legalidad ante act"
     ]
   ],
   "justificasen": [
@@ -59515,6 +59791,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11. Concepto de establecimiento comercial."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "justos": [
@@ -59577,6 +59859,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "justificarlos": [
@@ -59647,6 +59935,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-232",
+      "Artículo 232. Tramitación de la declaración."
     ]
   ],
   "juegan": [
@@ -60163,6 +60457,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-78",
       "Artículo 78. La reparcelación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-145",
+      "Artículo 145. Reparcelación."
     ]
   ],
   "justipreciada": [
@@ -60913,6 +61213,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-19",
+      "Artículo 19. Tasa sobre rifas, tómbolas, apuestas y com"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
     ]
   ],
   "judo": [
@@ -61697,6 +62009,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-154",
       "Artículo 154. Modificación de la Ley 21/2001 en relació"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
     ]
   ],
   "junior": [
@@ -61805,6 +62123,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-22",
       "Artículo 22. Acreditación profesional."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-22",
+      "Artículo 22. Derechos económicos por visita pública."
     ]
   ],
   "jubilen": [
@@ -62543,6 +62867,44 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-134",
       "Artículo 134. Suspensión o baja obligatoria de los soci"
+    ]
+  ],
+  "justi": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-76",
+      "Artículo 76. Anticipos de caja fija."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-170",
+      "Artículo 170. Órgano competente y procedimiento."
+    ]
+  ],
+  "justifi": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-77",
+      "Artículo 77. Pagos a justificar."
+    ]
+  ],
+  "juri": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-61",
+      "Artículo 61. Consideraciones generales."
+    ]
+  ],
+  "justificarselo": [
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-43",
+      "Artículo 43. Forma o formato de la información."
     ]
   ]
 };

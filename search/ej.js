@@ -9437,6 +9437,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-141",
       "Artículo 141. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-64",
+      "Artículo 64. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-161",
+      "Artículo 161. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-47",
+      "Artículo 47. Prescripción de infracciones y de sancione"
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title6",
+      "art-53",
+      "Artículo 53. Prescripción de las infracciones y sancion"
     ]
   ],
   "ejercitar": [
@@ -11387,6 +11411,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-43",
       "Artículo 43. Utilidad pública y necesidad de ocupación."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title6",
+      "art-69",
+      "Artículo 69. Cumplimiento de los actos y resoluciones d"
     ]
   ],
   "ejecuta": [
@@ -13811,6 +13841,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-51",
       "Artículo 51. Acta."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-84",
+      "Artículo 84. Efectos de la entrada en vigor."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title8",
+      "art-124",
+      "Artículo 124. Principios generales."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-17",
+      "Artículo 17. Efectos y ejecutividad."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-98",
+      "Artículo 98. Ejecutividad del planeamiento."
     ]
   ],
   "ejes": [
@@ -14431,6 +14485,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-93",
       "Artículo 93. La investigación en el Sistema Autonómico "
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-40",
+      "Artículo 40. Contenido."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de la Estrategia Territorial de "
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-27",
+      "Artículo 27. Convocatorias públicas de ayuda a la I+D+i"
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "eje": [
@@ -15117,6 +15195,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y criterios."
+    ],
+    [
+      "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-216",
+      "Artículo 216. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y actuaciones."
     ]
   ],
   "ejecutiva": [
@@ -18689,6 +18791,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title13",
       "art-136",
       "Artículo 136. Decomisos."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-7",
+      "Artículo 7. Función de investigación."
     ]
   ],
   "ejercido": [
@@ -24283,6 +24391,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-120",
       "Artículo 120. Definición."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-103",
+      "Artículo 103. Revisión del planeamiento."
     ]
   ],
   "ejercerlos": [
@@ -24767,6 +24881,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-59",
       "Artículo 59. Responsabilidad."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title4",
+      "art-34",
+      "Artículo 34. Eficacia en la Comunidad Autónoma de La Ri"
     ]
   ],
   "ejecutarse": [
@@ -30601,6 +30721,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-36",
       "Artículo 36. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-54",
+      "Artículo 54. Calificación."
     ]
   ],
   "ejecutoriedad": [
@@ -31079,6 +31205,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-38",
+      "Artículo 38. Municipios."
     ]
   ],
   "ejercerse": [
@@ -37165,6 +37297,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-249",
       "Artículo 249. Proyecto de reparcelación edificatoria."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-39",
+      "Artículo 39. Explotación y gestión de las concesiones."
     ]
   ],
   "ejecute": [
@@ -39363,6 +39501,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-327",
       "Artículo 327. De la legitimación para el ejercicio de a"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title7",
+      "art-51",
+      "Artículo 51. Clasificación de las infracciones."
     ]
   ],
   "ejercio": [
@@ -39925,6 +40069,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-144",
+      "Artículo 144. Régimen especial de fiscalización e inter"
     ]
   ],
   "ejerciten": [
@@ -40611,6 +40761,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-11",
       "Artículo 11. Residencia y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title10",
+      "art-58",
+      "Artículo 58. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-77",
+      "Artículo 77. Deducción de retribuciones."
     ]
   ],
   "ejercerlo": [
@@ -41529,6 +41691,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-110",
       "Artículo 110. Definición y objeto."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-76",
+      "Artículo 76. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title3",
+      "art-29",
+      "Artículo 29. Derechos individuales ejercidos colectivam"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-31",
+      "Artículo 31. Coordinación y control interno en materia "
     ]
   ],
   "ejemplaridad": [
@@ -41729,6 +41915,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-98",
       "Artículo 98. Reducción de plazos."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title1",
+      "art-6",
+      "Artículo 6. Función de prevención."
     ]
   ],
   "ejercientes": [
@@ -42505,6 +42697,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-34",
       "Artículo 34. Acreditación y Registro de entidades colab"
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title3",
+      "art-25",
+      "Artículo 25. Acreditación y registro de entidades colab"
     ]
   ],
   "ejerciente": [
@@ -43223,6 +43421,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "ejercitasen": [
@@ -43899,6 +44103,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-233-11",
       "Artículo 233-11. Criterios para determinar el régimen y"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-158",
+      "Artículo 158. Excedencia forzosa."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-159",
+      "Artículo 159. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-45",
+      "Artículo 45. Limitaciones al ejercicio de actividades p"
     ]
   ],
   "ejecutante": [
@@ -44979,6 +45201,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1990-15456",
+      "title1",
+      "art-5",
+      "Artículo 5. Organización y ejercicio de los derechos de"
     ]
   ],
   "ejercitandose": [
@@ -46039,6 +46267,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title13",
       "art-140",
       "Artículo 140. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "ejecutores": [
@@ -46137,6 +46371,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-16",
       "Artículo 16. Profesionales de las políticas de juventud"
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title4",
+      "art-42",
+      "Artículo 42. La Comisión de Protección Civil de Cantabr"
     ]
   ],
   "ejerciere": [
@@ -47775,6 +48015,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title17",
       "art-174",
       "Artículo 174. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-39",
+      "Artículo 39. Explotación y gestión de las concesiones."
     ]
   ],
   "ejercito": [
@@ -48807,6 +49053,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-222-53",
       "Artículo 222-53. Desaprobación de las cuentas."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de las víctimas."
     ]
   ],
   "ejecutandose": [
@@ -49343,6 +49595,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-39",
       "Artículo 39. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-38",
+      "Artículo 38. Prórroga de los Presupuestos Generales de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-88",
+      "Artículo 88. Habilitación legal para la creación de Deu"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-123",
+      "Artículo 123. Contenido de la Cuenta General de la Comu"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-169",
+      "Artículo 169. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-188",
+      "Artículo 188. Procedimiento."
     ]
   ],
   "ejecutivs": [
@@ -49375,6 +49657,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-55",
       "Artículo 55. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-16",
+      "Artículo 16. Extinción de deudas por compensación."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-65",
+      "Artículo 65. Determinaciones en suelo urbano no consoli"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-159",
+      "Artículo 159. Selección del Programa de Actuación Urban"
     ]
   ],
   "ejercitacion": [
@@ -49399,6 +49699,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Centro."
+    ]
+  ],
+  "ejerci": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-109",
+      "Artículo 109. De las operaciones de endeudamiento de la"
     ]
   ]
 };

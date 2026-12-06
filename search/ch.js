@@ -397,6 +397,24 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-6-quinquies",
       "Artículo 6 quinquies. Deducción por determinados gastos"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-86",
+      "Artículo 86. Medios de pago."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-8",
+      "Artículo 8. Reducciones de carácter objetivo."
     ]
   ],
   "cheques": [
@@ -977,6 +995,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-68",
       "Artículo 68. Cultura y patrimonio."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-41",
+      "Artículo 41. Archivos de la Junta de Andalucía."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-47",
+      "Artículo 47. Archivo de la Real Chancillería de Granada"
     ]
   ],
   "chapa": [
@@ -3499,6 +3529,36 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-3",
       "Artículo 3. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites a que están sujetos los derechos de"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de las can­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-142",
+      "Artículo 142. Del procedimiento para el ejercicio de la"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-170",
+      "Artículo 170. Órgano competente y procedimiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes de los propietarios en suelo urban"
     ]
   ],
   "chino": [
@@ -3541,6 +3601,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
       "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-188",
+      "Artículo 188. Procedimiento."
     ]
   ],
   "churreria": [
@@ -3555,6 +3621,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2007-2207",
+      "title3",
+      "art-8",
+      "Artículo 8. Establecimientos con libertad horaria."
     ]
   ],
   "chabola": [
@@ -4411,6 +4483,44 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias."
+    ]
+  ],
+  "chatbots": [
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-42",
+      "Artículo 42. Inteligencia artificial y robotización apl"
+    ]
+  ],
+  "chancas": [
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ]
+  ],
+  "chamiento": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-127",
+      "Artículo 127. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-178",
+      "Artículo 178. Naturaleza."
+    ]
+  ],
+  "chamientos": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-164",
+      "Artículo 164. Sistemas generales."
     ]
   ]
 };

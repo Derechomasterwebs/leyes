@@ -14281,6 +14281,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-138",
+      "Artículo 138. Actos sujetos a declaración responsable o"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección de datos personales."
     ]
   ],
   "ideas": [
@@ -14727,6 +14739,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-100",
       "Artículo 100. La innovación social en la salud pública."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "identificarse": [
@@ -18215,6 +18233,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-16",
       "Artículo 16. Sanciones."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title3",
+      "art-25",
+      "Artículo 25. Plan Territorial de Protección Civil de Ca"
     ]
   ],
   "identificativa": [
@@ -18853,6 +18877,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-69",
       "Artículo 69. Facultades de la Inspección."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con la prestación de"
+    ],
+    [
+      "BOE-A-2002-549",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-54",
+      "Artículo 54. Calificación."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title6",
+      "art-35",
+      "Artículo 35. Acreditación identificativa."
     ]
   ],
   "idoneo": [
@@ -19683,6 +19737,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-21",
       "Artículo 21. Derecho a la información sobre la interven"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-29",
+      "Artículo 29. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2026-10117",
+      "title3",
+      "art-13",
+      "Artículo 13. Aportación de documentos."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title2",
+      "art-22",
+      "Artículo 22. Traslados de documentos de titularidad pri"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-115",
+      "Artículo 115. Selección de personal funcionario interin"
     ]
   ],
   "ideologicas": [
@@ -21195,6 +21273,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-60",
       "Artículo 60. Medidas de fomento de la participación."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-44",
+      "Artículo 44. Principio de conservación preventiva."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-128",
+      "Artículo 128. Libre designación."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-38",
+      "Artículo 38. Nombramiento y ejercicio del alto cargo."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "identifique": [
@@ -22567,6 +22669,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-90",
       "Artículo 90. Transparencia."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-13",
+      "Artículo 13. Suelo urbano."
     ]
   ],
   "idiomas": [
@@ -23851,6 +23959,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ],
   "identificadores": [
@@ -25339,6 +25453,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-113",
       "Artículo 113. Entes proveedores de material forestal de"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-35",
+      "Artículo 35. Los Programas Presupuestarios."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-10",
+      "Artículo 10. El Espacio Digital del Gobierno Abierto."
     ]
   ],
   "ida": [
@@ -27357,6 +27483,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-10",
       "Artículo 10. Identificación."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivo."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-74",
+      "Artículo 74. Embargo de derechos de cobro."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title1",
+      "art-3",
+      "Artículo 3. Bibliotecas y centros de documentación. Def"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "identificandose": [
@@ -28065,6 +28215,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho al alivio del dolor y del sufrimie"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title3",
+      "art-15",
+      "Artículo 15. Limitaciones y restricciones en el acceso "
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
     ]
   ],
   "ideales": [
@@ -28549,6 +28711,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title11",
       "art-355",
       "Artículo 355. Denominación y sedes de los servicios."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-120",
+      "Artículo 120. Criterios para la intervención en el patr"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-38",
+      "Artículo 38. Catálogos de Paisaje."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title11",
+      "art-137",
+      "Artículo 137. Instrumento de coordinación."
     ]
   ],
   "identification": [
@@ -29361,6 +29541,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-30",
       "Artículo 30. Protección de datos personales en las soli"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones del ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos relacionados con la confidencialid"
     ]
   ],
   "identificarlas": [
@@ -29455,6 +29659,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-2019-6771",
+      "title6",
+      "art-56",
+      "Artículo 56. Sujetos responsables."
     ]
   ],
   "identificarlos": [
@@ -29827,6 +30037,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-79",
       "Artículo 79. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolos de actuación para las localizac"
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title2",
+      "art-14",
+      "Artículo 14. Denuncia y personación ante los órganos ju"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "idem": [
@@ -29859,6 +30087,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title13",
       "art-174",
       "Artículo 174. Principios del régimen disciplinario."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-166",
+      "Artículo 166. Relación con el orden jurisdiccional pena"
     ]
   ],
   "ido": [
@@ -29973,6 +30207,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-25",
       "Artículo 25. Principios inspiradores y alcance."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones del ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios de la acción voluntaria."
     ]
   ],
   "ideologicos": [
@@ -30387,6 +30639,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-16",
       "Artículo 16. Integración del enfoque de interseccionali"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-109",
+      "Artículo 109. Los bienes muebles del patrimonio etnológ"
     ]
   ],
   "identitaria": [
@@ -30459,6 +30717,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-114",
+      "Artículo 114. Definición y alcance de salvaguardia."
     ]
   ],
   "identificarles": [
@@ -30475,6 +30739,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "idad": [
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias de la Intervención General d"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-137",
+      "Artículo 137. Deberes y facultades del personal control"
+    ]
+  ],
+  "identificandolos": [
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-104",
+      "Artículo 104. Modificación de planeamiento."
+    ]
+  ],
+  "identificaba": [
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-46",
+      "Artículo 46."
     ]
   ]
 };

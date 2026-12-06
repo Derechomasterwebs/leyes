@@ -3441,6 +3441,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-19",
       "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-18",
+      "Artículo 18. Tributos propios para la financiación del "
     ]
   ],
   "its": [

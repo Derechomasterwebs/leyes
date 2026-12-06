@@ -15085,6 +15085,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-35",
       "Artículo 35. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-112",
+      "Artículo 112. Contenido y características de los proces"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-12",
+      "Artículo 12. Donaciones en contratos de vitalicio."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-14",
+      "Artículo 14. Tipo de gravamen en la modalidad de transm"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "validaciones": [
@@ -15141,6 +15171,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-80",
       "Artículo 80. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de aplicación a los sistemas de"
     ]
   ],
   "vallas": [
@@ -20047,6 +20083,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-90-bis",
       "Artículo 90 bis. Convenios singulares de vinculación."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-39",
+      "Artículo 39. Constitución de depósitos de bienes de la "
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title2",
+      "art-20",
+      "Artículo 20. Tramitación."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title3",
+      "art-17",
+      "Artículo 17. Contratación pública."
     ]
   ],
   "variables": [
@@ -24455,6 +24515,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-84",
       "Artículo 84. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title12",
+      "art-79",
+      "Artículo 79. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-151",
+      "Artículo 151. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-septies",
+      "Artículo 51 septies. Composición y funciones de la Auto"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "valoraciones": [
@@ -27131,6 +27215,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-8-2",
       "Artículo 8. Nombramiento, sustitución y suplencia."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title4",
+      "art-52",
+      "Artículo 52. Régimen sancionador."
     ]
   ],
   "valorando": [
@@ -30127,6 +30217,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones específicas en materia de for"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-26",
+      "Artículo 26. Valoración previa de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-66",
+      "Artículo 66. Creación de la categoría estatutaria de in"
     ]
   ],
   "valorado": [
@@ -30885,6 +30987,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones de documentación."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title5",
+      "art-61",
+      "Artículo 61. Efectos de la evaluación del desempeño par"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos relacionados con la autonomía de d"
     ]
   ],
   "valoren": [
@@ -31193,6 +31307,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-32",
       "Artículo 32. Evaluación de implementación y eficacia de"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title9",
+      "art-112",
+      "Artículo 112. Contenido y características de los proces"
     ]
   ],
   "variar": [
@@ -31939,6 +32059,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Estructura."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-34",
+      "Artículo 34. Concesiones zonales. Plan de explotación."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos de las personas voluntarias."
     ]
   ],
   "valorativas": [
@@ -35037,6 +35169,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-134",
       "Artículo 134. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-115",
+      "Artículo 115. Principios contables públicos."
     ]
   ],
   "valorarse": [
@@ -35747,6 +35885,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Patrimonio."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-129",
+      "Artículo 129. Movilidad voluntaria provisional."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title10",
+      "art-131",
+      "Artículo 131. Movilidad forzosa provisional por cargas "
     ]
   ],
   "valorados": [
@@ -38047,6 +38197,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "valencia": [
@@ -41791,6 +41947,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. El objeto de la fiscalización."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "valencianes": [
@@ -42175,6 +42337,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-102",
       "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de recuperación en materia de turi"
     ]
   ],
   "valorarlo": [
@@ -42969,6 +43137,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-93",
       "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title5",
+      "art-59",
+      "Artículo 59. Concepto."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title1",
+      "art-10",
+      "Artículo 10. Tasas."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title5",
+      "art-59",
+      "Artículo 59. Sanciones aplicables a otras entidades y p"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "vacacional": [
@@ -43151,6 +43349,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-54",
       "Artículo 54. Actividad clandestina y oferta ilegal."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title6",
+      "art-78",
+      "Artículo 78. Devengo de retribuciones."
     ]
   ],
   "validado": [
@@ -43761,6 +43965,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-27",
+      "Artículo 27. Comprobación de valores."
     ]
   ],
   "valuable": [
@@ -44773,6 +44983,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title3",
+      "art-29",
+      "Artículo 29. Actuaciones de reforma interior."
     ]
   ],
   "variado": [
@@ -47193,6 +47409,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-25",
       "Artículo 25. El paisaje como recurso turístico."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones de las bibliotecas de la Red "
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-24",
+      "Artículo 24. Normas en materia de conservación y reprod"
     ]
   ],
   "valle": [
@@ -47773,6 +48001,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-92",
+      "Artículo 92. Realización de actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title6",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas previas a la int"
     ]
   ],
   "valorizar": [
@@ -48311,6 +48551,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-123",
       "Artículo 123. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "varian": [
@@ -50373,6 +50619,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "vacunas": [
@@ -51907,6 +52159,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-70",
       "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "varsovia": [
@@ -54483,6 +54753,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-222-13",
       "Artículo 222-13. Remuneración."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-90",
+      "Artículo 90. Aplicación íntegra de los ingresos y gasto"
     ]
   ],
   "valiera": [
@@ -55173,6 +55449,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-27",
       "Artículo 27. Registro de efluentes."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido."
     ]
   ],
   "varaderos": [
@@ -56389,6 +56671,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Pago en período voluntario."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title13",
+      "art-180",
+      "Artículo 180. Comisión de Coordinación y Supervisión de"
     ]
   ],
   "vabt": [
@@ -56555,6 +56843,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "vaga": [
@@ -56569,6 +56875,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-219",
       "Artículo 219."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title3",
+      "art-35",
+      "Artículo 35. Solicitudes imprecisas."
     ]
   ],
   "vasos": [
@@ -57965,6 +58277,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-276",
       "Artículo 276. Restablecimiento de la legalidad en edifi"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido de las bases de reestructuración"
     ]
   ],
   "valiosa": [
@@ -58951,6 +59269,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Gratificaciones e indemnizaciones al person"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-89",
+      "Artículo 89. Cobertura presupuestaria de los gastos der"
     ]
   ],
   "valla": [
@@ -59095,6 +59419,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-16",
       "Artículo 16. Aparcamiento y elementos de control y prot"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de la Hacienda Pública de la Comu­"
     ]
   ],
   "variarlas": [
@@ -59291,6 +59621,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-60",
       "Artículo 60. Usos, actividades y construcciones ordinar"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido de las bases de reestructuración"
     ]
   ],
   "vacunal": [
@@ -59521,6 +59857,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "vacunadas": [
@@ -59603,6 +59945,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-115",
+      "Artículo 115. Selección y provisión de plazas."
     ]
   ],
   "valian": [
@@ -60005,6 +60353,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "vaciando": [
@@ -61195,6 +61549,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-68",
+      "Artículo 68. Áreas sanitarias."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-69",
+      "Artículo 69. Distritos sanitarios."
     ]
   ],
   "valdecaballeros": [
@@ -61679,6 +62045,78 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-19",
+      "Artículo 19. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-21",
+      "Artículo 21. Facultades."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-49",
+      "Artículo 49. Registro de Actividades de Altos Cargos y "
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-quinquies",
+      "Artículo 51 quinquies. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-sexies",
+      "Artículo 51 sexies. Creación de la Autoridad Gallega de"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-septies",
+      "Artículo 51 septies. Composición y funciones de la Auto"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-51-decies",
+      "Artículo 51 decies. Régimen del personal."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "valedera": [
@@ -61817,6 +62255,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-19",
+      "Artículo 19. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-21",
+      "Artículo 21. Facultades."
     ]
   ],
   "vas": [
@@ -61849,6 +62305,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-47",
       "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-17",
+      "Artículo 17. Extinción por prescripción de los créditos"
     ]
   ],
   "vada": [
@@ -61857,6 +62319,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-56",
       "Artículo 56. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos de naturaleza privada de la Hacie"
     ]
   ],
   "valvulares": [
@@ -62037,6 +62505,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "vaguen": [
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ]
 };

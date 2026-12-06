@@ -10139,6 +10139,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-19",
       "Artículo 19. Fomento del sector audiovisual."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-28",
+      "Artículo 28. Oferta de empleo público de personal estat"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-38",
+      "Artículo 38. Movilidad voluntaria mediante concurso de "
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title7",
+      "art-61",
+      "Artículo 61. Órgano de coordinación interdepartamental."
     ]
   ],
   "biblioteca": [
@@ -13199,6 +13217,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-27",
       "Artículo 27. Promoción de la cultura y el deporte."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos generales de los usuarios de la R"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-37",
+      "Artículo 37. Formas de prestación de los servicios bibl"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-57",
+      "Artículo 57. Tipos de sanciones."
     ]
   ],
   "bibliografico": [
@@ -13855,6 +13897,174 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title3",
+      "art-22",
+      "Artículo 22. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-122",
+      "Artículo 122. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-123",
+      "Artículo 123. Bienes integrantes del patrimonio bibliog"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title9",
+      "art-149",
+      "Artículo 149. Especialidades de la inspección en patrim"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-43",
+      "Artículo 43. Fondos documentales y bibliográficos."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión del Sistema Archivístico de Andal"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-14",
+      "Artículo 14. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-20",
+      "Artículo 20. Las bibliotecas públicas del Estado-biblio"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-21",
+      "Artículo 21. Bibliotecas supramunicipales."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-24",
+      "Artículo 24. Normas en materia de conservación y reprod"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-39",
+      "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-41",
+      "Artículo 41. Depósito Patrimonial Bibliográfico Andaluz"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-42",
+      "Artículo 42. Centros depositarios."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-45",
+      "Artículo 45. Número de ejemplares del Depósito Patrimon"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-48",
+      "Artículo 48. Acceso a los fondos de Depósito Patrimonia"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title9",
+      "art-72",
+      "Artículo 72. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title9",
+      "art-73",
+      "Artículo 73. Bienes integrantes del Patrimonio Bibliogr"
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title9",
+      "art-74",
+      "Artículo 74. Inspección y acceso."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title12",
+      "art-98",
+      "Artículo 98. Comisiones Andaluzas de Bienes Culturales."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title13",
+      "art-103",
+      "Artículo 103. Inspección del Patrimonio Histórico."
+    ],
+    [
+      "BOE-A-2017-4348",
+      "title4",
+      "art-35",
+      "Artículo 35. Documentos de la Memoria Democrática de An"
+    ],
+    [
+      "BOE-A-2002-14840",
+      "title1",
+      "art-3",
+      "Artículo 3. Documento."
     ]
   ],
   "bibliograficos": [
@@ -14127,6 +14337,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-59",
       "Artículo 59. Bibliotecas."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-41",
+      "Artículo 41. El sistema de gestión documental."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-43",
+      "Artículo 43. Fondos documentales y bibliográficos."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-9",
+      "Artículo 9. Normalización bibliográfica y cooperación i"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-14",
+      "Artículo 14. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturaleza, objetivos y composición."
     ]
   ],
   "biometricos": [
@@ -15077,6 +15317,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-26",
       "Artículo 26. Menores."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-11",
+      "Artículo 11. Naturaleza y objeto del impuesto."
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-12",
+      "Artículo 12. Hecho imponible."
     ]
   ],
   "bisuteria": [
@@ -16939,6 +17197,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-41",
       "Art. 41. Competencias de la Administración de la Genera"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-20",
+      "Artículo 20. Las bibliotecas públicas del Estado-biblio"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-21",
+      "Artículo 21. Bibliotecas supramunicipales."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-26",
+      "Artículo 26. Personal de las bibliotecas públicas de la"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-34",
+      "Artículo 34. Plan de Servicios Bibliotecarios de Andalu"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title9",
+      "art-73",
+      "Artículo 73. Bienes integrantes del Patrimonio Bibliogr"
     ]
   ],
   "bibliotecarias": [
@@ -16965,6 +17265,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones del Consejo de Cooperación Biblio"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-26",
+      "Artículo 26. Personal de las bibliotecas públicas de la"
     ]
   ],
   "bibliograficas": [
@@ -17111,6 +17417,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones del cuerpo facultativo técnico y"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-122",
+      "Artículo 122. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-123",
+      "Artículo 123. Bienes integrantes del patrimonio bibliog"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones de las bibliotecas de la Red "
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title9",
+      "art-72",
+      "Artículo 72. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title9",
+      "art-73",
+      "Artículo 73. Bienes integrantes del Patrimonio Bibliogr"
     ]
   ],
   "bibliotecarios": [
@@ -17395,6 +17731,120 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-26",
       "Artículo 26. Modificación de la Ley 3/2011, de 24 de fe"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-24",
+      "Artículo 24. Bibliotecas de los museos y colecciones mu"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema Andaluz de Bibliotecas y Centros de"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-10",
+      "Artículo 10. Estructura básica del Sistema Andaluz de B"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturaleza, objetivos y composición."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-17",
+      "Artículo 17. Gratuidad de los servicios bibliotecarios."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos generales de los usuarios de la R"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones generales de los usuarios."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-26",
+      "Artículo 26. Personal de las bibliotecas públicas de la"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-34",
+      "Artículo 34. Plan de Servicios Bibliotecarios de Andalu"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-35",
+      "Artículo 35. Cooperación económica y técnica."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-37",
+      "Artículo 37. Formas de prestación de los servicios bibl"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title3",
+      "art-38",
+      "Artículo 38. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-55",
+      "Artículo 55. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-57",
+      "Artículo 57. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title5",
+      "art-60",
+      "Artículo 60. Órganos competentes."
     ]
   ],
   "bicentenario": [
@@ -21023,6 +21473,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-80",
       "Artículo 80. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title4",
+      "art-14",
+      "Artículo 14. Categorías estatutarias."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-66",
+      "Artículo 66. Creación de la categoría estatutaria de in"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-29",
+      "Artículo 29. Gestión de ayudas y subvenciones a la inve"
     ]
   ],
   "bilingue": [
@@ -21961,6 +22429,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivo."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-10",
+      "Artículo 10. Intermodalidad entre el transporte público"
     ]
   ],
   "bianualmente": [
@@ -23513,6 +23993,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-10",
+      "Artículo 10. Intermodalidad entre el transporte público"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-14",
+      "Artículo 14. Tipo de gravamen en la modalidad de transm"
     ]
   ],
   "biosfera": [
@@ -24317,6 +24809,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones del cuerpo facultativo técnico y"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-123",
+      "Artículo 123. Bienes integrantes del patrimonio bibliog"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-9",
+      "Artículo 9. Normalización bibliográfica y cooperación i"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-14",
+      "Artículo 14. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-39",
+      "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-41",
+      "Artículo 41. Depósito Patrimonial Bibliográfico Andaluz"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-43",
+      "Artículo 43. Depósito patrimonial obligatorio."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title9",
+      "art-73",
+      "Artículo 73. Bienes integrantes del Patrimonio Bibliogr"
     ]
   ],
   "bibliometria": [
@@ -24469,6 +25003,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-21",
       "Artículo 21. Participación."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title6",
+      "art-32",
+      "Artículo 32. Distinción de persona voluntaria de Navarr"
     ]
   ],
   "bizkaia": [
@@ -24955,6 +25495,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-79",
       "Artículo 79. Composición y designación de sus miembros."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title7",
+      "art-94",
+      "Artículo 94. Funciones."
     ]
   ],
   "biotico": [
@@ -25925,6 +26471,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias de la Intervención General d"
     ]
   ],
   "bioalcoholes": [
@@ -26179,6 +26731,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-73",
       "Artículo 73. Funciones del Consejo Asesor de Servicios "
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-39",
+      "Artículo 39. Explotación y gestión de las concesiones."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-115",
+      "Artículo 115. Selección y provisión de plazas."
     ]
   ],
   "bisabuelo": [
@@ -26433,6 +26997,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-29",
       "Artículo 29. Devengo."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-146",
+      "Artículo 146. Tramitación."
     ]
   ],
   "bissau": [
@@ -27021,6 +27591,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-25",
       "Artículo 25. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title3",
+      "art-16",
+      "Artículo 16. Ahorro energético y fomento de materiales "
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-43",
+      "Artículo 43. Actuaciones protegibles."
     ]
   ],
   "bigote": [
@@ -27131,6 +27713,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-49",
       "Artículo 49. Investigación en ciencias de la salud."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones en el ámbito de la salud."
     ]
   ],
   "biofisicas": [
@@ -27179,6 +27767,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title16",
       "art-7-6",
       "Artículo 7. Medidas para reducción de categoría."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento administrativo de apremio: t"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-154",
+      "Artículo 154. Liberación de expropiaciones."
     ]
   ],
   "bio": [
@@ -27261,6 +27861,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-63",
       "Artículo 63. Interés científico."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-66",
+      "Artículo 66. Creación de la categoría estatutaria de in"
     ]
   ],
   "bioestadistico": [
@@ -27841,6 +28447,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-25",
       "Artículo 25. Responsables."
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-66",
+      "Artículo 66. Creación de la categoría estatutaria de in"
     ]
   ],
   "bisabuela": [
@@ -27913,6 +28525,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-120",
       "Artículo 120. Transiciones de entorno de convivencia."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones específicas de información en"
     ]
   ],
   "biograficos": [
@@ -27921,6 +28539,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-23",
       "Artículo 23. Dirección."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-20",
+      "Artículo 20. Información sobre altos cargos y personal "
     ]
   ],
   "biberon": [
@@ -28169,6 +28793,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-15",
       "Artículo 15. Fomento de la rehabilitación."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-43",
+      "Artículo 43. Actuaciones protegibles."
     ]
   ],
   "bioclimatismo": [
@@ -28325,6 +28955,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bibliobus": [
@@ -28471,6 +29107,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos relacionados con la autonomía de d"
     ]
   ],
   "bilirrubina": [
@@ -28647,6 +29289,28 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-23",
       "Artículo 23. Cierres."
+    ]
+  ],
+  "biosanitaria": [
+    [
+      "BOE-A-2008-14134",
+      "title10",
+      "art-131",
+      "Artículo 131. Principios generales."
+    ]
+  ],
+  "bito": [
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes de los propietarios en suelo urban"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-158",
+      "Artículo 158. Información pública y alternativas técnic"
     ]
   ]
 };

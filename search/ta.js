@@ -3747,6 +3747,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-17",
       "Artículo 17. Información sobre convenios, encomiendas y"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title3",
+      "art-25",
+      "Artículo 25. Programas y presupuestos."
     ]
   ],
   "tarifario": [
@@ -4409,6 +4415,66 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-31",
       "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-9",
+      "Artículo 9. Integración de los servicios a demanda."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de aplicación a los sistemas de"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-14",
+      "Artículo 14. Determinación de las tarifas de los sistem"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-15",
+      "Artículo 15. Sistema tarifario integrado."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-16",
+      "Artículo 16. Integración tarifaria, zonificación e inte"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title3",
+      "art-24",
+      "Artículo 24. La Mesa Social del Transporte Público de C"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones graves."
     ]
   ],
   "tasa": [
@@ -6761,6 +6827,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-40",
       "Artículo 40. Derechos relacionados con la información a"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-40",
+      "Artículo 40. Medios de comunicación social."
     ]
   ],
   "tareas": [
@@ -10221,6 +10293,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-31",
       "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
     ]
   ],
   "tablon": [
@@ -13405,6 +13483,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-41",
       "Artículo 41. El Plan Local de Salud."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-26",
+      "Artículo 26. Limitaciones al consumo."
     ]
   ],
   "taxis": [
@@ -13677,6 +13761,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-22",
       "Artículo 22. Régimen de prestación del servicio del tax"
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "tabaquica": [
@@ -14703,6 +14793,72 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-117",
       "Artículo 117. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-4",
+      "Artículo 4. Cobertura del sistema."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-10",
+      "Artículo 10. Intermodalidad entre el transporte público"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de aplicación a los sistemas de"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-16",
+      "Artículo 16. Integración tarifaria, zonificación e inte"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title3",
+      "art-23",
+      "Artículo 23. El Consejo Catalán de la Movilidad."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-55",
+      "Artículo 55. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-57",
+      "Artículo 57. Pliegos reguladores de los servicios portu"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-58",
+      "Artículo 58. Contenido de los contratos de prestación."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-15",
+      "Artículo 15. Funciones del personal funcionario y labor"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title9",
+      "art-61",
+      "Artículo 61. Inspección."
     ]
   ],
   "tardar": [
@@ -17001,6 +17157,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-81",
       "Artículo 81. Remuneración de los peritos en el procedim"
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title4",
+      "art-31",
+      "Artículo 31. Incompatibilidades específicas."
     ]
   ],
   "tarifa": [
@@ -18175,6 +18337,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title4",
+      "art-46",
+      "Artículo 46. Objetivos de la formación y el aprendizaje"
     ]
   ],
   "tasador": [
@@ -19237,6 +19405,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title6",
+      "art-88",
+      "Artículo 88. Prevención y lucha contra la contaminación"
     ]
   ],
   "tarjetas": [
@@ -21589,6 +21763,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title11",
       "art-122-ter",
       "Artículo 122 ter a). Requisitos, facultades y obligacio"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title7",
+      "art-68",
+      "Artículo 68. Efectos del proceso de mejora de la estruc"
     ]
   ],
   "tampones": [
@@ -24459,6 +24639,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-106",
       "Artículo 106. Base imponible."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-17",
+      "Artículo 17. Extinción por prescripción de los créditos"
     ]
   ],
   "taric": [
@@ -26011,6 +26197,48 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de las personas prestadoras del serv"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title2",
+      "art-24",
+      "Artículo 24. Nombramiento y cese del personal directivo"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title8",
+      "art-107",
+      "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones de los agentes de e"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "tamanos": [
@@ -28853,6 +29081,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-36",
       "Artículo 36. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2025-24844",
+      "title3",
+      "art-14",
+      "Artículo 14. Incentivos a la inversión turística."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title5",
+      "art-49",
+      "Artículo 49. Títulos habilitantes."
     ]
   ],
   "tardia": [
@@ -30317,6 +30563,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-37",
       "Artículo 37. Obligaciones de las personas prestadoras d"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-8",
+      "Artículo 8. Aportaciones de las políticas sociales al s"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de aplicación a los sistemas de"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-15",
+      "Artículo 15. Sistema tarifario integrado."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-19",
+      "Artículo 19. Tasa sobre rifas, tómbolas, apuestas y com"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-35",
+      "Artículo 35. Obligaciones formales de los operadores qu"
     ]
   ],
   "tarifarios": [
@@ -30511,6 +30787,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-129",
       "Artículo 129. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las administraciones."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de aplicación a los sistemas de"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-16",
+      "Artículo 16. Integración tarifaria, zonificación e inte"
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title3",
+      "art-22",
+      "Artículo 22. Coordinación institucional para la financi"
     ]
   ],
   "taurina": [
@@ -30879,6 +31179,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas titulares."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-89",
+      "Artículo 89. Infracciones graves."
     ]
   ],
   "tarifados": [
@@ -30917,6 +31229,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-111",
       "Artículo 111. Revocación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-143",
+      "Artículo 143. No sujeción a la fiscalización previa."
     ]
   ],
   "tapon": [
@@ -31297,6 +31615,66 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-24",
+      "Artículo 24. Extinción de las obligaciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-75",
+      "Artículo 75. Reintegros y pagos indebidos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-85",
+      "Artículo 85. Relación con entidades de crédito."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-109",
+      "Artículo 109. De las operaciones de endeudamiento de la"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias de la Intervención General d"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-126",
+      "Artículo 126. Seguimiento de la situación de desequili­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-131",
+      "Artículo 131. Procedimiento de rendición de cuentas."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-71",
+      "Artículo 71. Estudio económico financiero."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-144",
+      "Artículo 144. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-217",
+      "Artículo 217. Definición."
     ]
   ],
   "tallo": [
@@ -32255,6 +32633,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-40",
+      "Artículo 40. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-146",
+      "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-152",
+      "Artículo 152. Informes de control financiero perma­nent"
     ]
   ],
   "tachaduras": [
@@ -32747,6 +33143,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-19",
+      "Artículo 19. Tasa sobre rifas, tómbolas, apuestas y com"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
     ]
   ],
   "tasarse": [
@@ -37319,6 +37727,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos de comercialización."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
     ]
   ],
   "tallada": [
@@ -37391,6 +37805,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-16",
       "Artículo 16. Licencias municipales."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-62",
+      "Artículo 62. Presupuesto de explotación y capital."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-71",
+      "Artículo 71. Fases del procedimiento de la gestión de l"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-156",
+      "Artículo 156. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-161",
+      "Artículo 161. Auditoría de cumplimiento."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-148",
+      "Artículo 148. Efectos del acuerdo aprobatorio de la rep"
     ]
   ],
   "tanatologicas": [
@@ -37535,6 +37979,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
       "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-168",
+      "Artículo 168. Concepto."
     ]
   ],
   "tablecen": [
@@ -38601,6 +39051,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3-2",
       "Artículo 3 sexties. Deducción por las ayudas recibidas "
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "talarlos": [
@@ -38697,6 +39153,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento administrativo de apremio: t"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-33",
+      "Artículo 33. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title6",
+      "art-170",
+      "Artículo 170. Órgano competente y procedimiento."
     ]
   ],
   "tarifariamente": [
@@ -39119,6 +39593,134 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ]
+  ],
+  "tar": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-11",
+      "Artículo 11. Prerrogativas en la gestión de los derecho"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-23",
+      "Artículo 23. Inembargabilidad de los bienes patrimonial"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-109",
+      "Artículo 109. De las operaciones de endeudamiento de la"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-124",
+      "Artículo 124. Formación y remisión de la Cuenta General"
+    ]
+  ],
+  "tada": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-59",
+      "Artículo 59. Competencias de quien sea titular de la Co"
+    ]
+  ],
+  "tabria": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-66",
+      "Artículo 66. Convenios con la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-87",
+      "Artículo 87. Deuda de la Comunidad Autónoma de Can­tabr"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-91",
+      "Artículo 91. Información al Parlamento sobre las opera­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-108",
+      "Artículo 108. De las operaciones de endeudamiento de lo"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-127",
+      "Artículo 127. Remisión de información al Parlamento de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-155",
+      "Artículo 155. Ámbito."
+    ]
+  ],
+  "tabilizacion": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-90",
+      "Artículo 90. Aplicación íntegra de los ingresos y gasto"
+    ]
+  ],
+  "tamo": [
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-97",
+      "Artículo 97. Otras operaciones relacionadas con la ins­"
+    ]
+  ],
+  "tamente": [
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-137",
+      "Artículo 137. Deberes y facultades del personal control"
+    ]
+  ],
+  "tabancos": [
+    [
+      "BOE-A-2026-9798",
+      "title5",
+      "art-108",
+      "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ]
+  ],
+  "talogacion": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-26",
+      "Artículo 26. Objeto y naturaleza."
+    ]
+  ],
+  "taje": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-128",
+      "Artículo 128. Atribución del aprovechamiento subjetivo."
+    ]
+  ],
+  "tatutos": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-141",
+      "Artículo 141. Transmisión de los terrenos."
     ]
   ]
 };

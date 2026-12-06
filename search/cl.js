@@ -631,6 +631,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-126",
       "Artículo 126. Finalidad."
+    ],
+    [
+      "BOE-A-2007-18779",
+      "title5",
+      "art-42",
+      "Artículo 42. Instrumentos de los fondos museográficos."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-46",
+      "Artículo 46. Suelo no urbanizable genérico."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-77",
+      "Artículo 77. Contenido."
     ]
   ],
   "clasificacion": [
@@ -2761,6 +2779,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-52",
       "Artículo 52. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-52",
+      "Artículo 52. Modelos de intervención."
     ]
   ],
   "clausulas": [
@@ -19197,6 +19221,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-18",
       "Artículo 18. Modificación de la Ley 26/2010."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title6",
+      "art-30",
+      "Artículo 30. Plan de Voluntariado de Navarra."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title6",
+      "art-31",
+      "Artículo 31. Elaboración y aprobación del Plan de Volun"
+    ],
+    [
+      "BOE-A-2010-12891",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "clave": [
@@ -21425,6 +21473,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-11",
       "Artículo 11. Clasificaciones, señalización y registro."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title2",
+      "art-36-bis",
+      "Artículo 36 bis. Del Instituto Valenciano de Estadístic"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-40",
+      "Artículo 40. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-41",
+      "Artículo 41. Estructura de los estados de ingresos de l"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title8",
+      "art-56",
+      "Artículo 56. De la financiación de las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación y comunicación de las bases de "
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title2",
+      "art-40",
+      "Artículo 40. Los suelos de núcleo rural en el proceso d"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-42",
+      "Artículo 42. Igualdad en el empleo."
     ]
   ],
   "clemencia": [
@@ -23739,6 +23829,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-11",
       "Artículo 11. Clasificaciones, señalización y registro."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-103",
+      "Artículo 103. Clasificación del personal laboral."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-38",
+      "Artículo 38. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-45",
+      "Artículo 45. Suelo no urbanizable especial."
     ]
   ],
   "claros": [
@@ -24425,6 +24533,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-39",
       "Artículo 39. Restricciones a las comunicaciones comerci"
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley foral."
     ]
   ],
   "claro": [
@@ -26669,6 +26783,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-23",
       "Artículo 23. Derechos de las personas usuarias del taxi"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title3",
+      "art-13",
+      "Artículo 13. Libro del Edificio."
     ]
   ],
   "clinicas": [
@@ -31001,6 +31127,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-24",
       "Artículo 24. Planes Hidrológicos de Demarcación."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title3",
+      "art-16",
+      "Artículo 16. Ahorro energético y fomento de materiales "
     ]
   ],
   "climaticamente": [
@@ -32113,6 +32245,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-70",
       "Artículo 70. Auxiliares de policía."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title3",
+      "art-6",
+      "Artículo 6. Criterios de clasificación."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title10",
+      "art-59",
+      "Artículo 59. Clasificación."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-12",
+      "Artículo 12. Clases del suelo."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title1",
+      "art-12",
+      "Artículo 12. Concepto y clases."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-100",
+      "Artículo 100. Cuerpos, escalas y especialidades de la A"
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "clasifiquen": [
@@ -32355,6 +32529,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-36",
       "Artículo 36. De las operaciones de endeudamiento de las"
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "clasifique": [
@@ -34621,6 +34807,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-82",
       "Artículo 82. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-63",
+      "Artículo 63. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibición de acceso al voluntariado a pe"
     ]
   ],
   "clausurar": [
@@ -36299,6 +36497,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-38",
       "Artículo 38. Disposición General."
+    ],
+    [
+      "BOE-A-2012-7709",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación de la tasa de gestión final d"
     ]
   ],
   "climate": [
@@ -36687,6 +36891,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-58",
+      "Artículo 58. Competencias del Gobierno de Cantabria."
     ]
   ],
   "clementinas": [

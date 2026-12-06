@@ -5905,6 +5905,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-29",
       "Artículo 29. Métodos para la determinación del valor de"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-9",
+      "Artículo 9. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-140",
+      "Artículo 140. Competencia y procedimiento de otorgamien"
     ]
   ],
   "equidad": [
@@ -8649,6 +8661,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos generales."
     ]
   ],
   "equivalentes": [
@@ -9907,6 +9925,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-22",
       "Artículo 22. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-70",
+      "Artículo 70. Competencia y procedimiento."
     ]
   ],
   "equipajes": [
@@ -10647,6 +10671,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-115",
       "Artículo 115. Concepto y clases de servicios portuarios"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto y clases de servicios portuarios."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title7",
+      "art-94",
+      "Artículo 94. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equipamiento": [
@@ -12199,6 +12247,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-33",
       "Artículo 33. Desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividades y fines de la ordenación territ"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto y alcance de la ordenación territ"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-14",
+      "Artículo 14. Concepto y objetivos."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title3",
+      "art-15",
+      "Artículo 15. Limitaciones y restricciones en el acceso "
     ]
   ],
   "equilibrio": [
@@ -13199,6 +13283,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title11",
       "art-149",
       "Artículo 149. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title12",
+      "art-76",
+      "Artículo 76. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-159",
+      "Artículo 159. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos generales."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-7",
+      "Artículo 7. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "equipararan": [
@@ -14469,6 +14583,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho a la alfabetización mediática e in"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title5",
+      "art-85",
+      "Artículo 85. Afectación de ingresos portuarios."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-123",
+      "Artículo 123. Unidades de ejecución."
+    ],
+    [
+      "BOE-A-2026-8074",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y actuaciones."
     ]
   ],
   "equiparada": [
@@ -14543,6 +14675,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-65",
       "Artículo 65. Auditorios, teatros, cines y salones de ac"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title3",
+      "art-38",
+      "Artículo 38. Permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-150",
+      "Artículo 150. Excedencia voluntaria por agrupación fami"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title11",
+      "art-151",
+      "Artículo 151. Excedencia por cuidado de familiares."
     ]
   ],
   "equipararse": [
@@ -14623,6 +14773,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-36",
       "Artículo 36. Concepto de rehabilitación. Rehabilitación"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones legales."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title5",
+      "art-38",
+      "Artículo 38. Concepto."
     ]
   ],
   "equipado": [
@@ -16127,6 +16289,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title11",
       "art-124",
       "Artículo 124. Fondo de mejoras."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title3",
+      "art-43",
+      "Artículo 43. Dedicación exclusiva a las funciones públi"
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title8",
+      "art-103",
+      "Artículo 103. Clasificación del personal laboral."
     ]
   ],
   "equiparado": [
@@ -17037,6 +17211,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title12",
       "art-206",
       "Artículo 206. Financiación de infraestructuras y servic"
+    ],
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "equitativos": [
@@ -17183,6 +17363,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-120",
       "Artículo 120. Contenido de los pliegos reguladores de l"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-57",
+      "Artículo 57. Pliegos reguladores de los servicios portu"
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title4",
+      "art-63",
+      "Artículo 63. Régimen especial de autoprestación de serv"
     ]
   ],
   "equiparara": [
@@ -17943,6 +18135,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title14",
       "art-14-13",
       "Artículo 14.2-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2015-9722",
+      "title2",
+      "art-4",
+      "Artículo 4. Cobertura del sistema."
     ]
   ],
   "equipaje": [
@@ -18413,6 +18611,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones graves."
     ]
   ],
   "equipan": [
@@ -18915,6 +19119,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-30",
       "Artículo 30. Deportes."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Tratamiento fiscal de las uniones estab"
     ]
   ],
   "eqf": [
@@ -19377,6 +19587,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-31",
       "Artículo 31. Acceso parcial."
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title2",
+      "art-25",
+      "Artículo 25. Limitaciones del derecho de acceso a la in"
     ]
   ],
   "equavet": [
@@ -19515,6 +19731,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Tratamiento fiscal de las uniones estab"
     ]
   ],
   "equino": [
@@ -19831,6 +20053,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-28",
+      "Artículo 28. Escenarios presupuestarios plurianuales y "
     ]
   ],
   "equivalga": [
@@ -20811,6 +21039,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-147",
       "Artículo 147. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-ter",
+      "Artículo 38 ter. Adopción de medidas preventivas en mat"
     ]
   ],
   "equidos": [
@@ -21619,6 +21853,66 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-201",
       "Artículo 201. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title5",
+      "art-61",
+      "Artículo 61. Criterios para la ordenación urbanística."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-88",
+      "Artículo 88. La ejecución urbanística. Alcance y princi"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-93",
+      "Artículo 93. Equidistribución de cargas y beneficios en"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-99",
+      "Artículo 99. Unidades de Ejecución."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-117",
+      "Artículo 117. Obtención de terrenos destinados a sistem"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de la actividad urbanística."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-127",
+      "Artículo 127. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-131",
+      "Artículo 131. Elección del sistema."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-155",
+      "Artículo 155. El sistema de agente urbanizador."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-167",
+      "Artículo 167. Cesión obligatoria y gratuita."
     ]
   ],
   "equitativamente": [
@@ -21873,6 +22167,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title6",
+      "art-112",
+      "Artículo 112. Proyecto de distribución de cargas de urb"
     ]
   ],
   "equitacion": [
@@ -22045,6 +22345,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-218",
+      "Artículo 218. Tipificación de las infracciones urbaníst"
     ]
   ],
   "equiparandose": [
@@ -22623,6 +22929,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-135",
       "Artículo 135. Base imponible."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title4",
+      "art-80",
+      "Artículo 80. Competencias de la Administración local."
     ]
   ],
   "equinococus": [

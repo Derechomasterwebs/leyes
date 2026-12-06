@@ -5025,6 +5025,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos para la realización de las publi"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-45",
+      "Artículo 45. Número de ejemplares del Depósito Patrimon"
     ]
   ],
   "isocianatos": [

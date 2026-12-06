@@ -6567,6 +6567,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-162",
       "Artículo 162. Objeto."
+    ],
+    [
+      "BOE-A-2003-8797",
+      "title2",
+      "art-24",
+      "Artículo 24. La formación profesional de las Policías L"
     ]
   ],
   "tutorizado": [
@@ -7225,6 +7231,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-162",
       "Artículo 162. Objeto."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title10",
+      "art-125",
+      "Artículo 125. Principios generales"
     ]
   ],
   "tutora": [
@@ -16803,6 +16815,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-30",
       "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title6",
+      "art-127",
+      "Artículo 127. Creación de los espacios culturales."
+    ],
+    [
+      "BOE-A-2008-2494",
+      "title10",
+      "art-79",
+      "Artículo 79. Funciones de los Conjuntos."
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title6",
+      "art-44",
+      "Artículo 44. Concepto de vivienda protegida."
     ]
   ],
   "turistico": [
@@ -22241,6 +22271,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-55",
       "Artículo 55. Derechos de las familias."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title10",
+      "art-125",
+      "Artículo 125. Principios generales"
+    ],
+    [
+      "BOE-A-2019-6777",
+      "title4",
+      "art-32",
+      "Artículo 32. Educación infantil, obligatoria y postobli"
     ]
   ],
   "turbinado": [
@@ -24105,6 +24147,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title12",
       "art-102",
       "Artículo 102. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Sujetos responsables de las infraccion"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title3",
+      "art-11",
+      "Artículo 11. Menores y voluntariado."
     ]
   ],
   "turbinacion": [
@@ -26675,6 +26729,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-130",
+      "Artículo 130. Clases de sistemas."
     ]
   ],
   "turquia": [
@@ -27099,6 +27159,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-59",
       "Artículo 59. Normas de acceso a los fondos documentales"
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title6",
+      "art-129",
+      "Artículo 129. Parques culturales."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title6",
+      "art-130",
+      "Artículo 130. Conjuntos culturales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title2",
+      "art-22",
+      "Artículo 22. Actuaciones extraordinarias."
     ]
   ],
   "tutorizadas": [
@@ -27399,6 +27477,60 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ]
+  ],
+  "tunas": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-52",
+      "Artículo 52. Ampliaciones de créditos."
+    ]
+  ],
+  "tulo": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-76",
+      "Artículo 76. Anticipos de caja fija."
+    ]
+  ],
+  "tuciones": [
+    [
+      "BOE-A-2006-9008",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de elaboración y aprobación."
+    ]
+  ],
+  "tunidad": [
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-59",
+      "Artículo 59. Consulta urbanística."
+    ]
+  ],
+  "tuante": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-162",
+      "Artículo 162. Retribución del agente urbanizador."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-188",
+      "Artículo 188. Procedimiento."
+    ]
+  ],
+  "turbacion": [
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-68",
+      "Artículo 68. Sanciones."
     ]
   ]
 };

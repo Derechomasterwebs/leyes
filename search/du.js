@@ -3355,6 +3355,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-40",
       "Artículo 40. Estructura de las Delegaciones Provinciale"
+    ],
+    [
+      "BOE-A-2005-10458",
+      "title3",
+      "art-58",
+      "Artículo 58. Ejercicio de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2003-9510",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración y coordinación."
     ]
   ],
   "duplicidades": [
@@ -3891,6 +3903,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title11",
       "art-366",
       "Artículo 366."
+    ],
+    [
+      "BOE-A-1990-18410",
+      "title1",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title3",
+      "art-26",
+      "Artículo 26. Cámara de Comptos y Defensor del Pueblo de"
     ]
   ],
   "duplo": [
@@ -4175,6 +4199,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-19",
       "Artículo 19. Contratos de arrendamiento financiero."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "dudas": [
@@ -6817,6 +6847,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title2",
+      "art-14",
+      "Artículo 14. Naturaleza y funciones."
     ]
   ],
   "duda": [
@@ -7623,6 +7659,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-21",
       "Artículo 21. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-43",
+      "Artículo 43. Depósito patrimonial obligatorio."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-34",
+      "Artículo 34. Incompatibilidades."
     ]
   ],
   "duren": [
@@ -7817,6 +7865,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-49",
       "Artículo 49. Delitos y faltas."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title4",
+      "art-78",
+      "Artículo 78. Asesoramiento y consulta."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "dueno": [
@@ -10197,6 +10257,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-27",
       "Artículo 27. Horario."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "duodecima": [
@@ -10835,6 +10901,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-255",
       "Artículo 255. Situaciones administrativas."
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentos del Patrimonio Documental de An"
+    ],
+    [
+      "BOE-A-2011-18654",
+      "title3",
+      "art-48",
+      "Artículo 48. Los archivos de la Administración de Justi"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-58",
+      "Artículo 58. Prestaciones complementarias."
     ]
   ],
   "duplicadas": [
@@ -11465,6 +11549,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos reconocidos."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "dudar": [
@@ -12523,6 +12613,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-74",
       "Artículo 74. Retirada y rescate de armas."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-162",
+      "Artículo 162. Retribución del agente urbanizador."
     ]
   ],
   "duplicaran": [
@@ -12579,6 +12675,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "dudosos": [
@@ -13695,6 +13797,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-26",
       "Artículo 26. Obsolescencia programada."
+    ],
+    [
+      "BOE-A-2026-9798",
+      "title4",
+      "art-54",
+      "Artículo 54. Criterios generales de intervención del pr"
+    ],
+    [
+      "BOE-A-2007-6609",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de la calidad de la edificación"
     ]
   ],
   "duraderos": [
@@ -14783,6 +14897,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-553-15",
       "Artículo 553-15. Organización de la comunidad."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-146",
+      "Artículo 146. Tramitación."
     ]
   ],
   "due": [
@@ -15067,6 +15187,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación de la denominación de categor"
+    ],
+    [
+      "BOE-A-2026-3385",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación de la denominación ayudante t"
     ]
   ],
   "dudan": [
@@ -15103,6 +15229,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-66",
       "Artículo 66. Porcentajes de reducción aplicables a dete"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-5",
+      "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
   ],
   "duchar": [
@@ -15993,6 +16125,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "ducido": [
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento administrativo de apremio: t"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-218",
+      "Artículo 218. Tipificación de las infracciones urbaníst"
+    ]
+  ],
+  "ducciones": [
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-134",
+      "Artículo 134. Gastos de urbanización."
+    ]
+  ],
+  "ductiles": [
+    [
+      "BOE-A-2018-10582",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores e informadores."
     ]
   ]
 };

@@ -21251,6 +21251,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "puro": [
@@ -24287,6 +24293,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. Publicaciones en el sitio web corporativo."
+    ],
+    [
+      "BOE-A-2004-887",
+      "title4",
+      "art-39",
+      "Artículo 39. Obra bibliográfica. Concepto."
     ]
   ],
   "publicacion": [
@@ -25845,6 +25857,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-20",
       "Artículo 20. Información sobre la gestión de subvencion"
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión parlamentaria."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-48",
+      "Artículo 48. Tramitación."
     ]
   ],
   "publicado": [
@@ -29153,6 +29177,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-23",
+      "Artículo 23. Información sobre contratación pública."
     ]
   ],
   "pura": [
@@ -31651,6 +31681,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-30",
       "Artículo 30. Derechos de las trabajadoras y empleadas p"
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title13",
+      "art-86",
+      "Artículo 86. Sanciones."
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title12",
+      "art-169",
+      "Artículo 169. Faltas graves."
     ]
   ],
   "publicandose": [
@@ -32049,6 +32091,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-45",
+      "Artículo 45. Procedimiento y tramitación."
+    ],
+    [
+      "BOE-A-2014-7141",
+      "title3",
+      "art-37",
+      "Artículo 37. Instrucción."
     ]
   ],
   "publicaciones": [
@@ -37489,6 +37543,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorizaciones municipales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title4",
+      "art-35",
+      "Artículo 35. Principios básicos para la ordenación del "
+    ],
+    [
+      "BOE-A-2023-16066",
+      "title3",
+      "art-34",
+      "Artículo 34. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title7",
+      "art-68",
+      "Artículo 68. Efectos del proceso de mejora de la estruc"
     ]
   ],
   "publicarlas": [
@@ -41757,6 +41829,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-42",
       "Artículo 42. Otras formas de comunicaciones comerciales"
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title5",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "puros": [
@@ -42789,6 +42867,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-13",
       "Artículo 13. Vehículos."
+    ],
+    [
+      "BOE-A-1997-25123",
+      "title4",
+      "art-23",
+      "Artículo 23. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title8",
+      "art-60",
+      "Artículo 60. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-20004",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-11685",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "puntuales": [
@@ -43613,6 +43715,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-126",
       "Artículo 126."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title4",
+      "art-106",
+      "Artículo 106. Modificaciones del planeamiento general m"
+    ],
+    [
+      "BOE-A-2026-9047",
+      "title5",
+      "art-28",
+      "Artículo 28. La promoción del voluntariado en el sistem"
+    ],
+    [
+      "BOE-A-2015-3183",
+      "title2",
+      "art-5",
+      "Artículo 5. Otras limitaciones."
     ]
   ],
   "punible": [
@@ -44631,6 +44751,78 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-70",
       "Artículo 70. Índice de Entidades."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title13",
+      "art-88",
+      "Artículo 88. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title1",
+      "art-8",
+      "Artículo 8. Cooperación, colaboración y coordinación in"
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title7",
+      "art-139",
+      "Artículo 139. Actos promovidos por Administraciones Púb"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title3",
+      "art-41",
+      "Artículo 41. Compatibilidad con el ejercicio de la doce"
+    ],
+    [
+      "BOE-A-2016-3190",
+      "title4",
+      "art-52",
+      "Artículo 52. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title9",
+      "art-84",
+      "Artículo 84. El comité de asesoramiento."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title10",
+      "art-87",
+      "Artículo 87. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-39",
+      "Artículo 39. Funciones del inspector."
+    ],
+    [
+      "BOE-A-2018-7644",
+      "title5",
+      "art-41",
+      "Artículo 41. Funciones del formador."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "pudiere": [
@@ -45425,6 +45617,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-152",
       "Artículo 152."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-101",
+      "Artículo 101. Prescripción."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-16",
+      "Artículo 16. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title3",
+      "art-48",
+      "Artículo 48. Tramitación."
     ]
   ],
   "publiquen": [
@@ -46039,6 +46255,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-27",
+      "Artículo 27. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2006-20848",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones en su condición de representac"
     ]
   ],
   "pudo": [
@@ -46359,6 +46587,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-112-quater",
       "Artículo 112 quater. Prescripción de infracciones y san"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-17",
+      "Artículo 17. Extinción por prescripción de los créditos"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title1",
+      "art-25",
+      "Artículo 25. Prescripción de las obligaciones."
     ]
   ],
   "puso": [
@@ -49159,6 +49399,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Intervención de centros de servicios s"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title3",
+      "art-38-quinquies",
+      "Artículo 38 quinquies. Cooperación y colaboración admin"
+    ],
+    [
+      "BOE-A-2015-944",
+      "title3",
+      "art-77",
+      "Artículo 77. Determinación del uso de agua."
     ]
   ],
   "puntuaciones": [
@@ -49527,6 +49785,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-113",
       "Artículo 113. Concurso específico."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-34",
+      "Artículo 34. Convocatorias."
+    ],
+    [
+      "BOE-A-2011-1142",
+      "title7",
+      "art-36",
+      "Artículo 36. Desarrollo y superación del proceso select"
+    ],
+    [
+      "BOE-A-2008-14134",
+      "title9",
+      "art-116",
+      "Artículo 116. Promoción interna."
+    ],
+    [
+      "BOE-A-2015-9230",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7642",
+      "title2",
+      "art-23",
+      "Artículo 23. Información sobre contratación pública."
     ]
   ],
   "pulverulentos": [
@@ -50867,6 +51155,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-42",
       "Artículo 42. Supuestos."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-98",
+      "Artículo 98. Procedimiento de concertación de operacio­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title4",
+      "art-114",
+      "Artículo 114. Aplicación de los principios contables."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de la actividad urbanística."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes de los propietarios en suelo urban"
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title6",
+      "art-185",
+      "Artículo 185. Derecho de superficie."
     ]
   ],
   "purgar": [
@@ -52727,6 +53045,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "articulo-veinte-provision-de-puestos-de-trabajo",
       "Artículo veinte. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1993-13437",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2008-11791",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "publicitaren": [
@@ -52947,6 +53277,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-9",
       "Artículo 9. Supuestos de subsanación."
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-28",
+      "Artículo 28. Escenarios presupuestarios plurianuales y "
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title5",
+      "art-122",
+      "Artículo 122. Proyectos de urbanización."
+    ],
+    [
+      "BOE-A-2006-9008",
+      "title8",
+      "art-223",
+      "Artículo 223. Multas coercitivas."
     ]
   ],
   "purga": [
@@ -53273,6 +53621,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-48",
       "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2021-20916",
+      "title8",
+      "art-167",
+      "Artículo 167. Concurso de normas punitivas y de infracc"
     ]
   ],
   "publicables": [
@@ -53761,6 +54115,96 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-42",
       "Artículo 42. Otras formas de comunicaciones comerciales"
+    ]
+  ],
+  "pubiicos": [
+    [
+      "BOE-A-2026-10117",
+      "title5",
+      "art-42",
+      "Artículo 42. Inteligencia artificial y robotización apl"
+    ]
+  ],
+  "puestaria": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-26",
+      "Artículo 26. Principios y reglas de programación presu­"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-40",
+      "Artículo 40. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-59",
+      "Artículo 59. Competencias de quien sea titular de la Co"
+    ]
+  ],
+  "puestarios": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios y reglas de gestión presupuesta"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-28",
+      "Artículo 28. Escenarios presupuestarios plurianuales y "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title5",
+      "art-159",
+      "Artículo 159. Definición."
+    ]
+  ],
+  "puestarias": [
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-59",
+      "Artículo 59. Competencias de quien sea titular de la Co"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title2",
+      "art-60",
+      "Artículo 60. Competencias de quienes sean titulares de "
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-80",
+      "Artículo 80. La Tesorería de la Comunidad Autónoma de C"
+    ],
+    [
+      "BOE-A-2006-20767",
+      "title3",
+      "art-89",
+      "Artículo 89. Cobertura presupuestaria de los gastos der"
+    ]
+  ],
+  "puntos2": [
+    [
+      "BOE-A-2011-18161",
+      "title4",
+      "art-31",
+      "Artículo 31. Liquidación y pago de la tasa fiscal sobre"
+    ]
+  ],
+  "puntero": [
+    [
+      "BOE-A-2018-10582",
+      "title2",
+      "art-17",
+      "Artículo 17. Composición del Consejo Asesor en I+D+i de"
     ]
   ]
 };
