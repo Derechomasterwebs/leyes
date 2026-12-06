@@ -46849,6 +46849,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-75",
       "Artículo 75. Competencia inspectora."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title3",
+      "art-14",
+      "Artículo 14. Facultades de la Oficina de Control Económ"
     ]
   ],
   "formadas": [
@@ -51433,6 +51439,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de los deportistas, consumidores y"
     ]
   ],
   "formalizados": [
@@ -56233,6 +56245,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-64",
       "Artículo 64. Acceso a la justicia."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
     ]
   ],
   "foros": [
@@ -66283,6 +66301,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-51",
       "Artículo 51. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "forzoso": [
@@ -67475,6 +67499,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-189",
       "Artículo 189. Cuotas."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-24",
+      "Artículo 24. Potestades de la Agencia."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-6",
+      "Artículo 6. Potestades de investigación e inspección."
     ]
   ],
   "formaciones": [
@@ -69293,6 +69335,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-81",
       "Artículo 81. Emisión del voto presencial ordinario."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "formulase": [
@@ -70037,6 +70085,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-35-bis",
       "Artículo 35 bis. Declaración de reconocimiento y repara"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "forenses": [
@@ -76641,6 +76695,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-63",
       "Artículo 63. Plan Director de Instalaciones Deportivas "
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de control previo: plantación de"
     ]
   ],
   "fotovoltaicas": [
@@ -77337,6 +77397,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-54",
       "Artículo 54. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "fortuita": [
@@ -81107,6 +81173,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-34",
       "Artículo 34. Protección de los jóvenes."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-33",
+      "Artículo 33. Protección de la juventud LGTBI+."
     ]
   ],
   "focos": [
@@ -81601,6 +81673,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-94",
       "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "foco": [
@@ -82205,6 +82289,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-55",
       "Artículo 55. Medidas de fomento en los centros educativ"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "formarles": [
@@ -83349,6 +83439,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-14",
       "Artículo 14. Parques científico-tecnológicos."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-10",
+      "Artículo 10. Movilidad internacional."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-11",
+      "Artículo 11. Vinculación con Cataluña."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-18",
+      "Artículo 18. Las comunidades catalanas virtuales en el "
     ]
   ],
   "forestadas": [
@@ -84587,6 +84701,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de la ciudadanía en relación a los"
     ]
   ],
   "folklore": [
@@ -90257,6 +90377,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fosfogluconico": [
@@ -90521,6 +90647,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-77",
       "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
     ]
   ],
   "forfait": [
@@ -90773,6 +90905,22 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicaciones promovidas por el departamen"
+    ]
+  ],
+  "fomentandola": [
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ]
+  ],
+  "fotodepilacion": [
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ]
 };

@@ -5865,6 +5865,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-20",
+      "Artículo 20. De los Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-71",
+      "Artículo 71. Comité de Ética de los Servicios Sociales."
     ]
   ],
   "etnologico": [
@@ -9721,6 +9739,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
     ]
   ],
   "etilico": [
@@ -12317,6 +12341,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Convenio regulador entre ayuntamiento y Com"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "etanol": [
@@ -13171,6 +13201,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-79",
       "Artículo 79. Sociedad de la información y del conocimie"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos específicos."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de los deportistas, consumidores y"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "etnicos": [
@@ -14273,6 +14321,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-32",
       "Artículo 32. Divulgación, educación y formación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title36",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "etologia": [
@@ -15933,6 +15987,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "etologico": [
@@ -15961,6 +16021,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-9",
       "Artículo 9. Otros derechos y deberes de las Casas de Ca"
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "etilicas": [

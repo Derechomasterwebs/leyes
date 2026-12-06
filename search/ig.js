@@ -4615,6 +4615,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title11",
       "art-39",
       "Artículo 39. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-37",
+      "Artículo 37. Tratamiento igualitario de la información "
     ]
   ],
   "iglesia": [
@@ -6109,6 +6121,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-90",
       "Artículo 90. Acciones frente a la publicidad ilícita."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "igc": [
@@ -9073,6 +9091,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title12",
       "art-74",
       "Artículo 74. Contratación pública."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title13",
+      "art-76",
+      "Artículo 76. Contratación pública."
     ]
   ],
   "igtp": [
@@ -9097,6 +9121,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
+    ]
+  ],
+  "igh": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

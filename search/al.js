@@ -31841,6 +31841,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-7",
+      "Artículo 7. Deberes de los especialmente obligados."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-69",
+      "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Consultas y solicitudes de información."
     ]
   ],
   "alteren": [
@@ -35149,6 +35167,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones a la contratación o cesión de "
     ]
   ],
   "alegar": [
@@ -42927,6 +42951,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-50",
       "Artículo 50. Plan de actuación inicial."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title8",
+      "art-39",
+      "Artículo 39. Accesibilidad a las actividades culturales"
     ]
   ],
   "alijen": [
@@ -47645,6 +47675,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho de participación a distancia."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-17",
+      "Artículo 17. Jefatura del Cuerpo de Policía Local."
     ]
   ],
   "alcalde": [
@@ -50791,6 +50827,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-49",
       "Artículo 49. Autorizaciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "alentara": [
@@ -55457,6 +55499,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-42",
       "Artículo 42. Procedimientos de pública concurrencia."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title15",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "alzado": [
@@ -58007,6 +58055,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-10",
+      "Artículo 10. Programas anuales de actuación estadística"
     ]
   ],
   "alimentario": [
@@ -63899,6 +63953,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-57",
       "Artículo 57. Pago."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tipo de gravamen aplicable en los juegos d"
     ]
   ],
   "alcohol": [
@@ -65399,6 +65483,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "alcoholicas": [
@@ -68129,6 +68219,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la administración de la sedación"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas para aliviar el endeudamiento deriv"
     ]
   ],
   "alcantarillados": [
@@ -70507,6 +70621,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-44",
       "Artículo 44. Instituto Valenciano de la Memoria Democrá"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-16",
+      "Artículo 16. Organización y sede."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title4",
+      "art-22",
+      "Artículo 22. Memoria anual."
     ]
   ],
   "alcanzable": [
@@ -73993,6 +74119,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-24",
       "Artículo 24. Salud y seguridad en el trabajo."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title6",
+      "art-30",
+      "Artículo 30. Salud y seguridad laboral."
     ]
   ],
   "alcanzando": [
@@ -74325,6 +74457,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-34",
       "Artículo 34. La evaluación del desarrollo del modelo co"
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la acción concertad"
     ]
   ],
   "alegasen": [
@@ -74575,6 +74713,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-37",
       "Artículo 37. Listas de espera."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-8",
+      "Artículo 8. Órdenes e instrucciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "alava": [
@@ -76039,6 +76189,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-64",
       "Artículo 64. Comité de igualdad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-54",
+      "Artículo 54. Concepto de infracción."
     ]
   ],
   "alarde": [
@@ -76391,6 +76547,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-20",
+      "Artículo 20. De los Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-3",
+      "Artículo 3. Derechos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "alcaldes": [
@@ -77245,6 +77419,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-17",
       "Artículo 17. Consejos Territoriales de Salud."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-59",
+      "Artículo 59. Competencia para el ejercicio de la potest"
     ]
   ],
   "alterados": [
@@ -77855,6 +78035,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias de las administraciones en mat"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-19",
+      "Artículo 19. Ámbito territorial de actuación."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-20",
+      "Artículo 20. Colaboración entre municipios para atender"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-56",
+      "Artículo 56. Permuta de puestos."
     ]
   ],
   "aldeas": [
@@ -83711,6 +83909,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a recibir cuidados paliativos."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "almacenada": [
@@ -84187,6 +84391,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "alianzas": [
@@ -84939,6 +85149,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-32",
       "Artículo 32. Estructuras para la innovación y mejora co"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-59",
+      "Artículo 59. Profesionales y servicios sociales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-65",
+      "Artículo 65. Innovación en servicios sociales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-113",
+      "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
     ]
   ],
   "alveo": [
@@ -86575,6 +86803,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligación personal de confinamiento."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos generales para la prestación de"
     ]
   ],
   "aludidas": [
@@ -87191,6 +87425,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-45",
       "Artículo 45. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-62",
+      "Artículo 62. Medidas provisionales."
     ]
   ],
   "alzo": [
@@ -87351,6 +87591,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-12",
       "Artículo 12. Publicaciones en la página web corporativa"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
     ]
   ],
   "algas": [
@@ -88081,6 +88327,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "aljibes": [
@@ -92375,6 +92627,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Instalaciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias municipales."
     ]
   ],
   "alimentarias": [
@@ -95985,6 +96243,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-46",
       "Artículo 46. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas en el ámbito de la educación unive"
     ]
   ],
   "alumnas": [
@@ -101695,6 +101959,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-32",
       "Artículo 32. Excepciones al derecho a la información as"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias de los s"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-42",
+      "Artículo 42. Prestaciones garantizadas."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title6",
+      "art-121",
+      "Artículo 121. Aportaciones de las personas usuarias a l"
     ]
   ],
   "aleatoriamente": [
@@ -102119,6 +102401,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-21",
       "Artículo 21. Difusión de la información pública."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
     ]
   ],
   "algodon": [
@@ -103949,6 +104237,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title21",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "alambre": [
@@ -104923,6 +105217,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "alba": [
@@ -110503,6 +110809,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Parques científico-tecnológicos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-113",
+      "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
     ]
   ],
   "alternan": [
@@ -112621,6 +112933,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-12",
       "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "alfalfa": [
@@ -112731,6 +113049,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-13",
       "Artículo 13. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
     ]
   ],
   "aliento": [
@@ -114663,6 +114987,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-170",
       "Artículo 170. Calificación como sociedades cooperativas"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title7",
+      "art-62",
+      "Artículo 62. Entidades colaboradoras con la protección "
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title7",
+      "art-65",
+      "Artículo 65. Adhesión al voluntariado."
     ]
   ],
   "altruistas": [
@@ -115611,6 +115947,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-22",
       "Artículo 22. Condiciones de implantación para los estab"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
+      "Artículo segundo. Modificación de la Ley 12/2013, de 20"
     ]
   ],
   "alineando": [
@@ -118493,6 +118835,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-26",
       "Artículo 26. Estancia en habitación individual para per"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-19",
+      "Artículo 19. Estancia en habitación individual para per"
     ]
   ],
   "albaricoques": [
@@ -118851,6 +119199,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "aldehidos": [
@@ -120769,6 +121123,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos de protección especial."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "alcanzarlas": [
@@ -120855,6 +121215,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "alcalinas": [
@@ -121811,6 +122177,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-18",
       "Artículo 18. Planes de clima y energía de los territori"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "alejando": [
@@ -121973,6 +122345,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-45",
       "Artículo 45. Xarxa Valenciana d’Albergs Juvenils."
+    ]
+  ],
+  "alisedas": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "alterandose": [
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ]
+  ],
+  "alertan": [
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ]
 };

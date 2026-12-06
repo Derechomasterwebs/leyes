@@ -3805,6 +3805,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "glorietas": [
@@ -4075,6 +4081,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "glare": [
@@ -4317,6 +4329,14 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "glaciarismo": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

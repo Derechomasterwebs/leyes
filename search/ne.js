@@ -11383,6 +11383,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsabilidad."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-19",
+      "Artículo 19. Sanciones aplicables a las cooperativas."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-20",
+      "Artículo 20. Sanciones aplicables a otros sujetos."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-79",
+      "Artículo 79. Reparación de perjuicios derivados de la i"
     ]
   ],
   "negarse": [
@@ -20197,6 +20221,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-124",
       "Artículo 124. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "negocios": [
@@ -24827,6 +24857,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-34",
       "Artículo 34. Autorizaciones del Consejo de Gobierno de "
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-21",
+      "Artículo 21. Licencias para los establecimientos públic"
     ]
   ],
   "negociadores": [
@@ -25591,6 +25627,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
     ]
   ],
   "negociara": [
@@ -30687,6 +30729,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-28",
       "Artículo 28. Atención Primaria."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias de los s"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas usuarias de centr"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas usuarias de l"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "negase": [
@@ -33209,6 +33275,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbito de la formación profesional integrad"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-15",
+      "Artículo 15. Del Secretario o Secretaria General."
     ]
   ],
   "negar": [
@@ -33751,6 +33823,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-44",
       "Artículo 44. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -34115,6 +34199,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-17",
       "Artículo 17. Clausulado de los contratos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-35",
+      "Artículo 35. Retribuciones."
     ]
   ],
   "neutralizacion": [
@@ -35173,6 +35263,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-20",
+      "Artículo 20. Instrucción."
     ]
   ],
   "negros": [
@@ -35469,6 +35565,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Personas trans menores de edad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title9",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "negado": [
@@ -36079,6 +36187,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-38",
       "Artículo 38. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-36",
+      "Artículo 36. Medidas en el ámbito de la Cooperación Int"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-60",
+      "Artículo 60. Actuaciones de los agentes de la autoridad"
     ]
   ],
   "negociada": [
@@ -36743,6 +36863,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "neonatal": [
@@ -38181,6 +38307,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title13",
       "art-44",
       "Artículo 44. Evaluación de impacto normativo sobre la i"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-47",
+      "Artículo 47. Evaluación de impacto sobre orientación se"
     ]
   ],
   "negandoles": [
@@ -38557,6 +38689,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "neutrales": [
@@ -39347,6 +39485,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "neurologicas": [
@@ -40497,6 +40641,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "nevada": [
@@ -41339,6 +41489,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "necrologicas": [
@@ -41583,6 +41739,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "neuromuscular": [
@@ -41727,6 +41889,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "nefelometrica": [
@@ -42225,6 +42393,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ner": [
@@ -42261,6 +42435,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "neurosis": [
@@ -42269,6 +42449,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "nefritis": [
@@ -42277,6 +42463,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "neom": [
@@ -42293,6 +42485,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "neumonia": [
@@ -42301,6 +42499,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "neoplasmas": [
@@ -42309,6 +42513,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "neonatologia": [
@@ -42441,6 +42651,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "neoplasica": [
@@ -42457,6 +42673,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "neutrofilos": [
@@ -42473,6 +42695,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "neurolitico": [
@@ -42511,6 +42739,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "nefrologica": [
@@ -42519,6 +42753,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "nefrolitotomia": [

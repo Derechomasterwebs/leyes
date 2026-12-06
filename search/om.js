@@ -3099,6 +3099,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-60",
       "Artículo 60. Estatuto del denunciante."
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro electrónico de comunicaciones de l"
     ]
   ],
   "omitido": [
@@ -3803,6 +3809,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-36",
       "Artículo 36. Derecho real de retracto."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "omitida": [
@@ -4115,6 +4133,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-29",
       "Artículo 29. Acceso parcial."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones derivadas del cese."
     ]
   ],
   "omita": [
@@ -5295,6 +5319,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-42",
       "Artículo 42. Acceso a los Registros."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-57",
+      "Artículo 57. Registros de actividades y de bienes y der"
     ]
   ],
   "omitiese": [

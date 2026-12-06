@@ -6939,6 +6939,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-51",
       "Artículo 51. Interdicción de la huelga."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-91",
+      "Artículo 91. Configuración y facultades del personal in"
     ]
   ],
   "jefa": [
@@ -7353,6 +7359,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-5",
       "Artículo 5. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-14",
+      "Artículo 14. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title7",
+      "art-66",
+      "Artículo 66. Derechos y deberes del voluntariado."
     ]
   ],
   "jeep": [
@@ -8269,6 +8287,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title9",
       "art-46",
       "Artículo 46. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-56",
+      "Artículo 56. Permuta de puestos."
     ]
   ],
   "jerez": [

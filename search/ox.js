@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title12",
       "art-121",
       "Artículo 121. Práctica de la pesca de captura y suelta."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "oxodegradable": [

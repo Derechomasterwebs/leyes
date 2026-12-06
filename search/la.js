@@ -9505,6 +9505,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos específicos."
     ]
   ],
   "laborables": [
@@ -10035,6 +10041,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-24",
       "Artículo 24. Salud y seguridad en el trabajo."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "laborable": [
@@ -12353,6 +12365,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen supletorio."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-64",
+      "Artículo 64. Investigación y desarrollo en servicios so"
     ]
   ],
   "laboratorio": [
@@ -13497,6 +13521,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "lactantes": [
@@ -18233,6 +18281,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-79-bis",
       "Artículo 79 bis. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-60",
+      "Artículo 60. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-65",
+      "Artículo 65. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-140",
+      "Artículo 140. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -23709,6 +23775,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-41",
       "Artículo 41. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "largometraje": [
@@ -25905,6 +25977,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "laparoscopica": [
@@ -25913,6 +25991,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "lancaster": [
@@ -26935,6 +27019,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6. Titulados de Grado Medio del Servicio Navar"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title2",
+      "art-3",
+      "Artículo 3. Programas y servicios."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones."
     ]
   ],
   "lanzadas": [

@@ -1305,6 +1305,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "epidemiologica": [
@@ -8321,6 +8327,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
     ]
   ],
   "epsar": [
@@ -8627,6 +8639,28 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ]
+  ],
+  "epaitegia": [
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y definición."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-2",
+      "Artículo 2. Regulación."
+    ]
+  ],
+  "epoxido": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

@@ -5473,6 +5473,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "isquemia": [
@@ -5677,6 +5683,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-9",
       "Artículo 9. Coordinación ejecutiva de todos los Servici"
+    ]
+  ],
+  "isquemica": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

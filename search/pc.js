@@ -689,6 +689,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title5",
       "art-10",
       "Artículo 10. Cribados con PCR en grupos específicos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pcm": [
@@ -907,6 +913,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title9",
       "art-101",
       "Artículo 101. Tramitación de la solicitud internacional"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pcpp": [

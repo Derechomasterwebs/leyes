@@ -3079,6 +3079,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-23",
       "Artículo 23. Prestación social."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-24",
+      "Artículo 24. Uniformidad."
     ]
   ],
   "unicamente": [
@@ -14927,6 +14933,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-32",
       "Artículo 32. Transparencia de las Cámaras provinciales "
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del control económico interno."
     ]
   ],
   "unilateral": [
@@ -22159,6 +22171,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores y directrices de las po"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del control económico interno."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-27",
+      "Artículo 27. Servicios sociales comunitarios."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47",
+      "Artículo 47. Instrumentos técnicos."
     ]
   ],
   "unificacion": [
@@ -23025,6 +23061,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones profesionales de los miembros de "
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto."
     ]
   ],
   "unitario": [
@@ -26823,6 +26865,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-71",
       "Artículo 71. Transmisión de aportaciones."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-6",
+      "Artículo 6. Unidad perceptora, unidad familiar y núcleo"
     ]
   ],
   "unido": [
@@ -31321,6 +31369,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-28",
       "Artículo 28. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de accesibilidad en la edifica"
     ]
   ],
   "unir": [
@@ -32573,6 +32627,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-48",
+      "Artículo 48. Sistema de Información sobre servicios soc"
     ]
   ],
   "unit": [
@@ -33911,6 +33971,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Fuero territorial de la Junta de Extremadur"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
     ]
   ],
   "uniran": [

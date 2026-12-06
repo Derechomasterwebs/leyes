@@ -1849,6 +1849,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-27",
       "Artículo 27. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-17",
+      "Artículo 17. Acompañamiento de los pacientes."
     ]
   ],
   "dure": [
@@ -3811,6 +3817,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-8",
       "Artículo 8. Colaboración con la Administración General "
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivo general."
     ]
   ],
   "duplicidades": [
@@ -4653,6 +4665,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-8",
       "Artículo 8. Relaciones con otros órganos de carácter so"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-46",
+      "Artículo 46. Proyecto de Intervención Social."
     ]
   ],
   "duplo": [
@@ -12197,6 +12215,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 11/2018, de 21 de di"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "duplicadas": [
@@ -14667,6 +14691,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducción del plazo para que las cantidades"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-34",
+      "Artículo 34. Criterios con relación a las actuaciones d"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "durar": [
@@ -16633,6 +16669,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Ordenación del territorio y el urbanismo."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-19",
+      "Artículo 19. Informes de control financiero."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos específicos."
     ]
   ],
   "duque": [
@@ -18027,6 +18075,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "durmientes": [

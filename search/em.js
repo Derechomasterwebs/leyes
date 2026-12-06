@@ -18915,6 +18915,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de la Administración general d"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-5",
+      "Artículo 5. Delimitación de funciones y colaboración."
     ]
   ],
   "empleados": [
@@ -28963,6 +28975,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-39",
       "Artículo 39. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-37",
+      "Artículo 37. Tratamiento igualitario de la información "
     ]
   ],
   "empleen": [
@@ -42595,6 +42613,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-39",
       "Artículo 39. Bases de selección."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-10",
+      "Artículo 10. Preparadora Física/Preparador Físico."
     ]
   ],
   "embriaguez": [
@@ -54939,6 +54963,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title12",
       "art-168",
       "Artículo 168. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
     ]
   ],
   "emiten": [
@@ -66329,6 +66359,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "empezada": [
@@ -69993,6 +70029,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, equipamiento y acreditación pr"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
     ]
   ],
   "emblema": [
@@ -70337,6 +70379,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, equipamiento y acreditación pr"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-25",
+      "Artículo 25. Acreditación e identificación profesional."
     ]
   ],
   "emprestito": [
@@ -74359,6 +74407,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-51",
       "Artículo 51. Constitución, reconocimiento e inscripción"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-54",
+      "Artículo 54. Uso preferente de alojamientos y espacios "
     ]
   ],
   "emplazada": [
@@ -75775,6 +75829,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos personales."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-21",
+      "Artículo 21. Consentimiento."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de las personas menores de edad a "
     ]
   ],
   "emplazando": [
@@ -76155,6 +76221,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-59",
       "Artículo 59. Aprendizaje en la formación no reglada."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "empoderamiento": [
@@ -77617,6 +77689,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-48",
       "Artículo 48. Iniciativa para las consultas participativ"
+    ],
+    [
+      "BOE-A-2017-8524",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones de acceso a la asistencia sanit"
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "emprendidas": [
@@ -77853,6 +77937,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-22",
+      "Artículo 22. Plan de actuación y memorias de actividad."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-16",
+      "Artículo 16. Conclusión de las actuaciones."
     ]
   ],
   "empezaran": [
@@ -78867,6 +78963,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-22",
       "Artículo 22. Plan Integral de Emigración."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title1",
+      "art-3",
+      "Artículo 3. Día Internacional de la Cataluña Exterior."
     ]
   ],
   "ema": [
@@ -79107,6 +79209,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-94",
       "Artículo 94. Jornada."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ],
   "embajador": [
@@ -79521,6 +79629,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Derechos de las personas menores de edad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-21",
+      "Artículo 21. Consentimiento."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de las personas menores de edad a "
     ]
   ],
   "empatica": [
@@ -80189,6 +80309,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-5",
+      "Artículo 5. Titulares del derecho."
     ]
   ],
   "empeorado": [
@@ -81181,6 +81313,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-125",
       "Artículo 125. Revocación de actos administrativos y rec"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-12",
+      "Artículo 12. Territorios históricos."
     ]
   ],
   "emitiesen": [
@@ -82117,6 +82255,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-12",
+      "Artículo 12. Regreso a Cataluña."
     ]
   ],
   "emigraron": [
@@ -82601,6 +82745,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-28",
       "Artículo 28. Requisitos de las operaciones de carga y d"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "emergency": [
@@ -83357,6 +83507,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-23",
       "Artículo 23. Fines y funciones del Consell de la Jovent"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-11",
+      "Artículo 11. Vinculación con Cataluña."
     ]
   ],
   "emprendida": [
@@ -85377,6 +85533,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-24",
+      "Artículo 24. Uniformidad."
     ]
   ],
   "embajadora": [
@@ -85585,6 +85747,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-17",
       "Artículo 17. Educación."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
     ]
   ],
   "emulsionar": [
@@ -86241,6 +86409,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-54",
+      "Artículo 54. Uso preferente de alojamientos y espacios "
     ]
   ],
   "emsa": [
@@ -86515,6 +86689,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-139",
       "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
     ]
   ],
   "emission": [
@@ -87037,6 +87217,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Áreas de acción."
+    ],
+    [
+      "BOE-A-2017-2422",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "embolado": [
@@ -87109,6 +87295,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "emg": [
@@ -87141,6 +87333,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "emancipadora": [
@@ -87261,6 +87459,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-72",
       "Artículo 72. Interculturalidad."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-24",
+      "Artículo 24. Naturaleza del Sistema Público de Servicio"
     ]
   ],
   "empoderador": [
@@ -87657,6 +87867,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title12",
       "art-56",
       "Artículo 56. Medidas respecto a personas trans e inters"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-40",
+      "Artículo 40. Orden público y privación de libertad."
     ]
   ],
   "empoderandola": [
@@ -87719,6 +87935,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-9",
+      "Artículo 9. Planificación del hecho emigratorio."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-10",
+      "Artículo 10. Movilidad internacional."
     ]
   ],
   "empuja": [

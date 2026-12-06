@@ -9103,6 +9103,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-5",
       "Artículo 5. De la Administración de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y definición."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-2",
+      "Artículo 2. Regulación."
     ]
   ],
   "euskera": [

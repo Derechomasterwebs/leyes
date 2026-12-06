@@ -27779,6 +27779,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-120",
       "Artículo 120. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "habilitantes": [
@@ -32677,6 +32683,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-7",
       "Artículo 7. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-1",
+      "Artículo 1. Transmisión de las autorizaciones VTC."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47-bis",
+      "Artículo 47 Bis. Bases jurídicas para el tratamiento de"
     ]
   ],
   "habilita": [
@@ -51173,6 +51191,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-18",
       "Artículo 18. Fomento de la igualdad y de la conciliació"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
     ]
   ],
   "habersela": [
@@ -52909,6 +52933,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-23",
       "Artículo 23. Extinción."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "habida": [
@@ -54443,6 +54473,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "hayanse": [
@@ -55435,6 +55477,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title12",
       "art-150",
       "Artículo 150. Sanciones."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
+      "Artículo segundo. Modificación de la Ley 12/2013, de 20"
     ]
   ],
   "habiendolos": [
@@ -59145,6 +59199,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-92",
       "Artículo 92. Inspección."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de accesibilidad en la edifica"
     ]
   ],
   "habilitaran": [
@@ -63483,6 +63543,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-45",
+      "Artículo 45. Definición de denunciante."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y garantía de cumplimi"
     ]
   ],
   "hablantes": [
@@ -64075,6 +64153,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-3",
+      "Artículo 3. Derechos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "haberlas": [
@@ -65627,6 +65717,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-29",
       "Artículo 29. Del derecho a la inclusión."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "habilitare": [
@@ -66127,6 +66223,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-99",
       "Artículo 99. Convocatoria de audiencia pública ciudadan"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title1",
+      "art-2",
+      "Artículo 2. Socios."
     ]
   ],
   "habitando": [
@@ -67765,6 +67867,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-71",
       "Artículo 71. Convocatorias de selección."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "habitada": [
@@ -67977,6 +68085,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-120",
       "Artículo 120. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "hac": [
@@ -72847,6 +72961,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "hacha": [
@@ -72901,6 +73021,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title28",
+      "art-90",
+      "Artículo 90. Creación de la Autoridad de Transporte Met"
     ]
   ],
   "habitaba": [
@@ -72957,6 +73083,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title22",
       "art-22-6",
       "Artículo 22.1-6 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "hacle": [
@@ -73235,6 +73367,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas del sistema sanitario público de A"
+    ]
+  ],
+  "hacendistico": [
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-16",
+      "Artículo 16. Objetivos y finalidades."
     ]
   ]
 };

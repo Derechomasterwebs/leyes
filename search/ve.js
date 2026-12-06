@@ -18711,6 +18711,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-29",
+      "Artículo 29. Entidades de acreditación de verificadores"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos para los verificadores ambienta"
     ]
   ],
   "verificaciones": [
@@ -27803,6 +27815,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios y prestaciones objeto de concerta"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-44",
+      "Artículo 44. Inspección ambiental."
     ]
   ],
   "vendra": [
@@ -50245,6 +50263,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto y material curri"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title17",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "venido": [
@@ -51869,6 +51893,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-191",
       "Artículo 191. Mediación, conciliación y arbitraje."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title6",
+      "art-22",
+      "Artículo 22. Organización."
     ]
   ],
   "vendedores": [
@@ -52959,6 +52989,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporación de cláusulas de responsabili"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title15",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "venga": [
@@ -56393,6 +56429,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-27",
       "Artículo 27. Derecho de información."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos específicos."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones."
     ]
   ],
   "vencida": [
@@ -59381,6 +59429,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-35",
       "Artículo 35. Principio de coeducación, planes y conteni"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "verificarse": [
@@ -60609,6 +60663,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title13",
       "art-42",
       "Artículo 42. Contratación administrativa y subvenciones"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title13",
+      "art-76",
+      "Artículo 76. Contratación pública."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
     ]
   ],
   "verbal": [
@@ -64943,6 +65009,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-23",
       "Artículo 23. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-24",
+      "Artículo 24. Uniformidad."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-67",
+      "Artículo 67. Faltas leves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
     ]
   ],
   "venda": [
@@ -68499,6 +68583,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-44",
       "Artículo 44. Estructura y organización."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "versan": [
@@ -69061,6 +69151,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-49",
       "Artículo 49. Derechos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos específicos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "verificarlos": [
@@ -72249,6 +72351,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-16",
       "Artículo 16. Inicio de actuaciones."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-12",
+      "Artículo 12. Comprobación previa, determinación de vero"
     ]
   ],
   "venida": [
@@ -73017,6 +73131,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-16",
       "Artículo 16. Impulso y seguimiento de los informes y re"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
     ]
   ],
   "versaran": [
@@ -74067,6 +74187,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-11",
       "Artículo 11. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-40",
+      "Artículo 40. Protección de la infancia y de la adolesce"
     ]
   ],
   "veintiun": [
@@ -77927,6 +78059,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-29",
       "Artículo 29. Fomento del asociacionismo juvenil."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "velando": [
@@ -83303,6 +83441,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-40",
       "Artículo 40. Requisitos y obligaciones de la venta dire"
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de productores y establecimiento"
     ]
   ],
   "veleros": [
@@ -83927,6 +84071,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "verazmente": [
@@ -83965,6 +84115,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-70",
+      "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-75",
+      "Artículo 75. Responsables."
     ]
   ],
   "ventilaran": [
@@ -85101,6 +85263,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ventanillas": [
@@ -85217,6 +85385,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "verticalmente": [
@@ -88345,6 +88519,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-23",
       "Artículo 23. Deberes con respecto a la adecuación del e"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vegetativa": [
@@ -89115,6 +89295,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-21",
       "Artículo 21. Deportistas de alto rendimiento y practica"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "verla": [
@@ -90508,6 +90694,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -92401,6 +92593,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de vestigios."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
     ]
   ],
   "versa": [
@@ -94763,6 +94961,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-66",
+      "Artículo 66. Faltas graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "velamen": [
@@ -95135,6 +95345,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-23",
       "Artículo 23. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-6",
+      "Artículo 6. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-35",
+      "Artículo 35. Deporte, ocio y tiempo libre."
     ]
   ],
   "velocipedos": [
@@ -95295,6 +95523,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-19",
       "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-84",
+      "Artículo 84. Infracciones."
     ]
   ],
   "velez": [
@@ -99505,6 +99739,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-21",
       "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-38",
+      "Artículo 38. Segunda actividad. Naturaleza y régimen ju"
     ]
   ],
   "verificabilidad": [
@@ -100515,6 +100755,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "vehiculadas": [
@@ -100697,6 +100943,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "venturi": [
@@ -101899,6 +102151,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "veci": [
@@ -101931,6 +102189,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "vesicula": [
@@ -101945,6 +102209,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "vejiga": [
@@ -101959,6 +102229,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "venografia": [
@@ -101967,6 +102243,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vestibuloespinales": [
@@ -101983,6 +102265,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vesico": [
@@ -101999,6 +102287,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vesicales": [
@@ -102071,6 +102365,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "velodromos": [
@@ -102357,6 +102657,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-46",
       "Artículo 46. Comité Científico Asesor de Seguridad Alim"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejecución de las funciones de la Agencia."
     ]
   ],
   "venales": [
@@ -102587,6 +102893,28 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
+    ]
+  ],
+  "vehementemente": [
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
+    ]
+  ],
+  "vello": [
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ]
 };

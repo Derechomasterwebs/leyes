@@ -13725,6 +13725,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-18",
       "Artículo 18. Sistema de seguimiento del transporte públ"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-26",
+      "Artículo 26. Planes de continuidad de la actividad"
     ]
   ],
   "creadas": [
@@ -15451,6 +15457,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-67",
       "Artículo 67. Emisión de Deuda Pública."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-7",
+      "Artículo 7. Operaciones con la cooperativa."
     ]
   ],
   "criterio": [
@@ -22311,6 +22323,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Creación y objeto."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title8",
+      "art-43",
+      "Artículo 43. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "crueldad": [
@@ -22517,6 +22541,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-49",
       "Artículo 49. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "creencias": [
@@ -25683,6 +25719,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. Ayudas crediticias."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-10",
+      "Artículo 10. Facultades de los órganos sociales con rel"
     ]
   ],
   "criticas": [
@@ -31625,6 +31667,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de la actuación de los"
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "cruzadas": [
@@ -31849,6 +31897,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-24",
       "Artículo 24. Aplicación autonómica del canon de regulac"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
     ]
   ],
   "creadores": [
@@ -33861,6 +33915,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "criaderos": [
@@ -34273,6 +34339,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-21",
+      "Artículo 21. Consentimiento."
     ]
   ],
   "crucetas": [
@@ -35973,6 +36051,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición y objeto del sistema."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "creativa": [
@@ -36375,6 +36459,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-18",
       "Artículo 18. Conservación, consolidación y mejora."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title3",
+      "art-7",
+      "Artículo 7. Programas anuales de estadística."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-34",
+      "Artículo 34. Criterios con relación a las actuaciones d"
     ]
   ],
   "cronicas": [
@@ -36647,6 +36743,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "crece": [
@@ -36703,6 +36805,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "creativo": [
@@ -40425,6 +40533,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Legitimación y contenido de la solicitud de"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-28",
+      "Artículo 28. Planes de accesibilidad."
     ]
   ],
   "creador": [
@@ -43787,6 +43901,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "cristalizada": [
@@ -46355,6 +46475,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "creative": [
@@ -46409,6 +46535,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "craneal": [
@@ -46417,6 +46549,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "craneales": [
@@ -46425,6 +46563,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "creening": [
@@ -46543,6 +46687,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "cripta": [

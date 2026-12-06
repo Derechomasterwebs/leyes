@@ -5617,6 +5617,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción del derecho a la prestación."
     ]
   ],
   "eruptivos": [
@@ -6263,6 +6275,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-22",
       "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "erasmus": [
@@ -6627,6 +6645,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-11",
       "Artículo 11. De las personas voluntarias."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-35",
+      "Artículo 35. Deporte, ocio y tiempo libre."
     ]
   ],
   "erige": [
@@ -7402,6 +7426,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -8373,6 +8403,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-143",
       "Artículo 143. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-11",
+      "Artículo 11. Departamento competente en materia de segu"
     ]
   ],
   "eresma": [
@@ -9287,6 +9323,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-41",
       "Artículo 41. Limitaciones a la publicidad dirigida a lo"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "erosionables": [

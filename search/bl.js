@@ -3761,6 +3761,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-21",
+      "Artículo 21. Consentimiento."
     ]
   ],
   "bloque": [
@@ -4987,6 +4999,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "blancas": [
@@ -5187,6 +5205,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "blandas": [
@@ -5243,6 +5267,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-99",
       "Artículo 99. Autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "blancos": [

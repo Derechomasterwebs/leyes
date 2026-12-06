@@ -35015,6 +35015,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos prioritarios de inversión."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-95",
+      "Artículo 95. Desarrollo de la función inspectora."
     ]
   ],
   "circular": [
@@ -36255,6 +36261,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-18",
       "Artículo 18. El Consejo Asesor Dental."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "circulares": [
@@ -41353,6 +41365,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas y objetivos de emprendimiento en e"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-48",
+      "Artículo 48. Sistema de Información sobre servicios soc"
     ]
   ],
   "cigarrillos": [
@@ -44899,6 +44917,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "ciclomotores": [
@@ -46765,6 +46789,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Acceso a los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-54",
+      "Artículo 54. Uso preferente de alojamientos y espacios "
     ]
   ],
   "cif": [
@@ -47473,6 +47503,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "circuito": [
@@ -49359,6 +49395,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas de integración paisajística y ambie"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title4",
+      "articulo-sexto-puesta-en-servicio-de-maquinaria-minera-movil",
+      "Artículo sexto. Puesta en servicio de maquinaria minera"
     ]
   ],
   "cifrada": [
@@ -51323,6 +51365,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-20",
       "Artículo 20. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "circunscribiran": [
@@ -54915,6 +54963,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-48",
+      "Artículo 48. Sistema de Información sobre servicios soc"
     ]
   ],
   "cite": [
@@ -55403,6 +55463,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-41",
       "Artículo 41. Reutilización de la información pública."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-19",
+      "Artículo 19. Informes de control financiero."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-25",
+      "Artículo 25. Adición del artículo 22 bis a la Ley 23/19"
     ]
   ],
   "circula": [
@@ -57953,6 +58025,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Titulación académica habilitante para la co"
+    ],
+    [
+      "BOE-A-2017-7176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "circunscribira": [
@@ -59731,6 +59809,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema sanitario público de A"
     ]
   ],
   "circunscrito": [
@@ -60457,6 +60541,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-55",
       "Artículo 55. Acceso en igualdad a la cultura."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-7",
+      "Artículo 7. Lengua de signos española, braille y medios"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas del sistema educativo público de A"
     ]
   ],
   "cibelina": [
@@ -60689,6 +60785,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo Asesor de Medio Ambiente de la Comu"
     ]
   ],
   "ciclistas": [
@@ -62373,6 +62475,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "cinematograficos": [
@@ -63893,6 +64001,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. El derecho a la participación ciudadana."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-26",
+      "Artículo 26. Estatuto personal de la dirección de la ag"
     ]
   ],
   "cinturones": [
@@ -65629,6 +65743,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-87",
       "Artículo 87. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro electrónico de comunicaciones de l"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "ciclologistica": [
@@ -69505,6 +69631,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-19",
       "Artículo 19. Funciones de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "ciberamenaza": [
@@ -69697,6 +69829,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-56",
       "Artículo 56. Contenido de los planes de movilidad soste"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ciberamenazas": [
@@ -70223,6 +70361,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "circulatoria": [
@@ -70943,6 +71087,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "cistomanometria": [
@@ -70999,6 +71149,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "citogenetica": [
@@ -71023,6 +71179,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "citoscopia": [
@@ -71405,6 +71567,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-212",
       "Artículo 212. Obras y usos terminados, sin licencia o s"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas de acción positiva en la edificaci"
     ]
   ],
   "ciso": [
@@ -71749,6 +71917,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Atención sanitaria en el ámbito reproducti"
+    ]
+  ],
+  "cirrosis": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "citocromo": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "ciegsa": [
+    [
+      "BOE-A-2017-1291",
+      "title19",
+      "art-71",
+      "Artículo 71."
     ]
   ]
 };

@@ -1157,6 +1157,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas en el ámbito de la comunicación y "
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
     ]
   ],
   "xenofobas": [

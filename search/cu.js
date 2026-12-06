@@ -27271,6 +27271,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-95",
       "Artículo 95. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-22",
+      "Artículo 22. Alcance y extensión."
     ]
   ],
   "cultura": [
@@ -29755,6 +29761,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-36",
       "Artículo 36. El deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-6",
+      "Artículo 6. Objeto de las campañas."
     ]
   ],
   "cubierto": [
@@ -31732,6 +31744,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10294",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -48511,6 +48529,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-20",
       "Artículo 20. De las escuelas de música y su régimen de "
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-57",
+      "Artículo 57. Formación."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-22",
+      "Artículo 22. Plan de actuación y memorias de actividad."
     ]
   ],
   "curricular": [
@@ -56521,6 +56551,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-41",
       "Artículo 41. Instrucción."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligación de informar."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-21",
+      "Artículo 21. Adición del artículo 10 bis a la Ley 23/19"
     ]
   ],
   "cuantificables": [
@@ -56835,6 +56877,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-26",
+      "Artículo 26. Finalidad y contenido."
     ]
   ],
   "curriculo": [
@@ -58447,6 +58495,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos de concertación y criterios "
     ]
   ],
   "cumpliran": [
@@ -64269,6 +64323,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Responsabilidad de las personas usuarias."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-17",
+      "Artículo 17. Jefatura del Cuerpo de Policía Local."
     ]
   ],
   "cualificados": [
@@ -81737,6 +81797,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-26",
       "Artículo 26. Órganos del Consell de la Joventut de la C"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-69",
+      "Artículo 69. Estadísticas."
     ]
   ],
   "cumplimentarse": [
@@ -84635,6 +84701,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-15",
       "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-35",
+      "Artículo 35. Retribuciones."
     ]
   ],
   "cubran": [
@@ -86591,6 +86663,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-140",
+      "Artículo 140. Multas coercitivas."
     ]
   ],
   "cumplirlos": [
@@ -87767,6 +87845,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-44",
       "Artículo 44. Pagos anticipados del precio de compravent"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "curva": [
@@ -90173,6 +90257,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title6",
+      "art-28",
+      "Artículo 28. Empleo público."
     ]
   ],
   "cumpliria": [
@@ -93891,6 +93981,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-95",
       "Artículo 95. Información sobre la fusión."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-60",
+      "Artículo 60. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-61",
+      "Artículo 61. Ejecución subsidiaria y vía de apremio."
     ]
   ],
   "cuantificandolos": [
@@ -94197,6 +94299,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión económica en los centros docentes "
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "curve": [
@@ -96646,6 +96754,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2019-7281",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-10294",
       "title1",
       "art-5",
       "Artículo 5. Ámbito objetivo de aplicación."
@@ -99441,6 +99555,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de contratación de cuid"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "culto": [
@@ -101561,6 +101681,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Principios de la acción concertada."
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la acción concertad"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title9",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la acción concertad"
     ]
   ],
   "cubre": [
@@ -102145,6 +102283,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbito de la formación profesional integrad"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "custodiaran": [
@@ -105619,6 +105763,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-25",
       "Artículo 25. La oferta de actividades formativas del si"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
     ]
   ],
   "cuidando": [
@@ -108373,6 +108523,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-27",
       "Artículo 27. Apoyo a las familias y personas cuidadoras"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "cumplio": [
@@ -109975,6 +110131,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-41",
       "Artículo 41. Responsabilidad, régimen económico y separ"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title3",
+      "art-18",
+      "Artículo 18. De las infracciones."
     ]
   ],
   "cuantitativamente": [
@@ -110365,6 +110527,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-38",
       "Artículo 38. Asuntos excluidos de la consulta participa"
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "cuestionadas": [
@@ -113673,6 +113841,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. El paisaje de la Huerta de València."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cuestionarios": [
@@ -115729,6 +115903,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-23",
       "Artículo 23. Extensión de las ayudas por la equidad edu"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas en el ámbito de la educación unive"
     ]
   ],
   "cumulativamente": [
@@ -116307,6 +116487,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-104",
       "Artículo 104. Concepto."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "cumplimientos": [
@@ -116619,6 +116805,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "cualifica": [
@@ -117457,6 +117655,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-27",
       "Artículo 27. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "cundo": [
@@ -120701,6 +120905,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-97",
       "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y efectos de los acuerdos de "
     ]
   ],
   "cuartil": [
@@ -121071,6 +121281,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-50",
       "Artículo 50. Consejo para la promoción de la Accesibili"
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title4",
+      "art-11",
+      "Artículo 11. Seguimiento y evaluación del Plan."
     ]
   ],
   "cuatrocientos": [
@@ -121157,6 +121373,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Cuantificación del coste de la delegación."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "cubricion": [
@@ -121525,6 +121747,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "cura": [
@@ -121819,6 +122053,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-32",
       "Artículo 32. Competencias municipales."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "cuidarlas": [
@@ -122195,6 +122435,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-33",
       "Artículo 33. Servicios sociales."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-17",
+      "Artículo 17. Acompañamiento de los pacientes."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-93",
+      "Artículo 93. Deber de colaboración de las entidades y s"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-128",
+      "Artículo 128. Responsabilidad."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-130",
+      "Artículo 130. Sanciones."
     ]
   ],
   "cuasi": [
@@ -122535,6 +122811,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-13",
       "Artículo 13. Revocación por caducidad de la Calificació"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-47",
+      "Artículo 47. Estatuto del denunciante."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ],
   "cuadruplicado": [
@@ -123247,6 +123535,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "cubrirlas": [
@@ -124705,6 +124999,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cubrirlos": [
@@ -124765,6 +125065,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-23-bis",
       "Artículo 23 bis. Creación del Registro de ficheros esta"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-26",
+      "Artículo 26. Adición del artículo 23 bis a la Ley 23/19"
     ]
   ],
   "cuantiosos": [
@@ -126393,6 +126699,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "cul": [
@@ -127883,6 +128195,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-67",
       "Artículo 67. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-50",
+      "Artículo 50. Sistemas de selección."
     ]
   ],
   "cursandola": [
@@ -128477,6 +128795,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "curadora": [
@@ -128907,6 +129231,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-37",
       "Artículo 37. El curso selectivo de formación básica."
+    ]
+  ],
+  "culmino": [
+    [
+      "BOE-A-2017-1291",
+      "title17",
+      "art-69",
+      "Artículo 69."
     ]
   ]
 };

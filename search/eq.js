@@ -5977,6 +5977,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-9",
       "Artículo 9. Principios de la acción concertada."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-42",
+      "Artículo 42. Funcionarias en estado de embarazo o lacta"
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-6",
+      "Artículo 6. Formato."
     ]
   ],
   "equidad": [
@@ -8913,6 +8925,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-54",
       "Artículo 54. Marca de Excelencia en Igualdad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title2",
+      "art-8",
+      "Artículo 8. Órgano Coordinador para la Igualdad LGTBI+."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-85-bis",
+      "Artículo 85 bis. Procedimiento único en la tramitación "
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-29",
+      "Artículo 29. Del nombramiento, principios, incompatibil"
     ]
   ],
   "equivalentes": [
@@ -18583,6 +18613,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Operaciones con terceros."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones en materia de licencia ambien"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-7",
+      "Artículo 7. Cuantías."
     ]
   ],
   "equiparados": [
@@ -19053,6 +19095,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-14",
       "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-15",
+      "Artículo 15. Cualificación necesaria para el ejercicio "
     ]
   ],
   "equiparadas": [
@@ -21413,6 +21461,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "equilibrios": [
@@ -24327,6 +24381,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
     ]
   ],
   "equitacion": [
@@ -24723,6 +24783,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "equinas": [

@@ -5401,6 +5401,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-15",
       "Artículo 15. Requisitos de titulación de acceso a los c"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title20",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "ayudarse": [

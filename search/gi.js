@@ -1689,6 +1689,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-51",
       "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "girada": [
@@ -2135,6 +2141,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-28",
       "Artículo 28. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-18",
+      "Artículo 18. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "ginecologia": [
@@ -2245,6 +2257,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "ginecologie": [
@@ -3859,6 +3877,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-26",
       "Artículo 26. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title4",
+      "art-25",
+      "Artículo 25. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "gimnasia": [

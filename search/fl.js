@@ -7223,6 +7223,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-9",
       "Artículo 9. Categorías de protección del patrimonio cul"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title5",
+      "art-29",
+      "Artículo 29. Condiciones de accesibilidad en el sistema"
     ]
   ],
   "flujo": [
@@ -9466,6 +9472,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -12165,6 +12183,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas de apoyo a los asturianos en el ext"
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "flexibilizarse": [
@@ -16059,6 +16083,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-17",
       "Artículo 17. Comunidades andaluzas en el exterior."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "flamencologia": [
@@ -16337,6 +16367,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fluoresceinica": [

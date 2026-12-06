@@ -7465,6 +7465,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
     ]
   ],
   "tutora": [
@@ -17421,6 +17427,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title2",
+      "art-11",
+      "Artículo 11. Mujeres y niñas con discapacidad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "turistico": [
@@ -21007,6 +21031,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Unidades de orientación y apoyo."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title13",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "tuteladas": [
@@ -21465,6 +21495,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-32",
       "Artículo 32. Modificación de la Ley 10/2013, de 27 de n"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title7",
+      "art-33",
+      "Artículo 33. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title7",
+      "art-39",
+      "Artículo 39. Viviendas para la promoción de la autonomí"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-52",
+      "Artículo 52. Limitaciones patrimoniales en participacio"
     ]
   ],
   "tutelando": [
@@ -23225,6 +23273,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
     ]
   ],
   "turbinado": [
@@ -25273,6 +25327,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-11",
       "Artículo 11. Consolidación del sistema de préstamo."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "tutoras": [
@@ -27581,6 +27641,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "tupidos": [
@@ -27961,6 +28027,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-65",
       "Artículo 65. Humedales de importancia internacional."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "turbar": [
@@ -28217,6 +28289,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "tuberculosos": [
@@ -28651,6 +28729,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-15",
       "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
     ]
   ],
   "tutoriales": [
@@ -29295,6 +29379,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-16",
       "Artículo 16 Comisiones Técnicas Consultivas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "tubular": [
@@ -29835,6 +29925,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "tumescencia": [
@@ -29851,6 +29947,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "turca": [

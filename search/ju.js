@@ -23735,6 +23735,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-31",
       "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title2",
+      "art-15",
+      "Artículo 15. Exacción del Impuesto sobre las actividade"
     ]
   ],
   "jugadores": [
@@ -24415,6 +24421,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-88",
       "Artículo 88. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-9",
+      "Artículo 9. Cuotas aplicables en los juegos mediante la"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title2",
+      "art-15",
+      "Artículo 15. Exacción del Impuesto sobre las actividade"
     ]
   ],
   "jugada": [
@@ -24647,6 +24677,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-48",
       "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title2",
+      "art-15",
+      "Artículo 15. Exacción del Impuesto sobre las actividade"
     ]
   ],
   "justo": [
@@ -27919,6 +27955,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-53",
       "Artículo 53. Recompensas y honores."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "justifique": [
@@ -36233,6 +36281,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-35",
+      "Artículo 35. Retribuciones."
     ]
   ],
   "justificando": [
@@ -38831,6 +38885,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-10",
       "Artículo 10. Requisitos para su titularidad."
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-11",
+      "Artículo 11. Pago del coste de la acción concertada."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "jueces": [
@@ -45369,6 +45435,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-124",
       "Artículo 124. Composición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "jurisdiccionalmente": [
@@ -54993,6 +55065,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-23",
       "Artículo 23. Control de los actos del Gobierno."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "juveniles": [
@@ -55957,6 +56035,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
     ]
   ],
   "justifico": [
@@ -58999,6 +59089,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title2",
+      "art-3",
+      "Artículo 3. Toma de posesión."
     ]
   ],
   "justificarla": [
@@ -60711,6 +60807,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-19",
       "Artículo 19. Contenido de los estatutos sociales."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ],
   "jurados": [
@@ -63271,6 +63373,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-51",
       "Artículo 51. Formación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title11",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "justificable": [
@@ -64353,6 +64461,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-52",
       "Artículo 52. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
     ]
   ],
   "justrficar": [
@@ -65297,6 +65411,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-18",
       "Artículo 18. Calendario de domingos y otros días festiv"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "jubile": [
@@ -65585,6 +65705,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-21",
       "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "junior": [
@@ -65729,6 +65855,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-47",
       "Artículo 47. El Consejo Vasco de Salud Pública."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title1",
+      "art-2",
+      "Artículo 2. Socios."
     ]
   ],
   "jubilen": [

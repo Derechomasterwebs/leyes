@@ -11663,6 +11663,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-18",
       "Artículo 18. Servicio de provisión inmediata de aliment"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-20",
+      "Artículo 20. Actas de control financiero."
     ]
   ],
   "dada": [
@@ -13095,6 +13101,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-23",
       "Artículo 23. Abandono de animales domésticos."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-16",
+      "Artículo 16. Inspección y órganos competentes en materi"
     ]
   ],
   "danoso": [
@@ -17407,6 +17419,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-45",
       "Artículo 45. Protección de las personas menores de edad"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-70",
+      "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-71",
+      "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "danando": [
@@ -18687,6 +18723,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-39",
       "Artículo 39. Solicitudes imprecisas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "danen": [
@@ -19703,6 +19763,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-9",
       "Artículo 9. Actuaciones de protección social."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones."
     ]
   ],
   "data": [
@@ -20355,6 +20421,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-13",
       "Artículo 13. Ayudas crediticias."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-36",
+      "Artículo 36. Recuperación del tejido socio-económico."
     ]
   ],
   "dactilologico": [
@@ -21945,6 +22017,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-27",
       "Artículo 27. Registro de Viviendas Desocupadas de Aragó"
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "danaus": [

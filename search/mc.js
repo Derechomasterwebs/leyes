@@ -102,5 +102,13 @@ window.BOE_SEARCH_SHARDS["mc"] = {
       "art-15",
       "Artículo 15. Títulos universitarios propios."
     ]
+  ],
+  "mcal": [
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ]
   ]
 };

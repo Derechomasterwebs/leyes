@@ -4259,6 +4259,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-18",
       "Artículo 18. Microprogramas rurales para emprender."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-17",
+      "Artículo 17. Colaboración técnica del Instituto de Esta"
     ]
   ],
   "ajena": [
@@ -16227,6 +16233,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-12",
+      "Artículo 12. Patrimonio no computable de la unidad fami"
     ]
   ],
   "ajustaren": [
@@ -16573,6 +16585,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-26",
       "Artículo 26. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
     ]
   ],
   "ajustarla": [
@@ -17217,6 +17235,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-44",
       "Artículo 44. Áreas territoriales de prestación conjunta"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-19",
+      "Artículo 19. Control de las condiciones de accesibilida"
     ]
   ],
   "ajo": [

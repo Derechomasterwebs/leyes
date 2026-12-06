@@ -18037,6 +18037,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title13",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-84",
+      "Artículo 84. Infracciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title9",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "impuesta": [
@@ -31183,6 +31201,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Caracteres de las ayudas."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-21",
+      "Artículo 21. Asociación de municipios para la prestació"
     ]
   ],
   "implementar": [
@@ -33779,6 +33803,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-45",
       "Artículo 45. Unidad especializada en materia de partici"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title5",
+      "art-22",
+      "Artículo 22. De las instancias encargadas del seguimien"
     ]
   ],
   "implemente": [
@@ -35279,6 +35309,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Creación y objeto."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-29",
+      "Artículo 29. Protocolo de actuación ante comportamiento"
     ]
   ],
   "impidan": [
@@ -37829,6 +37865,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-45",
       "Artículo 45. Registro."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-58",
+      "Artículo 58. Formación externa."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
     ]
   ],
   "impartirse": [
@@ -38811,6 +38859,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Asistencia en el sistema educativo."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-43",
+      "Artículo 43. Organización, participación y cooperación "
     ]
   ],
   "implicadas": [
@@ -42221,6 +42275,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-42",
       "Artículo 42. Movilidad."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-50",
+      "Artículo 50. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-75",
+      "Artículo 75. Responsables."
     ]
   ],
   "implican": [
@@ -46755,6 +46821,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-29",
       "Artículo 29. Instituto de Formación Integral en Segurid"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-58",
+      "Artículo 58. Formación externa."
     ]
   ],
   "implementen": [
@@ -50283,6 +50355,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones de accesibilidad a la formación"
     ]
   ],
   "impagados": [
@@ -50767,6 +50845,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "imposibilite": [
@@ -54535,6 +54619,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
     ]
   ],
   "impugnarse": [
@@ -59829,6 +59919,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-48",
       "Artículo 48. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-21",
+      "Artículo 21. Resolución del procedimiento y suspensión "
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción del derecho a la prestación."
     ]
   ],
   "imparcialidad": [
@@ -65579,6 +65681,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-25",
       "Artículo 25. Compromisos de gasto de carácter plurianua"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-53",
+      "Artículo 53. Inversión de la carga de la prueba."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "imparta": [
@@ -68847,6 +68961,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-125",
+      "Artículo 125. Infracciones leves."
     ]
   ],
   "impuestos": [
@@ -70703,6 +70829,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-6",
+      "Artículo 6. Integración de la especificidad de los cata"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-9",
+      "Artículo 9. Planificación del hecho emigratorio."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-11",
+      "Artículo 11. Vinculación con Cataluña."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-12",
+      "Artículo 12. Regreso a Cataluña."
     ]
   ],
   "impugnables": [
@@ -77243,6 +77393,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-29",
       "Artículo 29. Excedentes e imputación de pérdidas en las"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "imposible": [
@@ -81579,6 +81735,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-82",
       "Artículo 82. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "imputadas": [
@@ -84277,6 +84439,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-82",
       "Artículo 82. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-7",
+      "Artículo 7. Operaciones con la cooperativa."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-32",
+      "Artículo 32. Aportaciones no integrables a capital de c"
     ]
   ],
   "imputados": [
@@ -88071,6 +88245,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-49",
       "Artículo 49. Caracterización y requisitos de acceso al "
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-43",
+      "Artículo 43. Labor de inspección, control y vigilancia."
     ]
   ],
   "impide": [
@@ -90613,6 +90793,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title3",
+      "art-15",
+      "Artículo 15. Deberes respecto a las personas que puedan"
     ]
   ],
   "implicase": [
@@ -90813,6 +90999,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-43",
       "Artículo 43. Requisitos previos a la venta de viviendas"
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-11",
+      "Artículo 11. Código Ético y de Austeridad."
     ]
   ],
   "implantaran": [
@@ -91457,6 +91649,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-18",
       "Artículo 18. Microprogramas rurales para emprender."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos profesionales de los servicios soc"
     ]
   ],
   "imponen": [
@@ -104381,6 +104579,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-20",
+      "Artículo 20. Concepto, objeto y finalidad."
     ]
   ],
   "implicitas": [
@@ -105777,6 +105981,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-76",
       "Artículo 76. Responsabilidad."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-56",
+      "Artículo 56. Graduación de las sanciones."
     ]
   ],
   "imposibilitare": [
@@ -106311,6 +106521,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-23",
       "Artículo 23. Elección de la junta directiva."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-46",
+      "Artículo 46. Distribución de competencias."
     ]
   ],
   "imputa": [
@@ -107435,6 +107651,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title13",
       "art-43",
       "Artículo 43. Formación de las empleadas y los empleados"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-28",
+      "Artículo 28. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-46",
+      "Artículo 46. Formación del personal de las Administraci"
     ]
   ],
   "implicado": [
@@ -108307,6 +108535,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-43",
+      "Artículo 43. Organización, participación y cooperación "
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
     ]
   ],
   "imponerla": [
@@ -109205,6 +109457,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-15",
       "Artículo 15. Reconocimiento de la condición de perro de"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-31",
+      "Artículo 31. Registro de centros sometidos al sistema d"
     ]
   ],
   "impugnarlo": [
@@ -111347,6 +111611,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Regulación de la actividad."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen general de declaraciones responsab"
     ]
   ],
   "impidiendo": [
@@ -112395,6 +112665,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones derivadas del reconocimiento d"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a servicios de la Administración."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios y prestaciones."
     ]
   ],
   "implanten": [
@@ -112805,6 +113087,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-58",
       "Artículo 58. Conciliación en las empresas privadas."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "implicitos": [
@@ -113109,6 +113397,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-24",
+      "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
     ]
   ],
   "impulsadas": [
@@ -113465,6 +113759,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-34",
       "Artículo 34. Medidas de formación."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title4",
+      "art-22",
+      "Artículo 22. Encuentros geográficos de comunidades cata"
     ]
   ],
   "imdg": [
@@ -121753,6 +122053,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de los conciertos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
     ]
   ],
   "imprimiran": [
@@ -122585,6 +122891,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-14",
       "Artículo 14. Organización y explotación."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "impartirlos": [
@@ -123447,6 +123759,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-57",
       "Artículo 57. Vigilancia y comunicación del estado fitos"
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto de activos no productivos."
     ]
   ],
   "impagando": [
@@ -124119,6 +124437,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title17",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "impositor": [
@@ -124651,6 +124975,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-8",
+      "Artículo 8. Órdenes e instrucciones."
     ]
   ],
   "impositiva": [
@@ -126953,6 +127283,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
     ]
   ],
   "implantando": [
@@ -127191,6 +127527,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "impermeables": [
@@ -128903,6 +129245,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-81",
       "Artículo 81. La capacidad emprendedora."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "imprudentes": [
@@ -129087,6 +129435,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-21",
       "Artículo 21. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-27",
+      "Artículo 27. Uso y retirada del armamento."
     ]
   ],
   "impedirle": [
@@ -130917,6 +131271,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-51",
       "Artículo 51. Fomento de las asociaciones de personas co"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-11",
+      "Artículo 11. Formación y sensibilización."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-36",
+      "Artículo 36. Medidas en el ámbito de la Cooperación Int"
     ]
   ],
   "importantisimo": [
@@ -132895,6 +133261,22 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-89",
       "Artículo 89. Sujetos responsables."
+    ]
+  ],
+  "imaginativas": [
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ]
+  ],
+  "impositoras": [
+    [
+      "BOE-A-2017-1291",
+      "title17",
+      "art-69",
+      "Artículo 69."
     ]
   ]
 };

@@ -741,6 +741,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-16",
       "Artículo 16. Pago de la subvención."
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
     ]
   ],
   "ibiza": [

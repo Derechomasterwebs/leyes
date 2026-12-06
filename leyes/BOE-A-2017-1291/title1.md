@@ -1,0 +1,1995 @@
+<!-- ART:art-1 -->
+# Artículo 1.
+
+Se modifica el artículo 115 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell, dándole la siguiente redacción:
+
+«Artículo 115. Hecho imponible.
+
+Constituye el hecho imponible de esta tasa la prestación de los siguientes servicios:
+
+1. Expedición de certificaciones.
+
+2. Autorización para publicar o reproducir fotocopias, microfilms, películas, fotografías o diapositivas».
+
+<!-- ART:art-2 -->
+# Artículo 2.
+
+Se modifica el artículo 117 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell, dándole la siguiente redacción:
+
+«Artículo 117. Exenciones y bonificaciones.
+
+Está exenta del pago de esta tasa la autorización para obtener y reproducir microfilms, películas, fotografías o diapositivas, siempre que esta actividad tenga una finalidad científico-docente o estrictamente cultural, realizada sin ánimo de lucro».
+
+<!-- ART:art-3 -->
+# Artículo 3.
+
+Se modifica el artículo 118 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell, dándole la siguiente redacción:
+
+Uno. Se suprime el epígrafe «1. Tarjetas de lectura e investigación en archivos, museos y Biblioteca Valenciana» y la letra «B) Archivos y museos» del citado epígrafe, que comprende los subepígrafes «1.1 Expedición» y «1.2 Renovación (cada dos años)», del apartado uno del artículo 118 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell.
+
+Dos. Se suprime el epígrafe «3. Diligenciado de copias hechas en archivos y bibliotecas» del apartado uno del artículo 118 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell.
+
+Tres. Se modifica la denominación del epígrafe «2. Certificaciones» y de los subepígrafes «2.1 Expedición» y «2.2 Custodia» del apartado uno del artículo 118 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell, que pasan a tener la siguiente redacción:
+
+| 1. | Certificaciones. |
+| --- | --- |
+| 1.1 | Expedición. |
+| 1.2 | Custodia. |
+
+Cuatro. Se modifica la denominación del epígrafe «4. Autorización para publicar películas, fotografías o diapositivas conservadas o relativas a museos y monumentos y reproducir piezas originales conservadas en museos:» y de los subepígrafes «4.1 Fotografía», «4.2 Resto de documentos», «4.2.1 Para uso divulgativo o particular», «4.2.2 Para uso editorial o comercial», «4.2.3 Para uso publicitario» del apartado uno del artículo 118 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell, que pasan a tener la siguiente redacción:
+
+| 2. | Autorización para publicar películas, fotografías o diapositivas conservadas o relativas a museos y monumentos y reproducir piezas originales conservadas en museos: |
+| --- | --- |
+| 2.1 | Fotografías. |
+| 2.2 | Resto de supuestos: |
+| 2.2.1 | Para uso divulgativo o particular. |
+| 2.2.2 | Para uso editorial o comercial. |
+| 2.2.3 | Para uso publicitario. |
+
+Cinco. Se modifica el apartado dos del artículo 118 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell, dándole la siguiente redacción:
+
+«Dos. La determinación de la cuota concreta correspondiente a los epígrafes 2.2.1, 2.2.2 y 2.2.3 se efectuará, dentro de los límites señalados en el respectivo epígrafe, por los órganos competentes en materia de promoción cultural, patrimonio artístico y museos, atendiendo a la importancia de la obra y a las características de la edición, divulgación o publicidad, sin que, en ningún caso, pueda superarse el coste correspondiente.»
+
+<!-- ART:art-4 -->
+# Artículo 4.
+
+Se modifica el apartado uno del artículo 173 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell, dándole la siguiente redacción:
+
+«Uno. Tarifas por procesos hospitalarios.
+
+1. Las tarifas por procesos hospitalarios se aplicarán a partir de la obtención del correspondiente Grupo Relacionado por el Diagnóstico (en adelante, GRD). A los efectos de la aplicación de la presente ley y de las tarifas recogidas en este artículo, el GRD se define como un sistema de clasificación de pacientes, a partir del cual se relacionan los distintos tipos de pacientes tratados en un hospital con el coste que representa su asistencia. Para la obtención del GRD, se parte de los datos de los pacientes dados de alta hospitalaria (CMBD), clasificándolos en base a datos individuales, como la edad, sexo, circunstancias del alta, diagnóstico principal, intervenciones realizadas durante el ingreso hospitalario, tanto médicas como quirúrgicas, y diagnósticos secundarios que coexisten con el principal, que incluyen las complicaciones y las comorbilidades. A partir de esta información, y a través de la aplicación del agrupador APR-GRD correspondiente, se obtiene el GRD, al que se aplican los costes que le son atribuibles.
+
+Las tarifas por procesos hospitalarios recogen todas las prestaciones sanitarias realizadas en un mismo centro hospitalario a un paciente en régimen de internamiento en el período comprendido entre su ingreso y el alta hospitalaria en dicho centro, incluyendo la atención recibida en urgencias. En estas tarifas, se excluye el coste de las prótesis, cuyo importe deberá liquidarse de forma separada. La liquidación de las endoprótesis y las exoprótesis se efectuará de acuerdo con el coste de adquisición al proveedor.
+
+Cualquier prestación realizada con anterioridad al ingreso hospitalario o en urgencias, o con posterioridad al alta del paciente, se liquidará separadamente, aplicando para ello las tarifas relacionadas en el apartado dos de este artículo.
+
+Estas tarifas se aplicarán en todos los casos en que se produzca ingreso hospitalario del paciente, con independencia del plazo transcurrido entre el momento del ingreso y el alta hospitalaria.
+
+2. La tasa correspondiente a cada proceso hospitalario se exigirá conforme a lo dispuesto en el siguiente cuadro de tarifas:
+
+| Cód. GRD-APR v.32 | Descripción | Euros |
+| --- | --- | --- |
+| GRD004-1 | TRAQUEOSTOMÍA CON VENTILACIÓN MECÁNICA 96+ HORAS CON PROCEDIMIENTO EXTENSIVO O ECMO –Nivel de severidad 1 | 57.350,82 |
+| GRD004-2 | TRAQUEOSTOMÍA CON VENTILACIÓN MECÁNICA 96+ HORAS CON PROCEDIMIENTO EXTENSIVO O ECMO –Nivel de severidad 2 | 78.663,31 |
+| GRD004-3 | TRAQUEOSTOMÍA CON VENTILACIÓN MECÁNICA 96+ HORAS CON PROCEDIMIENTO EXTENSIVO O ECMO –Nivel de severidad 3 | 92.984,16 |
+| GRD004-4 | TRAQUEOSTOMÍA CON VENTILACIÓN MECÁNICA 96+ HORAS CON PROCEDIMIENTO EXTENSIVO O ECMO –Nivel de severidad 4 | 104.965,86 |
+| GRD005-1 | TRAQUEOSTOMÍA CON VENTILACIÓN MECÁNICA 96+ HORAS SIN PROCEDIMIENTO EXTENSIVO –Nivel de severidad 1 | 49.512,18 |
+| GRD005-2 | TRAQUEOSTOMÍA CON VENTILACIÓN MECÁNICA 96+ HORAS SIN PROCEDIMIENTO EXTENSIVO –Nivel de severidad 2 | 57.647,52 |
+| GRD005-3 | TRAQUEOSTOMÍA CON VENTILACIÓN MECÁNICA 96+ HORAS SIN PROCEDIMIENTO EXTENSIVO –Nivel de severidad 3 | 69.916,47 |
+| GRD005-4 | TRAQUEOSTOMÍA CON VENTILACIÓN MECÁNICA 96+ HORAS SIN PROCEDIMIENTO EXTENSIVO –Nivel de severidad 4 | 79.718,28 |
+| GRD020-1 | CRANEOTOMÍA POR TRAUMA –Nivel de severidad 1 | 12.344,64 |
+| GRD020-2 | CRANEOTOMÍA POR TRAUMA –Nivel de severidad 2 | 24.525,81 |
+| GRD020-3 | CRANEOTOMÍA POR TRAUMA –Nivel de severidad 3 | 34.313,62 |
+| GRD020-4 | CRANEOTOMÍA POR TRAUMA –Nivel de severidad 4 | 38.577,86 |
+| GRD021-1 | CRANEOTOMIA EXCEPTO POR TRAUMA –Nivel de severidad 1 | 11.418,32 |
+| GRD021-2 | CRANEOTOMIA EXCEPTO POR TRAUMA –Nivel de severidad 2 | 16.887,25 |
+| GRD021-3 | CRANEOTOMIA EXCEPTO POR TRAUMA –Nivel de severidad 3 | 30.336,73 |
+| GRD021-4 | CRANEOTOMIA EXCEPTO POR TRAUMA –Nivel de severidad 4 | 37.374,74 |
+| GRD022-1 | PROCEDIMIENTOS SOBRE SHUNT VENTRICULAR -Nivel de severidad 1 | 7.978,49 |
+| GRD022-2 | PROCEDIMIENTOS SOBRE SHUNT VENTRICULAR -Nivel de severidad 2 | 14.721,39 |
+| GRD022-3 | PROCEDIMIENTOS SOBRE SHUNT VENTRICULAR -Nivel de severidad 3 | 30.119,85 |
+| GRD022-4 | PROCEDIMIENTOS SOBRE SHUNT VENTRICULAR -Nivel de severidad 4 | 38.883,74 |
+| GRD023-1 | PROCEDIMIENTOS ESPINALES –Nivel de severidad 1 | 7.216,70 |
+| GRD023-2 | PROCEDIMIENTOS ESPINALES –Nivel de severidad 2 | 12.513,73 |
+| GRD023-3 | PROCEDIMIENTOS ESPINALES –Nivel de severidad 3 | 25.289,16 |
+| GRD023-4 | PROCEDIMIENTOS ESPINALES –Nivel de severidad 4 | 45.736,95 |
+| GRD024-1 | PROCEDIMIENTOS VASCULARES EXTRACRANEALES -Nivel de severidad 1 | 6.756,51 |
+| GRD024-2 | PROCEDIMIENTOS VASCULARES EXTRACRANEALES -Nivel de severidad 2 | 10.924,91 |
+| GRD024-3 | PROCEDIMIENTOS VASCULARES EXTRACRANEALES -Nivel de severidad 3 | 20.142,62 |
+| GRD024-4 | PROCEDIMIENTOS VASCULARES EXTRACRANEALES -Nivel de severidad 4 | 30.652,60 |
+| GRD026-1 | OTROS PROCEDIMIENTOS DEL SISTEMA NERVIOSO Y RELACIONADOS -Nivel de severidad 1 | 2.272,43 |
+| GRD026-2 | OTROS PROCEDIMIENTOS DEL SISTEMA NERVIOSO Y RELACIONADOS -Nivel de severidad 2 | 3.933,04 |
+| GRD026-3 | OTROS PROCEDIMIENTOS DEL SISTEMA NERVIOSO Y RELACIONADOS -Nivel de severidad 3 | 10.591,38 |
+| GRD026-4 | OTROS PROCEDIMIENTOS DEL SISTEMA NERVIOSO Y RELACIONADOS -Nivel de severidad 4 | 24.759,40 |
+| GRD040-1 | TRASTORNOS Y LESIONES ESPINALES –Nivel de severidad 1 | 4.541,38 |
+| GRD040-2 | TRASTORNOS Y LESIONES ESPINALES –Nivel de severidad 2 | 7.366,57 |
+| GRD040-3 | TRASTORNOS Y LESIONES ESPINALES –Nivel de severidad 3 | 13.517,98 |
+| GRD040-4 | TRASTORNOS Y LESIONES ESPINALES –Nivel de severidad 4 | 23.144,55 |
+| GRD041-1 | NEOPLASIAS DE SISTEMA NERVIOSO –Nivel de severidad 1 | 4.416,25 |
+| GRD041-2 | NEOPLASIAS DE SISTEMA NERVIOSO –Nivel de severidad 2 | 5.152,81 |
+| GRD041-3 | NEOPLASIAS DE SISTEMA NERVIOSO –Nivel de severidad 3 | 6.952,95 |
+| GRD041-4 | NEOPLASIAS DE SISTEMA NERVIOSO –Nivel de severidad 4 | 9.995,00 |
+| GRD042-1 | TRASTORNOS DEGENERATIVOS DE SISTEMA NERVIOSO, EXCEPTO ESCLEROSIS MÚLTIPLE -Nivel de severidad 1 | 3.673,81 |
+| GRD042-2 | TRASTORNOS DEGENERATIVOS DE SISTEMA NERVIOSO, EXCEPTO ESCLEROSIS MÚLTIPLE -Nivel de severidad 2 | 4.693,27 |
+| GRD042-3 | TRASTORNOS DEGENERATIVOS DE SISTEMA NERVIOSO, EXCEPTO ESCLEROSIS MÚLTIPLE-Nivel de severidad 3 | 6.801,62 |
+| GRD042-4 | TRASTORNOS DEGENERATIVOS DE SISTEMA NERVIOSO, EXCEPTO ESCLEROSIS MÚLTIPLE -Nivel de severidad 4 | 9.955,52 |
+| GRD043-1 | ESCLEROSIS MÚLTIPLE Y ATAXIA CEREBELOSA -Nivel de severidad 1 | 3.286,04 |
+| GRD043-2 | ESCLEROSIS MÚLTIPLE Y ATAXIA CEREBELOSA -Nivel de severidad 2 | 4.044,77 |
+| GRD043-3 | ESCLEROSIS MÚLTIPLE Y ATAXIA CEREBELOSA -Nivel de severidad 3 | 10.905,70 |
+| GRD043-4 | ESCLEROSIS MÚLTIPLE Y ATAXIA CEREBELOSA -Nivel de severidad 4 | 32.006,03 |
+| GRD044-1 | HEMORRAGIA INTRACRANEAL –Nivel de severidad 1 | 4.526,86 |
+| GRD044-2 | HEMORRAGIA INTRACRANEAL –Nivel de severidad 2 | 5.873,37 |
+| GRD044-3 | HEMORRAGIA INTRACRANEAL –Nivel de severidad 3 | 6.305,79 |
+| GRD044-4 | HEMORRAGIA INTRACRANEAL –Nivel de severidad 4 | 10.564,89 |
+| GRD045-1 | ACCIDENTE CEREBROVASCULAR Y OCLUSIONES PRECEREBRALES CON INFARTO –Nivel de severidad 1 | 3.508,07 |
+| GRD045-2 | ACCIDENTE CEREBROVASCULAR Y OCLUSIONES PRECEREBRALES CON INFARTO –Nivel de severidad 2 | 4.703,20 |
+| GRD045-3 | ACCIDENTE CEREBROVASCULAR Y OCLUSIONES PRECEREBRALES CON INFARTO –Nivel de severidad 3 | 6.773,38 |
+| GRD045-4 | ACCIDENTE CEREBROVASCULAR Y OCLUSIONES PRECEREBRALES CON INFARTO –Nivel de severidad 4 | 9.895,07 |
+| GRD046-1 | ACCIDENTE CEREBROVASCULAR NO ESPECÍFICO Y OCLUSIONES PRECEREBRALES SIN INFARTO –Nivel de severidad 1 | 2.538,03 |
+| GRD046-2 | ACCIDENTE CEREBROVASCULAR NO ESPECÍFICO Y OCLUSIONES PRECEREBRALES SIN INFARTO –Nivel de severidad 2 | 3.337,28 |
+| GRD046-3 | ACCIDENTE CEREBROVASCULAR NO ESPECÍFICO Y OCLUSIONES PRECEREBRALES SIN INFARTO –Nivel de severidad 3 | 5.344,72 |
+| GRD046-4 | ACCIDENTE CEREBROVASCULAR NO ESPECÍFICO Y OCLUSIONES PRECEREBRALES SIN INFARTO –Nivel de severidad 4 | 6.450,64 |
+| GRD047-1 | ACCIDENTE ISQUÉMICO TRANSITORIO –Nivel de severidad 1 | 2.537,63 |
+| GRD047-2 | ACCIDENTE ISQUÉMICO TRANSITORIO –Nivel de severidad 2 | 2.902,83 |
+| GRD047-3 | ACCIDENTE ISQUÉMICO TRANSITORIO –Nivel de severidad 3 | 4.171,70 |
+| GRD047-4 | ACCIDENTE ISQUÉMICO TRANSITORIO –Nivel de severidad 4 | 6.803,53 |
+| GRD048-1 | TRASTORNOS DE NERVIOS CRANEALES, PERIFÉRICOS Y AUTÓNOMOS –Nivel de severidad 1 | 3.324,19 |
+| GRD048-2 | TRASTORNOS DE NERVIOS CRANEALES, PERIFÉRICOS Y AUTÓNOMOS –Nivel de severidad 2 | 4.447,99 |
+| GRD048-3 | TRASTORNOS DE NERVIOS CRANEALES, PERIFÉRICOS Y AUTÓNOMOS –Nivel de severidad 3 | 5.255,17 |
+| GRD048-4 | TRASTORNOS DE NERVIOS CRANEALES, PERIFÉRICOS Y AUTÓNOMOS –Nivel de severidad 4 | 14.581,87 |
+| GRD049-1 | INFECCIONES BACTERIANAS Y TUBERCULOSAS DEL SISTEMA NERVIOSO –Nivel de severidad 1 | 8.177,46 |
+| GRD049-2 | INFECCIONES BACTERIANAS Y TUBERCULOSAS DEL SISTEMA NERVIOSO –Nivel de severidad 2 | 8.625,89 |
+| GRD049-3 | INFECCIONES BACTERIANAS Y TUBERCULOSAS DEL SISTEMA NERVIOSO –Nivel de severidad 3 | 14.398,63 |
+| GRD049-4 | INFECCIONES BACTERIANAS Y TUBERCULOSAS DEL SISTEMA NERVIOSO –Nivel de severidad 4 | 18.816,21 |
+| GRD050-1 | INFECCIONES NO BACTERIANAS DEL SISTEMA NERVIOSO EXCEPTO MENINGITIS VÍRICA –Nivel de severidad 1 | 5.528,01 |
+| GRD050-2 | INFECCIONES NO BACTERIANAS DEL SISTEMA NERVIOSO EXCEPTO MENINGITIS VÍRICA –Nivel de severidad 2 | 6.907,20 |
+| GRD050-3 | INFECCIONES NO BACTERIANAS DEL SISTEMA NERVIOSO EXCEPTO MENINGITIS VÍRICA –Nivel de severidad 3 | 11.536,99 |
+| GRD050-4 | INFECCIONES NO BACTERIANAS DEL SISTEMA NERVIOSO EXCEPTO MENINGITIS VÍRICA –Nivel de severidad 4 | 17.180,32 |
+| GRD051-1 | MENINGITIS VÍRICA –Nivel de severidad 1 | 2.835,41 |
+| GRD051-2 | MENINGITIS VÍRICA –Nivel de severidad 2 | 4.237,81 |
+| GRD051-3 | MENINGITIS VÍRICA –Nivel de severidad 3 | 8.271,86 |
+| GRD051-4 | MENINGITIS VÍRICA –Nivel de severidad 4 | 15.097,65 |
+| GRD052-1 | COMA Y ESTUPOR NO TRAUMÁTICO –Nivel de severidad 1 | 2.291,83 |
+| GRD052-2 | COMA Y ESTUPOR NO TRAUMÁTICO –Nivel de severidad 2 | 3.526,93 |
+| GRD052-3 | COMA Y ESTUPOR NO TRAUMÁTICO –Nivel de severidad 3 | 5.814,41 |
+| GRD052-4 | COMA Y ESTUPOR NO TRAUMÁTICO –Nivel de severidad 4 | 10.084,72 |
+| GRD053-1 | CONVULSIONES –Nivel de severidad 1 | 2.334,54 |
+| GRD053-2 | CONVULSIONES –Nivel de severidad 2 | 3.220,32 |
+| GRD053-3 | CONVULSIONES –Nivel de severidad 3 | 4.650,86 |
+| GRD053-4 | CONVULSIONES –Nivel de severidad 4 | 9.200,60 |
+| GRD054-1 | MIGRAÑA Y OTRAS CEFALEAS –Nivel de severidad 1 | 2.483,03 |
+| GRD054-2 | MIGRAÑA Y OTRAS CEFALEAS –Nivel de severidad 2 | 2.956,37 |
+| GRD054-3 | MIGRAÑA Y OTRAS CEFALEAS –Nivel de severidad 3 | 3.658,88 |
+| GRD054-4 | MIGRAÑA Y OTRAS CEFALEAS –Nivel de severidad 4 | 3.710,23 |
+| GRD055-1 | TRAUMATISMO CRANEAL CON COMA >1H O HEMORRAGIA -Nivel de severidad 1 | 3.627,93 |
+| GRD055-2 | TRAUMATISMO CRANEAL CON COMA >1H O HEMORRAGIA -Nivel de severidad 2 | 4.540,35 |
+| GRD055-3 | TRAUMATISMO CRANEAL CON COMA >1H O HEMORRAGIA -Nivel de severidad 3 | 6.931,51 |
+| GRD055-4 | TRAUMATISMO CRANEAL CON COMA >1H O HEMORRAGIA -Nivel de severidad 4 | 12.640,46 |
+| GRD056-1 | FRACTURA CRANEAL Y LESIÓN INTRACRANEAL COMPLICADA, COMA < 1H O SIN COMA -Nivel de severidad 1 | 3.295,21 |
+| GRD056-2 | FRACTURA CRANEAL Y LESIÓN INTRACRANEAL COMPLICADA, COMA < 1H O SIN COMA -Nivel de severidad 2 | 4.468,70 |
+| GRD056-3 | FRACTURA CRANEAL Y LESIÓN INTRACRANEAL COMPLICADA, COMA < 1H O SIN COMA -Nivel de severidad 3 | 6.246,33 |
+| GRD056-4 | FRACTURA CRANEAL Y LESIÓN INTRACRANEAL COMPLICADA, COMA < 1H O SIN COMA -Nivel de severidad 4 | 10.943,08 |
+| GRD057-1 | CONCUSIÓN, LESIÓN INTRACRANEAL NO COMPLICADA, COMA <1 HR O SIN COMA -Nivel de severidad 1 | 1.423,42 |
+| GRD057-2 | CONCUSIÓN, LESIÓN INTRACRANEAL NO COMPLICADA, COMA <1 HR O SIN COMA -Nivel de severidad 2 | 2.354,26 |
+| GRD057-3 | CONCUSIÓN, LESIÓN INTRACRANEAL NO COMPLICADA, COMA <1 HR O SIN COMA -Nivel de severidad 3 | 3.949,81 |
+| GRD057-4 | CONCUSIÓN, LESIÓN INTRACRANEAL NO COMPLICADA, COMA <1 HR O SIN COMA -Nivel de severidad 4 | 6.697,46 |
+| GRD058-1 | OTRAS ENFERMEDADES DEL SISTEMA NERVIOSO -Nivel de severidad 1 | 2.872,15 |
+| GRD058-2 | OTRAS ENFERMEDADES DEL SISTEMA NERVIOSO -Nivel de severidad 2 | 3.532,18 |
+| GRD058-3 | OTRAS ENFERMEDADES DEL SISTEMA NERVIOSO -Nivel de severidad 3 | 5.734,30 |
+| GRD058-4 | OTRAS ENFERMEDADES DEL SISTEMA NERVIOSO –Nivel de severidad 4 | 10.944,27 |
+| GRD070-1 | PROCEDIMIENTOS SOBRE ÓRBITA –Nivel de severidad 1 | 3.141,46 |
+| GRD070-2 | PROCEDIMIENTOS SOBRE ÓRBITA –Nivel de severidad 2 | 4.723,50 |
+| GRD070-3 | PROCEDIMIENTOS SOBRE ÓRBITA –Nivel de severidad 3 | 7.629,28 |
+| GRD070-4 | PROCEDIMIENTOS SOBRE ÓRBITA –Nivel de severidad 4 | 7.629,28 |
+| GRD073-1 | PROCEDIMIENTOS SOBRE OJO, EXCEPTO ÓRBITA –Nivel de severidad 1 | 2.245,23 |
+| GRD073-2 | PROCEDIMIENTOS SOBRE OJO, EXCEPTO ÓRBITA –Nivel de severidad 2 | 2.617,87 |
+| GRD073-3 | PROCEDIMIENTOS SOBRE OJO, EXCEPTO ÓRBITA –Nivel de severidad 3 | 6.926,35 |
+| GRD073-4 | PROCEDIMIENTOS SOBRE OJO, EXCEPTO ÓRBITA –Nivel de severidad 4 | 6.926,35 |
+| GRD080-1 | PRINCIPALES INFECCIONES MAYORES DEL OJO –Nivel de severidad 1 | 3.663,23 |
+| GRD080-2 | PRINCIPALES INFECCIONES MAYORES DEL OJO –Nivel de severidad 2 | 4.043,85 |
+| GRD080-3 | PRINCIPALES INFECCIONES MAYORES DEL OJO –Nivel de severidad 3 | 6.561,50 |
+| GRD080-4 | PRINCIPALES INFECCIONES MAYORES DEL OJO –Nivel de severidad 4 | 6.561,50 |
+| GRD082-1 | ENFERMEDADES OCULARES, EXCEPTO INFECCIONES MAYORES –Nivel de severidad 1 | 2.613,74 |
+| GRD082-2 | ENFERMEDADES OCULARES, EXCEPTO INFECCIONES MAYORES –Nivel de severidad 2 | 3.202,31 |
+| GRD082-3 | ENFERMEDADES OCULARES, EXCEPTO INFECCIONES MAYORES –Nivel de severidad 3 | 4.278,12 |
+| GRD082-4 | ENFERMEDADES OCULARES, EXCEPTO INFECCIONES MAYORES –Nivel de severidad 4 | 8.511,46 |
+| GRD089-1 | PROCEDIMIENTOS MAYORES SOBRE HUESOS CRANEALES/FACIALES –Nivel de severidad 1 | 5.348,32 |
+| GRD089-2 | PROCEDIMIENTOS MAYORES SOBRE HUESOS CRANEALES/FACIALES –Nivel de severidad 2 | 10.702,64 |
+| GRD089-3 | PROCEDIMIENTOS MAYORES SOBRE HUESOS CRANEALES/FACIALES –Nivel de severidad 3 | 16.021,81 |
+| GRD089-4 | PROCEDIMIENTOS MAYORES SOBRE HUESOS CRANEALES/FACIALES –Nivel de severidad 4 | 30.598,01 |
+| GRD090-1 | PROCEDIMIENTOS MAYORES SOBRE LARINGE Y TRAQUEA –Nivel de severidad 1 | 12.026,57 |
+| GRD090-2 | PROCEDIMIENTOS MAYORES SOBRE LARINGE Y TRAQUEA –Nivel de severidad 2 | 16.323,20 |
+| GRD090-3 | PROCEDIMIENTOS MAYORES SOBRE LARINGE Y TRAQUEA –Nivel de severidad 3 | 25.609,81 |
+| GRD090-4 | PROCEDIMIENTOS MAYORES SOBRE LARINGE Y TRAQUEA –Nivel de severidad 4 | 39.277,86 |
+| GRD091-1 | OTROS PROCEDIMIENTOS MAYORES SOBRE CABEZA Y CUELLO –Nivel de severidad 1 | 8.560,13 |
+| GRD091-2 | OTROS PROCEDIMIENTOS MAYORES SOBRE CABEZA Y CUELLO –Nivel de severidad 2 | 14.480,57 |
+| GRD091-3 | OTROS PROCEDIMIENTOS MAYORES SOBRE CABEZA Y CUELLO –Nivel de severidad 3 | 19.260,66 |
+| GRD091-4 | OTROS PROCEDIMIENTOS MAYORES SOBRE CABEZA Y CUELLO –Nivel de severidad 4 | 27.496,15 |
+| GRD092-1 | PROCEDIMIENTOS SOBRE HUESOS FACIALES EXCEPTO PROCEDIMIENTOS MAYORES SOBRE HUESO CRANEAL/FACIAL –Nivel de severidad 1 | 3.628,00 |
+| GRD092-2 | PROCEDIMIENTOS SOBRE HUESOS FACIALES EXCEPTO PROCEDIMIENTOS MAYORES SOBRE HUESO CRANEAL/FACIAL –Nivel de severidad 2 | 5.047,07 |
+| GRD092-3 | PROCEDIMIENTOS SOBRE HUESOS FACIALES EXCEPTO PROCEDIMIENTOS MAYORES SOBRE HUESO CRANEAL/FACIAL –Nivel de severidad 3 | 12.028,71 |
+| GRD092-4 | PROCEDIMIENTOS SOBRE HUESOS FACIALES EXCEPTO PROCEDIMIENTOS MAYORES SOBRE HUESO CRANEAL/FACIAL –Nivel de severidad 4 | 12.028,71 |
+| GRD093-1 | PROCEDIMIENTOS SOBRE SENOS Y MASTOIDES –Nivel de severidad 1 | 2.706,36 |
+| GRD093-2 | PROCEDIMIENTOS SOBRE SENOS Y MASTOIDES –Nivel de severidad 2 | 3.904,36 |
+| GRD093-3 | PROCEDIMIENTOS SOBRE SENOS Y MASTOIDES –Nivel de severidad 3 | 12.860,03 |
+| GRD093-4 | PROCEDIMIENTOS SOBRE SENOS Y MASTOIDES –Nivel de severidad 4 | 21.366,93 |
+| GRD095-1 | REPARACIÓN DE HENDIDURA LABIAL Y PALADAR-Nivel de severidad 1 | 3.304,66 |
+| GRD095-2 | REPARACIÓN DE HENDIDURA LABIAL Y PALADAR –Nivel de severidad 2 | 3.760,33 |
+| GRD095-3 | REPARACIÓN DE HENDIDURA LABIAL Y PALADAR –Nivel de severidad 3 | 4.765,97 |
+| GRD095-4 | REPARACIÓN DE HENDIDURA LABIAL Y PALADAR –Nivel de severidad 4 | 5.183,15 |
+| GRD097-1 | AMIGDALECTOMÍA Y ADENOIDECTOMÍA –Nivel de severidad 1 | 2.427,77 |
+| GRD097-2 | AMIGDALECTOMÍA Y ADENOIDECTOMÍA –Nivel de severidad 2 | 3.033,09 |
+| GRD097-3 | AMIGDALECTOMÍA Y ADENOIDECTOMÍA –Nivel de severidad 3 | 5.869,52 |
+| GRD097-4 | AMIGDALECTOMÍA Y ADENOIDECTOMÍA –Nivel de severidad 4 | 14.680,86 |
+| GRD098-1 | OTROS PROCEDIMIENTOS SOBRE OÍDO, NARIZ, BOCA Y GARGANTA –Nivel de severidad 1 | 2.594,63 |
+| GRD098-2 | OTROS PROCEDIMIENTOS SOBRE OÍDO, NARIZ, BOCA Y GARGANTA –Nivel de severidad 2 | 3.375,71 |
+| GRD098-3 | OTROS PROCEDIMIENTOS SOBRE OÍDO, NARIZ, BOCA Y GARGANTA –Nivel de severidad 3 | 6.926,95 |
+| GRD098-4 | OTROS PROCEDIMIENTOS SOBRE OÍDO, NARIZ, BOCA Y GARGANTA –Nivel de severidad 4 | 17.229,14 |
+| GRD110-1 | NEOPLASIAS DE OÍDO, NARIZ, BOCA,GARGANTA Y CRANEALES/FACIALES –Nivel de severidad 1 | 3.079,13 |
+| GRD110-2 | NEOPLASIAS DE OÍDO, NARIZ, BOCA,GARGANTA Y CRANEALES/FACIALES –Nivel de severidad 2 | 4.651,67 |
+| GRD110-3 | NEOPLASIAS DE OÍDO, NARIZ, BOCA,GARGANTA Y CRANEALES/FACIALES –Nivel de severidad 3 | 6.687,25 |
+| GRD110-4 | NEOPLASIAS DE OÍDO, NARIZ, BOCA,GARGANTA Y CRANEALES/FACIALES –Nivel de severidad 4 | 10.332,76 |
+| GRD111-1 | ALTERACIONES DEL EQUILIBRIO –Nivel de severidad 1 | 1.969,28 |
+| GRD111-2 | ALTERACIONES DEL EQUILIBRIO –Nivel de severidad 2 | 2.413,76 |
+| GRD111-3 | ALTERACIONES DEL EQUILIBRIO –Nivel de severidad 3 | 3.269,65 |
+| GRD111-4 | ALTERACIONES DEL EQUILIBRIO –Nivel de severidad 4 | 3.335,34 |
+| GRD113-1 | INFECCIONES DE VÍAS RESPIRATORIAS SUPERIORES -Nivel de severidad 1 | 1.812,90 |
+| GRD113-2 | INFECCIONES DE VÍAS RESPIRATORIAS SUPERIORES –Nivel de severidad 2 | 2.542,07 |
+| GRD113-3 | INFECCIONES DE VÍAS RESPIRATORIAS SUPERIORES –Nivel de severidad 3 | 3.434,09 |
+| GRD113-4 | INFECCIONES DE VÍAS RESPIRATORIAS SUPERIORES –Nivel de severidad 4 | 7.734,09 |
+| GRD114-1 | ENFERMEDADES Y HERIDAS ORALES Y DENTALES-Nivel de severidad 1 | 2.158,09 |
+| GRD114-2 | ENFERMEDADES Y HERIDAS ORALES Y DENTALES -Nivel de severidad 2 | 2.950,59 |
+| GRD114-3 | ENFERMEDADES Y HERIDAS ORALES Y DENTALES -Nivel de severidad 3 | 4.872,07 |
+| GRD114-4 | ENFERMEDADES Y HERIDAS ORALES Y DENTALES -Nivel de severidad 4 | 8.380,39 |
+| GRD115-1 | OTRAS ENFERMEDADES DE OÍDO, NARIZ, BOCA, GARGANTA Y CRANEALES/FACIALES -Nivel de severidad 1 | 1.524,99 |
+| GRD115-2 | OTRAS ENFERMEDADES DE OÍDO, NARIZ, BOCA, GARGANTA Y CRANEALES/FACIALES -Nivel de severidad 2 | 2.116,38 |
+| GRD115-3 | OTRAS ENFERMEDADES DE OÍDO, NARIZ, BOCA, GARGANTA Y CRANEALES/FACIALES -Nivel de severidad 3 | 3.799,98 |
+| GRD115-4 | OTRAS ENFERMEDADES DE OÍDO, NARIZ, BOCA, GARGANTA Y CRANEALES/FACIALES -Nivel de severidad 4 | 7.844,28 |
+| GRD120-1 | PROCEDIMIENTOS MAYORES SOBRE APARATO RESPIRATORIO –Nivel de severidad 1 | 6.757,28 |
+| GRD120-2 | PROCEDIMIENTOS MAYORES SOBRE APARATO RESPIRATORIO –Nivel de severidad 2 | 7.670,45 |
+| GRD120-3 | PROCEDIMIENTOS MAYORES SOBRE APARATO RESPIRATORIO –Nivel de severidad 3 | 17.496,96 |
+| GRD120-4 | PROCEDIMIENTOS MAYORES SOBRE APARATO RESPIRATORIO –Nivel de severidad 4 | 34.285,13 |
+| GRD121-1 | OTROS PROCEDIMIENTOS SOBRE APARATO RESPIRATORIO –Nivel de severidad 1 | 4.992,89 |
+| GRD121-2 | OTROS PROCEDIMIENTOS SOBRE APARATO RESPIRATORIO –Nivel de severidad 2 | 7.050,20 |
+| GRD121-3 | OTROS PROCEDIMIENTOS SOBRE APARATO RESPIRATORIO –Nivel de severidad 3 | 13.700,84 |
+| GRD121-4 | OTROS PROCEDIMIENTOS SOBRE APARATO RESPIRATORIO –Nivel de severidad 4 | 25.911,18 |
+| GRD130-1 | ENFERMEDADES APARATO RESPIRATORIO CON VENTILACIÓN ASISTIDA DE MÁS DE 96 HORAS –Nivel de severidad 1 | 17.658,62 |
+| GRD130-2 | ENFERMEDADES APARATO RESPIRATORIO CON VENTILACIÓN ASISTIDA DE MÁS DE 96 HORAS –Nivel de severidad 2 | 18.964,55 |
+| GRD130-3 | ENFERMEDADES APARATO RESPIRATORIO CON VENTILACIÓN ASISTIDA DE MÁS DE 96 HORAS –Nivel de severidad 3 | 22.460,31 |
+| GRD130-4 | ENFERMEDADES APARATO RESPIRATORIO CON VENTILACIÓN ASISTIDA DE MÁS DE 96 HORAS –Nivel de severidad 4 | 26.683,08 |
+| GRD131-1 | FIBROSIS QUÍSTICA – ENFERMEDAD PULMONAR -Nivel de severidad 1 | 5.339,11 |
+| GRD131-2 | FIBROSIS QUÍSTICA – ENFERMEDAD PULMONAR -Nivel de severidad 2 | 5.902,24 |
+| GRD131-3 | FIBROSIS QUÍSTICA – ENFERMEDAD PULMONAR -Nivel de severidad 3 | 7.034,77 |
+| GRD131-4 | FIBROSIS QUÍSTICA – ENFERMEDAD PULMONAR -Nivel de severidad 4 | 11.503,66 |
+| GRD132-1 | BRONCODISPLASIA PULMONAR Y OTRAS ENFERMEDADES RESPIRATORIAS CRÓNICAS CON ORIGEN EN PERIODO PERINATAL –Nivel de severidad 1 | 4.297,89 |
+| GRD132-2 | BRONCODISPLASIA PULMONAR Y OTRAS ENFERMEDADES RESPIRATORIAS CRÓNICAS CON ORIGEN EN PERIODO PERINATAL –Nivel de severidad 2 | 7.325,73 |
+| GRD132-3 | BRONCODISPLASIA PULMONAR Y OTRAS ENFERMEDADES RESPIRATORIAS CRÓNICAS CON ORIGEN EN PERIODO PERINATAL –Nivel de severidad 3 | 7.325,73 |
+| GRD132-4 | BRONCODISPLASIA PULMONAR Y OTRAS ENFERMEDADES RESPIRATORIAS CRÓNICAS CON ORIGEN EN PERIODO PERINATAL –Nivel de severidad 4 | 12.390,13 |
+| GRD133-1 | EDEMA PULMONAR Y FALLO RESPIRATORIO -Nivel de severidad 1 | 3.316,56 |
+| GRD133-2 | EDEMA PULMONAR Y FALLO RESPIRATORIO -Nivel de severidad 2 | 3.786,11 |
+| GRD133-3 | EDEMA PULMONAR Y FALLO RESPIRATORIO -Nivel de severidad 3 | 5.219,10 |
+| GRD133-4 | EDEMA PULMONAR Y FALLO RESPIRATORIO -Nivel de severidad 4 | 11.210,56 |
+| GRD134-1 | EMBOLISMO PULMONAR -Nivel de severidad 1 | 3.748,68 |
+| GRD134-2 | EMBOLISMO PULMONAR -Nivel de severidad 2 | 4.551,91 |
+| GRD134-3 | EMBOLISMO PULMONAR -Nivel de severidad 3 | 5.547,94 |
+| GRD134-4 | EMBOLISMO PULMONAR-Nivel de severidad 4 | 9.084,42 |
+| GRD135-1 | TRAUMATISMOS TORÁCICOS PRINCIPALES –Nivel de severidad 1 | 2.535,58 |
+| GRD135-2 | TRAUMATISMOS TORÁCICOS PRINCIPALES –Nivel de severidad 2 | 3.353,04 |
+| GRD135-3 | TRAUMATISMOS TORÁCICOS PRINCIPALES –Nivel de severidad 3 | 5.021,02 |
+| GRD135-4 | TRAUMATISMOS TORÁCICOS PRINCIPALES –Nivel de severidad 4 | 13.548,81 |
+| GRD136-1 | NEOPLASIAS RESPIRATORIAS -Nivel de severidad 1 | 3.337,58 |
+| GRD136-2 | NEOPLASIAS RESPIRATORIAS -Nivel de severidad 2 | 4.352,87 |
+| GRD136-3 | NEOPLASIAS RESPIRATORIAS -Nivel de severidad 3 | 6.539,97 |
+| GRD136-4 | NEOPLASIAS RESPIRATORIAS -Nivel de severidad 4 | 8.740,50 |
+| GRD137-1 | INFECCIONES E INFLAMACIONES PULMONARES -Nivel de severidad 1 | 4.319,25 |
+| GRD137-2 | INFECCIONES E INFLAMACIONES PULMONARES -Nivel de severidad 2 | 5.105,46 |
+| GRD137-3 | INFECCIONES E INFLAMACIONES PULMONARES -Nivel de severidad 3 | 5.393,68 |
+| GRD137-4 | INFECCIONES E INFLAMACIONES PULMONARES -Nivel de severidad 4 | 7.847,10 |
+| GRD138-1 | NEUMONÍA POR VIRUS SINCITIAL RESPIRATORIO -Nivel de severidad 1 | 3.068,71 |
+| GRD138-2 | NEUMONÍA POR VIRUS SINCITIAL RESPIRATORIO -Nivel de severidad 2 | 3.615,62 |
+| GRD138-3 | NEUMONÍA POR VIRUS SINCITIAL RESPIRATORIO -Nivel de severidad 3 | 4.278,00 |
+| GRD138-4 | NEUMONÍA POR VIRUS SINCITIAL RESPIRATORIO -Nivel de severidad 4 | 8.700,47 |
+| GRD139-1 | OTRA NEUMONÍA -Nivel de severidad 1 | 2.911,76 |
+| GRD139-2 | OTRA NEUMONÍA -Nivel de severidad 2 | 3.811,22 |
+| GRD139-3 | OTRA NEUMONÍA -Nivel de severidad 3 | 4.595,78 |
+| GRD139-4 | OTRA NEUMONÍA -Nivel de severidad 4 | 7.691,31 |
+| GRD140-1 | ENFERMEDAD PULMONAR OBSTRUCTIVA CRÓNICA -Nivel de severidad 1 | 2.731,30 |
+| GRD140-2 | ENFERMEDAD PULMONAR OBSTRUCTIVA CRÓNICA -Nivel de severidad 2 | 3.375,62 |
+| GRD140-3 | ENFERMEDAD PULMONAR OBSTRUCTIVA CRÓNICA -Nivel de severidad 3 | 4.018,64 |
+| GRD140-4 | ENFERMEDAD PULMONAR OBSTRUCTIVA CRÓNICA -Nivel de severidad 4 | 8.163,02 |
+| GRD141-1 | BRONQUIOLITIS Y ASMA -Nivel de severidad 1 | 2.217,63 |
+| GRD141-2 | BRONQUIOLITIS Y ASMA -Nivel de severidad 2 | 3.075,93 |
+| GRD141-3 | BRONQUIOLITIS Y ASMA -Nivel de severidad 3 | 3.081,54 |
+| GRD141-4 | BRONQUIOLITIS Y ASMA -Nivel de severidad 4 | 8.710,67 |
+| GRD142-1 | ENFERMEDAD PULMONAR INTERSTICIAL Y ALVEOLAR -Nivel de severidad 1 | 3.784,85 |
+| GRD142-2 | ENFERMEDAD PULMONAR INTERSTICIAL Y ALVEOLAR -Nivel de severidad 2 | 4.493,86 |
+| GRD142-3 | ENFERMEDAD PULMONAR INTERSTICIAL Y ALVEOLAR -Nivel de severidad 3 | 5.174,63 |
+| GRD142-4 | ENFERMEDAD PULMONAR INTERSTICIAL Y ALVEOLAR -Nivel de severidad 4 | 9.872,91 |
+| GRD143-1 | OTRAS ENFERMEDADES RESPIRATORIAS EXCEPTO SIGNOS, SÍNTOMAS Y DIAGNÓSTICOS MENORES –Nivel de severidad 1 | 3.024,48 |
+| GRD143-2 | OTRAS ENFERMEDADES RESPIRATORIAS EXCEPTO SIGNOS, SÍNTOMAS Y DIAGNÓSTICOS MENORES –Nivel de severidad 2 | 3.808,83 |
+| GRD143-3 | OTRAS ENFERMEDADES RESPIRATORIAS EXCEPTO SIGNOS, SÍNTOMAS Y DIAGNÓSTICOS MENORES –Nivel de severidad 3 | 5.054,22 |
+| GRD143-4 | OTRAS ENFERMEDADES RESPIRATORIAS EXCEPTO SIGNOS, SÍNTOMAS Y DIAGNÓSTICOS MENORES –Nivel de severidad 4 | 10.503,50 |
+| GRD144-1 | OTROS DIAGNÓSTICOS MENORES, SIGNOS Y SÍNTOMAS DE APARATO RESPIRATORIO -Nivel de severidad 1 | 2.355,97 |
+| GRD144-2 | OTROS DIAGNÓSTICOS MENORES, SIGNOS Y SÍNTOMAS DE APARATO RESPIRATORIO -Nivel de severidad 2 | 3.168,78 |
+| GRD144-3 | OTROS DIAGNÓSTICOS MENORES, SIGNOS Y SÍNTOMAS DE APARATO RESPIRATORIO -Nivel de severidad 3 | 3.925,13 |
+| GRD144-4 | OTROS DIAGNÓSTICOS MENORES, SIGNOS Y SÍNTOMAS DE APARATO RESPIRATORIO -Nivel de severidad 4 | 6.804,69 |
+| GRD160-1 | REPARACIÓN CARDIOTORÁCICA MAYOR DE ANOMALÍA CARDÍACA –Nivel de severidad 1 | 20.250,90 |
+| GRD160-2 | REPARACIÓN CARDIOTORÁCICA MAYOR DE ANOMALÍA CARDÍACA –Nivel de severidad 2 | 22.285,35 |
+| GRD160-3 | REPARACIÓN CARDIOTORÁCICA MAYOR DE ANOMALÍA CARDÍACA –Nivel de severidad 3 | 24.858,33 |
+| GRD160-4 | REPARACIÓN CARDIOTORÁCICA MAYOR DE ANOMALÍA CARDÍACA –Nivel de severidad 4 | 31.947,73 |
+| GRD161-1 | IMPLANTACIÓN DE DESFIBRILADOR CARDÍACO -Nivel de severidad 1 | 4.383,13 |
+| GRD161-2 | IMPLANTACIÓN DE DESFIBRILADOR CARDÍACO -Nivel de severidad 2 | 16.269,75 |
+| GRD161-3 | IMPLANTACIÓN DE DESFIBRILADOR CARDÍACO -Nivel de severidad 3 | 20.743,03 |
+| GRD161-4 | IMPLANTACIÓN DE DESFIBRILADOR CARDÍACO -Nivel de severidad 4 | 20.743,03 |
+| GRD162-1 | PROCEDIMIENTOS SOBRE VÁLVULAS CARDIACAS CON CATETERISMO CARDIACO -Nivel de severidad 1 | 19.555,32 |
+| GRD162-2 | PROCEDIMIENTOS SOBRE VÁLVULAS CARDIACAS CON CATETERISMO CARDIACO -Nivel de severidad 2 | 21.342,83 |
+| GRD162-3 | PROCEDIMIENTOS SOBRE VÁLVULAS CARDIACAS CON CATETERISMO CARDIACO -Nivel de severidad 3 | 31.115,39 |
+| GRD162-4 | PROCEDIMIENTOS SOBRE VÁLVULAS CARDIACAS CON CATETERISMO CARDIACO -Nivel de severidad 4 | 44.479,20 |
+| GRD163-1 | PROCEDIMIENTOS SOBRE VÁLVULAS CARDIACAS SIN CATETERISMO CARDIACO -Nivel de severidad 1 | 13.320,42 |
+| GRD163-2 | PROCEDIMIENTOS SOBRE VÁLVULAS CARDIACAS SIN CATETERISMO CARDIACO -Nivel de severidad 2 | 15.690,74 |
+| GRD163-3 | PROCEDIMIENTOS SOBRE VÁLVULAS CARDIACAS SIN CATETERISMO CARDIACO -Nivel de severidad 3 | 28.016,38 |
+| GRD163-4 | PROCEDIMIENTOS SOBRE VÁLVULAS CARDIACAS SIN CATETERISMO CARDIACO -Nivel de severidad 4 | 38.072,55 |
+| GRD165-1 | BYPASS CORONARIO CON CATETERISMO CARDIACO O PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS -Nivel de severidad 1 | 17.105,14 |
+| GRD165-2 | BYPASS CORONARIO CON CATETERISMO CARDIACO O PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS -Nivel de severidad 2 | 19.753,59 |
+| GRD165-3 | BYPASS CORONARIO CON CATETERISMO CARDIACO O PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS -Nivel de severidad 3 | 24.338,75 |
+| GRD165-4 | BYPASS CORONARIO CON CATETERISMO CARDIACO O PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS -Nivel de severidad 4 | 30.509,63 |
+| GRD166-1 | BY-PASS CORONARIO SIN CATETERISMO CARDIACO O PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS -Nivel de severidad 1 | 12.044,64 |
+| GRD166-2 | BY-PASS CORONARIO SIN CATETERISMO CARDIACO O PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS -Nivel de severidad 2 | 14.834,18 |
+| GRD166-3 | BY-PASS CORONARIO SIN CATETERISMO CARDIACO O PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS -Nivel de severidad 3 | 25.010,92 |
+| GRD166-4 | BY-PASS CORONARIO SIN CATETERISMO CARDIACO O PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS -Nivel de severidad 4 | 38.846,37 |
+| GRD167-1 | OTROS PROCEDIMIENTOS CARDIOTORÁCICOS –Nivel de severidad 1 | 13.902,06 |
+| GRD167-2 | OTROS PROCEDIMIENTOS CARDIOTORÁCICOS –Nivel de severidad 2 | 17.673,50 |
+| GRD167-3 | OTROS PROCEDIMIENTOS CARDIOTORÁCICOS –Nivel de severidad 3 | 23.479,34 |
+| GRD167-4 | OTROS PROCEDIMIENTOS CARDIOTORÁCICOS –Nivel de severidad 4 | 31.157,60 |
+| GRD169-1 | PROCEDIMIENTOS TORÁCICOS Y ABDOMINALES VASCULARES MAYORES –Nivel de severidad 1 | 9.279,70 |
+| GRD169-2 | PROCEDIMIENTOS TORÁCICOS Y ABDOMINALES VASCULARES MAYORES –Nivel de severidad 2 | 12.664,21 |
+| GRD169-3 | PROCEDIMIENTOS TORÁCICOS Y ABDOMINALES VASCULARES MAYORES –Nivel de severidad 3 | 20.612,39 |
+| GRD169-4 | PROCEDIMIENTOS TORÁCICOS Y ABDOMINALES VASCULARES MAYORES –Nivel de severidad 4 | 30.256,49 |
+| GRD170-1 | IMPLANTACIÓN DE MARCAPASOS CARDIACO PERMANENTE CON INFARTO AGUDO DE MIOCARDIO, FALLO CARDIACO O SHOCK -Nivel de severidad 1 | 4.794,26 |
+| GRD170-2 | IMPLANTACIÓN DE MARCAPASOS CARDIACO PERMANENTE CON INFARTO AGUDO DE MIOCARDIO, FALLO CARDIACO O SHOCK -Nivel de severidad 2 | 6.677,88 |
+| GRD170-3 | IMPLANTACIÓN DE MARCAPASOS CARDIACO PERMANENTE CON INFARTO AGUDO DE MIOCARDIO, FALLO CARDIACO O SHOCK -Nivel de severidad 3 | 12.903,92 |
+| GRD170-4 | IMPLANTACIÓN DE MARCAPASOS CARDIACO PERMANENTE CON INFARTO AGUDO DE MIOCARDIO, FALLO CARDIACO O SHOCK -Nivel de severidad 4 | 16.865,53 |
+| GRD171-1 | IMPLANTACIÓN DE MARCAPASOS CARDIACO PERMANENTE SIN INFARTO AGUDO DE MIOCARDIO, FALLO CARDIACO O SHOCK -Nivel de severidad 1 | 2.784,68 |
+| GRD171-2 | IMPLANTACIÓN DE MARCAPASOS CARDIACO PERMANENTE SIN INFARTO AGUDO DE MIOCARDIO, FALLO CARDIACO O SHOCK -Nivel de severidad 2 | 4.002,89 |
+| GRD171-3 | IMPLANTACIÓN DE MARCAPASOS CARDIACO PERMANENTE SIN INFARTO AGUDO DE MIOCARDIO, FALLO CARDIACO O SHOCK -Nivel de severidad 3 | 6.517,81 |
+| GRD171-4 | IMPLANTACIÓN DE MARCAPASOS CARDIACO PERMANENTE SIN INFARTO AGUDO DE MIOCARDIO, FALLO CARDIACO O SHOCK -Nivel de severidad 4 | 13.737,37 |
+| GRD173-1 | OTROS PROCEDIMIENTOS VASCULARES –Nivel de severidad 1 | 6.067,60 |
+| GRD173-2 | OTROS PROCEDIMIENTOS VASCULARES –Nivel de severidad 2 | 9.134,25 |
+| GRD173-3 | OTROS PROCEDIMIENTOS VASCULARES –Nivel de severidad 3 | 14.743,22 |
+| GRD173-4 | OTROS PROCEDIMIENTOS VASCULARES –Nivel de severidad 4 | 25.870,38 |
+| GRD174-1 | PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS CON INFARTO AGUDO DE MIOCARDIO -Nivel de severidad 1 | 3.781,51 |
+| GRD174-2 | PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS CON INFARTO AGUDO DE MIOCARDIO -Nivel de severidad 2 | 5.078,67 |
+| GRD174-3 | PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS CON INFARTO AGUDO DE MIOCARDIO -Nivel de severidad 3 | 7.293,45 |
+| GRD174-4 | PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS CON INFARTO AGUDO DE MIOCARDIO -Nivel de severidad 4 | 18.099,66 |
+| GRD175-1 | PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS SIN INFARTO AGUDO DE MIOCARDIO -Nivel de severidad 1 | 2.401,57 |
+| GRD175-2 | PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS SIN INFARTO AGUDO DE MIOCARDIO -Nivel de severidad 2 | 3.713,39 |
+| GRD175-3 | PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS SIN INFARTO AGUDO DE MIOCARDIO -Nivel de severidad 3 | 6.517,01 |
+| GRD175-4 | PROCEDIMIENTOS CARDIOVASCULARES PERCUTÁNEOS SIN INFARTO AGUDO DE MIOCARDIO -Nivel de severidad 4 | 13.832,77 |
+| GRD176-1 | SUSTITUCIÓN DE GENERADOR DE MARCAPASOS Y DESFIBRILADOR CARDÍACO -Nivel de severidad 1 | 2.390,26 |
+| GRD176-2 | SUSTITUCIÓN DE GENERADOR DE MARCAPASOS Y DESFIBRILADOR CARDÍACO –Nivel de severidad 2 | 3.933,19 |
+| GRD176-3 | SUSTITUCIÓN DE GENERADOR DE MARCAPASOS Y DESFIBRILADOR CARDÍACO –Nivel de severidad 3 | 5.388,71 |
+| GRD176-4 | SUSTITUCIÓN DE GENERADOR DE MARCAPASOS Y DESFIBRILADOR CARDÍACO –Nivel de severidad 4 | 8.933,26 |
+| GRD177-1 | REVISIÓN DE MARCAPASOS Y DESFIBRILADOR CARDÍACO EXCEPTO SUSTITUCIÓN DE GENERADOR -Nivel de severidad 1 | 2.563,63 |
+| GRD177-2 | REVISIÓN DE MARCAPASOS Y DESFIBRILADOR CARDÍACO EXCEPTO SUSTITUCIÓN DE GENERADOR -Nivel de severidad 2 | 4.193,49 |
+| GRD177-3 | REVISIÓN DE MARCAPASOS Y DESFIBRILADOR CARDÍACO EXCEPTO SUSTITUCIÓN DE GENERADOR -Nivel de severidad 3 | 7.344,28 |
+| GRD177-4 | REVISIÓN DE MARCAPASOS Y DESFIBRILADOR CARDÍACO EXCEPTO SUSTITUCIÓN DE GENERADOR -Nivel de severidad 4 | 16.901,62 |
+| GRD180-1 | OTROS PROCEDIMIENTOS SOBRE SISTEMA CIRCULATORIO –Nivel de severidad 1 | 2.024,49 |
+| GRD180-2 | OTROS PROCEDIMIENTOS SOBRE SISTEMA CIRCULATORIO –Nivel de severidad 2 | 8.577,05 |
+| GRD180-3 | OTROS PROCEDIMIENTOS SOBRE SISTEMA CIRCULATORIO –Nivel de severidad 3 | 11.803,13 |
+| GRD180-4 | OTROS PROCEDIMIENTOS SOBRE SISTEMA CIRCULATORIO –Nivel de severidad 4 | 21.209,12 |
+| GRD190-1 | INFARTO AGUDO DE MIOCARDIO – IAM –Nivel de severidad 1 | 3.110,65 |
+| GRD190-2 | INFARTO AGUDO DE MIOCARDIO – IAM –Nivel de severidad 2 | 3.379,79 |
+| GRD190-3 | INFARTO AGUDO DE MIOCARDIO – IAM –Nivel de severidad 3 | 4.495,98 |
+| GRD190-4 | INFARTO AGUDO DE MIOCARDIO – IAM –Nivel de severidad 4 | 6.446,84 |
+| GRD191-1 | CATETERISMO CARDÍACO CON TRASTORNOS CIRCULATORIOS EXCEPTO CARDIOPATÍA ISQUÉMICA –Nivel de severidad 1 | 2.481,65 |
+| GRD191-2 | CATETERISMO CARDÍACO CON TRASTORNOS CIRCULATORIOS EXCEPTO CARDIOPATÍA ISQUÉMICA -Nivel de severidad 2 | 3.704,29 |
+| GRD191-3 | CATETERISMO CARDÍACO CON TRASTORNOS CIRCULATORIOS EXCEPTO CARDIOPATÍA ISQUÉMICA -Nivel de severidad 3 | 6.251,97 |
+| GRD191-4 | CATETERISMO CARDÍACO CON TRASTORNOS CIRCULATORIOS EXCEPTO CARDIOPATÍA ISQUÉMICA -Nivel de severidad 4 | 13.311,92 |
+| GRD192-1 | CATETERISMO CARDÍACO PARA CARDIOPATÍA ISQUÉMICA -Nivel de severidad 1 | 2.590,20 |
+| GRD192-2 | CATETERISMO CARDÍACO PARA CARDIOPATÍA ISQUÉMICA -Nivel de severidad 2 | 3.243,96 |
+| GRD192-3 | CATETERISMO CARDÍACO PARA CARDIOPATÍA ISQUÉMICA -Nivel de severidad 3 | 4.984,39 |
+| GRD192-4 | CATETERISMO CARDÍACO PARA CARDIOPATÍA ISQUÉMICA -Nivel de severidad 4 | 11.315,45 |
+| GRD193-1 | ENDOCARDITIS AGUDA Y SUBAGUDA –Nivel de severidad 1 | 10.368,18 |
+| GRD193-2 | ENDOCARDITIS AGUDA Y SUBAGUDA –Nivel de severidad 2 | 11.535,87 |
+| GRD193-3 | ENDOCARDITIS AGUDA Y SUBAGUDA –Nivel de severidad 3 | 13.834,71 |
+| GRD193-4 | ENDOCARDITIS AGUDA Y SUBAGUDA –Nivel de severidad 4 | 15.061,77 |
+| GRD194-1 | INSUFICIENCIA CARDÍACA -Nivel de severidad 1 | 2.865,23 |
+| GRD194-2 | INSUFICIENCIA CARDÍACA -Nivel de severidad 2 | 3.615,87 |
+| GRD194-3 | INSUFICIENCIA CARDÍACA -Nivel de severidad 3 | 4.472,11 |
+| GRD194-4 | INSUFICIENCIA CARDÍACA -Nivel de severidad 4 | 6.565,29 |
+| GRD196-1 | PARADA CARDIACA -Nivel de severidad 1 | 2.639,33 |
+| GRD196-2 | PARADA CARDIACA -Nivel de severidad 2 | 2.883,11 |
+| GRD196-3 | PARADA CARDIACA -Nivel de severidad 3 | 6.383,06 |
+| GRD196-4 | PARADA CARDIACA -Nivel de severidad 4 | 7.611,55 |
+| GRD197-1 | TRASTORNOS VASCULARES PERIFÉRICOS Y OTROS -Nivel de severidad 1 | 2.516,98 |
+| GRD197-2 | TRASTORNOS VASCULARES PERIFÉRICOS Y OTROS -Nivel de severidad 2 | 3.631,94 |
+| GRD197-3 | TRASTORNOS VASCULARES PERIFÉRICOS Y OTROS-Nivel de severidad 3 | 4.705,16 |
+| GRD197-4 | TRASTORNOS VASCULARES PERIFÉRICOS Y OTROS -Nivel de severidad 4 | 7.252,91 |
+| GRD198-1 | ARTERIOESCLEROSIS CORONARIA Y ANGINA DE PECHO -Nivel de severidad 1 | 2.161,37 |
+| GRD198-2 | ARTERIOESCLEROSIS CORONARIA Y ANGINA DE PECHO -Nivel de severidad 2 | 2.844,70 |
+| GRD198-3 | ARTERIOESCLEROSIS CORONARIA Y ANGINA DE PECHO -Nivel de severidad 3 | 4.064,96 |
+| GRD198-4 | ARTERIOESCLEROSIS CORONARIA Y ANGINA DE PECHO-Nivel de severidad 4 | 7.378,42 |
+| GRD199-1 | HIPERTENSIÓN -Nivel de severidad 1 | 2.336,49 |
+| GRD199-2 | HIPERTENSIÓN -Nivel de severidad 2 | 2.994,95 |
+| GRD199-3 | HIPERTENSIÓN -Nivel de severidad 3 | 3.950,16 |
+| GRD199-4 | HIPERTENSIÓN -Nivel de severidad 4 | 9.168,91 |
+| GRD200-1 | CARDIOPATÍAS CONGÉNITAS Y ENFERMEDADES VALVULARES –Nivel de severidad 1 | 2.184,63 |
+| GRD200-2 | CARDIOPATÍAS CONGÉNITAS Y ENFERMEDADES VALVULARES –Nivel de severidad 2 | 3.143,44 |
+| GRD200-3 | CARDIOPATÍAS CONGÉNITAS Y ENFERMEDADES VALVULARES –Nivel de severidad 3 | 4.809,42 |
+| GRD200-4 | CARDIOPATÍAS CONGÉNITAS Y ENFERMEDADES VALVULARES –Nivel de severidad 4 | 9.107,35 |
+| GRD201-1 | ARRITMIAS CARDÍACAS Y TRASTORNOS DE LA CONDUCCIÓN –Nivel de severidad 1 | 1.655,26 |
+| GRD201-2 | ARRITMIAS CARDÍACAS Y TRASTORNOS DE LA CONDUCCIÓN –Nivel de severidad 2 | 2.508,03 |
+| GRD201-3 | ARRITMIAS CARDÍACAS Y TRASTORNOS DE LA CONDUCCIÓN –Nivel de severidad 3 | 3.452,97 |
+| GRD201-4 | ARRITMIAS CARDÍACAS Y TRASTORNOS DE LA CONDUCCIÓN –Nivel de severidad 4 | 5.747,25 |
+| GRD203-1 | DOLOR TORÁCICO -Nivel de severidad 1 | 1.709,88 |
+| GRD203-2 | DOLOR TORÁCICO -Nivel de severidad 2 | 2.096,14 |
+| GRD203-3 | DOLOR TORÁCICO -Nivel de severidad 3 | 3.006,00 |
+| GRD203-4 | DOLOR TORÁCICO -Nivel de severidad 4 | 3.006,00 |
+| GRD204-1 | SINCOPE Y COLAPSO -Nivel de severidad 1 | 2.102,67 |
+| GRD204-2 | SINCOPE Y COLAPSO -Nivel de severidad 2 | 2.669,17 |
+| GRD204-3 | SINCOPE Y COLAPSO -Nivel de severidad 3 | 3.739,40 |
+| GRD204-4 | SINCOPE Y COLAPSO -Nivel de severidad 4 | 7.535,99 |
+| GRD205-1 | MIOCARDIOPATÍA -Nivel de severidad 1 | 2.750,37 |
+| GRD205-2 | MIOCARDIOPATÍA -Nivel de severidad 2 | 3.628,45 |
+| GRD205-3 | MIOCARDIOPATÍA -Nivel de severidad 3 | 5.442,87 |
+| GRD205-4 | MIOCARDIOPATÍA -Nivel de severidad 4 | 10.019,16 |
+| GRD206-1 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO CARDIOVASCULAR -Nivel de severidad 1 | 2.707,31 |
+| GRD206-2 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO CARDIOVASCULAR -Nivel de severidad 2 | 4.985,22 |
+| GRD206-3 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO CARDIOVASCULAR -Nivel de severidad 3 | 7.094,13 |
+| GRD206-4 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO CARDIOVASCULAR -Nivel de severidad 4 | 11.914,42 |
+| GRD207-1 | OTROS DIAGNÓSTICOS DE APARATO CIRCULATORIO -Nivel de severidad 1 | 2.747,06 |
+| GRD207-2 | OTROS DIAGNÓSTICOS DE APARATO CIRCULATORIO -Nivel de severidad 2 | 4.036,99 |
+| GRD207-3 | OTROS DIAGNÓSTICOS DE APARATO CIRCULATORIO -Nivel de severidad 3 | 5.640,93 |
+| GRD207-4 | OTROS DIAGNÓSTICOS DE APARATO CIRCULATORIO -Nivel de severidad 4 | 9.261,49 |
+| GRD220-1 | PROCEDIMIENTOS MAYORES SOBRE ESTOMAGO, ESÓFAGO Y DUODENO –Nivel de severidad 1 | 6.670,59 |
+| GRD220-2 | PROCEDIMIENTOS MAYORES SOBRE ESTOMAGO, ESÓFAGO Y DUODENO –Nivel de severidad 2 | 10.686,62 |
+| GRD220-3 | PROCEDIMIENTOS MAYORES SOBRE ESTOMAGO, ESÓFAGO Y DUODENO –Nivel de severidad 3 | 16.121,65 |
+| GRD220-4 | PROCEDIMIENTOS MAYORES SOBRE ESTOMAGO, ESÓFAGO Y DUODENO –Nivel de severidad 4 | 29.093,57 |
+| GRD221-1 | PROCEDIMIENTOS MAYORES DE INTESTINO DELGADO Y GRUESO –Nivel de severidad 1 | 8.325,98 |
+| GRD221-2 | PROCEDIMIENTOS MAYORES DE INTESTINO DELGADO Y GRUESO –Nivel de severidad 2 | 9.743,49 |
+| GRD221-3 | PROCEDIMIENTOS MAYORES DE INTESTINO DELGADO Y GRUESO –Nivel de severidad 3 | 14.928,28 |
+| GRD221-4 | PROCEDIMIENTOS MAYORES DE INTESTINO DELGADO Y GRUESO –Nivel de severidad 4 | 25.482,72 |
+| GRD222-1 | OTROS PROCEDIMIENTOS SOBRE ESTOMAGO, ESÓFAGO Y DUODENO –Nivel de severidad 1 | 4.919,32 |
+| GRD222-2 | OTROS PROCEDIMIENTOS SOBRE ESTOMAGO, ESÓFAGO Y DUODENO –Nivel de severidad 2 | 5.613,33 |
+| GRD222-3 | OTROS PROCEDIMIENTOS SOBRE ESTOMAGO, ESÓFAGO Y DUODENO –Nivel de severidad 3 | 11.119,09 |
+| GRD222-4 | OTROS PROCEDIMIENTOS SOBRE ESTOMAGO, ESÓFAGO Y DUODENO –Nivel de severidad 4 | 20.901,94 |
+| GRD223-1 | OTROS PROCEDIMIENTOS SOBRE INTESTINO DELGADO Y GRUESO –Nivel de severidad 1 | 6.605,53 |
+| GRD223-2 | OTROS PROCEDIMIENTOS SOBRE INTESTINO DELGADO Y GRUESO –Nivel de severidad 2 | 7.402,21 |
+| GRD223-3 | OTROS PROCEDIMIENTOS SOBRE INTESTINO DELGADO Y GRUESO –Nivel de severidad 3 | 12.431,92 |
+| GRD223-4 | OTROS PROCEDIMIENTOS SOBRE INTESTINO DELGADO Y GRUESO –Nivel de severidad 4 | 21.751,48 |
+| GRD224-1 | ADHESIOLISIS PERITONEAL -Nivel de severidad 1 | 7.234,04 |
+| GRD224-2 | ADHESIOLISIS PERITONEAL -Nivel de severidad 2 | 7.994,40 |
+| GRD224-3 | ADHESIOLISIS PERITONEAL -Nivel de severidad 3 | 13.289,22 |
+| GRD224-4 | ADHESIOLISIS PERITONEAL -Nivel de severidad 4 | 18.800,47 |
+| GRD225-1 | APENDICECTOMÍA -Nivel de severidad 1 | 3.583,61 |
+| GRD225-2 | APENDICECTOMÍA -Nivel de severidad 2 | 4.937,55 |
+| GRD225-3 | APENDICECTOMÍA -Nivel de severidad 3 | 8.797,93 |
+| GRD225-4 | APENDICECTOMÍA -Nivel de severidad 4 | 13.195,28 |
+| GRD226-1 | PROCEDIMIENTOS SOBRE ANO –Nivel de severidad 1 | 2.286,23 |
+| GRD226-2 | PROCEDIMIENTOS SOBRE ANO –Nivel de severidad 2 | 3.175,66 |
+| GRD226-3 | PROCEDIMIENTOS SOBRE ANO –Nivel de severidad 3 | 6.386,10 |
+| GRD226-4 | PROCEDIMIENTOS SOBRE ANO –Nivel de severidad 4 | 12.241,90 |
+| GRD227-1 | PROCEDIMIENTOS SOBRE HERNIA EXCEPTO INGUINAL, FEMORAL Y UMBILICAL -Nivel de severidad 1 | 3.355,01 |
+| GRD227-2 | PROCEDIMIENTOS SOBRE HERNIA EXCEPTO INGUINAL, FEMORAL Y UMBILICAL -Nivel de severidad 2 | 4.429,56 |
+| GRD227-3 | PROCEDIMIENTOS SOBRE HERNIA EXCEPTO INGUINAL, FEMORAL Y UMBILICAL -Nivel de severidad 3 | 7.852,67 |
+| GRD227-4 | PROCEDIMIENTOS SOBRE HERNIA EXCEPTO INGUINAL, FEMORAL Y UMBILICAL -Nivel de severidad 4 | 14.480,27 |
+| GRD228-1 | PROCEDIMIENTOS SOBRE HERNIA INGUINAL, FEMORAL Y UMBILICAL -Nivel de severidad 1 | 2.199,21 |
+| GRD228-2 | PROCEDIMIENTOS SOBRE HERNIA INGUINAL, FEMORAL Y UMBILICAL -Nivel de severidad 2 | 2.501,00 |
+| GRD228-3 | PROCEDIMIENTOS SOBRE HERNIA INGUINAL, FEMORAL Y UMBILICAL-Nivel de severidad 3 | 4.741,81 |
+| GRD228-4 | PROCEDIMIENTOS SOBRE HERNIA INGUINAL, FEMORAL Y UMBILICAL -Nivel de severidad 4 | 8.511,07 |
+| GRD229-1 | OTROS PROCEDIMIENTOS QUIRÚRGICOS SOBRE APARATO DIGESTIVO -Nivel de severidad 1 | 6.202,21 |
+| GRD229-2 | OTROS PROCEDIMIENTOS QUIRÚRGICOS SOBRE APARATO DIGESTIVO -Nivel de severidad 2 | 7.884,93 |
+| GRD229-3 | OTROS PROCEDIMIENTOS QUIRÚRGICOS SOBRE APARATO DIGESTIVO -Nivel de severidad 3 | 12.561,55 |
+| GRD229-4 | OTROS PROCEDIMIENTOS QUIRÚRGICOS SOBRE APARATO DIGESTIVO -Nivel de severidad 4 | 17.562,60 |
+| GRD240-1 | NEOPLASIA MALIGNA DIGESTIVA –Nivel de severidad 1 | 3.891,79 |
+| GRD240-2 | NEOPLASIA MALIGNA DIGESTIVA –Nivel de severidad 2 | 4.948,76 |
+| GRD240-3 | NEOPLASIA MALIGNA DIGESTIVA –Nivel de severidad 3 | 6.756,17 |
+| GRD240-4 | NEOPLASIA MALIGNA DIGESTIVA –Nivel de severidad 4 | 8.933,57 |
+| GRD241-1 | ULCERA PÉPTICA Y GASTRITIS –Nivel de severidad 1 | 2.576,35 |
+| GRD241-2 | ULCERA PÉPTICA Y GASTRITIS –Nivel de severidad 2 | 3.092,60 |
+| GRD241-3 | ULCERA PÉPTICA Y GASTRITIS –Nivel de severidad 3 | 4.548,27 |
+| GRD241-4 | ULCERA PÉPTICA Y GASTRITIS –Nivel de severidad 4 | 9.009,58 |
+| GRD242-1 | ENFERMEDADES MAYORES DEL ESÓFAGO –Nivel de severidad 1 | 2.547,22 |
+| GRD242-2 | ENFERMEDADES MAYORES DEL ESÓFAGO –Nivel de severidad 2 | 3.003,32 |
+| GRD242-3 | ENFERMEDADES MAYORES DEL ESÓFAGO –Nivel de severidad 3 | 4.604,08 |
+| GRD242-4 | ENFERMEDADES MAYORES DEL ESÓFAGO –Nivel de severidad 4 | 9.539,23 |
+| GRD243-1 | OTRAS ENFERMEDADES ESOFÁGICAS -Nivel de severidad 1 | 2.304,91 |
+| GRD243-2 | OTRAS ENFERMEDADES ESOFÁGICAS -Nivel de severidad 2 | 3.326,46 |
+| GRD243-3 | OTRAS ENFERMEDADES ESOFÁGICAS -Nivel de severidad 3 | 5.008,09 |
+| GRD243-4 | OTRAS ENFERMEDADES ESOFÁGICAS -Nivel de severidad 4 | 10.786,53 |
+| GRD244-1 | DIVERTICULITIS Y DIVERTICULOSIS –Nivel de severidad 1 | 3.269,59 |
+| GRD244-2 | DIVERTICULITIS Y DIVERTICULOSIS –Nivel de severidad 2 | 3.445,94 |
+| GRD244-3 | DIVERTICULITIS Y DIVERTICULOSIS –Nivel de severidad 3 | 5.313,44 |
+| GRD244-4 | DIVERTICULITIS Y DIVERTICULOSIS –Nivel de severidad 4 | 7.689,96 |
+| GRD245-1 | ENFERMEDAD INFLAMATORIA INTESTINAL -Nivel de severidad 1 | 4.093,41 |
+| GRD245-2 | ENFERMEDAD INFLAMATORIA INTESTINAL -Nivel de severidad 2 | 5.018,22 |
+| GRD245-3 | ENFERMEDAD INFLAMATORIA INTESTINAL -Nivel de severidad 3 | 7.665,42 |
+| GRD245-4 | ENFERMEDAD INFLAMATORIA INTESTINAL -Nivel de severidad 4 | 13.102,53 |
+| GRD246-1 | INSUFICIENCIA VASCULAR GASTROINTESTINAL -Nivel de severidad 1 | 3.307,57 |
+| GRD246-2 | INSUFICIENCIA VASCULAR GASTROINTESTINAL -Nivel de severidad 2 | 3.943,28 |
+| GRD246-3 | INSUFICIENCIA VASCULAR GASTROINTESTINAL -Nivel de severidad 3 | 5.607,79 |
+| GRD246-4 | INSUFICIENCIA VASCULAR GASTROINTESTINAL -Nivel de severidad 4 | 6.160,57 |
+| GRD247-1 | OBSTRUCCIÓN GASTROINTESTINAL -Nivel de severidad 1 | 2.676,34 |
+| GRD247-2 | OBSTRUCCIÓN GASTROINTESTINAL -Nivel de severidad 2 | 3.396,66 |
+| GRD247-3 | OBSTRUCCIÓN GASTROINTESTINAL-Nivel de severidad 3 | 5.160,95 |
+| GRD247-4 | OBSTRUCCIÓN GASTROINTESTINAL -Nivel de severidad 4 | 7.336,38 |
+| GRD248-1 | INFECCIONES BACTERIANAS MAYORES DE APARATO DIGESTIVO –Nivel de severidad 1 | 3.249,09 |
+| GRD248-2 | INFECCIONES BACTERIANAS MAYORES DE APARATO DIGESTIVO –Nivel de severidad 2 | 4.527,06 |
+| GRD248-3 | INFECCIONES BACTERIANAS MAYORES DE APARATO DIGESTIVO –Nivel de severidad 3 | 5.762,73 |
+| GRD248-4 | INFECCIONES BACTERIANAS MAYORES DE APARATO DIGESTIVO –Nivel de severidad 4 | 10.354,16 |
+| GRD249-1 | GASTROENTERITIS, NÁUSEAS Y VÓMITOS NO BACTERIANA -Nivel de severidad 1 | 1.952,82 |
+| GRD249-2 | GASTROENTERITIS, NÁUSEAS Y VÓMITOS NO BACTERIANA -Nivel de severidad 2 | 2.672,58 |
+| GRD249-3 | GASTROENTERITIS, NÁUSEAS Y VÓMITOS NO BACTERIANA –Nivel de severidad 3 | 3.778,85 |
+| GRD249-4 | GASTROENTERITIS, NÁUSEAS Y VÓMITOS NO BACTERIANA -Nivel de severidad 4 | 6.982,43 |
+| GRD251-1 | DOLOR ABDOMINAL -Nivel de severidad 1 | 1.957,81 |
+| GRD251-2 | DOLOR ABDOMINAL -Nivel de severidad 2 | 2.567,66 |
+| GRD251-3 | DOLOR ABDOMINAL -Nivel de severidad 3 | 3.530,68 |
+| GRD251-4 | DOLOR ABDOMINAL Nivel de severidad 4 | 4.002,15 |
+| GRD252-1 | MALFUNCIONAMIENTO, REACCIÓN Y COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO GASTROENTESTINAL -Nivel de severidad 1 | 3.248,93 |
+| GRD252-2 | MALFUNCIONAMIENTO, REACCIÓN Y COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO GASTROENTESTINAL -Nivel de severidad 2 | 3.930,38 |
+| GRD252-3 | MALFUNCIONAMIENTO, REACCIÓN Y COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO GASTROENTESTINAL -Nivel de severidad 3 | 6.023,07 |
+| GRD252-4 | MALFUNCIONAMIENTO, REACCIÓN Y COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO GASTROENTESTINAL -Nivel de severidad 4 | 11.308,20 |
+| GRD253-1 | OTRAS HEMORRAGIAS GASTROINTESTINALES INESPECÍFICAS -Nivel de severidad 1 | 2.459,50 |
+| GRD253-2 | OTRAS HEMORRAGIAS GASTROINTESTINALES INESPECÍFICAS -Nivel de severidad 2 | 3.130,89 |
+| GRD253-3 | OTRAS HEMORRAGIAS GASTROINTESTINALES INESPECÍFICAS -Nivel de severidad 3 | 4.891,16 |
+| GRD253-4 | OTRAS HEMORRAGIAS GASTROINTESTINALES INESPECÍFICAS -Nivel de severidad 4 | 6.835,90 |
+| GRD254-1 | OTROS DIAGNÓSTICOS DEL APARATO DIGESTIVO -Nivel de severidad 1 | 2.228,59 |
+| GRD254-2 | OTROS DIAGNÓSTICOS DEL APARATO DIGESTIVO -Nivel de severidad 2 | 3.462,56 |
+| GRD254-3 | OTROS DIAGNÓSTICOS DEL APARATO DIGESTIVO -Nivel de severidad 3 | 4.816,74 |
+| GRD254-4 | OTROS DIAGNÓSTICOS DEL APARATO DIGESTIVO -Nivel de severidad 4 | 7.675,36 |
+| GRD260-1 | PROCEDIMIENTOS MAYORES SOBRE PÁNCREAS, HÍGADO Y DERIVACIÓN -Nivel de severidad 1 | 7.558,59 |
+| GRD260-2 | PROCEDIMIENTOS MAYORES SOBRE PÁNCREAS, HÍGADO Y DERIVACIÓN -Nivel de severidad 2 | 9.597,04 |
+| GRD260-3 | PROCEDIMIENTOS MAYORES SOBRE PÁNCREAS, HÍGADO Y DERIVACIÓN -Nivel de severidad 3 | 18.923,26 |
+| GRD260-4 | PROCEDIMIENTOS MAYORES SOBRE PÁNCREAS, HÍGADO Y DERIVACIÓN -Nivel de severidad 4 | 27.457,18 |
+| GRD261-1 | PROCEDIMIENTOS MAYORES SOBRE VÍA BILIAR -Nivel de severidad 1 | 7.582,00 |
+| GRD261-2 | PROCEDIMIENTOS MAYORES SOBRE VÍA BILIAR -Nivel de severidad 2 | 12.001,32 |
+| GRD261-3 | PROCEDIMIENTOS MAYORES SOBRE VÍA BILIAR -Nivel de severidad 3 | 20.018,09 |
+| GRD261-4 | PROCEDIMIENTOS MAYORES SOBRE VÍA BILIAR -Nivel de severidad 4 | 24.980,18 |
+| GRD262-1 | COLECISTECTOMÍA EXCEPTO LAPAROSCÓPICA -Nivel de severidad 1 | 6.147,32 |
+| GRD262-2 | COLECISTECTOMÍA EXCEPTO LAPAROSCÓPICA -Nivel de severidad 2 | 7.330,40 |
+| GRD262-3 | COLECISTECTOMÍA EXCEPTO LAPAROSCÓPICA -Nivel de severidad 3 | 12.667,26 |
+| GRD262-4 | COLECISTECTOMÍA EXCEPTO LAPAROSCÓPICA -Nivel de severidad 4 | 17.433,96 |
+| GRD263-1 | COLECISTECTOMÍA LAPAROSCÓPICA -Nivel de severidad 1 | 3.133,32 |
+| GRD263-2 | COLECISTECTOMÍA LAPAROSCÓPICA -Nivel de severidad 2 | 4.056,54 |
+| GRD263-3 | COLECISTECTOMÍA LAPAROSCÓPICA -Nivel de severidad 3 | 6.974,90 |
+| GRD263-4 | COLECISTECTOMÍA LAPAROSCÓPICA -Nivel de severidad 4 | 13.463,07 |
+| GRD264-1 | OTROS PROCEDIMIENTOS HEPATOBILIARES, PÁNCREAS Y ABDOMINALES -Nivel de severidad 1 | 6.795,41 |
+| GRD264-2 | OTROS PROCEDIMIENTOS HEPATOBILIARES, PÁNCREAS Y ABDOMINALES -Nivel de severidad 2 | 8.931,03 |
+| GRD264-3 | OTROS PROCEDIMIENTOS HEPATOBILIARES, PÁNCREAS Y ABDOMINALES -Nivel de severidad 3 | 17.750,11 |
+| GRD264-4 | OTROS PROCEDIMIENTOS HEPATOBILIARES, PÁNCREAS Y ABDOMINALES -Nivel de severidad 4 | 28.488,58 |
+| GRD279-1 | COMA HEPÁTICO Y OTROS TRASTORNOS MAYORES DE HÍGADO -Nivel de severidad 1 | 3.242,82 |
+| GRD279-2 | COMA HEPÁTICO Y OTROS TRASTORNOS MAYORES DE HÍGADO -Nivel de severidad 2 | 3.887,35 |
+| GRD279-3 | COMA HEPÁTICO Y OTROS TRASTORNOS MAYORES DE HÍGADO –Nivel de severidad 3 | 6.586,99 |
+| GRD279-4 | COMA HEPÁTICO Y OTROS TRASTORNOS MAYORES DE HÍGADO –Nivel de severidad 4 | 11.435,75 |
+| GRD280-1 | CIRROSIS Y HEPATITIS ALCOHÓLICA –Nivel de severidad 1 | 3.358,99 |
+| GRD280-2 | CIRROSIS Y HEPATITIS ALCOHÓLICA –Nivel de severidad 2 | 4.157,21 |
+| GRD280-3 | CIRROSIS Y HEPATITIS ALCOHÓLICA –Nivel de severidad 3 | 6.691,89 |
+| GRD280-4 | CIRROSIS Y HEPATITIS ALCOHÓLICA –Nivel de severidad 4 | 10.177,74 |
+| GRD281-1 | NEOPLASIA MALIGNA DE SISTEMA HEPATOBILIAR O DE PÁNCREAS –Nivel de severidad 1 | 3.500,30 |
+| GRD281-2 | NEOPLASIA MALIGNA DE SISTEMA HEPATOBILIAR O DE PÁNCREAS –Nivel de severidad 2 | 4.510,44 |
+| GRD281-3 | NEOPLASIA MALIGNA DE SISTEMA HEPATOBILIAR O DE PÁNCREAS –Nivel de severidad 3 | 6.041,71 |
+| GRD281-4 | NEOPLASIA MALIGNA DE SISTEMA HEPATOBILIAR O DE PÁNCREAS –Nivel de severidad 4 | 8.609,68 |
+| GRD282-1 | TRASTORNOS DE PÁNCREAS EXCEPTO NEOPLASIA MALIGNA –Nivel de severidad 1 | 3.712,70 |
+| GRD282-2 | TRASTORNOS DE PÁNCREAS EXCEPTO NEOPLASIA MALIGNA –Nivel de severidad 2 | 4.797,00 |
+| GRD282-3 | TRASTORNOS DE PÁNCREAS EXCEPTO NEOPLASIA MALIGNA –Nivel de severidad 3 | 6.821,50 |
+| GRD282-4 | TRASTORNOS DE PÁNCREAS EXCEPTO NEOPLASIA MALIGNA –Nivel de severidad 4 | 11.598,96 |
+| GRD283-1 | OTROS TRASTORNOS DE HÍGADO –Nivel de severidad 1 | 2.255,54 |
+| GRD283-2 | OTROS TRASTORNOS DE HÍGADO –Nivel de severidad 2 | 3.431,69 |
+| GRD283-3 | OTROS TRASTORNOS DE HÍGADO –Nivel de severidad 3 | 5.074,79 |
+| GRD283-4 | OTROS TRASTORNOS DE HÍGADO –Nivel de severidad 4 | 9.519,92 |
+| GRD284-1 | TRASTORNOS DEL TRACTO Y VESÍCULA BILIAR -Nivel de severidad 1 | 3.013,38 |
+| GRD284-2 | TRASTORNOS DEL TRACTO Y VESÍCULA BILIAR -Nivel de severidad 2 | 4.246,35 |
+| GRD284-3 | TRASTORNOS DEL TRACTO Y VESÍCULA BILIAR -Nivel de severidad 3 | 5.966,93 |
+| GRD284-4 | TRASTORNOS DEL TRACTO Y VESÍCULA BILIAR -Nivel de severidad 4 | 8.392,55 |
+| GRD301-1 | SUSTITUCIÓN ARTICULACIÓN DE CADERA –Nivel de severidad 1 | 5.559,10 |
+| GRD301-2 | SUSTITUCIÓN ARTICULACIÓN DE CADERA –Nivel de severidad 2 | 6.849,27 |
+| GRD301-3 | SUSTITUCIÓN ARTICULACIÓN DE CADERA –Nivel de severidad 3 | 9.133,61 |
+| GRD301-4 | SUSTITUCIÓN ARTICULACIÓN DE CADERA –Nivel de severidad 4 | 16.791,24 |
+| GRD302-1 | SUSTITUCIÓN ARTICULACIÓN DE RODILLA –Nivel de severidad 1 | 4.742,76 |
+| GRD302-2 | SUSTITUCIÓN ARTICULACIÓN DE RODILLA –Nivel de severidad 2 | 5.497,73 |
+| GRD302-3 | SUSTITUCIÓN ARTICULACIÓN DE RODILLA –Nivel de severidad 3 | 8.266,76 |
+| GRD302-4 | SUSTITUCIÓN ARTICULACIÓN DE RODILLA –Nivel de severidad 4 | 15.633,24 |
+| GRD303-1 | PROCEDIMIENTOS DE FUSIÓN DORSAL Y LUMBAR POR ESCOLIOSIS –Nivel de severidad 1 | 16.086,40 |
+| GRD303-2 | PROCEDIMIENTOS DE FUSIÓN DORSAL Y LUMBAR POR ESCOLIOSIS –Nivel de severidad 2 | 18.582,63 |
+| GRD303-3 | PROCEDIMIENTOS DE FUSIÓN DORSAL Y LUMBAR POR ESCOLIOSIS –Nivel de severidad 3 | 23.974,30 |
+| GRD303-4 | PROCEDIMIENTOS DE FUSIÓN DORSAL Y LUMBAR POR ESCOLIOSIS –Nivel de severidad 4 | 28.911,12 |
+| GRD304-1 | PROCEDIMIENTOS DE FUSIÓN DORSAL Y LUMBAR EXCEPTO POR ESCOLIOSIS –Nivel de severidad 1 | 7.180,85 |
+| GRD304-2 | PROCEDIMIENTOS DE FUSIÓN DORSAL Y LUMBAR EXCEPTO POR ESCOLIOSIS –Nivel de severidad 2 | 10.232,08 |
+| GRD304-3 | PROCEDIMIENTOS DE FUSIÓN DORSAL Y LUMBAR EXCEPTO POR ESCOLIOSIS –Nivel de severidad 3 | 15.485,79 |
+| GRD304-4 | PROCEDIMIENTOS DE FUSIÓN DORSAL Y LUMBAR EXCEPTO POR ESCOLIOSIS –Nivel de severidad 4 | 35.366,77 |
+| GRD305-1 | AMPUTACIÓN EXTREMIDADES INFERIORES EXCEPTO DEDOS DEL PIE –Nivel de severidad 1 | 10.922,05 |
+| GRD305-2 | AMPUTACIÓN EXTREMIDADES INFERIORES EXCEPTO DEDOS DEL PIE –Nivel de severidad 2 | 13.040,45 |
+| GRD305-3 | AMPUTACIÓN EXTREMIDADES INFERIORES EXCEPTO DEDOS DEL PIE –Nivel de severidad 3 | 20.787,04 |
+| GRD305-4 | AMPUTACIÓN EXTREMIDADES INFERIORES EXCEPTO DEDOS DEL PIE –Nivel de severidad 4 | 28.391,78 |
+| GRD308-1 | PROCEDIMIENTOS SOBRE CADERA Y FÉMUR EXCEPTO ARTICULACIÓN MAYOR POR TRAUMA -Nivel de severidad 1 | 5.821,69 |
+| GRD308-2 | PROCEDIMIENTOS SOBRE CADERA Y FÉMUR EXCEPTO ARTICULACIÓN MAYOR POR TRAUMA -Nivel de severidad 2 | 7.398,44 |
+| GRD308-3 | PROCEDIMIENTOS SOBRE CADERA Y FÉMUR EXCEPTO ARTICULACIÓN MAYOR POR TRAUMA -Nivel de severidad 3 | 9.641,64 |
+| GRD308-4 | PROCEDIMIENTOS SOBRE CADERA Y FÉMUR EXCEPTO ARTICULACIÓN MAYOR POR TRAUMA -Nivel de severidad 4 | 15.960,52 |
+| GRD309-1 | PROCEDIMIENTOS SOBRE CADERA Y FÉMUR EXCEPTO ARTICULACIÓN MAYOR POR NO TRAUMA -Nivel de severidad 1 | 4.529,10 |
+| GRD309-2 | PROCEDIMIENTOS SOBRE CADERA Y FÉMUR EXCEPTO ARTICULACIÓN MAYOR POR NO TRAUMA -Nivel de severidad 2 | 8.131,85 |
+| GRD309-3 | PROCEDIMIENTOS SOBRE CADERA Y FÉMUR EXCEPTO ARTICULACIÓN MAYOR POR NO TRAUMA -Nivel de severidad 3 | 12.600,11 |
+| GRD309-4 | PROCEDIMIENTOS SOBRE CADERA Y FÉMUR EXCEPTO ARTICULACIÓN MAYOR POR NO TRAUMA -Nivel de severidad 4 | 24.386,08 |
+| GRD310-1 | ESCISIÓN Y DESCOMPRESIÓN DE DISCO INTERVERTEBRAL -Nivel de severidad 1 | 5.690,11 |
+| GRD310-2 | ESCISIÓN Y DESCOMPRESIÓN DE DISCO INTERVERTEBRAL -Nivel de severidad 2 | 6.220,06 |
+| GRD310-3 | ESCISIÓN Y DESCOMPRESIÓN DE DISCO INTERVERTEBRAL -Nivel de severidad 3 | 10.385,74 |
+| GRD310-4 | ESCISIÓN Y DESCOMPRESIÓN DE DISCO INTERVERTEBRAL -Nivel de severidad 4 | 26.936,21 |
+| GRD312-1 | DIAGNÓSTICOS DE INJERTO DE PIEL POR TRASTORNO MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO, EXCEPTO MANO –Nivel de severidad 1 | 6.564,52 |
+| GRD312-2 | DIAGNÓSTICOS DE INJERTO DE PIEL POR TRASTORNO MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO, EXCEPTO MANO –Nivel de severidad 2 | 16.392,32 |
+| GRD312-3 | DIAGNÓSTICOS DE INJERTO DE PIEL POR TRASTORNO MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO, EXCEPTO MANO –Nivel de severidad 3 | 19.560,38 |
+| GRD312-4 | DIAGNÓSTICOS DE INJERTO DE PIEL POR TRASTORNO MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO, EXCEPTO MANO –Nivel de severidad 4 | 37.222,46 |
+| GRD313-1 | PROCEDIMIENTOS SOBRE RODILLA Y PARTE INFERIOR DE LA PIERNA, EXCEPTO PIE -Nivel de severidad 1 | 3.209,27 |
+| GRD313-2 | PROCEDIMIENTOS SOBRE RODILLA Y PARTE INFERIOR DE LA PIERNA, EXCEPTO PIE -Nivel de severidad 2 | 6.094,01 |
+| GRD313-3 | PROCEDIMIENTOS SOBRE RODILLA Y PARTE INFERIOR DE LA PIERNA, EXCEPTO PIE -Nivel de severidad 3 | 9.261,17 |
+| GRD313-4 | PROCEDIMIENTOS SOBRE RODILLA Y PARTE INFERIOR DE LA PIERNA, EXCEPTO PIE -Nivel de severidad 4 | 24.925,76 |
+| GRD314-1 | PROCEDIMIENTOS SOBRE PIE Y DEDOS DEL PIE -Nivel de severidad 1 | 2.274,72 |
+| GRD314-2 | PROCEDIMIENTOS SOBRE PIE Y DEDOS DEL PIE -Nivel de severidad 2 | 6.012,44 |
+| GRD314-3 | PROCEDIMIENTOS SOBRE PIE Y DEDOS DEL PIE -Nivel de severidad 3 | 10.585,57 |
+| GRD314-4 | PROCEDIMIENTOS SOBRE PIE Y DEDOS DEL PIE -Nivel de severidad 4 | 17.400,64 |
+| GRD315-1 | PROCEDIMIENTOS SOBRE HOMBRO, CODO Y ANTEBRAZO –Nivel de severidad 1 | 2.697,75 |
+| GRD315-2 | PROCEDIMIENTOS SOBRE HOMBRO, CODO Y ANTEBRAZO –Nivel de severidad 2 | 4.094,97 |
+| GRD315-3 | PROCEDIMIENTOS SOBRE HOMBRO, CODO Y ANTEBRAZO –Nivel de severidad 3 | 7.414,79 |
+| GRD315-4 | PROCEDIMIENTOS SOBRE HOMBRO, CODO Y ANTEBRAZO –Nivel de severidad 4 | 14.195,71 |
+| GRD316-1 | PROCEDIMIENTOS SOBRE MANO Y MUÑECA –Nivel de severidad 1 | 2.095,96 |
+| GRD316-2 | PROCEDIMIENTOS SOBRE MANO Y MUÑECA –Nivel de severidad 2 | 2.756,21 |
+| GRD316-3 | PROCEDIMIENTOS SOBRE MANO Y MUÑECA –Nivel de severidad 3 | 5.731,60 |
+| GRD316-4 | PROCEDIMIENTOS SOBRE MANO Y MUÑECA –Nivel de severidad 4 | 5.731,60 |
+| GRD317-1 | PROCEDIMIENTOS SOBRE TENDONES, MÚSCULOS Y OTROS TEJIDOS BLANDOS -Nivel de severidad 1 | 2.715,88 |
+| GRD317-2 | PROCEDIMIENTOS SOBRE TENDONES, MÚSCULOS Y OTROS TEJIDOS BLANDOS -Nivel de severidad 2 | 6.045,91 |
+| GRD317-3 | PROCEDIMIENTOS SOBRE TENDONES, MÚSCULOS Y OTROS TEJIDOS BLANDOS-Nivel de severidad 3 | 13.532,82 |
+| GRD317-4 | PROCEDIMIENTOS SOBRE TENDONES, MÚSCULOS Y OTROS TEJIDOS BLANDOS -Nivel de severidad 4 | 22.031,76 |
+| GRD320-1 | OTROS PROCEDIMIENTOS DE SISTEMA MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO -Nivel de severidad 1 | 2.752,83 |
+| GRD320-2 | OTROS PROCEDIMIENTOS DE SISTEMA MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO -Nivel de severidad 2 | 7.104,45 |
+| GRD320-3 | OTROS PROCEDIMIENTOS DE SISTEMA MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO -Nivel de severidad 3 | 11.548,97 |
+| GRD320-4 | OTROS PROCEDIMIENTOS DE SISTEMA MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO -Nivel de severidad 4 | 18.787,67 |
+| GRD321-1 | FUSIÓN ESPINAL CERVICAL Y OTROS PROCEDIMIENTO DE LA ESPALDA/CUELLO EXCEPTO ESCISIÓN/ DESCOMPRESIÓN DISCAL –Nivel de severidad 1 | 5.770,65 |
+| GRD321-2 | FUSIÓN ESPINAL CERVICAL Y OTROS PROCEDIMIENTO DE LA ESPALDA/CUELLO EXCEPTO ESCISIÓN/ DESCOMPRESIÓN DISCAL –Nivel de severidad 2 | 10.303,78 |
+| GRD321-3 | FUSIÓN ESPINAL CERVICAL Y OTROS PROCEDIMIENTO DE LA ESPALDA/CUELLO EXCEPTO ESCISIÓN/ DESCOMPRESIÓN DISCAL –Nivel de severidad 3 | 26.098,08 |
+| GRD321-4 | FUSIÓN ESPINAL CERVICAL Y OTROS PROCEDIMIENTO DE LA ESPALDA/CUELLO EXCEPTO ESCISIÓN/ DESCOMPRESIÓN DISCAL –Nivel de severidad 4 | 30.464,22 |
+| GRD340-1 | FRACTURAS DE FÉMUR -Nivel de severidad 1 | 2.499,49 |
+| GRD340-2 | FRACTURAS DE FÉMUR -Nivel de severidad 2 | 3.551,88 |
+| GRD340-3 | FRACTURAS DE FÉMUR -Nivel de severidad 3 | 5.058,92 |
+| GRD340-4 | FRACTURAS DE FÉMUR-Nivel de severidad 4 | 6.415,71 |
+| GRD341-1 | FRACTURA DE PELVIS O LUXACIÓN DE CADERA -Nivel de severidad 1 | 2.813,07 |
+| GRD341-2 | FRACTURA DE PELVIS O LUXACIÓN DE CADERA -Nivel de severidad 2 | 3.763,73 |
+| GRD341-3 | FRACTURA DE PELVIS O LUXACIÓN DE CADERA -Nivel de severidad 3 | 6.641,73 |
+| GRD341-4 | FRACTURA DE PELVIS O LUXACIÓN DE CADERA -Nivel de severidad 4 | 6.941,43 |
+| GRD342-1 | FRACTURA O LUXACIÓN EXCEPTO FÉMUR, PELVIS O ESPALDA -Nivel de severidad 1 | 1.775,36 |
+| GRD342-2 | FRACTURA O LUXACIÓN EXCEPTO FÉMUR, PELVIS O ESPALDA -Nivel de severidad 2 | 2.451,07 |
+| GRD342-3 | FRACTURA O LUXACIÓN EXCEPTO FÉMUR, PELVIS O ESPALDA -Nivel de severidad 3 | 4.774,64 |
+| GRD342-4 | FRACTURA O LUXACIÓN EXCEPTO FÉMUR, PELVIS O ESPALDA -Nivel de severidad 4 | 7.496,68 |
+| GRD343-1 | FRACTURAS PATOLÓGICAS Y NEOPLASIA MALIGNA MUSCULOESQUELÉTICA Y T. CONECTIVO -Nivel de severidad 1 | 4.700,27 |
+| GRD343-2 | FRACTURAS PATOLÓGICAS Y NEOPLASIA MALIGNA MUSCULOESQUELÉTICA Y T. CONECTIVO -Nivel de severidad 2 | 5.374,91 |
+| GRD343-3 | FRACTURAS PATOLÓGICAS Y NEOPLASIA MALIGNA MUSCULOESQUELÉTICA Y T. CONECTIVO -Nivel de severidad 3 | 7.962,86 |
+| GRD343-4 | FRACTURAS PATOLÓGICAS Y NEOPLASIA MALIGNA MUSCULOESQUELÉTICA Y T. CONECTIVO -Nivel de severidad 4 | 11.195,87 |
+| GRD344-1 | OSTEOMIELITIS, ARTRITIS SÉPTICA Y OTRAS INFECCIONES MUSCULOESQUELÉTICAS -Nivel de severidad 1 | 6.033,83 |
+| GRD344-2 | OSTEOMIELITIS, ARTRITIS SÉPTICA Y OTRAS INFECCIONES MUSCULOESQUELÉTICAS -Nivel de severidad 2 | 8.124,21 |
+| GRD344-3 | OSTEOMIELITIS, ARTRITIS SÉPTICA Y OTRAS INFECCIONES MUSCULOESQUELÉTICAS -Nivel de severidad 3 | 12.468,92 |
+| GRD344-4 | OSTEOMIELITIS, ARTRITIS SÉPTICA Y OTRAS INFECCIONES MUSCULOESQUELÉTICAS -Nivel de severidad 4 | 17.596,27 |
+| GRD346-1 | TRASTORNOS DE TEJIDO CONECTIVO -Nivel de severidad 1 | 3.553,13 |
+| GRD346-2 | TRASTORNOS DE TEJIDO CONECTIVO -Nivel de severidad 2 | 4.712,82 |
+| GRD346-3 | TRASTORNOS DE TEJIDO CONECTIVO -Nivel de severidad 3 | 7.153,87 |
+| GRD346-4 | TRASTORNOS DE TEJIDO CONECTIVO-Nivel de severidad 4 | 15.158,36 |
+| GRD347-1 | OTROS PROBLEMAS DE LA ESPALDA Y CUELLO, FRACTURAS Y HERIDAS -Nivel de severidad 1 | 3.189,93 |
+| GRD347-2 | OTROS PROBLEMAS DE LA ESPALDA Y CUELLO, FRACTURAS Y HERIDAS -Nivel de severidad 2 | 4.330,05 |
+| GRD347-3 | OTROS PROBLEMAS DE LA ESPALDA Y CUELLO, FRACTURAS Y HERIDAS -Nivel de severidad 3 | 6.848,49 |
+| GRD347-4 | OTROS PROBLEMAS DE LA ESPALDA Y CUELLO, FRACTURAS Y HERIDAS -Nivel de severidad 4 | 13.295,98 |
+| GRD349-1 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO ORTOPÉDICO –Nivel de severidad 1 | 3.166,38 |
+| GRD349-2 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO ORTOPÉDICO –Nivel de severidad 2 | 4.986,84 |
+| GRD349-3 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO ORTOPÉDICO –Nivel de severidad 3 | 7.228,45 |
+| GRD349-4 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO O PROCEDIMIENTO ORTOPÉDICO –Nivel de severidad 4 | 8.556,64 |
+| GRD351-1 | OTROS DIAGNÓSTICOS DE SISTEMA MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO -Nivel de severidad 1 | 2.323,04 |
+| GRD351-2 | OTROS DIAGNÓSTICOS DE SISTEMA MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO -Nivel de severidad 2 | 3.405,52 |
+| GRD351-3 | OTROS DIAGNÓSTICOS DE SISTEMA MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO -Nivel de severidad 3 | 5.106,90 |
+| GRD351-4 | OTROS DIAGNÓSTICOS DE SISTEMA MUSCULOESQUELÉTICO Y TEJIDO CONECTIVO -Nivel de severidad 4 | 8.322,94 |
+| GRD361-1 | INJERTO PIEL PARA DIAGNÓSTICOS PIEL Y TEJIDO SUBCUTÁNEO –Nivel de severidad 1 | 3.864,95 |
+| GRD361-2 | INJERTO PIEL PARA DIAGNÓSTICOS PIEL Y TEJIDO SUBCUTÁNEO –Nivel de severidad 2 | 7.770,04 |
+| GRD361-3 | INJERTO PIEL PARA DIAGNÓSTICOS PIEL Y TEJIDO SUBCUTÁNEO –Nivel de severidad 3 | 14.287,01 |
+| GRD361-4 | INJERTO PIEL PARA DIAGNÓSTICOS PIEL Y TEJIDO SUBCUTÁNEO –Nivel de severidad 4 | 20.766,52 |
+| GRD362-1 | PROCEDIMIENTOS DE MASTECTOMÍA -Nivel de severidad 1 | 4.278,61 |
+| GRD362-2 | PROCEDIMIENTOS DE MASTECTOMÍA -Nivel de severidad 2 | 4.774,16 |
+| GRD362-3 | PROCEDIMIENTOS DE MASTECTOMÍA -Nivel de severidad 3 | 9.457,43 |
+| GRD362-4 | PROCEDIMIENTOS DE MASTECTOMÍA -Nivel de severidad 4 | 9.457,43 |
+| GRD363-1 | PROCEDIMIENTOS SOBRE MAMA, EXCEPTO MASTECTOMÍA -Nivel de severidad 1 | 2.772,77 |
+| GRD363-2 | PROCEDIMIENTOS SOBRE MAMA, EXCEPTO MASTECTOMÍA -Nivel de severidad 2 | 4.092,39 |
+| GRD363-3 | PROCEDIMIENTOS SOBRE MAMA, EXCEPTO MASTECTOMÍA -Nivel de severidad 3 | 5.737,56 |
+| GRD363-4 | PROCEDIMIENTOS SOBRE MAMA, EXCEPTO MASTECTOMÍA -Nivel de severidad 4 | 5.737,56 |
+| GRD364-1 | OTROS PROCEDIMIENTOS SOBRE PIEL, TEJIDO SUBCUTÁNEO Y RELACIONADOS -Nivel de severidad 1 | 2.606,99 |
+| GRD364-2 | OTROS PROCEDIMIENTOS SOBRE PIEL, TEJIDO SUBCUTÁNEO Y RELACIONADOS -Nivel de severidad 2 | 5.368,72 |
+| GRD364-3 | OTROS PROCEDIMIENTOS SOBRE PIEL, TEJIDO SUBCUTÁNEO Y RELACIONADOS -Nivel de severidad 3 | 12.491,10 |
+| GRD364-4 | OTROS PROCEDIMIENTOS SOBRE PIEL, TEJIDO SUBCUTÁNEO Y RELACIONADOS –Nivel de severidad 4 | 12.491,10 |
+| GRD380-1 | ÚLCERAS CUTÁNEAS -Nivel de severidad 1 | 5.210,95 |
+| GRD380-2 | ÚLCERAS CUTÁNEAS -Nivel de severidad 2 | 6.025,30 |
+| GRD380-3 | ÚLCERAS CUTÁNEAS -Nivel de severidad 3 | 7.976,73 |
+| GRD380-4 | ÚLCERAS CUTÁNEAS -Nivel de severidad 4 | 10.292,79 |
+| GRD381-1 | TRASTORNOS MAYORES DE LA PIEL –Nivel de severidad 1 | 3.298,44 |
+| GRD381-2 | TRASTORNOS MAYORES DE LA PIEL –Nivel de severidad 2 | 4.478,55 |
+| GRD381-3 | TRASTORNOS MAYORES DE LA PIEL –Nivel de severidad 3 | 7.174,69 |
+| GRD381-4 | TRASTORNOS MAYORES DE LA PIEL –Nivel de severidad 4 | 9.236,71 |
+| GRD382-1 | ENFERMEDADES MALIGNAS DE LA MAMA –Nivel de severidad 1 | 2.020,69 |
+| GRD382-2 | ENFERMEDADES MALIGNAS DE LA MAMA –Nivel de severidad 2 | 3.820,47 |
+| GRD382-3 | ENFERMEDADES MALIGNAS DE LA MAMA –Nivel de severidad 3 | 5.629,65 |
+| GRD382-4 | ENFERMEDADES MALIGNAS DE LA MAMA –Nivel de severidad 4 | 6.198,12 |
+| GRD383-1 | CELULITIS Y OTRAS INFECCIONES DE LA PIEL BACTERIANAS -Nivel de severidad 1 | 3.330,26 |
+| GRD383-2 | CELULITIS Y OTRAS INFECCIONES DE LA PIEL BACTERIANAS -Nivel de severidad 2 | 3.810,65 |
+| GRD383-3 | CELULITIS Y OTRAS INFECCIONES DE LA PIEL BACTERIANAS -Nivel de severidad 3 | 5.820,15 |
+| GRD383-4 | CELULITIS Y OTRAS INFECCIONES DE LA PIEL BACTERIANAS -Nivel de severidad 4 | 9.248,81 |
+| GRD384-1 | TRAUMATISMOS SOBRE PIEL, TEJIDO SUBCUTÁNEO Y HERIDA ABIERTA –Nivel de severidad 1 | 2.595,14 |
+| GRD384-2 | TRAUMATISMOS SOBRE PIEL, TEJIDO SUBCUTÁNEO Y HERIDA ABIERTA –Nivel de severidad 2 | 3.183,28 |
+| GRD384-3 | TRAUMATISMOS SOBRE PIEL, TEJIDO SUBCUTÁNEO Y HERIDA ABIERTA –Nivel de severidad 3 | 4.521,55 |
+| GRD384-4 | TRAUMATISMOS SOBRE PIEL, TEJIDO SUBCUTÁNEO Y HERIDA ABIERTA –Nivel de severidad 4 | 8.865,80 |
+| GRD385-1 | OTRAS ENFERMEDADES DE PIEL, TEJIDO SUBCUTÁNEO Y MAMA –Nivel de severidad 1 | 2.083,15 |
+| GRD385-2 | OTRAS ENFERMEDADES DE PIEL, TEJIDO SUBCUTÁNEO Y MAMA –Nivel de severidad 2 | 3.086,63 |
+| GRD385-3 | OTRAS ENFERMEDADES DE PIEL, TEJIDO SUBCUTÁNEO Y MAMA –Nivel de severidad 3 | 4.646,43 |
+| GRD385-4 | OTRAS ENFERMEDADES DE PIEL, TEJIDO SUBCUTÁNEO Y MAMA –Nivel de severidad 4 | 8.184,76 |
+| GRD401-1 | PROCEDIMIENTOS SOBRE GLÁNDULA ADRENAL Y PITUITARIA –Nivel de severidad 1 | 6.507,78 |
+| GRD401-2 | PROCEDIMIENTOS SOBRE GLÁNDULA ADRENAL Y PITUITARIA –Nivel de severidad 2 | 8.716,70 |
+| GRD401-3 | PROCEDIMIENTOS SOBRE GLÁNDULA ADRENAL Y PITUITARIA –Nivel de severidad 3 | 12.628,05 |
+| GRD401-4 | PROCEDIMIENTOS SOBRE GLÁNDULA ADRENAL Y PITUITARIA –Nivel de severidad 4 | 33.408,45 |
+| GRD403-1 | PROCEDIMIENTOS QUIRÚRGICOS PARA OBESIDAD -Nivel de severidad 1 | 5.733,79 |
+| GRD403-2 | PROCEDIMIENTOS QUIRÚRGICOS PARA OBESIDAD -Nivel de severidad 2 | 5.733,79 |
+| GRD403-3 | PROCEDIMIENTOS QUIRÚRGICOS PARA OBESIDAD -Nivel de severidad 3 | 10.502,95 |
+| GRD403-4 | PROCEDIMIENTOS QUIRÚRGICOS PARA OBESIDAD -Nivel de severidad 4 | 26.713,25 |
+| GRD404-1 | PROCEDIMIENTOS SOBRE TIROIDES, PARATIROIDES Y TRACTO TIREOGLOSO -Nivel de severidad 1 | 3.452,92 |
+| GRD404-2 | PROCEDIMIENTOS SOBRE TIROIDES, PARATIROIDES Y TRACTO TIREOGLOSO -Nivel de severidad 2 | 4.584,14 |
+| GRD404-3 | PROCEDIMIENTOS SOBRE TIROIDES, PARATIROIDES Y TRACTO TIREOGLOSO -Nivel de severidad 3 | 10.952,02 |
+| GRD404-4 | PROCEDIMIENTOS SOBRE TIROIDES, PARATIROIDES Y TRACTO TIREOGLOSO -Nivel de severidad 4 | 28.009,62 |
+| GRD405-1 | OTROS PROCEDIMIENTOS ENDOCRINOS, NUTRICIONALES Y METABÓLICOS –Nivel de severidad 1 | 4.786,62 |
+| GRD405-2 | OTROS PROCEDIMIENTOS ENDOCRINOS, NUTRICIONALES Y METABÓLICOS -Nivel de severidad 2 | 9.629,83 |
+| GRD405-3 | OTROS PROCEDIMIENTOS ENDOCRINOS, NUTRICIONALES Y METABÓLICOS -Nivel de severidad 3 | 12.700,81 |
+| GRD405-4 | OTROS PROCEDIMIENTOS ENDOCRINOS, NUTRICIONALES Y METABÓLICOS -Nivel de severidad 4 | 29.387,53 |
+| GRD420-1 | DIABETES –Nivel de severidad 1 | 2.833,37 |
+| GRD420-2 | DIABETES –Nivel de severidad 2 | 3.011,40 |
+| GRD420-3 | DIABETES –Nivel de severidad 3 | 4.282,16 |
+| GRD420-4 | DIABETES –Nivel de severidad 4 | 6.676,14 |
+| GRD421-1 | ENFERMEDADES NUTRICIONALES Y METABÓLICAS MISCELÁNEAS –Nivel de severidad 1 | 2.885,54 |
+| GRD421-2 | ENFERMEDADES NUTRICIONALES Y METABÓLICAS MISCELÁNEAS –Nivel de severidad 2 | 4.371,37 |
+| GRD421-3 | ENFERMEDADES NUTRICIONALES Y METABÓLICAS MISCELÁNEAS –Nivel de severidad 3 | 6.607,52 |
+| GRD421-4 | ENFERMEDADES NUTRICIONALES Y METABÓLICAS MISCELÁNEAS –Nivel de severidad 4 | 11.353,85 |
+| GRD422-1 | HIPOVOLEMIA Y TRASTORNOS ELECTROLÍTICOS RELACIONADOS –Nivel de severidad 1 | 2.259,76 |
+| GRD422-2 | HIPOVOLEMIA Y TRASTORNOS ELECTROLÍTICOS RELACIONADOS –Nivel de severidad 2 | 2.915,86 |
+| GRD422-3 | HIPOVOLEMIA Y TRASTORNOS ELECTROLÍTICOS RELACIONADOS –Nivel de severidad 3 | 4.415,82 |
+| GRD422-4 | HIPOVOLEMIA Y TRASTORNOS ELECTROLÍTICOS RELACIONADOS –Nivel de severidad 4 | 6.326,60 |
+| GRD423-1 | TRASTORNOS CONGÉNITOS DEL METABOLISMO -Nivel de severidad 1 | 2.281,02 |
+| GRD423-2 | TRASTORNOS CONGÉNITOS DEL METABOLISMO -Nivel de severidad 2 | 3.667,71 |
+| GRD423-3 | TRASTORNOS CONGÉNITOS DEL METABOLISMO -Nivel de severidad 3 | 4.478,09 |
+| GRD423-4 | TRASTORNOS CONGÉNITOS DEL METABOLISMO -Nivel de severidad 4 | 9.564,56 |
+| GRD424-1 | OTRAS TRASTORNOS ENDOCRINOS –Nivel de severidad 1 | 2.273,61 |
+| GRD424-2 | OTRAS TRASTORNOS ENDOCRINOS –Nivel de severidad 2 | 3.766,47 |
+| GRD424-3 | OTRAS TRASTORNOS ENDOCRINOS –Nivel de severidad 3 | 5.309,12 |
+| GRD424-4 | OTRAS TRASTORNOS ENDOCRINOS –Nivel de severidad 4 | 10.241,44 |
+| GRD425-1 | TRASTORNOS ELECTROLÍTICOS EXCEPTO HIPOVOLEMIA RELACIONADA -Nivel de severidad 1 | 2.396,54 |
+| GRD425-2 | TRASTORNOS ELECTROLÍTICOS EXCEPTO HIPOVOLEMIA RELACIONADA -Nivel de severidad 2 | 3.206,97 |
+| GRD425-3 | TRASTORNOS ELECTROLÍTICOS EXCEPTO HIPOVOLEMIA RELACIONADA -Nivel de severidad 3 | 4.647,33 |
+| GRD425-4 | TRASTORNOS ELECTROLÍTICOS EXCEPTO HIPOVOLEMIA RELACIONADA -Nivel de severidad 4 | 7.592,50 |
+| GRD441-1 | PROCEDIMIENTOS MAYORES SOBRE VEJIGA -Nivel de severidad 1 | 7.031,98 |
+| GRD441-2 | PROCEDIMIENTOS MAYORES SOBRE VEJIGA -Nivel de severidad 2 | 12.277,49 |
+| GRD441-3 | PROCEDIMIENTOS MAYORES SOBRE VEJIGA -Nivel de severidad 3 | 14.639,34 |
+| GRD441-4 | PROCEDIMIENTOS MAYORES SOBRE VEJIGA -Nivel de severidad 4 | 18.112,19 |
+| GRD442-1 | PROCEDIMIENTOS SOBRE RIÑÓN Y TRACTO URINARIO POR NEOPLASIA –Nivel de severidad 1 | 6.326,33 |
+| GRD442-2 | PROCEDIMIENTOS SOBRE RIÑÓN Y TRACTO URINARIO POR NEOPLASIA –Nivel de severidad 2 | 7.341,75 |
+| GRD442-3 | PROCEDIMIENTOS SOBRE RIÑÓN Y TRACTO URINARIO POR NEOPLASIA –Nivel de severidad 3 | 12.735,25 |
+| GRD442-4 | PROCEDIMIENTOS SOBRE RIÑÓN Y TRACTO URINARIO POR NEOPLASIA –Nivel de severidad 4 | 20.007,94 |
+| GRD443-1 | PROCEDIMIENTOS SOBRE RIÑÓN Y TRACTO URINARIO POR PROCESOS NO MALIGNOS -Nivel de severidad 1 | 5.277,16 |
+| GRD443-2 | PROCEDIMIENTOS SOBRE RIÑÓN Y TRACTO URINARIO POR PROCESOS NO MALIGNOS -Nivel de severidad 2 | 7.187,42 |
+| GRD443-3 | PROCEDIMIENTOS SOBRE RIÑÓN Y TRACTO URINARIO POR PROCESOS NO MALIGNOS -Nivel de severidad 3 | 11.089,47 |
+| GRD443-4 | PROCEDIMIENTOS SOBRE RIÑÓN Y TRACTO URINARIO POR PROCESOS NO MALIGNOS -Nivel de severidad 4 | 15.760,50 |
+| GRD444-1 | PROCEDIMIENTOS DE DISPOSITIVO DE ACCESO DIÁLISIS RENAL SOLO –Nivel de severidad 1 | 3.461,32 |
+| GRD444-2 | PROCEDIMIENTOS DE DISPOSITIVO DE ACCESO DIÁLISIS RENAL SOLO –Nivel de severidad 2 | 4.633,07 |
+| GRD444-3 | PROCEDIMIENTOS DE DISPOSITIVO DE ACCESO DIÁLISIS RENAL SOLO –Nivel de severidad 3 | 10.117,38 |
+| GRD444-4 | PROCEDIMIENTOS DE DISPOSITIVO DE ACCESO DIÁLISIS RENAL SOLO –Nivel de severidad 4 | 13.238,72 |
+| GRD445-1 | OTROS PROCEDIMIENTOS SOBRE VEJIGA –Nivel de severidad 1 | 3.279,93 |
+| GRD445-2 | OTROS PROCEDIMIENTOS SOBRE VEJIGA –Nivel de severidad 2 | 5.563,22 |
+| GRD445-3 | OTROS PROCEDIMIENTOS SOBRE VEJIGA –Nivel de severidad 3 | 11.970,36 |
+| GRD445-4 | OTROS PROCEDIMIENTOS SOBRE VEJIGA –Nivel de severidad 4 | 15.176,70 |
+| GRD446-1 | PROCEDIMIENTOS URETRALES Y TRANSURETRALES -Nivel de severidad 1 | 2.752,83 |
+| GRD446-2 | PROCEDIMIENTOS URETRALES Y TRANSURETRALES -Nivel de severidad 2 | 4.121,02 |
+| GRD446-3 | PROCEDIMIENTOS URETRALES Y TRANSURETRALES -Nivel de severidad 3 | 12.059,07 |
+| GRD446-4 | PROCEDIMIENTOS URETRALES Y TRANSURETRALES -Nivel de severidad 4 | 15.176,70 |
+| GRD447-1 | OTROS PROCEDIMIENTOS RELACIONADOS SOBRE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 1 | 4.282,33 |
+| GRD447-2 | OTROS PROCEDIMIENTOS RELACIONADOS SOBRE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 2 | 4.891,45 |
+| GRD447-3 | OTROS PROCEDIMIENTOS RELACIONADOS SOBRE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 3 | 9.650,96 |
+| GRD447-4 | OTROS PROCEDIMIENTOS RELACIONADOS SOBRE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 4 | 15.176,70 |
+| GRD460-1 | INSUFICIENCIA RENAL -Nivel de severidad 1 | 2.891,41 |
+| GRD460-2 | INSUFICIENCIA RENAL -Nivel de severidad 2 | 3.790,10 |
+| GRD460-3 | INSUFICIENCIA RENAL -Nivel de severidad 3 | 4.595,74 |
+| GRD460-4 | INSUFICIENCIA RENAL -Nivel de severidad 4 | 9.106,97 |
+| GRD461-1 | NEOPLASIAS DE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 1 | 2.506,87 |
+| GRD461-2 | NEOPLASIAS DE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 2 | 3.835,40 |
+| GRD461-3 | NEOPLASIAS DE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 3 | 6.033,40 |
+| GRD461-4 | NEOPLASIAS DE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 4 | 8.599,22 |
+| GRD462-1 | NEFRITIS Y NEFROSIS -Nivel de severidad 1 | 3.315,73 |
+| GRD462-2 | NEFRITIS Y NEFROSIS -Nivel de severidad 2 | 4.361,41 |
+| GRD462-3 | NEFRITIS Y NEFROSIS -Nivel de severidad 3 | 7.264,63 |
+| GRD462-4 | NEFRITIS Y NEFROSIS -Nivel de severidad 4 | 9.456,07 |
+| GRD463-1 | INFECCIONES DE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 1 | 2.381,84 |
+| GRD463-2 | INFECCIONES DE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 2 | 3.087,49 |
+| GRD463-3 | INFECCIONES DE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 3 | 4.254,10 |
+| GRD463-4 | INFECCIONES DE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 4 | 6.167,12 |
+| GRD465-1 | CÁLCULOS URINARIOS Y OBSTRUCCIÓN TRACTO URINARIO SUPERIOR ADQUIRIDO -Nivel de severidad 1 | 2.066,40 |
+| GRD465-2 | CÁLCULOS URINARIOS Y OBSTRUCCIÓN TRACTO URINARIO SUPERIOR ADQUIRIDO -Nivel de severidad 2 | 2.636,14 |
+| GRD465-3 | CÁLCULOS URINARIOS Y OBSTRUCCIÓN TRACTO URINARIO SUPERIOR ADQUIRIDO -Nivel de severidad 3 | 3.692,71 |
+| GRD465-4 | CÁLCULOS URINARIOS Y OBSTRUCCIÓN TRACTO URINARIO SUPERIOR ADQUIRIDO -Nivel de severidad 4 | 8.112,34 |
+| GRD466-1 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO, INJERTO O TRASPLANTE GENITO-URINARIO –Nivel de severidad 1 | 2.122,42 |
+| GRD466-2 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO, INJERTO O TRASPLANTE GENITO-URINARIO –Nivel de severidad 2 | 3.169,17 |
+| GRD466-3 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO, INJERTO O TRASPLANTE GENITO-URINARIO –Nivel de severidad 3 | 4.722,95 |
+| GRD466-4 | MALFUNCIONAMIENTO, REACCIÓN O COMPLICACIÓN DE DISPOSITIVO, INJERTO O TRASPLANTE GENITO-URINARIO –Nivel de severidad 4 | 8.166,97 |
+| GRD468-1 | OTROS DIAGNÓSTICOS, SIGNOS Y SÍNTOMAS SOBRE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 1 | 2.262,70 |
+| GRD468-2 | OTROS DIAGNÓSTICOS, SIGNOS Y SÍNTOMAS SOBRE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 2 | 3.150,12 |
+| GRD468-3 | OTROS DIAGNÓSTICOS, SIGNOS Y SÍNTOMAS SOBRE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 3 | 5.037,34 |
+| GRD468-4 | OTROS DIAGNÓSTICOS, SIGNOS Y SÍNTOMAS SOBRE RIÑÓN Y TRACTO URINARIO -Nivel de severidad 4 | 7.218,16 |
+| GRD480-1 | PROCEDIMIENTOS MAYORES SOBRE PELVIS MASCULINA -Nivel de severidad 1 | 5.138,95 |
+| GRD480-2 | PROCEDIMIENTOS MAYORES SOBRE PELVIS MASCULINA -Nivel de severidad 2 | 6.050,00 |
+| GRD480-3 | PROCEDIMIENTOS MAYORES SOBRE PELVIS MASCULINA -Nivel de severidad 3 | 10.997,78 |
+| GRD480-4 | PROCEDIMIENTOS MAYORES SOBRE PELVIS MASCULINA -Nivel de severidad 4 | 20.787,87 |
+| GRD481-1 | PROCEDIMIENTOS SOBRE EL PENE –Nivel de severidad 1 | 3.675,11 |
+| GRD481-2 | PROCEDIMIENTOS SOBRE EL PENE –Nivel de severidad 2 | 3.675,11 |
+| GRD481-3 | PROCEDIMIENTOS SOBRE EL PENE –Nivel de severidad 3 | 6.760,26 |
+| GRD481-4 | PROCEDIMIENTOS SOBRE EL PENE –Nivel de severidad 4 | 12.285,32 |
+| GRD482-1 | PROSTATECTOMÍA TRANSURETRAL –Nivel de severidad 1 | 3.477,59 |
+| GRD482-2 | PROSTATECTOMÍA TRANSURETRAL –Nivel de severidad 2 | 3.895,02 |
+| GRD482-3 | PROSTATECTOMÍA TRANSURETRAL –Nivel de severidad 3 | 6.540,31 |
+| GRD482-4 | PROSTATECTOMÍA TRANSURETRAL –Nivel de severidad 4 | 15.222,07 |
+| GRD483-1 | PROCEDIMIENTOS SOBRE TESTÍCULO Y ESCROTO -Nivel de severidad 1 | 2.367,59 |
+| GRD483-2 | PROCEDIMIENTOS SOBRE TESTÍCULO Y ESCROTO -Nivel de severidad 2 | 4.435,59 |
+| GRD483-3 | PROCEDIMIENTOS SOBRE TESTÍCULO Y ESCROTO -Nivel de severidad 3 | 8.163,62 |
+| GRD483-4 | PROCEDIMIENTOS SOBRE TESTÍCULO Y ESCROTO -Nivel de severidad 4 | 21.618,95 |
+| GRD484-1 | OTROS PROCEDIMIENTOS QUIRÚRGICOS DE APARATO GENITAL MASCULINO -Nivel de severidad 1 | 3.256,12 |
+| GRD484-2 | OTROS PROCEDIMIENTOS QUIRÚRGICOS DE APARATO GENITAL MASCULINO -Nivel de severidad 2 | 3.377,71 |
+| GRD484-3 | OTROS PROCEDIMIENTOS QUIRÚRGICOS DE APARATO GENITAL MASCULINO -Nivel de severidad 3 | 7.201,17 |
+| GRD484-4 | OTROS PROCEDIMIENTOS QUIRÚRGICOS DE APARATO GENITAL MASCULINO -Nivel de severidad 4 | 16.757,08 |
+| GRD500-1 | NEOPLASIAS DE APARATO GENITAL MASCULINO -Nivel de severidad 1 | 1.977,46 |
+| GRD500-2 | NEOPLASIAS DE APARATO GENITAL MASCULINO -Nivel de severidad 2 | 4.249,37 |
+| GRD500-3 | NEOPLASIAS DE APARATO GENITAL MASCULINO -Nivel de severidad 3 | 5.823,04 |
+| GRD500-4 | NEOPLASIAS DE APARATO GENITAL MASCULINO -Nivel de severidad 4 | 6.493,91 |
+| GRD501-1 | DIAGNÓSTICOS DE APARATO GENITAL MASCULINO, EXCEPTO NEOPLASIA –Nivel de severidad 1 | 1.943,39 |
+| GRD501-2 | DIAGNÓSTICOS DE APARATO GENITAL MASCULINO, EXCEPTO NEOPLASIA –Nivel de severidad 2 | 2.523,97 |
+| GRD501-3 | DIAGNÓSTICOS DE APARATO GENITAL MASCULINO, EXCEPTO NEOPLASIA –Nivel de severidad 3 | 3.904,65 |
+| GRD501-4 | DIAGNÓSTICOS DE APARATO GENITAL MASCULINO, EXCEPTO NEOPLASIA –Nivel de severidad 4 | 8.038,00 |
+| GRD510-1 | EVISCERACIÓN PÉLVICA, HISTERECTOMÍA RADICAL Y VULVECTOMÍA RADICAL -Nivel de severidad 1 | 5.936,54 |
+| GRD510-2 | EVISCERACIÓN PÉLVICA, HISTERECTOMÍA RADICAL Y VULVECTOMÍA RADICAL -Nivel de severidad 2 | 8.288,82 |
+| GRD510-3 | EVISCERACIÓN PÉLVICA, HISTERECTOMÍA RADICAL Y VULVECTOMÍA RADICAL -Nivel de severidad 3 | 14.393,20 |
+| GRD510-4 | EVISCERACIÓN PÉLVICA, HISTERECTOMÍA RADICAL Y VULVECTOMÍA RADICAL -Nivel de severidad 4 | 21.335,06 |
+| GRD511-1 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR NEOPLASIA MALIGNA DE OVARIO O ANEJOS -Nivel de severidad 1 | 6.090,30 |
+| GRD511-2 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR NEOPLASIA MALIGNA DE OVARIO O ANEJOS -Nivel de severidad 2 | 8.318,77 |
+| GRD511-3 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR NEOPLASIA MALIGNA DE OVARIO O ANEJOS -Nivel de severidad 3 | 12.356,06 |
+| GRD511-4 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR NEOPLASIA MALIGNA DE OVARIO O ANEJOS -Nivel de severidad 4 | 25.676,56 |
+| GRD512-1 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR NEOPLASIA MALIGNA NO OVÁRICA NI DE ANEJOS -Nivel de severidad 1 | 4.692,61 |
+| GRD512-2 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR NEOPLASIA MALIGNA NO OVÁRICA NI DE ANEJOS -Nivel de severidad 2 | 6.651,82 |
+| GRD512-3 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR NEOPLASIA MALIGNA NO OVÁRICA NI DE ANEJOS -Nivel de severidad 3 | 12.052,00 |
+| GRD512-4 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR NEOPLASIA MALIGNA NO OVÁRICA NI DE ANEJOS -Nivel de severidad 4 | 15.726,83 |
+| GRD513-1 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR PROCESO NO MALIGNO, EXCEPTO LEIOMIOMA –Nivel de severidad 1 | 3.118,10 |
+| GRD513-2 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR PROCESO NO MALIGNO, EXCEPTO LEIOMIOMA –Nivel de severidad 2 | 3.354,97 |
+| GRD513-3 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR PROCESO NO MALIGNO, EXCEPTO LEIOMIOMA –Nivel de severidad 3 | 7.994,98 |
+| GRD513-4 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS POR PROCESO NO MALIGNO, EXCEPTO LEIOMIOMA –Nivel de severidad 4 | 15.980,12 |
+| GRD514-1 | PROCEDIMIENTO DE RECONSTRUCCIÓN DEL APARATO GENITAL FEMENINO –Nivel de severidad 1 | 2.296,11 |
+| GRD514-2 | PROCEDIMIENTO DE RECONSTRUCCIÓN DEL APARATO GENITAL FEMENINO -Nivel de severidad 2 | 2.401,59 |
+| GRD514-3 | PROCEDIMIENTO DE RECONSTRUCCIÓN DEL APARATO GENITAL FEMENINO -Nivel de severidad 3 | 7.606,52 |
+| GRD514-4 | PROCEDIMIENTO DE RECONSTRUCCIÓN DEL APARATO GENITAL FEMENINO -Nivel de severidad 4 | 7.606,52 |
+| GRD517-1 | DILATACIÓN Y LEGRADO PARA DIAGNÓSTICOS NO OBSTÉTRICOS –Nivel de severidad 1 | 1.701,46 |
+| GRD517-2 | DILATACIÓN Y LEGRADO PARA DIAGNÓSTICOS NO OBSTÉTRICOS –Nivel de severidad 2 | 1.950,33 |
+| GRD517-3 | DILATACIÓN Y LEGRADO PARA DIAGNÓSTICOS NO OBSTÉTRICOS –Nivel de severidad 3 | 3.610,33 |
+| GRD517-4 | DILATACIÓN Y LEGRADO PARA DIAGNÓSTICOS NO OBSTÉTRICOS –Nivel de severidad 4 | 3.610,33 |
+| GRD518-1 | OTROS PROCEDIMIENTOS QUIRÚRGICOS DEL APARATO GENITAL FEMENINO -Nivel de severidad 1 | 2.483,58 |
+| GRD518-2 | OTROS PROCEDIMIENTOS QUIRÚRGICOS DEL APARATO GENITAL FEMENINO -Nivel de severidad 2 | 4.637,40 |
+| GRD518-3 | OTROS PROCEDIMIENTOS QUIRÚRGICOS DEL APARATO GENITAL FEMENINO -Nivel de severidad 3 | 9.641,21 |
+| GRD518-4 | OTROS PROCEDIMIENTOS QUIRÚRGICOS DEL APARATO GENITAL FEMENINO -Nivel de severidad 4 | 15.380,02 |
+| GRD519-1 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS PARA LEIOMIOMA -Nivel de severidad 1 | 3.908,31 |
+| GRD519-2 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS PARA LEIOMIOMA -Nivel de severidad 2 | 4.139,76 |
+| GRD519-3 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS PARA LEIOMIOMA -Nivel de severidad 3 | 5.398,84 |
+| GRD519-4 | PROCEDIMIENTOS SOBRE ÚTERO Y ANEJOS PARA LEIOMIOMA -Nivel de severidad 4 | 12.698,68 |
+| GRD530-1 | TRASTORNOS MALIGNOS DEL SISTEMA REPRODUCTOR FEMENINO -Nivel de severidad 1 | 2.642,71 |
+| GRD530-2 | TRASTORNOS MALIGNOS DEL SISTEMA REPRODUCTOR FEMENINO -Nivel de severidad 2 | 4.507,74 |
+| GRD530-3 | TRASTORNOS MALIGNOS DEL SISTEMA REPRODUCTOR FEMENINO -Nivel de severidad 3 | 6.563,25 |
+| GRD530-4 | TRASTORNOS MALIGNOS DEL SISTEMA REPRODUCTOR FEMENINO -Nivel de severidad 4 | 8.064,55 |
+| GRD531-1 | INFECCIONES DEL SISTEMA REPRODUCTOR FEMENINO -Nivel de severidad 1 | 2.067,69 |
+| GRD531-2 | INFECCIONES DEL SISTEMA REPRODUCTOR FEMENINO -Nivel de severidad 2 | 3.406,40 |
+| GRD531-3 | INFECCIONES DEL SISTEMA REPRODUCTOR FEMENINO -Nivel de severidad 3 | 5.217,27 |
+| GRD531-4 | INFECCIONES DEL SISTEMA REPRODUCTOR FEMENINO -Nivel de severidad 4 | 5.217,27 |
+| GRD532-1 | OTRAS ENFERMEDADES MENSTRUALES Y DEL APARATO REPRODUCTOR FEMENINO -Nivel de severidad 1 | 1.559,56 |
+| GRD532-2 | OTRAS ENFERMEDADES MENSTRUALES Y DEL APARATO REPRODUCTOR FEMENINO -Nivel de severidad 2 | 1.867,72 |
+| GRD532-3 | OTRAS ENFERMEDADES MENSTRUALES Y DEL APARATO REPRODUCTOR FEMENINO -Nivel de severidad 3 | 3.264,20 |
+| GRD532-4 | OTRAS ENFERMEDADES MENSTRUALES Y DEL APARATO REPRODUCTOR FEMENINO -Nivel de severidad 4 | 3.264,20 |
+| GRD540-1 | CESÁREA –Nivel de severidad 1 | 3.577,74 |
+| GRD540-2 | CESÁREA –Nivel de severidad 2 | 4.052,09 |
+| GRD540-3 | CESÁREA –Nivel de severidad 3 | 6.375,82 |
+| GRD540-4 | CESÁREA –Nivel de severidad 4 | 10.703,82 |
+| GRD541-1 | PARTO CON ESTERILIZACIÓN Y/O DILATACIÓN Y LEGRADO -Nivel de severidad 1 | 2.750,52 |
+| GRD541-2 | PARTO CON ESTERILIZACIÓN Y/O DILATACIÓN Y LEGRADO -Nivel de severidad 2 | 3.093,32 |
+| GRD541-3 | PARTO CON ESTERILIZACIÓN Y/O DILATACIÓN Y LEGRADO -Nivel de severidad 3 | 5.036,70 |
+| GRD541-4 | PARTO CON ESTERILIZACIÓN Y/O DILATACIÓN Y LEGRADO -Nivel de severidad 4 | 10.378,17 |
+| GRD542-1 | PARTO CON PROCEDIMIENTO QUIRÚRGICO, EXCEPTO DILATACIÓN Y LEGRADO Y/O ESTERILIZACIÓN -Nivel de severidad 1 | 2.003,38 |
+| GRD542-2 | PARTO CON PROCEDIMIENTO QUIRÚRGICO, EXCEPTO DILATACIÓN Y LEGRADO Y/O ESTERILIZACIÓN -Nivel de severidad 2 | 2.562,04 |
+| GRD542-3 | PARTO CON PROCEDIMIENTO QUIRÚRGICO, EXCEPTO DILATACIÓN Y LEGRADO Y/O ESTERILIZACIÓN -Nivel de severidad 3 | 5.012,51 |
+| GRD542-4 | PARTO CON PROCEDIMIENTO QUIRÚRGICO, EXCEPTO DILATACIÓN Y LEGRADO Y/O ESTERILIZACIÓN -Nivel de severidad 4 | 5.012,51 |
+| GRD544-1 | DILATACIÓN Y LEGRADO, ASPIRACIÓN O HISTEROTOMÍA PARA DIAGNÓSTICOS OBSTÉTRICOS -Nivel de severidad 1 | 1.903,19 |
+| GRD544-2 | DILATACIÓN Y LEGRADO, ASPIRACIÓN O HISTEROTOMÍA PARA DIAGNÓSTICOS OBSTÉTRICOS -Nivel de severidad 2 | 2.218,44 |
+| GRD544-3 | DILATACIÓN Y LEGRADO, ASPIRACIÓN O HISTEROTOMÍA PARA DIAGNÓSTICOS OBSTÉTRICOS -Nivel de severidad 3 | 3.918,09 |
+| GRD544-4 | DILATACIÓN Y LEGRADO, ASPIRACIÓN O HISTEROTOMÍA PARA DIAGNÓSTICOS OBSTÉTRICOS -Nivel de severidad 4 | 7.515,71 |
+| GRD545-1 | PROCEDIMIENTOS DE EMBARAZO ECTÓPICO –Nivel de severidad 1 | 2.853,06 |
+| GRD545-2 | PROCEDIMIENTOS DE EMBARAZO ECTÓPICO –Nivel de severidad 2 | 2.930,61 |
+| GRD545-3 | PROCEDIMIENTOS DE EMBARAZO ECTÓPICO –Nivel de severidad 3 | 3.383,53 |
+| GRD545-4 | PROCEDIMIENTOS DE EMBARAZO ECTÓPICO –Nivel de severidad 4 | 3.505,52 |
+| GRD546-1 | OTROS PROCEDIMIENTOS QUIRÚRGICOS PARA DIAGNÓSTICOS OBSTÉTRICOS, EXCEPTO PARTO -Nivel de severidad 1 | 3.503,24 |
+| GRD546-2 | OTROS PROCEDIMIENTOS QUIRÚRGICOS PARA DIAGNÓSTICOS OBSTÉTRICOS, EXCEPTO PARTO -Nivel de severidad 2 | 3.861,87 |
+| GRD546-3 | OTROS PROCEDIMIENTOS QUIRÚRGICOS PARA DIAGNÓSTICOS OBSTÉTRICOS, EXCEPTO PARTO -Nivel de severidad 3 | 5.826,10 |
+| GRD546-4 | OTROS PROCEDIMIENTOS QUIRÚRGICOS PARA DIAGNÓSTICOS OBSTÉTRICOS, EXCEPTO PARTO -Nivel de severidad 4 | 10.284,52 |
+| GRD560-1 | PARTO –Nivel de severidad 1 | 2.145,91 |
+| GRD560-2 | PARTO –Nivel de severidad 2 | 2.306,64 |
+| GRD560-3 | PARTO –Nivel de severidad 3 | 2.924,94 |
+| GRD560-4 | PARTO –Nivel de severidad 4 | 6.062,67 |
+| GRD561-1 | DIAGNÓSTICOS POST-PARTO Y POST-ABORTO SIN PROCEDIMIENTO QUIRÚRGICO –Nivel de severidad 1 | 2.070,25 |
+| GRD561-2 | DIAGNÓSTICOS POST-PARTO Y POST-ABORTO SIN PROCEDIMIENTO QUIRÚRGICO –Nivel de severidad 2 | 2.482,26 |
+| GRD561-3 | DIAGNÓSTICOS POST-PARTO Y POST-ABORTO SIN PROCEDIMIENTO QUIRÚRGICO –Nivel de severidad 3 | 4.352,09 |
+| GRD561-4 | DIAGNÓSTICOS POST-PARTO Y POST-ABORTO SIN PROCEDIMIENTO QUIRÚRGICO –Nivel de severidad 4 | 6.215,95 |
+| GRD563-1 | PARTO PREMATURO -Nivel de severidad 1 | 2.385,63 |
+| GRD563-2 | PARTO PREMATURO -Nivel de severidad 2 | 3.201,09 |
+| GRD563-3 | PARTO PREMATURO -Nivel de severidad 3 | 5.543,47 |
+| GRD563-4 | PARTO PREMATURO -Nivel de severidad 4 | 5.791,79 |
+| GRD564-1 | ABORTO SIN DILATACIÓN Y LEGRADO, ASPIRACIÓN O HISTEROTOMÍA -Nivel de severidad 1 | 914,07 |
+| GRD564-2 | ABORTO SIN DILATACIÓN Y LEGRADO, ASPIRACIÓN O HISTEROTOMÍA -Nivel de severidad 2 | 1.296,21 |
+| GRD564-3 | ABORTO SIN DILATACIÓN Y LEGRADO, ASPIRACIÓN O HISTEROTOMÍA -Nivel de severidad 3 | 2.339,48 |
+| GRD564-4 | ABORTO SIN DILATACIÓN Y LEGRADO, ASPIRACIÓN O HISTEROTOMÍA -Nivel de severidad 4 | 2.339,48 |
+| GRD565-1 | FALSO TRABAJO DE PARTO -Nivel de severidad 1 | 1.267,94 |
+| GRD565-2 | FALSO TRABAJO DE PARTO -Nivel de severidad 2 | 1.383,54 |
+| GRD565-3 | FALSO TRABAJO DE PARTO -Nivel de severidad 3 | 2.600,68 |
+| GRD565-4 | FALSO TRABAJO DE PARTO -Nivel de severidad 4 | 2.600,68 |
+| GRD566-1 | OTROS DIAGNÓSTICOS ANTEPARTO -Nivel de severidad 1 | 1.903,70 |
+| GRD566-2 | OTROS DIAGNÓSTICOS ANTEPARTO -Nivel de severidad 2 | 2.299,03 |
+| GRD566-3 | OTROS DIAGNÓSTICOS ANTEPARTO -Nivel de severidad 3 | 3.299,53 |
+| GRD566-4 | OTROS DIAGNÓSTICOS ANTEPARTO -Nivel de severidad 4 | 7.024,22 |
+| GRD580-1 | NEONATO, TRASLADADO CON <5 DÍAS, NO NACIDO EN EL CENTRO –Nivel de severidad 1 | 990,12 |
+| GRD580-2 | NEONATO, TRASLADADO CON <5 DÍAS, NO NACIDO EN EL CENTRO –Nivel de severidad 2 | 1.124,96 |
+| GRD580-3 | NEONATO, TRASLADADO CON <5 DÍAS, NO NACIDO EN EL CENTRO –Nivel de severidad 3 | 1.153,12 |
+| GRD580-4 | NEONATO, TRASLADADO CON <5 DÍAS, NO NACIDO EN EL CENTRO –Nivel de severidad 4 | 1.484,44 |
+| GRD581-1 | NEONATO, TRASLADADO CON <5 DÍAS, NACIDO EN EL CENTRO –Nivel de severidad 1 | 3.577,99 |
+| GRD581-2 | NEONATO, TRASLADADO CON <5 DÍAS, NACIDO EN EL CENTRO –Nivel de severidad 2 | 5.370,62 |
+| GRD581-3 | NEONATO, TRASLADADO CON <5 DÍAS, NACIDO EN EL CENTRO –Nivel de severidad 3 | 9.365,79 |
+| GRD581-4 | NEONATO, TRASLADADO CON <5 DÍAS, NACIDO EN EL CENTRO –Nivel de severidad 4 | 9.491,11 |
+| GRD583-1 | NEONATO CON OXIGENACIÓN MEMBRANA EXTRACORPÓREA –Nivel de severidad 1 | 48.048,85 |
+| GRD583-2 | NEONATO CON OXIGENACIÓN MEMBRANA EXTRACORPÓREA –Nivel de severidad 2 | 53.387,61 |
+| GRD583-3 | NEONATO CON OXIGENACIÓN MEMBRANA EXTRACORPÓREA –Nivel de severidad 3 | 62.707,74 |
+| GRD583-4 | NEONATO CON OXIGENACIÓN MEMBRANA EXTRACORPÓREA –Nivel de severidad 4 | 66.269,78 |
+| GRD588-1 | NEONATO, PESO AL NACER < 1500 G, CON PROCEDIMIENTO MAYOR -Nivel de severidad 1 | 30.964,98 |
+| GRD588-2 | NEONATO, PESO AL NACER < 1500 G, CON PROCEDIMIENTO MAYOR -Nivel de severidad 2 | 34.407,29 |
+| GRD588-3 | NEONATO, PESO AL NACER < 1500 G, CON PROCEDIMIENTO MAYOR -Nivel de severidad 3 | 80.483,32 |
+| GRD588-4 | NEONATO, PESO AL NACER < 1500 G, CON PROCEDIMIENTO MAYOR -Nivel de severidad 4 | 80.483,32 |
+| GRD589-1 | NEONATO, PESO AL NACER <500 G Ó <24 SEMANAS DE GESTACIÓN -Nivel de severidad 1 | 75.549,48 |
+| GRD589-2 | NEONATO, PESO AL NACER <500 G Ó <24 SEMANAS DE GESTACIÓN -Nivel de severidad 2 | 36.533,54 |
+| GRD589-3 | NEONATO, PESO AL NACER <500 G Ó <24 SEMANAS DE GESTACIÓN -Nivel de severidad 3 | 32.844,41 |
+| GRD589-4 | NEONATO, PESO AL NACER <500 G Ó <24 SEMANAS DE GESTACIÓN -Nivel de severidad 4 | 32.844,41 |
+| GRD591-1 | NEONATO, PESO AL NACER 500-749 G, SIN PROCEDIMIENTO MAYOR -Nivel de severidad 1 | 39.277,51 |
+| GRD591-2 | NEONATO, PESO AL NACER 500-749 G, SIN PROCEDIMIENTO MAYOR -Nivel de severidad 2 | 59.704,88 |
+| GRD591-3 | NEONATO, PESO AL NACER 500-749 G, SIN PROCEDIMIENTO MAYOR -Nivel de severidad 3 | 59.704,88 |
+| GRD591-4 | NEONATO, PESO AL NACER 500-749 G, SIN PROCEDIMIENTO MAYOR -Nivel de severidad 4 | 63.592,87 |
+| GRD593-1 | NEONATO, PESO AL NACER 750-999 G, SIN PROCEDIMIENTO MAYOR -Nivel de severidad 1 | 23.047,49 |
+| GRD593-2 | NEONATO, PESO AL NACER 750-999 G, SIN PROCEDIMIENTO MAYOR -Nivel de severidad 2 | 52.714,66 |
+| GRD593-3 | NEONATO, PESO AL NACER 750-999 G, SIN PROCEDIMIENTO MAYOR -Nivel de severidad 3 | 58.412,98 |
+| GRD593-4 | NEONATO, PESO AL NACER 750-999 G, SIN PROCEDIMIENTO MAYOR -Nivel de severidad 4 | 61.959,82 |
+| GRD602-1 | NEONATO, PESO AL NACER 1000-1249 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRAS MAY. RESP. U OTRAS ANOMALÍAS MAYORES –Nivel de severidad 1 | 28.236,86 |
+| GRD602-2 | NEONATO, PESO AL NACER 1000-1249 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRAS MAY. RESP. U OTRAS ANOMALÍAS MAYORES –Nivel de severidad 2 | 39.666,27 |
+| GRD602-3 | NEONATO, PESO AL NACER 1000-1249 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRAS MAY. RESP. U OTRAS ANOMALÍAS MAYORES –Nivel de severidad 3 | 43.391,28 |
+| GRD602-4 | NEONATO, PESO AL NACER 1000-1249 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRAS MAY. RESP. U OTRAS ANOMALÍAS MAYORES –Nivel de severidad 4 | 49.384,66 |
+| GRD603-1 | NEONATO, PESO AL NACER 1000-1249 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA –Nivel de severidad 1 | 28.344,62 |
+| GRD603-2 | NEONATO, PESO AL NACER 1000-1249 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA –Nivel de severidad 2 | 33.072,66 |
+| GRD603-3 | NEONATO, PESO AL NACER 1000-1249 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA –Nivel de severidad 3 | 40.756,26 |
+| GRD603-4 | NEONATO, PESO AL NACER 1000-1249 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA –Nivel de severidad 4 | 46.034,88 |
+| GRD607-1 | NEONATO, PESO AL NACER 1250-1499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRAS MAY. RESP. U OTRAS ANOMALÍAS MAYORES –Nivel de severidad 1 | 20.802,77 |
+| GRD607-2 | NEONATO, PESO AL NACER 1250-1499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRAS MAY. RESP. U OTRAS ANOMALÍAS MAYORES –Nivel de severidad 2 | 25.653,14 |
+| GRD607-3 | NEONATO, PESO AL NACER 1250-1499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRAS MAY. RESP. U OTRAS ANOMALÍAS MAYORES –Nivel de severidad 3 | 32.202,41 |
+| GRD607-4 | NEONATO, PESO AL NACER 1250-1499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRAS MAY. RESP. U OTRAS ANOMALÍAS MAYORES –Nivel de severidad 4 | 32.202,41 |
+| GRD608-1 | NEONATO, PESO AL NACER 1250-1499 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA -Nivel de severidad 1 | 16.081,66 |
+| GRD608-2 | NEONATO, PESO AL NACER 1250-1499 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA -Nivel de severidad 2 | 21.922,86 |
+| GRD608-3 | NEONATO, PESO AL NACER 1250-1499 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA -Nivel de severidad 3 | 24.470,02 |
+| GRD608-4 | NEONATO, PESO AL NACER 1250-1499 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA -Nivel de severidad 4 | 24.470,02 |
+| GRD609-1 | NEONATO, PESO AL NACER 1500-2499 G, CON PROCEDIMIENTO MAYOR -Nivel de severidad 1 | 29.972,19 |
+| GRD609-2 | NEONATO, PESO AL NACER 1500-2499 G, CON PROCEDIMIENTO MAYOR -Nivel de severidad 2 | 34.619,36 |
+| GRD609-3 | NEONATO, PESO AL NACER 1500-2499 G, CON PROCEDIMIENTO MAYOR -Nivel de severidad 3 | 47.122,09 |
+| GRD609-4 | NEONATO, PESO AL NACER 1500-2499 G, CON PROCEDIMIENTO MAYOR -Nivel de severidad 4 | 53.849,92 |
+| GRD611-1 | NEONATO, PESO AL NACER 1500-1999 G, CON ANOMALÍAS MAYORES –Nivel de severidad 1 | 13.192,11 |
+| GRD611-2 | NEONATO, PESO AL NACER 1500-1999 G, CON ANOMALÍAS MAYORES –Nivel de severidad 2 | 19.379,37 |
+| GRD611-3 | NEONATO, PESO AL NACER 1500-1999 G, CON ANOMALÍAS MAYORES –Nivel de severidad 3 | 23.894,51 |
+| GRD611-4 | NEONATO, PESO AL NACER 1500-1999 G, CON ANOMALÍAS MAYORES –Nivel de severidad 4 | 30.987,84 |
+| GRD612-1 | NEONATO, PESO AL NACER 1500-1999 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 1 | 16.193,74 |
+| GRD612-2 | NEONATO, PESO AL NACER 1500-1999 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 2 | 20.827,42 |
+| GRD612-3 | NEONATO, PESO AL NACER 1500-1999 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 3 | 24.997,25 |
+| GRD612-4 | NEONATO, PESO AL NACER 1500-1999 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 4 | 29.514,99 |
+| GRD613-1 | NEONATO, PESO AL NACER 1500-1999 G, CON INFECCIÓN CONGÉNITA O PERINATAL -Nivel de severidad 1 | 14.496,12 |
+| GRD613-2 | NEONATO, PESO AL NACER 1500-1999 G, CON INFECCIÓN CONGÉNITA O PERINATAL -Nivel de severidad 2 | 22.604,80 |
+| GRD613-3 | NEONATO, PESO AL NACER 1500-1999 G, CON INFECCIÓN CONGÉNITA O PERINATAL -Nivel de severidad 3 | 26.782,69 |
+| GRD613-4 | NEONATO, PESO AL NACER 1500-1999 G, CON INFECCIÓN CONGÉNITA O PERINATAL -Nivel de severidad 4 | 26.782,69 |
+| GRD614-1 | NEONATO, PESO AL NACER 1500-1999 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA –Nivel de severidad 1 | 10.700,21 |
+| GRD614-2 | NEONATO, PESO AL NACER 1500-1999 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA –Nivel de severidad 2 | 16.873,83 |
+| GRD614-3 | NEONATO, PESO AL NACER 1500-1999 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA –Nivel de severidad 3 | 22.198,15 |
+| GRD614-4 | NEONATO, PESO AL NACER 1500-1999 G, CON O SIN OTRA CONDICIÓN SIGNIFICATIVA –Nivel de severidad 4 | 25.080,40 |
+| GRD621-1 | NEONATO, PESO AL NACER 2000-2499 G, CON ANOMALÍAS MAYORES –Nivel de severidad 1 | 6.309,75 |
+| GRD621-2 | NEONATO, PESO AL NACER 2000-2499 G, CON ANOMALÍAS MAYORES –Nivel de severidad 2 | 11.030,70 |
+| GRD621-3 | NEONATO, PESO AL NACER 2000-2499 G, CON ANOMALÍAS MAYORES –Nivel de severidad 3 | 14.704,77 |
+| GRD621-4 | NEONATO, PESO AL NACER 2000-2499 G, CON ANOMALÍAS MAYORES –Nivel de severidad 4 | 22.070,01 |
+| GRD622-1 | NEONATO, PESO AL NACER 2000-2499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 1 | 7.176,88 |
+| GRD622-2 | NEONATO, PESO AL NACER 2000-2499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 2 | 11.189,04 |
+| GRD622-3 | NEONATO, PESO AL NACER 2000-2499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 3 | 15.220,45 |
+| GRD622-4 | NEONATO, PESO AL NACER 2000-2499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 4 | 20.899,61 |
+| GRD623-1 | NEONATO, PESO AL NACER 2000-2499 G, CON INFECCIÓN CONGÉNITA O PERINATAL -Nivel de severidad 1 | 7.593,34 |
+| GRD623-2 | NEONATO, PESO AL NACER 2000-2499 G, CON INFECCIÓN CONGÉNITA O PERINATAL -Nivel de severidad 2 | 11.002,25 |
+| GRD623-3 | NEONATO, PESO AL NACER 2000-2499 G, CON INFECCIÓN CONGÉNITA O PERINATAL -Nivel de severidad 3 | 18.435,62 |
+| GRD623-4 | NEONATO, PESO AL NACER 2000-2499 G, CON INFECCIÓN CONGÉNITA O PERINATAL -Nivel de severidad 4 | 19.049,21 |
+| GRD625-1 | NEONATO, PESO AL NACER 2000-2499 G, CON OTRA CONDICIÓN SIGNIFICATIVA -Nivel de severidad 1 | 7.869,13 |
+| GRD625-2 | NEONATO, PESO AL NACER 2000-2499 G, CON OTRA CONDICIÓN SIGNIFICATIVA -Nivel de severidad 2 | 12.353,16 |
+| GRD625-3 | NEONATO, PESO AL NACER 2000-2499 G, CON OTRA CONDICIÓN SIGNIFICATIVA -Nivel de severidad 3 | 13.179,51 |
+| GRD625-4 | NEONATO, PESO AL NACER 2000-2499 G, CON OTRA CONDICIÓN SIGNIFICATIVA -Nivel de severidad 4 | 13.179,51 |
+| GRD626-1 | NEONATO, PESO AL NACER 2000-2499 G, NACIDO EN EL CENTRO, NEONATO NORMAL O NEONATO CON OTROS PROBLEMAS -Nivel de severidad 1 | 4.243,84 |
+| GRD626-2 | NEONATO, PESO AL NACER 2000-2499 G, NACIDO EN EL CENTRO, NEONATO NORMAL O NEONATO CON OTROS PROBLEMAS -Nivel de severidad 2 | 4.532,81 |
+| GRD626-3 | NEONATO, PESO AL NACER 2000-2499 G, NACIDO EN EL CENTRO, NEONATO NORMAL O NEONATO CON OTROS PROBLEMAS -Nivel de severidad 3 | 5.306,15 |
+| GRD626-4 | NEONATO, PESO AL NACER 2000-2499 G, NACIDO EN EL CENTRO, NEONATO NORMAL O NEONATO CON OTROS PROBLEMAS -Nivel de severidad 4 | 5.744,21 |
+| GRD630-1 | NEONATO, PESO AL NACER >2499 G, CON PROCEDIMIENTO CARDIOVASCULAR MAYOR –Nivel de severidad 1 | 24.240,59 |
+| GRD630-2 | NEONATO, PESO AL NACER >2499 G, CON PROCEDIMIENTO CARDIOVASCULAR MAYOR –Nivel de severidad 2 | 34.819,07 |
+| GRD630-3 | NEONATO, PESO AL NACER >2499 G, CON PROCEDIMIENTO CARDIOVASCULAR MAYOR –Nivel de severidad 3 | 40.565,92 |
+| GRD630-4 | NEONATO, PESO AL NACER >2499 G, CON PROCEDIMIENTO CARDIOVASCULAR MAYOR –Nivel de severidad 4 | 40.565,92 |
+| GRD631-1 | NEONATO, PESO AL NACER >2499 G, CON OTROS PROCEDIMIENTOS MAYORES –Nivel de severidad 1 | 15.767,25 |
+| GRD631-2 | NEONATO, PESO AL NACER >2499 G, CON OTROS PROCEDIMIENTOS MAYORES –Nivel de severidad 2 | 26.947,50 |
+| GRD631-3 | NEONATO, PESO AL NACER >2499 G, CON OTROS PROCEDIMIENTOS MAYORES –Nivel de severidad 3 | 38.548,21 |
+| GRD631-4 | NEONATO, PESO AL NACER >2499 G, CON OTROS PROCEDIMIENTOS MAYORES –Nivel de severidad 4 | 42.652,24 |
+| GRD633-1 | NEONATO, PESO AL NACER >2499 G, CON ANOMALÍAS MAYORES –Nivel de severidad 1 | 4.025,40 |
+| GRD633-2 | NEONATO, PESO AL NACER >2499 G, CON ANOMALÍAS MAYORES –Nivel de severidad 2 | 6.296,85 |
+| GRD633-3 | NEONATO, PESO AL NACER >2499 G, CON ANOMALÍAS MAYORES –Nivel de severidad 3 | 13.386,31 |
+| GRD633-4 | NEONATO, PESO AL NACER >2499 G, CON ANOMALÍAS MAYORES –Nivel de severidad 4 | 19.331,70 |
+| GRD634-1 | NEONATO, PESO AL NACER >2499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 1 | 3.835,23 |
+| GRD634-2 | NEONATO, PESO AL NACER >2499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 2 | 5.894,63 |
+| GRD634-3 | NEONATO, PESO AL NACER >2499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 3 | 8.794,05 |
+| GRD634-4 | NEONATO, PESO AL NACER >2499 G, CON SÍNDROME DE DISTRESS RESPIRATORIO/OTRA CONDICIÓN RESP. MAYOR -Nivel de severidad 4 | 12.642,19 |
+| GRD636-1 | NEONATO, PESO AL NACER >2499 G, CON INFECCIÓN CONGÉNITA/PERINATAL -Nivel de severidad 1 | 4.940,07 |
+| GRD636-2 | NEONATO, PESO AL NACER >2499 G, CON INFECCIÓN CONGÉNITA/PERINATAL -Nivel de severidad 2 | 6.804,66 |
+| GRD636-3 | NEONATO, PESO AL NACER >2499 G, CON INFECCIÓN CONGÉNITA/PERINATAL -Nivel de severidad 3 | 11.372,79 |
+| GRD636-4 | NEONATO, PESO AL NACER >2499 G, CON INFECCIÓN CONGÉNITA/PERINATAL -Nivel de severidad 4 | 13.625,06 |
+| GRD639-1 | NEONATO, PESO AL NACER >2499 G, CON OTRAS CONDICIONES SIGNIFICATIVAS –Nivel de severidad 1 | 3.561,43 |
+| GRD639-2 | NEONATO, PESO AL NACER >2499 G, CON OTRAS CONDICIONES SIGNIFICATIVAS –Nivel de severidad 2 | 6.047,16 |
+| GRD639-3 | NEONATO, PESO AL NACER >2499 G, CON OTRAS CONDICIONES SIGNIFICATIVAS –Nivel de severidad 3 | 8.366,66 |
+| GRD639-4 | NEONATO, PESO AL NACER >2499 G, CON OTRAS CONDICIONES SIGNIFICATIVAS –Nivel de severidad 4 | 13.404,97 |
+| GRD640-1 | NEONATO, PESO AL NACER >2499 G, NEONATO NORMAL O NEONATO CON OTRO PROBLEMA –Nivel de severidad 1 | 1.508,67 |
+| GRD640-2 | NEONATO, PESO AL NACER >2499 G, NEONATO NORMAL O NEONATO CON OTRO PROBLEMA –Nivel de severidad 2 | 1.955,75 |
+| GRD640-3 | NEONATO, PESO AL NACER >2499 G, NEONATO NORMAL O NEONATO CON OTRO PROBLEMA –Nivel de severidad 3 | 2.916,17 |
+| GRD640-4 | NEONATO, PESO AL NACER >2499 G, NEONATO NORMAL O NEONATO CON OTRO PROBLEMA –Nivel de severidad 4 | 2.916,17 |
+| GRD650-1 | ESPLENECTOMÍA -Nivel de severidad 1 | 6.450,32 |
+| GRD650-2 | ESPLENECTOMÍA -Nivel de severidad 2 | 8.436,40 |
+| GRD650-3 | ESPLENECTOMÍA -Nivel de severidad 3 | 15.736,42 |
+| GRD650-4 | ESPLENECTOMÍA -Nivel de severidad 4 | 30.254,12 |
+| GRD651-1 | OTROS PROCEDIMIENTOS HEMATOLÓGICOS Y DE ÓRGANOS HEMATOPOYÉTICOS -Nivel de severidad 1 | 3.430,05 |
+| GRD651-2 | OTROS PROCEDIMIENTOS HEMATOLÓGICOS Y DE ÓRGANOS HEMATOPOYÉTICOS -Nivel de severidad 2 | 4.819,82 |
+| GRD651-3 | OTROS PROCEDIMIENTOS HEMATOLÓGICOS Y DE ÓRGANOS HEMATOPOYÉTICOS -Nivel de severidad 3 | 10.806,21 |
+| GRD651-4 | OTROS PROCEDIMIENTOS HEMATOLÓGICOS Y DE ÓRGANOS HEMATOPOYÉTICOS -Nivel de severidad 4 | 20.509,18 |
+| GRD660-1 | DIAGNÓSTICOS MAYORES HEMATOLÓGICOS/ INMUNOLÓGICOS EXCEPTO CRISIS POR CÉLULAS FALCIFORMES Y COAGULACIÓN-Nivel de severidad 1 | 3.362,63 |
+| GRD660-2 | DIAGNÓSTICOS MAYORES HEMATOLÓGICOS/ INMUNOLÓGICOS EXCEPTO CRISIS POR CÉLULAS FALCIFORMES Y COAGULACIÓN -Nivel de severidad 2 | 4.094,24 |
+| GRD660-3 | DIAGNÓSTICOS MAYORES HEMATOLÓGICOS/ INMUNOLÓGICOS EXCEPTO CRISIS POR CÉLULAS FALCIFORMES Y COAGULACIÓN -Nivel de severidad 3 | 6.018,85 |
+| GRD660-4 | DIAGNÓSTICOS MAYORES HEMATOLÓGICOS/ INMUNOLÓGICOS EXCEPTO CRISIS POR CÉLULAS FALCIFORMES Y COAGULACIÓN -Nivel de severidad 4 | 11.509,38 |
+| GRD661-1 | TRASTORNOS DE LA COAGULACIÓN Y PLAQUETAS –Nivel de severidad 1 | 3.065,09 |
+| GRD661-2 | TRASTORNOS DE LA COAGULACIÓN Y PLAQUETAS –Nivel de severidad 2 | 4.111,44 |
+| GRD661-3 | TRASTORNOS DE LA COAGULACIÓN Y PLAQUETAS –Nivel de severidad 3 | 7.245,03 |
+| GRD661-4 | TRASTORNOS DE LA COAGULACIÓN Y PLAQUETAS –Nivel de severidad 4 | 16.609,14 |
+| GRD662-1 | CRISIS POR ENFERMEDAD DE CÉLULAS FALCIFORMES -Nivel de severidad 1 | 3.411,19 |
+| GRD662-2 | CRISIS POR ENFERMEDAD DE CÉLULAS FALCIFORMES -Nivel de severidad 2 | 4.203,25 |
+| GRD662-3 | CRISIS POR ENFERMEDAD DE CÉLULAS FALCIFORMES -Nivel de severidad 3 | 6.553,86 |
+| GRD662-4 | CRISIS POR ENFERMEDAD DE CÉLULAS FALCIFORMES -Nivel de severidad 4 | 6.720,94 |
+| GRD663-1 | OTRA ANEMIA Y TRASTORNOS HEMATOLÓGICOS Y DE ÓRGANOS HEMATOPOYÉTICOS -Nivel de severidad 1 | 2.689,65 |
+| GRD663-2 | OTRA ANEMIA Y TRASTORNOS HEMATOLÓGICOS Y DE ÓRGANOS HEMATOPOYÉTICOS -Nivel de severidad 2 | 3.277,45 |
+| GRD663-3 | OTRA ANEMIA Y TRASTORNOS HEMATOLÓGICOS Y DE ÓRGANOS HEMATOPOYÉTICOS -Nivel de severidad 3 | 4.812,55 |
+| GRD663-4 | OTRA ANEMIA Y TRASTORNOS HEMATOLÓGICOS Y DE ÓRGANOS HEMATOPOYÉTICOS -Nivel de severidad 4 | 7.820,96 |
+| GRD680-1 | PROCEDIMIENTO QUIRÚRGICO MAYOR PARA NEOPLASMAS LINFÁTICOS/HEMATOPOYÉTICOS/OTROS –Nivel de severidad 1 | 8.365,07 |
+| GRD680-2 | PROCEDIMIENTO QUIRÚRGICO MAYOR PARA NEOPLASMAS LINFÁTICOS/HEMATOPOYÉTICOS/OTROS –Nivel de severidad 2 | 13.243,16 |
+| GRD680-3 | PROCEDIMIENTO QUIRÚRGICO MAYOR PARA NEOPLASMAS LINFÁTICOS/HEMATOPOYÉTICOS/OTROS –Nivel de severidad 3 | 26.859,28 |
+| GRD680-4 | PROCEDIMIENTO QUIRÚRGICO MAYOR PARA NEOPLASMAS LINFÁTICOS/HEMATOPOYÉTICOS/OTROS –Nivel de severidad 4 | 31.555,21 |
+| GRD681-1 | OTRO PROCEDIMIENTO QUIRÚRGICO PARA NEOPLASMAS LINFÁTICOS/HEMATOPOYÉTICOS/OTROS -Nivel de severidad 1 | 4.614,38 |
+| GRD681-2 | OTRO PROCEDIMIENTO QUIRÚRGICO PARA NEOPLASMAS LINFÁTICOS/HEMATOPOYÉTICOS/OTROS -Nivel de severidad 2 | 8.659,91 |
+| GRD681-3 | OTRO PROCEDIMIENTO QUIRÚRGICO PARA NEOPLASMAS LINFÁTICOS/HEMATOPOYÉTICOS/OTROS -Nivel de severidad 3 | 24.970,33 |
+| GRD681-4 | OTRO PROCEDIMIENTO QUIRÚRGICO PARA NEOPLASMAS LINFÁTICOS/HEMATOPOYÉTICOS/OTROS -Nivel de severidad 4 | 30.462,40 |
+| GRD690-1 | LEUCEMIA AGUDA -Nivel de severidad 1 | 9.112,93 |
+| GRD690-2 | LEUCEMIA AGUDA -Nivel de severidad 2 | 16.370,67 |
+| GRD690-3 | LEUCEMIA AGUDA -Nivel de severidad 3 | 25.392,93 |
+| GRD690-4 | LEUCEMIA AGUDA -Nivel de severidad 4 | 29.036,05 |
+| GRD691-1 | LINFOMA, MIELOMA Y LEUCEMIA NO AGUDA -Nivel de severidad 1 | 4.640,11 |
+| GRD691-2 | LINFOMA, MIELOMA Y LEUCEMIA NO AGUDA -Nivel de severidad 2 | 7.065,21 |
+| GRD691-3 | LINFOMA, MIELOMA Y LEUCEMIA NO AGUDA -Nivel de severidad 3 | 10.435,45 |
+| GRD691-4 | LINFOMA, MIELOMA Y LEUCEMIA NO AGUDA -Nivel de severidad 4 | 18.135,46 |
+| GRD692-1 | RADIOTERAPIA -Nivel de severidad 1 | 2.341,61 |
+| GRD692-2 | RADIOTERAPIA -Nivel de severidad 2 | 2.341,61 |
+| GRD692-3 | RADIOTERAPIA -Nivel de severidad 3 | 8.245,63 |
+| GRD692-4 | RADIOTERAPIA -Nivel de severidad 4 | 8.256,91 |
+| GRD693-1 | QUIMIOTERAPIA -Nivel de severidad 1 | 2.468,82 |
+| GRD693-2 | QUIMIOTERAPIA -Nivel de severidad 2 | 2.990,87 |
+| GRD693-3 | QUIMIOTERAPIA -Nivel de severidad 3 | 9.107,89 |
+| GRD693-4 | QUIMIOTERAPIA -Nivel de severidad 4 | 12.202,10 |
+| GRD694-1 | NEOPLASIAS LINFÁTICAS Y OTRAS Y NEOPLASMAS DE COMPORTAMIENTO DUDOSO –Nivel de severidad 1 | 3.452,36 |
+| GRD694-2 | NEOPLASIAS LINFÁTICAS Y OTRAS Y NEOPLASMAS DE COMPORTAMIENTO DUDOSO –Nivel de severidad 2 | 4.693,61 |
+| GRD694-3 | NEOPLASIAS LINFÁTICAS Y OTRAS Y NEOPLASMAS DE COMPORTAMIENTO DUDOSO –Nivel de severidad 3 | 9.011,33 |
+| GRD694-4 | NEOPLASIAS LINFÁTICAS Y OTRAS Y NEOPLASMAS DE COMPORTAMIENTO DUDOSO –Nivel de severidad 4 | 11.164,43 |
+| GRD710-1 | ENFERMEDADES INFECCIOSAS Y PARASITOSIS, INCLUYENDO VIH, CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 1 | 7.680,36 |
+| GRD710-2 | ENFERMEDADES INFECCIOSAS Y PARASITOSIS, INCLUYENDO VIH, CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 2 | 11.897,45 |
+| GRD710-3 | ENFERMEDADES INFECCIOSAS Y PARASITOSIS, INCLUYENDO VIH, CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 3 | 16.800,62 |
+| GRD710-4 | ENFERMEDADES INFECCIOSAS Y PARASITOSIS, INCLUYENDO VIH, CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 4 | 25.471,50 |
+| GRD711-1 | INFECCIONES POSTOPERATORIAS, POSTRAUMÁTICAS Y DE OTROS DISPOSITIVOS CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 1 | 7.934,99 |
+| GRD711-2 | INFECCIONES POSTOPERATORIAS, POSTRAUMÁTICAS Y DE OTROS DISPOSITIVOS CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 2 | 11.338,85 |
+| GRD711-3 | INFECCIONES POSTOPERATORIAS, POSTRAUMÁTICAS Y DE OTROS DISPOSITIVOS CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 3 | 17.396,02 |
+| GRD711-4 | INFECCIONES POSTOPERATORIAS, POSTRAUMÁTICAS Y DE OTROS DISPOSITIVOS CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 4 | 27.692,20 |
+| GRD720-1 | SEPTICEMIA E INFECCIONES DISEMINADAS -Nivel de severidad 1 | 4.129,20 |
+| GRD720-2 | SEPTICEMIA E INFECCIONES DISEMINADAS -Nivel de severidad 2 | 4.999,84 |
+| GRD720-3 | SEPTICEMIA E INFECCIONES DISEMINADAS -Nivel de severidad 3 | 6.149,91 |
+| GRD720-4 | SEPTICEMIA E INFECCIONES DISEMINADAS -Nivel de severidad 4 | 8.430,83 |
+| GRD721-1 | INFECCIONES POSTOPERATORIAS, POSTRAUMÁTICAS Y DE OTROS DISPOSITIVOS -Nivel de severidad 1 | 5.158,99 |
+| GRD721-2 | INFECCIONES POSTOPERATORIAS, POSTRAUMÁTICAS Y DE OTROS DISPOSITIVOS -Nivel de severidad 2 | 5.496,52 |
+| GRD721-3 | INFECCIONES POSTOPERATORIAS, POSTRAUMÁTICAS Y DE OTROS DISPOSITIVOS -Nivel de severidad 3 | 7.450,48 |
+| GRD721-4 | INFECCIONES POSTOPERATORIAS, POSTRAUMÁTICAS Y DE OTROS DISPOSITIVOS -Nivel de severidad 4 | 10.322,09 |
+| GRD722-1 | FIEBRE –Nivel de severidad 1 | 2.606,87 |
+| GRD722-2 | FIEBRE –Nivel de severidad 2 | 3.381,55 |
+| GRD722-3 | FIEBRE –Nivel de severidad 3 | 4.381,26 |
+| GRD722-4 | FIEBRE –Nivel de severidad 4 | 8.274,12 |
+| GRD723-1 | ENFERMEDAD VÍRICA -Nivel de severidad 1 | 2.372,37 |
+| GRD723-2 | ENFERMEDAD VÍRICA -Nivel de severidad 2 | 3.279,41 |
+| GRD723-3 | ENFERMEDAD VÍRICA -Nivel de severidad 3 | 5.154,68 |
+| GRD723-4 | ENFERMEDAD VÍRICA -Nivel de severidad 4 | 11.881,02 |
+| GRD724-1 | OTRAS INFECCIONES Y PARASITOSIS SISTÉMICAS -Nivel de severidad 1 | 4.067,47 |
+| GRD724-2 | OTRAS INFECCIONES Y PARASITOSIS SISTÉMICAS -Nivel de severidad 2 | 4.608,55 |
+| GRD724-3 | OTRAS INFECCIONES Y PARASITOSIS SISTÉMICAS -Nivel de severidad 3 | 7.220,94 |
+| GRD724-4 | OTRAS INFECCIONES Y PARASITOSIS SISTÉMICAS -Nivel de severidad 4 | 11.961,23 |
+| GRD740-1 | DIAGNOSTICO DE ENFERMEDAD MENTAL CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 1 | 8.151,39 |
+| GRD740-2 | DIAGNOSTICO DE ENFERMEDAD MENTAL CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 2 | 17.064,43 |
+| GRD740-3 | DIAGNOSTICO DE ENFERMEDAD MENTAL CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 3 | 18.941,34 |
+| GRD740-4 | DIAGNOSTICO DE ENFERMEDAD MENTAL CON PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 4 | 33.997,71 |
+| GRD750-1 | ESQUIZOFRENIA -Nivel de severidad 1 | 9.966,26 |
+| GRD750-2 | ESQUIZOFRENIA -Nivel de severidad 2 | 10.364,10 |
+| GRD750-3 | ESQUIZOFRENIA -Nivel de severidad 3 | 12.285,64 |
+| GRD750-4 | ESQUIZOFRENIA -Nivel de severidad 4 | 13.647,57 |
+| GRD751-1 | TRASTORNOS DEPRESIVOS MAYORES Y OTROS/PSICOSIS NO ESPECIFICADA -Nivel de severidad 1 | 7.487,95 |
+| GRD751-2 | TRASTORNOS DEPRESIVOS MAYORES Y OTROS/PSICOSIS NO ESPECIFICADA -Nivel de severidad 2 | 8.223,47 |
+| GRD751-3 | TRASTORNOS DEPRESIVOS MAYORES Y OTROS/PSICOSIS NO ESPECIFICADA -Nivel de severidad 3 | 9.203,62 |
+| GRD751-4 | TRASTORNOS DEPRESIVOS MAYORES Y OTROS/PSICOSIS NO ESPECIFICADA -Nivel de severidad 4 | 10.943,96 |
+| GRD752-1 | TRASTORNOS DE PERSONALIDAD Y CONTROL DE IMPULSOS -Nivel de severidad 1 | 5.249,38 |
+| GRD752-2 | TRASTORNOS DE PERSONALIDAD Y CONTROL DE IMPULSOS -Nivel de severidad 2 | 5.547,30 |
+| GRD752-3 | TRASTORNOS DE PERSONALIDAD Y CONTROL DE IMPULSOS -Nivel de severidad 3 | 6.824,32 |
+| GRD752-4 | TRASTORNOS DE PERSONALIDAD Y CONTROL DE IMPULSOS -Nivel de severidad 4 | 6.824,73 |
+| GRD753-1 | TRASTORNOS BIPOLARES -Nivel de severidad 1 | 8.475,28 |
+| GRD753-2 | TRASTORNOS BIPOLARES -Nivel de severidad 2 | 9.682,82 |
+| GRD753-3 | TRASTORNOS BIPOLARES -Nivel de severidad 3 | 12.271,81 |
+| GRD753-4 | TRASTORNOS BIPOLARES -Nivel de severidad 4 | 13.784,69 |
+| GRD754-1 | DEPRESIÓN EXCEPTO TRASTORNO DEPRESIVO MAYOR -Nivel de severidad 1 | 5.191,15 |
+| GRD754-2 | DEPRESIÓN EXCEPTO TRASTORNO DEPRESIVO MAYOR -Nivel de severidad 2 | 5.449,28 |
+| GRD754-3 | DEPRESIÓN EXCEPTO TRASTORNO DEPRESIVO MAYOR -Nivel de severidad 3 | 7.006,27 |
+| GRD754-4 | DEPRESIÓN EXCEPTO TRASTORNO DEPRESIVO MAYOR -Nivel de severidad 4 | 17.341,18 |
+| GRD755-1 | TRASTORNOS DE ADAPTACIÓN Y NEUROSIS EXCEPTO DIAGNÓSTICOS DEPRESIVOS -Nivel de severidad 1 | 4.506,34 |
+| GRD755-2 | TRASTORNOS DE ADAPTACIÓN Y NEUROSIS EXCEPTO DIAGNÓSTICOS DEPRESIVOS -Nivel de severidad 2 | 6.044,91 |
+| GRD755-3 | TRASTORNOS DE ADAPTACIÓN Y NEUROSIS EXCEPTO DIAGNÓSTICOS DEPRESIVOS -Nivel de severidad 3 | 7.418,49 |
+| GRD755-4 | TRASTORNOS DE ADAPTACIÓN Y NEUROSIS EXCEPTO DIAGNÓSTICOS DEPRESIVOS -Nivel de severidad 4 | 7.418,49 |
+| GRD756-1 | ESTADOS DE ANSIEDAD AGUDA Y DELIRIO –Nivel de severidad 1 | 3.457,85 |
+| GRD756-2 | ESTADOS DE ANSIEDAD AGUDA Y DELIRIO –Nivel de severidad 2 | 4.062,45 |
+| GRD756-3 | ESTADOS DE ANSIEDAD AGUDA Y DELIRIO –Nivel de severidad 3 | 4.692,65 |
+| GRD756-4 | ESTADOS DE ANSIEDAD AGUDA Y DELIRIO –Nivel de severidad 4 | 6.013,36 |
+| GRD757-1 | ALTERACIONES ORGÁNICAS DE SALUD MENTAL -Nivel de severidad 1 | 5.955,32 |
+| GRD757-2 | ALTERACIONES ORGÁNICAS DE SALUD MENTAL -Nivel de severidad 2 | 5.955,32 |
+| GRD757-3 | ALTERACIONES ORGÁNICAS DE SALUD MENTAL -Nivel de severidad 3 | 6.062,14 |
+| GRD757-4 | ALTERACIONES ORGÁNICAS DE SALUD MENTAL -Nivel de severidad 4 | 7.606,07 |
+| GRD758-1 | TRASTORNOS DE COMPORTAMIENTO DE LA INFANCIA –Nivel de severidad 1 | 5.373,52 |
+| GRD758-2 | TRASTORNOS DE COMPORTAMIENTO DE LA INFANCIA –Nivel de severidad 2 | 6.009,75 |
+| GRD758-3 | TRASTORNOS DE COMPORTAMIENTO DE LA INFANCIA –Nivel de severidad 3 | 9.203,34 |
+| GRD758-4 | TRASTORNOS DE COMPORTAMIENTO DE LA INFANCIA –Nivel de severidad 4 | 9.203,34 |
+| GRD759-1 | TRASTORNO ALIMENTARIO -Nivel de severidad 1 | 14.485,66 |
+| GRD759-2 | TRASTORNO ALIMENTARIO -Nivel de severidad 2 | 14.844,86 |
+| GRD759-3 | TRASTORNO ALIMENTARIO -Nivel de severidad 3 | 20.351,11 |
+| GRD759-4 | TRASTORNO ALIMENTARIO –Nivel de severidad 4 | 20.351,29 |
+| GRD760-1 | OTROS TRASTORNOS DE SALUD MENTAL –Nivel de severidad 1 | 7.348,28 |
+| GRD760-2 | OTROS TRASTORNOS DE SALUD MENTAL –Nivel de severidad 2 | 7.348,28 |
+| GRD760-3 | OTROS TRASTORNOS DE SALUD MENTAL –Nivel de severidad 3 | 8.874,12 |
+| GRD760-4 | OTROS TRASTORNOS DE SALUD MENTAL –Nivel de severidad 4 | 9.279,15 |
+| GRD770-1 | ABUSO O DEPENDENCIA DE DROGAS Y ALCOHOL, ALTA VOLUNTARIA -Nivel de severidad 1 | 2.149,62 |
+| GRD770-2 | ABUSO O DEPENDENCIA DE DROGAS Y ALCOHOL, ALTA VOLUNTARIA -Nivel de severidad 2 | 2.968,51 |
+| GRD770-3 | ABUSO O DEPENDENCIA DE DROGAS Y ALCOHOL, ALTA VOLUNTARIA -Nivel de severidad 3 | 3.174,12 |
+| GRD770-4 | ABUSO O DEPENDENCIA DE DROGAS Y ALCOHOL, ALTA VOLUNTARIA -Nivel de severidad 4 | 3.174,12 |
+| GRD772-1 | ABUSO O DEPENDENCIA DE DROGAS Y ALCOHOL CON REHABILITACIÓN O TRATAMIENTO COMBINADO DE REHABILITACIÓN/DESINTOXICACIÓN -Nivel de severidad 1 | 5.456,91 |
+| GRD772-2 | ABUSO O DEPENDENCIA DE DROGAS Y ALCOHOL CON REHABILITACIÓN O TRATAMIENTO COMBINADO DE REHABILITACIÓN/DESINTOXICACIÓN -Nivel de severidad 2 | 5.984,50 |
+| GRD772-3 | ABUSO O DEPENDENCIA DE DROGAS Y ALCOHOL CON REHABILITACIÓN O TRATAMIENTO COMBINADO DE REHABILITACIÓN/DESINTOXICACIÓN -Nivel de severidad 3 | 7.972,39 |
+| GRD772-4 | ABUSO O DEPENDENCIA DE DROGAS Y ALCOHOL CON REHABILITACIÓN O TRATAMIENTO COMBINADO DE REHABILITACIÓN/DESINTOXICACIÓN -Nivel de severidad 4 | 7.972,39 |
+| GRD773-1 | ABUSO O DEPENDENCIA DE OPIÁCEOS –Nivel de severidad 1 | 5.547,62 |
+| GRD773-2 | ABUSO O DEPENDENCIA DE OPIÁCEOS –Nivel de severidad 2 | 5.765,99 |
+| GRD773-3 | ABUSO O DEPENDENCIA DE OPIÁCEOS –Nivel de severidad 3 | 7.189,41 |
+| GRD773-4 | ABUSO O DEPENDENCIA DE OPIÁCEOS –Nivel de severidad 4 | 7.189,41 |
+| GRD774-1 | ABUSO O DEPENDENCIA DE COCAÍNA –Nivel de severidad 1 | 4.875,16 |
+| GRD774-2 | ABUSO O DEPENDENCIA DE COCAÍNA –Nivel de severidad 2 | 5.310,16 |
+| GRD774-3 | ABUSO O DEPENDENCIA DE COCAÍNA –Nivel de severidad 3 | 5.334,14 |
+| GRD774-4 | ABUSO O DEPENDENCIA DE COCAÍNA –Nivel de severidad 4 | 5.334,24 |
+| GRD775-1 | ABUSO O DEPENDENCIA DE ALCOHOL –Nivel de severidad 1 | 4.690,05 |
+| GRD775-2 | ABUSO O DEPENDENCIA DE ALCOHOL –Nivel de severidad 2 | 5.493,35 |
+| GRD775-3 | ABUSO O DEPENDENCIA DE ALCOHOL –Nivel de severidad 3 | 6.492,82 |
+| GRD775-4 | ABUSO O DEPENDENCIA DE ALCOHOL –Nivel de severidad 4 | 14.454,71 |
+| GRD776-1 | ABUSO O DEPENDENCIA DE OTRAS DROGAS -Nivel de severidad 1 | 5.638,53 |
+| GRD776-2 | ABUSO O DEPENDENCIA DE OTRAS DROGAS -Nivel de severidad 2 | 5.638,53 |
+| GRD776-3 | ABUSO O DEPENDENCIA DE OTRAS DROGAS -Nivel de severidad 3 | 5.638,53 |
+| GRD776-4 | ABUSO O DEPENDENCIA DE OTRAS DROGAS -Nivel de severidad 4 | 5.638,53 |
+| GRD791-1 | PROCEDIMIENTO QUIRÚRGICO POR OTRA COMPLICACIÓN DE TRATAMIENTO -Nivel de severidad 1 | 4.174,06 |
+| GRD791-2 | PROCEDIMIENTO QUIRÚRGICO POR OTRA COMPLICACIÓN DE TRATAMIENTO -Nivel de severidad 2 | 7.650,09 |
+| GRD791-3 | PROCEDIMIENTO QUIRÚRGICO POR OTRA COMPLICACIÓN DE TRATAMIENTO -Nivel de severidad 3 | 13.989,86 |
+| GRD791-4 | PROCEDIMIENTO QUIRÚRGICO POR OTRA COMPLICACIÓN DE TRATAMIENTO -Nivel de severidad 4 | 23.246,52 |
+| GRD811-1 | REACCIONES ALÉRGICAS -Nivel de severidad 1 | 1.472,23 |
+| GRD811-2 | REACCIONES ALÉRGICAS -Nivel de severidad 2 | 2.204,81 |
+| GRD811-3 | REACCIONES ALÉRGICAS -Nivel de severidad 3 | 4.954,45 |
+| GRD811-4 | REACCIONES ALÉRGICAS -Nivel de severidad 4 | 19.644,43 |
+| GRD812-1 | ENVENENAMIENTO POR AGENTES MEDICINALES -Nivel de severidad 1 | 2.254,57 |
+| GRD812-2 | ENVENENAMIENTO POR AGENTES MEDICINALES -Nivel de severidad 2 | 3.360,80 |
+| GRD812-3 | ENVENENAMIENTO POR AGENTES MEDICINALES -Nivel de severidad 3 | 4.128,10 |
+| GRD812-4 | ENVENENAMIENTO POR AGENTES MEDICINALES -Nivel de severidad 4 | 8.902,17 |
+| GRD813-1 | OTRAS COMPLICACIONES DE TRATAMIENTO -Nivel de severidad 1 | 2.954,42 |
+| GRD813-2 | OTRAS COMPLICACIONES DE TRATAMIENTO -Nivel de severidad 2 | 3.846,55 |
+| GRD813-3 | OTRAS COMPLICACIONES DE TRATAMIENTO -Nivel de severidad 3 | 5.812,91 |
+| GRD813-4 | OTRAS COMPLICACIONES DE TRATAMIENTO -Nivel de severidad 4 | 10.703,10 |
+| GRD815-1 | OTROS DIAGNÓSTICOS DE LESIÓN, ENVENENAMIENTO Y EFECTO TÓXICO –Nivel de severidad 1 | 2.457,40 |
+| GRD815-2 | OTROS DIAGNÓSTICOS DE LESIÓN, ENVENENAMIENTO Y EFECTO TÓXICO –Nivel de severidad 2 | 3.621,71 |
+| GRD815-3 | OTROS DIAGNÓSTICOS DE LESIÓN, ENVENENAMIENTO Y EFECTO TÓXICO –Nivel de severidad 3 | 3.996,06 |
+| GRD815-4 | OTROS DIAGNÓSTICOS DE LESIÓN, ENVENENAMIENTO Y EFECTO TÓXICO –Nivel de severidad 4 | 10.062,24 |
+| GRD816-1 | EFECTOS TÓXICOS DE SUSTANCIAS NO MEDICINALES -Nivel de severidad 1 | 2.140,78 |
+| GRD816-2 | EFECTOS TÓXICOS DE SUSTANCIAS NO MEDICINALES -Nivel de severidad 2 | 3.137,07 |
+| GRD816-3 | EFECTOS TÓXICOS DE SUSTANCIAS NO MEDICINALES -Nivel de severidad 3 | 4.721,87 |
+| GRD816-4 | EFECTOS TÓXICOS DE SUSTANCIAS NO MEDICINALES -Nivel de severidad 4 | 8.615,66 |
+| GRD841-1 | QUEMADURAS EXTENSAS DE 3.r GRADO, CON INJERTO DE PIEL –Nivel de severidad 1 | 49.430,06 |
+| GRD841-2 | QUEMADURAS EXTENSAS DE 3.r GRADO, CON INJERTO DE PIEL –Nivel de severidad 2 | 50.269,56 |
+| GRD841-3 | QUEMADURAS EXTENSAS DE 3.r GRADO, CON INJERTO DE PIEL –Nivel de severidad 3 | 63.218,29 |
+| GRD841-4 | QUEMADURAS EXTENSAS DE 3.r GRADO, CON INJERTO DE PIEL –Nivel de severidad 4 | 71.255,72 |
+| GRD842-1 | QUEMADURAS DE GROSOR COMPLETO CON INJERTO DE PIEL –Nivel de severidad 1 | 16.438,84 |
+| GRD842-2 | QUEMADURAS DE GROSOR COMPLETO CON INJERTO DE PIEL –Nivel de severidad 2 | 18.640,89 |
+| GRD842-3 | QUEMADURAS DE GROSOR COMPLETO CON INJERTO DE PIEL –Nivel de severidad 3 | 25.132,51 |
+| GRD842-4 | QUEMADURAS DE GROSOR COMPLETO CON INJERTO DE PIEL –Nivel de severidad 4 | 47.448,80 |
+| GRD843-1 | QUEMADURAS EXTENSAS DE 3er. GRADO O GROSOR COMPLETO SIN INJERTO DE PIEL -Nivel de severidad 1 | 6.028,38 |
+| GRD843-2 | QUEMADURAS EXTENSAS DE 3er. GRADO O GROSOR COMPLETO SIN INJERTO DE PIEL -Nivel de severidad 2 | 10.863,25 |
+| GRD843-3 | QUEMADURAS EXTENSAS DE 3er. GRADO O GROSOR COMPLETO SIN INJERTO DE PIEL -Nivel de severidad 3 | 20.851,24 |
+| GRD843-4 | QUEMADURAS EXTENSAS DE 3er. GRADO O GROSOR COMPLETO SIN INJERTO DE PIEL -Nivel de severidad 4 | 28.377,70 |
+| GRD844-1 | QUEMADURAS DE GROSOR PARCIAL CON O SIN INJERTO DE PIEL -Nivel de severidad 1 | 5.280,91 |
+| GRD844-2 | QUEMADURAS DE GROSOR PARCIAL CON O SIN INJERTO DE PIEL –Nivel de severidad 2 | 7.539,34 |
+| GRD844-3 | QUEMADURAS DE GROSOR PARCIAL CON O SIN INJERTO DE PIEL –Nivel de severidad 3 | 12.292,69 |
+| GRD844-4 | QUEMADURAS DE GROSOR PARCIAL CON O SIN INJERTO DE PIEL –Nivel de severidad 4 | 19.419,20 |
+| GRD850-1 | PROCEDIMIENTO CON DIAGNÓSTICO DE REHABILITACIÓN, CUIDADOS POSTERIORES U OTRO CONTACTO CON SERVICIOS SANITARIOS –Nivel de severidad 1 | 2.837,54 |
+| GRD850-2 | PROCEDIMIENTO CON DIAGNÓSTICO DE REHABILITACIÓN, CUIDADOS POSTERIORES U OTRO CONTACTO CON SERVICIOS SANITARIOS –Nivel de severidad 2 | 4.457,31 |
+| GRD850-3 | PROCEDIMIENTO CON DIAGNÓSTICO DE REHABILITACIÓN, CUIDADOS POSTERIORES U OTRO CONTACTO CON SERVICIOS SANITARIOS –Nivel de severidad 3 | 10.027,60 |
+| GRD850-4 | PROCEDIMIENTO CON DIAGNÓSTICO DE REHABILITACIÓN, CUIDADOS POSTERIORES U OTRO CONTACTO CON SERVICIOS SANITARIOS –Nivel de severidad 4 | 20.195,58 |
+| GRD860-1 | REHABILITACIÓN -Nivel de severidad 1 | 5.621,95 |
+| GRD860-2 | REHABILITACIÓN -Nivel de severidad 2 | 7.871,82 |
+| GRD860-3 | REHABILITACIÓN -Nivel de severidad 3 | 8.331,33 |
+| GRD860-4 | REHABILITACIÓN -Nivel de severidad 4 | 15.584,41 |
+| GRD861-1 | SIGNOS, SÍNTOMAS Y OTROS FACTORES QUE AFECTAN AL ESTADO DE SALUD -Nivel de severidad 1 | 1.828,15 |
+| GRD861-2 | SIGNOS, SÍNTOMAS Y OTROS FACTORES QUE AFECTAN AL ESTADO DE SALUD -Nivel de severidad 2 | 3.396,85 |
+| GRD861-3 | SIGNOS, SÍNTOMAS Y OTROS FACTORES QUE AFECTAN AL ESTADO DE SALUD -Nivel de severidad 3 | 5.309,54 |
+| GRD861-4 | SIGNOS, SÍNTOMAS Y OTROS FACTORES QUE AFECTAN AL ESTADO DE SALUD -Nivel de severidad 4 | 10.259,12 |
+| GRD862-1 | OTROS CUIDADOS POSTERIORES Y CONVALECENCIA –Nivel de severidad 1 | 1.658,34 |
+| GRD862-2 | OTROS CUIDADOS POSTERIORES Y CONVALECENCIA –Nivel de severidad 2 | 2.190,26 |
+| GRD862-3 | OTROS CUIDADOS POSTERIORES Y CONVALECENCIA –Nivel de severidad 3 | 5.231,74 |
+| GRD862-4 | OTROS CUIDADOS POSTERIORES Y CONVALECENCIA –Nivel de severidad 4 | 9.355,29 |
+| GRD863-1 | CUIDADOS POSTERIORES NEONATALES –Nivel de severidad 1 | 5.115,19 |
+| GRD863-2 | CUIDADOS POSTERIORES NEONATALES –Nivel de severidad 2 | 6.923,63 |
+| GRD863-3 | CUIDADOS POSTERIORES NEONATALES –Nivel de severidad 3 | 14.367,84 |
+| GRD863-4 | CUIDADOS POSTERIORES NEONATALES –Nivel de severidad 4 | 22.549,73 |
+| GRD890-1 | VIH CON MÚLTIPLES CONDICIONES MAYORES RELACIONADAS CON VIH -Nivel de severidad 1 | 10.376,20 |
+| GRD890-2 | VIH CON MÚLTIPLES CONDICIONES MAYORES RELACIONADAS CON VIH -Nivel de severidad 2 | 12.026,58 |
+| GRD890-3 | VIH CON MÚLTIPLES CONDICIONES MAYORES RELACIONADAS CON VIH -Nivel de severidad 3 | 13.429,09 |
+| GRD890-4 | VIH CON MÚLTIPLES CONDICIONES MAYORES RELACIONADAS CON VIH -Nivel de severidad 4 | 19.030,70 |
+| GRD892-1 | VIH CON CONDICIONES MAYORES RELACIONADAS CON VIH -Nivel de severidad 1 | 6.666,74 |
+| GRD892-2 | VIH CON CONDICIONES MAYORES RELACIONADAS CON VIH -Nivel de severidad 2 | 6.666,74 |
+| GRD892-3 | VIH CON CONDICIONES MAYORES RELACIONADAS CON VIH -Nivel de severidad 3 | 7.985,43 |
+| GRD892-4 | VIH CON CONDICIONES MAYORES RELACIONADAS CON VIH -Nivel de severidad 4 | 12.899,07 |
+| GRD893-1 | VIH CON MÚLTIPLES CONDICIONES SIGNIFICATIVAS MAYORES RELACIONADAS CON VIH –Nivel de severidad 1 | 5.994,32 |
+| GRD893-2 | VIH CON MÚLTIPLES CONDICIONES SIGNIFICATIVAS MAYORES RELACIONADAS CON VIH –Nivel de severidad 2 | 6.344,09 |
+| GRD893-3 | VIH CON MÚLTIPLES CONDICIONES SIGNIFICATIVAS MAYORES RELACIONADAS CON VIH –Nivel de severidad 3 | 10.704,89 |
+| GRD893-4 | VIH CON MÚLTIPLES CONDICIONES SIGNIFICATIVAS MAYORES RELACIONADAS CON VIH –Nivel de severidad 4 | 10.704,89 |
+| GRD894-1 | VIH CON UNA CONDICIÓN SIGNIFICATIVA VIH O SIN CONDICIÓN SIGNIFICATIVA RELACIONADA -Nivel de severidad 1 | 3.044,26 |
+| GRD894-2 | VIH CON UNA CONDICIÓN SIGNIFICATIVA VIH O SIN CONDICIÓN SIGNIFICATIVA RELACIONADA -Nivel de severidad 2 | 4.385,23 |
+| GRD894-3 | VIH CON UNA CONDICIÓN SIGNIFICATIVA VIH O SIN CONDICIÓN SIGNIFICATIVA RELACIONADA -Nivel de severidad 3 | 6.766,49 |
+| GRD894-4 | VIH CON UNA CONDICIÓN SIGNIFICATIVA VIH O SIN CONDICIÓN SIGNIFICATIVA RELACIONADA -Nivel de severidad 4 | 16.158,62 |
+| GRD910-1 | CRANEOTOMÍA POR TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 1 | 21.419,90 |
+| GRD910-2 | CRANEOTOMÍA POR TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 2 | 24.938,15 |
+| GRD910-3 | CRANEOTOMÍA POR TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 3 | 41.916,58 |
+| GRD910-4 | CRANEOTOMÍA POR TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 4 | 46.386,32 |
+| GRD911-1 | PROCEDIMIENTOS ABDOMINALES/TORÁCICOS EXTENSIVOS PARA TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 1 | 10.483,69 |
+| GRD911-2 | PROCEDIMIENTOS ABDOMINALES/TORÁCICOS EXTENSIVOS PARA TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 2 | 16.103,11 |
+| GRD911-3 | PROCEDIMIENTOS ABDOMINALES/TORÁCICOS EXTENSIVOS PARA TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 3 | 20.229,97 |
+| GRD911-4 | PROCEDIMIENTOS ABDOMINALES/TORÁCICOS EXTENSIVOS PARA TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 4 | 33.892,94 |
+| GRD912-1 | PROCEDIMIENTOS MUSCULOESQUELÉTICOS Y OTROS PARA TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 1 | 14.479,60 |
+| GRD912-2 | PROCEDIMIENTOS MUSCULOESQUELÉTICOS Y OTROS PARA TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 2 | 15.254,41 |
+| GRD912-3 | PROCEDIMIENTOS MUSCULOESQUELÉTICOS Y OTROS PARA TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 3 | 24.710,45 |
+| GRD912-4 | PROCEDIMIENTOS MUSCULOESQUELÉTICOS Y OTROS PARA TRAUMA MÚLTIPLE SIGNIFICATIVO -Nivel de severidad 4 | 38.183,96 |
+| GRD930-1 | TRAUMA SIGNIFICATIVO MÚLTIPLE SIN PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 1 | 5.521,37 |
+| GRD930-2 | TRAUMA SIGNIFICATIVO MÚLTIPLE SIN PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 2 | 7.110,09 |
+| GRD930-3 | TRAUMA SIGNIFICATIVO MÚLTIPLE SIN PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 3 | 10.315,96 |
+| GRD930-4 | TRAUMA SIGNIFICATIVO MÚLTIPLE SIN PROCEDIMIENTO QUIRÚRGICO -Nivel de severidad 4 | 15.030,06 |
+| GRD950-1 | PROCEDIMIENTO EXTENSIVO SIN RELACIÓN CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 1 | 6.209,50 |
+| GRD950-2 | PROCEDIMIENTO EXTENSIVO SIN RELACIÓN CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 2 | 11.738,50 |
+| GRD950-3 | PROCEDIMIENTO EXTENSIVO SIN RELACIÓN CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 3 | 20.468,14 |
+| GRD950-4 | PROCEDIMIENTO EXTENSIVO SIN RELACIÓN CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 4 | 33.380,34 |
+| GRD951-1 | PROCEDIMIENTO MODERADAMENTE EXTENSIVO NO RELACIONADO CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 1 | 4.565,67 |
+| GRD951-2 | PROCEDIMIENTO MODERADAMENTE EXTENSIVO NO RELACIONADO CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 2 | 8.915,35 |
+| GRD951-3 | PROCEDIMIENTO MODERADAMENTE EXTENSIVO NO RELACIONADO CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 3 | 14.414,50 |
+| GRD951-4 | PROCEDIMIENTO MODERADAMENTE EXTENSIVO NO RELACIONADO CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 4 | 25.895,19 |
+| GRD952-1 | PROCEDIMIENTO NO EXTENSIVO NO RELACIONADO CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 1 | 3.975,96 |
+| GRD952-2 | PROCEDIMIENTO NO EXTENSIVO NO RELACIONADO CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 2 | 7.193,48 |
+| GRD952-3 | PROCEDIMIENTO NO EXTENSIVO NO RELACIONADO CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 3 | 12.949,55 |
+| GRD952-4 | PROCEDIMIENTO NO EXTENSIVO NO RELACIONADO CON DIAGNÓSTICO PRINCIPAL -Nivel de severidad 4 | 21.918,80» |
+
+<!-- ART:art-5 -->
+# Artículo 5.
+
+Se modifica el artículo 173 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell.
+
+Uno. Se modifica el siguiente epígrafe de la letra A «Actividad de hospitalización» del apartado dos «Tarifas por actividad» del artículo 173 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell:
+
+«HS0108 Estancia en hospitalización a domicilio: 100,05.»
+
+Dos. Se suprime el siguiente epígrafe de la letra B «Atención ambulatoria» del apartado dos «Tarifas por actividad» del artículo 173 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell:
+
+«AM0106 Sesión de hemodiálisis: 235,17.»
+
+Tres. Se modifica la descripción de los epígrafes que, a continuación, se indica de la letra C.1 «Radiodiagnóstico» del apartado dos «Tarifas por actividad» del artículo 173 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell:
+
+«Radiología infantil
+
+Radiología convencional Infantil
+
+P01324 Rx tórax infantil.
+
+P01325 Rx tórax portátil infantil.
+
+P01326 Rx abdomen infantil.
+
+P01327 Rx de esqueleto periférico (una región anatómica) infantil.
+
+P01328 Rx raquis (una región anatómica) infantil.
+
+P01329 Rx de raquis completo (30 x 90) infantil.
+
+P01330 Medición de miembros inferiores infantil.
+
+P01331 Rx de cráneo infantil.
+
+P01332 Rx macizo facial – senos infantil.
+
+P01333 Serie ósea (metastásica – displásica) infantil.
+
+P01334 Ortopantomografía infantil.
+
+P01335 Densitometría ósea (doble fotón) infantil.
+
+P01336 Densitometría ósea de falange o por ultrasonidos infantil.
+
+P01337 Intervención quirúrgica con escopia infantil.
+
+P01338 Vía aérea infantil.
+
+P01339 Tránsito aéreo provocado infantil.
+
+P01340 Serie articular infantil.
+
+P01341 Serie nefrologica infantil.
+
+P01342 Estudio post-mortem infantil.
+
+P01343 Estudio familiar infantil.
+
+Radiología contrastada infantil
+
+P01344 Sialografía infantil.
+
+P01345 Videodeglución infantil.
+
+P01346 Esofagograma infantil.
+
+P01347 Tránsito intestinal superior infantil.
+
+P01348 Tránsito intestinal completo infantil.
+
+P01349 Enema opaca infantil.
+
+P01350 Enema doble contraste infantil.
+
+P01351 Colangiografía trans-kehr infantil.
+
+P01352 Colangiografía intraoperatoria infantil.
+
+P01353 Fistulografía/ cateterografía / control de cateter infantil.
+
+P01354 Urografía intravenosa infantil.
+
+P01355 Cistouretrografía miccional seriada infantil.
+
+P01356 Uretrografía retrógrada infantil.
+
+P01357 Pielografía ascendente infantil.
+
+P01358 Pielografía por nefrostomía infantil.
+
+P01359 Colostograma infantil.
+
+P01360 Estudio de fistula traqueo-esofagica infantil.
+
+P01361 Test de sifonaje infantil.
+
+P01362 Cistografia suprapubica infantil.
+
+P01363 Genitografia infantil.
+
+Ecografía, doppler y radiología de la mama infantil
+
+Ecografía
+
+P01364 Ecografía de mama infantil.
+
+P01365 Ecografía torácica infantil.
+
+P01366 Ecografía de tubo digestivo y cavidad peritoneal infantil.
+
+P01367 Ecografía abdominal:hepático-pancreático-esplénica infantil.
+
+P01368 Ecografía urológica infantil.
+
+P01369 Ecografía pelviana infantil.
+
+P01370 Ecografía cerebral infantil.
+
+P01371 Ecografía muscular, tendinosa o articular infantil.
+
+P01372 Ecografía de partes blandas u órganos superficiales infantil.
+
+P01373 Ecografía intraoperatoria o con portátil infantil.
+
+P01374 Ecografía cervical infantil.
+
+P01375 Ecografía escrotal infantil.
+
+P01376 Ecografía tiroidea infantil.
+
+P01377 Ecografia del canal medular infantil.
+
+P01378 Ecocistografia infantil.
+
+P01379 Serie ecografica articular infantil.
+
+P01380 Ecografia cerebral UCI infantil.
+
+P01381 Ecografia abdominal UCI infantil.
+
+Intervencionismo con ecografía infantil
+
+P01382 Punción aspiración con aguja fina (paaf), ecografía infantil.
+
+P01383 Biopsia percutánea o endocavitaria, ecografía.
+
+P01384 Drenaje percutáneo de colecciones líquidas, ecografía infantil.
+
+Doppler Infantil
+
+P01385 Doppler cerebral infantil.
+
+P01386 Doppler cerebral UCI infantil.
+
+P01387 Doppler cervical infantil.
+
+P01388 Doppler torácico infantil.
+
+P01389 Doppler tubo digestivo infantil.
+
+P01390 Doppler hepatoesplénico infantil.
+
+P01391 Doppler abdominal uci infantil.
+
+P01392 Doppler urológico infantil.
+
+P01393 Doppler grandes vasos abdominales infantil.
+
+P01394 Doppler femoro – iliaco infantil.
+
+P01395 Doppler escrotal infantil.
+
+P01396 Doppler ovárico infantil.
+
+P01397 Doppler extremidades infantil.
+
+P01398 Doppler articular infantil.
+
+P01399 Doppler de partes blandas infantil.
+
+P01400 Doppler con ecopotenciador infantil.
+
+Tomografía computerizada (TC) Infantil
+
+P01401 Reconstrucción volumétrica, TC infantil.
+
+P01402 Cráneo sin contraste, TC infantil.
+
+P01403 Cráneo sin y con contraste, TC infantil.
+
+P01404 Peñascos, TC infantil.
+
+P01405 Cara y senos sin contraste, TC infantil.
+
+P01406 Cara y senos sin y con contraste, TC infantil.
+
+P01407 Cuello con contraste, TC infantil.
+
+P01408 Tórax sin contraste, TC infantil.
+
+P01409 Tórax con contraste, TC infantil.
+
+P01410 Tóraco-abdominal sin contraste, TC infantil.
+
+P01411 Tóraco-abdominal con contraste, TC infantil.
+
+P01412 Abdomen sin contraste, TC infantil.
+
+P01413 Abdomen sin y con contraste, TC infantil.
+
+P01414 Pelvis sin contraste, TC infantil.
+
+P01415 Pelvis con contraste, TC infantil.
+
+P01416 Columna sin contraste, TC infantil.
+
+P01417 Osteoarticular sin contraste, TC infantil.
+
+P01418 Osteoarticular con contraste, TC infantil.
+
+P01419 Dentaescan, TC infantil.
+
+P01420 Angiotc infantil.
+
+P01421 Medición de miembros inferiores, TC infantil.
+
+P01422 Estudio de coanas, TC infantil.
+
+P01423 Estudio de anteversión, TC infantil.
+
+P01424 Tromboembolismo pulmonar (TEP TC) infantil.
+
+P01425 Venografía, TC infantil.
+
+P01426 Punción aspiración con aguja fina (PAAF),TC infantil.
+
+P01427 Biopsia percutánea o endocavitaria, TC infantil.
+
+P01428 Marcaje por punción, TC infantil.
+
+P01429 Ablación tumoral por etanolización, TC infantil.
+
+P01430 Ablación tumoral por radiofrecuencia, TC infantil.
+
+P01431 Drenaje percutáneo de colecciones líquidas, TC infantil.
+
+P01432 Nucleolisis, TC infantil.
+
+P01433 Vertebroplastia, TC infantil.
+
+P01434 Tratamiento percutáneo de lesiones óseas, TC infantil.
+
+Radiología intervencionista no vascular infantil
+
+P01435 Control de radiología intervencionista no vascular infantil.
+
+P01436 Cambio de cateter infantil.
+
+P01437 Punción aspiración con aguja fina (PAAF), sala de intervencionismo infantil.
+
+P01438 Biopsia percutánea o endocavitaria, sala de intervencionismo infantil.
+
+P01439 Ablación tumoral por etanolización, sala de intervencionismo infantil.
+
+P01440 Ablación tumoral por radiofrecuencia, sala de intervencionismo infantil.
+
+P01441 Drenaje percutáneo de colecciones líquidas, sala de intervencionismo infantil.
+
+P01442 Esclerosis percutánea de malformaciones vasculares infantil.
+
+P01443 Esclerosis percutánea de hemolinfangiomas infantil.
+
+P01444 Esclerosis percutánea de lesión ósea infantil.
+
+P01445 Colangiografía transparietohepática infantil.
+
+P01446 Drenaje biliar, sala de intervencionismo infantil.
+
+P01447 Colecistostomía infantil.
+
+P01448 Pielografía percutánea. Infantil.
+
+P01449 Nefrostomía percutánea infantil.
+
+P01450 Dilatación de estenosis genitourinaria infantil.
+
+P01451 Esclerosis de quiste renal infantil.
+
+P01452 Sondaje digestivo infantil.
+
+P01453 Biopsia intestinal por sondaje nasogástrico infantil.
+
+P01454 Colangio-pancreatografía retrógrada endoscópica (CPRE) infantil.
+
+P01455 Enema terapéutico hiperosmolar infantil.
+
+P01456 Neumoenema diagnóstico terapéutico infantil.
+
+P01457 Tratamiento percutáneo de lesiones óseas infantil.
+
+Radiología intervencionista vascular diagnóstica, pediatría
+
+P01458 Aortografía pediatria.
+
+P01459 Arteriografía pulmonar pediatria.
+
+P01460 Arteriografía de extremidades pediatria.
+
+P01461 Arteriografía selectiva visceral pediatria.
+
+P01462 Flebografía unilateral de extremidad pediatria.
+
+P01463 Cavografía superior pediatria.
+
+P01464 Ilio-cavografía pediatria.
+
+P01465 Estudio de fístulas de hemodiálisis pediatria.
+
+P01466 Muestreo venoso (determinaciones hormonales) pediatria.
+
+Radiología intervencionista vascular terapéutica, pediatría
+
+P01467 Control de radiología intervencionista vascular terapéutica pediatria.
+
+P01468 Embolización de un vaso pediatria.
+
+P01469 Embolización de múltiples vasos pediatria.
+
+P01470 Embolización y quimioterapia en tumores pediatria.
+
+P01471 Angioplastia de un vaso pediatria.
+
+P01472 Angioplastia de múltiples vasos pediatria.
+
+P01473 Endoprótesis de un vaso pediatria.
+
+P01474 Endoprótesis de múltiples vasos pediatria.
+
+P01475 Filtro de cava pediatria.
+
+P01476 Fibrinolisis local pediatria.
+
+P01477 Shunt porto-sistémico (TIPS) pediatria.
+
+Neuroradiología intervencionista diagnóstica, pediatría
+
+P01478 Arteriografía de troncos supraaórticos pediatria pediatria.
+
+P01479 Arteriografía cerebral completa pediatria.
+
+P01480 Arteriografía selectiva de la circulación cerebral pediatria.
+
+P01481 Arteriografía raquimedular pediatria.
+
+P01482 Mielografía pediatria.
+
+Neuroradiología intervencionista terapéutica, pediatría
+
+P01483 Angioplastia en neurorradiología pediatria.
+
+P01484 Endoprótesis en neurorradiología pediatria.
+
+P01485 Embolización tumoral cerebral pediatria.
+
+P01486 Embolización de malformaciones arterio-venosas cerebrales pediatria.
+
+P01487 Embolización de aneurismas pediatria.»
+
+Cuatro. Se modifica la descripción de los epígrafes que, a continuación, se indica de la letra C.31 «Genética y medicina molecular» del apartado dos «Tarifas por actividad» del artículo 173 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell:
+
+«PR2137 Cáncer colorrectal hereditario no polipósico (síndrome de Lynch): estudio de mutación BRAF V600E. Muestra tumor parafinada. Secuenciación. Melanoma.
+
+PR6280 Técnicas de biología molecular (por prueba):
+
+[Incluye: TEL/AML1 (T(12;21). LLA. (método de RT-PCT); diagnóstico molecular de la variante de protrombina G20210A (PCR y digestión con enzimas de restricción específicos); diagnóstico molecular D β-talasemias (PCR); diagnóstico molecular del polimorfismo 4g/5g en la región promotora del gen PAI-1 (PCR y digestión con enzimas de restricción específicos); extracción de ADN estudio de sensibilidad PCR; factor V de Leiden; fiction; mut.gen hemocromatosis; mut.gen MTHFR; PCR– BC1 (linfomas); PCR– BCL2 (linfomas); polimorfismo G/A del gen fibrinógeno (PCR); reordenamiento IGH (linfomas); reordenamiento TCR (linfomas); RT – PCR +(8:21) (leucemia mieloide aguda); RT – PCR– BCR / ABL (leucemia mieloide crónica); RT – PCR– PML / RAR (leucemia aguda y leucemia linfoblástica aguda; CBFB/MYH11 (INV(16)) (M4eo) (método de RT-PCT); inmunofenotipo ZAP-70; estudio genético JAK-2; mutación VIT K époxido – reductasa; citocromo P 450 2C9; receptor célula T; deleción P 53; deleción 11 Q 2 3; deleción 13 Q; trisomía 12; reordenamiento receptor factor crecimiento derivado plaquetas (PDGFR)].»
+
+Cinco. Se introduce un nuevo epígrafes que, a continuación, se indica de la letra C.31 «Genética y medicina molecular», en el ámbito «diagnóstico citogenético y molecular en hematología», del apartado dos «Tarifas por actividad» del artículo 173 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell:
+
+«PR2997 Mutaciones puntuales por secuenciación capilar (3-15 fragmento): mutación IgH, mutación gen ABL: 207,34.»
+
+Seis. Se introduce un nuevo epígrafe que, a continuación, se indica de la letra C.39 «Procedimientos diagnósticos y terapéuticos en nefrología. » del apartado dos «Tarifas por actividad» del artículo 173 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell:
+
+«AM0106 Sesión de hemodiálisis: 235,17.»
+
+Siete. Se modifica la letra E.2 «Prótesis» del apartado dos «Tarifas por actividad» del artículo 173 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell, que pasará a tener la siguiente redacción:
+
+«E.2. Prótesis:
+
+La liquidación de las prótesis se efectuará de acuerdo al coste de adquisición al proveedor.
+
+| Código | Descripción | Importe |
+| --- | --- | --- |
+| PT0000 | Prótesis | Coste de adquisición.» |
+
+<!-- ART:art-6 -->
+# Artículo 6.
+
+Se modifica el artículo 177 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell.
+
+Uno. Se modifica los epígrafes que, a continuación, se indica del cuadro de tarifas del artículo 177 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell:
+
+| «217 | Sangre de cordón umbilical criopreservada para trasplante alogénico | 21.000,00 |
+| --- | --- | --- |
+| 376 | Sangre de cordón umbilical criopreservada para trasplante alogénico, con reserva previa | 19.570,00» |
+
+Dos. Se introducen los nuevos epígrafes que, a continuación, se indica del cuadro de tarifas del artículo 177 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell:
+
+| «394 | Kit de colirios de plasma rico en factores plaquetarios. | 354,56 |
+| --- | --- | --- |
+| 395 | Concentrado de hematíes leucorreducido carente de antígeno de alta incidencia. | 457,13 |
+| 396 | Distribución de muestras de sangre de cordón umbilical (SCU). | 63,04 |
+| 397 | Leche materna (€/ml). | 0,19» |
+
+<!-- ART:art-7 -->
+# Artículo 7.
+
+Se introduce el artículo 180 bis en el texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell, con la siguiente redacción:
+
+«Artículo 180 bis. Exenciones.
+
+1. En el supuesto contemplado en el epígrafe 4 del Grupo V del artículo 181, no se emitirá tasa alguna en aquellas investigaciones de carácter no comercial llevadas a cabo por investigadores, sin la participación de la industria farmacéutica o de productos sanitarios, que reúnan los siguientes requisitos:
+
+a) El promotor sea una universidad, hospital, organización científica pública, organización sin ánimo de lucro, organización de pacientes o investigador individual.
+
+b) La propiedad de los datos de la investigación pertenezca al promotor desde el primer momento del estudio.
+
+c) No haya acuerdos entre el promotor y terceras partes que permitan el empleo de los datos para usos regulatorios o que generen una propiedad industrial.
+
+d) El diseño, la realización, el reclutamiento, la recogida de datos y la comunicación de resultados de la investigación se mantengan bajo el control del promotor.
+
+e) Por sus características, estos estudios no formen parte de un programa de desarrollo para una autorización de comercialización de un producto.
+
+2. La aplicación de la exención regulada en el apartado anterior requerirá la presentación por el promotor de la investigación de una declaración responsable en la que se recoja que se cumplen todos los requisitos anteriores.»
+
+<!-- ART:art-8 -->
+# Artículo 8.
+
+Se modifica la descripción de los epígrafes que, a continuación, se indica del grupo VI «Actuaciones administrativas relativas a empresas alimentarias, alimentos y establecimientos alimentarios» del apartado uno del artículo 185 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell:
+
+| «8 | Notificación de primera puesta en el mercado español de complementos alimenticios y comunicación de primera puesta en el mercado español de alimentos para grupos específicos. |
+| --- | --- |
+| 9 | Notificación de modificaciones significativas de datos de la puesta en el mercado español de complementos alimenticios y comunicación de modificaciones significativas de datos de la puesta en el mercado español de alimentos para grupos específicos, entendiéndose como modificaciones significativas las relativas al cambio de composición o ingredientes, nueva información nutricional, inclusión de declaraciones nutricionales y/o de propiedades saludables y cambio de nombre comercial que sugiere declaraciones nutricionales y/o de propiedades saludables. |
+| 10 | Notificación de modificaciones menores de datos de la puesta en el mercado español de complementos alimenticios y comunicación de modificaciones menores de datos de la puesta en el mercado español de alimentos para grupos específicos, entendiéndose como modificaciones menores las relativas al cambio de razón social, cambio de domicilio, cambio de diseño de la etiqueta y cambios en los elementos relativos a la forma de presentación.» |
+
+<!-- ART:art-9 -->
+# Artículo 9.
+
+Se modifica el artículo 330 del texto refundido de la Ley de Tasas de la Generalitat, aprobado por Decreto Legislativo 1/2005, de 25 de febrero, del Consell, con la siguiente redacción:
+
+«Artículo 330. Exenciones.
+
+1. Están exentos de la tasa relativa a la emisión de certificados, examen de documentación de expedientes, y solicitud de obtención de copias de un expediente o de listados obrantes en el Registro de Fundaciones de la Comunitat Valenciana, los juzgados y tribunales, la Sindicatura de Cuentas, el Tribunal de Cuentas, el Síndic de Greuges, el Defensor del Pueblo, las Corts Valencianes, las fuerzas y cuerpos de seguridad del Estado y las administraciones públicas, cuando actúen en el ejercicio propio de sus funciones.
+
+2. Se declaran exentos los procedimientos, iniciados a instancia del interesado, enumerados en los apartados 1 a 3 del artículo 228 de inscripción de una fundación, de modificación de sus estatutos y de modificación de patronatos de fundaciones, siempre que sean procedimientos en relación con fundaciones del sector público de la Generalitat del artículo 2.3.c de la Ley 1/2015, de 6 de febrero, de la Generalitat, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones.»
+
+<!-- ART:art-10 -->
+# Artículo 10.
+
+Se crea un nuevo título XV, «Tasas por servicios o utilización de espacios del Institut Valencià d’Art Modern (IVAM)», en el Texto refundido de la Ley de tasas de la Generalitat, aprobado por el Decreto legislativo 1/2005, de 25 de febrero, del Consell, con la siguiente redacción:
+
+«TÍTULO XV
+
+Tasas por servios o utilización de espacios del Institut Valencià d’Art Modern (IVAM)
+
+CAPÍTULO I
+
+Tasa por la utilización privativa de los espacios del IVAM
+
+Artículo 348. Hecho imponible.
+
+Constituye el hecho imponible de esta tasa la prestación por parte del IVAM de los siguientes servicios:
+
+a) Utilización del salón de actos del IVAM.
+
+b) Utilización del hall de la planta baja del IVAM.
+
+c) Utilización del hall de la segunda planta del IVAM.
+
+d) Utilización de la explanada del IVAM.
+
+Artículo 349. Sujetos pasivos.
+
+Son sujetos pasivos de esta tasa los usuarios de los espacios a los que se refiere el artículo anterior.
+
+Artículo 350. Exenciones y bonificaciones.
+
+1. Se hallan exentos del pago de esta tasa los organismos o entes pertenecientes al sector público de la Generalitat, entidades locales o del Estado.
+
+2. Tendrán una bonificación de hasta el 95% de la cuota líquida correspondiente por esta tasa, los usuarios que realicen actividades con una finalidad benéfica, social o de interés público, y realizada sin ánimo de lucro, previa solicitud a la Dirección General del IVAM y aceptación por su parte.
+
+Artículo 351. Tipos de gravamen.
+
+1. La tasa se exigirá conforme a lo dispuesto en el siguiente cuadro de tarifas:
+
+| Tarifa por espacio | Salón de actos – Euros | Hall principal – Euros | Hall segunda planta – Euros | Explanada – Euros |
+| --- | --- | --- | --- | --- |
+| Mínimo de 3 horas o fracción | 444,25 | 748,07 | 443,96 | 503,48 |
+| Cada hora adicional | 142,75 | 244,02 | 142,65 | 162,49 |
+| Media jornada | 614,69 | 1.045,10 | 6.14,28 | 698,60 |
+| Jornada completa (8 horas y media) | 1.229,38 | 2.090,19 | 1.228,56 | 1.397,20 |
+
+2. Las tarifas previstas en el apartado anterior incluyen: mobiliario y medios audiovisuales existentes en las salas, iluminación fija, guardarropía (en horario de museo), climatización, limpieza y seguridad.
+
+3. En el caso de la explanada la tarifa aplicable sólo incluye: iluminación fija, limpieza y seguridad
+
+4. Las tarifas por el uso del hall principal, el hall de la segunda planta o la explanada se podrán incrementar en la cuantía de los costes de seguridad.
+
+5. Fuera del horario del museo, las tarifas a aplicar serán las siguientes, con una duración mínima de 3 horas:
+
+| Tarifa por espacio fuera de horario habitual del museo | Salón de actos | Hall principal | Hall segunda planta | Explanada |
+| --- | --- | --- | --- | --- |
+| Mínimo de 3 horas o fracción | 512,25 €/hora | 816,06 €/hora | 511,95 €/hora | 571,47 €/hora |
+| Cada hora adicional. | 170,75 € | 272,02 € | 170,65 € | 190,49 € |
+
+Artículo 352. Coeficientes correctores.
+
+1. Sobre el importe que resulte de la aplicación de la tarifa regulada en el artículo 353 de esta ley, se aplicara el coeficiente regulado en el cuadro siguiente:
+
+| Concepto | Coeficiente |
+| --- | --- |
+| Por la relevancia cultural y conexión del acto o actividad con los fines propios del IVAM. | 0,50 |
+| Por la incidencia en la difusión pública de los valores culturales del IVAM. | 0,75 |
+| Por el carácter comercial de la actividad. | 1,50 |
+
+Artículo 353. Devengo y pago.
+
+1. La tasa se devengará en el momento en que comience la utilización efectiva de las instalaciones correspondientes. No obstante, su importe se exigirá por anticipado, en el momento en que se formalice la autorización del uso mediante contrato.
+
+2. El pago de la tasa se realizará mediante autoliquidación.
+
+3. El importe pagado se devolverá cuando la utilización o aprovechamiento no se realice por causas no imputables a los cesionarios obligados al pago
+
+Artículo 354. Fianzas y seguros.
+
+Atendiendo a la naturaleza del evento o actividad que se desarrolle en los espacios cedidos, así como al número de asistentes, el Institut Valencià d’Art Modern podrá exigir la constitución de un depósito en metálico (fianza) en cuantía suficiente para garantizar el pago de posibles desperfectos o la contratación de un seguro de responsabilidad civil con la cobertura que desde dirección se considere oportuna. El cumplimiento de esta obligación tendrá que acreditarse, al menos, con setenta y dos horas de antelación a la celebración del acto.
+
+Artículo 355. Formalización.
+
+1. El Institut Valencià d’Art Modern establecerá mediante contrato las condiciones de uso de los espacios, el aforo máximo permitido y cualquier otro aspecto de su utilización, con el fin de preservar la debida conservación de los fondos y las instalaciones, así como para determinar, en su caso, la cuantía de los gastos conexos a su utilización no integrados en la tasa. La cuantía exigible por la tasa se consignará expresamente en dicho convenio.
+
+2. La utilización de los espacios objeto de esta tasa por los peticionarios estará condicionada a las prioridades que establezca el IVAM al objeto de no interferir el desarrollo de su fin básico como institución cultural.
+
+CAPÍTULO II
+
+Tasa por el préstamo de obras del Institut Valencià d’Art Modern (IVAM)
+
+Artículo 356. Hecho imponible.
+
+Constituye el hecho imponible de esta tasa los préstamos de obras de arte por parte del Institut Valencià d’Art Modern.
+
+Artículo 357. Sujeto pasivo.
+
+Son sujetos pasivos de esta tasa los solicitantes de los servicios a los que se refiere el hecho imponible.
+
+Artículo 358. Exenciones y bonificaciones.
+
+1. Se hallan exentos del pago de esta tasa los organismos o instituciones públicas o privadas con las que el Institut Valencià d’Art Modern tenga establecido un acuerdo o convenio de intercambio de préstamos o servicios.
+
+2. Tendrán una bonificación de hasta el 95% de la cuantía de la tasa, los organismos o entes pertenecientes al sector público de la Generalitat, entidades locales o del Estado.
+
+Artículo 359. Tipos de gravamen.
+
+1. La tasa se exigirá conforme a lo dispuesto en el siguiente cuadro de tarifas:
+
+| Tipo de servicio | Importe (euros) |  |
+| --- | --- | --- |
+| 1 | Préstamos de obras | 300,00 |
+
+2. Las tarifas contempladas en el apartado anterior reflejan exclusivamente los gastos por gestión de préstamos y no incorporan cualquier otro gasto derivado de la preparación técnica de las obras, seguros, transporte, correos, etc., cuyo contenido se especificará en el documento que debe firmar el prestatario, denominado Condiciones de Préstamo de obras de arte del IVAM.
+
+Artículo 360. Devengo y pago.
+
+1. El devengo de la tasa se producirá en el mismo momento en que se autorice la solicitud de préstamo por parte del IVAM.
+
+2. El pago será exigible en el momento del devengo y se realizará mediante autoliquidación.
+
+CAPÍTULO III
+
+Tasa por la cesión de exposiciones del Institut Valencià d’Art Modern (IVAM)
+
+Artículo 361. Hecho imponible.
+
+Constituye el hecho imponible de esta tasa la cesión de exposiciones por parte del Institut Valencià d’Art Modern.
+
+Artículo 362. Sujeto pasivo.
+
+Son sujetos pasivos de esta tasa los solicitantes de los servicios a los que se refiere el hecho imponible.
+
+Artículo 363. Exenciones y bonificaciones.
+
+Se hallan exentos del pago de esta tasa los organismos o entes pertenecientes al sector público de la Generalitat, entidades locales o del Estado.
+
+Artículo 364. Tipos de gravamen.
+
+La tasa se exigirá conforme a lo dispuesto en el siguiente cuadro de tarifas:
+
+| Tipo de servicio | Importe (euros) |  |
+| --- | --- | --- |
+| 1 | Cesión de exposiciones | 30.600,00 |
+
+Artículo 365. Coeficientes correctores.
+
+1. Sobre el importe que resulte de la aplicación de la tarifa regulada en el artículo 366 de esta ley, se aplicara el coeficiente regulado en el cuadro siguiente:
+
+| Concepto | Coeficiente |
+| --- | --- |
+| Por obras que constituyen la exposición objeto de la cesión que no sean propiedad del IVAM | 0,70 |
+| Por la relevancia cultural y la conexión con los fines propios del IVAM | 0,50 |
+| Por la singularidad de las obras que constituyen la exposición objeto de la cesión, siempre que sean propiedad del IVAM | 1,40 |
+
+Artículo 366. Devengo y pago.
+
+1. El devengo de la tasa se producirá en el momento en que se formalice el contrato que regule la cesión de la exposición.
+
+2. El pago será exigible en el plazo establecido en el documento de liquidación de la tasa.
+
+CAPÍTULO IV
+
+Tasa por la explotación de las obras cuyos derechos de propiedad intelectual correspondan al Institut Valencià d’Art Modern (IVAM)
+
+Artículo 367. Hecho imponible.
+
+Constituye el hecho imponible de esta tasa la autorización para la explotación de las obras cuyos derechos de propiedad intelectual correspondan al IVAM en modalidad exclusiva.
+
+Artículo 368. Sujeto pasivo.
+
+Son sujetos pasivos de esta tasa las personas en cuyo favor se otorgue la autorización que constituye el hecho imponible.
+
+Artículo 369. Exenciones y bonificaciones.
+
+Está exenta del pago de esta tasa la autorización para la explotación de las obras cuyos derechos de propiedad intelectual correspondan al IVAM en modalidad exclusiva, siempre que esta actividad tenga una finalidad científico-docente o estrictamente cultural, realizada sin ánimo de lucro.
+
+Artículo 370. Tipos de gravamen.
+
+La tasa se exigirá conforme a lo dispuesto en el siguiente cuadro de tarifas:
+
+| Tipo de servicio | Importe (euros) |  |
+| --- | --- | --- |
+| 1 | Autorización para la explotación de las obras cuyos derechos de propiedad intelectual correspondan al IVAM en modalidad exclusiva: |  |
+| 1.1 | Para uso divulgativo o particular | 50,00 |
+| 1.2 | Para uso editorial o comercial | 210,00 |
+| 1.3 | Para uso publicitario | 300,00 |
+
+Artículo 371. Devengo y pago.
+
+1. La tasa se devengará cuando se conceda la autorización que constituye el hecho imponible.
+
+2. El pago será exigible en el momento del devengo y se realizará mediante autoliquidación.
+
+CAPÍTULO V
+
+Tasa por los servicios prestados por la biblioteca centro de documentación del Institut Valencià d’Art Modern
+
+Artículo 372. Hecho imponible.
+
+Constituye el hecho imponible de esta tasa la expedición del carnet de usuario de los fondos de la biblioteca centro de documentación del IVAM.
+
+Artículo 373. Sujeto pasivo.
+
+Son sujetos pasivos de esta tasa las personas que hagan uso de los servicios a los que se refiere el hecho imponible.
+
+Artículo 374. Exenciones y bonificaciones.
+
+1. Están exentos del pago de la tarifa:
+
+a) Los miembros de una familia numerosa de categoría especial.
+
+b) Los miembros de una familia monoparental de categoría especial.
+
+2. Disfrutarán de una bonificación del 50 por 100 de la cuota de la tarifa:
+
+a) Los miembros de una familia numerosa de categoría general.
+
+b) Los miembros de una familia monoparental de categoría general.
+
+Artículo 375. Tipos de gravamen.
+
+1. La tasa se exigirá conforme a lo dispuesto en el siguiente cuadro de tarifas:
+
+| Tipo de servicio | Importe (euros) |  |
+| --- | --- | --- |
+| 1 | Carnet de biblioteca IVAM | 5,00 |
+
+Artículo 376. Devengo y pago.
+
+La tasa se devengará cuando se preste el correspondiente servicio, haciéndose efectiva en dicho momento mediante autoliquidación.»

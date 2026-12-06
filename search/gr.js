@@ -6307,6 +6307,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección de derechos de terceros."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-40",
+      "Artículo 40. Recogida y tratamiento de datos."
     ]
   ],
   "gravemente": [
@@ -13039,6 +13045,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-36",
       "Artículo 36. Normas en materia de publicidad."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grabar": [
@@ -16873,6 +16885,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
     ]
   ],
   "gratificaciones": [
@@ -21129,6 +21147,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-42",
       "Artículo 42. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-61",
+      "Artículo 61. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-40",
+      "Artículo 40. Protección de la infancia y de la adolesce"
     ]
   ],
   "graduaran": [
@@ -21839,6 +21869,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-68",
       "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title3",
+      "art-23",
+      "Artículo 23. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen sancionador derivado de plantacione"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-31",
+      "Artículo 31. Graduación y reducción de las sanciones."
     ]
   ],
   "grandes": [
@@ -23637,6 +23691,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-16",
       "Artículo 16. Impulso y seguimiento de los informes y re"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "gravamen": [
@@ -24751,6 +24811,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-15",
       "Artículo 15. Conservación de los datos generados por la"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-40",
+      "Artículo 40. Recogida y tratamiento de datos."
     ]
   ],
   "gracias": [
@@ -30855,6 +30921,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-24",
+      "Artículo 24. Potestades de la Agencia."
     ]
   ],
   "gravados": [
@@ -32395,6 +32467,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-63",
       "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "grano": [
@@ -33413,6 +33491,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-21",
       "Artículo 21. Transmisión."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title2",
+      "art-15",
+      "Artículo 15. Exacción del Impuesto sobre las actividade"
     ]
   ],
   "gravado": [
@@ -37757,6 +37841,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-49",
       "Artículo 49. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del impuesto."
     ]
   ],
   "gravimetrica": [
@@ -38475,6 +38565,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-39",
       "Artículo 39. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-6",
+      "Artículo 6. Educación en integridad y ética públicas."
     ]
   ],
   "granjas": [
@@ -43067,6 +43163,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
     ]
   ],
   "graciosa": [
@@ -43875,6 +43977,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "gramanet": [
@@ -45013,6 +45121,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-46",
       "Artículo 46. Sanciones."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-69",
+      "Artículo 69. Sanciones disciplinarias en el ámbito doce"
     ]
   ],
   "grabo": [
@@ -45277,6 +45391,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-10",
+      "Artículo 10. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema Público de Servicios Sociales de An"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-45",
+      "Artículo 45. Modelo básico de intervención."
     ]
   ],
   "grupaje": [
@@ -45813,6 +45969,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-71",
       "Artículo 71. Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-27",
+      "Artículo 27. Servicios sociales comunitarios."
     ]
   ],
   "grafes": [
@@ -48097,6 +48265,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd224": [
@@ -48105,6 +48279,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd177": [
@@ -48113,6 +48293,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd951": [
@@ -48121,6 +48307,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd252": [
@@ -48129,6 +48321,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd482": [
@@ -48137,6 +48335,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd308": [
@@ -48145,6 +48349,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd198": [
@@ -48153,6 +48363,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd633": [
@@ -48161,6 +48377,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd163": [
@@ -48169,6 +48391,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd541": [
@@ -48177,6 +48405,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd162": [
@@ -48185,6 +48419,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd120": [
@@ -48193,6 +48433,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd160": [
@@ -48201,6 +48447,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd607": [
@@ -48209,6 +48461,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd681": [
@@ -48217,6 +48475,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd609": [
@@ -48225,6 +48489,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd445": [
@@ -48233,6 +48503,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd057": [
@@ -48241,6 +48517,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd261": [
@@ -48249,6 +48531,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd861": [
@@ -48257,6 +48545,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd280": [
@@ -48265,6 +48559,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd740": [
@@ -48273,6 +48573,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd588": [
@@ -48281,6 +48587,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd220": [
@@ -48289,6 +48601,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd043": [
@@ -48297,6 +48615,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd511": [
@@ -48305,6 +48629,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd054": [
@@ -48313,6 +48643,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd279": [
@@ -48321,6 +48657,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd005": [
@@ -48329,6 +48671,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd173": [
@@ -48337,6 +48685,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd134": [
@@ -48345,6 +48699,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd863": [
@@ -48353,6 +48713,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd755": [
@@ -48361,6 +48727,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd200": [
@@ -48369,6 +48741,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd041": [
@@ -48377,6 +48755,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd346": [
@@ -48385,6 +48769,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd694": [
@@ -48393,6 +48783,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd841": [
@@ -48401,6 +48797,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd191": [
@@ -48409,6 +48811,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd135": [
@@ -48417,6 +48825,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd363": [
@@ -48425,6 +48839,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd424": [
@@ -48433,6 +48853,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd193": [
@@ -48441,6 +48867,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd385": [
@@ -48449,6 +48881,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd690": [
@@ -48457,6 +48895,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd260": [
@@ -48465,6 +48909,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd634": [
@@ -48473,6 +48923,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd481": [
@@ -48481,6 +48937,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd169": [
@@ -48489,6 +48951,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd023": [
@@ -48497,6 +48965,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd722": [
@@ -48505,6 +48979,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd201": [
@@ -48513,6 +48993,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd024": [
@@ -48521,6 +49007,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd113": [
@@ -48529,6 +49021,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd382": [
@@ -48537,6 +49035,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd546": [
@@ -48545,6 +49049,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd141": [
@@ -48553,6 +49063,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd302": [
@@ -48561,6 +49077,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd444": [
@@ -48569,6 +49091,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd242": [
@@ -48577,6 +49105,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd593": [
@@ -48585,6 +49119,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd240": [
@@ -48593,6 +49133,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd243": [
@@ -48601,6 +49147,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd720": [
@@ -48609,6 +49161,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd910": [
@@ -48617,6 +49175,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd662": [
@@ -48625,6 +49189,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd422": [
@@ -48633,6 +49203,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd140": [
@@ -48641,6 +49217,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd774": [
@@ -48649,6 +49231,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd608": [
@@ -48657,6 +49245,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd248": [
@@ -48665,6 +49259,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd227": [
@@ -48673,6 +49273,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd466": [
@@ -48681,6 +49287,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd426": [
@@ -48697,6 +49309,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd710": [
@@ -48705,6 +49323,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd042": [
@@ -48713,6 +49337,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd483": [
@@ -48721,6 +49351,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd791": [
@@ -48729,6 +49365,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd247": [
@@ -48737,6 +49379,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd320": [
@@ -48745,6 +49393,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd650": [
@@ -48753,6 +49407,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd850": [
@@ -48761,6 +49421,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd131": [
@@ -48769,6 +49435,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd461": [
@@ -48777,6 +49449,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd246": [
@@ -48785,6 +49463,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd305": [
@@ -48793,6 +49477,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd170": [
@@ -48801,6 +49491,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd263": [
@@ -48809,6 +49505,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd040": [
@@ -48817,6 +49519,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd230": [
@@ -48833,6 +49541,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd048": [
@@ -48841,6 +49555,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd253": [
@@ -48849,6 +49569,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd221": [
@@ -48857,6 +49583,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd309": [
@@ -48865,6 +49597,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd447": [
@@ -48873,6 +49611,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd544": [
@@ -48881,6 +49625,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd281": [
@@ -48889,6 +49639,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd059": [
@@ -48905,6 +49661,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd197": [
@@ -48913,6 +49675,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd623": [
@@ -48921,6 +49689,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd004": [
@@ -48929,6 +49703,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd342": [
@@ -48937,6 +49717,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd817": [
@@ -48953,6 +49739,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd696": [
@@ -48969,6 +49761,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd566": [
@@ -48977,6 +49775,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd691": [
@@ -48985,6 +49789,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd166": [
@@ -48993,6 +49803,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd711": [
@@ -49001,6 +49817,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd310": [
@@ -49009,6 +49831,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd812": [
@@ -49017,6 +49845,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd145": [
@@ -49033,6 +49867,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd425": [
@@ -49041,6 +49881,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd427": [
@@ -49057,6 +49903,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd626": [
@@ -49065,6 +49917,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd752": [
@@ -49073,6 +49931,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd759": [
@@ -49081,6 +49945,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd181": [
@@ -49097,6 +49967,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd110": [
@@ -49105,6 +49981,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd813": [
@@ -49113,6 +49995,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd341": [
@@ -49121,6 +50009,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd143": [
@@ -49129,6 +50023,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd560": [
@@ -49137,6 +50037,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd095": [
@@ -49145,6 +50051,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd443": [
@@ -49153,6 +50065,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd563": [
@@ -49161,6 +50079,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd070": [
@@ -49169,6 +50093,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd133": [
@@ -49177,6 +50107,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd316": [
@@ -49185,6 +50121,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd132": [
@@ -49193,6 +50135,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd232": [
@@ -49209,6 +50157,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd073": [
@@ -49217,6 +50171,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd231": [
@@ -49233,6 +50193,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd625": [
@@ -49241,6 +50207,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd251": [
@@ -49249,6 +50221,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd225": [
@@ -49257,6 +50235,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd136": [
@@ -49265,6 +50249,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd794": [
@@ -49281,6 +50271,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd565": [
@@ -49289,6 +50285,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd462": [
@@ -49297,6 +50299,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd614": [
@@ -49305,6 +50313,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd401": [
@@ -49313,6 +50327,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd811": [
@@ -49321,6 +50341,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd262": [
@@ -49329,6 +50355,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd114": [
@@ -49337,6 +50369,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd463": [
@@ -49345,6 +50383,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd167": [
@@ -49353,6 +50397,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd176": [
@@ -49361,6 +50411,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd692": [
@@ -49369,6 +50425,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd115": [
@@ -49377,6 +50439,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd344": [
@@ -49385,6 +50453,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd470": [
@@ -49401,6 +50475,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd249": [
@@ -49409,6 +50489,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd581": [
@@ -49417,6 +50503,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd640": [
@@ -49425,6 +50517,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd020": [
@@ -49433,6 +50531,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd192": [
@@ -49441,6 +50545,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd026": [
@@ -49449,6 +50559,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd199": [
@@ -49457,6 +50573,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd383": [
@@ -49465,6 +50587,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd403": [
@@ -49473,6 +50601,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd621": [
@@ -49481,6 +50615,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd631": [
@@ -49489,6 +50629,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd754": [
@@ -49497,6 +50643,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd161": [
@@ -49505,6 +50657,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd226": [
@@ -49513,6 +50671,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd930": [
@@ -49521,6 +50685,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd165": [
@@ -49529,6 +50699,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd772": [
@@ -49537,6 +50713,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd583": [
@@ -49545,6 +50727,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd380": [
@@ -49553,6 +50741,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd545": [
@@ -49561,6 +50755,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd518": [
@@ -49569,6 +50769,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd630": [
@@ -49577,6 +50783,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd234": [
@@ -49593,6 +50805,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd190": [
@@ -49601,6 +50819,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd421": [
@@ -49609,6 +50833,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd510": [
@@ -49617,6 +50847,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd322": [
@@ -49633,6 +50869,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd500": [
@@ -49641,6 +50883,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd513": [
@@ -49649,6 +50897,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd950": [
@@ -49657,6 +50911,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd175": [
@@ -49665,6 +50925,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd760": [
@@ -49673,6 +50939,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd315": [
@@ -49681,6 +50953,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd724": [
@@ -49689,6 +50967,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd758": [
@@ -49697,6 +50981,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd622": [
@@ -49705,6 +50995,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd519": [
@@ -49713,6 +51009,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd721": [
@@ -49721,6 +51023,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd111": [
@@ -49729,6 +51037,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd542": [
@@ -49737,6 +51051,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd751": [
@@ -49745,6 +51065,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd660": [
@@ -49753,6 +51079,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd892": [
@@ -49761,6 +51093,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd810": [
@@ -49777,6 +51115,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd530": [
@@ -49785,6 +51129,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd182": [
@@ -49801,6 +51151,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd053": [
@@ -49809,6 +51165,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd204": [
@@ -49817,6 +51179,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd842": [
@@ -49825,6 +51193,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd050": [
@@ -49833,6 +51207,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd351": [
@@ -49841,6 +51221,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd484": [
@@ -49849,6 +51235,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd893": [
@@ -49857,6 +51249,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd757": [
@@ -49865,6 +51263,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd207": [
@@ -49873,6 +51277,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd284": [
@@ -49881,6 +51291,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd602": [
@@ -49889,6 +51305,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd121": [
@@ -49897,6 +51319,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd144": [
@@ -49905,6 +51333,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd142": [
@@ -49913,6 +51347,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd056": [
@@ -49921,6 +51361,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd384": [
@@ -49929,6 +51375,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd815": [
@@ -49937,6 +51389,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd044": [
@@ -49945,6 +51403,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd423": [
@@ -49953,6 +51417,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd591": [
@@ -49961,6 +51431,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd180": [
@@ -49969,6 +51445,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd860": [
@@ -49977,6 +51459,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd651": [
@@ -49985,6 +51473,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd843": [
@@ -49993,6 +51487,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd639": [
@@ -50001,6 +51501,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd229": [
@@ -50009,6 +51515,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd051": [
@@ -50017,6 +51529,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd283": [
@@ -50025,6 +51543,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd254": [
@@ -50033,6 +51557,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd090": [
@@ -50041,6 +51571,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd442": [
@@ -50049,6 +51585,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd364": [
@@ -50057,6 +51599,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd089": [
@@ -50065,6 +51613,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd080": [
@@ -50073,6 +51627,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd244": [
@@ -50081,6 +51641,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd773": [
@@ -50089,6 +51655,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd138": [
@@ -50097,6 +51669,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd862": [
@@ -50105,6 +51683,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd343": [
@@ -50113,6 +51697,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd612": [
@@ -50121,6 +51711,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd661": [
@@ -50129,6 +51725,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd680": [
@@ -50137,6 +51739,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd022": [
@@ -50145,6 +51753,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd222": [
@@ -50153,6 +51767,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd636": [
@@ -50161,6 +51781,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd321": [
@@ -50169,6 +51795,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd540": [
@@ -50177,6 +51809,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd052": [
@@ -50185,6 +51823,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd613": [
@@ -50193,6 +51837,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd093": [
@@ -50201,6 +51851,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd756": [
@@ -50209,6 +51865,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd405": [
@@ -50217,6 +51879,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd441": [
@@ -50225,6 +51893,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd894": [
@@ -50233,6 +51907,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd223": [
@@ -50241,6 +51921,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd082": [
@@ -50249,6 +51935,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd564": [
@@ -50257,6 +51949,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd": [
@@ -50265,6 +51963,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd792": [
@@ -50281,6 +51985,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd314": [
@@ -50289,6 +51999,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd233": [
@@ -50305,6 +52021,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd174": [
@@ -50313,6 +52035,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd282": [
@@ -50321,6 +52049,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd097": [
@@ -50329,6 +52063,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd501": [
@@ -50337,6 +52077,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd816": [
@@ -50345,6 +52091,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd517": [
@@ -50353,6 +52105,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd663": [
@@ -50361,6 +52119,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd912": [
@@ -50369,6 +52133,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd301": [
@@ -50377,6 +52147,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd312": [
@@ -50385,6 +52161,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd512": [
@@ -50393,6 +52175,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd952": [
@@ -50401,6 +52189,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd137": [
@@ -50409,6 +52203,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd021": [
@@ -50417,6 +52217,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd058": [
@@ -50425,6 +52231,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd793": [
@@ -50441,6 +52253,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd695": [
@@ -50457,6 +52275,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd046": [
@@ -50465,6 +52289,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd092": [
@@ -50473,6 +52303,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd589": [
@@ -50481,6 +52317,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd776": [
@@ -50489,6 +52331,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd171": [
@@ -50497,6 +52345,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd750": [
@@ -50505,6 +52359,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd775": [
@@ -50513,6 +52373,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd045": [
@@ -50521,6 +52387,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd770": [
@@ -50529,6 +52401,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd404": [
@@ -50537,6 +52415,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd313": [
@@ -50545,6 +52429,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd446": [
@@ -50553,6 +52443,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd203": [
@@ -50561,6 +52457,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd844": [
@@ -50569,6 +52471,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd130": [
@@ -50577,6 +52485,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd468": [
@@ -50585,6 +52499,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd303": [
@@ -50593,6 +52513,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd362": [
@@ -50601,6 +52527,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd460": [
@@ -50609,6 +52541,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd531": [
@@ -50617,6 +52555,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd381": [
@@ -50625,6 +52569,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd580": [
@@ -50633,6 +52583,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd264": [
@@ -50641,6 +52597,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd196": [
@@ -50649,6 +52611,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd228": [
@@ -50657,6 +52625,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd010": [
@@ -50673,6 +52647,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd603": [
@@ -50681,6 +52661,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd480": [
@@ -50689,6 +52675,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd469": [
@@ -50713,6 +52705,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd361": [
@@ -50721,6 +52719,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd420": [
@@ -50729,6 +52733,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd611": [
@@ -50737,6 +52747,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd098": [
@@ -50745,6 +52761,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grd561": [
@@ -50753,6 +52775,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "grunwald": [

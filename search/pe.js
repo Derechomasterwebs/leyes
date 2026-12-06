@@ -54575,6 +54575,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-14",
       "Artículo 14. Variables a utilizar en el cálculo de los "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "pesaje": [
@@ -55725,6 +55731,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-34",
+      "Artículo 34. Obligaciones de los titulares de los estab"
     ]
   ],
   "pequenas": [
@@ -64453,6 +64465,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión directa."
     ]
   ],
   "persigue": [
@@ -65109,6 +65127,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "permanentes": [
@@ -69319,6 +69349,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title7",
+      "art-37",
+      "Artículo 37. Atención en supuestos de penas de privació"
     ]
   ],
   "pescadores": [
@@ -80997,6 +81033,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8",
       "Artículo 8. Complementos de carrera profesional."
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y efectos de los acuerdos de "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title9",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title20",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "percibida": [
@@ -84957,6 +85011,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-29",
       "Artículo 29. Régimen de protección."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title6",
+      "art-122",
+      "Artículo 122. Exigibilidad de las aportaciones a las pe"
     ]
   ],
   "perpetuacion": [
@@ -85013,6 +85073,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-28",
       "Artículo 28. Campañas de sensibilización, acompañamient"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-33",
+      "Artículo 33. Funciones de los servicios sociales especi"
     ]
   ],
   "perciba": [
@@ -86307,6 +86379,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-57",
       "Artículo 57. Relación con la administración local."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-87",
+      "Artículo 87. Requerimientos de la Administración autonó"
     ]
   ],
   "percibiendo": [
@@ -101861,6 +101939,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-15",
       "Artículo 15. Resultados del ejercicio."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción del derecho a la prestación."
     ]
   ],
   "perseguiran": [
@@ -102013,6 +102097,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-119",
       "Artículo 119. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "pertenecido": [
@@ -103551,6 +103641,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-14",
       "Artículo 14. Realización de pruebas diagnósticas."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-40",
+      "Artículo 40. Concepto y tipología de las prestaciones d"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías procedimentales."
     ]
   ],
   "penalidad": [
@@ -114847,6 +114949,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-39",
       "Artículo 39. Negativa a colaborar."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-24",
+      "Artículo 24. Potestades de la Agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-6",
+      "Artículo 6. Potestades de investigación e inspección."
     ]
   ],
   "pequena": [
@@ -116853,6 +116967,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-48",
       "Artículo 48. Teatros como salas de exhibición cinematog"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "penitenciario": [
@@ -131315,6 +131447,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Plazo máximo para la resolución de procedim"
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-12",
+      "Artículo 12. Inspección y control."
     ]
   ],
   "personificados": [
@@ -134523,6 +134661,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección de la infancia y adolescencia."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-65",
+      "Artículo 65. Multas coercitivas."
     ]
   ],
   "peticionario": [
@@ -137785,6 +137929,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-112",
       "Artículo 112. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "pesada": [
@@ -140683,6 +140833,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
     ]
   ],
   "perfumes": [
@@ -141073,6 +141229,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección y cesión de datos."
     ]
   ],
   "petroleos": [
@@ -145167,6 +145329,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "peligrosidad": [
@@ -146739,6 +146907,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-39",
       "Artículo 39. Bases de selección."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title2",
+      "art-2",
+      "Artículo 2. Titulares del derecho."
     ]
   ],
   "perjudicada": [
@@ -147185,6 +147359,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-17",
       "Artículo 17. Derechos y deberes de las entidades de vol"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-42",
+      "Artículo 42. Tutela judicial y administrativa del derec"
     ]
   ],
   "permanencias": [
@@ -147663,6 +147843,48 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-23",
       "Artículo 23. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-6",
+      "Artículo 6. Unidad perceptora, unidad familiar y núcleo"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-7",
+      "Artículo 7. Cuantías."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-10",
+      "Artículo 10. Ingresos no computables de la unidad famil"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción del derecho a la prestación."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-27",
+      "Artículo 27. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-34",
+      "Artículo 34. Disposiciones generales."
     ]
   ],
   "perspectivas": [
@@ -154789,6 +155011,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-42",
+      "Artículo 42. Tácticas operativas y movilización de recu"
     ]
   ],
   "perderan": [
@@ -157001,6 +157229,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-42",
       "Artículo 42. Régimen de permutas."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-15",
+      "Artículo 15. Del Secretario o Secretaria General."
     ]
   ],
   "perciben": [
@@ -161745,6 +161979,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "perturben": [
@@ -162473,6 +162713,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "pecuniario": [
@@ -162853,6 +163105,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-85",
+      "Artículo 85. Sanciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-54",
+      "Artículo 54. Sanciones pecuniarias."
     ]
   ],
   "peligrosos": [
@@ -169131,6 +169395,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-16",
       "Artículo 16. Estructuras orgánicas y funcionales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "permeabilidad": [
@@ -169340,6 +169610,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
@@ -173485,6 +173761,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-24",
       "Artículo 24. Medidas aplicables en nivel de alerta 1."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto de activos no productivos."
     ]
   ],
   "percebeiros": [
@@ -177089,6 +177371,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-47",
       "Artículo 47. Cierre provisional."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-59",
+      "Artículo 59. Examen de la situación patrimonial de las "
     ]
   ],
   "persistiere": [
@@ -180327,6 +180615,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "perimetral": [
@@ -181107,6 +181401,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del artículo 30 de la Ley 23/"
     ]
   ],
   "penalice": [
@@ -183033,6 +183333,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-28",
       "Artículo 28. Principios de la orientación dentro del ap"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas usuarias de centr"
     ]
   ],
   "permitirle": [
@@ -185203,6 +185509,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-11",
       "Artículo 11. Derivación y seguimiento en las unidades d"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-19",
+      "Artículo 19. Formación del personal sanitario."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "perinatal": [
@@ -185307,6 +185631,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "pediatra": [
@@ -186171,6 +186501,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "petrolifero": [
@@ -186517,6 +186853,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Ejercicio profesional y colegiación."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "perpetrarlas": [
@@ -187697,6 +188039,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-64",
       "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title5",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title5",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "peritajes": [
@@ -188749,6 +189103,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-6",
       "Artículo 6. Abono de las Ayudas de Emergencia de las En"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-17",
+      "Artículo 17. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificaciones."
     ]
   ],
   "pecuniarios": [
@@ -189741,6 +190119,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "peatones": [
@@ -190451,6 +190835,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "permeables": [
@@ -192323,6 +192713,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-2017-494",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas para reforzar la cobertura."
     ]
   ],
   "penadas": [
@@ -192963,6 +193359,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-9",
       "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-11",
+      "Artículo 11. Del Consejo Valenciano de la Innovación."
     ]
   ],
   "pelagicas": [
@@ -196467,6 +196869,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-66",
       "Artículo 66. Transporte y suelta de piezas de caza viva"
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Usos de los senderos."
     ]
   ],
   "pertrecho": [
@@ -203779,6 +204187,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "pelvica": [
@@ -203799,6 +204219,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "pepinillos": [
@@ -204135,6 +204561,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-43",
       "Artículo 43. Permuta."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-56",
+      "Artículo 56. Permuta de puestos."
     ]
   ],
   "penosos": [
@@ -204505,6 +204937,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "pediatricos": [
@@ -205199,6 +205643,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "penafort": [
@@ -205867,6 +206317,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipo de gravamen aplicable a los juegos me"
     ]
   ],
   "perseguirla": [
@@ -206427,6 +206889,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-92",
       "Artículo 92. Condiciones mínimas del procedimiento."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-42",
+      "Artículo 42. Tácticas operativas y movilización de recu"
     ]
   ],
   "permutarlos": [
@@ -208231,6 +208699,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "permutadas": [
@@ -208755,6 +209229,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "perdices": [
@@ -208811,6 +209291,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "peru": [
@@ -209825,6 +210311,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-75",
+      "Artículo 75. Responsables."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "petromyzon": [
@@ -210763,6 +211261,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-38",
       "Artículo 38. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-36",
+      "Artículo 36. Medidas en el ámbito de la Cooperación Int"
     ]
   ],
   "perviva": [
@@ -210815,6 +211319,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pelaje": [
@@ -211627,6 +212137,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-37",
       "Artículo 37. Del nombramiento, principios, incompatibil"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-8",
+      "Artículo 8. Confidencialidad."
     ]
   ],
   "perma": [
@@ -211707,6 +212223,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "percibiesen": [
@@ -212051,6 +212573,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pelvis": [
@@ -212065,6 +212599,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "peptica": [
@@ -212073,6 +212619,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "periotoneal": [
@@ -212105,6 +212657,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pelvico": [
@@ -212159,6 +212717,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "peptido": [
@@ -213903,6 +214467,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores y directrices de las po"
+    ]
+  ],
+  "peregrinos": [
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Usos de los senderos."
+    ]
+  ],
+  "periglaciares": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "percutaneos": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

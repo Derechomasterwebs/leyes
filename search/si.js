@@ -17241,6 +17241,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-39",
+      "Artículo 39. Protección del consumidor y usuario."
     ]
   ],
   "significar": [
@@ -21041,6 +21047,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-39",
       "Artículo 39. De las tarifas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "sitio": [
@@ -36353,6 +36365,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
     ]
   ],
   "sindicato": [
@@ -37317,6 +37335,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-139",
       "Artículo 139. Atribuciones del Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title29",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "sigilo": [
@@ -45217,6 +45241,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Operaciones con terceros."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-44",
+      "Artículo 44. Código de conducta."
     ]
   ],
   "similares": [
@@ -53201,6 +53231,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-22",
       "Artículo 22. Memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "simple": [
@@ -56273,6 +56315,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-16",
       "Artículo 16. Impulso y seguimiento de los informes y re"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-5",
+      "Artículo 5. Delimitación de funciones y colaboración."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title4",
+      "art-22",
+      "Artículo 22. Memoria anual."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
     ]
   ],
   "sindica": [
@@ -59133,6 +59205,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-62",
       "Artículo 62. El fondo de educación y promoción del coop"
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
     ]
   ],
   "simplificados": [
@@ -59693,6 +59771,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-40",
       "Artículo 40. Mesas de Contratación en los procedimiento"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a servicios de la Administración."
     ]
   ],
   "significativos": [
@@ -61967,6 +62051,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "significativo": [
@@ -67747,6 +67837,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-21",
       "Artículo 21. Cambio de titularidad."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "siga": [
@@ -69455,6 +69551,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-30",
       "Artículo 30. Incentivos del personal docente en investi"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "signifiquen": [
@@ -70293,6 +70401,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-7",
+      "Artículo 7. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title28",
+      "art-90",
+      "Artículo 90. Creación de la Autoridad de Transporte Met"
     ]
   ],
   "siembra": [
@@ -71523,6 +71643,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-37",
       "Artículo 37. Inicio de los servicios interurbanos de ta"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de accesibilidad en la edifica"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas de acción positiva en la edificaci"
     ]
   ],
   "sintetizar": [
@@ -72337,6 +72469,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-20",
       "Artículo 20. Lugares e itinerarios de la memoria democr"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-8",
+      "Artículo 8. Mejora de la coordinación del Sistema Estad"
     ]
   ],
   "simbologia": [
@@ -74631,6 +74775,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-39",
       "Artículo 39. El concurso."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-30",
+      "Artículo 30. Plantilla y relación de puestos de trabajo"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-53",
+      "Artículo 53. El concurso."
     ]
   ],
   "singularizada": [
@@ -75403,6 +75559,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-82",
+      "Artículo 82. Sostenibilidad del Sistema Público de Serv"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-6",
+      "Artículo 6. Potenciación de la integración de la inform"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos de inclusión de actuaciones est"
     ]
   ],
   "situen": [
@@ -76029,6 +76209,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-15",
       "Artículo 15. Lugares en los que se restringe el consumo"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción del derecho a la prestación."
     ]
   ],
   "simplificada": [
@@ -77071,6 +77257,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-60",
       "Artículo 60. Segunda actividad por disminución de las a"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "sientan": [
@@ -77339,6 +77537,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "sismicidad": [
@@ -77368,6 +77572,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -77466,6 +77682,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -78235,6 +78457,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-21",
       "Artículo 21. Coeficientes de participación y régimen de"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-98",
+      "Artículo 98. Libertad de prestación de servicios social"
     ]
   ],
   "significa": [
@@ -79169,6 +79397,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-18",
       "Artículo 18. Responsabilidad y obligaciones de las pers"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "sistemica": [
@@ -80235,6 +80481,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-17",
       "Artículo 17. Los programas de acción voluntaria."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-24",
+      "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
     ]
   ],
   "simplificara": [
@@ -81683,6 +81935,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-81",
       "Artículo 81. Condiciones de las estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "siguio": [
@@ -85801,6 +86059,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-23",
       "Artículo 23. Cultura e historia de la actividad física "
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y naturaleza."
     ]
   ],
   "sistematicas": [
@@ -87943,6 +88207,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "sigla": [
@@ -89147,6 +89417,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-15",
       "Artículo 15. Reparación por daños en vehículos."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-36",
+      "Artículo 36. Recuperación del tejido socio-económico."
     ]
   ],
   "sialp": [
@@ -89801,6 +90077,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-26",
       "Artículo 26. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de accesibilidad en los espaci"
     ]
   ],
   "sistematizar": [
@@ -89911,6 +90193,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-104",
       "Artículo 104. Principios de actuación de los centros."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-14",
+      "Artículo 14. Observatorio de la Accesibilidad en la Reg"
     ]
   ],
   "simultanee": [
@@ -90205,6 +90493,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "sistematicidad": [
@@ -91353,6 +91647,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-43",
       "Artículo 43. Competencias del Centro Coordinador de Eme"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-4",
+      "Artículo 4. Deberes generales."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-13",
+      "Artículo 13. Municipios."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-19",
+      "Artículo 19. Acciones preventivas."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-23",
+      "Artículo 23. Preparación de la autoprotección."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "sidere": [
@@ -91459,6 +91783,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-39",
       "Artículo 39. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición."
     ]
   ],
   "simplificando": [
@@ -91987,6 +92317,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-15",
       "Artículo 15. Prevención."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-24",
+      "Artículo 24. Autoprotección en la enseñanza."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "sitas": [
@@ -92091,6 +92433,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-42",
       "Artículo 42. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-30",
+      "Artículo 30. Educación Universitaria."
     ]
   ],
   "sinergicas": [
@@ -93203,6 +93551,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema sanitario público de A"
     ]
   ],
   "silicio": [
@@ -93587,6 +93941,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-104",
       "Artículo 104. Concepto."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "sig": [
@@ -95165,6 +95543,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho al tratamiento del dolor y cualqui"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a los cuidados paliativos integral"
     ]
   ],
   "sintomatico": [
@@ -98347,6 +98737,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "sincope": [
@@ -98355,6 +98751,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "simpatica": [
@@ -98387,6 +98789,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "sinovectomia": [
@@ -98411,6 +98819,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "single": [
@@ -98649,6 +99063,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-72",
       "Artículo 72. Tramitación de Planes Parciales, Planes Es"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-49",
+      "Artículo 49. Modificación de la Ley 5/2006, de 2 de may"
     ]
   ],
   "siluetas": [
@@ -99551,6 +99971,22 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones en materia de publicidad activ"
+    ]
+  ],
+  "silicea": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "simultaneadas": [
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
     ]
   ]
 };

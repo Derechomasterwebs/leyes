@@ -54,5 +54,13 @@ window.BOE_SEARCH_SHARDS["g2"] = {
       "art-4",
       "Artículo 4. Donaciones para apoyo frente al COVID-19."
     ]
+  ],
+  "g20210a": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
   ]
 };

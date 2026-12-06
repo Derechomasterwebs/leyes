@@ -12515,6 +12515,78 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-46",
+      "Artículo 46. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-82",
+      "Artículo 82. Potestad sancionadora y régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-87",
+      "Artículo 87. Requerimientos de la Administración autonó"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de accesibilidad a edificacione"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas contra la discriminación y de acci"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-20",
+      "Artículo 20. Creación del Consejo Asesor Regional de Ac"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos de accesibilidad."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de accesibilidad en los espaci"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas de acción positiva en la edificaci"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
     ]
   ],
   "url": [
@@ -13407,6 +13479,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "urbanas": [
@@ -15483,6 +15567,48 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-15",
       "Artículo 15. Conservación de los datos generados por la"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-69",
+      "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-70",
+      "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-71",
+      "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias de los s"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-35",
+      "Artículo 35. Atención a las urgencias y emergencias soc"
     ]
   ],
   "urbanizado": [
@@ -18971,6 +19097,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "urda": [
@@ -20091,6 +20223,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "urinario": [
@@ -20111,6 +20249,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "urea": [
@@ -20375,6 +20519,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-28",
       "Artículo 28. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-18",
+      "Artículo 18. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "urologia": [
@@ -20419,6 +20575,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "urbaniza": [
@@ -20449,6 +20611,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "urodinamico": [
@@ -20487,6 +20655,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-17",
       "Artículo 17. Atención sanitaria en el ámbito de la salu"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "uretrografia": [
@@ -20495,6 +20669,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "uretral": [
@@ -20559,6 +20739,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "urato": [

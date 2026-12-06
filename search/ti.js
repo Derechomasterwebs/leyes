@@ -15683,6 +15683,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-5",
       "Artículo 5. Profesiones reguladas en el ámbito del depo"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesiones reguladas del deporte."
     ]
   ],
   "tipificacion": [
@@ -16905,6 +16911,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-65",
       "Artículo 65. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimiento."
     ]
   ],
   "tipificar": [
@@ -17913,6 +17925,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "tiendas": [
@@ -18443,6 +18461,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-61",
       "Artículo 61. Actividades de tiempo libre."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "tiendan": [
@@ -19117,6 +19147,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "ticu": [
@@ -21379,6 +21427,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "tipicos": [
@@ -28225,6 +28279,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-28",
+      "Artículo 28. Condecoraciones y distinciones."
     ]
   ],
   "tipologicas": [
@@ -28901,6 +28961,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title6",
+      "art-25",
+      "Artículo 25. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title6",
+      "art-26",
+      "Artículo 26. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
     ]
   ],
   "titularidades": [
@@ -30523,6 +30601,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-9",
       "Artículo 9. Armamento y medios materiales."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-60",
+      "Artículo 60. Acreditaciones profesionales."
     ]
   ],
   "titeres": [
@@ -31156,6 +31240,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
     ],
     [
       "BOE-A-2019-7281",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2017-10294",
       "title1",
       "art-12",
       "Artículo 12. Régimen sancionador."
@@ -32605,6 +32695,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-5",
       "Artículo 5. Declaración responsable."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones leves."
     ]
   ],
   "tirfaa": [
@@ -32707,6 +32803,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "tiroideos": [
@@ -33055,6 +33157,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-60",
       "Artículo 60. Instrumentos de protección de Áreas Patrim"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 7/2004, de 18 de oc"
     ]
   ],
   "tica": [
@@ -33215,6 +33323,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "tibial": [
@@ -33287,6 +33401,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "tiroglobulina": [
@@ -33603,6 +33723,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-93",
       "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "tirones": [
@@ -33627,6 +33753,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "tireogloso": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

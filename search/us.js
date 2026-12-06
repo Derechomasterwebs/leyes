@@ -5539,6 +5539,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-44",
+      "Artículo 44. Inspección ambiental."
     ]
   ],
   "usados": [
@@ -7813,6 +7819,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-43",
       "Artículo 43. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "usando": [
@@ -9153,6 +9165,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-42",
       "Artículo 42. Condiciones de accesibilidad en los servic"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación del artículo 17 de la Ley 23/"
     ]
   ],
   "usaran": [
@@ -12281,6 +12299,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-24",
       "Artículo 24. Resolución de concesión demanial."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "usual": [
@@ -13413,6 +13437,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-37",
       "Artículo 37. Principios aplicables."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas contra la discriminación y de acci"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-24",
+      "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
     ]
   ],
   "usada": [

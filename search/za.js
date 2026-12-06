@@ -921,6 +921,24 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title7",
       "art-60",
       "Artículo 60. Participación de la Diputación Provincial "
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-3",
+      "Artículo 3. Sector público de Aragón."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "zanjas": [
@@ -1273,6 +1291,18 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "zafra": [
@@ -1907,6 +1937,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ]
+  ],
+  "zap": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

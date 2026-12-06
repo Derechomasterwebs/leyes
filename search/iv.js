@@ -1013,6 +1013,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title7",
       "art-127",
       "Artículo 127. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-29",
+      "Artículo 29. Del nombramiento, principios, incompatibil"
     ]
   ],
   "ivd": [
@@ -1339,6 +1345,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title3",
       "art-21",
       "Artículo 21. Régimen jurídico de las resoluciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ivaspe": [
@@ -1489,6 +1501,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title13",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "ivace": [
@@ -1521,6 +1539,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-6",
       "Artículo 6. Comisión técnica de inversiones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ivaj": [

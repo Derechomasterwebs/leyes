@@ -14823,6 +14823,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
     ]
   ],
   "avenencia": [
@@ -15403,6 +15409,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-90",
       "Artículo 90. Instrucción."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-96",
+      "Artículo 96. Actas de inspección."
     ]
   ],
   "averiguar": [
@@ -15729,6 +15741,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-93",
       "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "avalistas": [
@@ -22657,6 +22675,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-11",
       "Artículo 11. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "avalador": [

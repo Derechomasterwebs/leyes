@@ -3503,5 +3503,13 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2017-13987": {
     "fechaAct": "20251219T194435Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2017-9367": {
+    "fechaAct": "20251219T194412Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2016-11673": {
+    "fechaAct": "20251219T191857Z",
+    "motivo": "sin fecha informada"
   }
 };

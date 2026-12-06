@@ -20687,6 +20687,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-22",
       "Artículo 22. Compromisos del Código de Transparencia, É"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "legitimacion": [
@@ -28761,6 +28767,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-48",
       "Artículo 48. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-46",
+      "Artículo 46. Medios para garantizar la confidencialidad"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ],
   "lenguas": [
@@ -31173,6 +31197,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Régimen de funcionamiento del Consejo Bila"
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones derivadas del nombramiento."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-10",
+      "Artículo 10. Informe de gestión."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title5",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "legitimos": [
@@ -32805,6 +32847,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "leve": [
@@ -35691,6 +35739,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-44",
       "Artículo 44. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-137",
+      "Artículo 137. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-138",
+      "Artículo 138. Medidas cautelares."
     ]
   ],
   "levantandose": [
@@ -38641,6 +38701,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Supuestos de especial protección."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
     ]
   ],
   "legalizadas": [
@@ -40323,6 +40389,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-54",
       "Artículo 54. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-14",
+      "Artículo 14. Apoyo."
     ]
   ],
   "lesa": [
@@ -42641,6 +42713,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-60",
       "Artículo 60. Colaboración en la formación de la fiscalí"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "leera": [
@@ -46611,6 +46689,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-27",
       "Artículo 27. Definición y procedimiento."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-45",
+      "Artículo 45. Supuestos de adopción de medidas provision"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-137",
+      "Artículo 137. Medidas provisionales."
     ]
   ],
   "legalizada": [
@@ -51791,6 +51881,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-11",
       "Artículo 11. Reparación por daños en las viviendas habi"
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "legitiman": [
@@ -52275,6 +52371,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "legatario": [
@@ -54609,6 +54723,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-52",
       "Artículo 52. Del Registro de la huella de carbono de pr"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-40",
+      "Artículo 40. Protección de la infancia y de la adolesce"
     ]
   ],
   "lenguajes": [
@@ -54989,6 +55109,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-58",
       "Artículo 58. Medidas para la accesibilidad."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-59",
+      "Artículo 59. Profesionales y servicios sociales."
     ]
   ],
   "lecto": [
@@ -57045,6 +57171,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-23",
       "Artículo 23. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "levan": [
@@ -59031,6 +59163,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-45",
       "Artículo 45. Protección de las personas menores de edad"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-40",
+      "Artículo 40. Protección de la infancia y de la adolesce"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "legionella": [
@@ -59227,6 +59377,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-79",
       "Artículo 79. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "leanse": [
@@ -62405,6 +62561,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-59",
       "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "leguminosa": [
@@ -62903,6 +63065,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
     ]
   ],
   "leb": [
@@ -64547,6 +64715,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "legislen": [
@@ -64719,6 +64899,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-43",
       "Artículo 43. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title2",
+      "art-10",
+      "Artículo 10. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-29",
+      "Artículo 29. Protocolo de actuación ante comportamiento"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-30",
+      "Artículo 30. Educación Universitaria."
     ]
   ],
   "lesionarse": [
@@ -64779,6 +64983,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "lentos": [
@@ -64877,6 +65093,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "legrado": [
@@ -64885,6 +65113,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "leiomioma": [
@@ -64893,6 +65127,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "leptospira": [
@@ -64963,6 +65203,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "leucorreducidos": [
@@ -65261,6 +65507,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-19",
       "Artículo 19. El órgano de dirección del sistema integra"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-11",
+      "Artículo 11. Departamento competente en materia de segu"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-35",
+      "Artículo 35. Declaración de situación de emergencia cat"
     ]
   ],
   "legem": [
@@ -65407,6 +65665,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title14",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-35",
+      "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-61",
+      "Artículo 61. Graduación de sanciones."
     ]
   ],
   "lentejuela": [
@@ -65609,6 +65879,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "lesbianismo": [
@@ -65683,6 +65959,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-23",
       "Artículo 23. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-29",
+      "Artículo 29. Protocolo de actuación ante comportamiento"
     ]
   ],
   "leonado": [
@@ -65713,6 +65995,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes y contenidos educativos."
+    ]
+  ],
+  "leiden": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

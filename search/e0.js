@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["e0"] = {
       "title3",
       "art-43",
       "Artículo 43. De las retribuciones del personal laboral "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-28",
+      "Artículo 28."
     ]
   ]
 };

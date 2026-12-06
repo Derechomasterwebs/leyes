@@ -16029,6 +16029,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-9",
       "Artículo 9. Pliegos de recogida de firmas."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "numismatico": [
@@ -17687,6 +17693,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
     [
       "BOE-A-2019-7220",
       "title4",
+      "art-37",
+      "Artículo 37. Entradas."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
       "art-37",
       "Artículo 37. Entradas."
     ]
@@ -20123,6 +20135,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-11",
       "Artículo 11. El Sistema de Indicadores Público de Navar"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title21",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "num": [
@@ -20929,6 +20947,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-75",
       "Artículo 75. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "number": [
@@ -21263,6 +21287,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-14",
       "Artículo 14. Promoción de la sostenibilidad económica."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-42",
+      "Artículo 42. Fondo de Conservación Ambiental."
+    ],
+    [
+      "BOE-A-2017-2422",
+      "title3",
+      "art-9",
+      "Artículo 9. Financiación de la ayuda de los pagos de la"
     ]
   ],
   "nuda": [
@@ -26523,6 +26559,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-18",
       "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "nutritivas": [
@@ -26621,6 +26669,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-137",
       "Artículo 137. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "nutriran": [
@@ -26947,6 +27001,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2017-7176",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-7176",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-7176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2017-7176",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2017-7176",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "nutrir": [
@@ -27417,6 +27501,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-24",
+      "Artículo 24. Finalidad, objeto y naturaleza."
     ]
   ],
   "nucleido": [
@@ -27513,6 +27603,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "numeroso": [
@@ -27563,6 +27659,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2017-7176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2017-7176",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
     ]
   ],
   "nutriendose": [
@@ -27607,6 +27715,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ]
+  ],
+  "nutrirlo": [
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-24",
+      "Artículo 24. Finalidad, objeto y naturaleza."
     ]
   ]
 };

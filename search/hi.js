@@ -739,6 +739,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-53",
       "Artículo 53. Caducidad de la concesión o autorización."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title6",
+      "art-122",
+      "Artículo 122. Exigibilidad de las aportaciones a las pe"
     ]
   ],
   "historico": [
@@ -8419,6 +8425,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Compatibilidad y cómputo de rentas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "historica": [
@@ -11077,6 +11089,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-14",
       "Artículo 14. Instituciones forales históricas."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-29",
+      "Artículo 29. Plan de Protección Civil de Euskadi."
     ]
   ],
   "hidraulicos": [
@@ -25267,6 +25285,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-60",
       "Artículo 60. Derechos reales sobre las obras."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentación de las operaciones con soci"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-34",
+      "Artículo 34. Criterios con relación a las actuaciones d"
     ]
   ],
   "historial": [
@@ -26541,6 +26571,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-124",
       "Artículo 124. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "hiciere": [
@@ -27889,6 +27925,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-125",
       "Artículo 125. El ejercicio del derecho de tanteo."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "hipotecado": [
@@ -28259,6 +28301,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-18",
       "Artículo 18. Tipo de gravamen reducido aplicable a las "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "hilo": [
@@ -28611,6 +28659,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "hicieren": [
@@ -29521,6 +29575,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-37",
       "Artículo 37. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-25",
+      "Artículo 25. Cumplimiento de las medidas de autoprotecc"
     ]
   ],
   "hitos": [
@@ -32763,6 +32823,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsables del perro de asistencia."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión y pérdida de las condiciones de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "hidrologico": [
@@ -37009,6 +37117,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-124",
       "Artículo 124. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title11",
+      "art-65",
+      "Artículo 65. Derechos y garantías de las personas con d"
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "hibridadas": [
@@ -40881,6 +41001,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-15",
       "Artículo 15. Atención integral a la salud del niño y co"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-92",
+      "Artículo 92. Deberes del personal inspector."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-95",
+      "Artículo 95. Desarrollo de la función inspectora."
     ]
   ],
   "hincapie": [
@@ -41159,6 +41291,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-15",
       "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
     ]
   ],
   "hito": [
@@ -43775,6 +43919,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-55",
       "Artículo 55. Exenciones."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title2",
+      "art-15",
+      "Artículo 15. Exacción del Impuesto sobre las actividade"
     ]
   ],
   "hidromasaje": [
@@ -46235,6 +46385,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "hispanohablante": [
@@ -46511,6 +46667,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hidraulicidad": [
@@ -47839,6 +48001,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hipertension": [
@@ -47859,6 +48027,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-70",
       "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "histerotomia": [
@@ -47867,6 +48041,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hipovolemicos": [
@@ -47889,6 +48069,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "histamina": [
@@ -48003,6 +48189,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "hiperfraccionados": [

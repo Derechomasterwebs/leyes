@@ -631,6 +631,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-21",
       "Artículo 21. Control de asistencia y rendimientos."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-41",
+      "Artículo 41. Colaboración."
     ]
   ],
   "razon": [
@@ -10145,6 +10151,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "ratificara": [
@@ -13209,6 +13221,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento de constitución de una AMIC."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-26",
+      "Artículo 26. Finalidad y contenido."
     ]
   ],
   "razonado": [
@@ -13991,6 +14009,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-22",
       "Artículo 22. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-26",
+      "Artículo 26. Finalidad y contenido."
     ]
   ],
   "racionalizacion": [
@@ -20709,6 +20733,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-26",
       "Artículo 26. Órganos del Consell de la Joventut de la C"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-138",
+      "Artículo 138. Medidas cautelares."
     ]
   ],
   "rastrojeras": [
@@ -27197,6 +27227,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-30",
       "Artículo 30. Funciones de inspección y control de las a"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-45",
+      "Artículo 45. Supuestos de adopción de medidas provision"
     ]
   ],
   "ratificase": [
@@ -29043,6 +29079,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-19",
       "Artículo 19. Reglamento de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "ratio": [
@@ -30487,6 +30529,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-15",
       "Artículo 15. Extinción de licencias."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-59",
+      "Artículo 59. Profesionales y servicios sociales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-109",
+      "Artículo 109. Cláusulas sociales."
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos de concertación y criterios "
     ]
   ],
   "rangos": [
@@ -31565,6 +31625,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-85",
       "Artículo 85. Igualdad de género en los medios de titula"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "racionalizar": [
@@ -38221,6 +38287,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "radica": [
@@ -42177,6 +42249,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas de prevención de riesgos."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-3",
+      "Artículo 3. Derechos."
     ]
   ],
   "racionalmente": [
@@ -42785,6 +42863,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-15",
       "Artículo 15. Relaciones con la ciudadanía."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-27",
+      "Artículo 27. Uso y retirada del armamento."
     ]
   ],
   "ratificando": [
@@ -44155,6 +44239,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-84",
       "Artículo 84. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "radicaren": [
@@ -47203,6 +47293,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "rastreo": [
@@ -48017,6 +48113,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-28",
       "Artículo 28. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-46",
+      "Artículo 46. Espacios públicos urbanizados y edificacio"
     ]
   ],
   "radios": [
@@ -48819,6 +48921,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-16",
       "Artículo 16. Oficina Dental Comunitaria en el Servicio "
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema sanitario público de A"
     ]
   ],
   "radioactivas": [
@@ -48991,6 +49099,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-65",
       "Artículo 65. Humedales de importancia internacional."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "racista": [
@@ -49095,6 +49209,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-92",
       "Artículo 92. Objetivos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
     ]
   ],
   "radicalizacion": [
@@ -51861,6 +51981,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-119",
       "Artículo 119. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-46",
+      "Artículo 46. Medidas provisionales previas inmediatas."
     ]
   ],
   "raspadura": [
@@ -56431,6 +56557,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Comunicación previa de actividades publicit"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de los catalanes en el exterior."
     ]
   ],
   "raciones": [
@@ -59311,6 +59443,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
     ]
   ],
   "radiooperador": [
@@ -59661,6 +59799,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-201",
       "Artículo 201. Cuota."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "raimundo": [
@@ -60135,6 +60279,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Representación de las mujeres en el ámbito "
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías procedimentales."
     ]
   ],
   "raro": [
@@ -60457,6 +60607,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "rastrojo": [
@@ -60667,6 +60823,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Información económica, presupuestaria y est"
+    ],
+    [
+      "BOE-A-2017-5830",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas públicas."
     ]
   ],
   "ramillas": [
@@ -61281,6 +61443,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Órganos de Dirección."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "razonaran": [
@@ -61911,6 +62079,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "rasve": [
@@ -62563,6 +62737,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-494",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas para reforzar la cobertura."
     ]
   ],
   "radiologia": [
@@ -62667,6 +62847,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "radioterapeuticas": [
@@ -62830,6 +63016,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -64007,6 +64199,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "radiotrazador": [
@@ -64023,6 +64221,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "radiosinoviortesis": [
@@ -64127,6 +64331,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-23",
       "Artículo 23. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "racter": [
@@ -64411,6 +64621,20 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ]
+  ],
+  "racic": [
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro de perros y unidades de vinculació"
     ]
   ]
 };

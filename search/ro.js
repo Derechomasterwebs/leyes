@@ -553,6 +553,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "rol": [
@@ -2955,6 +2961,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-86",
       "Artículo 86. Igualdad de género en la publicidad."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-33",
+      "Artículo 33. Funciones de los servicios sociales especi"
     ]
   ],
   "rodeado": [
@@ -4533,6 +4551,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de los profesionales en el ej"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "ropas": [
@@ -7225,6 +7255,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-76",
       "Artículo 76. Documentos de control del transporte."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-52",
+      "Artículo 52. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "rodadura": [
@@ -9685,6 +9727,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "roj": [
@@ -10760,6 +10808,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
@@ -14121,6 +14175,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "rotularse": [
@@ -14285,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "romanones": [
@@ -14507,6 +14573,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-81",
       "Artículo 81. Estándares y cuantías mínimas de reservas "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-84",
+      "Artículo 84. Acreditación administrativa."
     ]
   ],
   "robot": [

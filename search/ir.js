@@ -3769,6 +3769,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-65",
       "Artículo 65. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimiento."
     ]
   ],
   "irregulares": [
@@ -4281,6 +4287,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-38",
       "Artículo 38. Responsabilidad en la gestión de la contra"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y funciones"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-16",
+      "Artículo 16. Conclusión de las actuaciones."
     ]
   ],
   "irregularidades": [
@@ -7021,6 +7051,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-14",
       "Artículo 14. Justificación de las donaciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title31",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "irse": [
@@ -8101,6 +8137,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-127",
       "Artículo 127. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "irrecurribles": [
@@ -8865,6 +8907,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la administración de la sedación"
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-6",
+      "Artículo 6. Formato."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "irrogarian": [
@@ -9249,6 +9309,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-85",
       "Artículo 85. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "irrenunciables": [
@@ -11153,6 +11219,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7. Derecho a las garantías de no repetición."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
     ]
   ],
   "irrevocablemente": [

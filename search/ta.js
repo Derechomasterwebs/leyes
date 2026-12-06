@@ -4643,6 +4643,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Regulación de la actividad."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title28",
+      "art-90",
+      "Artículo 90. Creación de la Autoridad de Transporte Met"
     ]
   ],
   "tasa": [
@@ -10779,6 +10785,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-42",
+      "Artículo 42. Interesados."
     ]
   ],
   "tablon": [
@@ -14499,6 +14511,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-36",
       "Artículo 36. Taxis adaptados."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-16",
+      "Artículo 16. Normas para el ejercicio del derecho de ac"
     ]
   ],
   "tabaquica": [
@@ -17723,6 +17747,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de préstamo. Finalidad y principios"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentación de las operaciones con soci"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-34",
+      "Artículo 34. Criterios con relación a las actuaciones d"
     ]
   ],
   "tasadora": [
@@ -39115,6 +39151,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-54",
       "Artículo 54. Mediación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "tactica": [
@@ -39171,6 +39213,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-65",
       "Artículo 65. Registro de Transparencia."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-113",
+      "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
     ]
   ],
   "talentos": [
@@ -39451,6 +39499,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-32",
       "Artículo 32. Concursos y juegos de conocimiento, estrat"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-37",
+      "Artículo 37. Ámbito."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-38",
+      "Artículo 38. Centro de Coordinación de Emergencias de E"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-42",
+      "Artículo 42. Tácticas operativas y movilización de recu"
     ]
   ],
   "tarifadas": [
@@ -39935,6 +40007,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-36",
       "Artículo 36. Escrutinio general y proclamación del resu"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a servicios de la Administración."
     ]
   ],
   "talave": [
@@ -40067,6 +40145,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-29",
       "Artículo 29. Información, señalización y seguridad."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "tanatopraxis": [
@@ -40475,6 +40559,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-40",
       "Artículo 40. Actividades sometidas a declaración respon"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "tallar": [
@@ -41021,6 +41111,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "taponara": [
@@ -43287,6 +43383,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto."
+    ]
+  ],
+  "talasemias": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

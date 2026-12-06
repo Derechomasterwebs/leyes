@@ -2687,6 +2687,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nacional": [
@@ -12771,6 +12777,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-15",
       "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
     ]
   ],
   "naufragados": [
@@ -17185,6 +17197,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "natividad": [
@@ -23593,6 +23611,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "nadie": [
@@ -26605,6 +26629,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title2",
+      "art-11",
+      "Artículo 11. Mujeres y niñas con discapacidad."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-17",
+      "Artículo 17. Atención infantil temprana."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
     ]
   ],
   "nacionalizado": [
@@ -27645,6 +27687,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-50",
       "Artículo 50. Tramitación."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias del consejero o de la consejer"
     ]
   ],
   "narraran": [
@@ -27767,6 +27815,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Uso de mascarillas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "nalgas": [
@@ -28731,6 +28785,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-16",
       "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo Navarro LGTBI+."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-16",
+      "Artículo 16. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-52",
+      "Artículo 52. Derecho a la atención y a la asistencia ju"
     ]
   ],
   "nafo": [
@@ -31249,6 +31321,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "naufragada": [
@@ -32075,6 +32159,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "naydenov": [
@@ -32801,6 +32891,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "nazismo": [
@@ -33073,6 +33169,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Titulados de Grado Medio del Servicio Navar"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title2",
+      "art-3",
+      "Artículo 3. Programas y servicios."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones."
     ]
   ],
   "narren": [

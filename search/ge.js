@@ -11323,6 +11323,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-17",
       "Artículo 17. Consejos Territoriales de Salud."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-4",
+      "Artículo 4. Sector público autonómico."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "geograficos": [
@@ -18961,6 +18973,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-24",
+      "Artículo 24. Finalidad, objeto y naturaleza."
     ]
   ],
   "gestionan": [
@@ -20033,6 +20051,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-24",
       "Artículo 24. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
     ]
   ],
   "genetico": [
@@ -20911,6 +20941,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "genetica": [
@@ -24485,6 +24527,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-65",
       "Artículo 65. Práctica de la actividad físico-deportiva "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "generalista": [
@@ -25263,6 +25311,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de información."
     ]
   ],
   "gestionado": [
@@ -38009,6 +38063,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-15",
       "Artículo 15. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-66",
+      "Artículo 66. Emprendimiento e innovación social."
     ]
   ],
   "gestiones": [
@@ -46491,6 +46551,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-37",
       "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-53",
+      "Artículo 53. El concurso."
     ]
   ],
   "gestacion": [
@@ -46961,6 +47027,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-39",
       "Artículo 39. Bases de selección."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-24",
+      "Artículo 24. Uniformidad."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos específicos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "gestiona": [
@@ -48563,6 +48647,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-15",
       "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-18",
+      "Artículo 18. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "genocidio": [
@@ -50833,6 +50941,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión contable, obligados y responsables"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-41",
+      "Artículo 41. Recursos humanos y materiales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-51",
+      "Artículo 51. Entidades locales."
     ]
   ],
   "gestoria": [
@@ -53853,6 +53979,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
     ]
   ],
   "geologicos": [
@@ -54650,6 +54782,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
@@ -56387,6 +56525,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-25",
+      "Artículo 25. Cumplimiento de las medidas de autoprotecc"
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
     ]
   ],
   "generaron": [
@@ -56545,6 +56695,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-35",
       "Artículo 35. Actividades sujetas a comunicación."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-32",
+      "Artículo 32. Aportaciones no integrables a capital de c"
     ]
   ],
   "gestionada": [
@@ -57863,6 +58019,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-68",
       "Artículo 68. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2017-2470",
+      "title1",
+      "art-5",
+      "Artículo 5. Retribuciones de los máximos responsables y"
+    ],
+    [
+      "BOE-A-2017-2470",
+      "title1",
+      "art-7",
+      "Artículo 7. Otras retribuciones."
     ]
   ],
   "geometricos": [
@@ -58281,6 +58449,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen económico, financiero y patrimonial"
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-9",
+      "Artículo 9. Gestión de recursos."
     ]
   ],
   "generalist": [
@@ -58909,6 +59083,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-18",
+      "Artículo 18. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "generalistas": [
@@ -59399,6 +59579,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Otros derechos y deberes de las Casas de Ca"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
     ]
   ],
   "generalizaran": [
@@ -60423,6 +60609,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "geoquimicos": [
@@ -61805,6 +61997,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones de reutilización de la informa"
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos específicos."
     ]
   ],
   "gespro": [
@@ -62622,6 +62820,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -63577,6 +63787,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "gesiton": [
@@ -63715,6 +63931,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho a participar en el control de los "
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-26",
+      "Artículo 26. Adición del artículo 23 bis a la Ley 23/19"
     ]
   ],
   "gelida": [
@@ -63823,6 +64045,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-6",
+      "Artículo 6. Potenciación de la integración de la inform"
     ]
   ],
   "geodiversidad": [
@@ -64259,6 +64487,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-27",
       "Artículo 27. Medio ambiente y cambio climático."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "geoparques": [
@@ -67401,6 +67635,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "georeferenciada": [
@@ -69015,6 +69255,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "genitourinaria": [
@@ -69023,6 +69269,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "genotipaje": [
@@ -69617,6 +69869,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-33",
       "Artículo 33. De la enseñanza."
+    ]
+  ],
+  "genito": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

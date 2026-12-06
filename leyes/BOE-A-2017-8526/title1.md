@@ -1,0 +1,4 @@
+<!-- ART:articulo-unico-reparacion-juridica-de-las-victimas-del-franq -->
+# Artículo único. Reparación jurídica de las víctimas del franquismo.
+
+De conformidad con el conjunto del ordenamiento jurídico, que incluye normas tanto de derecho internacional como de derecho interno, se declaran ilegales los tribunales de la Auditoría de Guerra del Ejército de Ocupación, denominada posteriormente Auditoría de la IV Región Militar, que actuaron en Cataluña a partir de abril de 1938 hasta diciembre de 1978, por ser contrarios a la ley y vulnerar las más elementales exigencias del derecho a un juicio justo. Y, en consecuencia, se deduce la nulidad de pleno derecho, originaria o sobrevenida, de todas las sentencias y resoluciones de las causas instruidas y de los consejos de guerra, dictadas por causas políticas en Cataluña por el régimen franquista.

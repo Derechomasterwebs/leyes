@@ -3513,6 +3513,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones específicas de las personas p"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de accesibilidad al transporte."
     ]
   ],
   "optimizacion": [
@@ -12071,6 +12077,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-28",
       "Artículo 28. Objeto de los servicios."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-55",
+      "Artículo 55. Movilidad."
     ]
   ],
   "operadores": [
@@ -22805,6 +22817,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-29",
       "Artículo 29. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-49",
+      "Artículo 49. Requisitos para la promoción."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
     ]
   ],
   "opte": [
@@ -32069,6 +32093,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-51",
       "Artículo 51. El Censo de Instalaciones Deportivas de Ca"
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "optarse": [
@@ -40949,6 +40979,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-66",
       "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title2",
+      "art-15",
+      "Artículo 15. Exacción del Impuesto sobre las actividade"
     ]
   ],
   "operadora": [
@@ -41755,6 +41797,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-36",
       "Artículo 36. Justificación del cumplimiento de la final"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
     ]
   ],
   "optima": [
@@ -42633,6 +42687,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-32",
       "Artículo 32. Divulgación, educación y formación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-17",
+      "Artículo 17. Atención infantil temprana."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title4",
+      "art-10",
+      "Artículo 10. Criterios y prioridades para la ejecución "
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la acción concertad"
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de la acción concertada para la pre"
     ]
   ],
   "oponible": [
@@ -43857,6 +43935,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-20",
       "Artículo 20. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-22",
+      "Artículo 22. Alcance y extensión."
     ]
   ],
   "opusieron": [
@@ -45021,6 +45105,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Oficina de integridad: asignación de funcio"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y funciones"
     ]
   ],
   "opone": [
@@ -47967,6 +48063,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-41",
       "Artículo 41. Tasa por servicios sanitarios."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "optimiza": [
@@ -50059,6 +50161,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "optimizarlas": [

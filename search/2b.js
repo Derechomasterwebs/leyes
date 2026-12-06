@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["2b"] = {
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
+  ],
+  "2butlleti": [
+    [
+      "BOE-A-2016-12048",
+      "title4",
+      "art-23",
+      "Artículo 23. Informes especiales y extraordinarios."
+    ]
   ]
 };

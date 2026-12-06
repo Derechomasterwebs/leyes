@@ -3681,6 +3681,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-11",
       "Artículo 11. Cambio de vivienda."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "pierdan": [
@@ -5417,6 +5423,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title2",
+      "art-11",
+      "Artículo 11. Mujeres y niñas con discapacidad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "pignoraticios": [
@@ -9147,6 +9171,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-45",
       "Artículo 45. Atención a colectivos especialmente vulner"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "pirineos": [
@@ -11079,6 +11109,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "pivat": [
@@ -16953,6 +17007,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-52",
       "Artículo 52. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "pignorado": [
@@ -18493,6 +18553,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-23",
       "Artículo 23. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "picadas": [
@@ -21029,6 +21095,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-16",
+      "Artículo 16. Normas para el ejercicio del derecho de ac"
     ]
   ],
   "piezometrica": [
@@ -24251,6 +24323,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "picking": [
@@ -25305,6 +25383,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pink": [
@@ -26059,6 +26143,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "pituitaria": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

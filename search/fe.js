@@ -283,6 +283,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title5",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "ferroviarias": [
@@ -4427,6 +4433,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-67",
       "Artículo 67. Igualdad de género y personas mayores."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-9",
+      "Artículo 9. Planificación del hecho emigratorio."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "fermentacion": [
@@ -8869,6 +8887,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-18",
       "Artículo 18. Diplomas de Federaciones Deportivas."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-15",
+      "Artículo 15. Cualificación necesaria para el ejercicio "
     ]
   ],
   "federacion": [
@@ -17861,6 +17885,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-46",
       "Artículo 46. Organización."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentación de las operaciones con soci"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones de apoyo financiero."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "federal": [
@@ -19247,6 +19295,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Espectáculos públicos y actividades recreat"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "feder": [
@@ -20441,6 +20501,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos específicos."
     ]
   ],
   "felicitaciones": [
@@ -22807,6 +22873,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-19",
       "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-9",
+      "Artículo 9. Entrenadora Deportiva/Entrenador Deportivo."
     ]
   ],
   "federativo": [
@@ -24509,6 +24581,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-26",
       "Artículo 26. Prohibición de la promoción del consumo de"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "fehacientes": [
@@ -25215,6 +25293,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-64",
       "Artículo 64. Convocatoria de la consulta ciudadana."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "ferreas": [
@@ -29267,6 +29351,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-22",
       "Artículo 22. Medidas para las personas mayores."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "fein": [
@@ -32923,6 +33013,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de la actuación de los"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "fenecido": [
@@ -34799,6 +34895,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "femur": [
@@ -34807,6 +34909,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "fevi": [
@@ -34869,6 +34977,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fenilalanina": [

@@ -60,5 +60,13 @@ window.BOE_SEARCH_SHARDS["my"] = {
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
     ]
+  ],
+  "myh11": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
   ]
 };

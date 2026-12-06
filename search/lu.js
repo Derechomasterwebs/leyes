@@ -4535,6 +4535,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "lunes": [
@@ -4759,6 +4765,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-25",
       "Artículo 25. Horarios de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "lucrativos": [
@@ -7065,6 +7083,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-32",
       "Artículo 32. Fondo de solidaridad para la lucha contra "
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "lubricantes": [
@@ -8917,6 +8941,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-8",
       "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title2",
+      "art-5",
+      "Artículo 5. Exenciones."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-52",
+      "Artículo 52. Modificación de la Ley 1/2007, de 12 de fe"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "luminica": [
@@ -9183,6 +9231,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-27",
       "Artículo 27. Medio ambiente y cambio climático."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "lucrativamente": [
@@ -9941,6 +9995,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-45",
       "Artículo 45. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-58",
+      "Artículo 58. Viviendas reservadas."
     ]
   ],
   "luminiscencia": [
@@ -10739,6 +10799,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "ludicos": [
@@ -11307,6 +11379,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-107",
       "Artículo 107. Criterios generales de competencia munici"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "luchas": [
@@ -13029,6 +13113,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-6",
       "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "luminicas": [
@@ -13167,6 +13257,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "luteinizante": [
@@ -13199,6 +13295,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-76",
       "Artículo 76. Otros trastornos adictivos."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "lucion": [
@@ -13439,6 +13541,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ]
+  ],
+  "lugarteniente": [
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-3",
+      "Artículo 3. Sector público de Aragón."
     ]
   ]
 };

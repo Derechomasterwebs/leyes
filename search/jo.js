@@ -3759,6 +3759,30 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title2",
+      "art-3",
+      "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title2",
+      "art-7",
+      "Artículo 7. Base imponible."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title5",
+      "art-14",
+      "Artículo 14. Suministro de información por las galerías"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-11",
+      "Artículo 11. Patrimonio computable de la unidad familia"
     ]
   ],
   "joyeria": [
@@ -4247,6 +4271,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-81",
       "Artículo 81. Prestación de servicios con armas."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title5",
+      "art-14",
+      "Artículo 14. Suministro de información por las galerías"
     ]
   ],
   "joint": [
@@ -4305,6 +4335,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title1",
+      "art-3",
+      "Artículo 3. Día Internacional de la Cataluña Exterior."
     ]
   ],
   "jodar": [
@@ -4449,6 +4485,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-70",
+      "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "jove": [

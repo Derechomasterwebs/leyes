@@ -24301,6 +24301,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-12",
+      "Artículo 12. Deber de intervención."
     ]
   ],
   "fundamento": [
@@ -28733,6 +28739,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-21",
+      "Artículo 21. Licencias para los establecimientos públic"
     ]
   ],
   "fundacion": [
@@ -29937,6 +29949,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-51",
       "Artículo 51. Calendario, expediciones y horarios."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title3",
+      "art-31",
+      "Artículo 31. Evaluación de disposiciones legales."
     ]
   ],
   "futura": [
@@ -33905,6 +33929,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-65",
       "Artículo 65. Sistema público de participación digital."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-44",
+      "Artículo 44. Protección del derecho a la vida independi"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-57",
+      "Artículo 57. Viviendas convertibles."
     ]
   ],
   "funcionar": [
@@ -35713,6 +35749,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "funiculares": [
@@ -41897,6 +41939,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización de las actividades deportivas"
     ]
   ],
   "funde": [
@@ -46875,6 +46923,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-83",
       "Artículo 83. Planificación de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title6",
+      "art-116",
+      "Artículo 116. Principios de la financiación."
     ]
   ],
   "funerales": [
@@ -53527,6 +53581,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-111",
       "Artículo 111. Otras instalaciones de transporte público"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "funerarias": [
@@ -55669,6 +55741,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title13",
       "art-47",
       "Artículo 47. Inversión de la carga de la prueba."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-53",
+      "Artículo 53. Inversión de la carga de la prueba."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-78",
+      "Artículo 78. Modelo de calidad del Sistema Público de S"
     ]
   ],
   "funebres": [
@@ -58353,6 +58437,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "fungible": [
@@ -58685,6 +58781,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-9",
       "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-22",
+      "Artículo 22. Recursos patrimoniales."
     ]
   ],
   "fumadoras": [
@@ -59551,6 +59653,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-67",
       "Artículo 67. Definición y régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-52",
+      "Artículo 52. Modificación de la Ley 1/2007, de 12 de fe"
     ]
   ],
   "fusione": [
@@ -63951,6 +64059,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-120",
       "Artículo 120. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "fulgurantes": [
@@ -64365,6 +64479,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-96",
       "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-70",
+      "Artículo 70. Infracciones graves."
     ]
   ],
   "funcionabilidad": [

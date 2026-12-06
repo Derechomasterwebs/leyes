@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-06T13:34:40.622176+00:00",
-  "totalNormas": 4380,
+  "actualizado": "2026-12-06T14:04:49.327120+00:00",
+  "totalNormas": 4430,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -576871,6 +576871,6371 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "3/2017"
+      ]
+    },
+    "BOE-A-2017-11910": {
+      "idBoe": "BOE-A-2017-11910",
+      "titulo": "Ley 4/2017, de 25 de septiembre, de los Derechos y la Atención a las Personas con Discapacidad en Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170925",
+      "fechaPublicacion": "20171017",
+      "fechaActualizacionBoe": "20251219T194429Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20171024",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2017/09/25/4",
+      "indiceScript": "leyes/BOE-A-2017-11910/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 87,
+      "totalBloques": 14,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 87,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Calificación y reconocimiento de la situación de discapacidad.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Fines.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios de actuación.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Lengua de signos española, braille y medios de apoyo a la comunicación oral y escrita.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Garantía del derecho a la igualdad de oportunidades y no discriminación.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Vulneración del derecho a la igualdad de oportunidades.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas de acción positiva en beneficio de personas en especial situación de vulnerabilidad.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Mujeres y niñas con discapacidad.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Plan de Acción Integral para Mujeres con Discapacidad de Andalucía.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Junta arbitral de igualdad de oportunidades, no discriminación y accesibilidad universal de Andalucía.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Atención integral.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Protección del derecho a la salud.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medidas del sistema sanitario público de Andalucía.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Atención infantil temprana.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Protección del derecho a la educación.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Medidas del sistema educativo público de Andalucía.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Estrategia para la Educación Inclusiva en Andalucía.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Orientación posterior a la etapa escolar.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medidas en el ámbito de la educación universitaria.",
+          "nota": "Redactado el apartado 3 conforme a la corrección de errores publicada en el BOJA núm. 215, de 9 de noviembre de 2017.Ref. BOJA-b-2017-90489",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Servicios complementarios.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Protección del derecho al trabajo.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Políticas de formación profesional para el empleo.",
+          "nota": "Ref. BOE-A-2017-11910 (vigencia 2017-10-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2017"
+      ]
+    },
+    "BOE-A-2017-11002": {
+      "idBoe": "BOE-A-2017-11002",
+      "titulo": "Decreto-ley 5/2017, de 1 de agosto, de medidas urgentes para la ordenación de los servicios de transporte de viajeros en vehículos hasta nueve plazas.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170801",
+      "fechaPublicacion": "20170928",
+      "fechaActualizacionBoe": "20251219T194427Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170804",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2017/08/01/5",
+      "indiceScript": "leyes/BOE-A-2017-11002/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Transmisión de las autorizaciones VTC.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de este artículo, con los efectos señalados en el fundamento jurídico 7, por Sentencia del TC 105/2018, de 4 de octubre. Ref. BOE-A-2018-15009",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Registro electrónico de comunicaciones de los servicios de alquiler de vehículos con conductor.",
+          "nota": "Redactado el apartado 2 conforme a la corrección de erratas publicada en DOGC núm. 7435, de 17 de agosto de 2017. Ref. DOGC-f-2017-90449.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Identificación de los vehículos que prestan servicio de transporte de viajeros al amparo de autorizaciones VTC.",
+          "nota": "Ref. BOE-A-2017-11002 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2017-11002 (vigencia 2017-08-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2017"
+      ]
+    },
+    "BOE-A-2017-13900": {
+      "idBoe": "BOE-A-2017-13900",
+      "titulo": "Decreto Legislativo 2/2017, de 19 de octubre, por el que se aprueba el texto refundido de la Ley de Control Económico y Contabilidad de la Comunidad Autónoma de Euskadi.",
+      "rango": "Decreto Legislativo",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20171019",
+      "fechaPublicacion": "20171130",
+      "fechaActualizacionBoe": "20251219T194424Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20171114",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/dlg/2017/10/19/2",
+      "indiceScript": "leyes/BOE-A-2017-13900/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y definición.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Regulación.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios del control económico interno.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. La Oficina de Control Económico.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definición y objeto.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sujetos y regímenes de contabilidad.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Finalidades y destinatarios de la contabilidad.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cuentas anuales y cuentas económicas.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias del consejero o de la consejera del departamento del Gobierno Vasco competente en materia de contabilidad y responsabilidades contables.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias de la Oficina de Control Económico.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Participación contable.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Gestión contable, obligados y responsables.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Definición y sujeción al control contable.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Facultades de la Oficina de Control Económico.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Definición e integración.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Objetivos y finalidades.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Alcance y finalidad.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modo de ejercicio.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Informes de control financiero.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Actas de control financiero.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica el apartado 1 por la disposición final 4 de la Ley 21/2023, de 22 de diciembre. Ref. BOE-A-2024-995",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Alcance y extensión.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modo de ejercicio.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Informes de fiscalización.",
+          "nota": "Ref. BOE-A-2017-13900 (vigencia 2017-11-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2017"
+      ]
+    },
+    "BOE-A-2017-8842": {
+      "idBoe": "BOE-A-2017-8842",
+      "titulo": "Ley 6/2017, de 10 de julio, del Plan de Estadística de Extremadura 2017-2020.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170710",
+      "fechaPublicacion": "20170726",
+      "fechaActualizacionBoe": "20251219T194420Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170712",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2017/07/10/6",
+      "indiceScript": "leyes/BOE-A-2017-8842/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definición y naturaleza.",
+          "nota": "Ref. BOE-A-2017-8842 (vigencia 2017-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Vigencia.",
+          "nota": "Ref. BOE-A-2017-8842 (vigencia 2017-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actuación Unidades competentes.",
+          "nota": "Ref. BOE-A-2017-8842 (vigencia 2017-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivo general.",
+          "nota": "Ref. BOE-A-2017-8842 (vigencia 2017-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos específicos.",
+          "nota": "Ref. BOE-A-2017-8842 (vigencia 2017-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Operaciones estadísticas.",
+          "nota": "Ref. BOE-A-2017-8842 (vigencia 2017-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Programas anuales de estadística.",
+          "nota": "Ref. BOE-A-2017-8842 (vigencia 2017-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligación de informar.",
+          "nota": "Ref. BOE-A-2017-8842 (vigencia 2017-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Colaboración institucional.",
+          "nota": "Ref. BOE-A-2017-8842 (vigencia 2017-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Criterios y prioridades para la ejecución del Plan.",
+          "nota": "Ref. BOE-A-2017-8842 (vigencia 2017-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Seguimiento y evaluación del Plan.",
+          "nota": "Ref. BOE-A-2017-8842 (vigencia 2017-07-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2017"
+      ]
+    },
+    "BOE-A-2017-10455": {
+      "idBoe": "BOE-A-2017-10455",
+      "titulo": "Ley 7/2017, de 1 de agosto, de Coordinación de Policías Locales de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170801",
+      "fechaPublicacion": "20170913",
+      "fechaActualizacionBoe": "20251219T194414Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170824",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2017/08/01/7",
+      "indiceScript": "leyes/BOE-A-2017-10455/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 71,
+      "totalBloques": 6,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 71,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Gestión directa.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones de coordinación.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos autonómicos de coordinación.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias del Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias de la Consejería competente en materia de coordinación de Policías Locales.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Naturaleza de la Comisión de Coordinación de Policías Locales de Extremadura.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Composición de la Comisión de Coordinación de Policías Locales de Extremadura.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones de la Comisión de Coordinación de Policías Locales de Extremadura.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen de funcionamiento de la Comisión de Coordinación de Policías Locales de Extremadura.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Registro de Policías Locales.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Creación de Cuerpos de Policía Local.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Extinción de Cuerpos de Policía Local.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Jefatura del Cuerpo de Policía Local.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Principios básicos de actuación.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ámbito territorial de actuación.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Colaboración entre municipios para atender necesidades temporales del servicio de Policía Local.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Asociación de municipios para la prestación del servicio de Policía Local.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actuación bajo la coordinación de la Comunidad Autónoma de Extremadura.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Funciones.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Uniformidad.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Acreditación e identificación profesional.",
+          "nota": "Ref. BOE-A-2017-10455 (vigencia 2017-08-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2017"
+      ]
+    },
+    "BOE-A-2017-10292": {
+      "idBoe": "BOE-A-2017-10292",
+      "titulo": "Ley 5/2017, de 1 de junio, de Integridad y Ética Públicas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170601",
+      "fechaPublicacion": "20170908",
+      "fechaActualizacionBoe": "20251219T194413Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170706",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2017/06/01/5",
+      "indiceScript": "leyes/BOE-A-2017-10292/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 66,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 66,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sector público de Aragón.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sector público autonómico.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos generales.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Educación en integridad y ética públicas.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Formación permanente.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Creación y ámbito de actuación.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autonomía.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Organización de la Agencia.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos de sus miembros.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Elección, nombramiento y duración del mandato del Director.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección, nombramiento y duración del mandato de los Subdirectores de la Agencia.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Conflictos de intereses e incompatibilidades de los miembros de la Agencia.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cese de los miembros de la Agencia.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funciones del Director.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funciones de la Comisión Ejecutiva.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones de los Subdirectores.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Relaciones con las Cortes de Aragón.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Personal y medios materiales.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Plan de actuación y memorias de actividad.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Procedimiento de actuación.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Potestades de la Agencia.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Confidencialidad.",
+          "nota": "Ref. BOE-A-2017-10292 (vigencia 2017-07-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2017"
+      ]
+    },
+    "BOE-A-2017-10293": {
+      "idBoe": "BOE-A-2017-10293",
+      "titulo": "Ley 6/2017, de 15 de junio, de Cuentas Abiertas de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170615",
+      "fechaPublicacion": "20170908",
+      "fechaActualizacionBoe": "20251219T194413Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170624",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2017/06/15/6",
+      "indiceScript": "leyes/BOE-A-2017-10293/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definición de cuentas abiertas.",
+          "nota": "Ref. BOE-A-2017-10293 (vigencia 2017-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2017-10293 (vigencia 2017-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito objetivo.",
+          "nota": "Ref. BOE-A-2017-10293 (vigencia 2017-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Lugar de publicación.",
+          "nota": "Ref. BOE-A-2017-10293 (vigencia 2017-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Presentación.",
+          "nota": "Ref. BOE-A-2017-10293 (vigencia 2017-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Formato.",
+          "nota": "Ref. BOE-A-2017-10293 (vigencia 2017-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Impulso y seguimiento.",
+          "nota": "Ref. BOE-A-2017-10293 (vigencia 2017-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Garantías.",
+          "nota": "Ref. BOE-A-2017-10293 (vigencia 2017-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2017-10293 (vigencia 2017-06-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2017"
+      ]
+    },
+    "BOE-A-2017-10294": {
+      "idBoe": "BOE-A-2017-10294",
+      "titulo": "Ley 7/2017, de 28 de junio, de Venta Local de Productos Agroalimentarios en Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170628",
+      "fechaPublicacion": "20170908",
+      "fechaActualizacionBoe": "20251219T194413Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170802",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2017/06/28/7",
+      "indiceScript": "leyes/BOE-A-2017-10294/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modalidades de venta local.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ámbito objetivo de aplicación.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ámbito territorial de aplicación.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos de productores y establecimientos.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Adaptación de los requisitos de higiene de los productos agroalimentarios.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fomento de la venta local.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Información e identificación de la venta local en Aragón.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Control oficial.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2017-10294 (vigencia 2017-08-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2017"
+      ]
+    },
+    "BOE-A-2017-9487": {
+      "idBoe": "BOE-A-2017-9487",
+      "titulo": "Ley 6/2017, de 5 de julio, de acceso al entorno de personas con discapacidad que precisan el acompañamiento de perros de asistencia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170705",
+      "fechaPublicacion": "20170809",
+      "fechaActualizacionBoe": "20251219T194412Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170715",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2017/07/05/6",
+      "indiceScript": "leyes/BOE-A-2017-9487/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación de perros de asistencia.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reconocimiento de la condición de perro de asistencia y de unidad de vinculación.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reconocimiento de las condiciones de perro de asistencia en formación.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acreditación e identificación de perros de asistencia y unidades de vinculación.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Responsables del perro de asistencia.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Suspensión y pérdida de las condiciones de perro de asistencia, y de las unidades de vinculación.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Registro de perros y unidades de vinculación.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Entidades de adiestramiento de perros de asistencia.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Capacitación profesional de adiestrador o adiestradora.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho de acceso a lugares públicos o de uso público.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho de acceso a lugares y espacios privados de uso colectivo.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derecho de acceso en el entorno laboral.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Normas para el ejercicio del derecho de acceso.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Normas para el ejercicio del derecho de acceso en los transportes.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligaciones.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Limitaciones y prohibiciones del derecho de acceso.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracciones.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sujetos responsables.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Clasificación de las infracciones.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Sanciones.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Potestad sancionadora y competencia.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Procedimiento.",
+          "nota": "Ref. BOE-A-2017-9487 (vigencia 2017-07-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2017"
+      ]
+    },
+    "BOE-A-2017-9488": {
+      "idBoe": "BOE-A-2017-9488",
+      "titulo": "Ley 4/2017, de 27 de junio, de accesibilidad universal de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170627",
+      "fechaPublicacion": "20170809",
+      "fechaActualizacionBoe": "20251219T194412Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170719",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2017/06/27/4",
+      "indiceScript": "leyes/BOE-A-2017-9488/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 46,
+      "totalBloques": 10,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 46,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Condiciones de accesibilidad universal.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones de accesibilidad a edificaciones, espacios públicos urbanizados y espacios públicos naturales.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Condiciones de accesibilidad al transporte.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Condiciones de accesibilidad a la sociedad de la información y de las telecomunicaciones.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Condiciones de accesibilidad a los bienes y servicios a disposición del público y relaciones con las administraciones públicas.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones de accesibilidad de las actividades culturales, deportivas y de ocio.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Condiciones de accesibilidad a la formación y educación.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Principios.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medidas contra la discriminación y de acción positiva.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas de fomento.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Sistema de gestión de la accesibilidad universal.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Observatorio de la Accesibilidad en la Región de Murcia.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Fondo para la Promoción de la Accesibilidad.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Licencias y autorizaciones municipales.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Contratos administrativos.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Visado de los proyectos técnicos.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Control de las condiciones de accesibilidad.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Creación del Consejo Asesor Regional de Accesibilidad Universal de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Competencias de la Administración Regional.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Competencias de los entes locales.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Requisitos de accesibilidad.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Condiciones de accesibilidad en la edificación.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Condiciones de accesibilidad en los espacios públicos urbanizados y los espacios públicos naturales.",
+          "nota": "Ref. BOE-A-2017-9488 (vigencia 2017-07-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2017"
+      ]
+    },
+    "BOE-A-2017-8524": {
+      "idBoe": "BOE-A-2017-8524",
+      "titulo": "Ley 9/2017, de 27 de junio, de universalización de la asistencia sanitaria con cargo a fondos públicos mediante el Servicio Catalán de la Salud.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170627",
+      "fechaPublicacion": "20170721",
+      "fechaActualizacionBoe": "20251219T194410Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170629",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2017/06/27/9",
+      "indiceScript": "leyes/BOE-A-2017-8524/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Derecho universal a la asistencia sanitaria.",
+          "nota": "Se suspende la vigencia y aplicación de este artículo desde el 27 de marzo de 2018 para las partes en el proceso y desde el 28 de abril de 2018 para los terceros, por providencia del TC de 24 de abril de 2018 que admite a trámite el recurso de inconstitucionalidad núm. 1680/2018. Ref. BOE-A-2018-5800",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Condiciones de acceso a la asistencia sanitaria.",
+          "nota": "Se suspende la vigencia y aplicación de los apartados 2 y 3 desde el 27 de marzo de 2018 para las partes en el proceso y desde el 28 de abril de 2018 para los terceros, por providencia del TC de 24 de abril de 2018 que admite a trámite el recurso de inconstitucionalidad núm. 1680/2018. Ref. BOE-A-2018-5800",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Contenido de la asistencia sanitaria.",
+          "nota": "Se suspende la vigencia y aplicación de este artículo desde el 27 de marzo de 2018 para las partes en el proceso y desde el 28 de abril de 2018 para los terceros, por providencia del TC de 24 de abril de 2018 que admite a trámite el recurso de inconstitucionalidad núm. 1680/2018. Ref. BOE-A-2018-5800",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito territorial.",
+          "nota": "Se suspende la vigencia y aplicación de este artículo desde el 27 de marzo de 2018 para las partes en el proceso y desde el 28 de abril de 2018 para los terceros, por providencia del TC de 24 de abril de 2018 que admite a trámite el recurso de inconstitucionalidad núm. 1680/2018. Ref. BOE-A-2018-5800",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Garantía del derecho de acceso a la asistencia sanitaria.",
+          "nota": "Se suspende la vigencia y aplicación de este artículo desde el 27 de marzo de 2018 para las partes en el proceso y desde el 28 de abril de 2018 para los terceros, por providencia del TC de 24 de abril de 2018 que admite a trámite el recurso de inconstitucionalidad núm. 1680/2018. Ref. BOE-A-2018-5800",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2017"
+      ]
+    },
+    "BOE-A-2017-8526": {
+      "idBoe": "BOE-A-2017-8526",
+      "titulo": "Ley 11/2017, de 4 de julio, de reparación jurídica de las víctimas del franquismo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170704",
+      "fechaPublicacion": "20170721",
+      "fechaActualizacionBoe": "20251219T194410Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170707",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2017/07/04/11",
+      "indiceScript": "leyes/BOE-A-2017-8526/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-reparacion-juridica-de-las-victimas-del-franq",
+          "titulo": "Artículo único. Reparación jurídica de las víctimas del franquismo.",
+          "nota": "Ref. BOE-A-2017-8526 (vigencia 2017-07-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2017"
+      ]
+    },
+    "BOE-A-2017-8527": {
+      "idBoe": "BOE-A-2017-8527",
+      "titulo": "Ley Foral 8/2017, de 19 de junio, para la igualdad social de las personas LGTBI+.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170619",
+      "fechaPublicacion": "20170721",
+      "fechaActualizacionBoe": "20251219T194410Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170629",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2017/06/19/8",
+      "indiceScript": "leyes/BOE-A-2017-8527/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 66,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 66,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley foral.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación y garantía de cumplimiento.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios y derechos reconocidos.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cláusula general antidiscriminatoria.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reconocimiento y apoyo institucional.",
+          "nota": "Se añade el apartado 5 por la disposición final 10 de la Ley Foral 18/2021, de 29 de diciembre. Ref. BOE-A-2022-2066",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órgano Coordinador para la Igualdad LGTBI+.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Consejo Navarro LGTBI+.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Atención a víctimas de violencia por homofobia, lesbofobia, bifobia o transfobia.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Formación y sensibilización.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Deber de intervención.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Apoyo y protección a colectivos vulnerables.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Protección del derecho a la salud física, mental, sexual y reproductiva.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Protocolo de atención integral a personas transexuales y transgénero.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Estadísticas y tratamiento de datos.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Protocolo de atención integral a personas intersexuales.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Atención sanitaria en el ámbito reproductivo y genital de las personas LGTBI+.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Formación del personal sanitario.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Campañas de prevención de enfermedades de transmisión sexual.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Consentimiento.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Documentación.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Protección de la diversidad familiar.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Adopción y acogimiento familiar.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Violencia en el ámbito familiar.",
+          "nota": "Ref. BOE-A-2017-8527 (vigencia 2017-06-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2017"
+      ]
+    },
+    "BOE-A-2017-7816": {
+      "idBoe": "BOE-A-2017-7816",
+      "titulo": "Ley 7/2017, de 2 de junio, del régimen de las secciones de crédito de las cooperativas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170602",
+      "fechaPublicacion": "20170706",
+      "fechaActualizacionBoe": "20251219T194408Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170609",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2017/06/02/7",
+      "indiceScript": "leyes/BOE-A-2017-7816/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 37,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 37,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concepto y objeto.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Socios.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Denominación.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Registro.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Profesionalidad de la gestión.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Estructura financiera y actividad.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Operaciones con la cooperativa.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Operaciones con socios.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Instrumentación de las operaciones con socios.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Facultades de los órganos sociales con relación a la actividad financiera.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones de información.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Exigibilidad de los saldos acreedores.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Contabilidad.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Auditoría.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Obligaciones de comunicación de los auditores.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Inspección y órganos competentes en materia sancionadora.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Responsabilidad.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infracciones.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Sanciones aplicables a las cooperativas.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sanciones aplicables a otros sujetos.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Competencias sancionadoras.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Normas de procedimiento.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Normativa supletoria.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Finalidad, objeto y naturaleza.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Participación.",
+          "nota": "Ref. BOE-A-2017-7816 (vigencia 2017-06-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2017"
+      ]
+    },
+    "BOE-A-2017-7817": {
+      "idBoe": "BOE-A-2017-7817",
+      "titulo": "Ley 8/2017, de 15 de junio, de la comunidad catalana en el exterior.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170615",
+      "fechaPublicacion": "20170706",
+      "fechaActualizacionBoe": "20251219T194408Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170621",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2017/06/15/8",
+      "indiceScript": "leyes/BOE-A-2017-7817/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos de la Ley.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Día Internacional de la Cataluña Exterior.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto y definición.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El Registro de catalanes residentes en el exterior.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Integración de la especificidad de los catalanes residentes en el exterior en las políticas públicas.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acceso a servicios de la Administración.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos de los catalanes en el exterior.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Planificación del hecho emigratorio.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Movilidad internacional.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Vinculación con Cataluña.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Regreso a Cataluña.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Definición.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Apoyo.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Reconocimiento oficial de comunidades catalanas en el exterior.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Revocación del reconocimiento oficial.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Las federaciones de comunidades catalanas en el exterior.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Las comunidades catalanas virtuales en el exterior.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. El Registro de las comunidades catalanas en el exterior.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Servicios y prestaciones.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. El Consejo de la Cataluña Exterior.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Encuentros geográficos de comunidades catalanas en el exterior.",
+          "nota": "Ref. BOE-A-2017-7817 (vigencia 2017-06-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2017"
+      ]
+    },
+    "BOE-A-2017-7354": {
+      "idBoe": "BOE-A-2017-7354",
+      "titulo": "Ley 6/2017, de 9 de mayo, del impuesto sobre los activos no productivos de las personas jurídicas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170509",
+      "fechaPublicacion": "20170627",
+      "fechaActualizacionBoe": "20251219T194406Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170513",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2017/05/09/6",
+      "indiceScript": "leyes/BOE-A-2017-7354/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 5,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del impuesto.",
+          "nota": "Redactado conforme a la corrección de errores publicada en el DOGC núm. 7382, de 1 de junio de 2017. Ref. DOGC-f-2017-90371",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-7354 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Hecho imponible.",
+          "nota": "Se suspenden los apartados 1.a) y b), desde el 28 de julio de 2017 para las partes en el proceso y desde el 27 de septiembre de 2017 para los demás, por providencia del TC de 19 de septiembre de 2017, que admite a trámite el recurso de inconstitucionalidad 4063/2017. Ref. BOE-A-2017-10958",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto de activos no productivos.",
+          "nota": "Se modifican los apartados 1 y 2 por el art. 2.1 de la Ley 2/2021, de 29 de diciembre de 2021. Ref. BOE-A-2022-953",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Exenciones.",
+          "nota": "Ref. BOE-A-2017-7354 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sujeto pasivo.",
+          "nota": "Se modifica por el art. 2.2 de la Ley 2/2021, de 29 de diciembre de 2021. Ref. BOE-A-2022-953",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Base imponible.",
+          "nota": "Ref. BOE-A-2017-7354 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cuota tributaria.",
+          "nota": "Se modifica por el art. único.2 del Decreto-ley 8/2019, de 14 de mayo. Ref. DOGC-f-2019-90483",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Devengo.",
+          "nota": "Ref. BOE-A-2017-7354 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autoliquidación del impuesto. Plazo y forma de presentación e ingreso.",
+          "nota": "Se modifica por el art. único.3 del Decreto-ley 8/2019, de 14 de mayo. Ref. DOGC-f-2019-90483",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Gestión, recaudación e inspección del impuesto.",
+          "nota": "Ref. BOE-A-2017-7354 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Recursos y reclamaciones.",
+          "nota": "Ref. BOE-A-2017-7354 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2017-7354 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Suministro de información por las galerías de arte, anticuarios y joyerías.",
+          "nota": "Ref. BOE-A-2017-7354 (vigencia 2017-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2017"
+      ]
+    },
+    "BOE-A-2017-7175": {
+      "idBoe": "BOE-A-2017-7175",
+      "titulo": "Ley 1/2017, de 9 de marzo, de Creación del Colegio Profesional de Terapeutas Ocupacionales de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170309",
+      "fechaPublicacion": "20170623",
+      "fechaActualizacionBoe": "20251219T194405Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170413",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2017/03/09/1",
+      "indiceScript": "leyes/BOE-A-2017-7175/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2017-7175 (vigencia 2017-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2017-7175 (vigencia 2017-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2017-7175 (vigencia 2017-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Colegiación.",
+          "nota": "Ref. BOE-A-2017-7175 (vigencia 2017-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2017-7175 (vigencia 2017-04-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2017"
+      ]
+    },
+    "BOE-A-2017-7176": {
+      "idBoe": "BOE-A-2017-7176",
+      "titulo": "Ley 2/2017, de 9 de marzo, de Creación del Colegio Profesional de Dietistas-Nutricionistas de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170309",
+      "fechaPublicacion": "20170623",
+      "fechaActualizacionBoe": "20251219T194405Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170323",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2017/03/09/2",
+      "indiceScript": "leyes/BOE-A-2017-7176/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2017-7176 (vigencia 2017-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2017-7176 (vigencia 2017-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2017-7176 (vigencia 2017-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Colegiación.",
+          "nota": "Ref. BOE-A-2017-7176 (vigencia 2017-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2017-7176 (vigencia 2017-03-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2017"
+      ]
+    },
+    "BOE-A-2017-7178": {
+      "idBoe": "BOE-A-2017-7178",
+      "titulo": "Ley 4/2017, de 9 de marzo, de Derechos y Garantías de las Personas en el Proceso de Morir.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170309",
+      "fechaPublicacion": "20170623",
+      "fechaActualizacionBoe": "20251219T194405Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170322",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2017/03/09/4",
+      "indiceScript": "leyes/BOE-A-2017-7178/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De los principios informadores.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derecho a la información asistencial.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derecho a la toma de decisiones.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derecho a formular instrucciones previas.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos de los pacientes en situación de incapacidad a la información asistencial y a la toma de decisiones.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derecho de las personas menores de edad a la información asistencial y a la toma de decisiones.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derecho a los cuidados paliativos integrales. Tratamiento del dolor y sedación paliativa.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Deberes respecto a la información clínica.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Deberes de los profesionales sanitarios en la toma de decisiones y respecto a la adecuación o limitación del esfuerzo terapéutico.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sobre las obligaciones de los profesionales de garantizar el derecho a formular instrucciones previas y a respetar estas.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Deberes respecto a las personas que puedan hallarse en situación de incapacidad de hecho.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sobre las garantías para el efectivo respeto de los derechos de los pacientes.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Acompañamiento de los pacientes.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Asesoramiento en cuidados paliativos.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Estancia en habitación individual para personas en situación terminal.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. De los Comités de Ética Asistencial.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. De las responsabilidades del Gobierno de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. De las instancias encargadas del seguimiento de la implementación de esta Ley en los centros.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Disposiciones generales.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Infracciones leves.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Infracciones graves.",
+          "nota": "Ref. BOE-A-2017-7178 (vigencia 2017-03-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2017"
+      ]
+    },
+    "BOE-A-2017-5952": {
+      "idBoe": "BOE-A-2017-5952",
+      "titulo": "Ley Foral 7/2017, de 9 de mayo, por la que se amplía el ámbito de aplicación del sistema de carrera profesional a otro personal sanitario no adscrito al Departamento de Salud y sus organismos autónomos.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170509",
+      "fechaPublicacion": "20170530",
+      "fechaActualizacionBoe": "20251219T194400Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170520",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2017/05/09/7",
+      "indiceScript": "leyes/BOE-A-2017-5952/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-5952 (vigencia 2017-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2017-5952 (vigencia 2017-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Efectos económicos.",
+          "nota": "Ref. BOE-A-2017-5952 (vigencia 2017-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comisión de Evaluación.",
+          "nota": "Ref. BOE-A-2017-5952 (vigencia 2017-05-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2017"
+      ]
+    },
+    "BOE-A-2017-6070": {
+      "idBoe": "BOE-A-2017-6070",
+      "titulo": "Ley 3/2017, de 2 de mayo, de regulación de los senderos de la Comunidad Autónoma de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170502",
+      "fechaPublicacion": "20170601",
+      "fechaActualizacionBoe": "20251219T194400Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170513",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2017/05/02/3",
+      "indiceScript": "leyes/BOE-A-2017-6070/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-6070 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición.",
+          "nota": "Ref. BOE-A-2017-6070 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos.",
+          "nota": "Ref. BOE-A-2017-6070 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Usos de los senderos.",
+          "nota": "Ref. BOE-A-2017-6070 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Compatibilidad y desarrollo normativo.",
+          "nota": "Ref. BOE-A-2017-6070 (vigencia 2017-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2017"
+      ]
+    },
+    "BOE-A-2017-6071": {
+      "idBoe": "BOE-A-2017-6071",
+      "titulo": "Ley 7/2017, de 22 de mayo, de Comunicación y Publicidad Institucional.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170522",
+      "fechaPublicacion": "20170601",
+      "fechaActualizacionBoe": "20251219T194400Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170613",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2017/05/22/7",
+      "indiceScript": "leyes/BOE-A-2017-6071/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Publicidad institucional.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Soportes.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Objeto de las campañas.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Prohibiciones.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procesos electorales y de referéndum.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Planificación de las campañas.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Informe y evaluación anual.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Dirección, planificación y coordinación.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho de cesación y rectificación.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Procedimiento de la solicitud de cesación o rectificación.",
+          "nota": "Ref. BOE-A-2017-6071 (vigencia 2017-06-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2017"
+      ]
+    },
+    "BOE-A-2017-5830": {
+      "idBoe": "BOE-A-2017-5830",
+      "titulo": "Ley 5/2017, de 8 de mayo, de Cuentas Abiertas para la Administración de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170508",
+      "fechaPublicacion": "20170526",
+      "fechaActualizacionBoe": "20251219T194358Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170513",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2017/05/08/5",
+      "indiceScript": "leyes/BOE-A-2017-5830/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Cuentas abiertas.",
+          "nota": "Ref. BOE-A-2017-5830 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Cuentas públicas.",
+          "nota": "Ref. BOE-A-2017-5830 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Lugar de publicación.",
+          "nota": "Ref. BOE-A-2017-5830 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Formato.",
+          "nota": "Ref. BOE-A-2017-5830 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2017-5830 (vigencia 2017-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sistema de conciliación presupuestaria y bancaria.",
+          "nota": "Ref. BOE-A-2017-5830 (vigencia 2017-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2017"
+      ]
+    },
+    "BOE-A-2017-5831": {
+      "idBoe": "BOE-A-2017-5831",
+      "titulo": "Ley 6/2017, de 8 de mayo, de Protección del Medio Ambiente de la Comunidad Autónoma de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170508",
+      "fechaPublicacion": "20170526",
+      "fechaActualizacionBoe": "20251219T194358Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170601",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2017/05/08/6",
+      "indiceScript": "leyes/BOE-A-2017-5831/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 61,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 61,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Excepciones.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Definiciones.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Información y participación ciudadana.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Consejo Asesor de Medio Ambiente de la Comunidad Autónoma de La Rioja.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen de intervención administrativa.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Relación con otros instrumentos de intervención administrativa.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Competencias y órgano ambiental.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Informes municipales.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificaciones en instalaciones, actividades y cambios de titularidad.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Responsabilidad medioambiental.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Capacidad técnica y responsabilidad del autor de los estudios y documentos ambientales.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen jurídico y procedimiento.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen jurídico y procedimiento.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Resolución de discrepancias.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen jurídico y procedimiento.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Concepto, objeto y finalidad.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procedimiento.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Cese de la actividad y caducidad de la licencia ambiental.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Ámbito de aplicación, requisitos y efectos.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cese de la actividad.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Planes ambientales.",
+          "nota": "Ref. BOE-A-2017-5831 (vigencia 2017-06-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2017"
+      ]
+    },
+    "BOE-A-2017-5194": {
+      "idBoe": "BOE-A-2017-5194",
+      "titulo": "Decreto Legislativo 1/2017, de 27 de abril, por el que se aprueba el texto refundido de la Ley de Gestión de Emergencias.",
+      "rango": "Decreto Legislativo",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170427",
+      "fechaPublicacion": "20170512",
+      "fechaActualizacionBoe": "20251219T194354Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170506",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/dlg/2017/04/27/1",
+      "indiceScript": "leyes/BOE-A-2017-5194/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 64,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 64,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-texto-refundido-de-la-ley-de-g",
+          "titulo": "Artículo único. Aprobación del texto refundido de la Ley de Gestión de Emergencias.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Deberes generales.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones en caso de emergencia.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sujetos especialmente obligados.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Deberes de los especialmente obligados.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órdenes e instrucciones.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ámbito.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Gobierno Vasco.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Departamento competente en materia de seguridad pública.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Territorios históricos.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Municipios.",
+          "nota": "Redactado el apartado 3 conforme a la corrección de errores publicada en BOPV num. 215 de 28 de octubre de 2021. Ref. BOPV-p-2021-90384",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Comisión de Protección Civil de Euskadi.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Inventario y mapa de riesgos.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Red de información y alerta de protección civil.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Servicio Vasco de Meteorología.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Instrumentos de ordenación del territorio y planes urbanísticos.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Acciones preventivas.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Obligaciones de autoprotección.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Planes de autoprotección.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Promoción de la autoprotección.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Preparación de la autoprotección.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Autoprotección en la enseñanza.",
+          "nota": "Ref. BOE-A-2017-5194 (vigencia 2017-05-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2017"
+      ]
+    },
+    "BOE-A-2017-5086": {
+      "idBoe": "BOE-A-2017-5086",
+      "titulo": "Ley 1/2017, de 9 de marzo, por la que se establecen medidas adicionales de protección de la salud pública y del medio ambiente para la exploración, investigación o explotación de hidrocarburos utilizando la técnica de la fractura hidráulica.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170309",
+      "fechaPublicacion": "20170510",
+      "fechaActualizacionBoe": "20251219T194353Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170412",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2017/03/09/1",
+      "indiceScript": "leyes/BOE-A-2017-5086/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-5086 (vigencia 2017-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición de fractura hidráulica.",
+          "nota": "Ref. BOE-A-2017-5086 (vigencia 2017-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Plan estratégico de la utilización de la fractura hidráulica.",
+          "nota": "Se declara, en el recurso de inconstitucionalidad 6240/2017, su desestimación por Sentencia 65/2018, de 7 de junio. Ref. BOE-A-2018-9541",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos y obligaciones.",
+          "nota": "Ref. BOE-A-2017-5086 (vigencia 2017-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Responsabilidad medioambiental y garantía financiera.",
+          "nota": "Ref. BOE-A-2017-5086 (vigencia 2017-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Causas de suspensión, revocación o extinción.",
+          "nota": "Ref. BOE-A-2017-5086 (vigencia 2017-04-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2017"
+      ]
+    },
+    "BOE-A-2017-5117": {
+      "idBoe": "BOE-A-2017-5117",
+      "titulo": "Ley 7/2017, de 30 de marzo, sobre acción concertada para la prestación de servicios a las personas en el ámbito sanitario.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170330",
+      "fechaPublicacion": "20170511",
+      "fechaActualizacionBoe": "20251219T194353Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170407",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2017/03/30/7",
+      "indiceScript": "leyes/BOE-A-2017-5117/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Prestación de servicios sanitarios a las personas.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto y régimen general de acción concertada sanitaria.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales de la acción concertada sanitaria.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen de la acción concertada para la prestación de servicios sanitarios.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisito de las entidades públicas o privadas sin ánimo de lucro.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimientos de concertación para la prestación de servicios sanitarios y criterios de selección.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formalización y efectos de los acuerdos de acción concertada para la prestación de servicios sanitarios.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Financiación.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones de las entidades.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Pago del coste de la acción concertada.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Inspección y control.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Limitaciones a la contratación o cesión de la acción concertada.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificaciones de la acción concertada.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Extinción.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Resolución de conflictos.",
+          "nota": "Ref. BOE-A-2017-5117 (vigencia 2017-04-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2017"
+      ]
+    },
+    "BOE-A-2017-5043": {
+      "idBoe": "BOE-A-2017-5043",
+      "titulo": "Ley 3/2017, de 5 de abril, de Espectáculos Públicos y Actividades Recreativas de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170405",
+      "fechaPublicacion": "20170509",
+      "fechaActualizacionBoe": "20251219T194352Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170419",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2017/04/05/3",
+      "indiceScript": "leyes/BOE-A-2017-5043/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 66,
+      "totalBloques": 3,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 66,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica por el art. 11.1 de la Ley 5/2019, de 23 de diciembre. Ref. BOE-A-2020-504",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Exclusiones.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidad y principios orientadores de la presente Ley.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con normativas sectoriales.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Catálogo.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prohibiciones.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias de la Administración de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias municipales.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Relaciones de cooperación y colaboración administrativa.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comisión de Espectáculos Públicos y Actividades Recreativas de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Composición.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Condiciones técnicas.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Reglamentaciones específicas.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Seguro de responsabilidad.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vigilancia.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen general de declaraciones responsables, licencias y autorizaciones administrativas.",
+          "nota": "Se modifica por el art. 24.1 de la Ley 3/2023, de 26 de diciembre. Ref. BOE-A-2024-1373",
+          "derogado": false
+        },
+        {
+          "slug": "art-17-bis",
+          "titulo": "Artículo 17 bis. Declaraciones responsables.",
+          "nota": "Se añade por el art. 24.2 de la Ley 3/2023, de 26 de diciembre. Ref. BOE-A-2024-1373",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Revocación de autorizaciones y licencias.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Suspensión de autorizaciones o licencias.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Comunicaciones.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Licencias para los establecimientos públicos.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Licencias excepcionales.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Autorización para las instalaciones portátiles o desmontables.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Espectáculos públicos y actividades recreativas de carácter extraordinario.",
+          "nota": "Ref. BOE-A-2017-5043 (vigencia 2017-04-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2017"
+      ]
+    },
+    "BOE-A-2017-4394": {
+      "idBoe": "BOE-A-2017-4394",
+      "titulo": "Ley 3/2017, de 31 de marzo, de Medidas Fiscales y Administrativas para el año 2017.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170331",
+      "fechaPublicacion": "20170422",
+      "fechaActualizacionBoe": "20251219T194349Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170402",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2017/03/31/3",
+      "indiceScript": "leyes/BOE-A-2017-4394/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 55,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 55,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley 10/2017, de 27 de octubre. Ref. BOE-A-2017-13750#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2017"
+      ]
+    },
+    "BOE-A-2017-4447": {
+      "idBoe": "BOE-A-2017-4447",
+      "titulo": "Ley 1/2017, de 28 de marzo, por la que se amplían los límites del Parque Natural Lago de Sanabria y alrededores (Zamora), se modifica su denominación por la de Parque Natural Lago de Sanabria y Sierras Segundera y de Porto (Zamora), y se establece su régimen de protección, uso y gestión.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170328",
+      "fechaPublicacion": "20170424",
+      "fechaActualizacionBoe": "20251219T194349Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170406",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2017/03/28/1",
+      "indiceScript": "leyes/BOE-A-2017-4447/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2017-4447 (vigencia 2017-04-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2017-4447 (vigencia 2017-04-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2017-4447 (vigencia 2017-04-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de protección, uso y gestión.",
+          "nota": "Ref. BOE-A-2017-4447 (vigencia 2017-04-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2017"
+      ]
+    },
+    "BOE-A-2017-3481": {
+      "idBoe": "BOE-A-2017-3481",
+      "titulo": "Decreto-ley 1/2017, de 14 de febrero, por el que se crea y se regula el Registro de grupos de interés de Cataluña.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170214",
+      "fechaPublicacion": "20170331",
+      "fechaActualizacionBoe": "20251219T194347Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170216",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2017/02/14/1",
+      "indiceScript": "leyes/BOE-A-2017-3481/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-creacion-y-regimen-juridico-del-registro-de-g",
+          "titulo": "Artículo único. Creación y régimen jurídico del Registro de grupos de interés de Cataluña.",
+          "nota": "Ref. BOE-A-2017-3481 (vigencia 2017-02-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2017"
+      ]
+    },
+    "BOE-A-2017-3067": {
+      "idBoe": "BOE-A-2017-3067",
+      "titulo": "Ley 2/2017, de 17 de febrero, de emergencia social de la vivienda de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170217",
+      "fechaPublicacion": "20170322",
+      "fechaActualizacionBoe": "20251219T194340Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170314",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2017/02/17/2",
+      "indiceScript": "leyes/BOE-A-2017-3067/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 3/2001, de 26 de abril, de Calidad, Promoción y Acceso a la Vivienda de Extremadura.",
+          "nota": "Se declara la suspensión de la vigencia y aplicación de los apartados cuatro, doce y de los incisos destacados de los apartados uno, tres y catorce, desde el 21 de noviembre de 2017 para las partes en el proceso y desde el 21 de diciembre de 2017, para los demás, por providencia del TC de 12 de diciembre de 2017, que admite a trámite el Recurso de inconstitucionalidad 5659/2017. Ref. BOE-A-2017-15184",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Expropiación forzosa del usufructo temporal de determinadas viviendas para la cobertura de necesidad de vivienda de personas en especiales circunstancias de emergencia social.",
+          "nota": "Se declara su inconstitucionalidad y nulidad por Sentencia del TC 106/2018, de 4 de octubre. Ref. BOE-A-2018-15010",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Suspensión temporal de los procedimientos administrativos de desahucio de viviendas de promoción pública.",
+          "nota": "Ref. BOE-A-2017-3067 (vigencia 2017-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Medidas para aliviar el endeudamiento derivado del impago de rentas de alquiler de viviendas de promoción pública.",
+          "nota": "Ref. BOE-A-2017-3067 (vigencia 2017-03-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2017"
+      ]
+    },
+    "BOE-A-2017-3069": {
+      "idBoe": "BOE-A-2017-3069",
+      "titulo": "Ley 6/2016, de 24 de noviembre, por la que se ordena el ejercicio de las profesiones del deporte en la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161124",
+      "fechaPublicacion": "20170322",
+      "fechaActualizacionBoe": "20251219T194340Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170615",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2016/11/24/6",
+      "indiceScript": "leyes/BOE-A-2017-3069/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 5,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se añaden los apartados 6 a 8 por el art. 20.1 de la Ley 11/2022, de 21 de diciembre. Ref. BOE-A-2023-7343",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos de los deportistas, consumidores y usuarios de los servicios deportivos.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligaciones de los profesionales en el ejercicio de las profesiones reguladas del deporte.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Mecanismos para garantizar el cumplimiento de esta Ley",
+          "nota": "Se modifica el apartado 1 por el art. 20.2 de la Ley 11/2022, de 21 de diciembre. Ref. BOE-A-2023-7343",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Profesiones reguladas del deporte.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reserva de denominaciones.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Monitora Deportiva/Monitor Deportivo.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Entrenadora Deportiva/Entrenador Deportivo.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Preparadora Física/Preparador Físico.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Directora Deportiva/Director Deportivo.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesora/Profesor de Educación Física.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Requisitos generales para la prestación de servicios deportivos.",
+          "nota": "Se añade el apartado 3 por la disposición final 4 de la Ley 4/2023, de 22 de marzo. Ref. BOE-A-2023-14347#df-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cualificación necesaria para el ejercicio de la profesión de Monitora Deportiva/Monitor Deportivo.",
+          "nota": "Se modifican los apartados 1, 2, 3 y 5 por el art. único.1 de la Ley 1/2019, de 27 de febrero. Ref. BOE-A-2019-5822",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cualificación necesaria para el ejercicio de la profesión de Entrenadora Deportiva/Entrenador Deportivo.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cualificación necesaria para el ejercicio de la profesión de Preparadora Física/Preparador Físico.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cualificación necesaria para el ejercicio de la profesión de Directora Deportiva/Director Deportivo.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Cualificación necesaria para el ejercicio de la profesión de Profesora/Profesor de Educación Física.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Reconocimiento de las cualificaciones profesionales adquiridas en otros Estados de la Unión Europea.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Adaptación de los requisitos de titulación a los cambios de la oferta formativa.",
+          "nota": "Se modifica por el art. único.2 de la Ley 1/2019, de 27 de febrero. Ref. BOE-A-2019-5822",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Reconocimiento de las competencias profesionales vinculadas a otra formación y a la experiencia profesional.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Comunicación previa.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Ejercicio a través de sociedades profesionales.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Aseguramiento de la responsabilidad civil.",
+          "nota": "Ref. BOE-A-2017-3069 (vigencia 2017-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Publicidad de los servicios deportivos.",
+          "nota": "Se modifica el apartado 1 y se añade el 5 por el art. 20.4 de la Ley 11/2022, de 21 de diciembre. Ref. BOE-A-2023-7343",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2016"
+      ]
+    },
+    "BOE-A-2017-2470": {
+      "idBoe": "BOE-A-2017-2470",
+      "titulo": "Ley 1/2017, de 8 de febrero, de medidas de racionalización del régimen retributivo y de clasificación profesional del personal directivo y del resto del personal al servicio de los entes del sector público institucional de la Comunidad Autónoma de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170208",
+      "fechaPublicacion": "20170308",
+      "fechaActualizacionBoe": "20251219T194339Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170217",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2017/02/08/1",
+      "indiceScript": "leyes/BOE-A-2017-2470/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-2470 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Personal directivo.",
+          "nota": "Ref. BOE-A-2017-2470 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen de designación y contratación.",
+          "nota": "Ref. BOE-A-2017-2470 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Extinción por desistimiento.",
+          "nota": "Ref. BOE-A-2017-2470 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Retribuciones de los máximos responsables y de los directivos.",
+          "nota": "Ref. BOE-A-2017-2470 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Retribuciones del personal laboral de las entidades del sector público institucional de la Comunidad Autónoma de Aragón.",
+          "nota": "Ref. BOE-A-2017-2470 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Otras retribuciones.",
+          "nota": "Se modifica por la disposición final 2.1 de la Ley 10/2019, de 30 de diciembre. Ref. BOE-A-2020-618",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Limitaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2017-2470 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Clasificación profesional del personal laboral de las entidades del sector público institucional de la Comunidad Autónoma de Aragón.",
+          "nota": "Ref. BOE-A-2017-2470 (vigencia 2017-02-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2017"
+      ]
+    },
+    "BOE-A-2017-2468": {
+      "idBoe": "BOE-A-2017-2468",
+      "titulo": "Ley 2/2017, de 13 de febrero, de medidas urgentes para la reactivación de la actividad empresarial y del empleo a través de la liberalización y de la supresión de cargas burocráticas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170213",
+      "fechaPublicacion": "20170308",
+      "fechaActualizacionBoe": "20251219T194338Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170217",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2017/02/13/2",
+      "indiceScript": "leyes/BOE-A-2017-2468/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-11-2006-de-22-de-dic",
+          "titulo": "Artículo primero. Modificación de la Ley 11/2006, de 22 de diciembre, sobre Régimen del Comercio Minorista de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2017-2468 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
+          "titulo": "Artículo segundo. Modificación de la Ley 12/2013, de 20 de diciembre, de Turismo de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2017-2468 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+          "titulo": "Artículo tercero. Modificación de la Ley 4/2009, de 14 de mayo, de Protección Ambiental Integrada.",
+          "nota": "Téngase en cuenta que esta redacción que la presente Ley da al art. 64.3 a la Ley 4/2009, de 14 de mayo, de protección ambiental integrada, se declara inconstitucional y nula en el inciso destacado, solo en cuanto resulte aplicable a las actividades de los apartados 1, 2, 3 y 6 del anexo I de la citada Ley, por Sentencia 70/2018, de 21 de junio. Ref. BOE-A-2018-10512",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-puesta-en-servicio-de-instalaciones-y-establ",
+          "titulo": "Artículo cuarto. Puesta en servicio de instalaciones y establecimientos industriales.",
+          "nota": "Ref. BOE-A-2017-2468 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-nombramiento-de-directores-facultativos-en-a",
+          "titulo": "Artículo quinto. Nombramiento de directores facultativos en actividades mineras.",
+          "nota": "Ref. BOE-A-2017-2468 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto-puesta-en-servicio-de-maquinaria-minera-movil",
+          "titulo": "Artículo sexto. Puesta en servicio de maquinaria minera móvil y equipos de trabajo, grupos electrógenos y líneas de distribución en explotaciones mineras a cielo abierto e instalaciones elevadoras de aguas subterráneas en sondeos.",
+          "nota": "Ref. BOE-A-2017-2468 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-septimo-modificacion-de-la-ley-10-2006-de-21-de-dic",
+          "titulo": "Artículo séptimo. Modificación de la Ley 10/2006, de 21 de diciembre, de Energías Renovables y Ahorro y Eficiencia Energética de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2017-2468 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-octavo-modificacion-de-la-ley-2-2014-de-21-de-marzo",
+          "titulo": "Artículo octavo. Modificación de la Ley 2/2014, de 21 de marzo, de Proyectos Estratégicos, Simplificación Administrativa y Evaluación de los Servicios Públicos de la Comunidad Autónoma de la Región de Murcia.",
+          "nota": "Se deroga por la disposición derogatoria única.2.c) del Decreto-ley 1/2025, de 5 de junio. Ref. BORM-s-2025-90130",
+          "derogado": true
+        },
+        {
+          "slug": "articulo-noveno-modificacion-de-la-ley-8-2014-de-21-de-novie",
+          "titulo": "Artículo noveno. Modificación de la Ley 8/2014, de 21 de noviembre, de Medidas Tributarias, de Simplificación Administrativa y en materia de Función Pública.",
+          "nota": "Ref. BOE-A-2017-2468 (vigencia 2017-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimo-creacion-de-la-oficina-para-la-defensa-del-a",
+          "titulo": "Artículo décimo. Creación de la Oficina para la Defensa del Autónomo y la PYME.",
+          "nota": "Se deroga por la disposición derogatoria única.2.c) del Decreto-ley 1/2025, de 5 de junio. Ref. BORM-s-2025-90130",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2017"
+      ]
+    },
+    "BOE-A-2017-2420": {
+      "idBoe": "BOE-A-2017-2420",
+      "titulo": "Ley 1/2017, de 1 de febrero, por la que se crea la Agencia Valenciana de la Innovación.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170201",
+      "fechaPublicacion": "20170307",
+      "fechaActualizacionBoe": "20251219T194337Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170209",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2017/02/01/1",
+      "indiceScript": "leyes/BOE-A-2017-2420/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 3,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley y naturaleza jurídica de la Agencia.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto y fines de la Agencia.",
+          "nota": "Se modifica por el art. 106 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Adscripción.",
+          "nota": "Se modifica por el art. 106 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Se modifica el primer párrafo y el apartado 7 y se añade el 8 por el art. 106 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ejecución de las funciones de la Agencia.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos de la Agencia.",
+          "nota": "Se modifica por el art. 106 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Composición, designación y funcionamiento del consejo de dirección.",
+          "nota": "Se modifican los apartados 2 y 10 y se añade el 11 por el art. 106 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones del Consejo de Dirección.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El Comité Ejecutivo.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Del Consejo Valenciano de la Innovación.",
+          "nota": "Se modifica el apartado 2 por el art. 106 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De la Presidencia.",
+          "nota": "Se modifica el apartado 1 por el art. 106 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-12-bis",
+          "titulo": "Artículo 12 bis. De la Vicepresidencia.",
+          "nota": "Se añade por el art. 106 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De la Vicepresidencia Ejecutiva. Elección y mandato.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Funciones de la Vicepresidencia Ejecutiva.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Del Secretario o Secretaria General.",
+          "nota": "Se modifica el apartado 3 por el art. 106 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Organización y sede.",
+          "nota": "Se modifica por el art. 93 de la Ley 27/2018, de 27 de diciembre. Ref. BOE-A-2019-1987",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Principios básicos de actuación.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Contrato de gestión.",
+          "nota": "Se modifica el primer párrafo por el art. 106 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen del personal.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Régimen retributivo del personal.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen del personal directivo.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Recursos patrimoniales.",
+          "nota": "Ref. BOE-A-2017-2420 (vigencia 2017-02-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Recursos económicos.",
+          "nota": "Se modifica el apartado 1.g) por el art. 92 de la Ley 27/2018, de 27 de diciembre. Ref. BOE-A-2019-1987",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Régimen presupuestario.",
+          "nota": "Se modifica el apartado 2 por el art. 106 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2017"
+      ]
+    },
+    "BOE-A-2017-2422": {
+      "idBoe": "BOE-A-2017-2422",
+      "titulo": "Ley 3/2017, de 3 de febrero, para paliar y reducir la pobreza energética (electricidad, agua y gas) en la Comunitat Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170203",
+      "fechaPublicacion": "20170307",
+      "fechaActualizacionBoe": "20251219T194337Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170210",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2017/02/03/3",
+      "indiceScript": "leyes/BOE-A-2017-2422/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 5,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-2422 (vigencia 2017-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2017-2422 (vigencia 2017-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Declaración de hogar en situación de vulnerabilidad social.",
+          "nota": "Téngase en cuenta que la derogación de este artículo, establecida por la disposición derogatoria única.c) de la Ley 19/2017, de 20 de diciembre. Ref. BOE-A-2018-371#dd, tiene efectos desde el 22 de abril de 2018, según determina su disposición final 2.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Improcedencia de la declaración de hogar en situación de vulnerabilidad social.",
+          "nota": "Téngase en cuenta que la derogación de este artículo, establecida por la disposición derogatoria única.c) de la Ley 19/2017, de 20 de diciembre. Ref. BOE-A-2018-371#dd, tiene efectos desde el 22 de abril de 2018, según determina su disposición final 2.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ayuda en el pago de la factura del consumo energético.",
+          "nota": "Téngase en cuenta que la derogación de este artículo, establecida por la disposición derogatoria única.c) de la Ley 19/2017, de 20 de diciembre. Ref. BOE-A-2018-371#dd, tiene efectos desde el 22 de abril de 2018, según determina su disposición final 2.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Duración y renovación.",
+          "nota": "Téngase en cuenta que la derogación de este artículo, establecida por la disposición derogatoria única.c) de la Ley 19/2017, de 20 de diciembre. Ref. BOE-A-2018-371#dd, tiene efectos desde el 22 de abril de 2018, según determina su disposición final 2.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Complementariedad de las ayudas.",
+          "nota": "Téngase en cuenta que la derogación de este artículo, establecida por la disposición derogatoria única.c) de la Ley 19/2017, de 20 de diciembre. Ref. BOE-A-2018-371#dd, tiene efectos desde el 22 de abril de 2018, según determina su disposición final 2.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plan de micromedidas de eficiencia energética.",
+          "nota": "Se modifica el apartado 2 por el art. 167 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Financiación de la ayuda de los pagos de la factura del consumo eléctrico y de medidas de ahorro energético.",
+          "nota": "Ref. BOE-A-2017-2422 (vigencia 2017-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Financiación de los planes de micromedidas de eficiencia energética.",
+          "nota": "Ref. BOE-A-2017-2422 (vigencia 2017-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tramitación ante las administraciones locales.",
+          "nota": "Ref. BOE-A-2017-2422 (vigencia 2017-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Colaboración entre la Generalitat y las administraciones locales.",
+          "nota": "Ref. BOE-A-2017-2422 (vigencia 2017-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Infracciones.",
+          "nota": "Ref. BOE-A-2017-2422 (vigencia 2017-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sanciones.",
+          "nota": "Ref. BOE-A-2017-2422 (vigencia 2017-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Procedimiento para el ejercicio de la potestad sancionadora.",
+          "nota": "Ref. BOE-A-2017-2422 (vigencia 2017-02-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2017"
+      ]
+    },
+    "BOE-A-2017-2357": {
+      "idBoe": "BOE-A-2017-2357",
+      "titulo": "Ley Foral 27/2016, de 28 de diciembre, por la que se regulan los Tributos sobre el Juego en la Comunidad Foral de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161228",
+      "fechaPublicacion": "20170306",
+      "fechaActualizacionBoe": "20251219T194336Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2016/12/28/27",
+      "indiceScript": "leyes/BOE-A-2017-2357/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 2,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Hecho imponible.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Exenciones.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sujetos pasivos.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Devengo.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Base imponible.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tipo de gravamen aplicable a los juegos de casino.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipo de gravamen aplicable al juego del bingo.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cuotas aplicables en los juegos mediante la explotación de máquinas o aparatos automáticos.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tipo de gravamen aplicable a los juegos mediante apuestas.",
+          "nota": "Se modifica el apartado 1 por el art. 12 de la Ley Foral 29/2019, de 23 de diciembre. Ref. BOE-A-2020-450",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tipo de gravamen aplicable en los juegos de boletos y loterías.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Tipo de gravamen aplicable en los juegos de rifas, tómbolas y combinaciones aleatorias.",
+          "nota": "Redactado conforme a la la corrección de errores publicada en el BON núm. 12, de 18 de enero de 2017. Ref. BOE-A-2017-90255.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones formales y materiales para el pago de los tributos.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Exacción del Impuesto sobre las actividades de juego.",
+          "nota": "Ref. BOE-A-2017-2357 (vigencia 2017-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "27/2016"
+      ]
+    },
+    "BOE-A-2017-1291": {
+      "idBoe": "BOE-A-2017-1291",
+      "titulo": "Ley 13/2016, de 29 de diciembre, de medidas fiscales, de gestión administrativa y financiera, y de organización de la Generalitat.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161229",
+      "fechaPublicacion": "20170209",
+      "fechaActualizacionBoe": "20251219T194328Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2016/12/29/13",
+      "indiceScript": "leyes/BOE-A-2017-1291/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 108,
+      "totalBloques": 36,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 108,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2017-1291 (vigencia 2017-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2016"
+      ]
+    },
+    "BOE-A-2017-588": {
+      "idBoe": "BOE-A-2017-588",
+      "titulo": "Ley 1/2017, de 3 de enero, del control del potencial vitícola en la Comunidad Autónoma de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170103",
+      "fechaPublicacion": "20170120",
+      "fechaActualizacionBoe": "20251219T194323Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160110",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2017/01/03/1",
+      "indiceScript": "leyes/BOE-A-2017-588/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 2,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-588 (vigencia 2016-01-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2017-588 (vigencia 2016-01-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines y principios de esta ley.",
+          "nota": "Ref. BOE-A-2017-588 (vigencia 2016-01-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Mecanismos de control del potencial vitícola.",
+          "nota": "Ref. BOE-A-2017-588 (vigencia 2016-01-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Mecanismos de control previo: plantación de viñedo a partir del 1 de enero de 2016.",
+          "nota": "Ref. BOE-A-2017-588 (vigencia 2016-01-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Control permanente del potencial vitícola: el Registro de Viñedo.",
+          "nota": "Se modifica el apartado 4 por el art. 20 de la Ley 6/2024, de 27 de diciembre. Ref. BOE-A-2025-1480",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Plantaciones no autorizadas.",
+          "nota": "Ref. BOE-A-2017-588 (vigencia 2016-01-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Orden de arranque.",
+          "nota": "Se modifica el apartado 3 por el art. 15.1 de la Ley 2/2020, de 30 de enero. Ref. BOE-A-2020-1939",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen sancionador derivado de plantaciones no autorizadas.",
+          "nota": "Se modifican los apartados 6 y 7 por el art. 7.2 de la Ley 7/2021, de 27 de diciembre. Ref. BOE-A-2022-341",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Nulidad de autorizaciones de plantación.",
+          "nota": "Ref. BOE-A-2017-588 (vigencia 2016-01-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Declaración de viñedo abandonado y efectos.",
+          "nota": "Se modifica por el art. 12 de la Ley 2/2021, de 29 de enero. Ref. BOE-A-2021-2766",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2017"
+      ]
+    },
+    "BOE-A-2017-657": {
+      "idBoe": "BOE-A-2017-657",
+      "titulo": "Ley 9/2016, de 27 de diciembre, de Servicios Sociales de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161227",
+      "fechaPublicacion": "20170121",
+      "fechaActualizacionBoe": "20251219T194323Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170118",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2016/12/27/9",
+      "indiceScript": "leyes/BOE-A-2017-657/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 145,
+      "totalBloques": 7,
+      "articulosConHistorial": 20,
+      "modificadosUltimaPasada": 145,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sistema Público de Servicios Sociales de Andalucía.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos de la política de servicios sociales en Andalucía.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Titulares del derecho a los servicios sociales.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Derecho subjetivo a los servicios sociales.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Protección jurídica de los derechos.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos de la ciudadanía en relación a los servicios sociales.",
+          "nota": "Se modifica la letra g) por el art. 125.1 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derechos de las personas usuarias de los servicios sociales.",
+          "nota": "Se modifican las letras d) y f) por el art. 125.2 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos de las personas usuarias de centros residenciales y centros de día.",
+          "nota": "Se modifica la letra a) por el art. 125.3 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de las personas usuarias de los servicios sociales.",
+          "nota": "Se modifica el apartado 2 por el art. 125.4 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Carta de Derechos y Deberes.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Promoción de la participación ciudadana.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Objetivos de la participación.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Órganos de participación ciudadana.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Consejo de Servicios Sociales de Andalucía.",
+          "nota": "Se modifica el apartado 2.a) por el art. 125.5 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Consejos sectoriales de servicios sociales.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Consejos provinciales y locales de servicios sociales.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Participación en el ámbito de los centros y servicios.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procesos de participación.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Participación de la sociedad civil.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Voluntariado social.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Naturaleza del Sistema Público de Servicios Sociales de Andalucía.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Principios rectores.",
+          "nota": "Ref. BOE-A-2017-657 (vigencia 2017-01-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2016"
+      ]
+    },
+    "BOE-A-2017-661": {
+      "idBoe": "BOE-A-2017-661",
+      "titulo": "Ley Foral 23/2016, de 21 de diciembre, por la que se establece el sistema de carrera profesional aplicable al personal diplomado sanitario, excluido el adscrito al Departamento de Salud y sus organismos autónomos.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161221",
+      "fechaPublicacion": "20170121",
+      "fechaActualizacionBoe": "20251219T194323Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2016/12/21/23",
+      "indiceScript": "leyes/BOE-A-2017-661/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-661 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición.",
+          "nota": "Ref. BOE-A-2017-661 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Niveles de carrera profesional.",
+          "nota": "Ref. BOE-A-2017-661 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Retribución de la carrera profesional.",
+          "nota": "Ref. BOE-A-2017-661 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sistema de evaluación.",
+          "nota": "Ref. BOE-A-2017-661 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comisiones de Evaluación.",
+          "nota": "Ref. BOE-A-2017-661 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acreditación.",
+          "nota": "Ref. BOE-A-2017-661 (vigencia 2017-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "23/2016"
+      ]
+    },
+    "BOE-A-2017-494": {
+      "idBoe": "BOE-A-2017-494",
+      "titulo": "Ley 4/2016, de 23 de diciembre, por la que se adoptan medidas para reforzar la cobertura de las necesidades de atención social en el ámbito de la Red de Protección a las Familias de Castilla y León afectadas por la crisis.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161223",
+      "fechaPublicacion": "20170117",
+      "fechaActualizacionBoe": "20251219T194320Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2016/12/23/4",
+      "indiceScript": "leyes/BOE-A-2017-494/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2017-494 (vigencia 2016-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Medidas para reforzar la cobertura.",
+          "nota": "Téngase en cuenta que se derogan las medidas previstas en este artículo en lo que a la prestación de renta garantizada de ciudadanía se refiere, por la disposición derogatoria.2 de la Ley 4/2018, de 2 de julio. Ref. BOE-A-2018-11415#dd",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2016"
+      ]
+    },
+    "BOE-A-2017-523": {
+      "idBoe": "BOE-A-2017-523",
+      "titulo": "Ley 5/2016, de 23 de diciembre, del Plan estadístico de Cataluña 2017-2020 y de modificación de la Ley 23/1998, de estadística de Cataluña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161223",
+      "fechaPublicacion": "20170118",
+      "fechaActualizacionBoe": "20251219T194320Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2016/12/23/5",
+      "indiceScript": "leyes/BOE-A-2017-523/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ordenación y planificación de la estadística de interés de la Generalidad.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Período de aplicación del Plan estadístico de Cataluña 2017-2020.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales del Plan estadístico de Cataluña.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos generales del Plan estadístico de Cataluña 2017-2020.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Consolidación y ampliación de la información estadística disponible en el Sistema Estadístico de Cataluña.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Potenciación de la integración de la información estadística de Cataluña.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Promoción del uso de la estadística oficial.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Mejora de la coordinación del Sistema Estadístico de Cataluña",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ámbitos de actividad estadística.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Programas anuales de actuación estadística.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tipos de actuaciones estadísticas.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos de inclusión de actuaciones estadísticas en los programas anuales de actuación estadística.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Aprobación de los programas anuales de actuación estadística.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Declaración de estadística de interés de la Generalidad.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Informe de ejecución del Plan estadístico de Cataluña 2017-2020.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Formas de colaboración entre las instituciones y los órganos del Sistema Estadístico de Cataluña.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Colaboración técnica del Instituto de Estadística de Cataluña.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Colaboración de las instituciones y los órganos del Sistema Estadístico de Cataluña con otras entidades.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Adición del artículo 7 bis a la Ley 23/1998.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Adición del artículo 9 bis a la Ley 23/1998.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Adición del artículo 10 bis a la Ley 23/1998.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Modificación del artículo 11 de la Ley 23/1998.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificación del artículo 17 de la Ley 23/1998.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Adición del artículo 21 bis a la Ley 23/1998.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Adición del artículo 22 bis a la Ley 23/1998.",
+          "nota": "Ref. BOE-A-2017-523 (vigencia 2017-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2016",
+        "23/1998"
+      ]
+    },
+    "BOE-A-2017-491": {
+      "idBoe": "BOE-A-2017-491",
+      "titulo": "Ley 11/2016, de 15 de diciembre, de acción concertada para la prestación a las personas de servicios de carácter social y sanitario.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161215",
+      "fechaPublicacion": "20170117",
+      "fechaActualizacionBoe": "20251219T194319Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161221",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2016/12/15/11",
+      "indiceScript": "leyes/BOE-A-2017-491/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-491 (vigencia 2016-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Prestación de servicios a las personas.",
+          "nota": "Ref. BOE-A-2017-491 (vigencia 2016-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto y régimen general de la acción concertada.",
+          "nota": "Ref. BOE-A-2017-491 (vigencia 2016-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales de la acción concertada.",
+          "nota": "Ref. BOE-A-2017-491 (vigencia 2016-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimientos de concertación y criterios de preferencia.",
+          "nota": "Ref. BOE-A-2017-491 (vigencia 2016-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Formalización y efectos de los acuerdos de acción concertada.",
+          "nota": "Ref. BOE-A-2017-491 (vigencia 2016-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Limitaciones a la contratación o cesión de servicios concertados.",
+          "nota": "Ref. BOE-A-2017-491 (vigencia 2016-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Extinción.",
+          "nota": "Ref. BOE-A-2017-491 (vigencia 2016-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Resolución de conflictos.",
+          "nota": "Ref. BOE-A-2017-491 (vigencia 2016-12-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2016"
+      ]
+    },
+    "BOE-A-2016-12435": {
+      "idBoe": "BOE-A-2016-12435",
+      "titulo": "Ley 3/2016, de 30 de noviembre, del Estatuto de los Altos Cargos de la Administración de la Comunidad de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161130",
+      "fechaPublicacion": "20161228",
+      "fechaActualizacionBoe": "20251219T191911Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170114",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2016/11/30/3",
+      "indiceScript": "leyes/BOE-A-2016-12435/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Nombramiento.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Toma de posesión.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligaciones derivadas del nombramiento.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Valores.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actividades compatibles.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Conflicto de intereses.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Gestión de recursos.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Informe de gestión.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Código Ético y de Austeridad.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cese.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones derivadas del cese.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Limitaciones derivadas del cese.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Naturaleza.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Composición.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funciones.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funcionamiento.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Descripción.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Gestión.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Naturaleza y acceso.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Organización.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Infracciones.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Sanciones.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Procedimiento.",
+          "nota": "Ref. BOE-A-2016-12435 (vigencia 2017-01-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2016"
+      ]
+    },
+    "BOE-A-2016-12048": {
+      "idBoe": "BOE-A-2016-12048",
+      "titulo": "Ley 11/2016, de 28 de noviembre, de la Agencia de Prevención y Lucha contra el Fraude y la Corrupción de la Comunitat Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161128",
+      "fechaPublicacion": "20161220",
+      "fechaActualizacionBoe": "20251219T191858Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161201",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2016/11/28/11",
+      "indiceScript": "leyes/BOE-A-2016-12048/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 5,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y naturaleza jurídica.",
+          "nota": "Se añade el apartado 4 por la disposición adicional 5.3 de la Ley 5/2025, de 30 de mayo. Ref. BOE-A-2025-11959",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Se añaden los 3 últimos párrafos por el art. único 1.2 de la Ley 3/2024, de 27 de junio. Ref. BOE-A-2024-16513",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de actuación de la agencia.",
+          "nota": "Se modifica por el art. único 1.3 de la Ley 3/2024, de 27 de junio. Ref. BOE-A-2024-16513",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines y funciones",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Delimitación de funciones y colaboración.",
+          "nota": "Se modifica el apartado 2 por la disposición adicional 5.5 de la Ley 5/2025, de 30 de mayo. Ref. BOE-A-2025-11959",
+          "derogado": false
+        },
+        {
+          "slug": "art-5-bis",
+          "titulo": "Artículo 5 bis. Consultas y solicitudes de información.",
+          "nota": "Se añade por la disposición adicional 5.4 de la Ley 5/2025, de 30 de mayo. Ref. BOE-A-2025-11959",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Potestades de investigación e inspección.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Deber de colaboración.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Confidencialidad.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Protección y cesión de datos.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Garantías procedimentales.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comprobación previa, determinación de verosimilitud y plazo para el inicio de actuaciones.",
+          "nota": "Se modifica por la disposición adicional 5.6 de la Ley 5/2025, de 30 de mayo. Ref. BOE-A-2025-11959",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Duración de las actuaciones y tramitación.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Estatuto de la persona denunciante.",
+          "nota": "Se modifica el apartado 1.a) por el art. único 1.4 de la Ley 3/2024, de 27 de junio. Ref. BOE-A-2024-16513",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medidas cautelares.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Conclusión de las actuaciones.",
+          "nota": "Se modifica por la disposición adicional 5.7 de la Ley 5/2025, de 30 de mayo. Ref. BOE-A-2025-11959",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Responsabilidad.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De las infracciones.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Sanciones.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Régimen disciplinario.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Competencia sancionadora y procedimiento.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Memoria anual.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Informes especiales y extraordinarios.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Recomendaciones y dictámenes.",
+          "nota": "Ref. BOE-A-2016-12048 (vigencia 2016-12-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2016"
+      ]
+    },
+    "BOE-A-2016-11668": {
+      "idBoe": "BOE-A-2016-11668",
+      "titulo": "Ley 4/2016, de 11 de noviembre, de creación del Colegio Profesional de Educadoras y Educadores sociales de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161111",
+      "fechaPublicacion": "20161208",
+      "fechaActualizacionBoe": "20251219T191856Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161122",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2016/11/11/4",
+      "indiceScript": "leyes/BOE-A-2016-11668/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2016-11668 (vigencia 2016-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2016-11668 (vigencia 2016-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Colegiación.",
+          "nota": "Ref. BOE-A-2016-11668 (vigencia 2016-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2016-11668 (vigencia 2016-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2016-11668 (vigencia 2016-11-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2016"
+      ]
+    },
+    "BOE-A-2016-11670": {
+      "idBoe": "BOE-A-2016-11670",
+      "titulo": "Ley 9/2016, de 3 de noviembre, de reducción de la pobreza energética de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161103",
+      "fechaPublicacion": "20161208",
+      "fechaActualizacionBoe": "20251219T191856Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161112",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2016/11/03/9",
+      "indiceScript": "leyes/BOE-A-2016-11670/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definición de situación de vulnerabilidad y de especial vulnerabilidad.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ayuda en el pago de la factura del consumo energético.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento para evitar la suspensión del suministro o proceder a su restablecimiento.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cooperación con las empresas suministradoras.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plan de medidas de eficiencia energética.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Financiación de la ayuda en el pago de la factura del consumo energético.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Financiación de los planes de medidas de microeficiencia energética.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tramitación ante las entidades locales.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Colaboración entre la Comunidad Autónoma y las entidades locales.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Inspección, control y potestad sancionadora.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2016-11670 (vigencia 2016-11-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2016"
+      ]
+    },
+    "BOE-A-2016-11671": {
+      "idBoe": "BOE-A-2016-11671",
+      "titulo": "Ley Foral 15/2016, de 11 de noviembre, por la que se regulan los derechos a la Inclusión Social y a la Renta Garantizada.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161111",
+      "fechaPublicacion": "20161208",
+      "fechaActualizacionBoe": "20251219T191856Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2016/11/11/15",
+      "indiceScript": "leyes/BOE-A-2016-11671/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 3,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Titulares del derecho.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Programas y servicios.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Titulares del derecho.",
+          "nota": "Se modifica el apartado b) por la disposición final 1.1 de la Ley Foral 6/2017, de 9 de mayo. Ref. BOE-A-2017-5951",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Unidad perceptora, unidad familiar y núcleo familiar.",
+          "nota": "Se modifica el apartado 3 por la disposición final 1.2 de la Ley Foral 6/2017, de 9 de mayo. Ref. BOE-A-2017-5951",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cuantías.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Capacidad económica de la unidad familiar.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ingresos computables de la unidad familiar.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ingresos no computables de la unidad familiar.",
+          "nota": "Se modifica la letra c) por la disposición final 7 de la Ley Foral 31/2022, de 28 de noviembre. Ref. BOE-A-2022-22470#df-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Patrimonio computable de la unidad familiar.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Patrimonio no computable de la unidad familiar.",
+          "nota": "Se modifica por la disposición final 1.4 de la Ley Foral 6/2017, de 9 de mayo. Ref. BOE-A-2017-5951",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Capacidad económica que da derecho a la prestación.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.5 de la Ley Foral 6/2017, de 9 de mayo. Ref. BOE-A-2017-5951",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Estímulos al empleo.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Determinación de la cuantía de Renta Garantizada a percibir.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Periodo de percepción.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Seguimiento y control.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obligaciones.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Inicio.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Instrucción.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Resolución del procedimiento y suspensión del plazo para resolver.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Reconocimiento y abono de la prestación.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificaciones.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Suspensión.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Extinción del derecho a la prestación.",
+          "nota": "Ref. BOE-A-2016-11671 (vigencia 2016-11-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2016"
       ]
     }
   }

@@ -15999,6 +15999,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Realización del Servicio."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-9",
+      "Artículo 9. Planificación del hecho emigratorio."
     ]
   ],
   "migratoria": [
@@ -16585,6 +16591,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-11",
+      "Artículo 11. Vinculación con Cataluña."
     ]
   ],
   "micromodulos": [
@@ -34263,6 +34275,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Impuesto sobre transmisiones patrimoniales "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "minorias": [
@@ -34889,6 +34907,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-32",
       "Artículo 32. Estrategia valenciana de juventud."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "microfilmes": [
@@ -38265,6 +38295,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
     ]
   ],
   "mic": [
@@ -38315,6 +38357,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
     ]
   ],
   "misiones": [
@@ -41083,6 +41137,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-197",
       "Artículo 197. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2017-494",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas para reforzar la cobertura."
     ]
   ],
   "miras": [
@@ -47627,6 +47687,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la cuota."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "microbuses": [
@@ -52069,6 +52141,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "minimizados": [
@@ -53448,6 +53526,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivo general."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -58523,6 +58613,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-32",
+      "Artículo 32. Aportaciones no integrables a capital de c"
     ]
   ],
   "mimbre": [
@@ -58939,6 +59035,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-15",
       "Artículo 15. Reconocimiento de la condición de perro de"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones."
     ]
   ],
   "mimos": [
@@ -62117,6 +62225,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-25",
       "Artículo 25. Información sobre estudios, estadísticas y"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-24",
+      "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
     ]
   ],
   "mitigation": [
@@ -63687,6 +63801,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "migrana": [
@@ -63695,6 +63815,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "miocardio": [
@@ -63703,6 +63829,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "mieloma": [
@@ -63711,6 +63843,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "micoplasma": [
@@ -63751,6 +63889,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "mibi": [
@@ -63911,6 +64055,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "miniseq": [
@@ -65001,6 +65151,64 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-18",
       "Artículo 18. Microprogramas rurales para emprender."
+    ]
+  ],
+  "micromedidas": [
+    [
+      "BOE-A-2017-2422",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de micromedidas de eficiencia energéti"
+    ],
+    [
+      "BOE-A-2017-2422",
+      "title3",
+      "art-10",
+      "Artículo 10. Financiación de los planes de micromedidas"
+    ]
+  ],
+  "microfilms": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ]
+  ],
+  "miscelaneas": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "mieloide": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "microeficiencia": [
+    [
+      "BOE-A-2016-11670",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de medidas de eficiencia energética."
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title3",
+      "art-10",
+      "Artículo 10. Financiación de los planes de medidas de m"
     ]
   ]
 };

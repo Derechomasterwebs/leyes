@@ -12839,6 +12839,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-47",
       "Artículo 47. Prescripción."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title3",
+      "art-26",
+      "Artículo 26. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-57",
+      "Artículo 57. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title18",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-134",
+      "Artículo 134. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -16783,6 +16813,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-20",
       "Artículo 20. Fòrum Jove."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-21",
+      "Artículo 21. Adición del artículo 10 bis a la Ley 23/19"
     ]
   ],
   "volcanicas": [
@@ -17627,6 +17663,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-6",
       "Artículo 6. Voluntariedad e incompatibilidad del sistem"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "volado": [
@@ -24511,6 +24553,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "voltio": [
@@ -24925,6 +24973,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-123",
       "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas usuarias de centr"
     ]
   ],
   "volviesen": [
@@ -25061,6 +25115,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-30",
       "Artículo 30. Reconstrucción de caseríos y su autorizaci"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vota": [
@@ -25329,6 +25389,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-16",
       "Artículo 16. Registro de los tratamientos fitosanitario"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-48",
+      "Artículo 48. Sistema de Información sobre servicios soc"
     ]
   ],
   "volantillas": [
@@ -25605,6 +25671,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "votados": [
@@ -27283,6 +27355,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-36",
       "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "volverian": [

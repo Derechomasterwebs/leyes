@@ -1143,6 +1143,30 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title12",
       "art-41",
       "Artículo 41. Protocolo de atención policial a la identi"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-84",
+      "Artículo 84. Infracciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title2",
+      "art-10",
+      "Artículo 10. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-39",
+      "Artículo 39. Protocolo de atención policial ante delito"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "odontologo": [

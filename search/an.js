@@ -17983,6 +17983,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Evaluación de la participación institucion"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
     ]
   ],
   "animo": [
@@ -39285,6 +39297,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-100",
       "Artículo 100. Desarrollo de la audiencia pública ciudad"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen presupuestario."
     ]
   ],
   "analogas": [
@@ -50839,6 +50857,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-61",
       "Artículo 61. Vacaciones."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 3/1990, de 29 de ju"
     ]
   ],
   "anonimas": [
@@ -55557,6 +55581,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-30",
       "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "analizadas": [
@@ -59353,6 +59389,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Fusión entre Casas de Cantabria."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "anormales": [
@@ -59781,6 +59823,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "anadirse": [
@@ -60391,6 +60439,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-79",
       "Artículo 79. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-39",
+      "Artículo 39. Protección del consumidor y usuario."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "anunciarse": [
@@ -62851,6 +62911,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-29",
       "Artículo 29. Foro consultivo de participación."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-48",
+      "Artículo 48. Sistema de Información sobre servicios soc"
     ]
   ],
   "antiguedades": [
@@ -63267,6 +63333,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-46",
       "Artículo 46. Adquisición de obras de arte."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title2",
+      "art-3",
+      "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title2",
+      "art-7",
+      "Artículo 7. Base imponible."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title5",
+      "art-14",
+      "Artículo 14. Suministro de información por las galerías"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-11",
+      "Artículo 11. Patrimonio computable de la unidad familia"
     ]
   ],
   "anuarios": [
@@ -64821,6 +64911,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-44",
       "Artículo 44. Pagos anticipados del precio de compravent"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas usuarias de centr"
     ]
   ],
   "anomalo": [
@@ -65365,6 +65461,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Resolución de las solicitudes."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title4",
+      "articulo-quinto-nombramiento-de-directores-facultativos-en-a",
+      "Artículo quinto. Nombramiento de directores facultativo"
     ]
   ],
   "anadidos": [
@@ -68385,6 +68493,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-7",
       "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias de la Oficina de Control Econ"
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-5",
+      "Artículo 5. Soportes."
     ]
   ],
   "angulo": [
@@ -70739,6 +70859,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias de fomento de las relaciones c"
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "andalucia": [
@@ -71835,6 +71961,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2017-5830",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas públicas."
     ]
   ],
   "anularse": [
@@ -72797,6 +72929,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-109",
       "Artículo 109. Perdida del nivel de desarrollo profesion"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title7",
+      "art-63",
+      "Artículo 63. Régimen aplicable."
     ]
   ],
   "anteiglesias": [
@@ -73473,6 +73611,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "animacion": [
@@ -74285,6 +74429,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Escuelas de animación juvenil."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de los servicios sociales comuni"
     ]
   ],
   "anule": [
@@ -75417,6 +75579,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-23",
       "Artículo 23. Excedencias."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-56",
+      "Artículo 56. Permuta de puestos."
     ]
   ],
   "ancianidad": [
@@ -77155,6 +77323,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-54",
       "Artículo 54. Síndic de Greuges, Consejo de Garantías Es"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-26",
+      "Artículo 26. Estatuto personal de la dirección de la ag"
     ]
   ],
   "antarticas": [
@@ -78005,6 +78179,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de los profesionales en el ej"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
     ]
   ],
   "anillos": [
@@ -79505,6 +79685,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "anulen": [
@@ -82137,6 +82323,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de la Ley 9/2012, de 29 de no"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "antieconomicos": [
@@ -85505,6 +85697,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Procedimiento de la solicitud de cese o re"
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-6",
+      "Artículo 6. Objeto de las campañas."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title4",
+      "art-13",
+      "Artículo 13. Procedimiento de la solicitud de cesación "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "anexas": [
@@ -90545,6 +90755,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-57",
       "Artículo 57. Medidas de apoyo para la participación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-49",
+      "Artículo 49. Medios de transporte público."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-6",
+      "Artículo 6. Titulares del derecho a los servicios socia"
     ]
   ],
   "andaluza": [
@@ -92733,6 +92961,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-39",
       "Artículo 39. Control y seguimiento."
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-6",
+      "Artículo 6. Formato."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación del artículo 17 de la Ley 23/"
     ]
   ],
   "antimicrobianos": [
@@ -93753,6 +93993,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-55",
       "Artículo 55. Extinción y pérdida de la pertenencia al s"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-34",
+      "Artículo 34. Criterios con relación a las actuaciones d"
     ]
   ],
   "ana": [
@@ -93913,6 +94159,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Actuaciones en el ámbito de las administra"
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-6",
+      "Artículo 6. Objeto de las campañas."
     ]
   ],
   "anuncian": [
@@ -97165,6 +97417,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-202",
       "Artículo 202. Disponibilidad de medios y recursos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "angustia": [
@@ -97607,6 +97865,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Análisis del sector del libro y los hábito"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-66",
+      "Artículo 66. Faltas graves en el ámbito docente."
     ]
   ],
   "antisepticos": [
@@ -98180,6 +98444,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -98959,6 +99229,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Instrumentos de anticipación y prevención."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-15",
+      "Artículo 15. Inventario y mapa de riesgos."
     ]
   ],
   "antella": [
@@ -100609,6 +100885,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-47",
       "Artículo 47. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas y actuaciones en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-66",
+      "Artículo 66. Garantía estadística."
     ]
   ],
   "anexionarse": [
@@ -101117,6 +101405,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-19",
       "Artículo 19. Órganos competentes del procedimiento sanc"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y funciones"
     ]
   ],
   "angustifolius": [
@@ -102019,6 +102313,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-63",
       "Artículo 63. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-56",
+      "Artículo 56. Graduación de las sanciones."
     ]
   ],
   "anuentes": [
@@ -102571,6 +102871,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro de vacunación de Cataluña."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "antigenica": [
@@ -104317,6 +104623,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "antecedidas": [
@@ -104527,6 +104839,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "antropicos": [
@@ -104735,6 +105053,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-6",
+      "Artículo 6. Cláusula general antidiscriminatoria."
     ]
   ],
   "androcentrismo": [
@@ -104825,6 +105149,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "anemometricas": [
@@ -105409,6 +105739,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "anteparto": [
@@ -105417,6 +105753,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "anastomosis": [
@@ -105465,6 +105807,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "antibiograma": [
@@ -105519,6 +105867,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "annexin": [
@@ -105581,6 +105935,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "angiomas": [
@@ -105597,6 +105957,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "antiglobulina": [
@@ -105805,6 +106171,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-16",
+      "Artículo 16. Red de información y alerta de protección "
     ]
   ],
   "androgenos": [
@@ -105907,6 +106285,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Horario."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-27",
+      "Artículo 27. Horario de los espectáculos públicos y act"
     ]
   ],
   "antibiorresistencias": [
@@ -106539,6 +106923,14 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Escuelas de animación juvenil."
+    ]
+  ],
+  "anticuarios": [
+    [
+      "BOE-A-2017-7354",
+      "title5",
+      "art-14",
+      "Artículo 14. Suministro de información por las galerías"
     ]
   ]
 };

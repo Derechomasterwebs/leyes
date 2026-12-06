@@ -14007,6 +14007,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title14",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "normalidad": [
@@ -30001,6 +30007,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "noche": [
@@ -30495,6 +30507,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14",
       "Artículo 14. Recursos de atención con acceso prioritari"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-83",
+      "Artículo 83. Autorización de centros y servicios."
     ]
   ],
   "normalmente": [
@@ -36167,6 +36191,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-39",
       "Artículo 39. Proyectos de gasto de subvenciones nominat"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-22",
+      "Artículo 22. Alcance y extensión."
     ]
   ],
   "notificaciones": [
@@ -42513,6 +42543,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "nota": [
@@ -46473,6 +46509,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Deberes."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "normalizados": [
@@ -47833,6 +47875,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title7",
+      "art-39",
+      "Artículo 39. Viviendas para la promoción de la autonomí"
     ]
   ],
   "nominados": [
@@ -48947,6 +48995,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-52",
       "Artículo 52. Distinciones."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-28",
+      "Artículo 28. Condecoraciones y distinciones."
     ]
   ],
   "notifican": [
@@ -49607,6 +49661,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-84",
       "Artículo 84. Régimen concertado."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías procedimentales."
     ]
   ],
   "notificados": [
@@ -51547,6 +51607,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Jornadas y horarios de trabajo."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "notas": [
@@ -52829,6 +52895,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "noniesdecies": [
@@ -55835,6 +55913,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-36",
       "Artículo 36. Suspensión, plan de viabilidad y disolució"
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title2",
+      "art-2",
+      "Artículo 2. Nombramiento."
     ]
   ],
   "nombradas": [
@@ -61217,6 +61301,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "nocivos": [
@@ -63711,6 +63801,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-22",
       "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "notoriedad": [
@@ -64019,6 +64115,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-113",
+      "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
     ]
   ],
   "nobiliarios": [
@@ -67029,6 +67131,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de los profesionales en el ej"
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
     ]
   ],
   "novedad": [
@@ -67337,6 +67451,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-6",
+      "Artículo 6. Objeto de las campañas."
     ]
   ],
   "novedosas": [
@@ -67399,6 +67519,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-41",
       "Artículo 41. Innovación."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-14",
+      "Artículo 14. Observatorio de la Accesibilidad en la Reg"
     ]
   ],
   "nociones": [
@@ -67461,6 +67587,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Educación primaria."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "normalizar": [
@@ -68561,6 +68693,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-21",
+      "Artículo 21. Adición del artículo 10 bis a la Ley 23/19"
     ]
   ],
   "nodo": [
@@ -69619,6 +69757,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-66",
       "Artículo 66. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "no2": [
@@ -70137,6 +70281,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-5",
+      "Artículo 5. Delimitación de funciones y colaboración."
     ]
   ],
   "notificadores": [
@@ -72683,6 +72833,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-38",
       "Artículo 38. Las subvenciones y becas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "nodales": [

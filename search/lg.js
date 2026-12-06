@@ -1968,5 +1968,13 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "art-1",
       "Artículo 1. Definiciones"
     ]
+  ],
+  "lgtblfobia": [
+    [
+      "BOE-A-2017-8527",
+      "title2",
+      "art-8",
+      "Artículo 8. Órgano Coordinador para la Igualdad LGTBI+."
+    ]
   ]
 };

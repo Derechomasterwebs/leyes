@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ly"] = {
       "art-17",
       "Artículo 17. Medidas de prevención de daños a la agricu"
     ]
+  ],
+  "lynch": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
   ]
 };

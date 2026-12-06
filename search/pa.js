@@ -43903,6 +43903,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "pasara": [
@@ -49191,6 +49197,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "parientes": [
@@ -50989,6 +51001,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "pactada": [
@@ -59469,6 +59487,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-52",
       "Artículo 52. Retribuciones del personal directivo."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen del personal directivo."
     ]
   ],
   "pactaran": [
@@ -63245,6 +63269,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "pagandose": [
@@ -64037,6 +64073,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-4",
+      "Artículo 4. De los principios informadores."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a los cuidados paliativos integral"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-16",
+      "Artículo 16. Sobre las garantías para el efectivo respe"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-18",
+      "Artículo 18. Asesoramiento en cuidados paliativos."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title6",
+      "art-25",
+      "Artículo 25. Infracciones graves."
     ]
   ],
   "pareja": [
@@ -81549,6 +81633,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "parques": [
@@ -84401,6 +84491,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "pasillos": [
@@ -90723,6 +90819,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-42",
       "Artículo 42. Acceso a los Registros."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y funciones"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-5",
+      "Artículo 5. Delimitación de funciones y colaboración."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title4",
+      "art-24",
+      "Artículo 24. Recomendaciones y dictámenes."
     ]
   ],
   "paliativo": [
@@ -90845,6 +90959,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "paisaje": [
@@ -101731,6 +101851,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-23",
       "Artículo 23. Extinción."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-22",
+      "Artículo 22. Cese de la actividad y caducidad de la lic"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title18",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "paraiso": [
@@ -103937,6 +104069,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-27",
       "Artículo 27. Derecho de información."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto de activos no productivos."
     ]
   ],
   "participada": [
@@ -108319,6 +108457,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-2",
       "Artículo 2. Condiciones laborales básicas del profesora"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "paralimpico": [
@@ -111121,6 +111265,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-25",
       "Artículo 25. Información de las ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
     ]
   ],
   "participaba": [
@@ -115993,6 +116143,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de situación de vulnerabilidad y"
     ]
   ],
   "parada": [
@@ -118629,6 +118797,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades del Tercer Sector Social en Extre"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo de la Cataluña Exterior."
     ]
   ],
   "paternofiliales": [
@@ -119591,6 +119765,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-30",
       "Artículo 30. Funciones de inspección y control de las a"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-48",
+      "Artículo 48. Normas generales."
     ]
   ],
   "paternidad": [
@@ -122401,6 +122581,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-142",
       "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "paralizados": [
@@ -123919,6 +124105,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-27",
       "Artículo 27. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-17",
+      "Artículo 17. Acompañamiento de los pacientes."
     ]
   ],
   "participasen": [
@@ -127071,6 +127263,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas y actuaciones en el ámbito laboral"
     ]
   ],
   "particularidad": [
@@ -134241,6 +134451,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-10",
+      "Artículo 10. Preparadora Física/Preparador Físico."
     ]
   ],
   "pandemias": [
@@ -138539,6 +138755,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-56",
+      "Artículo 56. Tarjeta de aparcamiento para personas con "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del derecho a la salud física, "
     ]
   ],
   "pagara": [
@@ -139129,6 +139357,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones de accesibilidad."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "padecida": [
@@ -140476,6 +140710,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -143475,6 +143715,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimientos de comunicación."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "pactaren": [
@@ -145097,6 +145343,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-47",
       "Artículo 47. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-141",
+      "Artículo 141. Ejecución subsidiaria."
     ]
   ],
   "page": [
@@ -146067,6 +146319,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de los servicios sociales comuni"
     ]
   ],
   "paralelos": [
@@ -149749,6 +150007,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-60",
       "Artículo 60. Sanciones no pecuniarias."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "parteria": [
@@ -151573,6 +151837,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-25",
       "Artículo 25. Fomento del movimiento asociativo y fundac"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y principios orientadores de la p"
     ]
   ],
   "pacificamente": [
@@ -153701,6 +153977,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-18",
       "Artículo 18. Escisión de Fundaciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-7",
+      "Artículo 7. Actividades compatibles."
     ]
   ],
   "patologica": [
@@ -154249,6 +154537,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-22",
       "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
     ]
   ],
   "palancas": [
@@ -154891,6 +155185,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-17",
+      "Artículo 17. Atención infantil temprana."
     ]
   ],
   "pacificos": [
@@ -161591,6 +161897,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-24",
       "Artículo 24. Puntos de atención al emprendedor."
+    ],
+    [
+      "BOE-A-2017-494",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas para reforzar la cobertura."
     ]
   ],
   "pasandose": [
@@ -163957,6 +164269,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "paralizaran": [
@@ -164719,6 +165037,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones que afectan a la fauna cinegét"
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "patogeno": [
@@ -165749,6 +166073,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "paramagnetica": [
@@ -167281,6 +167611,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-22",
       "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "parcialidad": [
@@ -168457,6 +168793,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la administración de la sedación"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a los cuidados paliativos integral"
     ]
   ],
   "paletizados": [
@@ -168611,6 +168959,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-119",
       "Artículo 119. Visita, comprobación y medidas provisiona"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "patronear": [
@@ -168633,6 +168993,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-24",
       "Artículo 24. Deberes de las personas titulares de la ta"
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación de los vehículos que prestan"
     ]
   ],
   "pavimentar": [
@@ -171283,6 +171649,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "paratuberculosa": [
@@ -171819,6 +172191,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios generales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-113",
+      "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title6",
+      "art-115",
+      "Artículo 115. Fuentes de financiación."
     ]
   ],
   "parrocos": [
@@ -172003,6 +172387,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-15",
       "Artículo 15. Prohibiciones y limitaciones generales sob"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-24",
+      "Artículo 24. Uniformidad."
     ]
   ],
   "patrocinadores": [
@@ -172961,6 +173351,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "parfait": [
@@ -174245,6 +174641,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "patroneo": [
@@ -174646,6 +175048,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
     ],
     [
       "BOE-A-2018-8850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-3069",
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
@@ -176381,6 +176789,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "paralizantes": [
@@ -176703,6 +177123,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "paratiroides": [
@@ -176717,6 +177143,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "panoptica": [
@@ -176795,6 +177227,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pai1": [
@@ -176929,6 +177367,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "patency": [
@@ -177217,6 +177661,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-7",
       "Artículo 7. Representación y defensa en juicio."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "pareadas": [
@@ -177507,6 +177957,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-31",
       "Artículo 31. Rendición de cuentas a la ciudadanía."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title4",
+      "art-25",
+      "Artículo 25. Rendición de cuentas a la ciudadanía."
     ]
   ],
   "pascicolas": [
@@ -177773,6 +178229,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "parche": [
@@ -178257,6 +178719,22 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ]
+  ],
+  "pass": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "pancreatico": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

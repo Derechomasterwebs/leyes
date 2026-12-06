@@ -22463,6 +22463,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-37",
       "Artículo 37. Asuntos objeto de consulta participativa."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Consultas y solicitudes de información."
     ]
   ],
   "planteamiento": [
@@ -27873,6 +27879,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-26",
       "Artículo 26. Órganos del Consell de la Joventut de la C"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-26",
+      "Artículo 26. Estatuto personal de la dirección de la ag"
     ]
   ],
   "plenas": [
@@ -28427,6 +28439,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-30",
       "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
     ]
   ],
   "pluralismo": [
@@ -29161,6 +29191,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
     ]
   ],
   "plen": [
@@ -33913,6 +33949,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-28",
+      "Artículo 28. Condecoraciones y distinciones."
     ]
   ],
   "platino": [
@@ -35253,6 +35295,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "plasmaticas": [
@@ -42591,6 +42639,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "pluripatologias": [
@@ -46999,6 +47053,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-7",
       "Artículo 7. Seguimiento del sistema de préstamo."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title12",
+      "art-67",
+      "Artículo 67. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "plenarias": [
@@ -48803,6 +48869,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-35",
       "Artículo 35. Contabilidad en los contratos de gestión d"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-107",
+      "Artículo 107. Formalización de los conciertos."
     ]
   ],
   "planificadas": [
@@ -49321,6 +49393,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-29",
       "Artículo 29. De la promoción del voluntariado desde las"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-5",
+      "Artículo 5. Consolidación y ampliación de la informació"
     ]
   ],
   "pluviales": [
@@ -52695,6 +52779,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-52",
       "Artículo 52. Programas de formación para la ciudadanía."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-26",
+      "Artículo 26. Accesibilidad en espacios públicos natural"
     ]
   ],
   "plurinacionales": [
@@ -53457,6 +53547,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-14",
       "Artículo 14. Expropiaciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
     ]
   ],
   "plus": [
@@ -56557,6 +56659,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "pluma": [
@@ -57843,6 +57951,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas encaminadas a garantizar la igualda"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de acción positiva en beneficio de"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title7",
+      "art-33",
+      "Artículo 33. Criterios de actuación."
     ]
   ],
   "placentas": [
@@ -57955,6 +58075,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-56",
       "Artículo 56. Aprovechamientos individuales en montes ve"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-4",
+      "Artículo 4. Mecanismos de control del potencial vitícol"
     ]
   ],
   "plantare": [
@@ -59149,6 +59275,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-13",
       "Artículo 13. Primera instalación."
+    ],
+    [
+      "BOE-A-2017-2422",
+      "title3",
+      "art-10",
+      "Artículo 10. Financiación de los planes de micromedidas"
     ]
   ],
   "plioceno": [
@@ -59669,6 +59801,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "plasmaticos": [
@@ -59717,6 +59855,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "plantes": [
@@ -59881,6 +60031,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-60",
       "Artículo 60. Perspectiva energética y climática en norm"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-74",
+      "Artículo 74. Principios de la actividad planificadora."
     ]
   ],
   "planimetria": [
@@ -60193,6 +60349,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-546-5",
       "Artículo 546-5. Distancia de plantaciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "plantarlos": [

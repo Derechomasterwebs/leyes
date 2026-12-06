@@ -24713,6 +24713,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales."
     ]
   ],
   "eficientes": [
@@ -28847,6 +28853,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-26",
+      "Artículo 26. Conmemorativos."
     ]
   ],
   "efimeros": [

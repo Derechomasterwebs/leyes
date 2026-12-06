@@ -9755,6 +9755,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-47",
       "Artículo 47. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
     ]
   ],
   "ejercitar": [
@@ -32011,6 +32017,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones."
     ]
   ],
   "ejecutoriedad": [
@@ -37645,6 +37657,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-44",
       "Artículo 44. Estructura y organización."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title35",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "ejecutase": [
@@ -38869,6 +38887,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones de la Dirección Gerencia y de la"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejecución de las funciones de la Agencia."
     ]
   ],
   "ejecute": [
@@ -42531,6 +42555,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-29",
       "Artículo 29. Los Servicios de Inspección."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-20",
+      "Artículo 20. De los Comités de Ética Asistencial."
     ]
   ],
   "ejercerlo": [
@@ -42737,6 +42767,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-29",
       "Artículo 29. Portal de Transparencia."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title2",
+      "art-3",
+      "Artículo 3. Programas y servicios."
     ]
   ],
   "ejecutables": [
@@ -43611,6 +43647,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-35",
+      "Artículo 35. Retribuciones."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición, designación y funcionamiento d"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-29",
+      "Artículo 29. Del nombramiento, principios, incompatibil"
     ]
   ],
   "ejemplaridad": [
@@ -43907,6 +43961,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-49",
       "Artículo 49. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-42",
+      "Artículo 42. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-5",
+      "Artículo 5. Valores."
     ]
   ],
   "ejercientes": [
@@ -44731,6 +44797,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-15",
       "Artículo 15. Aseguramiento de la responsabilidad civil."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del control económico interno."
     ]
   ],
   "ejerciente": [
@@ -45207,6 +45279,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-17",
       "Artículo 17. Los recursos humanos en la oficina de farm"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del control económico interno."
     ]
   ],
   "ejercitando": [
@@ -45545,6 +45623,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-87",
       "Artículo 87. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-19",
+      "Artículo 19. Acciones preventivas."
     ]
   ],
   "ejercitasen": [
@@ -48105,6 +48189,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-35",
+      "Artículo 35. Ejecutantes."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "ejecutorio": [
@@ -48581,6 +48689,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad"
     ]
   ],
   "ejecutor": [
@@ -50479,6 +50593,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-25",
       "Artículo 25. Delegación."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejecución de las funciones de la Agencia."
     ]
   ],
   "ejecutora": [
@@ -51675,6 +51795,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title4",
+      "art-14",
+      "Artículo 14. Limitaciones derivadas del cese."
     ]
   ],
   "ejecutandose": [

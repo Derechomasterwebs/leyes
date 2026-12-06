@@ -164,5 +164,13 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "art-2",
       "Artículo 2. Compensación económica extraordinaria en la"
     ]
+  ],
+  "200m2": [
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ]
   ]
 };

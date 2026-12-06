@@ -511,6 +511,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-14",
       "Artículo 14. Promoción de la sostenibilidad económica."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-7",
+      "Artículo 7. Cuantías."
     ]
   ],
   "iprem": [
@@ -1353,6 +1359,18 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-23",
       "Artículo 23. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2017-494",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas para reforzar la cobertura."
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de situación de vulnerabilidad y"
     ]
   ],
   "ipeem": [

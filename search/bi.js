@@ -8761,6 +8761,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title5",
+      "art-31",
+      "Artículo 31. Garantía de acceso y no discriminación."
     ]
   ],
   "billetes": [
@@ -15201,6 +15207,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-14",
       "Artículo 14. Libro y bibliotecas."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios y prestaciones."
     ]
   ],
   "biometricos": [
@@ -16661,6 +16673,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-5",
+      "Artículo 5. Devengo."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipo de gravamen aplicable al juego del bin"
     ]
   ],
   "bisuteria": [
@@ -21559,6 +21601,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "bilateralmente": [
@@ -23229,6 +23283,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "biomedica": [
@@ -24681,6 +24741,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Derivación y seguimiento en las unidades d"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "biopsicosocial": [
@@ -25435,6 +25501,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-13",
       "Artículo 13. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
     ]
   ],
   "bianualmente": [
@@ -28337,6 +28415,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-20",
       "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
     ]
   ],
   "bibliometria": [
@@ -28936,6 +29020,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -30751,6 +30841,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-19",
       "Artículo 19. Situaciones de riesgo de exclusión o espec"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "bicrucifera": [
@@ -31443,6 +31539,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "binominal": [
@@ -31529,6 +31631,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "bifobia": [
@@ -31645,6 +31753,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-43",
       "Artículo 43. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title2",
+      "art-10",
+      "Artículo 10. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-29",
+      "Artículo 29. Protocolo de actuación ante comportamiento"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-30",
+      "Artículo 30. Educación Universitaria."
     ]
   ],
   "bison": [
@@ -33267,6 +33399,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "biunivoca": [
@@ -33329,6 +33473,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-23",
       "Artículo 23. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-29",
+      "Artículo 29. Protocolo de actuación ante comportamiento"
     ]
   ],
   "bibliobus": [
@@ -33473,6 +33623,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "bipolares": [
@@ -33481,6 +33643,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "bipedestacion": [
@@ -33557,6 +33725,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-39",
       "Artículo 39. Derechos relacionados con los resultados d"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "biomicroscopia": [
@@ -33629,6 +33803,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-46",
       "Artículo 46. Visibilidad y sensibilización."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "biofiltros": [
@@ -33809,6 +33989,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-36",
       "Artículo 36. Código deontológico."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-19",
+      "Artículo 19. Formación del personal sanitario."
     ]
   ],
   "bifobica": [
@@ -33853,6 +34039,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title14",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-35",
+      "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-61",
+      "Artículo 61. Graduación de sanciones."
     ]
   ],
   "bipolaridad": [

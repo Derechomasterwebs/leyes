@@ -52153,6 +52153,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title8",
+      "art-41",
+      "Artículo 41. Protección del derecho a la cultura, turis"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title8",
+      "art-42",
+      "Artículo 42. Inclusión y atención especial."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "estibadora": [
@@ -70445,6 +70475,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "escapula": [
@@ -76053,6 +76089,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-12",
       "Artículo 12. Informes metodológicos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-79",
+      "Artículo 79. Certificación de la calidad de los servici"
     ]
   ],
   "especie": [
@@ -80727,6 +80769,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Plan Estratégico de Transparencia."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-85",
+      "Artículo 85. Resolución, vigencia, revocación, suspensi"
     ]
   ],
   "especificara": [
@@ -82845,6 +82899,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-20",
+      "Artículo 20. Colaboración entre municipios para atender"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-29",
+      "Artículo 29. Grupos de clasificación y titulación."
     ]
   ],
   "escalamiento": [
@@ -83407,6 +83479,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title3",
+      "art-6",
+      "Artículo 6. Operaciones estadísticas."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-38",
+      "Artículo 38. Zona Básica de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-39",
+      "Artículo 39. Área de Servicios Sociales."
     ]
   ],
   "estudiantado": [
@@ -88923,6 +89013,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-31",
       "Artículo 31. Educación en la participación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas en el ámbito de la educación unive"
     ]
   ],
   "especificar": [
@@ -124691,6 +124787,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen presupuestario."
     ]
   ],
   "estatutaria": [
@@ -130093,6 +130195,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Actuaciones relativas a los bienes objeto d"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title2",
+      "art-3",
+      "Artículo 3. Programas y servicios."
     ]
   ],
   "estella": [
@@ -131121,6 +131241,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Atribuciones."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-24",
+      "Artículo 24. Uniformidad."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-25",
+      "Artículo 25. Acreditación e identificación profesional."
     ]
   ],
   "estrellas": [
@@ -138753,6 +138885,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas de acción positiva en la edificaci"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y principios orientadores de la p"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen general de declaraciones responsab"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "especificados": [
@@ -141087,6 +141249,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de las entidades concertadas."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-46",
+      "Artículo 46. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-104",
+      "Artículo 104. Efectos de los conciertos sociales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-105",
+      "Artículo 105. Requisitos de acceso al régimen del conci"
     ]
   ],
   "estipulados": [
@@ -141629,6 +141809,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-31",
       "Artículo 31. Declaración responsable del alto cargo."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-21",
+      "Artículo 21. Reconocimiento de las competencias profesi"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-104",
+      "Artículo 104. Efectos de los conciertos sociales."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-5",
+      "Artículo 5. Titulares del derecho."
     ]
   ],
   "estipulado": [
@@ -142773,6 +142971,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-71",
       "Artículo 71. Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-9",
+      "Artículo 9. Ingresos computables de la unidad familiar."
     ]
   ],
   "escritura": [
@@ -145919,6 +146129,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title6",
+      "art-22",
+      "Artículo 22. Organización."
     ]
   ],
   "estimarse": [
@@ -146975,6 +147191,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Obligaciones específicas del titular de la"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-55",
+      "Artículo 55. Uso reservado de las plazas de estacionami"
     ]
   ],
   "estipule": [
@@ -158053,6 +158275,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-19",
       "Artículo 19. Imagen de los vehículos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title36",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "estacionamientos": [
@@ -158307,6 +158541,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title11",
       "art-136",
       "Artículo 136. Estacionamiento de bicicletas."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-56",
+      "Artículo 56. Tarjeta de aparcamiento para personas con "
     ]
   ],
   "estipulacion": [
@@ -158561,6 +158801,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-52",
+      "Artículo 52. Modificación de la Ley 1/2007, de 12 de fe"
     ]
   ],
   "esperados": [
@@ -159127,6 +159373,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-131",
       "Artículo 131. Instrumentos para la mejora de la calidad"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title3",
+      "art-30",
+      "Artículo 30. Evaluación externa de políticas públicas."
     ]
   ],
   "estimulando": [
@@ -159357,6 +159609,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-74",
+      "Artículo 74. Principios de la actividad planificadora."
     ]
   ],
   "escape": [
@@ -164129,6 +164387,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-120",
       "Artículo 120. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "estampas": [
@@ -164875,6 +165139,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-26",
       "Artículo 26. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y funciones"
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de medidas de eficiencia energética."
     ]
   ],
   "esquejes": [
@@ -165115,6 +165391,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-53",
       "Artículo 53. Autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de intervención administrativa."
     ]
   ],
   "estatuas": [
@@ -165703,6 +165985,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-25",
       "Artículo 25. Acompañamiento de las personas en el proce"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-17",
+      "Artículo 17. Acompañamiento de los pacientes."
     ]
   ],
   "estimuladores": [
@@ -169943,6 +170231,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. La responsabilidad social y la cooperación"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-19",
+      "Artículo 19. Informes de control financiero."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-113",
+      "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
     ]
   ],
   "estampen": [
@@ -170769,6 +171069,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-13",
       "Artículo 13. Composición y funciones de la Mesa del Diá"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-15",
+      "Artículo 15. Creación de Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-17-bis",
+      "Artículo 17 bis. Declaraciones responsables."
     ]
   ],
   "estampilla": [
@@ -175267,6 +175579,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-33",
       "Artículo 33. Escalas y categorías."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-36",
+      "Artículo 36. Principios orientadores de la organización"
     ]
   ],
   "estructuralmente": [
@@ -175365,6 +175683,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de adjudicación de las viviendas p"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de accesibilidad en la edifica"
     ]
   ],
   "escolaridad": [
@@ -176574,6 +176898,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -179023,6 +179353,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Anexo de estamentos y esp"
+    ],
+    [
+      "BOE-A-2017-5952",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "estamental": [
@@ -181179,6 +181515,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-10",
+      "Artículo 10. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-26",
+      "Artículo 26. Estructura básica del Sistema Público de S"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-25",
+      "Artículo 25. Adición del artículo 22 bis a la Ley 23/19"
     ]
   ],
   "esperarian": [
@@ -182611,6 +182977,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-82",
       "Artículo 82. Fase preparatoria."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-9",
+      "Artículo 9. Ingresos computables de la unidad familiar."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-11",
+      "Artículo 11. Patrimonio computable de la unidad familia"
     ]
   ],
   "estudiantiles": [
@@ -184511,6 +184889,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-11",
+      "Artículo 11. Tipos de actuaciones estadísticas."
     ]
   ],
   "esimo": [
@@ -184701,6 +185085,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-56",
+      "Artículo 56. Tarjeta de aparcamiento para personas con "
     ]
   ],
   "estuvo": [
@@ -186095,6 +186485,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-38",
       "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title36",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "estacionado": [
@@ -186520,6 +186916,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
@@ -186989,6 +187391,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-95",
       "Artículo 95. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-40",
+      "Artículo 40. Recogida y tratamiento de datos."
     ]
   ],
   "esferas": [
@@ -187441,6 +187849,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley foral."
     ]
   ],
   "espontaneos": [
@@ -188853,6 +189273,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Derechos de las personas menores de edad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-21",
+      "Artículo 21. Consentimiento."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de las personas menores de edad a "
     ]
   ],
   "estimo": [
@@ -190009,6 +190441,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-26",
       "Artículo 26. Órganos del Consell de la Joventut de la C"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias de los s"
     ]
   ],
   "escojan": [
@@ -190141,6 +190579,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-14-quater-2",
       "Artículo 14 quaterdecies. Deducción por la obtención de"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "esforzaran": [
@@ -192233,6 +192683,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-34",
       "Artículo 34. De la divulgación."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-45",
+      "Artículo 45. Modelo básico de intervención."
     ]
   ],
   "escapes": [
@@ -196521,6 +196983,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a recibir cuidados paliativos."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "estrellada": [
@@ -196939,6 +197407,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-86",
       "Artículo 86. Igualdad de género en la publicidad."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "estigmatizantes": [
@@ -197453,6 +197927,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "espaciamiento": [
@@ -197559,6 +198039,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-30",
       "Artículo 30. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de acción positiva en beneficio de"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title7",
+      "art-33",
+      "Artículo 33. Criterios de actuación."
     ]
   ],
   "escoja": [
@@ -198267,6 +198759,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de la Actividad Física y el Deporte e"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "estimatorios": [
@@ -199689,6 +200187,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-9",
       "Artículo 9. Mujeres y niñas con discapacidad."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title2",
+      "art-11",
+      "Artículo 11. Mujeres y niñas con discapacidad."
     ]
   ],
   "espan": [
@@ -201141,6 +201645,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-14",
+      "Artículo 14. Estímulos al empleo."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación de la cuantía de Renta Garan"
     ]
   ],
   "escalona": [
@@ -203541,6 +204063,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-13",
       "Artículo 13. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
     ]
   ],
   "escombreras": [
@@ -204619,6 +205147,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
     ]
   ],
   "escabechado": [
@@ -204939,6 +205473,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-17",
       "Artículo 17. De la provisión de alimentación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
     ]
   ],
   "estudie": [
@@ -211719,6 +212259,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Transporte de los animales de compañía."
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro electrónico de comunicaciones de l"
     ]
   ],
   "escenicos": [
@@ -212893,6 +213439,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "espesantes": [
@@ -216269,6 +216821,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "estaquillas": [
@@ -216309,6 +216867,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "espinacas": [
@@ -217763,6 +218327,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-26",
       "Artículo 26. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title4",
+      "art-25",
+      "Artículo 25. Publicidad de los servicios deportivos."
     ]
   ],
   "eslabon": [
@@ -217831,6 +218401,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-30",
       "Artículo 30. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "esfas": [
@@ -220965,6 +221541,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "estresores": [
@@ -222639,6 +223221,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "escaldados": [
@@ -223013,6 +223601,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-15",
       "Artículo 15. Asamblea constituyente."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-11",
+      "Artículo 11. Del Consejo Valenciano de la Innovación."
     ]
   ],
   "esc": [
@@ -224111,6 +224705,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "espirales": [
@@ -224353,6 +224953,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-26",
       "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "estepa": [
@@ -226281,6 +226887,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-33",
       "Artículo 33. Educación."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
     ]
   ],
   "esportiva": [
@@ -227315,6 +227927,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "esofagicas": [
@@ -227323,6 +227941,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "espinales": [
@@ -227337,6 +227961,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "esquizofrenia": [
@@ -227345,6 +227975,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "escoliosis": [
@@ -227353,6 +227989,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "esplenectomia": [
@@ -227361,6 +228003,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "esputo": [
@@ -227433,6 +228081,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "estreptolisina": [
@@ -227465,6 +228119,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "estereotaxia": [
@@ -227481,6 +228141,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "esfinterotomia": [
@@ -227505,6 +228171,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "esteroataxia": [
@@ -227601,6 +228273,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "esternoclavicular": [
@@ -229073,6 +229751,14 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ]
+  ],
+  "estupor": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

@@ -17589,6 +17589,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title9",
       "art-104",
       "Artículo 104. Sanciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title35",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "climatica": [
@@ -19959,6 +19965,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición y objeto del sistema."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
     ]
   ],
   "clave": [
@@ -21091,6 +21103,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-17",
       "Artículo 17. Clausulado de los contratos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-102",
+      "Artículo 102. Medidas de discriminación positiva."
     ]
   ],
   "claras": [
@@ -24837,6 +24855,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-34",
       "Artículo 34. Censo electoral."
+    ],
+    [
+      "BOE-A-2017-2470",
+      "title1",
+      "art-9",
+      "Artículo 9. Clasificación profesional del personal labo"
     ]
   ],
   "claros": [
@@ -25667,6 +25691,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y funciones"
     ]
   ],
   "claro": [
@@ -27995,6 +28037,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-20",
       "Artículo 20. Renovación de instalaciones, equipos, flot"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "clinicas": [
@@ -33441,6 +33495,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-8",
       "Artículo 8. Gestión del sistema de préstamo."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
     ]
   ],
   "clasico": [
@@ -34033,6 +34093,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-18",
       "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-2017-2470",
+      "title1",
+      "art-2",
+      "Artículo 2. Personal directivo."
     ]
   ],
   "clasifiquen": [
@@ -37601,6 +37667,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-12",
       "Artículo 12. Revocación de la licencia de apertura."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-18",
+      "Artículo 18. Revocación de autorizaciones y licencias."
     ]
   ],
   "cltm": [
@@ -37851,6 +37923,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-102",
       "Artículo 102. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "clasificandolas": [
@@ -38847,6 +38925,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes de los profesionales sanitarios en"
     ]
   ],
   "cloracion": [
@@ -39851,6 +39941,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "cl2012m": [
@@ -40365,6 +40461,28 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-27",
       "Artículo 27. Apoyo a la familia y personas cuidadoras."
+    ]
+  ],
+  "clientelismo": [
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ]
+  ],
+  "clientelar": [
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
     ]
   ]
 };

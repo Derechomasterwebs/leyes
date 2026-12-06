@@ -1903,6 +1903,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-37",
       "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "dragados": [
@@ -4255,6 +4261,36 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-36",
       "Artículo 36. Acción social en materia de drogodependenc"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-40",
+      "Artículo 40. Protección de la infancia y de la adolesce"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-42",
+      "Artículo 42. Prestaciones garantizadas."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-48",
+      "Artículo 48. Sistema de Información sobre servicios soc"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title6",
+      "art-121",
+      "Artículo 121. Aportaciones de las personas usuarias a l"
     ]
   ],
   "drogadiccion": [

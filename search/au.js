@@ -22405,6 +22405,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-64",
       "Artículo 64. Participación ciudadana en las Administrac"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-19",
+      "Artículo 19. Consejos provinciales y locales de servici"
     ]
   ],
   "autoempleo": [
@@ -36841,6 +36847,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes y programas de tecnificación deport"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-67",
+      "Artículo 67. Faltas leves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas de acción positiva en la edificaci"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title19",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "audiovisuales": [
@@ -38321,6 +38351,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-25",
       "Artículo 25. Acciones de sensibilización, información, "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-28",
+      "Artículo 28. Acciones de formación y divulgación."
     ]
   ],
   "automaticas": [
@@ -38803,6 +38845,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-50",
+      "Artículo 50. Acceso y utilización de bienes y servicios"
     ]
   ],
   "auxiliar": [
@@ -41445,6 +41493,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-15",
       "Artículo 15. Conservación de los datos generados por la"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "automaticamente": [
@@ -44509,6 +44563,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Conducción automatizada."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "auditadas": [
@@ -48131,6 +48191,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title5",
+      "art-33",
+      "Artículo 33. Preferencia en los asientos y plazas reser"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title5",
+      "art-34",
+      "Artículo 34. Información."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "autentico": [
@@ -52021,6 +52105,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Auditorías energéticas."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-18",
+      "Artículo 18. Modo de ejercicio."
     ]
   ],
   "aumentar": [
@@ -57201,6 +57291,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-100",
       "Artículo 100. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-27",
+      "Artículo 27. Uso y retirada del armamento."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-30",
+      "Artículo 30. Otros planes territoriales."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-75",
+      "Artículo 75. Responsables."
     ]
   ],
   "autores": [
@@ -60715,6 +60829,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-21",
       "Artículo 21. Tipos de reuniones del Consejo de Casas de"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-35",
+      "Artículo 35. Condiciones de accesibilidad en la socieda"
     ]
   ],
   "autoliquidaciones": [
@@ -62105,6 +62231,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-54",
+      "Artículo 54. Uso preferente de alojamientos y espacios "
     ]
   ],
   "aumenten": [
@@ -62599,6 +62731,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-47",
       "Artículo 47. Carnet Jove y otras credenciales."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "autorizarla": [
@@ -63165,6 +63303,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Asambleas generales ordinarias."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "autorizaran": [
@@ -65169,6 +65313,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades y prerrogativas de la Administra"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title11",
+      "art-62",
+      "Artículo 62. Autonomía en la toma de decisiones."
     ]
   ],
   "auditoras": [
@@ -67521,6 +67671,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-7",
+      "Artículo 7. Deber de colaboración."
     ]
   ],
   "auxiliara": [
@@ -67899,6 +68055,60 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-42",
+      "Artículo 42. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen del personal directivo."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title2",
+      "art-3",
+      "Artículo 3. Toma de posesión."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-5",
+      "Artículo 5. Valores."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-9",
+      "Artículo 9. Gestión de recursos."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-11",
+      "Artículo 11. Código Ético y de Austeridad."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title5",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "autoctona": [
@@ -70041,6 +70251,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Seguimiento de los planes de inversión y c"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones de comunicación de los audito"
     ]
   ],
   "aumentando": [
@@ -72075,6 +72291,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-23",
       "Artículo 23. Verificación de la responsabilidad social."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-26",
+      "Artículo 26. Control interno de la gestión económica."
     ]
   ],
   "autorizando": [
@@ -75611,6 +75833,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-87",
       "Artículo 87. Requisitos de la transformación."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro."
     ]
   ],
   "autoconsumidos": [
@@ -79413,6 +79641,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-34",
       "Artículo 34. Los municipios."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de los servicios sociales comuni"
     ]
   ],
   "autoproteccion": [
@@ -81353,6 +81587,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-31",
       "Artículo 31. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-16",
+      "Artículo 16. Estadísticas y tratamiento de datos."
     ]
   ],
   "autocontratacion": [
@@ -82067,6 +82307,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-31",
       "Artículo 31. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-38",
+      "Artículo 38. Código deontológico."
     ]
   ],
   "autoctonos": [
@@ -83015,6 +83261,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-53",
       "Artículo 53. Apoyos a la comunicación y comprensión de "
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "autosuficiente": [
@@ -83459,6 +83711,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-74",
       "Artículo 74. Actuación administrativa automatizada."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "autolesion": [
@@ -84297,6 +84555,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-96",
       "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-70",
+      "Artículo 70. Infracciones graves."
     ]
   ],
   "autoliquidando": [
@@ -85327,6 +85591,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-44",
+      "Artículo 44. Inspección ambiental."
     ]
   ],
   "autenticado": [
@@ -85711,6 +85981,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
     ]
   ],
   "aumentados": [
@@ -87117,6 +87393,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipo de gravamen aplicable a los juegos me"
     ]
   ],
   "auricular": [
@@ -87963,6 +88251,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-24",
+      "Artículo 24. Naturaleza del Sistema Público de Servicio"
     ]
   ],
   "autocuidado": [
@@ -88195,6 +88507,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Órgano minero competente."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-40",
+      "Artículo 40. Protección de la infancia y de la adolesce"
     ]
   ],
   "autocopiativos": [
@@ -88669,6 +88987,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-53",
       "Artículo 53. Apoyos a la comunicación y comprensión de "
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "automovilistas": [
@@ -92229,6 +92553,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-72",
       "Artículo 72. Responsabilidad."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-84",
+      "Artículo 84. Infracciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-128",
+      "Artículo 128. Responsabilidad."
     ]
   ],
   "autosostenida": [
@@ -92751,6 +93087,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-15",
       "Artículo 15. Lugares en los que se restringe el consumo"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-50",
+      "Artículo 50. Acceso y utilización de bienes y servicios"
     ]
   ],
   "autodesplegables": [
@@ -95311,6 +95653,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-19",
       "Artículo 19. Modelo de atención de salud mental y adicc"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema Público de Servicios Sociales de An"
     ]
   ],
   "autocuidados": [
@@ -95647,6 +95995,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
     ]
   ],
   "autogestionado": [
@@ -95765,6 +96119,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-47",
       "Artículo 47. Medios de transporte público."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-49",
+      "Artículo 49. Medios de transporte público."
     ]
   ],
   "autodesarrollo": [
@@ -97051,6 +97411,28 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Procesos de presupuestos participativos de"
+    ]
+  ],
+  "austero": [
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ]
+  ],
+  "austera": [
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-11",
+      "Artículo 11. Código Ético y de Austeridad."
     ]
   ]
 };

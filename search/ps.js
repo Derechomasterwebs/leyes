@@ -1509,6 +1509,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
     ]
   ],
   "psicologica": [
@@ -3653,6 +3665,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-22",
       "Artículo 22. Prestación psicopedagógica."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-30",
+      "Artículo 30. Equipos profesionales de servicios sociale"
     ]
   ],
   "psicologico": [
@@ -5211,6 +5229,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-25",
+      "Artículo 25. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de los pacientes en situación de i"
     ]
   ],
   "psiquicamente": [
@@ -6555,6 +6591,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-47",
       "Artículo 47. Segunda actividad."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-38",
+      "Artículo 38. Segunda actividad. Naturaleza y régimen ju"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-48",
+      "Artículo 48. Requisitos para el acceso."
     ]
   ],
   "psiquicos": [
@@ -7199,6 +7247,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "psicotecnicas": [
@@ -8557,6 +8611,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-38",
+      "Artículo 38. Segunda actividad. Naturaleza y régimen ju"
     ]
   ],
   "psicofisicas": [
@@ -9761,6 +9821,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-26",
       "Artículo 26. Universidad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title4",
+      "art-41",
+      "Artículo 41. Personas transexuales, transgénero y perso"
     ]
   ],
   "psicosocial": [
@@ -10591,6 +10657,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-22",
       "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-42",
+      "Artículo 42. Prestaciones garantizadas."
     ]
   ],
   "psicofisico": [
@@ -10755,6 +10827,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-50",
       "Artículo 50. Salud laboral."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-34",
+      "Artículo 34. Salud laboral."
     ]
   ],
   "psicoactivas": [
@@ -11679,6 +11757,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-26",
       "Artículo 26. Prestación en materia de empleo."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del derecho a la salud física, "
     ]
   ],
   "psicopedagogia": [
@@ -12369,6 +12453,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Composición del Punto de Encuentro Familiar"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-30",
+      "Artículo 30. Equipos profesionales de servicios sociale"
     ]
   ],
   "psicofarmacos": [
@@ -13603,6 +13699,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Composición del Punto de Encuentro Familiar"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-30",
+      "Artículo 30. Equipos profesionales de servicios sociale"
     ]
   ],
   "psicometricas": [
@@ -13909,6 +14011,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-39",
       "Artículo 39. Bases de selección."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-27",
+      "Artículo 27. Uso y retirada del armamento."
     ]
   ],
   "psicometrico": [
@@ -13943,6 +14051,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos del titular de la autorización."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-27",
+      "Artículo 27. Uso y retirada del armamento."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-50",
+      "Artículo 50. Sistemas de selección."
     ]
   ],
   "psicopatologia": [
@@ -13997,6 +14117,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-63",
       "Artículo 63. Principios generales."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-53",
+      "Artículo 53. El concurso."
     ]
   ],
   "psap": [
@@ -14051,6 +14177,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-30",
+      "Artículo 30. Equipos profesionales de servicios sociale"
     ]
   ],
   "psicoactivos": [
@@ -14493,6 +14625,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "pseudogenes": [
@@ -14549,6 +14687,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-41",
       "Artículo 41. Movilidad."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-55",
+      "Artículo 55. Movilidad."
     ]
   ],
   "psicofamiliar": [
@@ -14589,6 +14733,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-113",
       "Artículo 113. Menores con características especiales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-42",
+      "Artículo 42. Prestaciones garantizadas."
     ]
   ],
   "psicopedagogicas": [

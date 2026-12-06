@@ -6695,6 +6695,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-70",
       "Artículo 70. De los edificios para rehabilitar."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-5",
+      "Artículo 5. Obligaciones en caso de emergencia."
     ]
   ],
   "ruptura": [
@@ -9295,6 +9301,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2017-494",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas para reforzar la cobertura."
     ]
   ],
   "ruedas": [
@@ -13185,6 +13197,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-59",
       "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-12",
+      "Artículo 12. Informes municipales."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title26",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "rumania": [
@@ -15265,6 +15313,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-71",
       "Artículo 71. Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitora Deportiva/Monitor Deportivo."
     ]
   ],
   "runitaria": [
@@ -15561,6 +15615,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-46",
       "Artículo 46. Escuelas de animación juvenil."
+    ]
+  ],
+  "ruvid": [
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición, designación y funcionamiento d"
     ]
   ]
 };

@@ -6015,6 +6015,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "muscular": [
@@ -6089,6 +6095,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas en materia de urbanismo."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "municipio": [
@@ -13079,6 +13091,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-71",
+      "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-35",
+      "Artículo 35. Personas en situación de exclusión social "
     ]
   ],
   "multidisciplinares": [
@@ -27773,6 +27797,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-31",
       "Artículo 31. Principio de colaboración."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-76",
+      "Artículo 76. Competencia sancionadora."
     ]
   ],
   "mutua": [
@@ -33001,6 +33031,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-3",
+      "Artículo 3. Suspensión temporal de los procedimientos a"
     ]
   ],
   "multiplo": [
@@ -33503,6 +33539,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "murales": [
@@ -41001,6 +41043,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title36",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "muface": [
@@ -47887,6 +47935,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "multiplicaran": [
@@ -51487,6 +51541,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-20",
       "Artículo 20. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
     ]
   ],
   "multicultural": [
@@ -52805,6 +52865,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "mutilado": [
@@ -53475,6 +53541,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-12",
       "Artículo 12. Composición y funciones de las unidades de"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title7",
+      "art-33",
+      "Artículo 33. Criterios de actuación."
     ]
   ],
   "mutagenos": [
@@ -53552,6 +53624,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -55049,6 +55127,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Atribuciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "musicas": [
@@ -57743,6 +57827,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Usos de los senderos."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen general de declaraciones responsab"
     ]
   ],
   "multirriesgo": [
@@ -58399,6 +58495,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "multiespecie": [
@@ -58555,6 +58657,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-89",
       "Artículo 89. Viveros forestales."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen general de declaraciones responsab"
     ]
   ],
   "multiuso": [
@@ -59511,6 +59619,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "musculoesqueletica": [
@@ -59519,6 +59633,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "musculoesqueleticas": [
@@ -59527,6 +59647,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "musculoesqueletico": [
@@ -59541,6 +59667,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "muneca": [
@@ -59549,6 +59681,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "musculonervio": [
@@ -60003,6 +60141,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-37",
       "Artículo 37. Limitaciones al consumo, venta, suministro"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "mulleres": [
@@ -60325,6 +60469,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones ."
+    ]
+  ],
+  "mut": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

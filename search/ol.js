@@ -1647,6 +1647,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-12",
       "Artículo 12. Protección de la salud humana y del medio "
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "olvido": [
@@ -1721,6 +1727,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47-bis",
+      "Artículo 47 Bis. Bases jurídicas para el tratamiento de"
     ]
   ],
   "olas": [

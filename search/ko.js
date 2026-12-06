@@ -504,5 +504,19 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
     ]
+  ],
+  "kontuen": [
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y definición."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-2",
+      "Artículo 2. Regulación."
+    ]
   ]
 };

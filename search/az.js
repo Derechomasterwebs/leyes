@@ -2343,6 +2343,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-43",
       "Artículo 43. Símbolo de accesibilidad para la movilidad"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-28",
+      "Artículo 28. Condecoraciones y distinciones."
     ]
   ],
   "azudes": [

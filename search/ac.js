@@ -36677,6 +36677,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "aceptacion": [
@@ -66903,6 +66915,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "acorde": [
@@ -69667,6 +69691,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-47",
+      "Artículo 47. Sistemas de acceso."
     ]
   ],
   "acontecimientos": [
@@ -75037,6 +75067,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-36",
       "Artículo 36. Socios colaboradores."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title15",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "accesibles": [
@@ -77203,6 +77239,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title7",
+      "art-65",
+      "Artículo 65. Adhesión al voluntariado."
     ]
   ],
   "activados": [
@@ -77541,6 +77583,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-42",
       "Artículo 42. Red de Agrupaciones de Voluntariado de Pro"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-41",
+      "Artículo 41. Colaboración."
     ]
   ],
   "academica": [
@@ -91477,6 +91525,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-61",
       "Artículo 61. Coordinación de paradas."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-30",
+      "Artículo 30. Otros planes territoriales."
     ]
   ],
   "acumulables": [
@@ -92073,6 +92127,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-85",
+      "Artículo 85. Sanciones."
     ]
   ],
   "acogedoras": [
@@ -95845,6 +95905,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-80",
       "Artículo 80. Coordinación de los procedimientos de auto"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "acogedor": [
@@ -99835,6 +99901,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-19",
       "Artículo 19. Concepto."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-8",
+      "Artículo 8. Órdenes e instrucciones."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-38",
+      "Artículo 38. Centro de Coordinación de Emergencias de E"
     ]
   ],
   "acumulada": [
@@ -102759,6 +102837,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-117",
       "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-30",
+      "Artículo 30. Otros planes territoriales."
     ]
   ],
   "acomodar": [
@@ -111271,6 +111355,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-30",
       "Artículo 30. Implantación de los planes."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-25",
+      "Artículo 25. Cumplimiento de las medidas de autoprotecc"
     ]
   ],
   "aceras": [
@@ -112387,6 +112477,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-46",
       "Artículo 46. Elaboración del informe de comprobación de"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-59",
+      "Artículo 59. Examen de la situación patrimonial de las "
     ]
   ],
   "aceptaciones": [
@@ -121603,6 +121699,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-46",
       "Artículo 46. Representación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-30",
+      "Artículo 30. Presupuesto y contabilidad."
     ]
   ],
   "acompanando": [
@@ -124947,6 +125049,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-22",
       "Artículo 22. Recogida y acogida de los animales vagabun"
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisito de las entidades públicas o priva"
     ]
   ],
   "accionistas": [
@@ -137305,6 +137413,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "acometida": [
@@ -140697,6 +140811,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-121",
       "Artículo 121. Resoluciones."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones del Director."
     ]
   ],
   "aconsejan": [
@@ -141523,6 +141643,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-123",
       "Artículo 123. Funciones de los liquidadores."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-5",
+      "Artículo 5. Delimitación de funciones y colaboración."
     ]
   ],
   "accidentales": [
@@ -145337,6 +145463,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-46",
       "Artículo 46. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
     ]
   ],
   "acampamento": [
@@ -147677,6 +147815,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-37",
       "Artículo 37. Normas generales."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-54",
+      "Artículo 54. Uso preferente de alojamientos y espacios "
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas de acción positiva en la edificaci"
     ]
   ],
   "acondicionamiento": [
@@ -152229,6 +152379,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-25",
       "Artículo 25. Acogida temporal de animales domésticos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
     ]
   ],
   "acreditarlo": [
@@ -154571,6 +154727,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
     ]
   ],
   "acabaran": [
@@ -155425,6 +155593,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-18",
       "Artículo 18. Suspensión de la condición de perro de asi"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro."
     ]
   ],
   "acompanen": [
@@ -157073,6 +157247,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2017-8524",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de la asistencia sanitaria."
     ]
   ],
   "acumulando": [
@@ -157527,6 +157707,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-60",
       "Artículo 60. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-55",
+      "Artículo 55. Sanciones no pecuniarias."
     ]
   ],
   "actualizaran": [
@@ -168361,6 +168547,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-5",
       "Artículo 5. Enajenación de promociones y garantías al i"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-40",
+      "Artículo 40. Fianza."
     ]
   ],
   "acaecidas": [
@@ -177255,6 +177447,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-50",
       "Artículo 50. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "acabados": [
@@ -178711,6 +178909,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-38",
       "Artículo 38. Acceso a los Cuerpos de policía local."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title6",
+      "art-28",
+      "Artículo 28. Empleo público."
     ]
   ],
   "acudan": [
@@ -178979,6 +179183,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-33",
       "Artículo 33. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-25",
+      "Artículo 25. Violencia en el ámbito familiar."
     ]
   ],
   "acudido": [
@@ -179511,6 +179721,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-38",
       "Artículo 38. Acceso a los Cuerpos de policía local."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-32",
+      "Artículo 32. Servicios sociales especializados."
     ]
   ],
   "acogiendo": [
@@ -179546,6 +179762,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
     ],
     [
       "BOE-A-2023-10879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9487",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -180283,6 +180505,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "actora": [
@@ -182375,6 +182603,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "acatar": [
@@ -186641,6 +186881,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-10",
       "Artículo 10. Prestaciones a favor de las Casas de Canta"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "acogeran": [
@@ -186691,6 +186937,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-55",
+      "Artículo 55. Colaboración entre Administraciones Públic"
     ]
   ],
   "aceptarlo": [
@@ -188085,6 +188337,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-223",
       "Artículo 223. Denuncia y premio en el procedimiento de "
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "accionariales": [
@@ -189491,6 +189749,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-28",
       "Artículo 28. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title11",
+      "art-64",
+      "Artículo 64. Apoyo en el proceso de toma de decisiones."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Usos de los senderos."
     ]
   ],
   "acepto": [
@@ -192713,6 +192983,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-41",
       "Artículo 41. Acreditación y actuación del personal de i"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-55",
+      "Artículo 55. Colaboración entre Administraciones Públic"
     ]
   ],
   "acarreara": [
@@ -193047,6 +193323,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-31",
       "Artículo 31. Activación, gestión y desactivación de los"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-32",
+      "Artículo 32. Asignación de la dirección y coordinación "
     ]
   ],
   "acunacion": [
@@ -194331,6 +194613,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-41",
       "Artículo 41. Información de la oferta, promoción y publ"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "acusticos": [
@@ -195783,6 +196071,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-64",
       "Artículo 64. Las sociedades anónimas deportivas."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
     ]
   ],
   "accedieron": [
@@ -196373,6 +196667,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-7",
       "Artículo 7. Cooperación interadministrativa con las ent"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title5",
+      "articulo-noveno-modificacion-de-la-ley-8-2014-de-21-de-novie",
+      "Artículo noveno. Modificación de la Ley 8/2014, de 21 d"
     ]
   ],
   "aceleradas": [
@@ -196561,6 +196861,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4",
       "Artículo 4. Operaciones prohibidas y sanción de nulidad"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title1",
+      "art-3",
+      "Artículo 3. Día Internacional de la Cataluña Exterior."
     ]
   ],
   "acabo": [
@@ -198229,6 +198535,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido de la declaración de áreas con me"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones."
     ]
   ],
   "actuare": [
@@ -198981,6 +199293,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones derivadas del reconocimiento d"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "acudieron": [
@@ -199867,6 +200185,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Condiciones generales."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-13",
+      "Artículo 13. Municipios."
     ]
   ],
   "acreditaron": [
@@ -200053,6 +200377,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a los cuidados paliativos integral"
     ]
   ],
   "acompasada": [
@@ -200583,6 +200913,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-35",
       "Artículo 35. Funciones del Consejo de Salud del Princip"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "acatado": [
@@ -200619,6 +200955,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-66",
       "Artículo 66. Solicitud de condición de interesado."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones."
     ]
   ],
   "acercandolo": [
@@ -203129,6 +203471,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "acosos": [
@@ -203161,6 +203509,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-72",
       "Artículo 72. Infracciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-41",
+      "Artículo 41. Objeto de las infracciones."
     ]
   ],
   "acusada": [
@@ -203507,6 +203861,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "acristalada": [
@@ -208981,6 +209341,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-35-bis",
       "Artículo 35 bis. Declaración de reconocimiento y repara"
+    ],
+    [
+      "BOE-A-2017-8526",
+      "title1",
+      "articulo-unico-reparacion-juridica-de-las-victimas-del-franq",
+      "Artículo único. Reparación jurídica de las víctimas del"
     ]
   ],
   "acondicionadores": [
@@ -209797,6 +210163,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "acentuando": [
@@ -210063,6 +210435,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-33",
       "Artículo 33. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-25",
+      "Artículo 25. Violencia en el ámbito familiar."
     ]
   ],
   "actualizase": [
@@ -211071,6 +211449,22 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-189",
       "Artículo 189. Descalificación."
+    ]
+  ],
+  "achacable": [
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema sanitario público de A"
+    ]
+  ],
+  "acebedas": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

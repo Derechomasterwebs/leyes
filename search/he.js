@@ -7767,6 +7767,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-27",
       "Artículo 27. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-22",
+      "Artículo 22. Documentación."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas y actuaciones en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-44",
+      "Artículo 44. Documentación."
     ]
   ],
   "hechas": [
@@ -12083,6 +12113,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hemofilia": [
@@ -14453,6 +14501,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-36",
       "Artículo 36. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-52",
+      "Artículo 52. Limitaciones patrimoniales en participacio"
     ]
   ],
   "hereditario": [
@@ -15025,6 +15079,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-22",
       "Artículo 22. Efectos de la declaración de heredera lega"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "heredera": [
@@ -17977,6 +18037,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "heladas": [
@@ -19307,6 +19379,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "herido": [
@@ -20947,6 +21025,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-61",
       "Artículo 61. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2017-494",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas para reforzar la cobertura."
     ]
   ],
   "hereda": [
@@ -21747,6 +21831,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "helianthus": [
@@ -22185,6 +22275,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hexano": [
@@ -22261,6 +22357,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hemisferico": [
@@ -22361,6 +22463,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "hematologia": [
@@ -22405,6 +22513,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "hemocomponentes": [
@@ -22977,6 +23091,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hernia": [
@@ -22985,6 +23105,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hepatica": [
@@ -23007,6 +23133,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hepatico": [
@@ -23027,6 +23159,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "hemorragia": [
@@ -23041,6 +23185,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hematoma": [
@@ -23057,6 +23207,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hepatoesplenico": [
@@ -23065,6 +23221,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "hematimetria": [
@@ -23177,6 +23339,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "hepatectomia": [
@@ -23199,6 +23367,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "hemosiderina": [
@@ -23543,6 +23717,28 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorización para la puesta en funcionamien"
+    ]
+  ],
+  "herri": [
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y definición."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-2",
+      "Artículo 2. Regulación."
+    ]
+  ],
+  "hemocromatosis": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

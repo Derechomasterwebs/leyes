@@ -7463,6 +7463,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-146",
       "Artículo 146. Objeto y disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title7",
+      "art-62",
+      "Artículo 62. Sanciones."
     ]
   ],
   "ostentadas": [
@@ -9655,6 +9661,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-11",
       "Artículo 11. Asistencia a través de Osakidetza-Servicio"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "oseo": [
@@ -10241,6 +10253,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Anexo de estamentos y esp"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-16",
+      "Artículo 16. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-44",
+      "Artículo 44. Documentación."
+    ],
+    [
+      "BOE-A-2017-5952",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "oseas": [
@@ -10255,6 +10297,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "osakidetza": [
@@ -10451,6 +10499,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "osteocalcina": [
@@ -10475,6 +10529,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "osmolal": [

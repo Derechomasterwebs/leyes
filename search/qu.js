@@ -9425,6 +9425,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "quinientos": [
@@ -15111,6 +15117,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Cese."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-26",
+      "Artículo 26. Estatuto personal de la dirección de la ag"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-28",
+      "Artículo 28. Cese."
     ]
   ],
   "queja": [
@@ -17713,6 +17731,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-37",
       "Artículo 37. Régimen de funcionamiento de la Asamblea G"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-13",
+      "Artículo 13. Elección, nombramiento y duración del mand"
     ]
   ],
   "quieran": [
@@ -18773,6 +18797,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-24",
+      "Artículo 24. Informes de fiscalización."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-27",
+      "Artículo 27. Modo de ejercicio."
     ]
   ],
   "quebrados": [
@@ -25587,6 +25623,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-43",
+      "Artículo 43. Sujetos responsables."
     ]
   ],
   "quebrantado": [
@@ -25749,6 +25791,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-11",
       "Artículo 11. Defensa y asistencia letrada de autoridade"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "quedaren": [
@@ -28905,6 +28953,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-75",
       "Artículo 75. Sanciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen sancionador derivado de plantacione"
     ]
   ],
   "quincena": [
@@ -29581,6 +29635,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-4",
       "Artículo 4. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "quirurgicas": [
@@ -29979,6 +30045,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title4",
+      "art-41",
+      "Artículo 41. Personas transexuales, transgénero y perso"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "queriendo": [
@@ -30379,6 +30463,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-37",
       "Artículo 37. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-53",
+      "Artículo 53. Limitaciones al ejercicio de actividades p"
     ]
   ],
   "quisiere": [
@@ -30937,6 +31027,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "qualifications": [
@@ -31865,6 +31961,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "quedaria": [
@@ -32421,6 +32529,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-11",
       "Artículo 11. Defensa y asistencia letrada de autoridade"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "quinquenales": [
@@ -33157,6 +33271,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-5",
       "Artículo 5. Coeficiente de distribución vertical."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen sancionador derivado de plantacione"
     ]
   ],
   "quedasen": [
@@ -34087,6 +34207,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-110",
       "Artículo 110. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "quebrantaren": [
@@ -34297,6 +34423,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "quitarle": [
@@ -35781,6 +35913,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "quedandoles": [
@@ -36187,6 +36325,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "quistica": [
@@ -36201,6 +36351,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "quistoduodenostomia": [

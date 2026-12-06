@@ -9185,6 +9185,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "agricolas": [
@@ -21025,6 +21031,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-18",
       "Artículo 18. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-16",
+      "Artículo 16. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title9",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución de conflictos."
     ]
   ],
   "agrupacion": [
@@ -23383,6 +23407,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Valoración de la solicitud de referéndum."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas de acción positiva en la edificaci"
     ]
   ],
   "agrupadas": [
@@ -26237,6 +26267,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-12",
       "Artículo 12. Protección del derecho a la salud."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-15",
+      "Artículo 15. Protección del derecho a la salud."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-35",
+      "Artículo 35. Atención a las urgencias y emergencias soc"
     ]
   ],
   "agrupados": [
@@ -28405,6 +28447,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-52",
       "Artículo 52. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
     ]
   ],
   "agrupa": [
@@ -32537,6 +32585,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-5",
+      "Artículo 5. Consolidación y ampliación de la informació"
     ]
   ],
   "agricultores": [
@@ -34719,6 +34773,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-19",
       "Artículo 19. Esterilización de animales potencialmente "
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-66",
+      "Artículo 66. Garantía estadística."
     ]
   ],
   "agotaren": [
@@ -37213,6 +37279,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-12",
       "Artículo 12. Coordinación de competencias y cooperación"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-38",
+      "Artículo 38. Venta de entradas."
     ]
   ],
   "agregar": [
@@ -37721,6 +37793,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-68",
       "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-4",
+      "Artículo 4. Deberes generales."
     ]
   ],
   "agilizar": [
@@ -39647,6 +39725,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-49",
       "Artículo 49. Acoso sexual y acoso por razón de género."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-57",
+      "Artículo 57. Registros de actividades y de bienes y der"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-55",
+      "Artículo 55. Colaboración entre Administraciones Públic"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-60",
+      "Artículo 60. Competencias profesionales."
     ]
   ],
   "agotamiento": [
@@ -42119,6 +42215,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-22",
       "Artículo 22. Régimen jurídico-administrativo."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición, designación y funcionamiento d"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones de la Vicepresidencia Ejecutiva."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-15",
+      "Artículo 15. Del Secretario o Secretaria General."
     ]
   ],
   "agruparan": [
@@ -42385,6 +42499,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-17",
       "Artículo 17. Entidades locales beneficiarias."
+    ],
+    [
+      "BOE-A-2017-2470",
+      "title1",
+      "art-9",
+      "Artículo 9. Clasificación profesional del personal labo"
     ]
   ],
   "agilizara": [
@@ -48179,6 +48299,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-107",
       "Artículo 107. Extinción de la responsabilidad."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-46",
+      "Artículo 46. Administración y órganos competentes."
     ]
   ],
   "agotasen": [
@@ -48797,6 +48923,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "agendas": [
@@ -50597,6 +50729,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-48",
       "Artículo 48. Composición y cuota de votos."
+    ],
+    [
+      "BOE-A-2017-5830",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de conciliación presupuestaria y ba"
     ]
   ],
   "agropecuarias": [
@@ -52773,6 +52911,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title14",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-37",
+      "Artículo 37. Otros distintivos."
     ]
   ],
   "agresividad": [
@@ -53111,6 +53261,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-35",
       "Artículo 35. Confinamiento por la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "agroclimatologicas": [
@@ -53439,6 +53601,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Recursos de acogida provisionales para muje"
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de situación de vulnerabilidad y"
     ]
   ],
   "agroseguro": [
@@ -54767,6 +54935,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-39",
+      "Artículo 39. Protección del consumidor y usuario."
     ]
   ],
   "agrios": [
@@ -54945,6 +55119,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-44",
       "Artículo 44. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-79",
+      "Artículo 79. Reparación de perjuicios derivados de la i"
     ]
   ],
   "agrosilvopastorales": [
@@ -55235,6 +55415,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "agoncillo": [
@@ -55423,6 +55609,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-9",
       "Artículo 9. Uso de los símbolos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "agri": [
@@ -56983,6 +57175,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-10",
+      "Artículo 10. Facultades de los órganos sociales con rel"
     ]
   ],
   "agroganaderas": [
@@ -57397,6 +57595,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "agradecida": [
@@ -58115,6 +58319,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la administración de la sedación"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "aglo": [
@@ -58887,6 +59103,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ]
 };

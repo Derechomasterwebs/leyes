@@ -7799,6 +7799,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-25",
       "Artículo 25. Acogida temporal de animales domésticos."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "abandono": [
@@ -9339,6 +9345,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-45",
+      "Artículo 45. Modelo básico de intervención."
     ]
   ],
   "abusiva": [
@@ -10181,6 +10205,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Personas trans menores de edad."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
     ]
   ],
   "abono": [
@@ -20501,6 +20537,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Reparación de los daños."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title7",
+      "art-37",
+      "Artículo 37. Condiciones de accesibilidad para el acces"
     ]
   ],
   "abandonar": [
@@ -22697,6 +22739,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-33",
       "Artículo 33. Servicios sociales."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas del sistema educativo público de A"
     ]
   ],
   "abarca": [
@@ -26115,6 +26163,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-14",
       "Artículo 14. Adecuación al ordenamiento jurídico."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-8",
+      "Artículo 8. Procesos electorales y de referéndum."
     ]
   ],
   "abonada": [
@@ -31299,6 +31353,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-69",
       "Artículo 69. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title11",
+      "art-66",
+      "Artículo 66. Especial protección de las personas con di"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-70",
+      "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "absolutos": [
@@ -32311,6 +32383,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-26",
+      "Artículo 26. Finalidad y contenido."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title3",
+      "art-29",
+      "Artículo 29. Ámbito material."
     ]
   ],
   "abonado": [
@@ -34933,6 +35017,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-30",
       "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-16",
+      "Artículo 16. Extinción de Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-18",
+      "Artículo 18. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías procedimentales."
     ]
   ],
   "absorbidas": [
@@ -38191,6 +38299,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimientos de comunicación."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-133",
+      "Artículo 133. Reducción de la sanción."
     ]
   ],
   "abstractas": [
@@ -41131,6 +41251,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-169",
       "Artículo 169. Otras medidas."
+    ],
+    [
+      "BOE-A-2017-2422",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de micromedidas de eficiencia energéti"
     ]
   ],
   "absorberan": [
@@ -41483,6 +41609,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title12",
       "art-146",
       "Artículo 146. Infracciones en los transportes por cable"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-35",
+      "Artículo 35. Ejecutantes."
     ]
   ],
   "abreviado": [
@@ -43353,6 +43485,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-11",
       "Artículo 11. Defensa y asistencia letrada de autoridade"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "abdicado": [
@@ -43543,6 +43681,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "abusos": [
@@ -46455,6 +46599,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-142",
       "Artículo 142. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "absteniendose": [
@@ -47725,6 +47881,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-51",
       "Artículo 51. Gestión de la tasa."
+    ],
+    [
+      "BOE-A-2017-494",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas para reforzar la cobertura."
     ]
   ],
   "abarque": [
@@ -48465,6 +48627,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Artículo 8. De los programas de voluntariado."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
     ]
   ],
   "abreviados": [
@@ -49755,6 +49923,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Reparación de los daños."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
     ]
   ],
   "abastezca": [
@@ -50725,6 +50899,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "abastecimientos": [
@@ -51999,6 +52179,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-60",
       "Artículo 60. Colaboración en la formación de la fiscalí"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "abandonadas": [
@@ -52286,6 +52472,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -53401,6 +53593,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-108",
       "Artículo 108. Disciplina deportiva y estatutos y reglam"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-21",
+      "Artículo 21. Adición del artículo 10 bis a la Ley 23/19"
     ]
   ],
   "abrazaderas": [
@@ -56125,6 +56323,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-33",
       "Artículo 33. Administración regional."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
     ]
   ],
   "aborden": [
@@ -56469,6 +56673,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-20",
       "Artículo 20. Guías de recomendaciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
     ]
   ],
   "abastecer": [
@@ -58633,6 +58843,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "abdomen": [
@@ -58659,6 +58881,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title12",
       "art-121",
       "Artículo 121. Práctica de la pesca de captura y suelta."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "abarcados": [
@@ -58815,6 +59043,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abandonada": [
@@ -58955,6 +59189,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "abastezcan": [
@@ -63093,6 +63333,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "abombamiento": [
@@ -64143,6 +64389,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "abdomino": [
@@ -64201,6 +64459,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "abordarlos": [
@@ -64363,6 +64627,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-70",
       "Artículo 70. Reconocimientos, honores y recompensas."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-28",
+      "Artículo 28. Condecoraciones y distinciones."
     ]
   ],
   "abrams": [
@@ -64527,6 +64797,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ]
+  ],
+  "abl": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

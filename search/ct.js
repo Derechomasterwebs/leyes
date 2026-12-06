@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title2",
       "art-6",
       "Artículo 6. Guía técnica para la mejora de la eficienci"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "cts": [

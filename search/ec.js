@@ -3669,6 +3669,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
     ]
   ],
   "economicas": [
@@ -17025,6 +17037,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-77",
       "Artículo 77. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
     ]
   ],
   "echarle": [
@@ -17919,6 +17937,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-122",
       "Artículo 122. Sistema comunitario de gestión y auditorí"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-32",
+      "Artículo 32. Promoción de sistemas de gestión ambiental"
     ]
   ],
   "ecoeficiencia": [
@@ -18459,6 +18483,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ecmo": [
@@ -18467,6 +18497,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ecodirigida": [
@@ -18507,6 +18543,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ecoendoscopia": [
@@ -18523,6 +18565,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ecografia": [
@@ -18531,6 +18579,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ecocardiografia": [
@@ -18547,6 +18601,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ecuanime": [

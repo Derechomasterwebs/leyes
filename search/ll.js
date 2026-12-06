@@ -14239,6 +14239,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-15",
       "Artículo 15. Reconocimiento de la condición de perro de"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-18",
+      "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "llegasen": [
@@ -18127,6 +18139,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
     ]
   ],
   "llevarlo": [
@@ -21323,6 +21347,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-104",
       "Artículo 104. Composición."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
     ]
   ],
   "llamando": [
@@ -25773,6 +25803,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-41",
       "Artículo 41. Remisión de la solicitud al órgano compete"
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "llegarse": [
@@ -26119,6 +26155,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-12",
       "Artículo 12. Composición y funciones de las unidades de"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-14",
+      "Artículo 14. Apoyo."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
+      "Artículo segundo. Modificación de la Ley 12/2013, de 20"
     ]
   ],
   "llubi": [
@@ -29149,6 +29197,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "lla": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

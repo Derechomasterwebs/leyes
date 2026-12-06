@@ -4609,6 +4609,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-31",
       "Artículo 31. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title5",
+      "art-30",
+      "Artículo 30. Criterios de graduación de las sanciones."
     ]
   ],
   "guardadoras": [
@@ -6173,6 +6179,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-24",
       "Artículo 24. Prestación en el ámbito de la enseñanza."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión y pérdida de las condiciones de "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias de los s"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "guardador": [
@@ -6409,6 +6439,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-5",
       "Artículo 5. Fines y funciones de la Agencia."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsables del perro de asistencia."
     ]
   ],
   "guardadora": [
@@ -12683,6 +12719,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-2",
       "Artículo 2. El Presidente."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-35",
+      "Artículo 35. Ejecutantes."
     ]
   ],
   "guarderia": [
@@ -13215,6 +13257,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-29",
       "Artículo 29. Funciones del Consejo de la Juventud del P"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-35",
+      "Artículo 35. Conceptos."
     ]
   ],
   "guipuzcoa": [
@@ -15223,6 +15271,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-33",
       "Artículo 33. Deber de confidencialidad."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title2",
+      "art-3",
+      "Artículo 3. Toma de posesión."
     ]
   ],
   "guiara": [
@@ -15847,6 +15901,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
     ]
   ],
   "guardas": [
@@ -16780,6 +16840,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
@@ -20695,6 +20761,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title22",
       "art-22-6",
       "Artículo 22.1-6 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "guerrillero": [
@@ -20977,6 +21049,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-7",
       "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ]
+  ],
+  "guiarlos": [
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
     ]
   ]
 };

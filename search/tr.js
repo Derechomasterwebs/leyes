@@ -8625,6 +8625,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-111",
       "Artículo 111. Liquidación, nombramiento y atribuciones "
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "tramos": [
@@ -52825,6 +52837,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Bonificación de la tasa fiscal sobre los ju"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-9",
+      "Artículo 9. Cuotas aplicables en los juegos mediante la"
     ]
   ],
   "trimestralmente": [
@@ -57349,6 +57367,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "transmisibles": [
@@ -74315,6 +74345,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
     ]
   ],
   "transitar": [
@@ -74581,6 +74617,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "trece": [
@@ -76193,6 +76235,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-22",
       "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-12",
+      "Artículo 12. Patrimonio no computable de la unidad fami"
     ]
   ],
   "transmisiones": [
@@ -77871,6 +77919,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas contra la discriminación y de acci"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "tramitado": [
@@ -79947,6 +80019,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-55",
+      "Artículo 55. Responsabilidad."
     ]
   ],
   "trabajan": [
@@ -81475,6 +81553,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-22",
+      "Artículo 22. Alcance y extensión."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "tramitaran": [
@@ -86323,6 +86419,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-30",
       "Artículo 30. Impulso de la innovación y de la mejora co"
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "transmitidos": [
@@ -90691,6 +90793,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Constitución."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-57",
+      "Artículo 57. Viviendas convertibles."
     ]
   ],
   "transformaciones": [
@@ -94687,6 +94795,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "transborden": [
@@ -99437,6 +99551,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-43",
       "Artículo 43. Financiación incondicionada y excepciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-67",
+      "Artículo 67. Gestión del conocimiento en políticas soci"
     ]
   ],
   "transitorias": [
@@ -102071,6 +102191,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-6",
+      "Artículo 6. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title4",
+      "art-41",
+      "Artículo 41. Personas transexuales, transgénero y perso"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-44",
+      "Artículo 44. Documentación."
     ]
   ],
   "transversalidad": [
@@ -118301,6 +118445,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-37",
       "Artículo 37. Sistema de alerta temprana en garantía de "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-70",
+      "Artículo 70. Estrategia de ética de los servicios socia"
     ]
   ],
   "trayectorias": [
@@ -119381,6 +119531,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "transmitido": [
@@ -122155,6 +122317,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-14",
       "Artículo 14. Actualización de las cuantías de la ayuda "
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-43",
+      "Artículo 43. Retribuciones en la situación de segunda a"
     ]
   ],
   "trasmitida": [
@@ -128343,6 +128511,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-141",
       "Artículo 141. Socios, actividad cooperativizada y objet"
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de productores y establecimiento"
     ]
   ],
   "transportaron": [
@@ -128617,6 +128803,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-33",
       "Artículo 33. Exenciones."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto de activos no productivos."
     ]
   ],
   "transportado": [
@@ -129419,6 +129611,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Inicio de los procesos de deliberación par"
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "transeuntes": [
@@ -133829,6 +134033,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-163",
       "Artículo 163. Socios no adscritos a ninguna promoción."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "trapos": [
@@ -139267,6 +139477,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-54",
       "Artículo 54. Tipos tributarios."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipo de gravamen aplicable a los juegos me"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title2",
+      "art-15",
+      "Artículo 15. Exacción del Impuesto sobre las actividade"
     ]
   ],
   "tradiciones": [
@@ -141877,6 +142099,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-88",
       "Artículo 88. Evaluación de la aplicación de la ley."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-26",
+      "Artículo 26. Estatuto personal de la dirección de la ag"
     ]
   ],
   "tramitador": [
@@ -143567,6 +143801,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-152",
       "Artículo 152. Registro de Adopciones de Navarra."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-86",
+      "Artículo 86. Registro de Entidades, Centros y Servicios"
     ]
   ],
   "trabajada": [
@@ -149193,6 +149433,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Identificación de los animales de compañía"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-5",
+      "Artículo 5. Obligaciones en caso de emergencia."
     ]
   ],
   "trebep": [
@@ -150441,6 +150687,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "tranquilidad": [
@@ -157977,6 +158235,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipo de gravamen aplicable a los juegos de "
     ]
   ],
   "transcurriesen": [
@@ -158167,6 +158431,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "traslacion": [
@@ -159625,6 +159895,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title22",
+      "art-77",
+      "Artículo 77. Plazo para resolver y notificar y del régi"
     ]
   ],
   "tropa": [
@@ -161087,6 +161375,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-27",
       "Artículo 27. Centros de recogida y refugio. Actuaciones"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-28",
+      "Artículo 28. Acciones de formación y divulgación."
     ]
   ],
   "transcritas": [
@@ -161465,6 +161759,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-32",
       "Artículo 32. Adopción y acogimiento familiar."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-24",
+      "Artículo 24. Adopción y acogimiento familiar."
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de medidas de eficiencia energética."
     ]
   ],
   "trb": [
@@ -164699,6 +165011,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Simplificación y eliminación de trabas adm"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para el ejercicio del derecho de ac"
     ]
   ],
   "transcurren": [
@@ -165631,6 +165949,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-159",
       "Artículo 159. Derechos y deberes de las personas acoged"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-18",
+      "Artículo 18. Modo de ejercicio."
     ]
   ],
   "transcurriera": [
@@ -171743,6 +172067,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y principios."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-17",
+      "Artículo 17. Jefatura del Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "traumatologia": [
@@ -174123,6 +174459,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-28",
       "Artículo 28. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de accesibilidad en la edifica"
     ]
   ],
   "traen": [
@@ -175319,6 +175661,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-22",
       "Artículo 22. Escrito de presentación de candidaturas y "
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "transmitiera": [
@@ -179689,6 +180037,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "transbordan": [
@@ -181715,6 +182069,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-46",
+      "Artículo 46. Suspensión de actividades."
     ]
   ],
   "transferibles": [
@@ -184669,6 +185029,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "triturados": [
@@ -186309,6 +186675,84 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-26",
       "Artículo 26. Universidad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-6",
+      "Artículo 6. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-21",
+      "Artículo 21. Consentimiento."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas y actuaciones en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-34",
+      "Artículo 34. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-35",
+      "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-40",
+      "Artículo 40. Orden público y privación de libertad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title4",
+      "art-41",
+      "Artículo 41. Personas transexuales, transgénero y perso"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-44",
+      "Artículo 44. Documentación."
     ]
   ],
   "transexuales": [
@@ -186833,6 +187277,114 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-27",
       "Artículo 27. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-6",
+      "Artículo 6. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-18",
+      "Artículo 18. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-19",
+      "Artículo 19. Formación del personal sanitario."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-30",
+      "Artículo 30. Educación Universitaria."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas y actuaciones en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-34",
+      "Artículo 34. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-35",
+      "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-40",
+      "Artículo 40. Orden público y privación de libertad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title4",
+      "art-41",
+      "Artículo 41. Personas transexuales, transgénero y perso"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-44",
+      "Artículo 44. Documentación."
     ]
   ],
   "tri": [
@@ -187895,6 +188447,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-27",
       "Artículo 27. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
     ]
   ],
   "trla": [
@@ -188951,6 +189509,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "trigliceridos": [
@@ -190501,6 +191065,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-170",
       "Artículo 170. Modificación de las condiciones de adjudi"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-42",
+      "Artículo 42. Tácticas operativas y movilización de recu"
     ]
   ],
   "tronchados": [
@@ -190663,6 +191233,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-74",
       "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "traducira": [
@@ -192609,6 +193185,42 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-21",
+      "Artículo 21. Consentimiento."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-35",
+      "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-44",
+      "Artículo 44. Documentación."
     ]
   ],
   "transportare": [
@@ -192991,6 +193603,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Plan Cameral de Andalucía."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ],
   "transgenicas": [
@@ -193405,6 +194023,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Retribución del servicio a los profesional"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "trefileria": [
@@ -194173,6 +194797,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Atención a víctimas de violencia por trans"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title2",
+      "art-10",
+      "Artículo 10. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-29",
+      "Artículo 29. Protocolo de actuación ante comportamiento"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-30",
+      "Artículo 30. Educación Universitaria."
     ]
   ],
   "trioza": [
@@ -195218,6 +195866,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-2019-7281",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-10294",
       "title1",
       "art-5",
       "Artículo 5. Ámbito objetivo de aplicación."
@@ -196917,6 +197571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-23",
       "Artículo 23. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-29",
+      "Artículo 29. Protocolo de actuación ante comportamiento"
     ]
   ],
   "transversalidades": [
@@ -197219,6 +197879,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "tratarlo": [
@@ -197597,6 +198269,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-35",
       "Artículo 35. Protección de las personas trans mayores, "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-19",
+      "Artículo 19. Formación del personal sanitario."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-21",
+      "Artículo 21. Consentimiento."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
     ]
   ],
   "translinoleicos": [
@@ -197803,6 +198493,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "tri001": [
@@ -197819,6 +198515,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "transuretral": [
@@ -197833,6 +198535,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "trombectomia": [
@@ -197863,6 +198571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "triptasa": [
@@ -197935,6 +198649,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "transferrina": [
@@ -197951,6 +198671,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "tropismo": [
@@ -198583,6 +199309,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title14",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-35",
+      "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-61",
+      "Artículo 61. Graduación de sanciones."
     ]
   ],
   "transita": [
@@ -199085,6 +199823,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "transcendental": [
@@ -199689,6 +200433,22 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-28",
       "Artículo 28. El plurilingüismo en los procesos de forma"
+    ]
+  ],
+  "trefacio": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "trisomia": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

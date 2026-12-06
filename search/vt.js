@@ -99,6 +99,24 @@ window.BOE_SEARCH_SHARDS["vt"] = {
       "title2",
       "art-18",
       "Artículo 18. Ejecución del servicio de forma combinada "
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-1",
+      "Artículo 1. Transmisión de las autorizaciones VTC."
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro electrónico de comunicaciones de l"
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación de los vehículos que prestan"
     ]
   ]
 };

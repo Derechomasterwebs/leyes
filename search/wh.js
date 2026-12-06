@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["wh"] = {
       "art-99",
       "Artículo 99. Tarifas."
     ]
+  ],
+  "whiskerias": [
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-40",
+      "Artículo 40. Protección de la infancia y de la adolesce"
+    ]
   ]
 };

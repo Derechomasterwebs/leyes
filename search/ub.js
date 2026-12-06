@@ -4299,6 +4299,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-12",
+      "Artículo 12. Informes municipales."
     ]
   ],
   "ubicaciones": [
@@ -4757,6 +4763,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-25",
       "Artículo 25. Colonias felinas"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-38",
+      "Artículo 38. Centro de Coordinación de Emergencias de E"
     ]
   ],
   "ubiquen": [
@@ -6477,6 +6489,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "ubicada": [
@@ -7755,6 +7773,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-26",
+      "Artículo 26. Estructura básica del Sistema Público de S"
     ]
   ],
   "ubicado": [
@@ -8893,6 +8917,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title11",
       "art-136",
       "Artículo 136. Estacionamiento de bicicletas."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "ubicar": [
@@ -9629,6 +9659,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-78",
       "Artículo 78. Estructura orgánica de los departamentos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-21",
+      "Artículo 21. Asociación de municipios para la prestació"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-16",
+      "Artículo 16. Organización y sede."
     ]
   ],
   "ubicuidad": [
@@ -9819,6 +9861,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-100",
       "Artículo 100. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ]
 };

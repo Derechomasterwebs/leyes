@@ -402,5 +402,13 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "mthfr": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
   ]
 };

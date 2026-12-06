@@ -36487,6 +36487,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-47",
+      "Artículo 47. Sistemas de acceso."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-50",
+      "Artículo 50. Sistemas de selección."
     ]
   ],
   "variaran": [
@@ -40749,6 +40761,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-36",
       "Artículo 36. Elementos integrantes."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title28",
+      "art-90",
+      "Artículo 90. Creación de la Autoridad de Transporte Met"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title4",
+      "art-22",
+      "Artículo 22. Memoria anual."
     ]
   ],
   "valenciana": [
@@ -44463,6 +44487,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title4",
+      "art-23",
+      "Artículo 23. Informes especiales y extraordinarios."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-26",
+      "Artículo 26. Estatuto personal de la dirección de la ag"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-30",
+      "Artículo 30. Presupuesto y contabilidad."
     ]
   ],
   "valldigna": [
@@ -44803,6 +44857,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-71",
       "Artículo 71. Servicios con licencia."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
+      "Artículo segundo. Modificación de la Ley 12/2013, de 20"
     ]
   ],
   "valorarlo": [
@@ -50115,6 +50175,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-20",
       "Artículo 20. Variantes de trazado de instalaciones de t"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vaselina": [
@@ -52593,6 +52659,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "valorizable": [
@@ -54865,6 +54937,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "valorable": [
@@ -59255,6 +59333,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-195",
       "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "valles": [
@@ -61193,6 +61277,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vaga": [
@@ -61341,6 +61431,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-44",
       "Artículo 44. Bolsas de plástico y productos de plástico"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vaso": [
@@ -61445,6 +61541,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Instrucción."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "variada": [
@@ -63323,6 +63425,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-207",
       "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "valiosa": [
@@ -63639,6 +63747,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title28",
+      "art-90",
+      "Artículo 90. Creación de la Autoridad de Transporte Met"
     ]
   ],
   "vacas": [
@@ -65089,6 +65203,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "vacunadas": [
@@ -67135,6 +67261,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-59",
       "Artículo 59. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
     ]
   ],
   "valorizaran": [
@@ -67221,6 +67365,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vandellos": [
@@ -68037,6 +68193,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "valedora": [
@@ -68123,6 +68291,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "vasopresina": [
@@ -68441,6 +68615,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "vaselinas": [

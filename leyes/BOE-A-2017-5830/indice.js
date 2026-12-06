@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2017-5830 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2017-5830"] = {
+  "idBoe": "BOE-A-2017-5830",
+  "titulo": "Ley 5/2017, de 8 de mayo, de Cuentas Abiertas para la Administración de La Rioja.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20170508",
+  "fechaPublicacion": "20170526",
+  "fechaVigencia": "20170513",
+  "fechaActualizacionBoe": "20251219T194358Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ri/l/2017/05/08/5",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Cuentas abiertas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-5830/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Cuentas públicas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-5830/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Lugar de publicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-5830/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Formato.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-5830/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Régimen sancionador.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-5830/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Sistema de conciliación presupuestaria y bancaria.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-5830/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

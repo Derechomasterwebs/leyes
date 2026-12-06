@@ -178,5 +178,37 @@ window.BOE_SEARCH_SHARDS["sv"] = {
       "art-41",
       "Artículo 41. Tasa por servicios sanitarios."
     ]
+  ],
+  "svi": [
+    [
+      "BOE-A-2017-2420",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley y naturaleza jurídica de l"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y fines de la Agencia."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejecución de las funciones de la Agencia."
+    ]
   ]
 };

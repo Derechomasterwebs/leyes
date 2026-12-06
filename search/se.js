@@ -39987,6 +39987,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Organización."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "semana": [
@@ -46249,6 +46255,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "separados": [
@@ -48157,6 +48169,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-15",
       "Artículo 15. Relaciones con la ciudadanía."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
     ]
   ],
   "series": [
@@ -49673,6 +49691,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title6",
+      "art-30",
+      "Artículo 30. Salud y seguridad laboral."
     ]
   ],
   "secundarias": [
@@ -75239,6 +75263,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. El escudo de Aragón."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-13",
+      "Artículo 13. Sistema de gestión de la accesibilidad uni"
     ]
   ],
   "sello": [
@@ -95547,6 +95577,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-93",
       "Artículo 93. Alegaciones y trámite de audiencia."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-4",
+      "Artículo 4. La Oficina de Control Económico."
     ]
   ],
   "severa": [
@@ -95831,6 +95867,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-84",
+      "Artículo 84. Infracciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de situación de vulnerabilidad y"
     ]
   ],
   "senalarse": [
@@ -97005,6 +97059,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Acceso a instalaciones juveniles."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-58",
+      "Artículo 58. Coordinación entre los servicios sociales "
     ]
   ],
   "sensorial": [
@@ -98653,6 +98713,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title26",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "senalaran": [
@@ -99381,6 +99453,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-32",
       "Artículo 32. Paradas."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-55",
+      "Artículo 55. Movilidad."
     ]
   ],
   "serian": [
@@ -102103,6 +102181,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-106",
       "Artículo 106. Proyecto de escisión."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "semestralmente": [
@@ -105089,6 +105173,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-51",
       "Artículo 51. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-35",
+      "Artículo 35. Deporte, ocio y tiempo libre."
     ]
   ],
   "secretas": [
@@ -108786,6 +108882,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -116543,6 +116645,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sensoriales": [
@@ -117325,6 +117433,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "semovientes": [
@@ -122449,6 +122575,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-30",
       "Artículo 30. Consejo Riojano de Ciencia, Tecnología e I"
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title5",
+      "art-16",
+      "Artículo 16. Composición."
     ]
   ],
   "senoria": [
@@ -124377,6 +124509,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Circulación por espacios públicos."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Usos de los senderos."
     ]
   ],
   "sendos": [
@@ -125577,6 +125715,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-57",
       "Artículo 57. Compatibilidad con otras actividades."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-15",
+      "Artículo 15. Conflictos de intereses e incompatibilidad"
     ]
   ],
   "severidad": [
@@ -125687,6 +125831,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title12",
       "art-108",
       "Artículo 108. Causas de revisión del grado de dependenc"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "segreguen": [
@@ -125895,6 +126045,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de demarcaciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title15",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "segregarse": [
@@ -126617,6 +126773,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-35",
+      "Artículo 35. Deporte, ocio y tiempo libre."
     ]
   ],
   "senorios": [
@@ -127253,6 +127421,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-66",
       "Artículo 66. Actuaciones u omisiones infractoras."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-29",
+      "Artículo 29. Del nombramiento, principios, incompatibil"
     ]
   ],
   "sectorialmente": [
@@ -130237,6 +130411,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-22",
       "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "selecciones": [
@@ -131469,6 +131649,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones específicas de las personas p"
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "securities": [
@@ -136303,6 +136489,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-34",
+      "Artículo 34. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-35",
+      "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-44",
+      "Artículo 44. Documentación."
     ]
   ],
   "serias": [
@@ -140197,6 +140401,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
     ]
   ],
   "separarlos": [
@@ -140609,6 +140819,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-21",
       "Artículo 21. Prácticas comerciales agresivas y desleale"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sensato": [
@@ -140745,6 +140961,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15. Eutanasia."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a los cuidados paliativos integral"
     ]
   ],
   "sestra": [
@@ -143535,6 +143763,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-23",
       "Artículo 23. Fines y funciones del Consell de la Jovent"
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-6",
+      "Artículo 6. Objeto de las campañas."
     ]
   ],
   "semipresenciales": [
@@ -144257,6 +144491,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Estrategia andaluza para el impulso de la "
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title3",
+      "art-30",
+      "Artículo 30. Evaluación externa de políticas públicas."
     ]
   ],
   "semiperiodos": [
@@ -144559,6 +144799,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-37",
       "Artículo 37. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-40",
+      "Artículo 40. Orden público y privación de libertad."
     ]
   ],
   "separaciones": [
@@ -147911,6 +148169,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "septimos": [
@@ -149393,6 +149657,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-178",
       "Artículo 178. Intervención desde los servicios sociales"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a los cuidados paliativos integral"
     ]
   ],
   "separable": [
@@ -149431,6 +149701,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Artículo 3. Formatos y datos comunes de las recetas méd"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "sentandose": [
@@ -150483,6 +150759,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del programa de cribado neonatal "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "senalizando": [
@@ -151579,6 +151861,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas de acción positiva en el transport"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de accesibilidad en los espaci"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "semiautomatico": [
@@ -152675,6 +152969,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Tipología."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "senalandole": [
@@ -152842,6 +153142,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -153795,6 +154101,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos de productores y establecimiento"
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de productores y establecimiento"
     ]
   ],
   "semiconfinado": [
@@ -154299,6 +154617,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "sentiran": [
@@ -154693,6 +155017,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "secuenciacio": [
@@ -155961,6 +156291,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-13",
       "Artículo 13. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Usos de los senderos."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad y desarrollo normativo."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
     ]
   ],
   "semiequipadas": [
@@ -159657,6 +160017,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-49",
       "Artículo 49. Protección de las personas trans e interse"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
     ]
   ],
   "servirlos": [
@@ -160423,6 +160789,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "sectoricen": [
@@ -162785,6 +163157,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "septicemia": [
@@ -162793,6 +163177,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "septica": [
@@ -162825,6 +163215,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "secretora": [
@@ -163319,6 +163715,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-13",
       "Artículo 13. Modificaciones de trazado."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "servitud": [
@@ -164779,6 +165181,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
     ]
   ],
   "secundaran": [
@@ -165141,6 +165555,40 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, equipamiento y acreditación pr"
+    ]
+  ],
+  "segundera": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "servios": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

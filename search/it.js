@@ -3563,6 +3563,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-35",
       "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-20",
+      "Artículo 20. Campañas de prevención de enfermedades de "
     ]
   ],
   "itinerante": [
@@ -4183,6 +4189,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-3",
       "Artículo 3. Regulación de la actividad."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "items": [

@@ -9627,6 +9627,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "humeral": [
@@ -11337,6 +11343,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-51",
       "Artículo 51. Interdicción de la huelga."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-32",
+      "Artículo 32. Régimen estatutario."
     ]
   ],
   "huespedes": [
@@ -11937,6 +11949,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "humanitaria": [
@@ -13593,6 +13611,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-46",
       "Artículo 46. Solidaridad y cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-56",
+      "Artículo 56. Tarjeta de aparcamiento para personas con "
     ]
   ],
   "huevos": [
@@ -15251,6 +15275,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title10",
       "art-126-quater",
       "Artículo 126 quater. Contenido del Mecanismo de garantí"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "humanidad": [
@@ -15953,6 +15983,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-21",
       "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-4",
+      "Artículo 4. Sector público autonómico."
     ]
   ],
   "humedales": [
@@ -16471,6 +16507,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-37",
       "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "huerfanos": [
@@ -18095,6 +18143,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-14",
       "Artículo 14. Inventario del Patrimonio Natural del País"
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "huerfano": [
@@ -20873,6 +20927,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title13",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-84",
+      "Artículo 84. Infracciones."
     ]
   ],
   "hundimientos": [
@@ -21123,6 +21183,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "huertas": [
@@ -22851,6 +22923,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "huevo": [

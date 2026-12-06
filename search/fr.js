@@ -8705,6 +8705,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen sancionador derivado de plantacione"
     ]
   ],
   "francas": [
@@ -9581,6 +9587,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-66",
       "Artículo 66. Reglas de conducta."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title3",
+      "art-18",
+      "Artículo 18. De las infracciones."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title3",
+      "art-19",
+      "Artículo 19. Sanciones."
     ]
   ],
   "fraudes": [
@@ -19691,6 +19709,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "fraccionados": [
@@ -23967,6 +23997,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas para aliviar el endeudamiento deriv"
     ]
   ],
   "fraudulento": [
@@ -26462,6 +26498,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad medioambiental y garantía f"
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-5",
       "Artículo 5. Responsabilidad medioambiental y garantía f"
@@ -29267,6 +29309,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-43",
       "Artículo 43. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fringilidas": [
@@ -29644,6 +29692,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
     ],
     [
       "BOE-A-2019-7281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-10294",
       "title1",
       "art-3",
       "Artículo 3. Fines."
@@ -30447,6 +30501,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-35",
       "Artículo 35. Actuaciones y medidas de reparación y reco"
+    ],
+    [
+      "BOE-A-2017-8526",
+      "title1",
+      "articulo-unico-reparacion-juridica-de-las-victimas-del-franq",
+      "Artículo único. Reparación jurídica de las víctimas del"
     ]
   ],
   "franquistas": [
@@ -30847,6 +30907,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2017-8526",
+      "title1",
+      "articulo-unico-reparacion-juridica-de-las-victimas-del-franq",
+      "Artículo único. Reparación jurídica de las víctimas del"
     ]
   ],
   "fragiles": [
@@ -31552,6 +31618,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
@@ -32805,6 +32877,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "fraganti": [
@@ -32939,6 +33041,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "franquiciador": [
@@ -33681,6 +33795,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "frustrada": [
@@ -34158,6 +34278,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
   "fracturarse": [
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"

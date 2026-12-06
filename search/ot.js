@@ -4585,6 +4585,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-23",
+      "Artículo 23. Procedimiento de actuación."
     ]
   ],
   "otorgados": [
@@ -7153,6 +7159,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-18",
       "Artículo 18. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-19",
+      "Artículo 19. Acciones preventivas."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "otorgue": [
@@ -10697,6 +10715,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-22",
       "Artículo 22. Titular y conductor."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión y pérdida de las condiciones de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-22",
+      "Artículo 22. Cese de la actividad y caducidad de la lic"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorización para las instalaciones portát"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-52",
+      "Artículo 52. Modificación de la Ley 1/2007, de 12 de fe"
     ]
   ],
   "otorgaron": [
@@ -11517,6 +11565,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho a otorgar instrucciones previas."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-101",
+      "Artículo 101. Participación de la iniciativa social y p"
     ]
   ],
   "otorgandole": [
@@ -11771,6 +11825,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-87",
+      "Artículo 87. Requerimientos de la Administración autonó"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
+      "Artículo segundo. Modificación de la Ley 12/2013, de 20"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-24",
+      "Artículo 24. Suspensión."
     ]
   ],
   "otorgantes": [
@@ -15433,6 +15505,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento."
     ]
   ],
   "otorgaren": [
@@ -16395,6 +16473,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-36",
       "Artículo 36. De las operaciones de endeudamiento de las"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
     ]
   ],
   "otorgandoles": [

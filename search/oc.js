@@ -18597,6 +18597,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión Permanente de Inversiones."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-7",
+      "Artículo 7. Actividades compatibles."
     ]
   ],
   "ocurra": [
@@ -24559,6 +24565,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-27",
+      "Artículo 27. Uso y retirada del armamento."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title7",
+      "art-24",
+      "Artículo 24. Sanciones."
     ]
   ],
   "oculten": [
@@ -27195,6 +27213,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-47",
       "Artículo 47. Fomento del empleo."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-10",
+      "Artículo 10. Ingresos no computables de la unidad famil"
     ]
   ],
   "occitano": [
@@ -29411,6 +29465,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-19",
       "Artículo 19. Reglamento de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-23",
+      "Artículo 23. Recursos económicos."
     ]
   ],
   "octiesdecies": [
@@ -30299,6 +30359,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-24",
+      "Artículo 24. Uniformidad."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ocasionan": [
@@ -30385,6 +30457,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios y derechos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "ocupare": [
@@ -34337,6 +34415,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-35",
+      "Artículo 35. Declaración de situación de emergencia cat"
     ]
   ],
   "ocean": [
@@ -34605,6 +34689,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-10",
       "Artículo 10. Requisitos para su titularidad."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-15",
+      "Artículo 15. Seguro de responsabilidad."
     ]
   ],
   "ocupaba": [
@@ -36107,6 +36197,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-43",
       "Artículo 43. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "ocasionara": [
@@ -37927,6 +38029,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-39",
       "Artículo 39. La Comisión de la Memoria."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación de la cuantía de Renta Garan"
     ]
   ],
   "ocupandose": [
@@ -40299,6 +40407,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "ocupables": [
@@ -40333,6 +40453,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ocpp": [
@@ -40585,6 +40711,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "octreotido": [

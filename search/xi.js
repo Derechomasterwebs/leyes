@@ -2147,6 +2147,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-7",
       "Artículo 7. Acreditación de la condición de víctima de "
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-56",
+      "Artículo 56. Tarjeta de aparcamiento para personas con "
     ]
   ],
   "xiphias": [

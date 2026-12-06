@@ -199,6 +199,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "doce": [
@@ -8663,6 +8669,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-22",
       "Artículo 22. Importe de los créditos fiscales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "donaciones": [
@@ -15681,6 +15693,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Planes de ahorro y eficiencia energética: f"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas de acción positiva en la edificaci"
     ]
   ],
   "doctorado": [
@@ -16915,6 +16933,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "doctor": [
@@ -24239,6 +24263,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-2",
       "Artículo 2. Jornadas y horarios de trabajo."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-11-2006-de-22-de-dic",
+      "Artículo primero. Modificación de la Ley 11/2006, de 22"
     ]
   ],
   "domingo": [
@@ -24535,6 +24565,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title1",
+      "art-3",
+      "Artículo 3. Día Internacional de la Cataluña Exterior."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "domiciliario": [
@@ -27423,6 +27465,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-57",
       "Artículo 57. Régimen de protección del patrimonio cultu"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-31",
+      "Artículo 31. Régimen económico."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "dotada": [
@@ -28813,6 +28867,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a los cuidados paliativos integral"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "domestico": [
@@ -32207,6 +32285,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Potestad de autoorganización."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-9",
+      "Artículo 9. Planificación del hecho emigratorio."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-16",
+      "Artículo 16. Órganos de participación ciudadana."
     ]
   ],
   "documentar": [
@@ -34415,6 +34505,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-48",
       "Artículo 48. Contratación previa y supuestos especiales"
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación de los vehículos que prestan"
     ]
   ],
   "dolencia": [
@@ -35145,6 +35241,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitación horaria."
+    ],
+    [
+      "BOE-A-2017-2422",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de micromedidas de eficiencia energéti"
     ]
   ],
   "domiciliada": [
@@ -35993,6 +36095,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-37",
       "Artículo 37. Inicio de los servicios interurbanos de ta"
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
     ]
   ],
   "documentaran": [
@@ -42293,6 +42401,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsabilidad."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-19",
+      "Artículo 19. Sanciones aplicables a las cooperativas."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-20",
+      "Artículo 20. Sanciones aplicables a otros sujetos."
     ]
   ],
   "dotandola": [
@@ -42367,6 +42499,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-39",
       "Artículo 39. Plan de formación anual para la actividad "
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "documentarios": [
@@ -46527,6 +46665,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "domicilios": [
@@ -50169,6 +50313,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-35",
       "Artículo 35. Igualdad de oportunidades en la enseñanza "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-61",
+      "Artículo 61. Cooperación para el desarrollo profesional"
     ]
   ],
   "doctores": [
@@ -50441,6 +50591,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-36",
       "Artículo 36. De la oferta de empleo público u otro inst"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title20",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "doctoras": [
@@ -50799,6 +50955,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-47",
       "Artículo 47. Estatutos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-48",
+      "Artículo 48. Requisitos para el acceso."
     ]
   ],
   "domesticos": [
@@ -52533,6 +52695,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "donativo": [
@@ -52849,6 +53017,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Justificación de las donaciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "donataria": [
@@ -54421,6 +54595,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title3",
+      "art-18",
+      "Artículo 18. De las infracciones."
     ]
   ],
   "documentandose": [
@@ -56603,6 +56783,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-59",
       "Artículo 59. Conciliación en la función pública."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "donantes": [
@@ -60075,6 +60267,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Grandes instalaciones de ocio."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "dorado": [
@@ -60773,6 +60971,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-9",
       "Artículo 9. Estrategia gallega de acción exterior."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-46",
+      "Artículo 46. Distribución de competencias."
     ]
   ],
   "dops": [
@@ -61907,6 +62111,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "dop": [
@@ -64245,6 +64455,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-43",
       "Artículo 43. Parcelario."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "donada": [
@@ -66503,6 +66719,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-36",
       "Artículo 36. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "dona": [
@@ -67065,6 +67287,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Exigencias básicas de habitabilidad."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de accesibilidad en la edifica"
     ]
   ],
   "dosificadores": [
@@ -68413,6 +68641,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "docv": [
@@ -68435,6 +68669,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Período electoral."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title33",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "domiciliara": [

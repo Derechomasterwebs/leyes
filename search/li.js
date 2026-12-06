@@ -5851,6 +5851,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-47",
+      "Artículo 47. Estatuto del denunciante."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ],
   "libremente": [
@@ -17825,6 +17837,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicación de la resolución."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-24",
+      "Artículo 24. Potestades de la Agencia."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
     ]
   ],
   "libertades": [
@@ -22445,6 +22469,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-24",
       "Artículo 24. Educación Secundaria y Formación Profesion"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
     ]
   ],
   "ligados": [
@@ -23769,6 +23799,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47-bis",
+      "Artículo 47 Bis. Bases jurídicas para el tratamiento de"
     ]
   ],
   "limitada": [
@@ -30781,6 +30817,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-33",
       "Artículo 33. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-48",
+      "Artículo 48. Conceptos."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-8",
+      "Artículo 8. Conflicto de intereses."
     ]
   ],
   "licenciados": [
@@ -33021,6 +33069,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-100",
       "Artículo 100. Fusión de organismos públicos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "liquidado": [
@@ -38575,6 +38629,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-6",
+      "Artículo 6. Integración de la especificidad de los cata"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de los catalanes en el exterior."
     ]
   ],
   "linguistica": [
@@ -49387,6 +49459,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-16",
       "Artículo 16. Demás valores representativos de la partic"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-26",
+      "Artículo 26. Recuperación del valor de las participacio"
     ]
   ],
   "litigio": [
@@ -51967,6 +52045,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-37",
       "Artículo 37. Plataforma de licitación electrónica de la"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-8",
+      "Artículo 8. Confidencialidad."
     ]
   ],
   "licitadores": [
@@ -53339,6 +53423,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-35",
       "Artículo 35. Dedicación exclusiva al cargo."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-51",
+      "Artículo 51. Compatibilidad con actividades privadas."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-7",
+      "Artículo 7. Actividades compatibles."
     ]
   ],
   "litigiosas": [
@@ -53647,6 +53743,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-50",
       "Artículo 50. Consejo para la promoción de la Accesibili"
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-16",
+      "Artículo 16. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title9",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución de conflictos."
     ]
   ],
   "licitadoras": [
@@ -54039,6 +54153,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporación de cláusulas de responsabili"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title13",
+      "art-76",
+      "Artículo 76. Contratación pública."
     ]
   ],
   "licite": [
@@ -55071,6 +55191,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "licitante": [
@@ -55297,6 +55435,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-25",
       "Artículo 25. Contratación pública."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title13",
+      "art-76",
+      "Artículo 76. Contratación pública."
     ]
   ],
   "liberatorios": [
@@ -56709,6 +56853,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "libranzas": [
@@ -62017,6 +62167,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-15",
       "Artículo 15. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "liquidadas": [
@@ -66599,6 +66755,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-45",
       "Artículo 45. Derecho de voto."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "liberacion": [
@@ -69277,6 +69439,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-59",
       "Artículo 59. Procedimiento de pago y compensación de de"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y objeto."
     ]
   ],
   "liberado": [
@@ -71703,6 +71871,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "limpias": [
@@ -72781,6 +72955,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
     ]
   ],
   "ligas": [
@@ -74191,6 +74371,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-29",
+      "Artículo 29. Grupos de clasificación y titulación."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-16",
+      "Artículo 16. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-17",
+      "Artículo 17. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-30",
+      "Artículo 30. Equipos profesionales de servicios sociale"
     ]
   ],
   "liquidan": [
@@ -74669,6 +74879,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-68",
       "Artículo 68. Aportaciones voluntarias."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "liquidable": [
@@ -81325,6 +81541,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "licuado": [
@@ -83043,6 +83265,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-15",
       "Artículo 15. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "limitadores": [
@@ -83093,6 +83321,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-146",
       "Artículo 146. Cuotas."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "line": [
@@ -84211,6 +84445,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-27",
       "Artículo 27. Modificación de la disposición adicional o"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de intervención administrativa."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "liberaliza": [
@@ -85315,6 +85561,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title2",
+      "art-2",
+      "Artículo 2. Titulares del derecho."
     ]
   ],
   "licenciatario": [
@@ -86151,6 +86415,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-47",
       "Artículo 47. Estatutos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del derecho a la salud física, "
     ]
   ],
   "libranza": [
@@ -86807,6 +87077,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9",
       "Artículo 9. Procesos electorales, consultas y referéndu"
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-8",
+      "Artículo 8. Procesos electorales y de referéndum."
     ]
   ],
   "liderados": [
@@ -89143,6 +89419,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-51",
       "Artículo 51. Expedición de las órdenes de pago."
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación de los vehículos que prestan"
     ]
   ],
   "liquidativa": [
@@ -96231,6 +96513,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "linfoma": [
@@ -96239,6 +96527,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "linfaticos": [
@@ -96247,6 +96541,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "like": [
@@ -96331,6 +96631,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "linfatico": [
@@ -96927,6 +97233,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto."
+    ]
+  ],
+  "linfoblastica": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

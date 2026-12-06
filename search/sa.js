@@ -13265,6 +13265,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-34",
       "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title3",
+      "art-18",
+      "Artículo 18. De las infracciones."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-27",
+      "Artículo 27. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-29",
+      "Artículo 29. Infracciones muy graves."
     ]
   ],
   "salido": [
@@ -20662,6 +20686,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
     ],
     [
       "BOE-A-2019-7281",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-10294",
       "title1",
       "art-5",
       "Artículo 5. Ámbito objetivo de aplicación."
@@ -32505,6 +32535,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-16",
+      "Artículo 16. Inspección y órganos competentes en materi"
     ]
   ],
   "satisfaga": [
@@ -36271,6 +36307,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines de semana."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "sancionadores": [
@@ -38815,6 +38857,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title14",
       "art-49",
       "Artículo 49. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-19",
+      "Artículo 19. Sanciones aplicables a las cooperativas."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title6",
+      "art-23",
+      "Artículo 23. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-56",
+      "Artículo 56. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-130",
+      "Artículo 130. Sanciones."
     ]
   ],
   "satisfactoria": [
@@ -44071,6 +44137,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-57",
+      "Artículo 57. Registros de actividades y de bienes y der"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-35",
+      "Artículo 35. Atención a las urgencias y emergencias soc"
     ]
   ],
   "satisfacerla": [
@@ -46871,6 +46955,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-17",
+      "Artículo 17. Atención infantil temprana."
     ]
   ],
   "satisfactoriamente": [
@@ -47859,6 +47949,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "satisfagan": [
@@ -49659,6 +49755,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico de las fundaciones pública"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "sanatorios": [
@@ -51143,6 +51245,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-54",
+      "Artículo 54. Uso preferente de alojamientos y espacios "
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "sabia": [
@@ -53285,6 +53405,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Creación del Consejo Asesor de la Música d"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "salvoconductos": [
@@ -55501,6 +55627,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 3/1990, de 29 de ju"
     ]
   ],
   "sancione": [
@@ -58731,6 +58869,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-19",
       "Artículo 19. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title3",
+      "art-18",
+      "Artículo 18. De las infracciones."
     ]
   ],
   "salvado": [
@@ -59105,6 +59249,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-22",
       "Artículo 22. Impugnación de los acuerdos de la asamblea"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del control económico interno."
     ]
   ],
   "saneen": [
@@ -61967,6 +62117,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-52",
       "Artículo 52. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
     ]
   ],
   "sad": [
@@ -62227,6 +62383,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-40",
       "Artículo 40. Provisión de los puestos de personal direc"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-24",
+      "Artículo 24. Informes de fiscalización."
     ]
   ],
   "sancionarla": [
@@ -64267,6 +64429,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "sanciona": [
@@ -64413,6 +64581,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-42",
       "Artículo 42. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-19",
+      "Artículo 19. Sanciones aplicables a las cooperativas."
     ]
   ],
   "sabe": [
@@ -66063,6 +66243,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-59",
       "Artículo 59. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-19",
+      "Artículo 19. Sanciones aplicables a las cooperativas."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-73",
+      "Artículo 73. Sanciones aplicables."
     ]
   ],
   "sanos": [
@@ -66537,6 +66729,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Valores y finalidades."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones derivadas del nombramiento."
     ]
   ],
   "satisfactorias": [
@@ -66671,6 +66869,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-18",
       "Artículo 18. Titularidad y ejercicio de las competencia"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "salvando": [
@@ -71453,6 +71663,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title1",
+      "art-3",
+      "Artículo 3. Día Internacional de la Cataluña Exterior."
     ]
   ],
   "sahagun": [
@@ -73665,6 +73881,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "sangonera": [
@@ -75813,6 +76035,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "sazonadores": [
@@ -76737,6 +76965,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-141",
       "Artículo 141. Socios, actividad cooperativizada y objet"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 3/2003, de 3 de mar"
     ]
   ],
   "salda": [
@@ -79413,6 +79647,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-77",
       "Artículo 77. Sanciones."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-73",
+      "Artículo 73. Sanciones aplicables."
     ]
   ],
   "santuarios": [
@@ -80483,6 +80723,46 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-15",
       "Artículo 15. Conservación de los datos generados por la"
+    ]
+  ],
+  "sanabria": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "sabedora": [
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ]
 };

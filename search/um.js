@@ -2049,6 +2049,18 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title5",
       "art-50-ter",
       "Artículo 50 ter. Donación y trasplantes."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "umbilicales": [

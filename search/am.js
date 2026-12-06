@@ -13777,6 +13777,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-48",
+      "Artículo 48. Conceptos."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-8",
+      "Artículo 8. Conflicto de intereses."
     ]
   ],
   "ampliables": [
@@ -15119,6 +15131,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-32",
       "Artículo 32. Autorización de eventos deportivos."
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro electrónico de comunicaciones de l"
     ]
   ],
   "ampliaciones": [
@@ -17971,6 +17989,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
     ]
   ],
   "ampliarse": [
@@ -26519,6 +26543,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Entidades colaboradoras en la gestión de la"
+    ],
+    [
+      "BOE-A-2017-8524",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "amparado": [
@@ -31503,6 +31539,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-35",
       "Artículo 35. Actuaciones y medidas de reparación y reco"
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "amparen": [
@@ -43135,6 +43177,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas excepcionales en materia de contrat"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "amarillas": [
@@ -43563,6 +43611,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-86",
       "Artículo 86. Requisitos básicos de calidad a los que se"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "ambientacion": [
@@ -43595,6 +43649,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-19",
       "Artículo 19. Ambientación y amenización musical."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "amueblada": [
@@ -45531,6 +45591,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "amc": [
@@ -45771,6 +45837,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ampliarla": [
@@ -46457,6 +46529,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-12",
       "Artículo 12. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas para aliviar el endeudamiento deriv"
     ]
   ],
   "amamantar": [
@@ -46831,6 +46909,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-35",
       "Artículo 35. Principio de coeducación, planes y conteni"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "amenazantes": [
@@ -46967,6 +47051,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "am0409": [
@@ -47313,6 +47403,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "amniotica": [
@@ -47349,6 +47445,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-19",
       "Artículo 19. Ambientación y amenización musical."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen general de declaraciones responsab"
     ]
   ],
   "amenazadora": [
@@ -47473,6 +47575,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-70",
+      "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "ampararle": [
@@ -47957,6 +48071,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Colegiación."
+    ]
+  ],
+  "aml1": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

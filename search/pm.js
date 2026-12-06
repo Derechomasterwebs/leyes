@@ -470,5 +470,13 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "art-57-ter",
       "Artículo 57 ter. Resolución de mutuo acuerdo de contrat"
     ]
+  ],
+  "pml": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
   ]
 };

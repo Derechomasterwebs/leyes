@@ -1473,6 +1473,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-18",
       "Artículo 18. Responsabilidad y obligaciones de las pers"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "ilegal": [
@@ -4579,6 +4585,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-21",
       "Artículo 21. Derechos y deberes electorales."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del control económico interno."
     ]
   ],
   "ilimitada": [
@@ -4809,6 +4821,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-92",
       "Artículo 92. Transformación de otras sociedades en soci"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para el ejercicio del derecho de ac"
     ]
   ],
   "ilegalidades": [
@@ -9133,6 +9151,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-116",
       "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y funciones"
     ]
   ],
   "ilimitado": [
@@ -10691,6 +10715,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "iliocavografia": [
@@ -10707,6 +10737,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ilegalizable": [

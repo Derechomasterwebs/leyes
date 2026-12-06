@@ -56323,6 +56323,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-40",
+      "Artículo 40. Protección de la infancia y de la adolesce"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "finalizara": [
@@ -66299,6 +66311,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-20",
       "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title2",
+      "art-3",
+      "Artículo 3. Toma de posesión."
     ]
   ],
   "financieramente": [
@@ -70587,6 +70611,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-55",
       "Artículo 55. La Intervención General."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-24",
+      "Artículo 24. Informes de fiscalización."
     ]
   ],
   "fiscalizadora": [
@@ -77023,6 +77053,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones en materia de publicidad activ"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-10",
+      "Artículo 10. Programas anuales de actuación estadística"
     ]
   ],
   "finalizados": [
@@ -89329,6 +89365,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "filantropico": [
@@ -96535,6 +96577,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-24",
       "Artículo 24. La gerencia."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentación de las operaciones con soci"
     ]
   ],
   "fiscalice": [
@@ -97559,6 +97607,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-39",
       "Artículo 39. Horario de los espectáculos públicos y act"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-27",
+      "Artículo 27. Horario de los espectáculos públicos y act"
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title4",
+      "art-12",
+      "Artículo 12. Cese."
     ]
   ],
   "fijase": [
@@ -100623,6 +100683,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-20",
       "Artículo 20. Publicación y remisión."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "fiscalizaciones": [
@@ -100893,6 +100959,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-37",
       "Artículo 37. Sistema de alerta temprana en garantía de "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fibras": [
@@ -102725,6 +102797,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-23",
       "Artículo 23. Procedimiento para la declaración de adecu"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "filtrado": [
@@ -103299,6 +103383,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-32",
       "Artículo 32. Divulgación, educación y formación."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title4",
+      "art-25",
+      "Artículo 25. Publicidad de los servicios deportivos."
     ]
   ],
   "fitogeneticos": [
@@ -104529,6 +104619,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación de los servicios de asesoramie"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-113",
+      "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title6",
+      "art-115",
+      "Artículo 115. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-10",
+      "Artículo 10. Ingresos no computables de la unidad famil"
     ]
   ],
   "fisionables": [
@@ -105091,6 +105199,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "fideicomisos": [
@@ -109833,6 +109947,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Aislamiento y cuarentena."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title3",
+      "art-18",
+      "Artículo 18. De las infracciones."
     ]
   ],
   "fiduciaria": [
@@ -110809,6 +110929,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-36",
       "Artículo 36. Derecho real de retracto."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "fijare": [
@@ -114421,6 +114547,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "figurare": [
@@ -115053,6 +115185,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-36",
       "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title3",
+      "art-18",
+      "Artículo 18. De las infracciones."
     ]
   ],
   "fisible": [
@@ -115339,6 +115477,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Deberes en relación con los servicios socia"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas usuarias de l"
     ]
   ],
   "fitoplancton": [
@@ -116039,6 +116183,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "fish": [
@@ -116071,6 +116221,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fibrinolisis": [
@@ -116079,6 +116235,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fiducial": [
@@ -116095,6 +116257,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fibrosopio": [
@@ -116111,6 +116279,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fiv": [
@@ -116643,6 +116817,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-56",
       "Artículo 56. Inspección."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
     ]
   ],
   "filmados": [
@@ -116777,6 +116957,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "fiction": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

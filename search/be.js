@@ -7169,6 +7169,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-35",
       "Artículo 35. Dedicación exclusiva al cargo."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-51",
+      "Artículo 51. Compatibilidad con actividades privadas."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title2",
+      "art-15",
+      "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-7",
+      "Artículo 7. Actividades compatibles."
     ]
   ],
   "benefico": [
@@ -13687,6 +13705,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-6",
+      "Artículo 6. Integración de la especificidad de los cata"
     ]
   ],
   "benefician": [
@@ -14529,6 +14559,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-43",
       "Artículo 43. Delimitación, alteración y mejora geométri"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "beneficiadas": [
@@ -16257,6 +16293,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-6",
       "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "belicismo": [
@@ -16887,6 +16929,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title14",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-61",
+      "Artículo 61. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-54",
+      "Artículo 54. Sanciones pecuniarias."
     ]
   ],
   "beneficiosas": [
@@ -17893,6 +17947,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-30",
       "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
     ]
   ],
   "betillas": [
@@ -19861,6 +19921,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-15",
       "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
     ]
   ],
   "beps": [
@@ -21279,6 +21345,22 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-11",
       "Artículo 11. Categorías de protección del patrimonio cu"
+    ]
+  ],
+  "beneficiarles": [
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ]
+  ],
+  "beneficiando": [
+    [
+      "BOE-A-2016-11670",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de medidas de eficiencia energética."
     ]
   ]
 };

@@ -16025,6 +16025,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-31",
       "Artículo 31. Expulsión."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-48",
+      "Artículo 48. Conceptos."
     ]
   ],
   "afiliado": [
@@ -17559,6 +17565,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title13",
       "art-90",
       "Artículo 90. Afectación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title6",
+      "art-122",
+      "Artículo 122. Exigibilidad de las aportaciones a las pe"
     ]
   ],
   "afiliados": [
@@ -18595,6 +18607,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-3",
+      "Artículo 3. Derechos."
     ]
   ],
   "afronta": [
@@ -20987,6 +21005,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de situación de vulnerabilidad y"
     ]
   ],
   "afloren": [
@@ -21381,6 +21417,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-13",
       "Artículo 13. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias de los entes locales."
     ]
   ],
   "afectarlo": [
@@ -21915,6 +21957,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios generales de planificación."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-44",
+      "Artículo 44. Inspección ambiental."
     ]
   ],
   "afectividad": [
@@ -23539,6 +23587,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "afirmada": [
@@ -26247,6 +26301,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-118",
       "Artículo 118. Libertad sindical."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos específicos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-36",
+      "Artículo 36. Derechos sindicales."
     ]
   ],
   "afrontarse": [
@@ -29201,6 +29267,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-70",
+      "Artículo 70. Infracciones graves."
     ]
   ],
   "afianzar": [
@@ -30871,6 +30943,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de la Actividad Física y el Deporte e"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de la diversidad familiar."
     ]
   ],
   "afianzando": [
@@ -30959,6 +31043,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-114",
       "Artículo 114. Funciones."
+    ],
+    [
+      "BOE-A-2017-8524",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de la asistencia sanitaria."
     ]
   ],
   "africa": [
@@ -32979,6 +33069,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-38",
       "Artículo 38. Infracciones."
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title2",
+      "art-4",
+      "Artículo 4. Ayuda en el pago de la factura del consumo "
     ]
   ],
   "afectarlas": [
@@ -34031,6 +34127,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "afec": [
@@ -34245,6 +34353,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-42",
       "Artículo 42. Municipios."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-32",
+      "Artículo 32. Asignación de la dirección y coordinación "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "afirmandolo": [

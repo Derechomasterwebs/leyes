@@ -1929,6 +1929,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ahogo": [

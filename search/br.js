@@ -3447,6 +3447,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-32",
       "Artículo 32. Consejo de la Unión Europea."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-4",
+      "Artículo 4. Sector público autonómico."
     ]
   ],
   "brevedad": [
@@ -8163,6 +8169,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-54",
       "Artículo 54. Mediación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-7",
+      "Artículo 7. Lengua de signos española, braille y medios"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación e identificación de perros de "
     ]
   ],
   "brea": [
@@ -8743,6 +8773,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
     ]
   ],
   "bromo": [
@@ -9115,6 +9151,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
     ]
   ],
   "brucella": [
@@ -10555,6 +10597,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "bronquiolitis": [
@@ -10563,6 +10611,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "bronquitis": [
@@ -10859,6 +10913,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "braf": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

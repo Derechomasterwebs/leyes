@@ -21757,6 +21757,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-59",
       "Artículo 59. Reparación de daños y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "publicitarias": [
@@ -22629,6 +22635,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-10",
+      "Artículo 10. Informe y evaluación anual."
     ]
   ],
   "publicara": [
@@ -26385,6 +26397,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorización para las instalaciones portát"
     ]
   ],
   "publicado": [
@@ -29903,6 +29921,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-31",
       "Artículo 31. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-5",
+      "Artículo 5. Soportes."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-10",
+      "Artículo 10. Informe y evaluación anual."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "pura": [
@@ -30421,6 +30457,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "puntual": [
@@ -32551,6 +32593,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-67",
+      "Artículo 67. Faltas leves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-24",
+      "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
     ]
   ],
   "publicandose": [
@@ -41309,6 +41363,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-64",
       "Artículo 64. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-62",
+      "Artículo 62. Medidas provisionales."
     ]
   ],
   "publicandolos": [
@@ -41709,6 +41769,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-16",
       "Artículo 16. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
     ]
   ],
   "puentes": [
@@ -43875,6 +43941,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title36",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "puros": [
@@ -49929,6 +50019,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-24",
       "Artículo 24. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "publicitadas": [
@@ -50167,6 +50263,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-41",
       "Artículo 41. Promoción interna."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-17",
+      "Artículo 17. Atención infantil temprana."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-10",
+      "Artículo 10. Preparadora Física/Preparador Físico."
     ]
   ],
   "puntales": [
@@ -52483,6 +52591,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-15",
       "Artículo 15. Lugares en los que se restringe el consumo"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-13",
+      "Artículo 13. Municipios."
     ]
   ],
   "puntuaciones": [
@@ -54855,6 +54969,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-21",
+      "Artículo 21. Consentimiento."
     ]
   ],
   "purines": [
@@ -55927,6 +56053,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-40",
+      "Artículo 40. Protección de la infancia y de la adolesce"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "publicitarse": [
@@ -56523,6 +56661,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pua": [
@@ -57697,6 +57847,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "puncion": [
@@ -57705,6 +57861,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pulsioximetria": [

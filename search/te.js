@@ -35645,6 +35645,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "templada": [
@@ -38747,6 +38753,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-37",
       "Artículo 37. Modificación de la ley 6/2004, de 28 de di"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "terminales": [
@@ -43157,6 +43169,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-50",
+      "Artículo 50. Sistemas de selección."
     ]
   ],
   "teorica": [
@@ -47251,6 +47269,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos derivados del reconocimiento de as"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-34",
+      "Artículo 34. Promoción de una cultura inclusiva."
     ]
   ],
   "tenido": [
@@ -54173,6 +54197,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-47",
       "Artículo 47. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title18",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "temas": [
@@ -61503,6 +61533,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-18",
       "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-40",
+      "Artículo 40. Recogida y tratamiento de datos."
     ]
   ],
   "terminando": [
@@ -68651,6 +68687,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-6",
+      "Artículo 6. Sujetos especialmente obligados."
     ]
   ],
   "tenerse": [
@@ -70397,6 +70439,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Plazo máximo para notificar la resolución e"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-40",
+      "Artículo 40. Recogida y tratamiento de datos."
     ]
   ],
   "telematicamente": [
@@ -86853,6 +86901,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-11",
       "Artículo 11. Consolidación del sistema de préstamo."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-69",
+      "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-70",
+      "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "teleasistencia": [
@@ -87167,6 +87233,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-33",
       "Artículo 33. Servicios sociales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-42",
+      "Artículo 42. Prestaciones garantizadas."
     ]
   ],
   "teatros": [
@@ -89295,6 +89373,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-16",
+      "Artículo 16. Normas para el ejercicio del derecho de ac"
     ]
   ],
   "terminal": [
@@ -90173,6 +90257,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la administración de la sedación"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a los cuidados paliativos integral"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes de los profesionales sanitarios en"
     ]
   ],
   "teu": [
@@ -90779,6 +90887,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-24",
       "Artículo 24. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-46",
+      "Artículo 46. Distribución de competencias."
     ]
   ],
   "termalismo": [
@@ -96799,6 +96913,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
     ]
   ],
   "telegrafos": [
@@ -99103,6 +99223,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-21",
       "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-4",
+      "Artículo 4. Sector público autonómico."
     ]
   ],
   "tendente": [
@@ -99933,6 +100059,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
     ]
   ],
   "terrenales": [
@@ -101797,6 +101929,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-24",
       "Artículo 24. Prohibición de publicidad directa, indirec"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos de actividad estadística."
     ]
   ],
   "tensiones": [
@@ -102799,6 +102943,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-28",
       "Artículo 28. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title3",
+      "art-6",
+      "Artículo 6. Operaciones estadísticas."
     ]
   ],
   "tenian": [
@@ -105825,6 +105975,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-2-2",
       "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-38",
+      "Artículo 38. Centro de Coordinación de Emergencias de E"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-39",
+      "Artículo 39. Servicio de atención de llamadas de emerge"
     ]
   ],
   "temeraria": [
@@ -108459,6 +108621,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "tensionado": [
@@ -116991,6 +117159,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-64",
       "Artículo 64. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "tenerife": [
@@ -118181,6 +118355,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas del sistema educativo público de A"
     ]
   ],
   "temporalizacion": [
@@ -119495,6 +119675,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-21",
       "Artículo 21. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-16",
+      "Artículo 16. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "tecnologos": [
@@ -123727,6 +123931,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "terremoto": [
@@ -126149,6 +126365,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Contratación pública."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición, designación y funcionamiento d"
     ]
   ],
   "temporeros": [
@@ -128157,6 +128385,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "tensores": [
@@ -129929,6 +130187,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-30",
       "Artículo 30. Inversión de la carga de la prueba."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-53",
+      "Artículo 53. El concurso."
     ]
   ],
   "tentaderos": [
@@ -130179,6 +130443,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-35",
       "Artículo 35. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "tesi": [
@@ -131325,6 +131595,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-26",
       "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "tei": [
@@ -132349,6 +132625,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "tendinosa": [
@@ -132357,6 +132639,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "tens": [
@@ -132739,6 +133027,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-62",
       "Artículo 62. Vivienda sobreocupada."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de accesibilidad en la edifica"
     ]
   ],
   "tendiente": [
@@ -132787,6 +133081,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-44",
       "Artículo 44. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-45",
+      "Artículo 45. Definición de denunciante."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ],
   "terrazgo": [
@@ -133077,6 +133383,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2017-7175",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
     ]
   ],
   "temporeras": [
@@ -133303,6 +133621,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "tejedas": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "tel": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

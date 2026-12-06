@@ -301,6 +301,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title3",
       "art-29",
       "Artículo 29. Centros de investigación científica y tecn"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición, designación y funcionamiento d"
     ]
   ],
   "csp": [

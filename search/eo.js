@@ -433,6 +433,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "eolicidad": [

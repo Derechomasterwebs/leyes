@@ -1233,6 +1233,18 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title4",
       "art-19",
       "Artículo 19. Apoyo al desarrollo rural desde los Fondos"
+    ],
+    [
+      "BOE-A-2017-2422",
+      "title3",
+      "art-10",
+      "Artículo 10. Financiación de los planes de micromedidas"
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title3",
+      "art-10",
+      "Artículo 10. Financiación de los planes de medidas de m"
     ]
   ],
   "eibar": [

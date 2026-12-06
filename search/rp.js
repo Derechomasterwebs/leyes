@@ -1671,6 +1671,12 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title5",
       "art-90",
       "Artículo 90. Comisiones para el personal docente con fu"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title28",
+      "art-90",
+      "Artículo 90. Creación de la Autoridad de Transporte Met"
     ]
   ],
   "rpl": [

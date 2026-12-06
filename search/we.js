@@ -1137,6 +1137,18 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title1",
       "art-96",
       "Artículo 96. El acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-47",
+      "Artículo 47. Sistemas de acceso."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-25",
+      "Artículo 25. Adición del artículo 22 bis a la Ley 23/19"
     ]
   ],
   "western": [

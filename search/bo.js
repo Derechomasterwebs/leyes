@@ -10071,6 +10071,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-141",
       "Artículo 141. Socios, actividad cooperativizada y objet"
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "botanica": [
@@ -10957,6 +10963,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-56",
       "Artículo 56. Inicio."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "borrara": [
@@ -15321,6 +15333,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-56",
       "Artículo 56. Red de sendas litorales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "bombas": [
@@ -16199,6 +16217,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-9",
       "Artículo 9. Uso de mascarillas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "bombeos": [
@@ -19893,6 +19917,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-53",
       "Artículo 53. Base imponible."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-11",
+      "Artículo 11. Tipo de gravamen aplicable en los juegos d"
     ]
   ],
   "bocadillos": [
@@ -24037,6 +24079,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "bordetella": [
@@ -24499,6 +24547,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-10",
       "Artículo 10. Organización comarcal. Órganos."
+    ]
+  ],
+  "bonotaxis": [
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-49",
+      "Artículo 49. Medios de transporte público."
     ]
   ]
 };

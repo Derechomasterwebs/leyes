@@ -4973,6 +4973,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-50",
       "Artículo 50. Condiciones de otorgamiento de autorizacio"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-87",
+      "Artículo 87."
     ]
   ],
   "bancarios": [
@@ -5785,6 +5791,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias de organización académica."
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación."
     ]
   ],
   "baja": [
@@ -19739,6 +19751,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bajas": [
@@ -23159,6 +23177,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "bancaria": [
@@ -26727,6 +26757,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "basa": [
@@ -37411,6 +37447,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-33",
       "Artículo 33. Centro de Innovación y Desarrollo Educativ"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-29",
+      "Artículo 29. Grupos de clasificación y titulación."
     ]
   ],
   "bachillerato": [
@@ -39915,6 +39957,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-60",
       "Artículo 60. Participación de la Diputación Provincial "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-29",
+      "Artículo 29. Centro de servicios sociales comunitarios."
     ]
   ],
   "barrio": [
@@ -42409,6 +42457,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-37",
+      "Artículo 37. Ámbito."
     ]
   ],
   "baile": [
@@ -42657,6 +42711,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-18",
       "Artículo 18. Limitaciones al acceso de la infancia y ad"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-40",
+      "Artículo 40. Protección de la infancia y de la adolesce"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "bajos": [
@@ -43563,6 +43629,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "barracas": [
@@ -50761,6 +50833,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "batiduras": [
@@ -52143,6 +52221,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "bacteriano": [
@@ -54673,6 +54757,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-124",
       "Artículo 124. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "batimetricos": [
@@ -54968,6 +55058,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
     ],
     [
       "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10294",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -55451,6 +55547,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "bacteriostaticos": [

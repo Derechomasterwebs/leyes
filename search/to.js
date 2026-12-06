@@ -607,6 +607,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-23",
       "Artículo 23. La secretaría."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones de la Vicepresidencia Ejecutiva."
     ]
   ],
   "totalidad": [
@@ -6773,6 +6779,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "toracico": [
@@ -6799,6 +6817,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "tolerancia": [
@@ -9237,6 +9267,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-7",
       "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title11",
+      "art-65",
+      "Artículo 65. Derechos y garantías de las personas con d"
     ]
   ],
   "tomo": [
@@ -21863,6 +21899,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "torres": [
@@ -22233,6 +22275,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "tormentas": [
@@ -24673,6 +24721,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "totalizacion": [
@@ -28147,6 +28207,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Igualdad efectiva de mujeres y de hombres."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-113",
+      "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
     ]
   ],
   "torre": [
@@ -28911,6 +28983,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-124",
       "Artículo 124. Derechos y deberes de las personas o fami"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-54",
+      "Artículo 54. Compensación económica tras el cese por ap"
     ]
   ],
   "torrejon": [
@@ -29421,6 +29499,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-54",
       "Artículo 54. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-75",
+      "Artículo 75. Responsables."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-49",
+      "Artículo 49. Sujetos responsables."
     ]
   ],
   "tomate": [
@@ -31823,6 +31913,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-57",
       "Artículo 57. Pago."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tipo de gravamen aplicable en los juegos d"
     ]
   ],
   "torremolinos": [
@@ -33345,6 +33471,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "tomates": [
@@ -33707,6 +33839,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "tostones": [
@@ -34235,6 +34373,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-109",
       "Artículo 109. Cuota."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "toxicodependencia": [
@@ -34781,6 +34925,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Normas especiales para el cálculo de las pe"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipo de gravamen aplicable a los juegos me"
     ]
   ],
   "tornillos": [
@@ -35573,6 +35729,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "torica": [
@@ -35971,6 +36133,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "toracoscopia": [
@@ -35987,6 +36155,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "toluidina": [

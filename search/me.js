@@ -41833,6 +41833,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-24",
       "Artículo 24. Garantía."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades de venta local."
     ]
   ],
   "mensajes": [
@@ -45541,6 +45553,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-21",
       "Artículo 21. Deportistas de alto rendimiento y practica"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-67",
+      "Artículo 67. Faltas leves en el ámbito docente."
     ]
   ],
   "mediacion": [
@@ -55673,6 +55691,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Reposición de marras."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-17",
+      "Artículo 17. Servicio Vasco de Meteorología."
     ]
   ],
   "mesas": [
@@ -64577,6 +64601,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-146",
       "Artículo 146. Cuotas."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "meteorologica": [
@@ -65933,6 +65963,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-14",
       "Artículo 14. Escalas de los cuerpos especiales."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-17",
+      "Artículo 17. Servicio Vasco de Meteorología."
     ]
   ],
   "medido": [
@@ -71005,6 +71041,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de accesibilidad en la edifica"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de accesibilidad en los espaci"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad"
     ]
   ],
   "meramente": [
@@ -74063,6 +74123,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-7",
       "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-5",
+      "Artículo 5. Soportes."
     ]
   ],
   "mediciones": [
@@ -76801,6 +76867,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-37",
+      "Artículo 37. Régimen jurídico del Registro."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title6",
+      "art-23",
+      "Artículo 23. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-79",
+      "Artículo 79. Reparación de perjuicios derivados de la i"
     ]
   ],
   "mencionar": [
@@ -85637,6 +85727,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-98",
       "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "metodologica": [
@@ -86667,6 +86763,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-24",
       "Artículo 24. Garantías de los derechos de los pacientes"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-16",
+      "Artículo 16. Sobre las garantías para el efectivo respe"
     ]
   ],
   "mensaje": [
@@ -87299,6 +87401,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de los medios de difusión."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "mencione": [
@@ -92837,6 +92945,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "medioambiente": [
@@ -95541,6 +95655,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-44",
       "Artículo 44. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-46",
+      "Artículo 46. Espacios públicos urbanizados y edificacio"
     ]
   ],
   "metropolitano": [
@@ -96041,6 +96161,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-23",
       "Artículo 23. Ordenación del territorio."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title28",
+      "art-90",
+      "Artículo 90. Creación de la Autoridad de Transporte Met"
     ]
   ],
   "metas": [
@@ -98761,6 +98887,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de juven"
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos específicos."
     ]
   ],
   "medicas": [
@@ -101099,6 +101231,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-39",
       "Artículo 39. Aspectos generales."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "mediata": [
@@ -101319,6 +101457,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de aprendizaje a lo largo de la "
+    ],
+    [
+      "BOE-A-2017-2422",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de micromedidas de eficiencia energéti"
     ]
   ],
   "metilico": [
@@ -102987,6 +103131,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "metal": [
@@ -106293,6 +106443,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Usos domésticos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "mec": [
@@ -107445,6 +107601,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-39",
       "Artículo 39. Elementos fundamentales."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-21",
+      "Artículo 21. Adición del artículo 10 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-24",
+      "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
     ]
   ],
   "mecu": [
@@ -107624,6 +107792,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -107847,6 +108021,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "menopausia": [
@@ -108645,6 +108825,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-21",
       "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "metrologica": [
@@ -108967,6 +109153,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias comunes de las administracione"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "mejorarse": [
@@ -110959,6 +111151,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Autorización de ámbito urbano."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title28",
+      "art-90",
+      "Artículo 90. Creación de la Autoridad de Transporte Met"
     ]
   ],
   "mejilloneras": [
@@ -111449,6 +111647,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-37",
       "Artículo 37. Proyectos de absorción de emisiones."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title4",
+      "art-10",
+      "Artículo 10. Criterios y prioridades para la ejecución "
     ]
   ],
   "mediterranea": [
@@ -113797,6 +114001,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "menosprecio": [
@@ -114063,6 +114273,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-40",
       "Artículo 40. Actos públicos contrarios a la memoria dem"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-66",
+      "Artículo 66. Faltas graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "mercadotecnia": [
@@ -114513,6 +114735,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-33",
+      "Artículo 33. Protección de la juventud LGTBI+."
     ]
   ],
   "mecanicamente": [
@@ -114779,6 +115007,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-57",
       "Artículo 57. Productos dietéticos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "menus": [
@@ -115009,6 +115243,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-12",
       "Artículo 12. Normas de utilización del logotipo de los "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "menu": [
@@ -117063,6 +117303,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. La Presidencia."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones de la Vicepresidencia Ejecutiva."
     ]
   ],
   "metilacetileno": [
@@ -120473,6 +120719,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "mepc": [
@@ -122595,6 +122847,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "metanefrinas": [
@@ -122611,6 +122869,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "metilacion": [
@@ -122627,6 +122891,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "metastasis": [
@@ -123503,6 +123773,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ]
+  ],
+  "menajes": [
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ]
 };

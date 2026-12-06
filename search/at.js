@@ -9649,6 +9649,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-141",
       "Artículo 141. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-74",
+      "Artículo 74. Criterios de graduación."
     ]
   ],
   "atender": [
@@ -13089,6 +13095,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y principios."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos profesionales de los servicios soc"
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto y régimen general de la acción con"
     ]
   ],
   "atiendan": [
@@ -20567,6 +20597,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-12",
       "Artículo 12. El Alcalde."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "atendera": [
@@ -24749,6 +24785,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-41",
       "Artículo 41. Privación de ayudas y subvenciones pública"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
     ]
   ],
   "atmosferico": [
@@ -28239,6 +28287,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-34",
       "Artículo 34. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "atenuantes": [
@@ -31539,6 +31593,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-28",
       "Artículo 28. Ayudas a entidades sin ánimo de lucro."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-40",
+      "Artículo 40. Recogida y tratamiento de datos."
     ]
   ],
   "atribuyendola": [
@@ -36853,6 +36913,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-22",
+      "Artículo 22. Documentación."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-23",
+      "Artículo 23. Voluntariado social."
     ]
   ],
   "atenuando": [
@@ -38224,6 +38296,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -39863,6 +39941,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "atane": [
@@ -41369,6 +41471,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "atarjeas": [
@@ -41607,6 +41721,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-42",
       "Artículo 42. Temporalidad de los créditos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "atipicas": [
@@ -42335,6 +42455,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-553-60",
       "Artículo 553-59. Extinción voluntaria."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas para aliviar el endeudamiento deriv"
     ]
   ],
   "atmosfericos": [
@@ -42754,6 +42880,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
@@ -43723,6 +43855,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-6",
+      "Artículo 6. Objeto de las campañas."
     ]
   ],
   "atenuacion": [
@@ -46861,6 +46999,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "atraso": [
@@ -48143,6 +48287,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title36",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "atacados": [
@@ -51047,6 +51197,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "atomos": [
@@ -53257,6 +53413,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-29",
+      "Artículo 29. Protocolo de actuación ante comportamiento"
     ]
   ],
   "atravesarlos": [
@@ -53791,6 +53953,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-145",
       "Artículo 145. De los derechos y las obligaciones de las"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-67",
+      "Artículo 67. Faltas leves en el ámbito docente."
     ]
   ],
   "atpc": [
@@ -54020,6 +54188,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
@@ -54487,6 +54661,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "ataxia": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

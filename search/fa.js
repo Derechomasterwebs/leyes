@@ -33841,6 +33841,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-43",
       "Artículo 43. Permuta."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-56",
+      "Artículo 56. Permuta de puestos."
     ]
   ],
   "facultativa": [
@@ -41141,6 +41147,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-30",
       "Artículo 30. Principio general."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-22",
+      "Artículo 22. Promoción de la autoprotección."
     ]
   ],
   "facilmente": [
@@ -45787,6 +45799,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-14",
+      "Artículo 14. Apoyo."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "favoreceran": [
@@ -46683,6 +46719,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Los ayuntamientos."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-7",
+      "Artículo 7. Lengua de signos española, braille y medios"
     ]
   ],
   "fabricas": [
@@ -49075,6 +49117,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-44",
       "Artículo 44. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-38",
+      "Artículo 38. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -52529,6 +52595,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-12",
       "Artículo 12. Contenido material del Servicio."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a servicios de la Administración."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-11",
+      "Artículo 11. Vinculación con Cataluña."
     ]
   ],
   "facilitadas": [
@@ -54497,6 +54575,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-123",
       "Artículo 123. Etiqueta ecológica comunitaria."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-33",
+      "Artículo 33. Fomento."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
     ]
   ],
   "fabricado": [
@@ -57985,6 +58075,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-63",
       "Artículo 63. Normas de aplicación directa que mejoran l"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 7/2004, de 18 de oc"
     ]
   ],
   "fachada": [
@@ -58721,6 +58817,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "falte": [
@@ -65159,6 +65273,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-26",
       "Artículo 26. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title4",
+      "art-25",
+      "Artículo 25. Publicidad de los servicios deportivos."
     ]
   ],
   "farmaceuticas": [
@@ -68239,6 +68359,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-138",
       "Artículo 138. Convivencia en los centros."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-49",
+      "Artículo 49. Requisitos para la promoción."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title3",
+      "art-18",
+      "Artículo 18. De las infracciones."
     ]
   ],
   "facultativos": [
@@ -70107,6 +70239,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-18",
       "Artículo 18. Justificación mediante cuenta justificativ"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "facultara": [
@@ -72533,6 +72671,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-19",
+      "Artículo 19. Reconocimiento de las cualificaciones prof"
     ]
   ],
   "farmacologicos": [
@@ -72955,6 +73099,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas usuarias de centr"
     ]
   ],
   "falseen": [
@@ -78433,6 +78583,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-111",
       "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-45",
+      "Artículo 45. Definición de denunciante."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ],
   "fallezca": [
@@ -78789,6 +78957,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "fallarse": [
@@ -80143,6 +80323,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-31",
       "Artículo 31. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-50",
+      "Artículo 50. Compatibilidad con actividades públicas."
     ]
   ],
   "facturado": [
@@ -85103,6 +85289,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de los profesionales en el ej"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
     ]
   ],
   "facilitadores": [
@@ -85749,6 +85941,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de los profesionales en el ej"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
     ]
   ],
   "favorecedora": [
@@ -86929,6 +87133,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-37",
+      "Artículo 37. Colaboración y deber de secreto."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-7",
+      "Artículo 7. Deber de colaboración."
     ]
   ],
   "facilitarlos": [
@@ -88333,6 +88555,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición y objeto del sistema."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas usuarias de centr"
     ]
   ],
   "facto": [
@@ -90467,6 +90695,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-52",
       "Artículo 52. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "falsificada": [
@@ -90919,6 +91153,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-36",
       "Artículo 36. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "fallezcan": [
@@ -91115,6 +91361,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-26",
       "Artículo 26. Liquidación y exacción de las cuotas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title15",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "falleciese": [
@@ -91327,6 +91579,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-30",
       "Artículo 30. Funciones de inspección y control de las a"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-29",
+      "Artículo 29. Plan de Protección Civil de Euskadi."
     ]
   ],
   "factica": [
@@ -91667,6 +91925,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "face": [
@@ -93321,6 +93585,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "faiange": [
@@ -94993,6 +95263,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "fag": [

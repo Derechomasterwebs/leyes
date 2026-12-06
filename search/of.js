@@ -4353,6 +4353,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-13",
       "Artículo 13. Cría y venta de animales de compañía."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title4",
+      "art-25",
+      "Artículo 25. Publicidad de los servicios deportivos."
     ]
   ],
   "ofrecer": [
@@ -14153,6 +14165,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-23",
       "Artículo 23. Prohibición de utilización de imágenes y v"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "ofertadas": [
@@ -16085,6 +16103,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos de los asturianos en el exterior"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title7",
+      "art-37",
+      "Artículo 37. Condiciones de accesibilidad para el acces"
     ]
   ],
   "ofrecido": [
@@ -22409,6 +22433,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes con respecto a la información asis"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-46",
+      "Artículo 46. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title5",
+      "art-31",
+      "Artículo 31. Garantía de acceso y no discriminación."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
     ]
   ],
   "ofreciera": [
@@ -24643,6 +24691,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho a la intimidad personal y familiar"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-58",
+      "Artículo 58. Viviendas reservadas."
     ]
   ],
   "ofendido": [
@@ -27561,6 +27615,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Retorno."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos específicos."
     ]
   ],
   "ofrecerla": [
@@ -27919,6 +27979,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-20",
       "Artículo 20. Medidas extraordinarias de movilidad de lo"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "ofrecerles": [
@@ -28481,6 +28553,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title14",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "off": [
@@ -30625,6 +30715,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-5",
       "Artículo 5. Sistema de garantías."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-34",
+      "Artículo 34. Disposiciones generales."
     ]
   ],
   "ofertandolas": [

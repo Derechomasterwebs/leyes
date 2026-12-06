@@ -7157,6 +7157,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-50",
       "Artículo 50. Salud laboral."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes de los profesionales sanitarios en"
     ]
   ],
   "elaboracion": [
@@ -17605,6 +17611,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-22",
       "Artículo 22. Ejercicio profesional a través de platafor"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-28",
+      "Artículo 28. Clases de planes."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-20",
+      "Artículo 20. Adición del artículo 9 bis a la Ley 23/199"
     ]
   ],
   "eliminar": [
@@ -28303,6 +28321,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-15",
       "Artículo 15. Otros recursos para la prevención y la inc"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
     ]
   ],
   "elegiran": [
@@ -37981,6 +38005,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-118",
       "Artículo 118. Eficacia de la disolución."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-7",
+      "Artículo 7. Deber de colaboración."
     ]
   ],
   "eluda": [
@@ -38883,6 +38913,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-66",
       "Artículo 66. Información sobre discapacidad."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-15",
+      "Artículo 15. Inventario y mapa de riesgos."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del artículo 11 de la Ley 23/"
     ]
   ],
   "elevada": [
@@ -40991,6 +41033,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-22",
       "Artículo 22. Libertad de investigación científica."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de los catalanes en el exterior."
     ]
   ],
   "eligen": [
@@ -46361,6 +46409,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de accesibilidad al transporte."
     ]
   ],
   "electivos": [
@@ -47611,6 +47665,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-35-bis",
       "Artículo 35 bis. Declaración de reconocimiento y repara"
+    ],
+    [
+      "BOE-A-2017-8526",
+      "title1",
+      "articulo-unico-reparacion-juridica-de-las-victimas-del-franq",
+      "Artículo único. Reparación jurídica de las víctimas del"
     ]
   ],
   "electrica": [
@@ -53371,6 +53431,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-90",
       "Artículo 90. Concepto."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title27",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "electrico": [
@@ -55757,6 +55829,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-71",
       "Artículo 71. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "eliminando": [
@@ -56299,6 +56377,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-32",
       "Artículo 32. Estrategia valenciana de juventud."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
     ]
   ],
   "elegibilidad": [
@@ -57847,6 +57931,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-124",
       "Artículo 124. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-11",
+      "Artículo 11. Departamento competente en materia de segu"
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "eliminarse": [
@@ -58469,6 +58565,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "electricamente": [
@@ -59125,6 +59227,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentación de las operaciones con soci"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones de la Vicepresidencia Ejecutiva."
     ]
   ],
   "elevarla": [
@@ -59393,6 +59507,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Comisión técnica de inversiones."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-15",
+      "Artículo 15. Del Secretario o Secretaria General."
     ]
   ],
   "electrificado": [
@@ -60399,6 +60519,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitora Deportiva/Monitor Deportivo."
     ]
   ],
   "electromecanicos": [
@@ -64331,6 +64457,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title4",
+      "articulo-sexto-puesta-en-servicio-de-maquinaria-minera-movil",
+      "Artículo sexto. Puesta en servicio de maquinaria minera"
     ]
   ],
   "eliminable": [
@@ -65291,6 +65423,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-23",
       "Artículo 23. Autorizaciones provisionales."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title4",
+      "articulo-sexto-puesta-en-servicio-de-maquinaria-minera-movil",
+      "Artículo sexto. Puesta en servicio de maquinaria minera"
     ]
   ],
   "eliminarlos": [
@@ -68203,6 +68341,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-35",
       "Artículo 35. Activación de la demanda."
+    ]
+  ],
+  "electromotores": [
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ]
 };

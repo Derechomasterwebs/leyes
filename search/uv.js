@@ -855,6 +855,18 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title2",
       "art-18",
       "Artículo 18. Mención de añada y variedad en vinos sin d"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
     ]
   ],
   "uve": [

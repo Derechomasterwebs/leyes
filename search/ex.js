@@ -36093,6 +36093,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-22",
       "Artículo 22. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title3",
+      "art-20",
+      "Artículo 20. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "extremo": [
@@ -55119,6 +55131,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Deberes."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "exigido": [
@@ -57372,6 +57396,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -69495,6 +69525,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "extensiva": [
@@ -71529,6 +71565,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-18",
       "Artículo 18. Fomento de la igualdad y de la conciliació"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de intervención administrativa."
     ]
   ],
   "expresion": [
@@ -73785,6 +73827,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a un trato digno."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "examinar": [
@@ -91955,6 +92009,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentación de las operaciones con soci"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-46",
+      "Artículo 46. Proyecto de Intervención Social."
     ]
   ],
   "exceptuaran": [
@@ -92359,6 +92437,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Compatibilidad y cómputo de rentas."
+    ],
+    [
+      "BOE-A-2017-494",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas para reforzar la cobertura."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-10",
+      "Artículo 10. Ingresos no computables de la unidad famil"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-12",
+      "Artículo 12. Patrimonio no computable de la unidad fami"
     ]
   ],
   "exceptuados": [
@@ -93437,6 +93533,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-186",
       "Artículo 186. Sanciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title4",
+      "articulo-cuarto-puesta-en-servicio-de-instalaciones-y-establ",
+      "Artículo cuarto. Puesta en servicio de instalaciones y "
     ]
   ],
   "extraordinarias": [
@@ -118377,6 +118479,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Políticas públicas."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglamentaciones específicas."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-21",
+      "Artículo 21. Adición del artículo 10 bis a la Ley 23/19"
     ]
   ],
   "existiendo": [
@@ -141503,6 +141617,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-83",
       "Artículo 83. Técnicas de colaboración."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-5",
+      "Artículo 5. Devengo."
     ]
   ],
   "examinarse": [
@@ -146841,6 +146961,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-38",
       "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-38",
+      "Artículo 38. Venta de entradas."
     ]
   ],
   "expendedoras": [
@@ -147221,6 +147347,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-50",
+      "Artículo 50. Acceso y utilización de bienes y servicios"
     ]
   ],
   "expoliacion": [
@@ -148589,6 +148721,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-12",
       "Artículo 12. Medidas extraordinarias de carácter presup"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
     ]
   ],
   "exencion": [
@@ -153855,6 +153993,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-29",
       "Artículo 29. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title4",
+      "articulo-quinto-nombramiento-de-directores-facultativos-en-a",
+      "Artículo quinto. Nombramiento de directores facultativo"
     ]
   ],
   "expropiaciones": [
@@ -169441,6 +169585,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-69",
       "Artículo 69. Procedimiento de adjudicación en régimen d"
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title3",
+      "art-7",
+      "Artículo 7. Programas anuales de estadística."
     ]
   ],
   "extrafinancieros": [
@@ -169883,6 +170033,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-85",
       "Artículo 85. Expediente de actuación de protección de n"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "excesos": [
@@ -170401,6 +170569,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
       "Artículo único. Régimen excepcional del Fondo Canario d"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "excluyentes": [
@@ -172145,6 +172319,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipología de los recursos."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones."
     ]
   ],
   "extremaran": [
@@ -176439,6 +176619,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-22",
       "Artículo 22. Acuerdos directos de acción concertada."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-110",
+      "Artículo 110. Convenios para la gestión de las prestaci"
     ]
   ],
   "explotar": [
@@ -194257,6 +194449,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-54",
       "Artículo 54. Acceso a bienes y servicios a disposición "
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title2",
+      "art-10",
+      "Artículo 10. Composición de la Comisión de Coordinación"
     ]
   ],
   "expidieron": [
@@ -194967,6 +195165,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Establecimiento de una deducción de carácte"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "exploraciones": [
@@ -195365,6 +195569,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-58",
       "Artículo 58. Derechos relacionados con la documentación"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
     ]
   ],
   "exportador": [
@@ -196847,6 +197057,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-53",
       "Artículo 53. Medidas extraordinarias de supervisión y c"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 7/2004, de 18 de oc"
     ]
   ],
   "extractos": [
@@ -200211,6 +200427,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-55",
       "Artículo 55. Información juvenil."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title1",
+      "art-2",
+      "Artículo 2. Vigencia."
     ]
   ],
   "exacciones": [
@@ -201711,6 +201933,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen general de declaraciones responsab"
     ]
   ],
   "exportadores": [
@@ -203935,6 +204163,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-25",
       "Artículo 25. La Dirección."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title5",
+      "art-30",
+      "Artículo 30. Memoria de accesibilidad en las infraestru"
     ]
   ],
   "expediran": [
@@ -207789,6 +208023,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsables."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title4",
+      "articulo-quinto-nombramiento-de-directores-facultativos-en-a",
+      "Artículo quinto. Nombramiento de directores facultativo"
     ]
   ],
   "extradicion": [
@@ -208465,6 +208711,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-41",
       "Artículo 41. Responsabilidad, régimen económico y separ"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsabilidad medioambiental."
     ]
   ],
   "explotadores": [
@@ -209693,6 +209945,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-28",
       "Artículo 28. El plurilingüismo en los procesos de forma"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-35",
+      "Artículo 35. Atención a las urgencias y emergencias soc"
     ]
   ],
   "expulsada": [
@@ -215391,6 +215649,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-124",
       "Artículo 124. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-13",
+      "Artículo 13. Apoyo y protección a colectivos vulnerable"
     ]
   ],
   "expectativa": [
@@ -217887,6 +218151,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones del Institut Valencià de la Joven"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de control previo: plantación de"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
     ]
   ],
   "extraprocesal": [
@@ -222413,6 +222695,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-4",
       "Artículo 4. Irrenunciabilidad de los derechos reconocid"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "explicitarse": [
@@ -222579,6 +222867,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-13",
       "Artículo 13. Prohibiciones para la adquisición de la co"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-4",
+      "Artículo 4. Mecanismos de control del potencial vitícol"
     ]
   ],
   "eximiran": [
@@ -223077,6 +223371,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-38",
       "Artículo 38. Excepciones al sistema de alerta temprana."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-9",
+      "Artículo 9. Ingresos computables de la unidad familiar."
     ]
   ],
   "explicitadas": [
@@ -223687,6 +223987,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-39",
       "Artículo 39. Reconocimiento de obligaciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "examinadas": [
@@ -225479,6 +225785,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-23",
       "Artículo 23. Verificación de la responsabilidad social."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo."
     ]
   ],
   "expropiatorias": [
@@ -227305,6 +227617,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-44",
       "Artículo 44. Derecho a la identidad de género."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos generales para la prestación de"
     ]
   ],
   "explosion": [
@@ -227986,6 +228304,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -229663,6 +229987,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-14",
       "Artículo 14. Exención de autorización previa en materia"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de control previo: plantación de"
     ]
   ],
   "eximida": [
@@ -230389,6 +230719,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-29",
       "Artículo 29. Entidades de protección de los animales."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-23",
+      "Artículo 23. Modo de ejercicio."
     ]
   ],
   "exceden": [
@@ -234783,6 +235119,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "extrana": [
@@ -237081,6 +237423,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-17",
       "Artículo 17. Depósito y auditoría de las cuentas anuale"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
     ]
   ],
   "expongan": [
@@ -237601,6 +237949,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-39",
       "Artículo 39. Negativa a colaborar."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-95",
+      "Artículo 95. Desarrollo de la función inspectora."
     ]
   ],
   "explicitados": [
@@ -239589,6 +239943,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-46",
       "Artículo 46. Elaboración del informe de comprobación de"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-59",
+      "Artículo 59. Examen de la situación patrimonial de las "
     ]
   ],
   "expidiera": [
@@ -242263,6 +242623,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones de accesibilidad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-49",
+      "Artículo 49. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "exhibidos": [
@@ -243609,6 +243981,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Control de la situación patrimonial de los "
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-59",
+      "Artículo 59. Examen de la situación patrimonial de las "
     ]
   ],
   "exhortar": [
@@ -244973,6 +245351,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-56",
+      "Artículo 56. Tarjeta de aparcamiento para personas con "
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-14",
+      "Artículo 14. Apoyo."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-5",
+      "Artículo 5. Obligaciones en caso de emergencia."
     ]
   ],
   "extremadamente": [
@@ -248651,6 +249053,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-45",
       "Artículo 45. Actos de disposición o de gravamen de las "
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-38",
+      "Artículo 38. Códigos de conducta."
     ]
   ],
   "explorar": [
@@ -252663,6 +253071,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-32",
       "Artículo 32. Acceso a los bienes culturales protegidos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-49",
+      "Artículo 49. Requisitos para la promoción."
     ]
   ],
   "exponen": [
@@ -252997,6 +253411,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-21",
       "Artículo 21. Registro de regadíos de Aragón."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "extracoste": [
@@ -253497,6 +253917,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-12-2",
       "Artículo 12. Personal."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title28",
+      "art-90",
+      "Artículo 90. Creación de la Autoridad de Transporte Met"
     ]
   ],
   "experimentadas": [
@@ -255539,6 +255965,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-99",
       "Artículo 99. Incumplimiento del fin."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "expoliado": [
@@ -256137,6 +256569,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-22",
       "Artículo 22. Titular y conductor."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-40",
+      "Artículo 40. Protección de la infancia y de la adolesce"
     ]
   ],
   "extendiendo": [
@@ -256373,6 +256811,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-70",
       "Artículo 70. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "extrapolacion": [
@@ -260997,6 +261441,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-64",
       "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "extractiva": [
@@ -261657,6 +262107,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "expropiables": [
@@ -263423,6 +263879,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-84",
       "Artículo 84. Fondo de Educación y Promoción."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title23",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "expedito": [
@@ -265347,6 +265809,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "extraidas": [
@@ -268171,6 +268645,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-20",
       "Artículo 20. Regulación de las operaciones de Tesorería"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-26",
+      "Artículo 26. Finalidad y contenido."
     ]
   ],
   "extrapresupuestarios": [
@@ -269295,6 +269775,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-178",
       "Artículo 178. Medidas especiales de promoción cooperati"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-32",
+      "Artículo 32. Régimen estatutario."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "extremeno": [
@@ -270179,6 +270671,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos específicos."
     ]
   ],
   "extremena": [
@@ -271021,6 +271519,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan Autonómico de Prevención y Sensibiliza"
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title4",
+      "art-10",
+      "Artículo 10. Criterios y prioridades para la ejecución "
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title4",
+      "art-11",
+      "Artículo 11. Seguimiento y evaluación del Plan."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "extrafiscales": [
@@ -275165,6 +275687,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-178",
       "Artículo 178. Extensión y alcance de las actuaciones de"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-26",
+      "Artículo 26. Control interno de la gestión económica."
     ]
   ],
   "exitosos": [
@@ -275933,6 +276461,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-48",
       "Artículo 48. Parque natural."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "extremada": [
@@ -276345,6 +276879,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-32",
       "Artículo 32. Pensiones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "exchange": [
@@ -276835,6 +277375,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Cría y venta de animales de compañía."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen general de declaraciones responsab"
     ]
   ],
   "exigian": [
@@ -278465,6 +279011,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-43",
       "Artículo 43. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-49",
+      "Artículo 49. Derecho de admisión."
     ]
   ],
   "excitando": [
@@ -279267,6 +279819,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-14",
       "Artículo 14. Programas de desarrollo de las actividades"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "expatriado": [
@@ -279966,6 +280524,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
     ],
     [
       "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10294",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -281699,6 +282263,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "extenderle": [
@@ -282871,6 +283441,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "exc": [
@@ -282899,6 +283475,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "exoprotesis": [
@@ -282907,6 +283489,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "exhalado": [
@@ -283833,6 +284421,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "extrafamiliar": [
@@ -284505,6 +285099,22 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsables."
+    ]
+  ],
+  "exteriorizar": [
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "excelentemente": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

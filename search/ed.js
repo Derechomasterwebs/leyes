@@ -14331,6 +14331,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos derivados del reconocimiento de as"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "editor": [
@@ -19983,6 +19995,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en el ámbito del sistema educat"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-10",
+      "Artículo 10. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-30",
+      "Artículo 30. Equipos profesionales de servicios sociale"
+    ],
+    [
+      "BOE-A-2016-11668",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "educadores": [
@@ -20231,6 +20267,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-12",
       "Artículo 12. Gestión, Participación y Autorización."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación e identificación de perros de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-30",
+      "Artículo 30. Equipos profesionales de servicios sociale"
+    ],
+    [
+      "BOE-A-2016-11668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2016-11668",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2016-11668",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2016-11668",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2016-11668",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "ede": [
@@ -21087,6 +21177,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "editen": [
@@ -22715,6 +22811,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-33",
+      "Artículo 33. Protección de la juventud LGTBI+."
     ]
   ],
   "edu": [
@@ -24401,6 +24509,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-15",
       "Artículo 15. Identificación de los perros de asistencia"
+    ],
+    [
+      "BOE-A-2016-11668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2016-11668",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2016-11668",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2016-11668",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2016-11668",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "edic": [
@@ -24859,6 +24997,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en el ámbito del sistema educat"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-30",
+      "Artículo 30. Equipos profesionales de servicios sociale"
     ]
   ],
   "edulcorado": [
@@ -25205,6 +25355,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "educarla": [
@@ -25583,6 +25739,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-44",
       "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
+    ]
+  ],
+  "edema": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

@@ -475,6 +475,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-5-bis",
       "Artículo 5 Bis. Bono-Libro/Cheque-Libro."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "cheques": [

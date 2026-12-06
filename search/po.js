@@ -22843,6 +22843,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-16",
       "Artículo 16. Identificación de los perros de asistencia"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-27",
+      "Artículo 27. Uso y retirada del armamento."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "posibilidades": [
@@ -30231,6 +30249,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas de apoyo a los asturianos en el ext"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "potenciales": [
@@ -33373,6 +33403,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-38",
       "Artículo 38. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "porciones": [
@@ -41653,6 +41701,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-35",
       "Artículo 35. Dedicación exclusiva al cargo."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-7",
+      "Artículo 7. Actividades compatibles."
     ]
   ],
   "posibilitan": [
@@ -48875,6 +48929,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-16",
       "Artículo 16. La Junta de Portavoces."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-10",
+      "Artículo 10. Autonomía."
     ]
   ],
   "ponderandose": [
@@ -48961,6 +49021,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-11",
       "Artículo 11. Comisión de Portavoces."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-132",
+      "Artículo 132. Graduación de las sanciones."
     ]
   ],
   "posibilitando": [
@@ -49461,6 +49527,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-23",
       "Artículo 23. Plan Andaluz del Voluntariado."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-74",
+      "Artículo 74. Principios de la actividad planificadora."
     ]
   ],
   "polizas": [
@@ -60823,6 +60895,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-18",
       "Artículo 18. Orientación en las etapas educativas posto"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de fomento."
     ]
   ],
   "positivas": [
@@ -62977,6 +63055,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de los profesionales en el ej"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
     ]
   ],
   "potestativa": [
@@ -64145,6 +64229,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento para actividades de localizac"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ponerse": [
@@ -78463,6 +78553,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-77",
       "Artículo 77. Atención a la pobreza infantil."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones derivadas del nombramiento."
     ]
   ],
   "ponderados": [
@@ -79315,6 +79411,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Instrumentos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47",
+      "Artículo 47. Instrumentos técnicos."
     ]
   ],
   "porcentuales": [
@@ -82085,6 +82193,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas contra la discriminación."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones."
     ]
   ],
   "ponencia": [
@@ -83061,6 +83175,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas excepcionales en materia de contrat"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-95",
+      "Artículo 95. Desarrollo de la función inspectora."
     ]
   ],
   "pospongan": [
@@ -83914,6 +84034,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -85723,6 +85855,60 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con normativas sectoriales."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias municipales."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-9",
+      "Artículo 9. Relaciones de cooperación y colaboración ad"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-15",
+      "Artículo 15. Seguro de responsabilidad."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-16",
+      "Artículo 16. Vigilancia."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorización para las instalaciones portát"
     ]
   ],
   "portes": [
@@ -86333,6 +86519,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "porrata": [
@@ -87833,6 +88025,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-30",
       "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "portugues": [
@@ -91383,6 +91581,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-57",
       "Artículo 57. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "potencialmente": [
@@ -92975,6 +93179,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-40",
       "Artículo 40. Instrumentos de Ordenación Urbanística."
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-4",
+      "Artículo 4. Lugar de publicación."
     ]
   ],
   "poseera": [
@@ -96773,6 +96983,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-30",
       "Artículo 30. Incentivos del personal docente en investi"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-61",
+      "Artículo 61. Cooperación para el desarrollo profesional"
     ]
   ],
   "polos": [
@@ -99701,6 +99917,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-32",
       "Artículo 32. Deporte."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas del sistema educativo público de A"
     ]
   ],
   "potencialidades": [
@@ -100099,6 +100321,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-14",
       "Artículo 14. Protección del derecho a la educación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-46",
+      "Artículo 46. Proyecto de Intervención Social."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title2",
+      "art-3",
+      "Artículo 3. Programas y servicios."
     ]
   ],
   "poseidos": [
@@ -102507,6 +102747,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-67",
+      "Artículo 67. Faltas leves en el ámbito docente."
     ]
   ],
   "portamerica": [
@@ -105881,6 +106127,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-162",
       "Artículo 162. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-7",
+      "Artículo 7. Deberes de los especialmente obligados."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-69",
+      "Artículo 69. Infracciones muy graves."
     ]
   ],
   "pormenorizada": [
@@ -107303,6 +107561,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-36",
       "Artículo 36. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-52",
+      "Artículo 52. Limitaciones patrimoniales en participacio"
     ]
   ],
   "poseedores": [
@@ -108575,6 +108839,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-51",
       "Artículo 51. Enajenación con el precio como único crite"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title15",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "pontificias": [
@@ -112175,6 +112445,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-165",
       "Artículo 165. La igualdad de género en el teletrabajo."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-27",
+      "Artículo 27. Servicios sociales comunitarios."
     ]
   ],
   "posteriori": [
@@ -112747,6 +113023,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen jurídico especial en materia de Ju"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title4",
+      "articulo-cuarto-puesta-en-servicio-de-instalaciones-y-establ",
+      "Artículo cuarto. Puesta en servicio de instalaciones y "
     ]
   ],
   "poderdantes": [
@@ -113209,6 +113491,48 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-54",
       "Artículo 54. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen general de declaraciones responsab"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-19",
+      "Artículo 19. Suspensión de autorizaciones o licencias."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorización para las instalaciones portát"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-44",
+      "Artículo 44. Medidas provisionales previas a la apertur"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-45",
+      "Artículo 45. Supuestos de adopción de medidas provision"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-49",
+      "Artículo 49. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "postautorizacion": [
@@ -113567,6 +113891,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-26",
       "Artículo 26. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-51",
+      "Artículo 51. Compatibilidad con actividades privadas."
     ]
   ],
   "posidonia": [
@@ -113793,6 +114123,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-38",
       "Artículo 38. Concurso de traslado."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-38",
+      "Artículo 38. Segunda actividad. Naturaleza y régimen ju"
     ]
   ],
   "pot": [
@@ -114145,6 +114481,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "poniendolas": [
@@ -114213,6 +114555,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-146",
       "Artículo 146. Funcionamiento de los bancos municipales "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "pornografia": [
@@ -115951,6 +116299,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-17",
       "Artículo 17. Zonas rurales y grupos poblacionales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-37",
+      "Artículo 37. Mapa de Servicios Sociales de Andalucía."
     ]
   ],
   "postergara": [
@@ -116757,6 +117111,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-96",
       "Artículo 96. El acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title4",
+      "articulo-cuarto-puesta-en-servicio-de-instalaciones-y-establ",
+      "Artículo cuarto. Puesta en servicio de instalaciones y "
     ]
   ],
   "pollen": [
@@ -116959,6 +117325,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-12",
       "Artículo 12. Confidencialidad y protección de datos per"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47-bis",
+      "Artículo 47 Bis. Bases jurídicas para el tratamiento de"
     ]
   ],
   "portarlas": [
@@ -118311,6 +118683,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "portainjertos": [
@@ -119123,6 +119501,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "porteadora": [
@@ -120813,6 +121197,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "pondera": [
@@ -121223,6 +121613,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-24",
+      "Artículo 24. Uniformidad."
     ]
   ],
   "poblando": [
@@ -121723,6 +122119,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas provisionales o cautelares."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-26",
+      "Artículo 26. Recuperación del valor de las participacio"
     ]
   ],
   "portando": [
@@ -121845,6 +122247,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-15",
       "Artículo 15. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "podian": [
@@ -124073,6 +124481,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-15",
       "Artículo 15. Identificación de los perros de asistencia"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-26",
+      "Artículo 26. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación e identificación de perros de "
     ]
   ],
   "potasico": [
@@ -125551,6 +125971,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pobra": [
@@ -126897,6 +127347,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "ponedoras": [
@@ -128753,6 +129209,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "postrasplante": [
@@ -130337,6 +130799,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "postoperatorias": [
@@ -130345,6 +130813,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "porfirinas": [
@@ -130505,6 +130979,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pormenoriza": [
@@ -130567,6 +131047,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-139",
       "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "podenquero": [
@@ -131543,6 +132029,14 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-30",
       "Artículo 30. Presupuesto."
+    ]
+  ],
+  "poliposico": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

@@ -16079,6 +16079,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-50",
+      "Artículo 50. Acceso y utilización de bienes y servicios"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "utensilios": [
@@ -16567,6 +16585,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-19",
       "Artículo 19. Tipología."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "utilizo": [
@@ -17231,6 +17255,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title9",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto de activos no productivos."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-25",
+      "Artículo 25. Adición del artículo 22 bis a la Ley 23/19"
     ]
   ],
   "utiliza": [
@@ -18479,6 +18515,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title7",
+      "art-37",
+      "Artículo 37. Condiciones de accesibilidad para el acces"
     ]
   ],
   "utilidades": [
@@ -19509,6 +19551,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "utm": [

@@ -29949,6 +29949,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-36",
       "Artículo 36. Modificación de la Ley 2/1995, de 15 de ma"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "constituya": [
@@ -79477,6 +79483,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Colaboración con la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones de la Vicepresidencia Ejecutiva."
     ]
   ],
   "composicion": [
@@ -114381,6 +114393,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-29",
       "Artículo 29. Infracciones."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title4",
+      "art-24",
+      "Artículo 24. Aseguramiento de la responsabilidad civil."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title4",
+      "art-25",
+      "Artículo 25. Publicidad de los servicios deportivos."
     ]
   ],
   "concedida": [
@@ -124419,6 +124443,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-32",
       "Artículo 32. Transparencia de las Cámaras provinciales "
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title7",
+      "art-61",
+      "Artículo 61. Redes de apoyo y participación ciudadana."
     ]
   ],
   "constituido": [
@@ -133177,6 +133207,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-44",
       "Artículo 44. Fomento de la actividad investigadora e in"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "contemplaran": [
@@ -146853,6 +146889,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-19",
       "Artículo 19. Puesta en marcha del plan personal de futu"
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-15",
+      "Artículo 15. Extinción."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title9",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-35",
+      "Artículo 35. Atención a las urgencias y emergencias soc"
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-8",
+      "Artículo 8. Extinción."
     ]
   ],
   "consideraran": [
@@ -159429,6 +159489,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-51",
+      "Artículo 51. Contravención de la ley en el ámbito contr"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-7",
+      "Artículo 7. Deber de colaboración."
     ]
   ],
   "contenedores": [
@@ -178077,6 +178149,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Artículo 11. Prescripción."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen sancionador derivado de plantacione"
     ]
   ],
   "consules": [
@@ -206487,6 +206565,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-24",
+      "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
     ]
   ],
   "concretos": [
@@ -218263,6 +218353,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-26",
       "Artículo 26. Asamblea de las personas y entidades socia"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "comienzo": [
@@ -228801,6 +228903,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Voluntariado en el ámbito de la protección "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47",
+      "Artículo 47. Instrumentos técnicos."
     ]
   ],
   "contenidos": [
@@ -231667,6 +231775,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-134",
       "Artículo 134. Instrumentos técnicos comunes del Sistema"
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title3",
+      "art-30",
+      "Artículo 30. Evaluación externa de políticas públicas."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-24",
+      "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
     ]
   ],
   "contribuyendo": [
@@ -256247,6 +256373,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-53",
       "Artículo 53. Publicidad."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-24",
+      "Artículo 24. Uniformidad."
     ]
   ],
   "correlacionar": [
@@ -257291,6 +257423,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-39",
       "Artículo 39. Elementos conmemorativos y actos contrario"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-49",
+      "Artículo 49. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "constancia": [
@@ -260421,6 +260565,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Fusión entre Casas de Cantabria."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-23",
+      "Artículo 23. Procedimiento de actuación."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "conducido": [
@@ -271549,6 +271705,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-23",
       "Artículo 23. Verificación de la responsabilidad social."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-131",
+      "Artículo 131. Publicidad de las sanciones."
     ]
   ],
   "concedio": [
@@ -281787,6 +281955,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-9",
       "Artículo 9. Pérdida de la condición de agente o colabor"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title1",
+      "art-2",
+      "Artículo 2. Socios."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-8",
+      "Artículo 8. Operaciones con socios."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title20",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "copia": [
@@ -283273,6 +283465,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "contengan": [
@@ -305635,6 +305833,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-17",
+      "Artículo 17. Alcance y finalidad."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-18",
+      "Artículo 18. Modo de ejercicio."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-19",
+      "Artículo 19. Informes de control financiero."
     ]
   ],
   "contestacion": [
@@ -309233,6 +309449,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-44",
       "Artículo 44. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-45",
+      "Artículo 45. Supuestos de adopción de medidas provision"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-137",
+      "Artículo 137. Medidas provisionales."
     ]
   ],
   "conservarse": [
@@ -310815,6 +311043,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-18",
       "Artículo 18. Definición y ámbito."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title3",
+      "art-30",
+      "Artículo 30. Evaluación externa de políticas públicas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "compruebe": [
@@ -312699,6 +312939,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-110",
       "Artículo 110. Actividad administrativa electrónica."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Usos de los senderos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema Público de Servicios Sociales de An"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos de actividad estadística."
     ]
   ],
   "conducen": [
@@ -321227,6 +321485,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-26",
+      "Artículo 26. Planes de continuidad de la actividad"
     ]
   ],
   "conforman": [
@@ -327317,6 +327581,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-29",
       "Artículo 29. Funciones del sistema integrado de orienta"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title7",
+      "art-61",
+      "Artículo 61. Redes de apoyo y participación ciudadana."
     ]
   ],
   "consistira": [
@@ -330919,6 +331189,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-27",
       "Artículo 27. El órgano de administración de las seccion"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
     ]
   ],
   "colaborativo": [
@@ -331317,6 +331593,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-61",
+      "Artículo 61. Cooperación para el desarrollo profesional"
     ]
   ],
   "cooperativo": [
@@ -333021,6 +333303,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-33",
       "Artículo 33. Promoción de jóvenes agricultores y agricu"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title35",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "conveniada": [
@@ -340021,6 +340309,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-42",
+      "Artículo 42. Actas."
     ]
   ],
   "confundirse": [
@@ -371457,6 +371751,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-41",
       "Artículo 41. Promoción interna."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "contemplen": [
@@ -382295,6 +382595,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de las entidades concertadas."
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y efectos de los acuerdos de "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title9",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-104",
+      "Artículo 104. Efectos de los conciertos sociales."
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-6",
+      "Artículo 6. Formalización y efectos de los acuerdos de "
     ]
   ],
   "computaran": [
@@ -394427,6 +394751,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-14",
       "Artículo 14. Racionalización de la intervención adminis"
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación de los vehículos que prestan"
     ]
   ],
   "computarse": [
@@ -410367,6 +410697,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title13",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "compensadas": [
@@ -417983,6 +418319,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-34",
       "Artículo 34. Formulación de la declaración de impacto a"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-21",
+      "Artículo 21. Orientación posterior a la etapa escolar."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title6",
+      "art-122",
+      "Artículo 122. Exigibilidad de las aportaciones a las pe"
     ]
   ],
   "convivientes": [
@@ -418489,6 +418837,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-12",
       "Artículo 12. Beneficios respecto a la función pública."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-6",
+      "Artículo 6. Unidad perceptora, unidad familiar y núcleo"
     ]
   ],
   "coincidan": [
@@ -419681,6 +420035,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title31",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "correspondiera": [
@@ -420439,6 +420799,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-37",
       "Artículo 37. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "conocera": [
@@ -428691,6 +429057,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-46",
       "Artículo 46. Solidaridad y cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de las personas menores de edad a "
     ]
   ],
   "contraidas": [
@@ -475833,6 +476205,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Censo de víctimas."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-17",
+      "Artículo 17. Servicio Vasco de Meteorología."
     ]
   ],
   "correcciones": [
@@ -483871,6 +484249,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-36",
       "Artículo 36. Los sistemas de selección."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-47",
+      "Artículo 47. Sistemas de acceso."
     ]
   ],
   "consultiva": [
@@ -488553,6 +488937,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-66",
+      "Artículo 66. Emprendimiento e innovación social."
     ]
   ],
   "coetaneo": [
@@ -494579,6 +494969,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-46",
       "Artículo 46. Representación."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-25",
+      "Artículo 25. Cumplimiento de las medidas de autoprotecc"
     ]
   ],
   "conociendo": [
@@ -508423,6 +508819,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas sobre trasparencia, ética y buen g"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-17",
+      "Artículo 17. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "consorcios": [
@@ -517605,6 +518013,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-66",
       "Artículo 66. Colaboración administrativa para la puesta"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
     ]
   ],
   "conclusiones": [
@@ -520715,6 +521129,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-9",
       "Artículo 9. Negociación del convenio."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-30",
+      "Artículo 30. Plantilla y relación de puestos de trabajo"
     ]
   ],
   "compartirlos": [
@@ -521043,6 +521463,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-26",
+      "Artículo 26. Estatuto personal de la dirección de la ag"
     ]
   ],
   "comunicarle": [
@@ -524753,6 +525179,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-36",
       "Artículo 36. Anticipos de subvenciones."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen presupuestario."
     ]
   ],
   "consorcio": [
@@ -528075,6 +528507,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-19",
       "Artículo 19. Servicio de distribución coordinada de ali"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-16",
+      "Artículo 16. Objetivos y finalidades."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-38",
+      "Artículo 38. Centro de Coordinación de Emergencias de E"
     ]
   ],
   "compartiendo": [
@@ -528293,6 +528737,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-20",
       "Artículo 20. Otras obligaciones específicas."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "confidencial": [
@@ -531877,6 +532327,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-16",
       "Artículo 16 Comisiones Técnicas Consultivas."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo de la Cataluña Exterior."
     ]
   ],
   "comprometen": [
@@ -532461,6 +532917,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title4",
+      "articulo-cuarto-puesta-en-servicio-de-instalaciones-y-establ",
+      "Artículo cuarto. Puesta en servicio de instalaciones y "
     ]
   ],
   "convocarse": [
@@ -534981,6 +535443,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad de los contratos públicos de la"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-46",
+      "Artículo 46. Medios para garantizar la confidencialidad"
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del artículo 30 de la Ley 23/"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ],
   "compra": [
@@ -536521,6 +537001,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Artículo 11. De las personas voluntarias."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-113",
+      "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
     ]
   ],
   "comete": [
@@ -536775,6 +537261,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-186",
       "Artículo 186. Sanciones."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
     ]
   ],
   "cometa": [
@@ -537635,6 +538127,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-24",
       "Artículo 24. Sanciones y graduación."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-79",
+      "Artículo 79. Reparación de perjuicios derivados de la i"
     ]
   ],
   "comunitarias": [
@@ -541749,6 +542247,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title2",
+      "art-25",
+      "Artículo 25. Adición del artículo 22 bis a la Ley 23/19"
     ]
   ],
   "comiso": [
@@ -542235,6 +542745,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-83",
+      "Artículo 83. Órganos competentes y procedimiento."
     ]
   ],
   "cometieren": [
@@ -542839,6 +543355,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "comprensiva": [
@@ -544231,6 +544759,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Censo de víctimas."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
     ]
   ],
   "convencion": [
@@ -549529,6 +550063,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas y objetivos de emprendimiento en e"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-66",
+      "Artículo 66. Emprendimiento e innovación social."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-70",
+      "Artículo 70. Estrategia de ética de los servicios socia"
     ]
   ],
   "cooficial": [
@@ -562595,6 +563153,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Entrenadora Deportiva/Entrenador Deportivo."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del control económico interno."
     ]
   ],
   "compete": [
@@ -564873,6 +565437,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-9",
       "Artículo 9. Causas de extinción."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "convocandose": [
@@ -567453,6 +568029,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "comparta": [
@@ -568021,6 +568603,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-36",
       "Artículo 36. De la oferta de empleo público u otro inst"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title7",
+      "art-37",
+      "Artículo 37. Condiciones de accesibilidad para el acces"
     ]
   ],
   "correspondiendole": [
@@ -568533,6 +569121,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de la Administración general d"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-10",
+      "Artículo 10. Gobierno Vasco."
     ]
   ],
   "confluya": [
@@ -582681,6 +583275,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-19",
       "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-13",
+      "Artículo 13. Sistema de gestión de la accesibilidad uni"
     ]
   ],
   "contributivos": [
@@ -588541,6 +589141,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-33",
       "Artículo 33. Denuncia de violaciones del código."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-141",
+      "Artículo 141. Ejecución subsidiaria."
     ]
   ],
   "consten": [
@@ -595317,6 +595923,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. De la tasación de costas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "concejo": [
@@ -600709,6 +601321,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-44",
       "Artículo 44. Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title7",
+      "art-39",
+      "Artículo 39. Viviendas para la promoción de la autonomí"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-40",
+      "Artículo 40. Concepto y tipología de las prestaciones d"
     ]
   ],
   "concentracion": [
@@ -603157,6 +603781,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-190",
       "Artículo 190. Consejo Superior del Cooperativismo de Ex"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title23",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "colegiacion": [
@@ -610137,6 +610767,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-12",
       "Artículo 12. Bienes de Interés Cultural Inmaterial Comp"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de los catalanes en el exterior."
     ]
   ],
   "contribuyentes": [
@@ -615857,6 +616493,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "codificara": [
@@ -632439,6 +633081,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-15",
       "Artículo 15. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para evitar la suspensión del"
     ]
   ],
   "concurriese": [
@@ -633547,6 +634195,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-30",
       "Artículo 30. Idoneidad del alto cargo."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title2",
+      "art-2",
+      "Artículo 2. Nombramiento."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title4",
+      "art-12",
+      "Artículo 12. Cese."
     ]
   ],
   "cotejar": [
@@ -635511,6 +636171,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-64",
       "Artículo 64. Valoración, selección y acceso a los docum"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title8",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "contraviniendo": [
@@ -638387,6 +639053,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de Ordenación con Incidencia Territori"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "considerando": [
@@ -644389,6 +645061,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-35",
       "Artículo 35. Subvenciones electorales."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "completen": [
@@ -644901,6 +645579,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-19",
       "Artículo 19. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación e identificación de perros de "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "coeficiente": [
@@ -649047,6 +649737,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión directa."
     ]
   ],
   "configurar": [
@@ -649643,6 +650339,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-30",
+      "Artículo 30. Otros planes territoriales."
     ]
   ],
   "comunicarlos": [
@@ -649959,6 +650667,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-34",
       "Artículo 34. Requisitos comunes de los establecimientos"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglamentaciones específicas."
     ]
   ],
   "cooperan": [
@@ -650383,6 +651097,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-60",
       "Artículo 60. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatuto de la persona denunciante."
     ]
   ],
   "concisa": [
@@ -653255,6 +653975,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de los profesionales en el ej"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "compartimento": [
@@ -657385,6 +658117,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para el ejercicio del derecho de ac"
     ]
   ],
   "contabilizado": [
@@ -659809,6 +660547,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-98",
       "Artículo 98. Selección de las familias que se ofrecen p"
+    ],
+    [
+      "BOE-A-2017-2470",
+      "title1",
+      "art-2",
+      "Artículo 2. Personal directivo."
     ]
   ],
   "conseguida": [
@@ -660635,6 +661379,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-27",
       "Artículo 27. Control de la ejecución de las cláusulas i"
+    ],
+    [
+      "BOE-A-2017-8524",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones de comunicación de los audito"
     ]
   ],
   "consecuentemente": [
@@ -663805,6 +664561,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-25",
       "Artículo 25. Nombramiento de los miembros de la Comisió"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47-bis",
+      "Artículo 47 Bis. Bases jurídicas para el tratamiento de"
     ]
   ],
   "contradiccion": [
@@ -665347,6 +666109,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "compras": [
@@ -669699,6 +670467,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-23",
       "Artículo 23. Extinción."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-22",
+      "Artículo 22. Cese de la actividad y caducidad de la lic"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones derivadas del nombramiento."
     ]
   ],
   "contradictorios": [
@@ -672479,6 +673271,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos prioritarios de inversión."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-20",
+      "Artículo 20. Instrucción."
     ]
   ],
   "concretados": [
@@ -677169,6 +677967,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-31",
       "Artículo 31. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-58",
+      "Artículo 58. Coordinación entre los servicios sociales "
     ]
   ],
   "convenciones": [
@@ -683815,6 +684625,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-109",
       "Artículo 109. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición, designación y funcionamiento d"
     ]
   ],
   "concernidas": [
@@ -686263,6 +687079,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-21",
       "Artículo 21. Coeficientes de participación y régimen de"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-18",
+      "Artículo 18. Visado de los proyectos técnicos."
     ]
   ],
   "concluye": [
@@ -688297,6 +689119,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición, designación y funcionamiento d"
     ]
   ],
   "compararlas": [
@@ -691555,6 +692383,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-22",
+      "Artículo 22. Plan de actuación y memorias de actividad."
     ]
   ],
   "construido": [
@@ -693915,6 +694749,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-29",
       "Artículo 29. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-32",
+      "Artículo 32. Promoción de sistemas de gestión ambiental"
     ]
   ],
   "configure": [
@@ -694085,6 +694925,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "articulo-noventa-y-cinco",
       "Artículo noventa y cinco"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-23",
+      "Artículo 23. Recursos económicos."
     ]
   ],
   "concediendole": [
@@ -694555,6 +695401,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-57",
       "Artículo 57. Relación con la administración local."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "concurrira": [
@@ -694647,6 +695499,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-96",
       "Artículo 96. Mejoras."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-20",
+      "Artículo 20. Creación del Consejo Asesor Regional de Ac"
     ]
   ],
   "constituyera": [
@@ -695475,6 +696333,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de Ordenación con Incidencia Territori"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "contablemente": [
@@ -696607,6 +697471,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Artículo 11. Reparación por daños en las viviendas habi"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-39",
+      "Artículo 39. Protección del consumidor y usuario."
     ]
   ],
   "completarse": [
@@ -697095,6 +697965,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-28",
       "Artículo 28. Presentación de solicitudes e inicio de la"
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title2",
+      "art-7",
+      "Artículo 7. Incompatibilidades."
     ]
   ],
   "compense": [
@@ -697313,6 +698189,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de los servicios sociales comuni"
     ]
   ],
   "colaboraciones": [
@@ -697867,6 +698749,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-32",
       "Artículo 32. Estructuras para la innovación y mejora co"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-65",
+      "Artículo 65. Innovación en servicios sociales."
     ]
   ],
   "coloquios": [
@@ -698049,6 +698937,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-7",
       "Artículo 7. El complemento específico."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title3",
+      "art-7",
+      "Artículo 7. Actividades compatibles."
     ]
   ],
   "corregidas": [
@@ -702505,6 +703399,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Control de asistencia y rendimientos."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "coordinando": [
@@ -713465,6 +714365,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-35",
+      "Artículo 35. Personas en situación de exclusión social "
     ]
   ],
   "coloque": [
@@ -715473,6 +716379,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cobranza": [
@@ -723541,6 +724453,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Deporte de alto rendimiento."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-7",
+      "Artículo 7. El Derecho subjetivo a los servicios social"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-43",
+      "Artículo 43. Prestaciones condicionadas."
     ]
   ],
   "consumido": [
@@ -726811,6 +727741,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "condecoraciones": [
@@ -727695,6 +728631,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-20",
       "Artículo 20. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-17",
+      "Artículo 17. Jefatura del Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-28",
+      "Artículo 28. Condecoraciones y distinciones."
     ]
   ],
   "congresos": [
@@ -729467,6 +730415,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias municipales."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-26",
+      "Artículo 26. Conmemorativos."
     ]
   ],
   "comprendiese": [
@@ -731845,6 +732817,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-39",
       "Artículo 39. Elementos conmemorativos y actos contrario"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-26",
+      "Artículo 26. Conmemorativos."
     ]
   ],
   "coronas": [
@@ -732173,6 +733157,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-16",
       "Artículo 16. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-18",
+      "Artículo 18. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "cocos": [
@@ -733217,6 +734207,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-63",
       "Artículo 63. Contenido del reglamento de régimen interi"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-35",
+      "Artículo 35. Conceptos."
     ]
   ],
   "compresion": [
@@ -736101,6 +737097,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "combinada": [
@@ -736703,6 +737705,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-14",
       "Artículo 14. Protección del derecho a la educación."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-109",
+      "Artículo 109. Cláusulas sociales."
     ]
   ],
   "confeccionan": [
@@ -738375,6 +739383,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-88",
       "Artículo 88. Evaluación de la aplicación de la ley."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "consumir": [
@@ -739079,6 +740099,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
     ]
   ],
   "cocina": [
@@ -739507,6 +740533,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de accesibilidad en la edifica"
     ]
   ],
   "concentrada": [
@@ -740871,6 +741903,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-12",
       "Artículo 12. Formalización de los conciertos sociales."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-107",
+      "Artículo 107. Formalización de los conciertos."
     ]
   ],
   "compensado": [
@@ -743979,6 +745017,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-30",
       "Artículo 30. Funciones de inspección y control de las a"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Consejo de Dirección."
     ]
   ],
   "comerciantes": [
@@ -756205,6 +757249,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-73",
       "Artículo 73. Servicios de competencia municipal."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-12",
+      "Artículo 12. Territorios históricos."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-13",
+      "Artículo 13. Municipios."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-41",
+      "Artículo 41. Colaboración."
     ]
   ],
   "continuarlos": [
@@ -756601,6 +757663,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-13",
       "Artículo 13. El Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "conferidas": [
@@ -763217,6 +764285,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones del Sistema Regional de Protec"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-26",
+      "Artículo 26. Protección y cesión de datos."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección y cesión de datos."
     ]
   ],
   "consultiu": [
@@ -763279,6 +764359,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
     ]
   ],
   "comptes": [
@@ -763581,6 +764673,42 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-5",
+      "Artículo 5. Delimitación de funciones y colaboración."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title4",
+      "art-22",
+      "Artículo 22. Memoria anual."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-30",
+      "Artículo 30. Presupuesto y contabilidad."
     ]
   ],
   "comarcalizacion": [
@@ -769875,6 +771003,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "conduciran": [
@@ -770283,6 +771423,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-17",
       "Artículo 17. Suspensión de la actividad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-64",
+      "Artículo 64. Competencia."
     ]
   ],
   "consulados": [
@@ -770763,6 +771909,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-42",
       "Artículo 42. Acta de inspección."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "conocedora": [
@@ -771169,6 +772321,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-48",
       "Artículo 48. Deberes específicos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-67",
+      "Artículo 67. Faltas leves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
     ]
   ],
   "computados": [
@@ -777279,6 +778443,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-80",
       "Artículo 80. Convivencia y derecho a la relación entre "
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title7",
+      "art-39",
+      "Artículo 39. Viviendas para la promoción de la autonomí"
     ]
   ],
   "contraido": [
@@ -782799,6 +783969,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
     ]
   ],
   "concediendo": [
@@ -785419,6 +786601,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-56",
       "Artículo 56. Contenido de los planes de movilidad soste"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "concurrieren": [
@@ -787253,6 +788441,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-38",
       "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "completaran": [
@@ -787977,6 +789171,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-32",
       "Artículo 32. Comisiones de evaluación."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-6",
+      "Artículo 6. Unidad perceptora, unidad familiar y núcleo"
     ]
   ],
   "compondran": [
@@ -791213,6 +792413,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-58",
       "Artículo 58. Garantía de explotación."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "computada": [
@@ -792297,6 +793503,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-80",
       "Artículo 80. Prohibición de dispensas."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 7/2004, de 18 de oc"
     ]
   ],
   "condenatorias": [
@@ -793087,6 +794299,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-30",
       "Artículo 30. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-27",
+      "Artículo 27. Horario de los espectáculos públicos y act"
     ]
   ],
   "configurada": [
@@ -793299,6 +794517,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Capacidad económica que da acceso."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-8",
+      "Artículo 8. Capacidad económica de la unidad familiar."
     ]
   ],
   "concursar": [
@@ -794399,6 +795623,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones de implantación de los grandes "
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-20",
+      "Artículo 20. Instrucción."
     ]
   ],
   "compatibilidades": [
@@ -795471,6 +796701,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "compatibilizables": [
@@ -799229,6 +800465,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-25",
       "Artículo 25. Naturaleza y constitución de las entidades"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-49",
+      "Artículo 49. Modificación de la Ley 5/2006, de 2 de may"
     ]
   ],
   "consintieren": [
@@ -799979,6 +801221,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-23",
+      "Artículo 23. Procedimiento de actuación."
     ]
   ],
   "contribuiran": [
@@ -800707,6 +801955,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "comprobando": [
@@ -801977,6 +803231,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-66",
+      "Artículo 66. Faltas graves en el ámbito docente."
     ]
   ],
   "computos": [
@@ -802421,6 +803681,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-72",
       "Artículo 72. Catálogo Vasco de Especies Exóticas Invaso"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-18",
+      "Artículo 18. Visado de los proyectos técnicos."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "comprobados": [
@@ -805457,6 +806729,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-88",
       "Artículo 88. Concepto y finalidad."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-32",
+      "Artículo 32. Régimen estatutario."
     ]
   ],
   "corporativas": [
@@ -806235,6 +807513,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Conflictos de intereses."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-48",
+      "Artículo 48. Conceptos."
     ]
   ],
   "contraeran": [
@@ -807377,6 +808667,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-28",
       "Artículo 28. Modificación de la Ley 2/2011, de 2 de mar"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del control económico interno."
     ]
   ],
   "confundan": [
@@ -809347,6 +810643,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title17",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "concuerden": [
@@ -809573,6 +810881,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-59",
       "Artículo 59. Derecho a ser oído y escuchado e informado"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias de los s"
     ]
   ],
   "comprobarlo": [
@@ -810493,6 +811807,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-39",
       "Artículo 39. Educación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-5",
+      "Artículo 5. Delimitación de funciones y colaboración."
     ]
   ],
   "cooficialidad": [
@@ -815353,6 +816673,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-12",
       "Artículo 12. El Alcalde."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-17",
+      "Artículo 17. Jefatura del Cuerpo de Policía Local."
     ]
   ],
   "confeccionarse": [
@@ -816945,6 +818271,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-108",
       "Artículo 108. Adjudicación directa."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-49",
+      "Artículo 49. Modificación de la Ley 5/2006, de 2 de may"
     ]
   ],
   "contenerse": [
@@ -817495,6 +818827,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-28",
       "Artículo 28. De la promoción del voluntariado desde las"
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad y desarrollo normativo."
+    ],
+    [
+      "BOE-A-2017-5830",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de conciliación presupuestaria y ba"
     ]
   ],
   "confieren": [
@@ -819627,6 +820971,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-62",
       "Artículo 62. Coordinación operativa."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-40",
+      "Artículo 40. Concepto y tipología de las prestaciones d"
     ]
   ],
   "consistiendo": [
@@ -820521,6 +821871,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-21",
       "Artículo 21. Acciones de formación, divulgación, inform"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "configuro": [
@@ -824203,6 +825559,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "corra": [
@@ -825301,6 +826663,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios de gestión."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Consejo de Dirección."
     ]
   ],
   "consintieran": [
@@ -827729,6 +829097,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title12",
       "art-41",
       "Artículo 41. Protocolo de atención policial a la identi"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "consientan": [
@@ -827969,6 +829343,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-5830",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de conciliación presupuestaria y ba"
     ]
   ],
   "compatibilicen": [
@@ -834987,6 +836367,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-28",
       "Artículo 28. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas usuarias de centr"
     ]
   ],
   "concesionarias": [
@@ -835715,6 +837101,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-34",
       "Artículo 34. Comunicación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
     ]
   ],
   "conectar": [
@@ -837691,6 +839083,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-14",
       "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-10",
+      "Artículo 10. Preparadora Física/Preparador Físico."
     ]
   ],
   "conformados": [
@@ -840331,6 +841729,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Vehículos de servicio público."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición, designación y funcionamiento d"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47",
+      "Artículo 47. Instrumentos técnicos."
     ]
   ],
   "convertibles": [
@@ -840933,6 +842343,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-26",
       "Artículo 26. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-57",
+      "Artículo 57. Viviendas convertibles."
     ]
   ],
   "copa": [
@@ -851359,6 +852775,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-244",
       "Artículo 244. Anulación del acto administrativo de auto"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title13",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "concederles": [
@@ -852841,6 +854263,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-15",
       "Artículo 15. Conservación de los datos generados por la"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-40",
+      "Artículo 40. Recogida y tratamiento de datos."
     ]
   ],
   "consolidaciones": [
@@ -854481,6 +855915,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-131",
       "Artículo 131. Socios."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
     ]
   ],
   "conglomerados": [
@@ -857295,6 +858735,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-61",
       "Artículo 61. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-52",
+      "Artículo 52. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-53",
+      "Artículo 53. Prescripción de infracciones."
     ]
   ],
   "cobrar": [
@@ -859749,6 +861201,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de acceso a lugares y espacios pri"
     ]
   ],
   "copropietarios": [
@@ -861525,6 +862983,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Fomento, promoción y participación."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de fomento."
     ]
   ],
   "compartiran": [
@@ -861913,6 +863377,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-32",
       "Artículo 32. Adopción y acogimiento familiar."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-24",
+      "Artículo 24. Adopción y acogimiento familiar."
     ]
   ],
   "conducir": [
@@ -869095,6 +870565,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones edificatorias."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 7/2004, de 18 de oc"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title19",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "compensatoria": [
@@ -870089,6 +871571,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-57",
       "Artículo 57. Relación con la administración local."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-26",
+      "Artículo 26. Conmemorativos."
     ]
   ],
   "cool": [
@@ -873179,6 +874667,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-66",
       "Artículo 66. Restitución e indemnización de daños."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "conteste": [
@@ -874595,6 +876089,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-130",
       "Artículo 130. Comunicación previa."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "cotizaran": [
@@ -874929,6 +876429,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-16",
+      "Artículo 16. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "companero": [
@@ -875175,6 +876693,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-44",
       "Artículo 44. Patrimonio bibliográfico de Canarias."
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
     ]
   ],
   "coincidiran": [
@@ -880667,6 +882191,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-12",
       "Artículo 12. Control de consumos."
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-1",
+      "Artículo 1. Transmisión de las autorizaciones VTC."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "columnas": [
@@ -881067,6 +882603,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-94",
       "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
     ]
   ],
   "cobradas": [
@@ -885621,6 +887163,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "contraerse": [
@@ -887019,6 +888567,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "conducidas": [
@@ -887581,6 +889135,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. No caducidad."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-24",
+      "Artículo 24. Informes de fiscalización."
     ]
   ],
   "cosecheros": [
@@ -888543,6 +890103,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-19",
       "Artículo 19. El órgano de dirección del sistema integra"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-22",
+      "Artículo 22. Alcance y extensión."
     ]
   ],
   "compararse": [
@@ -889955,6 +891521,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-49",
       "Artículo 49. Igualdad en la actividad física y el depor"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-30",
+      "Artículo 30. Otros planes territoriales."
     ]
   ],
   "compute": [
@@ -891039,6 +892611,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-100",
       "Artículo 100. Comité para el fomento de la innovación e"
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos de concertación y criterios "
     ]
   ],
   "concederseles": [
@@ -891957,6 +893535,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-31",
       "Artículo 31. Normas especiales."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-20",
+      "Artículo 20. Creación del Consejo Asesor Regional de Ac"
     ]
   ],
   "condenar": [
@@ -892249,6 +893833,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-22",
+      "Artículo 22. Participación de la sociedad civil."
     ]
   ],
   "conexo": [
@@ -892620,6 +894210,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
     ],
     [
       "BOE-A-2018-16531",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2017-7175",
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
@@ -893129,6 +894725,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-122",
       "Artículo 122. Naturaleza, adscripción y sede."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-20",
+      "Artículo 20. De los Comités de Ética Asistencial."
     ]
   ],
   "concision": [
@@ -893427,6 +895029,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-24",
       "Artículo 24. Contrato Programa de las organizaciones de"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-57",
+      "Artículo 57. Medidas provisionales."
     ]
   ],
   "condenando": [
@@ -894141,6 +895749,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "consocio": [
@@ -898597,6 +900217,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-86",
+      "Artículo 86. Registro de Entidades, Centros y Servicios"
     ]
   ],
   "conservada": [
@@ -900521,6 +902147,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-73",
       "Artículo 73. Prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "constituirla": [
@@ -903087,6 +904719,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos personales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "costosa": [
@@ -906585,6 +908229,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-30",
       "Artículo 30. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-58",
+      "Artículo 58. Viviendas reservadas."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "cortocircuito": [
@@ -907931,6 +909587,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-19",
       "Artículo 19. Espacios naturales de uso público."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de accesibilidad en los espaci"
     ]
   ],
   "combinar": [
@@ -908427,6 +910089,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de las personas menores de edad a "
     ]
   ],
   "contaminadoras": [
@@ -908687,6 +910355,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "conurbacion": [
@@ -909379,6 +911053,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-28",
       "Artículo 28. Estructura."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-39",
+      "Artículo 39. Protección del consumidor y usuario."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-80",
+      "Artículo 80. Planificación y evaluación de la calidad d"
     ]
   ],
   "corroborara": [
@@ -909851,6 +911537,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Planes de ahorro y eficiencia energética: o"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-19",
+      "Artículo 19. Estancia en habitación individual para per"
     ]
   ],
   "compartimentarse": [
@@ -911969,6 +913661,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-22",
       "Artículo 22. Compromisos del Código de Transparencia, É"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-34",
+      "Artículo 34. Objeto."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cosmetico": [
@@ -913133,6 +914843,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-59",
       "Artículo 59. Incapacidades, prohibiciones e incompatibi"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-8",
+      "Artículo 8. Confidencialidad."
     ]
   ],
   "confinamiento": [
@@ -913645,6 +915361,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Recursos de acogida provisionales para muje"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-8",
+      "Artículo 8. Órdenes e instrucciones."
     ]
   ],
   "conmutadores": [
@@ -914325,6 +916047,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-91",
       "Artículo 91. Régimen jurídico de las infraestructuras f"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-58",
+      "Artículo 58. Viviendas reservadas."
     ]
   ],
   "contorno": [
@@ -914647,6 +916375,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-28",
       "Artículo 28. Estructura."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-19",
+      "Artículo 19. Formación del personal sanitario."
     ]
   ],
   "constructivo": [
@@ -915721,6 +917461,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-17",
       "Artículo 17. Licencia municipal y obligación de inscrip"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del control económico interno."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-4",
+      "Artículo 4. La Oficina de Control Económico."
     ]
   ],
   "concernir": [
@@ -920823,6 +922575,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Acceso a los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-11-2006-de-22-de-dic",
+      "Artículo primero. Modificación de la Ley 11/2006, de 22"
     ]
   ],
   "cocinados": [
@@ -921523,6 +923281,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-26",
       "Artículo 26. Asamblea de las personas y entidades socia"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-48",
+      "Artículo 48. Conceptos."
     ]
   ],
   "concentra": [
@@ -922239,6 +924003,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos específicos."
     ]
   ],
   "conformado": [
@@ -922595,6 +924365,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-63",
       "Artículo 63. Funciones y composición."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-11",
+      "Artículo 11. Patrimonio computable de la unidad familia"
     ]
   ],
   "colegial": [
@@ -924799,6 +926581,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-50",
+      "Artículo 50. Acceso y utilización de bienes y servicios"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos de accesibilidad."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y principios orientadores de la p"
     ]
   ],
   "comenzada": [
@@ -925739,6 +927551,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas de consolidación de la actividad e"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
     ]
   ],
   "copresidida": [
@@ -926783,6 +928601,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones de las entidades de gestión."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "confinada": [
@@ -928621,6 +930445,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-52",
       "Artículo 52. Supuestos de adopción de medidas provision"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-46",
+      "Artículo 46. Medidas provisionales previas inmediatas."
     ]
   ],
   "congestiones": [
@@ -929831,6 +931661,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
     ]
   ],
   "cotas": [
@@ -930803,6 +932639,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
     ]
   ],
   "concluiran": [
@@ -931055,6 +932897,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales."
     ]
   ],
   "conocedores": [
@@ -931713,6 +933561,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema sanitario público de A"
     ]
   ],
   "correspondencias": [
@@ -933021,6 +934875,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición y objeto del sistema."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la política de servicios socia"
     ]
   ],
   "complementando": [
@@ -935119,6 +936979,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-126",
       "Artículo 126. Conservación ex situ de material biológic"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "colectados": [
@@ -935723,6 +937589,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Ámbito del aprendizaje en emprendimiento."
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title4",
+      "art-10",
+      "Artículo 10. Criterios y prioridades para la ejecución "
     ]
   ],
   "concatenado": [
@@ -935985,6 +937857,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Actuaciones de comunicación."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios y prestaciones."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "comodato": [
@@ -937819,6 +939703,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-29",
       "Artículo 29. Principios de igualdad en educación."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "cognitivo": [
@@ -941545,6 +943441,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-21",
       "Artículo 21. Coeficientes de participación y régimen de"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-73",
+      "Artículo 73. Sanciones aplicables."
     ]
   ],
   "cordon": [
@@ -941619,6 +943521,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-50-ter",
       "Artículo 50 ter. Donación y trasplantes."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "concretarlo": [
@@ -941999,6 +943907,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias y actuaciones en el ámbito de "
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title3",
+      "art-8",
+      "Artículo 8. Órdenes e instrucciones."
     ]
   ],
   "convalida": [
@@ -945065,6 +946979,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de productores y establecimiento"
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "coinversion": [
@@ -945447,6 +947373,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-9",
+      "Artículo 9. Planificación de las campañas."
     ]
   ],
   "costeros": [
@@ -946291,6 +948223,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-26",
       "Artículo 26. Inmuebles."
+    ],
+    [
+      "BOE-A-2017-494",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas para reforzar la cobertura."
     ]
   ],
   "consorcial": [
@@ -948931,6 +950869,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-48",
       "Artículo 48. Servicio de Asesoramiento y Recursos Técni"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title2",
+      "art-3",
+      "Artículo 3. Programas y servicios."
     ]
   ],
   "comparativos": [
@@ -950095,6 +952039,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-57",
       "Artículo 57. Productos dietéticos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "condonaciones": [
@@ -951279,6 +953229,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias de los s"
     ]
   ],
   "conductuales": [
@@ -951469,6 +953425,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "concienciar": [
@@ -952005,6 +953973,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-23",
       "Artículo 23. Plan Andaluz del Voluntariado."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "consensuados": [
@@ -952329,6 +954303,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-39",
       "Artículo 39. La Comisión de la Memoria."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "comunitariamente": [
@@ -954697,6 +956677,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de precaución."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "combinarse": [
@@ -954795,6 +956781,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Juego con responsabilidad."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "conformaciones": [
@@ -955971,6 +957963,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-36",
       "Artículo 36. Promoción de proyectos en IGC."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "cosechado": [
@@ -957087,6 +959085,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-17-bis",
+      "Artículo 17 bis. Declaraciones responsables."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "comunicandoselo": [
@@ -957215,6 +959225,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-121",
       "Artículo 121. Creación y extinción."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title5",
+      "art-22",
+      "Artículo 22. De las instancias encargadas del seguimien"
     ]
   ],
   "corran": [
@@ -958273,6 +960289,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-45",
       "Artículo 45. Derecho de voto."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "contratarlo": [
@@ -958519,6 +960541,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones administrativas en materia de "
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-65",
+      "Artículo 65. Multas coercitivas."
     ]
   ],
   "contribuyera": [
@@ -959995,6 +962023,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-60",
       "Artículo 60. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "conciliando": [
@@ -964545,6 +966579,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-19",
+      "Artículo 19. Sanciones aplicables a las cooperativas."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones de apoyo financiero."
     ]
   ],
   "conscientes": [
@@ -966905,6 +968951,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas y objetivos de emprendimiento en e"
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito territorial de aplicación."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-9",
+      "Artículo 9. Fomento de la venta local."
     ]
   ],
   "conductora": [
@@ -967477,6 +969535,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-27",
       "Artículo 27. Inicio y organización de los servicios."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-49",
+      "Artículo 49. Medios de transporte público."
     ]
   ],
   "configurara": [
@@ -967851,6 +969915,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "cotejada": [
@@ -969083,6 +971153,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Servicio integral de apoyo a familias y pe"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title7",
+      "art-65",
+      "Artículo 65. Adhesión al voluntariado."
     ]
   ],
   "concesionadas": [
@@ -974409,6 +976485,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-24",
       "Artículo 24. Salud y seguridad en el trabajo."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title6",
+      "art-30",
+      "Artículo 30. Salud y seguridad laboral."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "consells": [
@@ -975379,6 +977467,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "coexisten": [
@@ -975447,6 +977541,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "concluyere": [
@@ -976829,6 +978929,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-44",
       "Artículo 44. Prescripción."
+    ],
+    [
+      "BOE-A-2017-8524",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de la asistencia sanitaria."
     ]
   ],
   "copo": [
@@ -978261,6 +980367,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-16",
       "Artículo 16. Identificación de los perros de asistencia"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones."
     ]
   ],
   "condecoradas": [
@@ -978475,6 +980587,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto de empresa."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "conducida": [
@@ -978773,6 +980891,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-22",
       "Artículo 22. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-128",
+      "Artículo 128. Responsabilidad."
     ]
   ],
   "coros": [
@@ -979289,6 +981413,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Potestad de autoorganización."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "cortavientos": [
@@ -980239,6 +982369,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "compararlos": [
@@ -983245,6 +985381,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "conduciendose": [
@@ -984541,6 +986683,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-32",
       "Artículo 32. Condiciones de accesibilidad en el transpo"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de accesibilidad en la edifica"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de accesibilidad en los espaci"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title5",
+      "art-29",
+      "Artículo 29. Condiciones de accesibilidad en el sistema"
     ]
   ],
   "condujeren": [
@@ -985211,6 +987371,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-26",
       "Artículo 26. Colonias felinas."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios y prestaciones."
     ]
   ],
   "coloma": [
@@ -986251,6 +988417,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de las personas usuarias, per"
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación de los vehículos que prestan"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones."
     ]
   ],
   "conviniera": [
@@ -987793,6 +989977,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "constituyese": [
@@ -988217,6 +990407,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-185",
       "Artículo 185. Infracciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
     ]
   ],
   "consignarlos": [
@@ -988889,6 +991091,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-58",
       "Artículo 58. Medidas para la accesibilidad."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title6",
+      "art-28",
+      "Artículo 28. Empleo público."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
     ]
   ],
   "conseguidas": [
@@ -989223,6 +991443,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-38",
+      "Artículo 38. Centro de Coordinación de Emergencias de E"
     ]
   ],
   "colmara": [
@@ -990069,6 +992295,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-64",
       "Artículo 64. Comité de igualdad."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "consentimientos": [
@@ -994769,6 +997001,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "comportamentales": [
@@ -995191,6 +997435,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones en el ámbito de los servicios "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "coagulacion": [
@@ -995295,6 +997545,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para obtener la ayuda."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "companeras": [
@@ -995841,6 +998097,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-60",
       "Artículo 60. Interés personal."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title11",
+      "art-63",
+      "Artículo 63. Interés superior."
     ]
   ],
   "convalidarse": [
@@ -995861,6 +998123,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-55",
       "Artículo 55. Realización del ensayo de identificación."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "comisionada": [
@@ -995951,6 +998219,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
     [
       "BOE-A-2019-7220",
       "title4",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
       "art-38",
       "Artículo 38. Venta de entradas."
     ]
@@ -996847,6 +999121,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias de los s"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-46",
+      "Artículo 46. Proyecto de Intervención Social."
     ]
   ],
   "cognitivas": [
@@ -997137,6 +999423,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de la Actividad Física y el Deporte e"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "consensuar": [
@@ -997351,6 +999643,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-84",
+      "Artículo 84. Infracciones."
     ]
   ],
   "concesionen": [
@@ -998181,6 +1000479,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-9",
       "Artículo 9. Limitaciones en la concertación."
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y efectos de los acuerdos de "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title9",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title9",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-6",
+      "Artículo 6. Formalización y efectos de los acuerdos de "
     ]
   ],
   "conejo": [
@@ -1000707,6 +1003029,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-20",
       "Artículo 20. Condiciones de implantación de aplicación "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-67",
+      "Artículo 67. Gestión del conocimiento en políticas soci"
     ]
   ],
   "conjeturas": [
@@ -1001231,6 +1003559,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
     ]
   ],
   "compensan": [
@@ -1002335,6 +1004669,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-49",
       "Artículo 49. Autorizaciones."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "comunico": [
@@ -1006507,6 +1008847,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-24",
       "Artículo 24. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-28",
+      "Artículo 28. Condecoraciones y distinciones."
     ]
   ],
   "conmemorara": [
@@ -1007945,6 +1010291,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Perspectiva de género transversal e interse"
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-11",
+      "Artículo 11. Pago del coste de la acción concertada."
     ]
   ],
   "consensuadas": [
@@ -1011393,6 +1013745,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-58",
+      "Artículo 58. Viviendas reservadas."
     ]
   ],
   "colocan": [
@@ -1011607,6 +1013965,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-138",
       "Artículo 138. Libertad de objeto."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-38",
+      "Artículo 38. Instrumentos fiscales e incentivos."
     ]
   ],
   "compulsiva": [
@@ -1011967,6 +1014331,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-15",
       "Artículo 15. Autorización o ratificación judicial."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-70",
+      "Artículo 70. Infracciones graves."
     ]
   ],
   "committee": [
@@ -1012351,6 +1014721,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Clases de ayudas, medidas y reconocimientos"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "cocheras": [
@@ -1014143,6 +1016519,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para obtener la ayuda."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "confluencias": [
@@ -1016325,6 +1018707,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-46",
       "Artículo 46. Ayudas a salas de cine."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title5",
+      "art-33",
+      "Artículo 33. Preferencia en los asientos y plazas reser"
     ]
   ],
   "coexistiran": [
@@ -1017851,6 +1020239,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-60",
       "Artículo 60. Prohibición de explotación indirecta de la"
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de información."
     ]
   ],
   "condenatorios": [
@@ -1020833,6 +1023227,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-74",
       "Artículo 74. Reservas."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas usuarias de l"
     ]
   ],
   "concesionalidad": [
@@ -1021065,6 +1023465,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title7",
+      "art-64",
+      "Artículo 64. Actuación en emergencias."
     ]
   ],
   "contestarle": [
@@ -1021647,6 +1024053,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-125",
       "Artículo 125. Inicio del expediente de reparcelación."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
     ]
   ],
   "coercitivamente": [
@@ -1022457,6 +1024869,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-31",
       "Artículo 31. Herramientas para la promoción de la salud"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-33",
+      "Artículo 33. Director o directora del plan."
     ]
   ],
   "contario": [
@@ -1022559,6 +1024977,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-66",
       "Artículo 66. Carrera profesional."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-59",
+      "Artículo 59. La Academia de Seguridad Pública de Extrem"
     ]
   ],
   "compensandolo": [
@@ -1023407,6 +1025831,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-64",
       "Artículo 64. Comité de igualdad."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-10",
+      "Artículo 10. Autonomía."
     ]
   ],
   "contactores": [
@@ -1025063,6 +1027493,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title11",
       "art-81",
       "Artículo 81. Responsabilidad."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-75",
+      "Artículo 75. Responsables."
     ]
   ],
   "correccional": [
@@ -1028025,6 +1030461,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-43",
       "Artículo 43. Condiciones de accesibilidad en las activi"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title8",
+      "art-39",
+      "Artículo 39. Accesibilidad a las actividades culturales"
     ]
   ],
   "coedicion": [
@@ -1028341,6 +1030783,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "consolidan": [
@@ -1028703,6 +1031151,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-78",
       "Artículo 78. Régimen del derecho a la protección del pe"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title3",
+      "art-19",
+      "Artículo 19. Sanciones."
     ]
   ],
   "computaron": [
@@ -1029257,6 +1031711,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Eutanasia."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "coav": [
@@ -1029759,6 +1032219,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "conservandolas": [
@@ -1031659,6 +1034125,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-20",
       "Artículo 20. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "contumacia": [
@@ -1031937,6 +1034409,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-70",
       "Artículo 70. Medidas de protección."
+    ],
+    [
+      "BOE-A-2017-5952",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cog": [
@@ -1032101,6 +1034579,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "coagulada": [
@@ -1032465,6 +1034949,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejecución de las funciones de la Agencia."
     ]
   ],
   "colegiaciones": [
@@ -1032799,6 +1035289,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-25",
       "Artículo 25. Derecho a la protección social."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title7",
+      "art-33",
+      "Artículo 33. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-50",
+      "Artículo 50. Consejería competente en materia de servic"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-54",
+      "Artículo 54. Coordinación con otros sectores."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-58",
+      "Artículo 58. Coordinación entre los servicios sociales "
     ]
   ],
   "coice": [
@@ -1033183,6 +1035697,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-60",
       "Artículo 60. Sistema de seguimiento de las poblaciones "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-48",
+      "Artículo 48. Sistema de Información sobre servicios soc"
     ]
   ],
   "contrajeran": [
@@ -1038123,6 +1040643,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Moratoria de la emisión de liquidaciones de"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title19",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "correspondinetes": [
@@ -1039739,6 +1042265,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-210-bis",
       "Artículo 210 bis. Exención subjetiva."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "concertarlas": [
@@ -1040625,6 +1043157,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-24",
       "Artículo 24. Tutela judicial y administrativa del derec"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-42",
+      "Artículo 42. Tutela judicial y administrativa del derec"
     ]
   ],
   "compatibiliza": [
@@ -1040711,6 +1043249,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "conocible": [
@@ -1040767,6 +1043311,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "concesivos": [
@@ -1042631,6 +1045187,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "concienciarla": [
@@ -1042675,6 +1045237,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "comorbilidades": [
@@ -1042689,6 +1045257,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias y actuaciones en el ámbito sa"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "coronaria": [
@@ -1042703,6 +1045277,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "convulsiones": [
@@ -1042711,6 +1045291,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "complicada": [
@@ -1042719,6 +1045305,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "codifican": [
@@ -1042735,6 +1045327,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "colecistectomia": [
@@ -1042743,6 +1045341,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "corial": [
@@ -1042795,6 +1045399,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "cortisol": [
@@ -1042943,6 +1045553,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "cone": [
@@ -1042967,6 +1045583,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "corneal": [
@@ -1043019,6 +1045641,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "coprocultivo": [
@@ -1043035,6 +1045663,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "conizacion": [
@@ -1043083,6 +1045717,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "coscojal": [
@@ -1043533,6 +1046173,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-9",
       "Artículo 9. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-10",
+      "Artículo 10. Preparadora Física/Preparador Físico."
     ]
   ],
   "combatan": [
@@ -1043593,6 +1046239,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-20",
       "Artículo 20. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
     ]
   ],
   "conselleri": [
@@ -1043827,6 +1046479,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "cobijen": [
@@ -1043927,6 +1046585,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-27",
+      "Artículo 27. Incompatibilidades."
     ]
   ],
   "convo": [
@@ -1044529,6 +1047199,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a recibir cuidados paliativos inte"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a los cuidados paliativos integral"
     ]
   ],
   "conficto": [
@@ -1046205,6 +1048881,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "consensuandolos": [
@@ -1046991,6 +1049673,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento, apoyo institucional y conci"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "cople": [
@@ -1047055,6 +1049743,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "condicionas": [
@@ -1047151,6 +1049845,80 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-44",
       "Artículo 44. Medidas provisionales."
+    ]
+  ],
+  "consensuando": [
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-57",
+      "Artículo 57. Formación."
+    ]
+  ],
+  "cobreros": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "cohabiten": [
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ]
+  ],
+  "conveniales": [
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen retributivo del personal."
+    ]
+  ],
+  "concusion": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "computerizada": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "cohessiona": [
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47",
+      "Artículo 47. Instrumentos técnicos."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47-bis",
+      "Artículo 47 Bis. Bases jurídicas para el tratamiento de"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47-ter",
+      "Artículo 47 Ter. Régimen jurídico y obligaciones legale"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47-quater",
+      "Artículo 47 Quáter. Acceso a la información contenida e"
     ]
   ]
 };

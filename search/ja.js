@@ -3828,5 +3828,13 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "art-10",
       "Artículo 10. Organización comarcal. Órganos."
     ]
+  ],
+  "jak": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
   ]
 };

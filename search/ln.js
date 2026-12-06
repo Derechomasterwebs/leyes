@@ -324,5 +324,13 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "art-1",
       "Artículo 1. Definiciones"
     ]
+  ],
+  "lntersexuales": [
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
+    ]
   ]
 };

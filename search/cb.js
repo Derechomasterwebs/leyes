@@ -102,5 +102,13 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "art-3",
       "Artículo 3. Objetivos obligatorios mínimos de venta o c"
     ]
+  ],
+  "cbfb": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
   ]
 };

@@ -12353,6 +12353,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-46",
       "Artículo 46. Solidaridad y cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-17",
+      "Artículo 17. Acompañamiento de los pacientes."
     ]
   ],
   "vinculado": [
@@ -15289,6 +15295,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-84",
       "Artículo 84. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-95",
+      "Artículo 95. Desarrollo de la función inspectora."
     ]
   ],
   "visualizacion": [
@@ -25553,6 +25565,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-24",
       "Artículo 24. Contrato Programa de las organizaciones de"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "virtuales": [
@@ -26365,6 +26383,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title12",
       "art-41",
       "Artículo 41. Protocolo de atención policial a la identi"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas en el ámbito de la educación unive"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-15",
+      "Artículo 15. Reconocimiento oficial de comunidades cata"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-18",
+      "Artículo 18. Las comunidades catalanas virtuales en el "
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-19",
+      "Artículo 19. El Registro de las comunidades catalanas e"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios y prestaciones."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title4",
+      "art-22",
+      "Artículo 22. Encuentros geográficos de comunidades cata"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-5",
+      "Artículo 5. Devengo."
     ]
   ],
   "viabilidad": [
@@ -28825,6 +28891,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-26",
       "Artículo 26. Colonias felinas."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas usuarias de centr"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-6",
+      "Artículo 6. Unidad perceptora, unidad familiar y núcleo"
     ]
   ],
   "viceversa": [
@@ -29655,6 +29739,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-66",
       "Artículo 66. Actuaciones u omisiones infractoras."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "vinculos": [
@@ -51779,6 +51869,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47-bis",
+      "Artículo 47 Bis. Bases jurídicas para el tratamiento de"
     ]
   ],
   "vicepresidencia": [
@@ -54705,6 +54801,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-17",
       "Artículo 17. Seguros de vida y rentas temporales o vita"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-11",
+      "Artículo 11. Patrimonio computable de la unidad familia"
     ]
   ],
   "vitalicia": [
@@ -55609,6 +55711,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-6",
+      "Artículo 6. Cláusula general antidiscriminatoria."
     ]
   ],
   "vital": [
@@ -58665,6 +58773,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-48",
       "Artículo 48. Resolución del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
     ]
   ],
   "viables": [
@@ -59989,6 +60103,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Mediación cultural."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "violentamente": [
@@ -60835,6 +60955,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación de la Ley 7/2014, de 23 de di"
     ]
   ],
   "visitas": [
@@ -63459,6 +63585,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-23",
       "Artículo 23. Medidas de incentivo del emprendimiento in"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title6",
+      "art-25",
+      "Artículo 25. Infracciones graves."
     ]
   ],
   "vivas": [
@@ -67479,6 +67611,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 1/2006, de 23 de mar"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vino": [
@@ -70047,6 +70185,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-29",
       "Artículo 29. Información, señalización y seguridad."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-36",
+      "Artículo 36. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "vistos": [
@@ -73665,6 +73815,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-28",
       "Artículo 28. Residuos domésticos y comerciales."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title6",
+      "art-58",
+      "Artículo 58. Deber de abstención."
     ]
   ],
   "viajen": [
@@ -76093,6 +76249,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-52",
+      "Artículo 52. Derecho a la atención y a la asistencia ju"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "vizcaya": [
@@ -79541,6 +79709,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-56",
+      "Artículo 56. Concurrencia de sanciones."
     ]
   ],
   "viese": [
@@ -81381,6 +81555,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "visibilidad": [
@@ -85431,6 +85611,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores y directrices de las po"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de los pacientes en situación de i"
     ]
   ],
   "videos": [
@@ -86557,6 +86749,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-61",
+      "Artículo 61. Graduación de sanciones."
     ]
   ],
   "visibilizando": [
@@ -87197,6 +87401,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title13",
       "art-45",
       "Artículo 45. Medidas de remoción y cese e indemnización"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-42",
+      "Artículo 42. Tutela judicial y administrativa del derec"
     ]
   ],
   "viera": [
@@ -89513,6 +89729,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-5",
       "Artículo 5. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-5",
+      "Artículo 5. Titulares del derecho."
     ]
   ],
   "vivieran": [
@@ -90335,6 +90557,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines de semana."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title10",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "viere": [
@@ -90543,6 +90777,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-24",
       "Artículo 24. Organización de las actividades."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-27",
+      "Artículo 27. Uso y retirada del armamento."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-69",
+      "Artículo 69. Sanciones disciplinarias en el ámbito doce"
     ]
   ],
   "viudo": [
@@ -92249,6 +92495,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-40",
       "Artículo 40. Horario de los establecimientos públicos e"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "vibraciones": [
@@ -92821,6 +93073,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title26",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title27",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "vientos": [
@@ -93247,6 +93517,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Desembalses de referencia."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title3",
+      "art-25",
+      "Artículo 25. Planes ambientales."
     ]
   ],
   "vitalidad": [
@@ -95215,6 +95491,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "visitados": [
@@ -96329,6 +96611,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "vih": [
@@ -96511,6 +96799,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas de prevención de infecciones de tr"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-20",
+      "Artículo 20. Campañas de prevención de enfermedades de "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "visor": [
@@ -97839,6 +98139,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-36",
       "Artículo 36. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-34",
+      "Artículo 34. Promoción de una cultura inclusiva."
     ]
   ],
   "viesen": [
@@ -98845,6 +99157,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-4",
+      "Artículo 4. Mecanismos de control del potencial vitícol"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de control previo: plantación de"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen sancionador derivado de plantacione"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "vitivinicola": [
@@ -99501,6 +99855,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y principios de esta ley."
     ]
   ],
   "vinedos": [
@@ -100081,6 +100447,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y principios de esta ley."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-4",
+      "Artículo 4. Mecanismos de control del potencial vitícol"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-8",
+      "Artículo 8. Orden de arranque."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "viticolas": [
@@ -100233,6 +100641,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
     ]
   ],
   "vides": [
@@ -102585,6 +103005,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-63",
       "Artículo 63. Unidades de participación ciudadana."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-76",
+      "Artículo 76. Competencia sancionadora."
     ]
   ],
   "visceras": [
@@ -103199,6 +103625,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Mención de añada y variedad en vinos sin d"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-4",
+      "Artículo 4. Mecanismos de control del potencial vitícol"
     ]
   ],
   "viticultora": [
@@ -103365,6 +103803,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Plantaciones para autoconsumo."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de control previo: plantación de"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-8",
+      "Artículo 8. Orden de arranque."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen sancionador derivado de plantacione"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "vinicola": [
@@ -103579,6 +104059,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-35",
       "Artículo 35. Vinos de explotación."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de control previo: plantación de"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
     ]
   ],
   "vinilos": [
@@ -104151,6 +104643,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. El registro vitícola de Castilla-La Mancha"
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-6",
+      "Artículo 6. Control permanente del potencial vitícola: "
     ]
   ],
   "vitivinicultura": [
@@ -104623,6 +105121,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-8",
+      "Artículo 8. Procesos electorales y de referéndum."
     ]
   ],
   "videollamadas": [
@@ -106281,6 +106785,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-106",
       "Artículo 106. Omisión de la fiscalización."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "viciado": [
@@ -107077,6 +107587,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-18",
       "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de accesibilidad a la sociedad "
     ]
   ],
   "vigencias": [
@@ -108045,6 +108561,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-39",
+      "Artículo 39. Protección del consumidor y usuario."
     ]
   ],
   "violando": [
@@ -110633,6 +111155,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-21",
       "Artículo 21. Regulación de horarios."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario de los establecimientos públicos."
     ]
   ],
   "vicedirector": [
@@ -112235,6 +112763,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "vinieron": [
@@ -113865,6 +114399,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-43",
       "Artículo 43. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-49",
+      "Artículo 49. Derecho de admisión."
     ]
   ],
   "viendose": [
@@ -115157,6 +115697,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y derechos reconocidos."
     ]
   ],
   "vitamina": [
@@ -116795,6 +117341,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-61",
       "Artículo 61. Transportes."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-49",
+      "Artículo 49. Medios de transporte público."
     ]
   ],
   "vincularlos": [
@@ -117225,6 +117777,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vitrificacion": [
@@ -117241,6 +117799,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vitreo": [
@@ -117409,6 +117973,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-61",
       "Artículo 61. Coordinación administrativa general."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-29",
+      "Artículo 29. Modo de ejercicio."
     ]
   ],
   "viceconsejeros": [
@@ -117537,6 +118107,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-61",
       "Artículo 61. Coordinación administrativa general."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-29",
+      "Artículo 29. Modo de ejercicio."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-4",
+      "Artículo 4. Sector público autonómico."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "viajera": [
@@ -118085,6 +118673,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Órganos de gobierno y administración."
+    ]
+  ],
+  "videoportero": [
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-58",
+      "Artículo 58. Viviendas reservadas."
+    ]
+  ],
+  "vit": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

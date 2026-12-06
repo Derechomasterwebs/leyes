@@ -372,5 +372,29 @@ window.BOE_SEARCH_SHARDS["bc"] = {
       "art-11",
       "Artículo 11. Categorías del patrimonio cultural inmater"
     ]
+  ],
+  "bcl2": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "bc1": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "bcr": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
   ]
 };

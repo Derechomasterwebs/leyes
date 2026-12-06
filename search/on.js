@@ -4017,6 +4017,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-57",
       "Artículo 57. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-62",
+      "Artículo 62. Medidas provisionales."
     ]
   ],
   "onda": [
@@ -5135,6 +5141,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-84",
       "Artículo 84. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-20",
+      "Artículo 20. Campañas de prevención de enfermedades de "
     ]
   ],
   "onoro": [

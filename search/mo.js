@@ -22597,6 +22597,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-56",
       "Artículo 56. Contenido de los planes de movilidad soste"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-22",
+      "Artículo 22. Plan de actuación y memorias de actividad."
     ]
   ],
   "modulos": [
@@ -30995,6 +31001,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-24",
       "Artículo 24. Contrato Programa de las organizaciones de"
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
     ]
   ],
   "motivaron": [
@@ -34013,6 +34025,78 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-4",
+      "Artículo 4. De los principios informadores."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a los cuidados paliativos integral"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title3",
+      "art-14",
+      "Artículo 14. Sobre las obligaciones de los profesionale"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-16",
+      "Artículo 16. Sobre las garantías para el efectivo respe"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-20",
+      "Artículo 20. De los Comités de Ética Asistencial."
     ]
   ],
   "motivadoras": [
@@ -39539,6 +39623,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-45",
       "Artículo 45. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-16",
+      "Artículo 16. Sobre las garantías para el efectivo respe"
     ]
   ],
   "montante": [
@@ -42233,6 +42323,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2017-5830",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas públicas."
     ]
   ],
   "motivarlo": [
@@ -45321,6 +45423,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-25",
       "Artículo 25. Patrimonio cultural."
+    ],
+    [
+      "BOE-A-2017-6070",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "montana": [
@@ -50885,6 +50993,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. La Administración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-32",
+      "Artículo 32. Asignación de la dirección y coordinación "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title5",
+      "art-113",
+      "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title2",
+      "art-3",
+      "Artículo 3. Programas y servicios."
     ]
   ],
   "modifiquen": [
@@ -52961,6 +53087,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-142",
       "Artículo 142. Departamento de tutela."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-11",
+      "Artículo 11. Patrimonio computable de la unidad familia"
     ]
   ],
   "motivados": [
@@ -54625,6 +54757,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Colaboración con el Centro de Coordinación "
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-41",
+      "Artículo 41. Colaboración."
     ]
   ],
   "movilizado": [
@@ -56575,6 +56713,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-51",
       "Artículo 51. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-25",
+      "Artículo 25. Acreditación e identificación profesional."
     ]
   ],
   "montadas": [
@@ -64213,6 +64357,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen jurídico y procedimiento."
     ]
   ],
   "motocicletas": [
@@ -66399,6 +66549,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-20",
       "Artículo 20. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2017-523",
+      "title1",
+      "art-11",
+      "Artículo 11. Tipos de actuaciones estadísticas."
     ]
   ],
   "monitores": [
@@ -66665,6 +66821,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-46",
       "Artículo 46. Escuelas de animación juvenil."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
     ]
   ],
   "monitor": [
@@ -67099,6 +67267,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Diplomas de Federaciones Deportivas."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title5",
+      "art-60",
+      "Artículo 60. Acreditaciones profesionales."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesiones reguladas del deporte."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
     ]
   ],
   "monitoras": [
@@ -67209,6 +67401,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-41",
       "Artículo 41. Profesionales de juventud."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-33",
+      "Artículo 33. Protección de la juventud LGTBI+."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitora Deportiva/Monitor Deportivo."
     ]
   ],
   "monitora": [
@@ -67403,6 +67607,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Diplomas de Federaciones Deportivas."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesiones reguladas del deporte."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
     ]
   ],
   "montreal": [
@@ -67691,6 +67913,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "modulara": [
@@ -68219,6 +68447,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificaciones."
     ]
   ],
   "motivaciones": [
@@ -69277,6 +69511,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-15",
+      "Artículo 15. Protocolo de atención integral a personas "
     ]
   ],
   "motivaba": [
@@ -71663,6 +71903,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Características del sistema de apoyos."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-24",
+      "Artículo 24. Naturaleza del Sistema Público de Servicio"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-59",
+      "Artículo 59. Profesionales y servicios sociales."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación de la cuantía de Renta Garan"
     ]
   ],
   "modernizar": [
@@ -73537,6 +73801,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-49",
       "Artículo 49 Promoción de nuevos públicos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "morbilidad": [
@@ -75827,6 +76103,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-11",
       "Artículo 11. Derivación y seguimiento en las unidades d"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "motos": [
@@ -81343,6 +81625,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-25",
       "Artículo 25. Consejo de la Movilidad del Principado de "
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales."
     ]
   ],
   "monitorizados": [
@@ -83095,6 +83383,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "morales": [
@@ -84819,6 +85113,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Adecuaciones en los créditos financiados c"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "motw": [
@@ -85454,6 +85754,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -86173,6 +86479,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-42",
       "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de atención integral a personas "
     ]
   ],
   "modificarlas": [
@@ -86385,6 +86697,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title12",
       "art-146",
       "Artículo 146. Infracciones en los transportes por cable"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-46",
+      "Artículo 46. Medidas provisionales previas inmediatas."
     ]
   ],
   "motorizadas": [
@@ -87941,6 +88259,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-32",
       "Artículo 32. Estrategia valenciana de juventud."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de la diversidad familiar."
     ]
   ],
   "monomarental": [
@@ -88909,6 +89233,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "motociclismo": [
@@ -89307,6 +89637,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "moderada": [
@@ -89741,6 +90077,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Protocolos operativos."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-69",
+      "Artículo 69. Infracciones muy graves."
     ]
   ],
   "momentaneas": [
@@ -90261,6 +90603,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-45",
       "Artículo 45. Colaboración, cooperación y coordinación c"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-11",
+      "Artículo 11. Departamento competente en materia de segu"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-12",
+      "Artículo 12. Territorios históricos."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-13",
+      "Artículo 13. Municipios."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-14",
+      "Artículo 14. Comisión de Protección Civil de Euskadi."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-30",
+      "Artículo 30. Otros planes territoriales."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-34",
+      "Artículo 34. Movilización de recursos."
     ]
   ],
   "monarquia": [
@@ -90810,6 +91194,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2021-908",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2017-4447",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -92101,6 +92491,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Voluntariado en el ámbito de la protección "
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-24",
+      "Artículo 24. Uniformidad."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos específicos."
     ]
   ],
   "molinos": [
@@ -94033,6 +94435,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "moro": [
@@ -97809,6 +98217,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-37",
       "Artículo 37. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-84",
+      "Artículo 84. Infracciones."
     ]
   ],
   "monocloropropano": [
@@ -98389,6 +98803,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "monetarizadas": [
@@ -98669,6 +99095,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "monopalmitato": [
@@ -99511,6 +99943,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "motricidad": [
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
+    ]
+  ],
+  "modelados": [
+    [
+      "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "monopatental": [
+    [
+      "BOE-A-2017-1291",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ]
 };

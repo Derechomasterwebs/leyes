@@ -15629,6 +15629,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-69",
       "Artículo 69. Objetivos europeos de calidad."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias del consejero o de la consejer"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "rinv": [
@@ -16581,6 +16593,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-57",
       "Artículo 57. Pago."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tipo de gravamen aplicable en los juegos d"
     ]
   ],
   "rinda": [
@@ -17861,6 +17909,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-27",
       "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "riquezas": [
@@ -21783,6 +21837,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "rizolisis": [

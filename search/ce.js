@@ -487,6 +487,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-34",
+      "Artículo 34. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title5",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "ceuta": [
@@ -14103,6 +14115,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "cerdo": [
@@ -14509,6 +14527,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "certificacion": [
@@ -16291,6 +16315,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "censo": [
@@ -21685,6 +21715,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-40",
       "Artículo 40. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipo de gravamen aplicable a los juegos me"
     ]
   ],
   "cedidas": [
@@ -22581,6 +22629,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-38",
+      "Artículo 38. Venta de entradas."
     ]
   ],
   "celebrar": [
@@ -33565,6 +33619,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Publicidad y registro."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificaciones en instalaciones, actividad"
     ]
   ],
   "cerradas": [
@@ -36753,6 +36813,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Nombramiento."
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title4",
+      "art-12",
+      "Artículo 12. Cese."
     ]
   ],
   "cesado": [
@@ -39559,6 +39625,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-44",
       "Artículo 44. Funcionamiento de la asamblea."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title1",
+      "art-3",
+      "Artículo 3. Día Internacional de la Cataluña Exterior."
     ]
   ],
   "celebrarlo": [
@@ -42961,6 +43033,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-156",
       "Artículo 156. Régimen económico."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title4",
+      "art-37",
+      "Artículo 37. Colaboración y deber de secreto."
     ]
   ],
   "cedido": [
@@ -44645,6 +44723,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-36",
       "Artículo 36. De la oferta de empleo público u otro inst"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7354",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto de activos no productivos."
     ]
   ],
   "certificaran": [
@@ -47309,6 +47399,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-86",
       "Artículo 86. Cancelación."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title7",
+      "art-63",
+      "Artículo 63. Régimen aplicable."
     ]
   ],
   "centralizados": [
@@ -49803,6 +49899,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-45",
       "Artículo 45. Unidad especializada en materia de partici"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title3",
+      "art-14",
+      "Artículo 14. Facultades de la Oficina de Control Económ"
     ]
   ],
   "centralizacion": [
@@ -50327,6 +50429,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-17",
       "Artículo 17. Registros de organizaciones prestadoras de"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title3",
+      "art-14",
+      "Artículo 14. Facultades de la Oficina de Control Económ"
     ]
   ],
   "celebro": [
@@ -54059,6 +54167,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-38",
       "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-11670",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de medidas de eficiencia energética."
     ]
   ],
   "cerveza": [
@@ -57121,6 +57241,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-116",
       "Artículo 116. Responsabilidad solidaria por las obligac"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cedan": [
@@ -58887,6 +59013,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-92",
       "Artículo 92. Las actividades de buceo."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-13",
+      "Artículo 13. Sistema de gestión de la accesibilidad uni"
     ]
   ],
   "certifique": [
@@ -59591,6 +59723,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "centesima": [
@@ -63545,6 +63683,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-26",
+      "Artículo 26. Protección y cesión de datos."
     ]
   ],
   "cesaren": [
@@ -67321,6 +67465,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-24",
       "Artículo 24. Zonas de apuestas en recintos deportivos o"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "cerebrales": [
@@ -67341,6 +67491,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "cercania": [
@@ -67787,6 +67943,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas y objetivos de emprendimiento en e"
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-38",
+      "Artículo 38. Zona Básica de Servicios Sociales."
     ]
   ],
   "cederse": [
@@ -68359,6 +68527,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-7",
       "Artículo 7. Publicidad y cesión de datos."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-26",
+      "Artículo 26. Protección y cesión de datos."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-40",
+      "Artículo 40. Recogida y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección y cesión de datos."
     ]
   ],
   "cercanas": [
@@ -68709,6 +68895,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-74",
       "Artículo 74. Utilización de las instalaciones deportiva"
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "centenario": [
@@ -69025,6 +69217,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-28",
       "Artículo 28. Modificación de la Ley 13/2008, de 3 de di"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ceso": [
@@ -71823,6 +72021,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-20",
       "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
     ]
   ],
   "celestes": [
@@ -72549,6 +72753,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title7",
+      "art-33",
+      "Artículo 33. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-45",
+      "Artículo 45. Modelo básico de intervención."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-59",
+      "Artículo 59. Profesionales y servicios sociales."
     ]
   ],
   "cercanos": [
@@ -74517,6 +74751,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-74",
+      "Artículo 74. Principios de la actividad planificadora."
     ]
   ],
   "certificable": [
@@ -76981,6 +77221,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Variedades de vid."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "centra": [
@@ -77771,6 +78017,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-39",
       "Artículo 39. Educación."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación de la Ley 7/2014, de 23 de di"
     ]
   ],
   "celula": [
@@ -77911,6 +78163,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "centradas": [
@@ -79369,6 +79627,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-16",
       "Artículo 16. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-18",
+      "Artículo 18. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ceguera": [
@@ -79401,6 +79671,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas del sistema educativo público de A"
     ]
   ],
   "celular": [
@@ -79997,6 +80273,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-67",
+      "Artículo 67. Faltas leves en el ámbito docente."
     ]
   ],
   "cerraran": [
@@ -81337,6 +81619,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Reconocimiento de la unidad de vinculación"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones."
     ]
   ],
   "cepario": [
@@ -81915,6 +82203,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Espectáculos públicos y actividades recreat"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-5",
+      "Artículo 5. Devengo."
     ]
   ],
   "certificante": [
@@ -84487,6 +84781,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-77",
       "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-65",
+      "Artículo 65. Faltas muy graves en el ámbito docente."
     ]
   ],
   "ceim": [
@@ -84999,6 +85299,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "cepa": [
@@ -87949,6 +88255,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "cervicales": [
@@ -90183,6 +90501,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "celulitis": [
@@ -90191,6 +90515,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "cefaleas": [
@@ -90199,6 +90529,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "cesarea": [
@@ -90225,6 +90561,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos de la madre."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "cervix": [
@@ -90985,6 +91327,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-7",
       "Artículo 7. Reconocimiento de asturianía."
+    ]
+  ],
+  "ceremoniales": [
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-22",
+      "Artículo 22. Actuación bajo la coordinación de la Comun"
+    ]
+  ],
+  "cerebelosa": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

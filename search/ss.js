@@ -261,6 +261,12 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "title1",
       "art-7",
       "Artículo 7. Capacitación profesional para el adiestrami"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-11",
+      "Artículo 11. Capacitación profesional de adiestrador o "
     ]
   ],
   "sscci0112": [

@@ -10401,6 +10401,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-19",
       "Artículo 19. Directorio de bibliotecas de Canarias."
+    ],
+    [
+      "BOE-A-2017-5830",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de conciliación presupuestaria y ba"
     ]
   ],
   "bursatiles": [
@@ -10903,6 +10909,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-2420",
+      "title3",
+      "art-17",
+      "Artículo 17. Principios básicos de actuación."
     ]
   ],
   "bucodental": [
@@ -11861,6 +11873,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de los pacientes en situación de i"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-45",
+      "Artículo 45. Modelo básico de intervención."
     ]
   ],
   "buscaran": [
@@ -12467,6 +12491,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-5",
       "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "burgos": [
@@ -13389,6 +13419,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-27",
       "Artículo 27. Modificación de la disposición adicional o"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
+      "Artículo segundo. Modificación de la Ley 12/2013, de 20"
     ]
   ],
   "bujias": [
@@ -13721,6 +13757,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-43",
       "Artículo 43. Promoción y apoyo a la presencia en mercad"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title2",
+      "art-8",
+      "Artículo 8. Órgano Coordinador para la Igualdad LGTBI+."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "buzon": [
@@ -15123,6 +15171,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "buteno": [

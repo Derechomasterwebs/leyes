@@ -23331,6 +23331,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-12",
       "Artículo 12. Contenido material del Servicio."
+    ],
+    [
+      "BOE-A-2016-11671",
+      "title3",
+      "art-34",
+      "Artículo 34. Disposiciones generales."
     ]
   ],
   "ordenadora": [
@@ -28055,6 +28061,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas y objetivos de emprendimiento en e"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y principios orientadores de la p"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-36",
+      "Artículo 36. Principios orientadores de la organización"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-39",
+      "Artículo 39. Área de Servicios Sociales."
     ]
   ],
   "ordenara": [
@@ -32903,6 +32927,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-17",
       "Artículo 17. Los programas de acción voluntaria."
+    ],
+    [
+      "BOE-A-2017-3481",
+      "title1",
+      "articulo-unico-creacion-y-regimen-juridico-del-registro-de-g",
+      "Artículo único. Creación y régimen jurídico del Registr"
     ]
   ],
   "organizan": [
@@ -33631,6 +33661,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-75",
       "Artículo 75. Las federaciones canarias de deportes y ju"
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo de la Cataluña Exterior."
     ]
   ],
   "ordenando": [
@@ -46679,6 +46721,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Profesiones reguladas en el ámbito del depo"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesiones reguladas del deporte."
     ]
   ],
   "organizaran": [
@@ -52435,6 +52483,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-63",
       "Artículo 63. Especial protección de las personas con di"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-28",
+      "Artículo 28. Condecoraciones y distinciones."
     ]
   ],
   "originen": [
@@ -53603,6 +53657,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2017-3069",
+      "title2",
+      "art-10",
+      "Artículo 10. Preparadora Física/Preparador Físico."
     ]
   ],
   "oralmente": [
@@ -57315,6 +57375,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title2",
+      "art-4",
+      "Artículo 4. La Oficina de Control Económico."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title3",
+      "art-6",
+      "Artículo 6. Sujetos y regímenes de contabilidad."
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title3",
+      "art-14",
+      "Artículo 14. Facultades de la Oficina de Control Económ"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-28",
+      "Artículo 28. Objeto y ámbito de aplicación."
     ]
   ],
   "originar": [
@@ -61759,6 +61843,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto y material curri"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title6",
+      "art-35",
+      "Artículo 35. Condiciones de accesibilidad en la socieda"
     ]
   ],
   "ordenandose": [
@@ -62287,6 +62377,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión Permanente de Inversiones."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-43",
+      "Artículo 43. Retribuciones en la situación de segunda a"
     ]
   ],
   "originariamente": [
@@ -62697,6 +62793,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
   ],
   "ordenaran": [
@@ -64961,6 +65063,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-24",
       "Artículo 24. Competencias de la Conselleria de Hacienda"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "ortopedias": [
@@ -65659,6 +65767,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema sanitario público de A"
     ]
   ],
   "organicos": [
@@ -67909,6 +68023,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Principio de gratuidad."
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificaciones de la acción concertada."
     ]
   ],
   "originarian": [
@@ -72509,6 +72629,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-37",
       "Artículo 37. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-75",
+      "Artículo 75. Responsables."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-35",
+      "Artículo 35. Ejecutantes."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title2",
+      "art-15",
+      "Artículo 15. Exacción del Impuesto sobre las actividade"
     ]
   ],
   "organizadora": [
@@ -73087,6 +73231,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-14",
       "Artículo 14. Eventos con animales de compañía."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización de las actividades deportivas"
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tipo de gravamen aplicable en los juegos d"
     ]
   ],
   "organizada": [
@@ -74895,6 +75057,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-17",
       "Artículo 17. Documentos de la memoria democrática valen"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "originaron": [
@@ -75697,6 +75865,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10294",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "originaran": [
@@ -78899,6 +79073,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-150",
       "Artículo 150. Sanciones."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 3/1990, de 29 de ju"
     ]
   ],
   "orientativo": [
@@ -80091,6 +80271,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 7/2004, de 18 de oc"
     ]
   ],
   "orientarse": [
@@ -81453,6 +81639,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-35",
       "Artículo 35. Principio de coeducación, planes y conteni"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "ortopedica": [
@@ -81835,6 +82027,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-44",
       "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-72",
+      "Artículo 72. Código de Ética Profesional."
     ]
   ],
   "orientadora": [
@@ -83633,6 +83831,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-21",
       "Artículo 21. Servicio integral de apoyo a familias y pe"
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "ortofotografias": [
@@ -84035,6 +84239,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Del fomento del consumo de productos y serv"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "ordenamientos": [
@@ -84487,6 +84697,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-38",
       "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de accesibilidad en los espaci"
     ]
   ],
   "originaren": [
@@ -85143,6 +85359,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento de modificación sustancial d"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencia sancionadora."
     ]
   ],
   "oran": [
@@ -85657,6 +85879,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "orbitales": [
@@ -87459,6 +87687,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema sanitario público de A"
     ]
   ],
   "ortopedicas": [
@@ -87847,6 +88081,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento, apoyo institucional y conci"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "originadoras": [
@@ -89319,6 +89559,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-50",
+      "Artículo 50. Consejería competente en materia de servic"
     ]
   ],
   "organologicas": [
@@ -89669,6 +89915,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "orientandolos": [
@@ -89697,6 +89949,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ornamento": [

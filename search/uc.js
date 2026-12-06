@@ -1677,6 +1677,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title3",
       "art-35",
       "Artículo 35. Confinamiento por la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "uc1083": [

@@ -15123,6 +15123,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-35",
+      "Artículo 35. Conceptos."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-15",
+      "Artículo 15. Objetivos de la participación."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-66",
+      "Artículo 66. Emprendimiento e innovación social."
     ]
   ],
   "identificarse": [
@@ -25013,6 +25037,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-25",
       "Artículo 25. Acciones de sensibilización, información, "
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de intervención."
     ]
   ],
   "identidades": [
@@ -25459,6 +25495,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-24",
       "Artículo 24. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes y contenidos educativos."
     ]
   ],
   "identificadores": [
@@ -25917,6 +25959,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-94",
       "Artículo 94. Proyecto común de fusión."
+    ],
+    [
+      "BOE-A-2017-11002",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro electrónico de comunicaciones de l"
     ]
   ],
   "identificador": [
@@ -26561,6 +26609,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-12",
       "Artículo 12. Identificación de los animales de compañía"
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-47",
+      "Artículo 47. Instrumentos técnicos."
     ]
   ],
   "identificables": [
@@ -27169,6 +27229,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-11",
       "Artículo 11. Período electoral."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title9",
+      "art-49",
+      "Artículo 49. Medios de transporte público."
     ]
   ],
   "ida": [
@@ -29391,6 +29457,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2017-7817",
+      "title2",
+      "art-5",
+      "Artículo 5. El Registro de catalanes residentes en el e"
+    ],
+    [
+      "BOE-A-2017-5830",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas públicas."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "identificandose": [
@@ -29513,6 +29603,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-75",
       "Artículo 75. Servicios de vigilancia e inspección de la"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-38",
+      "Artículo 38. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "idiomaticos": [
@@ -30351,6 +30453,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho al tratamiento del dolor y cualqui"
+    ],
+    [
+      "BOE-A-2016-12435",
+      "title2",
+      "art-2",
+      "Artículo 2. Nombramiento."
     ]
   ],
   "ideales": [
@@ -31015,6 +31123,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-2017-10293",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title4",
+      "art-41",
+      "Artículo 41. Personas transexuales, transgénero y perso"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-44",
+      "Artículo 44. Documentación."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title1",
+      "art-5",
+      "Artículo 5. Profesionalidad de la gestión."
     ]
   ],
   "identification": [
@@ -31513,6 +31645,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-9",
       "Artículo 9. Las personas destinatarias de la acción vol"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas usuarias de centr"
     ]
   ],
   "ideologia": [
@@ -32193,6 +32331,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes."
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title5",
+      "art-61",
+      "Artículo 61. Graduación de sanciones."
     ]
   ],
   "identificarlas": [
@@ -32299,6 +32443,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-56",
       "Artículo 56. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-75",
+      "Artículo 75. Responsables."
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title4",
+      "articulo-cuarto-puesta-en-servicio-de-instalaciones-y-establ",
+      "Artículo cuarto. Puesta en servicio de instalaciones y "
     ]
   ],
   "identificarlos": [

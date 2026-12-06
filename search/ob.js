@@ -17931,6 +17931,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title3",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "obstaculizar": [
@@ -20903,6 +20915,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
     ]
   ],
   "obtendra": [
@@ -46177,6 +46195,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Actuaciones relativas a los bienes objeto d"
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y efectos de los acuerdos de "
+    ],
+    [
+      "BOE-A-2017-5117",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title9",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-6",
+      "Artículo 6. Formalización y efectos de los acuerdos de "
     ]
   ],
   "observado": [
@@ -54007,6 +54049,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos prioritarios de inversión."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de accesibilidad a edificacione"
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-16",
+      "Artículo 16. Conclusión de las actuaciones."
     ]
   ],
   "obli": [
@@ -58721,6 +58775,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-69",
       "Artículo 69. Derechos en materia de administración elec"
+    ],
+    [
+      "BOE-A-2017-8842",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos específicos."
     ]
   ],
   "obstaculice": [
@@ -59131,6 +59191,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-75",
       "Artículo 75. Cultura."
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title14",
+      "art-84",
+      "Artículo 84. Infracciones."
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
     ]
   ],
   "obrase": [
@@ -63123,6 +63195,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "obtuvo": [
@@ -65191,6 +65275,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-59",
       "Artículo 59. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-34",
+      "Artículo 34. Salud laboral."
     ]
   ],
   "obstaculizado": [
@@ -65629,6 +65719,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "obrado": [
@@ -65975,6 +66071,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-17",
       "Artículo 17. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "obligacionistas": [
@@ -69627,6 +69729,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-22",
       "Artículo 22. Situaciones excepcionales de necesidad."
+    ],
+    [
+      "BOE-A-2017-5043",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "obtendria": [
@@ -70135,6 +70243,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-40",
       "Artículo 40. Metodología de trabajo transversal y fases"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "obice": [
@@ -71073,6 +71187,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-5831",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones en materia de licencia ambien"
+    ],
+    [
+      "BOE-A-2017-2468",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
+      "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "observadora": [
@@ -73151,6 +73283,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-19",
       "Artículo 19. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-24",
+      "Artículo 24. Potestades de la Agencia."
     ]
   ],
   "obtenerlo": [
@@ -76669,6 +76807,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-31",
       "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-7816",
+      "title3",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "obten": [
@@ -76919,6 +77063,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-39",
       "Artículo 39. Prestación de servicios obstétricos y gine"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "obstructiva": [
@@ -76927,6 +77077,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "obstruyese": [
@@ -77045,6 +77201,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Deberes con respecto a la adecuación del e"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "obte": [
@@ -77251,6 +77413,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-59",
       "Artículo 59. Actos y recursos."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de los pacientes en situación de i"
     ]
   ],
   "observatori": [

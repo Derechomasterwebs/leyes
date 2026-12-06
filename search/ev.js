@@ -8267,6 +8267,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-15",
       "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2017-8527",
+      "title3",
+      "art-30",
+      "Artículo 30. Educación Universitaria."
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de las personas menores de edad a "
     ]
   ],
   "evaluara": [
@@ -14183,6 +14195,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para el ejercicio del derecho de ac"
     ]
   ],
   "evidencia": [
@@ -18423,6 +18441,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Evaluación del sistema de I+D+i de Castill"
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title4",
+      "art-41",
+      "Artículo 41. Pase a segunda actividad por insuficiencia"
     ]
   ],
   "evita": [
@@ -18727,6 +18751,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "evaluen": [
@@ -19367,6 +19403,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Información institucional, organizativa y d"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title4",
+      "art-76",
+      "Artículo 76. Vigencia y efectos del Plan Estratégico de"
     ]
   ],
   "evacuar": [
@@ -20095,6 +20137,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2017-13900",
+      "title4",
+      "art-27",
+      "Artículo 27. Modo de ejercicio."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-18",
+      "Artículo 18. Instrumentos de ordenación del territorio "
     ]
   ],
   "evaluadas": [
@@ -20685,6 +20739,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-44",
       "Artículo 44. Creación de nuevos servicios públicos."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title5",
+      "art-26",
+      "Artículo 26. Estatuto personal de la dirección de la ag"
     ]
   ],
   "evaluables": [
@@ -21583,6 +21643,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-38",
       "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title14",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "evacuara": [
@@ -25075,6 +25141,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-124",
       "Artículo 124. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2017-3067",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
     ]
   ],
   "evaluarle": [
@@ -28025,6 +28097,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-11",
       "Artículo 11. Período electoral."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-36",
+      "Artículo 36. Recuperación del tejido socio-económico."
     ]
   ],
   "evacuen": [
@@ -28513,6 +28591,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Los programas comarcales de desarrollo rur"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title20",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "evaluadores": [
@@ -29175,6 +29259,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y personas responsable"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "evitan": [
@@ -29689,6 +29779,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Unidades de igualdad de género."
+    ],
+    [
+      "BOE-A-2017-5086",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "evacue": [
@@ -30787,6 +30883,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Promoción del derecho a la igualdad de opo"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de acción positiva en beneficio de"
     ]
   ],
   "evitaran": [
@@ -31481,6 +31583,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-24",
       "Artículo 24. Garantías de los derechos de los pacientes"
+    ],
+    [
+      "BOE-A-2017-7178",
+      "title4",
+      "art-16",
+      "Artículo 16. Sobre las garantías para el efectivo respe"
     ]
   ],
   "evacuarse": [
@@ -32785,6 +32893,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "evaluativos": [
@@ -33865,6 +33979,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones de los servicios comunitarios bá"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title3",
+      "art-31",
+      "Artículo 31. Profesional de referencia."
     ]
   ],
   "evacuadas": [
@@ -35081,6 +35201,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-21",
       "Artículo 21. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-27",
+      "Artículo 27. Uso y retirada del armamento."
     ]
   ],
   "evocando": [
@@ -35635,6 +35761,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ]
+  ],
+  "evha": [
+    [
+      "BOE-A-2017-1291",
+      "title28",
+      "art-90",
+      "Artículo 90. Creación de la Autoridad de Transporte Met"
     ]
   ]
 };

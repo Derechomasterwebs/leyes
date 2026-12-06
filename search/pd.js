@@ -222,5 +222,13 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "art-30",
       "Artículo 30. Incentivos del personal docente en investi"
     ]
+  ],
+  "pdgfr": [
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
   ]
 };

@@ -1731,6 +1731,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-185",
       "Artículo 185. Infracciones."
+    ],
+    [
+      "BOE-A-2017-8526",
+      "title1",
+      "articulo-unico-reparacion-juridica-de-las-victimas-del-franq",
+      "Artículo único. Reparación jurídica de las víctimas del"
+    ],
+    [
+      "BOE-A-2017-657",
+      "title7",
+      "art-126",
+      "Artículo 126. Infracciones graves."
     ]
   ],
   "vulnerado": [
@@ -2715,6 +2727,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-37",
       "Artículo 37. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2017-11910",
+      "title2",
+      "art-9",
+      "Artículo 9. Vulneración del derecho a la igualdad de op"
     ]
   ],
   "vulneracion": [
@@ -4009,6 +4027,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2017-9488",
+      "title10",
+      "art-41",
+      "Artículo 41. Objeto de las infracciones."
     ]
   ],
   "vulnerables": [
@@ -6867,6 +6891,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-51",
       "Artículo 51. Formación de los cuerpos de Policía Local "
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title17",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "vuelta": [
@@ -9311,6 +9341,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso de las personas usuarias"
+    ],
+    [
+      "BOE-A-2017-9487",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de acceso en el entorno laboral."
     ]
   ],
   "vuelvan": [
@@ -11457,6 +11493,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title9",
+      "art-75",
+      "Artículo 75. Responsables."
     ]
   ],
   "vuelto": [
@@ -12167,6 +12209,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "vulnerara": [

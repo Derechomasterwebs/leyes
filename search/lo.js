@@ -3121,6 +3121,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-16",
       "Artículo 16. Área de exclusión temporal."
+    ],
+    [
+      "BOE-A-2016-12048",
+      "title2",
+      "art-6",
+      "Artículo 6. Potestades de investigación e inspección."
     ]
   ],
   "localizada": [
@@ -6793,6 +6799,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Uso de los símbolos de Navarra."
+    ],
+    [
+      "BOE-A-2017-1291",
+      "title25",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "lotes": [
@@ -8929,6 +8941,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-37",
       "Artículo 37. Acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-24",
+      "Artículo 24. Potestades de la Agencia."
     ]
   ],
   "logico": [
@@ -10283,6 +10301,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-67",
       "Artículo 67. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-588",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de viñedo abandonado y efectos"
     ]
   ],
   "lograrlos": [
@@ -11849,6 +11873,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-45",
       "Artículo 45. Municipio logístico estratégico."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title5",
+      "art-38",
+      "Artículo 38. Centro de Coordinación de Emergencias de E"
     ]
   ],
   "localizarse": [
@@ -14377,6 +14407,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-45",
       "Artículo 45. Municipio logístico estratégico."
+    ],
+    [
+      "BOE-A-2017-10455",
+      "title3",
+      "art-26",
+      "Artículo 26. Armamento y medios técnicos."
     ]
   ],
   "logren": [
@@ -15137,6 +15173,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-7",
       "Artículo 7. Actividad de comercialización y distribució"
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title1",
+      "art-11",
+      "Artículo 11. Tipo de gravamen aplicable en los juegos d"
     ]
   ],
   "logopedas": [
@@ -17657,6 +17711,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-29",
       "Artículo 29. Investigación en la formación profesional."
+    ],
+    [
+      "BOE-A-2017-6071",
+      "title3",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-491",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la acción concertad"
     ]
   ],
   "locomocion": [
@@ -19595,6 +19661,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-30",
       "Artículo 30. Declaración de lugar de la memoria democrá"
+    ],
+    [
+      "BOE-A-2017-2357",
+      "title2",
+      "art-15",
+      "Artículo 15. Exacción del Impuesto sobre las actividade"
     ]
   ],
   "losas": [
@@ -20158,6 +20230,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
     ],
     [
       "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-5086",
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
@@ -22463,6 +22541,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-90",
       "Artículo 90. Composición."
+    ],
+    [
+      "BOE-A-2017-4394",
+      "title2",
+      "art-49",
+      "Artículo 49. Modificación de la Ley 5/2006, de 2 de may"
     ]
   ],
   "longitudes": [
@@ -24645,6 +24729,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-16",
       "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2017-5194",
+      "title4",
+      "art-15",
+      "Artículo 15. Inventario y mapa de riesgos."
     ]
   ],
   "localizaron": [
@@ -26403,6 +26493,146 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-37",
       "Artículo 37. Concepto de venta directa."
+    ]
+  ],
+  "lobby": [
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-3",
+      "Artículo 3. Sector público de Aragón."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-35",
+      "Artículo 35. Conceptos."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-37",
+      "Artículo 37. Régimen jurídico del Registro."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-38",
+      "Artículo 38. Códigos de conducta."
+    ]
+  ],
+  "lobbies": [
+    [
+      "BOE-A-2017-10292",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-36",
+      "Artículo 36. Registro."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-37",
+      "Artículo 37. Régimen jurídico del Registro."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-38",
+      "Artículo 38. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-39",
+      "Artículo 39. Medidas aplicables en caso de incumplimien"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title7",
+      "art-63",
+      "Artículo 63. Sanciones aplicables a otras personas por "
+    ]
+  ],
+  "lobistas": [
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-35",
+      "Artículo 35. Conceptos."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-36",
+      "Artículo 36. Registro."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-37",
+      "Artículo 37. Régimen jurídico del Registro."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-38",
+      "Artículo 38. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-39",
+      "Artículo 39. Medidas aplicables en caso de incumplimien"
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2017-10292",
+      "title7",
+      "art-63",
+      "Artículo 63. Sanciones aplicables a otras personas por "
+    ]
+  ],
+  "lobista": [
+    [
+      "BOE-A-2017-10292",
+      "title4",
+      "art-37",
+      "Artículo 37. Régimen jurídico del Registro."
     ]
   ]
 };
