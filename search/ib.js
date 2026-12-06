@@ -1271,6 +1271,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo de Dirección. Naturaleza y comp"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-17",
+      "Artículo 17. Composición."
     ]
   ],
   "ibc": [
@@ -1871,6 +1883,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title5",
       "art-67",
       "Artículo 67. Configuración digital de los procedimiento"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-192",
+      "Artículo 192. Portugal e Iberoamérica."
     ]
   ],
   "iberoamericana": [
@@ -2005,6 +2023,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-26",
       "Artículo 26. De los avales."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-192",
+      "Artículo 192. Portugal e Iberoamérica."
     ]
   ],
   "iberoamericanas": [
@@ -2771,6 +2795,34 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "ibassal": [
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-20",
+      "Artículo 20. La Unidad de Enfermedades Profesionales."
+    ]
+  ],
+  "ibsalut": [
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo de Dirección. Naturaleza y comp"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-17",
+      "Artículo 17. Composición."
     ]
   ]
 };

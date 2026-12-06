@@ -3007,6 +3007,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Patrimonio de la Comunidad Autónoma de Anda"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-139",
+      "Artículo 139. Exenciones y bonificaciones."
     ]
   ],
   "gozar": [
@@ -11779,6 +11785,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-10",
       "Artículo 10. Variables que determinan la distribución d"
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title1",
+      "art-75",
+      "Artículo 75. Convocatorias y promoción interna de los f"
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title1",
+      "art-76",
+      "Artículo 76. Creación del Cuerpo Superior Facultativo d"
     ]
   ],
   "gobernadores": [
@@ -13269,6 +13287,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-22",
       "Artículo 22. Personas transexuales. Medidas en el ámbit"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos reproductivos de las personas tra"
     ]
   ],
   "gorda": [
@@ -13613,6 +13643,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "goldenberg": [

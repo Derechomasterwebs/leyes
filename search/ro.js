@@ -511,6 +511,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-52",
       "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones del Tercer Sector Social de "
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-11",
+      "Artículo 11. Entidades colaboradoras con la protección "
     ]
   ],
   "rol": [
@@ -873,6 +885,42 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y actuaciones."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyecto de vida, historia de vida y plan d"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades significativas de las personas "
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-53",
+      "Artículo 53. Investigación, desarrollo e innovación."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-5",
+      "Artículo 5. De los apoyos y su tipología."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-6",
+      "Artículo 6. El apoyo para la activación del proyecto de"
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-11",
+      "Artículo 11. Apoyos para un envejecimiento activo."
     ]
   ],
   "rojo": [
@@ -1409,6 +1457,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-156-4",
       "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-75",
+      "Artículo 75. Personas responsables."
     ]
   ],
   "rotacion": [
@@ -2017,6 +2071,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-32",
+      "Artículo 32. Profesionales de atención directa en los c"
     ]
   ],
   "roles": [
@@ -2475,6 +2535,42 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-27",
       "Artículo 27. Currículum."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-9",
+      "Artículo 9. Sensibilización."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title3",
+      "art-8",
+      "Artículo 8. Información y difusión."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title4",
+      "art-13",
+      "Artículo 13. Comunicación y difusión."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-18",
+      "Artículo 18. Concepto de género."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-27",
+      "Artículo 27. Integración de la perspectiva de género en"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-43",
+      "Artículo 43. Erradicación de prejuicios en los centros "
     ]
   ],
   "rodeado": [
@@ -2823,6 +2919,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-25-bis",
       "Artículo 25 bis. Funcionario responsable de la tramitac"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo de Dirección. Naturaleza y comp"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title8",
+      "art-180",
+      "Artículo 180. Organización del Observatorio de las Muje"
     ]
   ],
   "robos": [
@@ -3909,6 +4017,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title6",
+      "art-25",
+      "Artículo 25. Salud laboral."
     ]
   ],
   "ropas": [
@@ -4239,6 +4353,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-86",
       "Artículo 86. Deber de adaptación al ambiente."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-20",
+      "Artículo 20. Significado de la transversalidad y criter"
     ]
   ],
   "rollet": [
@@ -4279,6 +4399,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-31",
+      "Artículo 31. Botiquín farmacéutico excepcional de carác"
     ]
   ],
   "rotatorio": [
@@ -4539,6 +4665,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-40",
       "Artículo 40. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-31",
+      "Artículo 31. Presidencia."
     ]
   ],
   "rotulacion": [
@@ -6373,6 +6505,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-60",
+      "Artículo 60. Instrumentos de protección de Áreas Patrim"
     ]
   ],
   "rodadura": [
@@ -7645,6 +7783,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-57",
       "Artículo 57. Red dotacional de sistemas locales."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-34",
+      "Artículo 34. Otros usos y aprovechamientos."
     ]
   ],
   "rotulo": [
@@ -8141,6 +8285,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-34",
       "Artículo 34. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-24",
+      "Artículo 24. Funcionamiento de los centros."
     ]
   ],
   "romper": [
@@ -8257,6 +8407,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-12",
       "Artículo 12. Perímetros de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-37",
+      "Artículo 37. Cerramientos laterales de los caminos."
     ]
   ],
   "rodea": [
@@ -9583,6 +9739,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-29",
       "Artículo 29. Facultades de comprobación."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-7",
+      "Artículo 7. Familias monoparentales."
     ]
   ],
   "ropciv": [
@@ -10269,6 +10431,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-70",
       "Artículo 70. La distribución y dispensación de medicame"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title6",
+      "art-54",
+      "Artículo 54. Dispensación de medicamentos veterinarios."
     ]
   ],
   "rodenticida": [
@@ -10297,6 +10465,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-52",
       "Artículo 52. Obligaciones de coordinación de los servic"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-79",
+      "Artículo 79. Servicio de atención de llamadas de urgenc"
     ]
   ],
   "rombo": [
@@ -13309,6 +13483,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos de las víctimas y sus familiares."
+    ],
+    [
+      "BOE-A-2024-20163",
+      "title1",
+      "art-2",
+      "Artículo 2. Derechos de las víctimas y sus familiares."
     ]
   ],
   "rompiera": [

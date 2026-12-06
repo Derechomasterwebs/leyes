@@ -5791,6 +5791,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-9",
       "Artículo 9. Ámbito de aplicación de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-20",
+      "Artículo 20. La Unidad de Enfermedades Profesionales."
     ]
   ],
   "aeroportuarias": [
@@ -14273,6 +14279,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aeepp": [
@@ -14469,6 +14481,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-20-bis",
       "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-72",
+      "Artículo 72. Cuota íntegra."
     ]
   ],
   "aerogeneradores": [
@@ -14663,6 +14681,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-17",
       "Artículo 17. Declaración de especial interés público, s"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-71",
+      "Artículo 71. Base imponible."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-72",
+      "Artículo 72. Cuota íntegra."
     ]
   ],
   "aeroespacial": [
@@ -15159,6 +15195,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-7",
       "Artículo 7. Identificación del medicamento, garantías d"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-44",
+      "Artículo 44. Venta directa de medicamentos de uso human"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title3",
+      "art-48",
+      "Artículo 48. Procedimientos."
     ]
   ],
   "aesap": [
@@ -21285,6 +21333,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ]
+  ],
+  "aereoportuarios": [
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-20",
+      "Artículo 20. La Unidad de Enfermedades Profesionales."
     ]
   ]
 };

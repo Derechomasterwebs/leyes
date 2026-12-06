@@ -3951,6 +3951,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-47",
       "Artículo 47. Suspensión cautelar de la prestación."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-84",
+      "Artículo 84. Sanciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-60",
+      "Artículo 60. Procedimiento."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-85",
+      "Artículo 85. Procedimiento sancionador."
     ]
   ],
   "onda": [
@@ -4181,6 +4199,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-169",
       "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los consumidores"
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title3",
+      "art-12",
+      "Artículo 12. Seguimiento de los planes de inversión y c"
     ]
   ],
   "onr": [
@@ -4415,6 +4445,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-23",
       "Artículo 23. Utilización de bolsas de plástico, de prod"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-41",
+      "Artículo 41. Cuotas."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-22",
+      "Artículo 22. Infraestructuras científico-tecnológicas."
     ]
   ],
   "ondas": [
@@ -4915,6 +4963,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito del servicio público de comunicación"
     ]
   ],
   "ondeara": [
@@ -4979,6 +5033,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-15",
       "Artículo 15. Alianza Gallega por el Clima."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-84",
+      "Artículo 84. Exenciones y bonificaciones."
     ]
   ],
   "onoro": [

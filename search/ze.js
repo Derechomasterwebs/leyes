@@ -428,5 +428,13 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "art-179",
       "Artículo 179. Cuota."
     ]
+  ],
+  "zeleny": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
+    ]
   ]
 };

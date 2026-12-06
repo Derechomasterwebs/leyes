@@ -31885,6 +31885,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Mesa de la Calidad Alimentaria Diferenciad"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-31",
+      "Artículo 31. Observatorio Asturiano de la Innovación."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficina Vasca de Transición Energética y Ca"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title3",
+      "art-17",
+      "Artículo 17. Estrategias de transición energética y cam"
     ]
   ],
   "ter": [
@@ -42243,6 +42261,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-42",
       "Artículo 42. Temporalidad de los créditos."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-16",
+      "Artículo 16. Reglamentación."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-21",
+      "Artículo 21. Regulación de la actividad y de los medios"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title2",
+      "art-10",
+      "Artículo 10. Fomento del consumo."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-8",
+      "Artículo 8. Estadísticas, estudios y proyectos."
+    ],
+    [
+      "BOE-A-2024-25051",
+      "title1",
+      "art-8",
+      "Artículo 8. Integración y procesos de estabilización de"
     ]
   ],
   "teoricas": [
@@ -44003,6 +44051,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-19",
+      "Artículo 19. Funcionamiento."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-42",
+      "Artículo 42. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-19",
+      "Artículo 19. Formación del profesorado."
     ]
   ],
   "tercio": [
@@ -46621,6 +46687,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Cultura, ocio y deporte."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-26",
+      "Artículo 26. Bien inmaterial inventariado."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-68",
+      "Artículo 68. Concepto."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title7",
+      "art-40",
+      "Artículo 40. Promoción de una cultura inclusiva."
     ]
   ],
   "tenido": [
@@ -53513,6 +53597,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-102",
+      "Artículo 102. Efectos de la resolución sobre las medida"
     ]
   ],
   "temas": [
@@ -55697,6 +55787,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-43",
       "Artículo 43. Fiestas de interés turístico de la Comunid"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-29",
+      "Artículo 29. Contratación pública."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title3",
+      "art-19",
+      "Artículo 19. Importes."
     ]
   ],
   "testigo": [
@@ -56859,6 +56961,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-78",
       "Artículo 78. Concurrencia de procedimientos."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-91",
+      "Artículo 91. Concurrencia de sanciones."
     ]
   ],
   "tecnologicos": [
@@ -61869,6 +61977,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-59",
       "Artículo 59. Usos de aguas termales, minero-medicinales"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-150",
+      "Artículo 150. Cuotas."
     ]
   ],
   "television": [
@@ -63957,6 +64071,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. La fase de ejecución de las obras de constr"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tercios": [
@@ -67379,6 +67499,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-214",
       "Artículo 214. Prestación de servicios por compañías sum"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
     ]
   ],
   "tenerse": [
@@ -69053,6 +69179,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-36",
       "Artículo 36. Funcionamiento."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-99",
+      "Artículo 99. Medidas especiales para integrar la perspe"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-165",
+      "Artículo 165. La igualdad de género en el teletrabajo."
     ]
   ],
   "telematicamente": [
@@ -69865,6 +70003,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-17",
+      "Artículo 17. Consulta pública del Registro insular de c"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-53",
+      "Artículo 53. Registro de rutas senderistas."
     ]
   ],
   "tendencia": [
@@ -72137,6 +72287,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. Expropiaciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-12",
+      "Artículo 12. Cooperación, colaboración y coordinación i"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-99",
+      "Artículo 99. Medidas especiales para integrar la perspe"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-164",
+      "Artículo 164. Derechos de conciliación de las personas "
     ]
   ],
   "terreno": [
@@ -78887,6 +79055,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-20",
       "Artículo 20. Comisión de Impulso del Turismo Sostenible"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios del Sistema de Protección Civil "
     ]
   ],
   "telegraficos": [
@@ -79767,6 +79941,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-46-bis",
       "Artículo 46 bis. La red de vigilancia de los espacios f"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-22",
+      "Artículo 22. Directrices de eficiencia energética."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-24",
+      "Artículo 24. Directrices en energías renovables."
     ]
   ],
   "terapeuticas": [
@@ -81105,6 +81297,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-109",
       "Artículo 109. Los bienes muebles del patrimonio etnológ"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-29",
+      "Artículo 29. Gestión circular de los residuos municipal"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-47",
+      "Artículo 47. Objetivos para recogida separada de textil"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-48",
+      "Artículo 48. Investigación, desarrollo e innovación en "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-49",
+      "Artículo 49. Reutilización y reciclaje de textiles."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-24",
+      "Artículo 24. Cadena de valor textil."
     ]
   ],
   "tema": [
@@ -81647,6 +81881,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Prolongación de estancias en los centros de"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-6",
+      "Artículo 6. Enfoque e implantación efectiva de la persp"
     ]
   ],
   "termica": [
@@ -85103,6 +85349,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-103",
       "Artículo 103. Tecnología aplicada al envejecimiento act"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones en el ámbito de los servicios "
     ]
   ],
   "teatros": [
@@ -87875,6 +88127,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-26",
       "Artículo 26. Estancia en habitación individual para per"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-94",
+      "Artículo 94. Sujetos responsables por llamadas al númer"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-21",
+      "Artículo 21. Zona de servicios generales."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-13",
+      "Artículo 13. Apoyo a transiciones vitales profundas y d"
     ]
   ],
   "teu": [
@@ -88427,6 +88697,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-43",
       "Artículo 43. Empleo en el sector público."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-148",
+      "Artículo 148. Criterios de actuación en la Administraci"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-158",
+      "Artículo 158. Temarios de los procesos selectivos y for"
     ]
   ],
   "termalismo": [
@@ -90831,6 +91113,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-78",
       "Artículo 78. Testimonios de la historia social."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-39",
+      "Artículo 39. Actuaciones de las Entidades Locales."
     ]
   ],
   "temporero": [
@@ -91699,6 +91987,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de los pacientes menores de edad."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title7",
+      "art-172",
+      "Artículo 172. Evaluación del profesorado y de la funció"
     ]
   ],
   "testamentaria": [
@@ -94153,6 +94447,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-117",
       "Artículo 117. Contenido de la Cuenta General de la Comu"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-29",
+      "Artículo 29. Inscripción y acreditación de los agentes "
     ]
   ],
   "telegrafos": [
@@ -94751,6 +95051,60 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-52",
       "Artículo 52. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-8",
+      "Artículo 8. Estadísticas, estudios y proyectos."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-16",
+      "Artículo 16. Actuaciones en el ámbito de la ocupación p"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-22",
+      "Artículo 22. Fomento de la igualdad y de la conciliació"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-96",
+      "Artículo 96. Medidas de bienestar laboral."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-99",
+      "Artículo 99. Medidas especiales para integrar la perspe"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-148",
+      "Artículo 148. Criterios de actuación en la Administraci"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-163",
+      "Artículo 163. Derechos preferentes para acceder al tele"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-164",
+      "Artículo 164. Derechos de conciliación de las personas "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-165",
+      "Artículo 165. La igualdad de género en el teletrabajo."
     ]
   ],
   "terrorista": [
@@ -95581,6 +95935,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-114",
       "Artículo 114. Excedencia."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-165",
+      "Artículo 165. Medidas de apoyo y protección de la funci"
     ]
   ],
   "teatral": [
@@ -96909,6 +97269,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-26",
       "Artículo 26. Desarrollo del recurso turístico."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-135",
+      "Artículo 135. Hecho Imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-177",
+      "Artículo 177. Hecho imponible."
     ]
   ],
   "terrenales": [
@@ -98665,6 +99037,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-55",
       "Artículo 55. Organización de la estructura de los porta"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes especiales de caminos."
     ]
   ],
   "tensiones": [
@@ -99021,6 +99399,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Autoconsumo con excedentes."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title3",
+      "art-10",
+      "Artículo 10. Planes generales de inversión."
     ]
   ],
   "tenedora": [
@@ -102459,6 +102843,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Loterías."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-79",
+      "Artículo 79. Servicio de atención de llamadas de urgenc"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-94",
+      "Artículo 94. Sujetos responsables por llamadas al númer"
     ]
   ],
   "temeraria": [
@@ -104057,6 +104453,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tendidos": [
@@ -104353,6 +104755,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-207",
       "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
     ]
   ],
   "tendria": [
@@ -104925,6 +105333,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-89",
       "Artículo 89. Modificación de proyectos sometidos a eval"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tensionado": [
@@ -106107,6 +106521,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-4",
+      "Artículo 4. Techo insular de vehículos."
     ]
   ],
   "termotratamientos": [
@@ -109275,6 +109695,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-44",
       "Artículo 44. Acciones en el patrimonio edificado existe"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-23",
+      "Artículo 23. Cadena de valor del envase y del embalaje."
     ]
   ],
   "teledisparo": [
@@ -110395,6 +110821,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-9",
+      "Artículo 9. Institutos de investigación."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title5",
+      "art-38",
+      "Artículo 38. Clasificación."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title5",
+      "art-42",
+      "Artículo 42. Personal de investigación de la Universida"
     ]
   ],
   "tenedoras": [
@@ -111579,6 +112023,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-15",
       "Artículo 15. Formación de mujeres rurales."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-53",
+      "Artículo 53. Planes de formación."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-165",
+      "Artículo 165. La igualdad de género en el teletrabajo."
     ]
   ],
   "termofilo": [
@@ -111721,6 +112177,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-47",
       "Artículo 47. Régimen específico de las intervenciones e"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-48",
+      "Artículo 48. Investigación, desarrollo e innovación en "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-49",
+      "Artículo 49. Reutilización y reciclaje de textiles."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-24",
+      "Artículo 24. Cadena de valor textil."
     ]
   ],
   "tejas": [
@@ -112727,6 +113201,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "tentativa": [
@@ -113211,6 +113691,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-64",
+      "Artículo 64. Inversiones prioritarias."
     ]
   ],
   "tenerife": [
@@ -114197,6 +114683,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-112",
       "Artículo 112. Escolarización equilibrada del alumnado c"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-32",
+      "Artículo 32. Fomento de la permanencia en el sistema ed"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-191",
+      "Artículo 191. Colaboración con otras Administraciones P"
     ]
   ],
   "temporalizacion": [
@@ -114247,6 +114745,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenido de la Estrategia Vasca de Empleo"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención libre de restricciones."
     ]
   ],
   "textuales": [
@@ -114421,6 +114925,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-46",
       "Artículo 46. Absentismo escolar y abandono escolar temp"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-23",
+      "Artículo 23. Prevención, detección y atención temprana."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-32",
+      "Artículo 32. Fomento de la permanencia en el sistema ed"
     ]
   ],
   "tempestiva": [
@@ -114951,6 +115467,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-30",
       "Artículo 30. Tasa por la prestación de servicios admini"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-54",
+      "Artículo 54. Cuotas."
     ]
   ],
   "terapias": [
@@ -115283,6 +115805,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia a través de Osakidetza-Servicio"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-12",
+      "Artículo 12. Guía sanitaria."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-21",
+      "Artículo 21. Estadísticas y tratamiento de datos."
     ]
   ],
   "tecnologos": [
@@ -115309,6 +115855,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-15",
       "Artículo 15. Comité Científico Asesor."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title7",
+      "art-67",
+      "Artículo 67. Innovación y servicios públicos."
     ]
   ],
   "telemedidas": [
@@ -116685,6 +117237,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-52",
       "Artículo 52. El servicio público televisivo de ámbito l"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito del servicio público de comunicación"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-6",
+      "Artículo 6. Impulso de la producción propia."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-13",
+      "Artículo 13. Principio de respeto de la dignidad humana"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-14",
+      "Artículo 14. Principio de universalidad en el acceso al"
     ]
   ],
   "telegraficas": [
@@ -117879,6 +118461,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-96",
       "Artículo 96. Funciones de las liquidadoras o liquidador"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tendida": [
@@ -118091,6 +118679,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-46",
       "Artículo 46. Contenido."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "tenazas": [
@@ -118545,6 +119139,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos de los locales."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-42",
+      "Artículo 42. Despliegue acelerado de tecnología de ener"
     ]
   ],
   "tecia": [
@@ -119155,6 +119755,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-19",
+      "Artículo 19. Atención de menores transexuales."
     ]
   ],
   "terremoto": [
@@ -119759,6 +120371,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-51",
       "Artículo 51. División de viviendas existentes."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-176",
+      "Artículo 176. Cuotas."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-15",
+      "Artículo 15. Parques científicos y/o tecnológicos."
     ]
   ],
   "televisivos": [
@@ -119995,6 +120619,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-27",
       "Artículo 27. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito del servicio público de comunicación"
     ]
   ],
   "tenadas": [
@@ -120477,6 +121107,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-9",
+      "Artículo 9. Deber de colaboración."
     ]
   ],
   "telecopia": [
@@ -120989,6 +121625,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Igualdad de trato y de oportunidades y no d"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-99",
+      "Artículo 99. Medidas especiales para integrar la perspe"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-164",
+      "Artículo 164. Derechos de conciliación de las personas "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-165",
+      "Artículo 165. La igualdad de género en el teletrabajo."
     ]
   ],
   "tensoactivos": [
@@ -121061,6 +121715,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-150",
+      "Artículo 150. Cuotas."
     ]
   ],
   "termicamente": [
@@ -122523,6 +123183,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-78",
       "Artículo 78. Bienes del patrimonio industrial."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-167",
+      "Artículo 167. Declaración de principios de tolerancia c"
     ]
   ],
   "techadas": [
@@ -122837,6 +123503,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-70",
       "Artículo 70. La distribución y dispensación de medicame"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title6",
+      "art-54",
+      "Artículo 54. Dispensación de medicamentos veterinarios."
     ]
   ],
   "terneros": [
@@ -123225,6 +123897,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "tensores": [
@@ -123291,6 +123993,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Estabilidad y formación del empleo público"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-29",
+      "Artículo 29. Inscripción y acreditación de los agentes "
     ]
   ],
   "temporizados": [
@@ -124139,6 +124847,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-29",
       "Artículo 29. Empoderamiento y participación en el ámbit"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-93",
+      "Artículo 93. Atención a las dificultades de aprendizaje"
     ]
   ],
   "techa": [
@@ -124543,6 +125257,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-14",
       "Artículo 14. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
     ]
   ],
   "testan": [
@@ -125097,6 +125817,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Funcionalidades del Observatorio de la Sost"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-14",
+      "Artículo 14. Centros tecnológicos."
     ]
   ],
   "tenencias": [
@@ -126123,6 +126849,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-16",
       "Artículo 16. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "tei": [
@@ -126993,6 +127725,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "termoablacion": [
@@ -127671,6 +128409,70 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-39",
       "Artículo 39. Parcelación urbanística."
+    ]
+  ],
+  "tecnosuelos": [
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-70",
+      "Artículo 70. Gestión de residuos de construcción y demo"
+    ]
+  ],
+  "tetrabromuros": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
+    ]
+  ],
+  "terapeuta": [
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
+    ]
+  ],
+  "temporeras": [
+    [
+      "BOE-A-2024-25455",
+      "title5",
+      "art-16",
+      "Artículo 16. Formación en materia agraria, agroalimenta"
+    ]
+  ],
+  "testimonian": [
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-70",
+      "Artículo 70. Concepto."
+    ]
+  ],
+  "teleconsulta": [
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-36",
+      "Artículo 36. Atención sanitaria en las residencias."
+    ]
+  ],
+  "teletrabaja": [
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-165",
+      "Artículo 165. La igualdad de género en el teletrabajo."
+    ]
+  ],
+  "testimonien": [
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-170",
+      "Artículo 170. El procedimiento disciplinario."
     ]
   ]
 };

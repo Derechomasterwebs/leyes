@@ -1143,6 +1143,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ],
   "epidemiologica": [
@@ -1955,6 +1961,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "epigrafes": [
@@ -4421,6 +4433,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-34",
+      "Artículo 34. Medidas de conservación, protección y recu"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-49",
+      "Artículo 49. Criterios de intervención en los Bienes de"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-61",
+      "Artículo 61. Disposiciones generales de vedas de pesca."
     ]
   ],
   "epidemiologicas": [
@@ -4989,6 +5019,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-15",
       "Artículo 15. Zonas Básicas de Salud."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "epizootias": [
@@ -5495,6 +5531,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-65",
+      "Artículo 65. Medidas de control."
     ]
   ],
   "episiotomia": [
@@ -5979,6 +6021,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-41",
       "Artículo 41. Tasa por servicios sanitarios."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "epresa": [
@@ -6439,6 +6487,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-80",
+      "Artículo 80. Exención y bonificación."
     ]
   ],
   "epizootico": [
@@ -6559,6 +6613,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas extraordinarias en relación con la "
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-35",
+      "Artículo 35. Formación de los profesionales."
     ]
   ],
   "epidemias": [

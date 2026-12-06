@@ -14643,6 +14643,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-142",
       "Artículo 142. Garantías especiales."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos."
     ]
   ],
   "asimilables": [
@@ -15389,6 +15395,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Principios generales y Ley 9/2007, de 22 de"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-38",
+      "Artículo 38. Compromisos para la adhesión."
     ]
   ],
   "asegurar": [
@@ -27091,6 +27103,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Patrimonio de la Comunidad Autónoma de Anda"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "asistencial": [
@@ -29715,6 +29733,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-25",
       "Artículo 25. Instrumentos de financiación."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title6",
+      "art-20",
+      "Artículo 20. Ayudas y subvenciones."
     ]
   ],
   "aspecto": [
@@ -37303,6 +37327,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-6",
+      "Artículo 6. Educación Primaria."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-7",
+      "Artículo 7. Educación Secundaria Obligatoria y Bachille"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación Primaria."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-12",
+      "Artículo 12. Educación Secundaria Obligatoria y Bachill"
     ]
   ],
   "asignaturas": [
@@ -57231,6 +57285,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-65",
       "Artículo 65. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-11",
+      "Artículo 11. Catálogo municipal de caminos públicos."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "asistenciales": [
@@ -64137,6 +64203,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-43",
       "Artículo 43. Condiciones urbanísticas aplicables."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
     ]
   ],
   "asesorara": [
@@ -64535,6 +64607,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-44",
       "Artículo 44. El Consejo Castellano y Leonés de Salud."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-13",
+      "Artículo 13. Implantación del análisis de ciclo de vida"
     ]
   ],
   "asesoria": [
@@ -71139,6 +71217,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-32",
+      "Artículo 32. Servicios de farmacia de atención primaria"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-167",
+      "Artículo 167. Declaración de principios de tolerancia c"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-169",
+      "Artículo 169. El procedimiento informal de solución."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-170",
+      "Artículo 170. El procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Asesora de Pesca."
     ]
   ],
   "asociarse": [
@@ -71765,6 +71873,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos de los consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-48",
+      "Artículo 48. Asociaciones."
     ]
   ],
   "asume": [
@@ -75213,6 +75327,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title9",
+      "art-181",
+      "Artículo 181. Valedor del Pueblo."
     ]
   ],
   "asamblearios": [
@@ -80051,6 +80177,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-33",
+      "Artículo 33. Seguimiento y control de la fauna piscícol"
     ]
   ],
   "aseguradores": [
@@ -81401,6 +81533,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaración de actividades, bienes y rentas"
     ]
   ],
   "asignable": [
@@ -85331,6 +85469,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-169",
       "Artículo 169. Lugar de realización del hecho imponible."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-62",
+      "Artículo 62. Titularidad y carácter patrimonial de los "
     ]
   ],
   "astillado": [
@@ -86277,6 +86421,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-52",
       "Artículo 52. Actividades incompatibles."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-16",
+      "Artículo 16. Retribuciones y compensación de gastos."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-17",
+      "Artículo 17. Apoyo a la capacidad jurídica de las perso"
     ]
   ],
   "asentadas": [
@@ -86483,6 +86639,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-25",
       "Artículo 25. Locales e instalaciones de las oficinas de"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-36",
+      "Artículo 36. Efectos de la condición de espacio industr"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-42",
+      "Artículo 42. Despliegue acelerado de tecnología de ener"
     ]
   ],
   "asta": [
@@ -87311,6 +87479,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Bienes inmuebles: Tipos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-19",
+      "Artículo 19. Puesta en valor de los espacios productivo"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-34",
+      "Artículo 34. Tramitación de proyectos de relocalización"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-20",
+      "Artículo 20. Áreas Patrimoniales de interés cultural."
     ]
   ],
   "asilo": [
@@ -88105,6 +88303,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos del titular."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-9",
+      "Artículo 9. Documentación administrativa."
     ]
   ],
   "ascendiente": [
@@ -88767,6 +88977,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-9",
+      "Artículo 9. Familias con personas en situación de depen"
     ]
   ],
   "asegurarles": [
@@ -90595,6 +90811,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-14",
       "Artículo 14. El comité ejecutivo."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-18",
+      "Artículo 18. Comisión de la Industria y los Espacios Pr"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-16",
+      "Artículo 16. Derechos de las personas menores de edad."
     ]
   ],
   "asistieren": [
@@ -93791,6 +94019,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-12",
+      "Artículo 12. Guía sanitaria."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-27",
+      "Artículo 27. Integración de la perspectiva de género en"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-63",
+      "Artículo 63. Políticas de turismo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-76",
+      "Artículo 76. Protección de las mujeres menores de edad."
     ]
   ],
   "asumiendolas": [
@@ -94173,6 +94425,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y principios rectores de la funció"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-62",
+      "Artículo 62. La respuesta ante las emergencias."
     ]
   ],
   "asequible": [
@@ -97493,6 +97751,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-67",
       "Artículo 67. Tipos de medidas de corrección del mercado"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-84",
+      "Artículo 84. Objeto y organización."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-25",
+      "Artículo 25. Zonas aptas y zonas de interés."
     ]
   ],
   "aseis": [
@@ -98195,6 +98465,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-85",
       "Artículo 85. Plazas educativas y recursos de conciliaci"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asalariado": [
@@ -98503,6 +98779,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-18",
       "Articulo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-18",
+      "Artículo 18. Deberes de las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title5",
+      "art-18",
+      "Artículo 18. Inscripción en el Registro de las entidade"
     ]
   ],
   "aseguraba": [
@@ -98909,6 +99203,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-48",
       "Artículo 48. Centros sociosanitarios."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-33",
+      "Artículo 33. Autorización y responsabilidad."
     ]
   ],
   "asignandoseles": [
@@ -99449,6 +99749,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-36",
+      "Artículo 36. Protocolo de atención a las realidades tra"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title7",
+      "art-41",
+      "Artículo 41. Deporte, ocio y tiempo libre."
     ]
   ],
   "asesoras": [
@@ -99895,6 +100207,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-26",
       "Art. 26."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-74",
+      "Artículo 74. Mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-171",
+      "Artículo 171. Negociación colectiva sobre acoso sexual "
     ]
   ],
   "asumirse": [
@@ -99963,6 +100287,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-23",
       "Artículo 23. Cambio de titulares."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-80",
+      "Artículo 80. Prestación de servicios en polígonos indus"
     ]
   ],
   "asumieran": [
@@ -101515,6 +101845,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-49",
       "Artículo 49. Voto por representación."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-53",
+      "Artículo 53. Investigación, desarrollo e innovación."
     ]
   ],
   "asemejarse": [
@@ -101991,6 +102327,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-42",
       "Artículo 42. Medidas de fomento del alquiler."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-7",
+      "Artículo 7. Oficinas locales de espacios productivos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Gabinete Técnico de Espacios "
     ]
   ],
   "asesoren": [
@@ -102169,6 +102517,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-73",
       "Artículo 73. Mercado laboral."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-62",
+      "Artículo 62. Programa específico de apoyo."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la declaración de PIER."
     ]
   ],
   "asociandolos": [
@@ -102759,6 +103119,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-37",
       "Artículo 37. Reglas especiales para los contratos en lo"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-38",
+      "Artículo 38. Ordenación del territorio, planeamiento ur"
     ]
   ],
   "asia": [
@@ -104509,6 +104875,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-93",
       "Artículo 93. Control financiero."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "asas": [
@@ -105587,6 +105959,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-103",
       "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ascendiendo": [
@@ -107117,6 +107495,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-43",
       "Artículo 43. Medidas frente a ocupaciones ilegales de v"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-8",
+      "Artículo 8. Gabinete Técnico de Espacios Productivos de"
     ]
   ],
   "asilada": [
@@ -107379,6 +107763,78 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-4",
+      "Artículo 4. La ciencia, la tecnología y la innovación c"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-14",
+      "Artículo 14. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-16",
+      "Artículo 16. Unidades de cultura científica y de la inn"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-28",
+      "Artículo 28. Objeto."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-33",
+      "Artículo 33. Plan Asturiano de Ciencia, Tecnología e In"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-34",
+      "Artículo 34. Estrategias en I+D+i."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-47",
+      "Artículo 47. Fomento, impulso y apoyo público de la cie"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-55",
+      "Artículo 55. Cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-66",
+      "Artículo 66. Incentivación de la explotación de los res"
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title1",
+      "art-3",
+      "Artículo 3. Organización competencial."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-4",
+      "Artículo 4. Declaración de PIER."
     ]
   ],
   "asturianos": [
@@ -107513,6 +107969,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-17",
       "Artículo 17. Fomento de la inscripción en el registro d"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-14",
+      "Artículo 14. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-57",
+      "Artículo 57. Coordinación con otros planes de investiga"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-59",
+      "Artículo 59. Promoción de la transferencia de resultado"
     ]
   ],
   "asturianas": [
@@ -107731,6 +108205,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-80",
       "Artículo 80. Patrimonio Documental. Documentos de entid"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-14",
+      "Artículo 14. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-16",
+      "Artículo 16. Unidades de cultura científica y de la inn"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-49",
+      "Artículo 49. Impulso de la innovación, tecnología e inv"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-54",
+      "Artículo 54. Internacionalización del SACI."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-60",
+      "Artículo 60. Valorización y transferencia del conocimie"
     ]
   ],
   "asturiania": [
@@ -108005,6 +108509,84 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-20",
       "Artículo 20. Compra y contratación pública verde."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-7",
+      "Artículo 7. Agentes del Sistema Asturiano de Ciencia, T"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-10",
+      "Artículo 10. Sistema de Formación Profesional y enseñan"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-13",
+      "Artículo 13. Fundaciones."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-27",
+      "Artículo 27. Naturaleza."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-31",
+      "Artículo 31. Observatorio Asturiano de la Innovación."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-32",
+      "Artículo 32. Comité Asturiano para la Integridad de la "
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-33",
+      "Artículo 33. Plan Asturiano de Ciencia, Tecnología e In"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-34",
+      "Artículo 34. Estrategias en I+D+i."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-49",
+      "Artículo 49. Impulso de la innovación, tecnología e inv"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-50",
+      "Artículo 50. Investigación cooperativa y en redes."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-57",
+      "Artículo 57. Coordinación con otros planes de investiga"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-59",
+      "Artículo 59. Promoción de la transferencia de resultado"
     ]
   ],
   "asumiere": [
@@ -108505,6 +109087,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de unidad familiar o de convivenci"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-169",
+      "Artículo 169. El procedimiento informal de solución."
     ]
   ],
   "asintomatica": [
@@ -108711,6 +109299,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. El interés superior del niño o el adolescen"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-86",
+      "Artículo 86. La presidencia."
     ]
   ],
   "asocian": [
@@ -109007,6 +109601,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-53",
       "Artículo 53. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-15",
+      "Artículo 15. Parques científicos y/o tecnológicos."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-18",
+      "Artículo 18. Concepto de género."
     ]
   ],
   "asesorias": [
@@ -109463,6 +110069,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-24",
       "Artículo 24. Curso selectivo."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-26",
+      "Artículo 26. Obligaciones de la entidad titular del cen"
     ]
   ],
   "asentir": [
@@ -109727,6 +110339,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-36",
+      "Artículo 36. Conservación del firme de los caminos."
     ]
   ],
   "astrofisico": [
@@ -110269,6 +110887,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-16",
       "Artículo 16. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-16",
+      "Artículo 16. Relación entre las personas voluntarias y "
     ]
   ],
   "asiente": [
@@ -110581,6 +111205,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "asfalticos": [
@@ -111187,6 +111817,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-74",
       "Artículo 74. Inclusión social."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-22",
+      "Artículo 22. Las personas en los espacios productivos."
     ]
   ],
   "asnos": [
@@ -111497,6 +112133,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asiran": [
@@ -111679,6 +112321,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-43",
       "Artículo 43. Prohibiciones especiales."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-36",
+      "Artículo 36. Conservación del firme de los caminos."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "astacicolas": [
@@ -111803,6 +112457,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "asesorarla": [
@@ -112509,6 +113169,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-36",
+      "Artículo 36. Conservación del firme de los caminos."
     ]
   ],
   "assagador": [
@@ -112769,6 +113435,22 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "asimilacionismo": [
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-78",
+      "Artículo 78. Mujeres de etnias minoritarias."
+    ]
+  ],
+  "asticot": [
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ]
 };

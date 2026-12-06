@@ -9551,6 +9551,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-160",
       "Artículo 160. Sanciones cooperativas."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-90",
+      "Artículo 90. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-62",
+      "Artículo 62. Prescripción."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title6",
+      "art-44",
+      "Artículo 44. Prescripción de infracciones y sanciones."
     ]
   ],
   "ejercitar": [
@@ -14797,6 +14815,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-18",
       "Artículo 18. Participación y solidaridad."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-10",
+      "Artículo 10. Sistema de Formación Profesional y enseñan"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-33",
+      "Artículo 33. Plan Asturiano de Ciencia, Tecnología e In"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-35",
+      "Artículo 35. Actuaciones en el ámbito educativo."
     ]
   ],
   "eje": [
@@ -15591,6 +15627,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-5",
       "Artículo 5. Fomento de las investigaciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-19",
+      "Artículo 19. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-73",
+      "Artículo 73. Educación en valores."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-8",
+      "Artículo 8. Estrategia Andaluza para la Economía Circul"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-33",
+      "Artículo 33. Plan Asturiano de Ciencia, Tecnología e In"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "ejecutiva": [
@@ -25047,6 +25119,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-44",
       "Artículo 44. Acciones administrativas de protección."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title2",
+      "art-8",
+      "Artículo 8. Diálogo ciudadano."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-32",
+      "Artículo 32. Medidas en materia de consumo."
     ]
   ],
   "ejercerla": [
@@ -25409,6 +25493,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-77",
       "Artículo 77. Atribución de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-101",
+      "Artículo 101. Competencia sancionadora."
     ]
   ],
   "ejecutarse": [
@@ -31279,6 +31369,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-66",
       "Artículo 66. Procedimiento para el ejercicio del tanteo"
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho de rectificación."
     ]
   ],
   "ejecutoriedad": [
@@ -31811,6 +31907,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-63",
       "Artículo 63. Contenido."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-28",
+      "Artículo 28. Recursos financieros."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-19",
+      "Artículo 19. Los municipios de Aragón."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ejercerse": [
@@ -40819,6 +40933,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-90",
       "Artículo 90. La fiscalización previa."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
     ]
   ],
   "ejerciten": [
@@ -44345,6 +44465,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-36",
       "Artículo 36. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones en intervención operativa."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-47",
+      "Artículo 47. Política de prevención."
     ]
   ],
   "ejercitasen": [
@@ -45005,6 +45137,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-139",
       "Artículo 139. Comisiones Territoriales de Valoración."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-83",
+      "Artículo 83. Indemnizaciones."
     ]
   ],
   "ejecutaba": [
@@ -46987,6 +47125,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-17",
       "Artículo 17. Determinación de paisajes relevantes."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-167",
+      "Artículo 167. Declaración de principios de tolerancia c"
     ]
   ],
   "ejercerian": [
@@ -47439,6 +47589,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-13",
       "Artículo 13. Relaciones con las empresas públicas prest"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-14",
+      "Artículo 14. Centros tecnológicos."
     ]
   ],
   "ejerciere": [
@@ -50457,6 +50613,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title5",
+      "art-44",
+      "Artículo 44. Condiciones especiales de ejecución de los"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-27",
+      "Artículo 27. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-50",
+      "Artículo 50. Efectos de los planes especiales y de los "
     ]
   ],
   "ejercitan": [
@@ -50617,6 +50791,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "ejecutaren": [
@@ -50891,6 +51071,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Inversor o inversora particular de apoyo a"
+    ]
+  ],
+  "ejecutarian": [
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

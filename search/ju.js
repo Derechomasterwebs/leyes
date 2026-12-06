@@ -27607,6 +27607,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-35",
       "Artículo 35. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-165",
+      "Artículo 165. Medidas de apoyo y protección de la funci"
     ]
   ],
   "justifique": [
@@ -35765,6 +35771,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-38",
+      "Artículo 38. Ordenación del territorio, planeamiento ur"
     ]
   ],
   "justificando": [
@@ -38267,6 +38279,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Particularidades en la tramitación."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones del Tercer Sector Social de "
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-12",
+      "Artículo 12. Guía sanitaria."
     ]
   ],
   "jueces": [
@@ -44733,6 +44757,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-6",
+      "Artículo 6. Presidencia."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejeras o consejeros electivos."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title6",
+      "art-33",
+      "Artículo 33. Procedimiento de acceso a los puestos de l"
     ]
   ],
   "jurisdiccionalmente": [
@@ -51845,6 +51887,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-185",
       "Artículo 185. Plazo para la expropiación de terrenos."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-70",
+      "Artículo 70. Jurados para la concesión de distinciones,"
     ]
   ],
   "justifica": [
@@ -53747,6 +53795,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-23",
       "Artículo 23. Consignación y afianzamiento."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-119",
+      "Artículo 119. Deducciones."
     ]
   ],
   "justificadores": [
@@ -55413,6 +55467,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-69",
       "Artículo 69. Medidas de limitación sanitaria."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-63",
+      "Artículo 63. Medidas cautelares."
     ]
   ],
   "juezas": [
@@ -56265,6 +56325,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejeras o consejeros natos."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-19",
+      "Artículo 19. Evolución de los conceptos."
     ]
   ],
   "juicios": [
@@ -57813,6 +57885,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-17",
       "Artículo 17. Composición y constitución."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-13",
+      "Artículo 13. Secretaría General."
     ]
   ],
   "juro": [
@@ -58049,6 +58127,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-68",
       "Artículo 68. Jubilación."
+    ],
+    [
+      "BOE-A-2025-715",
+      "title3",
+      "art-7",
+      "Artículo 7. Ayuda para favorecer el relevo generacional"
     ]
   ],
   "juntos": [
@@ -58529,6 +58613,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-111-2",
       "Artículo 111-2. Interpretación e integración."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title4",
+      "art-24",
+      "Artículo 24. Comisión de Estudios y Análisis Normativo."
     ]
   ],
   "juntamente": [
@@ -59969,6 +60059,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-33",
       "Artículo 33. Medidas para promover la igualdad."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-70",
+      "Artículo 70. Jurados para la concesión de distinciones,"
     ]
   ],
   "juan": [
@@ -64079,6 +64175,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-148",
       "Artículo 148. Tarifas."
+    ],
+    [
+      "BOE-A-2025-715",
+      "title3",
+      "art-7",
+      "Artículo 7. Ayuda para favorecer el relevo generacional"
     ]
   ],
   "jubilen": [

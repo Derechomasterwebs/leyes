@@ -461,6 +461,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title9",
       "art-155",
       "Artículo 155. Principios generales."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title4",
+      "art-38",
+      "Artículo 38. Enseñanza universitaria."
     ]
   ]
 };

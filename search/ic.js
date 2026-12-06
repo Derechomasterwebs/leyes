@@ -2807,6 +2807,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-29",
+      "Artículo 29. Cría de especies autóctonas."
     ]
   ],
   "iconograficos": [

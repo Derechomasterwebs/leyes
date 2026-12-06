@@ -6513,6 +6513,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-141",
       "Artículo 141. Servicios especiales."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-6",
+      "Artículo 6. Presidencia."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-14",
+      "Artículo 14. Incompatibilidades."
     ]
   ],
   "elaborando": [
@@ -7037,6 +7049,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Funcionamiento."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-10",
+      "Artículo 10. Ordenaciones específicas."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-10",
+      "Artículo 10. Planificación autonómica, insular y local."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-9",
+      "Artículo 9. Control de la situación patrimonial de los "
     ]
   ],
   "elaboracion": [
@@ -17383,6 +17413,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Sistema de autocontrol."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-49",
+      "Artículo 49. Ordenanzas."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-19",
+      "Artículo 19. Los municipios de Aragón."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-52",
+      "Artículo 52. Tipos de planes."
     ]
   ],
   "eliminar": [
@@ -37537,6 +37585,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-95-bis",
       "Artículo 95 bis. Informes de control financiero de subv"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-14",
+      "Artículo 14. Departamento competente en materia de prot"
     ]
   ],
   "eluda": [
@@ -38295,6 +38349,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Competencias del Parlamento de Andalucía."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "elevada": [
@@ -40349,6 +40409,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-87",
       "Artículo 87. Las actas de inspección."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las organizaciones del Ter"
     ]
   ],
   "eligen": [
@@ -42475,6 +42541,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias en materia de medio ambiente."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-60",
+      "Artículo 60. Planificación de medidas de circularidad e"
     ]
   ],
   "elegible": [
@@ -46171,6 +46243,54 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para ser titular de autoriza"
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejeras o consejeros electivos."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-10",
+      "Artículo 10. Cese y cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-14",
+      "Artículo 14. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-16",
+      "Artículo 16. Retribuciones y compensación de gastos."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title4",
+      "art-22",
+      "Artículo 22. Pleno."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title4",
+      "art-23",
+      "Artículo 23. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title4",
+      "art-24",
+      "Artículo 24. Comisión de Estudios y Análisis Normativo."
     ]
   ],
   "elaborarlo": [
@@ -46233,6 +46353,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-92",
       "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-22",
+      "Artículo 22. Plan Director Sectorial de Caminos."
     ]
   ],
   "eliminadas": [
@@ -46591,6 +46717,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Glosario."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas de fomento de la formación en mate"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-112",
+      "Artículo 112. Enseñanzas elementales y profesionales de"
     ]
   ],
   "electrica": [
@@ -49945,6 +50083,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-20",
       "Artículo 20. Regulación del procedimiento electoral y d"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title7",
+      "art-27",
+      "Artículo 27. Consejo Valenciano del Voluntariado."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección, nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-11",
+      "Artículo 11. Comisión Gallega de Artesanía."
     ]
   ],
   "elevados": [
@@ -50727,6 +50883,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Art. 12."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-39",
+      "Artículo 39. Edificación y rehabilitación de edificios."
     ]
   ],
   "elevando": [
@@ -52057,6 +52219,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-58",
+      "Artículo 58. Planes de fomento de la electrificación de"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de sostenibilidad."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-33",
+      "Artículo 33. Descarbonización de procesos industriales."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-56",
+      "Artículo 56. Digitalización para la descarbonización de"
     ]
   ],
   "electrico": [
@@ -54359,6 +54545,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-17",
+      "Artículo 17. Garantía de la igualdad efectiva."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-131",
+      "Artículo 131. La Comisión Consultiva Autonómica para la"
     ]
   ],
   "eliminando": [
@@ -56227,6 +56425,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-90",
       "Artículo 90. Funcionamiento de la Comisión de Gobiernos"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-67",
+      "Artículo 67. Objetivos y obligaciones."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-51",
+      "Artículo 51. Sistema de financiación."
     ]
   ],
   "eliminarse": [
@@ -56881,6 +57091,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title4",
+      "art-13",
+      "Artículo 13. Diseño de la red y capacidad de las instal"
     ]
   ],
   "electrotecnico": [
@@ -57421,6 +57637,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. De la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "elevarla": [
@@ -57519,6 +57741,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. De la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title3",
+      "art-10",
+      "Artículo 10. Plan de Acción para la Movilidad Sostenibl"
     ]
   ],
   "elevarlas": [
@@ -59375,6 +59603,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-51",
       "Artículo 51. Definición."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-19",
+      "Artículo 19. Zona de unidades de convivencia."
     ]
   ],
   "elevan": [
@@ -60275,6 +60509,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-26",
       "Artículo 26. Difusión."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-22",
+      "Artículo 22. Bienes inmateriales de interés cultural."
     ]
   ],
   "electromovilidad": [
@@ -62541,6 +62781,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "electorado": [
@@ -62863,6 +63109,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-65",
       "Artículo 65. Permutas para eliminación de parcelas encl"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title3",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 8/2023, de 20 de abr"
     ]
   ],
   "eligio": [
@@ -62933,6 +63185,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-51",
       "Artículo 51. Generación en puntos de consumo aislados."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones para la garantía y el restablec"
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title2",
+      "art-7",
+      "Artículo 7. Plan de actuación ante incidencias."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-23",
+      "Artículo 23. Autorizaciones provisionales."
     ]
   ],
   "eliminarlos": [
@@ -63001,6 +63271,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Protección territorial, ambiental y paisají"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-44",
+      "Artículo 44. Protección territorial, ambiental y paisaj"
     ]
   ],
   "eludirlo": [
@@ -63109,6 +63385,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre transmisiones patrimoniales "
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "elevadora": [
@@ -63387,6 +63669,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-14",
       "Artículo 14. Protección de la avifauna y de los quirópt"
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title3",
+      "art-10",
+      "Artículo 10. Planes generales de inversión."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-21",
+      "Artículo 21. Medidas de protección de la avifauna."
     ]
   ],
   "eleva": [
@@ -63675,6 +63969,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-67",
       "Artículo 67. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-93",
+      "Artículo 93. Medidas provisionales."
     ]
   ],
   "elaeis": [
@@ -65159,6 +65459,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "elec": [

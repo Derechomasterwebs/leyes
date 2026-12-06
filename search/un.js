@@ -16231,6 +16231,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-30",
       "Artículo 30. Hoteles en régimen de condominio."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-74",
+      "Artículo 74. Estatutos."
     ]
   ],
   "uniendose": [
@@ -19297,6 +19303,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-26",
       "Artículo 26. Procedimiento abreviado de aprobación conv"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-83",
+      "Artículo 83. Asamblea general."
     ]
   ],
   "unidas": [
@@ -21649,6 +21661,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-14",
+      "Artículo 14. Principio de universalidad en el acceso al"
     ]
   ],
   "unificacion": [
@@ -22377,6 +22407,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-45",
       "Artículo 45. Fomento de los estudios turísticos."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title3",
+      "art-10",
+      "Artículo 10. Planes generales de inversión."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-58",
+      "Artículo 58. Cuotas."
     ]
   ],
   "unitario": [
@@ -23581,6 +23623,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-102",
       "Artículo 102. Definición."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-34",
+      "Artículo 34. Tramitación de la propuesta de candidatura"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-35",
+      "Artículo 35. Actuaciones en relación con los bienes del"
     ]
   ],
   "univocamente": [
@@ -25977,6 +26031,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-32",
       "Artículo 32. Inspección: Competencia."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "unido": [
@@ -29293,6 +29353,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-136",
       "Artículo 136. Órgano responsable de la gestión y admini"
+    ],
+    [
+      "BOE-A-2024-25051",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de integración de las escuel"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-144",
+      "Artículo 144. Contenido de los programas municipales de"
     ]
   ],
   "univoca": [
@@ -30307,6 +30379,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-12",
       "Artículo 12. Accesibilidad en las edificaciones de nuev"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-176",
+      "Artículo 176. Cuotas."
     ]
   ],
   "unir": [
@@ -31439,6 +31517,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-69",
       "Artículo 69. Derecho a la protección efectiva."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Gabinete Técnico de Espacios "
     ]
   ],
   "unit": [
@@ -32735,6 +32819,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-88",
+      "Artículo 88. Principios generales."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-31",
+      "Artículo 31. Observatorio Asturiano de la Innovación."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "uniran": [
@@ -35289,6 +35397,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Art. 19."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-49",
+      "Artículo 49. Impulso de la innovación, tecnología e inv"
     ]
   ],
   "unira": [
@@ -36559,6 +36673,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-34",
       "Artículo 34. Efectos de la extinción."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "unificadas": [
@@ -38687,6 +38807,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-41",
       "Artículo 41. Reducción de ratios por agrupamientos de a"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title8",
+      "art-175",
+      "Artículo 175. Funciones de la unidad administrativa de "
     ]
   ],
   "unifilar": [
@@ -38775,6 +38901,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Naturaleza de los bienes."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-22",
+      "Artículo 22. Bienes inmateriales de interés cultural."
     ]
   ],
   "unificador": [
@@ -39395,6 +39527,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-222",
+      "Artículo 222. Cuotas."
     ]
   ],
   "uniformados": [
@@ -39521,6 +39659,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-10",
+      "Artículo 10. Éxito educativo."
     ]
   ],
   "uns": [
@@ -40675,6 +40819,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-7",
       "Artículo 7. Regulación del primer ciclo de educación in"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-9",
+      "Artículo 9. Sensibilización."
     ]
   ],
   "unibertsitatea": [
@@ -40805,6 +40955,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-15",
       "Artículo 15. Concepto y bienes que lo integran."
+    ]
+  ],
+  "unicelulares": [
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

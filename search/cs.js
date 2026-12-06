@@ -852,5 +852,13 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "art-232",
       "Artículo 232. Modificación de la Ley 3/2015 en relación"
     ]
+  ],
+  "csag": [
+    [
+      "BOE-A-2025-6193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición del servicio público de comunica"
+    ]
   ]
 };

@@ -4269,6 +4269,96 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-26",
+      "Artículo 26. Campañas públicas de sensibilización."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-20",
+      "Artículo 20. Significado de la transversalidad y criter"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-33",
+      "Artículo 33. Erradicación del sexismo en el lenguaje so"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-36",
+      "Artículo 36. Actuaciones específicas en materia de salu"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-47",
+      "Artículo 47. Competencias en materia de formación profe"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-72",
+      "Artículo 72. Realización de pruebas deportivas."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-75",
+      "Artículo 75. Mujeres mayores."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-77",
+      "Artículo 77. Mujeres lesbianas, bisexuales y trans."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-96",
+      "Artículo 96. Medidas de bienestar laboral."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-99",
+      "Artículo 99. Medidas especiales para integrar la perspe"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas de sensibilización para promover "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-122",
+      "Artículo 122. Integración de la perspectiva de género e"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-130",
+      "Artículo 130. Economía sumergida en actividades feminiz"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-52",
+      "Artículo 52. Aguas de Control de Especies Exóticas."
     ]
   ],
   "eran": [
@@ -6189,6 +6279,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios y criterios orientadores."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-12",
+      "Artículo 12. Personas voluntarias."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title7",
+      "art-41",
+      "Artículo 41. Deporte, ocio y tiempo libre."
     ]
   ],
   "erige": [
@@ -7303,6 +7411,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-9",
       "Artículo 9. Escalas y especialidades de los cuerpos de "
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "erratica": [
@@ -7599,6 +7719,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-81",
       "Artículo 81. Facultades."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title8",
+      "art-42",
+      "Artículo 42. Justicia y orden público."
     ]
   ],
   "eresma": [
@@ -8227,6 +8353,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-77",
       "Artículo 77. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-107",
+      "Artículo 107. Integración del principio de igualdad en "
     ]
   ],
   "ero": [
@@ -8867,6 +8999,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-90",
       "Artículo 90. Deber de formación."
+    ]
+  ],
+  "erradicaran": [
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-32",
+      "Artículo 32. Erradicación del sexismo en el lenguaje in"
     ]
   ]
 };

@@ -25,6 +25,18 @@ window.BOE_SEARCH_SHARDS["gv"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-17",
+      "Artículo 17. Carta de servicios y contrato programa."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title4",
+      "art-31",
+      "Artículo 31. Financiación."
     ]
   ]
 };

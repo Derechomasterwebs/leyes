@@ -4549,6 +4549,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-14",
+      "Artículo 14. Deberes de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-23",
+      "Artículo 23. Características básicas de los centros de "
     ]
   ],
   "guardadoras": [
@@ -5073,6 +5085,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-45",
       "Artículo 45. Suspensión por incumplimiento de obligacio"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title8",
+      "art-33",
+      "Artículo 33. Promoción del voluntariado desde los Centr"
     ]
   ],
   "guardadores": [
@@ -5591,6 +5609,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-11",
       "Artículo 11. Responsabilidad."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title5",
+      "art-21",
+      "Artículo 21. Deberes de las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-93",
+      "Artículo 93. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-94",
+      "Artículo 94. Sujetos responsables por llamadas al númer"
     ]
   ],
   "guardador": [
@@ -6467,6 +6503,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-42",
       "Artículo 42. La prestación ambiental sustitutoria."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
     ]
   ],
   "guardar": [
@@ -9337,6 +9379,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-39",
       "Artículo 39. Retribuciones de los funcionarios al servi"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "guie": [
@@ -12229,6 +12277,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-125",
+      "Artículo 125. Medidas de conciliación en las actividade"
     ]
   ],
   "gubernamental": [
@@ -14493,6 +14547,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Políticas climáticas."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios en la enseñanza."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-47",
+      "Artículo 47. Fomento, impulso y apoyo público de la cie"
     ]
   ],
   "guiada": [
@@ -15339,6 +15405,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-24",
       "Artículo 24. Fianza en arrendamientos urbanos."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-78",
+      "Artículo 78. Presunción de veracidad y deber de colabor"
     ]
   ],
   "guinovart": [
@@ -15763,6 +15835,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-77",
       "Artículo 77. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas específicas para las competiciones"
     ]
   ],
   "guardadas": [
@@ -17833,6 +17911,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-46",
       "Artículo 46. Profesionalización del sector turístico."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades significativas de las personas "
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-6",
+      "Artículo 6. El apoyo para la activación del proyecto de"
     ]
   ],
   "guerrilla": [
@@ -19507,6 +19603,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-67",
       "Artículo 67. Acampada libre."
+    ]
+  ],
+  "gusano": [
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ]
 };

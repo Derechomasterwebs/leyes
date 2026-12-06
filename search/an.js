@@ -20467,6 +20467,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-137",
       "Artículo 137. Informes generales de control financiero "
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-45",
+      "Artículo 45. Red de información, alerta y alarma de pro"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-7",
+      "Artículo 7. Comité Científico en materia de Transición "
     ]
   ],
   "animales": [
@@ -48041,6 +48053,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-45",
       "Artículo 45. Gestión anticipada de la rehabilitación de"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title2",
+      "art-14",
+      "Artículo 14. Devolución."
     ]
   ],
   "analogo": [
@@ -49125,6 +49143,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title7",
+      "art-68",
+      "Artículo 68. Subvenciones y ayudas en el ámbito de la i"
     ]
   ],
   "anticipado": [
@@ -54819,6 +54843,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-123",
       "Artículo 123. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-12",
+      "Artículo 12. Guía sanitaria."
     ]
   ],
   "analizadas": [
@@ -55989,6 +56025,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen jurídico."
     ]
   ],
   "anormalmente": [
@@ -58357,6 +58405,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-76",
       "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización de nuevas oficinas de farmaci"
     ]
   ],
   "anormales": [
@@ -61585,6 +61639,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-74",
       "Artículo 74. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibición de la mutilación y modificació"
     ]
   ],
   "antiguedades": [
@@ -63483,6 +63543,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-26",
+      "Artículo 26. Obligaciones de la entidad titular del cen"
     ]
   ],
   "anomalo": [
@@ -63955,6 +64021,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-35",
+      "Artículo 35. Espacio industrial protegido."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-39",
+      "Artículo 39. Procedimiento para la adhesión a la inicia"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-41",
+      "Artículo 41. Pérdida de la adhesión a la iniciativa Red"
     ]
   ],
   "anadidos": [
@@ -65121,6 +65205,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-12",
       "Artículo 12. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
     ]
   ],
   "anadira": [
@@ -66011,6 +66101,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-82-bis",
       "Artículo 82 bis. Presupuesto."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title5",
+      "art-17",
+      "Artículo 17. Organización de actividades formativas."
     ]
   ],
   "anadirla": [
@@ -66777,6 +66873,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-47",
       "Artículo 47. Cuota del canon de gestión de depuradoras "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-78",
+      "Artículo 78. Presupuesto."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-53",
+      "Artículo 53. Separación estructural de actividades y si"
     ]
   ],
   "angulo": [
@@ -70751,6 +70865,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización de nuevas oficinas de farmaci"
     ]
   ],
   "anuncie": [
@@ -73311,6 +73431,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
     ]
   ],
   "ancianidad": [
@@ -74391,6 +74517,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-18",
       "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-44",
+      "Artículo 44. Protección territorial, ambiental y paisaj"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-39",
+      "Artículo 39. Edificación y rehabilitación de edificios."
     ]
   ],
   "anticipen": [
@@ -74423,6 +74561,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-21",
       "Artículo 21. Emisión de los informes o certificados de "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-37",
+      "Artículo 37. Iniciativa andaluza Red de Ciudades Indust"
     ]
   ],
   "antifraude": [
@@ -76929,6 +77073,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-28",
       "Artículo 28. Expedición y contenido de las licencias."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title6",
+      "art-25",
+      "Artículo 25. Salud laboral."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
     ]
   ],
   "anatomica": [
@@ -78359,6 +78515,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-106",
       "Artículo 106. Documentación anexa a la Cuenta General."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-72",
+      "Artículo 72. Régimen de protección de «Los Caminos a Sa"
     ]
   ],
   "anclados": [
@@ -79195,6 +79357,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-34",
       "Artículo 34. Definición de IGC."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración en la provisión de servicios "
     ]
   ],
   "anadiendo": [
@@ -83721,6 +83889,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-41",
       "Artículo 41. Sueltas y repoblaciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anadidas": [
@@ -84463,6 +84637,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-68",
       "Artículo 68. Toma de muestras."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-35",
+      "Artículo 35. Subproductos."
     ]
   ],
   "anestesia": [
@@ -85587,6 +85773,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-207",
       "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-50",
+      "Artículo 50. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios de intervención en Áreas Patrimo"
     ]
   ],
   "anilla": [
@@ -87089,6 +87293,72 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-8",
+      "Artículo 8. Gabinete Técnico de Espacios Productivos de"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Gabinete Técnico de Espacios "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-17",
+      "Artículo 17. Ventajas para entidades participantes en l"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluación de la obsolescencia e incidenci"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-28",
+      "Artículo 28. Fomento de los ecosistemas industriales lo"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-37",
+      "Artículo 37. Iniciativa andaluza Red de Ciudades Indust"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-45",
+      "Artículo 45. Objeto."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-55",
+      "Artículo 55. Inventario técnico de calidad y capacidad "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-56",
+      "Artículo 56. Adecuación de la red de distribución."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-62",
+      "Artículo 62. Programa específico de apoyo."
     ]
   ],
   "andaluza": [
@@ -89271,6 +89541,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-185",
       "Artículo 185. Sanciones accesorias por infracciones gra"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-39",
+      "Artículo 39. Control y seguimiento."
     ]
   ],
   "antimicrobianos": [
@@ -89423,6 +89699,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos y temáticas de las actividades fo"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "antropogenicas": [
@@ -90737,6 +91019,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-14",
+      "Artículo 14. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "anticiclicos": [
@@ -91145,6 +91445,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anclaje": [
@@ -91345,6 +91651,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-71",
       "Artículo 71. Obras de dragado."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "antropologia": [
@@ -91569,6 +91881,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Garantía de acceso lingüístico."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "animadores": [
@@ -91797,6 +92115,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-28",
       "Artículo 28. De los albergues juveniles e instalaciones"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-65",
+      "Artículo 65. Registro de cofradías de pescadores."
     ]
   ],
   "anverso": [
@@ -93409,6 +93733,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-625-10",
       "Artículo 625-10. Responsabilidad."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-25",
+      "Artículo 25. Zonas aptas y zonas de interés."
     ]
   ],
   "antropizacion": [
@@ -93955,6 +94285,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-127",
       "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en igualdad del personal del sec"
     ]
   ],
   "analitos": [
@@ -96113,6 +96449,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-23",
       "Artículo 23. Análisis económico."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "anclara": [
@@ -96457,6 +96799,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-46",
       "Artículo 46. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title3",
+      "art-10",
+      "Artículo 10. Planes generales de inversión."
     ]
   ],
   "antefirma": [
@@ -98309,6 +98657,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración en la provisión de servicios "
     ]
   ],
   "antropogenos": [
@@ -99275,6 +99629,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-145",
       "Artículo 145. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-97",
+      "Artículo 97. Medidas previas."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-102",
+      "Artículo 102. Efectos de la resolución sobre las medida"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-104",
+      "Artículo 104. Destino del decomiso de los artes, aparej"
     ]
   ],
   "antequera": [
@@ -99725,6 +100103,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-56",
+      "Artículo 56. La función docente."
     ]
   ],
   "antiaparcamiento": [
@@ -100317,6 +100701,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-17",
       "Artículo 17. Determinación de paisajes relevantes."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-40",
+      "Artículo 40. Catálogo de riesgos en Aragón."
     ]
   ],
   "antenupciales": [
@@ -100369,6 +100759,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-88",
+      "Artículo 88. Actuaciones transversales en el ámbito del"
     ]
   ],
   "androcentrista": [
@@ -100601,6 +100997,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "anexionados": [
@@ -100685,6 +101087,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-17",
       "Artículo 17. Colaboración, asistencia, administración y"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title3",
+      "art-9",
+      "Artículo 9. Procesos de cambio en el ámbito laboral y e"
     ]
   ],
   "andrologica": [
@@ -101753,6 +102161,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "antiestatutarios": [
@@ -101825,6 +102239,46 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ]
+  ],
+  "antirreglamentario": [
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-97",
+      "Artículo 97. Medidas previas."
+    ]
+  ],
+  "antitiroideos": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
+    ]
+  ],
+  "anticipativa": [
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ]
+  ],
+  "analizase": [
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-27",
+      "Artículo 27. Integración de la perspectiva de género en"
+    ]
+  ],
+  "antiacoso": [
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-127",
+      "Artículo 127. Servicios de ayuda en el hogar."
     ]
   ]
 };

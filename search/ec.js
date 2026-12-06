@@ -8611,6 +8611,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-25",
+      "Artículo 25. Cadena de valor del transporte y la movili"
     ]
   ],
   "ecologicas": [
@@ -9297,6 +9303,42 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-32",
+      "Artículo 32. Especies y razas ganaderas autóctonas."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-33",
+      "Artículo 33. Semillas y material de reproducción vegeta"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ecologicos": [
@@ -10299,6 +10341,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-93",
       "Artículo 93. Mantenimiento y mejora de la calidad atmos"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eclesiasticas": [
@@ -10517,6 +10565,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-48",
       "Artículo 48. Limitaciones a la transmisión."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title1",
+      "art-10",
+      "Artículo 10. Cooperación con la Iglesia católica y otra"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-36",
+      "Artículo 36. Normas generales de protección."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-38",
+      "Artículo 38. Otros deberes específicos."
     ]
   ],
   "eclesiastica": [
@@ -11513,6 +11579,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-59",
+      "Artículo 59. Economía circular en las aguas."
     ]
   ],
   "ecorregiones": [
@@ -11891,6 +11963,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-18",
+      "Artículo 18. Comisión de la Industria y los Espacios Pr"
     ]
   ],
   "ecodiseno": [
@@ -12043,6 +12121,72 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-15",
+      "Artículo 15. Aplicación de los principios de sostenibil"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividades prioritarias."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-44",
+      "Artículo 44. Mejora de la gestión de residuos de vehícu"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-48",
+      "Artículo 48. Investigación, desarrollo e innovación en "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-67",
+      "Artículo 67. Ecodiseño y requisitos aplicables a la con"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-68",
+      "Artículo 68. Fomento de la circularidad y el ecodiseño "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title6",
+      "art-73",
+      "Artículo 73. Promoción de la formación, investigación, "
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-19",
+      "Artículo 19. Implantación de la economía circular en la"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eci": [
@@ -12593,6 +12737,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-30",
       "Artículo 30. Actuaciones de la Administración y partici"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-46",
+      "Artículo 46. Protección del patrimonio natural."
     ]
   ],
   "ecoinnovacion": [
@@ -12667,6 +12823,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-85",
       "Artículo 85. Ecoinnovación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes específicos de actuación."
     ]
   ],
   "ecoeficiente": [
@@ -12681,6 +12843,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-82",
       "Artículo 82. Finalidades."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-67",
+      "Artículo 67. Ecodiseño y requisitos aplicables a la con"
     ]
   ],
   "ecosistemico": [
@@ -12755,6 +12923,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-11",
       "Artículo 11. Efectos sobre los servicios ecosistémicos."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-7",
+      "Artículo 7. Modalidades."
     ]
   ],
   "ecu": [
@@ -14035,6 +14215,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-135",
       "Artículo 135. Exenciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de la actividad relacionada con la"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-25",
+      "Artículo 25. Zonas aptas y zonas de interés."
     ]
   ],
   "ecr": [
@@ -15859,6 +16051,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-14",
+      "Artículo 14. Cooperación en materia de transición energ"
     ]
   ],
   "echa": [
@@ -16995,6 +17193,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-47",
       "Artículo 47. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-26",
+      "Artículo 26. Cadena de valor del agua."
     ]
   ],
   "ecos": [
@@ -17395,6 +17599,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-20",
       "Artículo 20. Compra y contratación pública verde."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de circularidad en la contratación"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-171",
+      "Artículo 171. Bonificaciones."
     ]
   ],
   "ecomuseos": [
@@ -17993,6 +18209,84 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title13",
       "art-244",
       "Artículo 244. Exenciones."
+    ]
+  ],
+  "ecodesarrollo": [
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes específicos de actuación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-21",
+      "Artículo 21. Ciudad compacta."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-30",
+      "Artículo 30. Intervenciones para la modernización y reg"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-31",
+      "Artículo 31. Ecodesarrollo industrial de los espacios p"
+    ]
+  ],
+  "ecogreen": [
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-31",
+      "Artículo 31. Ecodesarrollo industrial de los espacios p"
+    ]
+  ],
+  "ecoconfeccion": [
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
+    ]
+  ],
+  "ecoproduccion": [
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividades prioritarias."
+    ]
+  ],
+  "ecoprestacion": [
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividades prioritarias."
+    ]
+  ],
+  "economizar": [
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-64",
+      "Artículo 64. Fiscalidad."
     ]
   ]
 };

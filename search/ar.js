@@ -349,6 +349,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-58",
       "Artículo 58. Beneficiarios."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-48",
+      "Artículo 48. Aguas de Pesca Intensiva."
     ]
   ],
   "artificiales": [
@@ -7893,6 +7899,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-80",
       "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-12",
+      "Artículo 12. Licencias de pesca recreativa."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-10",
+      "Artículo 10. Pesca desde embarcación u otros sistemas d"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ],
   "arqueo": [
@@ -8603,6 +8627,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-57",
       "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "armador": [
@@ -10155,6 +10185,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-82",
       "Artículo 82. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-57",
+      "Artículo 57. Naturaleza."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-62",
+      "Artículo 62. Representatividad de los órganos rectores."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-75",
+      "Artículo 75. Personas responsables."
     ]
   ],
   "armas": [
@@ -13339,6 +13387,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades de la cooperación riojana."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyos en la atención temprana."
     ]
   ],
   "articule": [
@@ -13491,6 +13557,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-23",
       "Artículo 23. Criterios de cese."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-51",
+      "Artículo 51. Acceso mediante concurso."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-62",
+      "Artículo 62. Programa específico de apoyo."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-63",
+      "Artículo 63. Priorización en las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2024-25051",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de integración de las escuel"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-141",
+      "Artículo 141. Centros de información a la mujer."
     ]
   ],
   "arbolada": [
@@ -17885,6 +17981,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-79",
       "Artículo 79. Promoción interna del personal funcionario"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración en la provisión de servicios "
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-175",
+      "Artículo 175. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-32",
+      "Artículo 32. Adaptación del espacio a la capacidad prod"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación en materia de bioeconomía cir"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title6",
+      "art-25",
+      "Artículo 25. Plan del Voluntariado de la Comunitat Vale"
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-11",
+      "Artículo 11. Protocolos de fomento de la integridad."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title5",
+      "art-17",
+      "Artículo 17. Organización de actividades formativas."
     ]
   ],
   "arbitral": [
@@ -20803,6 +20941,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-66",
+      "Artículo 66. Cuotas."
     ]
   ],
   "artistas": [
@@ -29689,6 +29833,84 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Consumo cultural."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-4",
+      "Artículo 4. Modalidades de las actividades artesanales."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-5",
+      "Artículo 5. Relación de actividades artesanas de Galici"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento oficial de la condición de t"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de la condición de m"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento oficial de asociaciones y fe"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-9",
+      "Artículo 9. Puntos de especial interés artesanal."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title3",
+      "art-10",
+      "Artículo 10. Marca Artesanía de Galicia."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-11",
+      "Artículo 11. Comisión Gallega de Artesanía."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro General de Artesanía de Galicia."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title5",
+      "art-13",
+      "Artículo 13. Fundación Pública Artesanía de Galicia."
     ]
   ],
   "arquitectonico": [
@@ -34115,6 +34337,72 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-40",
       "Artículo 40. Registro de la artesanía alimentaria de Ga"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-45",
+      "Artículo 45. Comercialización."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento oficial de la condición de t"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de la condición de m"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento oficial de asociaciones y fe"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-9",
+      "Artículo 9. Puntos de especial interés artesanal."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title3",
+      "art-10",
+      "Artículo 10. Marca Artesanía de Galicia."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-11",
+      "Artículo 11. Comisión Gallega de Artesanía."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro General de Artesanía de Galicia."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title5",
+      "art-13",
+      "Artículo 13. Fundación Pública Artesanía de Galicia."
     ]
   ],
   "archiveros": [
@@ -35465,6 +35753,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-25",
       "Artículo 25. Instrumento de vinculación."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones del Tercer Sector Social de "
     ]
   ],
   "aranceles": [
@@ -36081,6 +36375,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-74",
       "Artículo 74. Aplicación efectiva del bien al fin y su c"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-161",
+      "Artículo 161. Incentivos económicos y profesionales."
     ]
   ],
   "arbitrara": [
@@ -36395,6 +36695,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-26",
       "Artículo 26. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-60",
+      "Artículo 60. Instrumentos de protección de Áreas Patrim"
     ]
   ],
   "armonizadas": [
@@ -39999,6 +40305,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-27",
       "Artículo 27. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "armamento": [
@@ -43839,6 +44151,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-35",
       "Artículo 35. Principios rectores de la actividad de reh"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-62",
+      "Artículo 62. Programa específico de apoyo."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-17",
+      "Artículo 17. Concepto."
     ]
   ],
   "arte": [
@@ -45133,6 +45463,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-142",
       "Artículo 142. Licencias urbanísticas y comunicaciones p"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-12",
+      "Artículo 12. Patrimonio Cultural de Castilla y León."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-17",
+      "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-60",
+      "Artículo 60. Instrumentos de protección de Áreas Patrim"
     ]
   ],
   "arruina": [
@@ -53547,6 +53895,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-29",
       "Artículo 29. Información de los precios."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-19",
+      "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-23",
+      "Artículo 23. Características básicas de los centros de "
     ]
   ],
   "arrienden": [
@@ -55479,6 +55839,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-9",
       "Artículo 9. Deber de preservación y respeto medioambien"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-37",
+      "Artículo 37. Cerramientos laterales de los caminos."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-59",
+      "Artículo 59. Economía circular en las aguas."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-64",
+      "Artículo 64. Fiscalidad."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios de intervención en Áreas Patrimo"
     ]
   ],
   "arco": [
@@ -57947,6 +58337,84 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-71",
       "Artículo 71. Principios de protección."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title6",
+      "art-24",
+      "Artículo 24. Trabajo autónomo y economía social."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-22",
+      "Artículo 22. Bienes inmateriales de interés cultural."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-4",
+      "Artículo 4. Modalidades de las actividades artesanales."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-5",
+      "Artículo 5. Relación de actividades artesanas de Galici"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de la condición de m"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento oficial de asociaciones y fe"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-9",
+      "Artículo 9. Puntos de especial interés artesanal."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-11",
+      "Artículo 11. Comisión Gallega de Artesanía."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro General de Artesanía de Galicia."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title5",
+      "art-13",
+      "Artículo 13. Fundación Pública Artesanía de Galicia."
     ]
   ],
   "artesanas": [
@@ -58099,6 +58567,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-127",
       "Artículo 127. Cooperativas de servicios profesionales."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-4",
+      "Artículo 4. Modalidades de las actividades artesanales."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-5",
+      "Artículo 5. Relación de actividades artesanas de Galici"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de la condición de m"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-11",
+      "Artículo 11. Comisión Gallega de Artesanía."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro General de Artesanía de Galicia."
     ]
   ],
   "archipielagos": [
@@ -59815,6 +60325,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-22",
+      "Artículo 22. Distancias."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ],
   "aragones": [
@@ -60171,6 +60693,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-18",
       "Artículo 18. Comisión de seguimiento de la Prestación A"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-27",
+      "Artículo 27. Servicios operativos."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-68",
+      "Artículo 68. Formación de los medios humanos del Sistem"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-69",
+      "Artículo 69. La Academia Aragonesa de Emergencias."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-91",
+      "Artículo 91. Ámbito del ejercicio de la potestad sancio"
     ]
   ],
   "aragon": [
@@ -61243,6 +61795,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-19",
+      "Artículo 19. Los municipios de Aragón."
     ]
   ],
   "aragonesas": [
@@ -61497,6 +62055,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-18",
       "Artículo 18. Comisión de seguimiento de la Prestación A"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-27",
+      "Artículo 27. Servicios operativos."
+    ],
+    [
+      "BOE-A-2024-14392",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-las-leyes",
+      "Artículo único. Modificación del texto refundido de las"
     ]
   ],
   "aragonesa": [
@@ -61715,6 +62291,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-18",
       "Artículo 18. Comisión de seguimiento de la Prestación A"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-36",
+      "Artículo 36. De la coordinación del Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-69",
+      "Artículo 69. La Academia Aragonesa de Emergencias."
     ]
   ],
   "articu": [
@@ -62711,6 +63299,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-20",
       "Artículo 20. Obligación de comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-52",
+      "Artículo 52. Incentivos para el acceso a bienes inmuebl"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-62",
+      "Artículo 62. Programa específico de apoyo."
     ]
   ],
   "armonico": [
@@ -63719,6 +64325,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "arrastren": [
@@ -64347,6 +64959,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "arborea": [
@@ -66421,6 +67045,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-19",
       "Artículo 19. De la red de Centros Públicos."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-136",
+      "Artículo 136. Principios."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-8",
+      "Artículo 8. Estrategia Andaluza para la Economía Circul"
     ]
   ],
   "armonizando": [
@@ -67355,6 +67991,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-79",
+      "Artículo 79. Obligaciones de los sujetos integrantes de"
     ]
   ],
   "arena": [
@@ -67959,6 +68601,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones administrativas respecto de l"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-7",
+      "Artículo 7. Modalidades."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-9",
+      "Artículo 9. Artes prohibidas."
     ]
   ],
   "arboladas": [
@@ -71433,6 +72093,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-79",
       "Artículo 79. Estándares mínimos para reserva de terreno"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
     ]
   ],
   "arrendadora": [
@@ -74693,6 +75359,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-115",
       "Artículo 115. Régimen de endeudamiento, presupuestario "
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-37",
+      "Artículo 37. Cerramientos laterales de los caminos."
     ]
   ],
   "arquitecta": [
@@ -76091,6 +76763,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-130",
       "Artículo 130. Principios de la planificación."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-33",
+      "Artículo 33. Plan Asturiano de Ciencia, Tecnología e In"
     ]
   ],
   "articuladas": [
@@ -77453,6 +78137,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-22",
       "Artículo 22. Deberes respecto a la aplicación de tratam"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes con respecto a la adecuación del e"
     ]
   ],
   "articulados": [
@@ -77617,6 +78307,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12-ter",
       "Artículo 12 ter. Objetivos y funciones de la Oficina de"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-29",
+      "Artículo 29. Tipologías de intervención en los espacios"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-145",
+      "Artículo 145. Finalidad y organización de los bancos mu"
     ]
   ],
   "articulandose": [
@@ -81211,6 +81913,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-34",
       "Artículo 34. Bienes no solicitados por sus ocupantes no"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-71",
+      "Artículo 71. Régimen de aplicación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-72",
+      "Artículo 72. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-74",
+      "Artículo 74. Estatutos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-75",
+      "Artículo 75. Funciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-79",
+      "Artículo 79. Obligaciones de los sujetos integrantes de"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-80",
+      "Artículo 80. Prestación de servicios en polígonos indus"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-83",
+      "Artículo 83. Asamblea general."
     ]
   ],
   "archivistas": [
@@ -81337,6 +82081,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Zonas de acondicionamiento marino."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-34",
+      "Artículo 34. Medidas de conservación, protección y recu"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-35",
+      "Artículo 35. De las zonas protegidas de interés pesquer"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-38",
+      "Artículo 38. Arrecifes artificiales."
     ]
   ],
   "armados": [
@@ -81837,6 +82599,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "armazon": [
@@ -81961,6 +82729,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-14",
+      "Artículo 14. Útiles de pesca."
     ]
   ],
   "archivistico": [
@@ -82607,6 +83381,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-38",
+      "Artículo 38. Arrecifes artificiales."
     ]
   ],
   "arrumaje": [
@@ -82627,6 +83407,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "aritmeticas": [
@@ -83285,6 +84071,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title43",
       "art-1966",
       "Artículo 1966."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-150",
+      "Artículo 150. Cuotas."
     ]
   ],
   "arribo": [
@@ -83909,6 +84701,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-127",
       "Artículo 127. Cooperativas de servicios profesionales."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-4",
+      "Artículo 4. Modalidades de las actividades artesanales."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento oficial de la condición de t"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de la condición de m"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title3",
+      "art-10",
+      "Artículo 10. Marca Artesanía de Galicia."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-11",
+      "Artículo 11. Comisión Gallega de Artesanía."
     ]
   ],
   "arreglistas": [
@@ -84519,6 +85353,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-39",
       "Artículo 39. Protección de los términos referidos a la "
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento oficial de la condición de t"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de la condición de m"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-11",
+      "Artículo 11. Comisión Gallega de Artesanía."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro General de Artesanía de Galicia."
     ]
   ],
   "arredramiento": [
@@ -86151,6 +87015,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-37",
       "Artículo 37. Comisión técnica de memoria democrática."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-12",
+      "Artículo 12. Redacción del Catálogo municipal de camino"
     ]
   ],
   "archivisticos": [
@@ -86441,6 +87311,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-82",
       "Artículo 82. Plan territorial integrado de los Caminos "
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-24",
+      "Artículo 24. Funcionamiento de los centros."
     ]
   ],
   "arrancarlas": [
@@ -87495,6 +88371,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ],
   "artificieros": [
@@ -88455,6 +89337,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "arenoso": [
@@ -90499,6 +91399,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-61",
       "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arrimado": [
@@ -91675,6 +92581,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29",
       "Artículo 29. Efectos de la solicitud."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-76",
+      "Artículo 76. Concurrencia de responsabilidades."
     ]
   ],
   "arabes": [
@@ -92177,6 +93089,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. La cohesión social y económica y la perspec"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title6",
+      "art-23",
+      "Artículo 23. Competencias de la Generalitat."
     ]
   ],
   "arpa": [
@@ -93047,6 +93965,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-121",
       "Artículo 121. Práctica de la pesca de captura y suelta."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "areneros": [
@@ -93201,6 +94125,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-39",
       "Artículo 39. Protección de los términos referidos a la "
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento oficial de la condición de t"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de la condición de m"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title3",
+      "art-10",
+      "Artículo 10. Marca Artesanía de Galicia."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-11",
+      "Artículo 11. Comisión Gallega de Artesanía."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro General de Artesanía de Galicia."
     ]
   ],
   "aromatizado": [
@@ -95611,6 +96571,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-14",
+      "Artículo 14. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "artificialidad": [
@@ -96195,6 +97167,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Información ambiental."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-37",
+      "Artículo 37. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-43",
+      "Artículo 43. Protección del territorio, de la estructur"
     ]
   ],
   "armintza": [
@@ -96219,6 +97203,14 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ]
+  ],
+  "arboricultura": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-66",
+      "Artículo 66. Cuotas."
     ]
   ]
 };

@@ -6331,6 +6331,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-24",
+      "Artículo 24. Cadena de valor textil."
     ]
   ],
   "aireacion": [
@@ -7065,6 +7071,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-19",
+      "Artículo 19. Autorización y modificación de instalacion"
     ]
   ],
   "airline": [

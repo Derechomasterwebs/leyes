@@ -3415,5 +3415,17 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2017-267": {
     "fechaAct": "20260115T104832Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2024-14313": {
+    "fechaAct": "20251220T181303Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2024-4428": {
+    "fechaAct": "20251220T181240Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2024-2665": {
+    "fechaAct": "20251220T181228Z",
+    "motivo": "sin fecha informada"
   }
 };

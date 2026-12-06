@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuotas."
     ]
   ],
   "spas": [
@@ -381,6 +387,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones de dispensación."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "spect": [
@@ -411,6 +423,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title9",
       "art-71",
       "Artículo 71. Organización y realización de actividades "
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-86",
+      "Artículo 86. Voluntariado en el ámbito de protección ci"
     ]
   ],
   "spvss": [

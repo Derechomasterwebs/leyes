@@ -13193,6 +13193,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-101",
       "Artículo 101. Detectores de metales y otras técnicas an"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-38",
+      "Artículo 38. Otros deberes específicos."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-54",
+      "Artículo 54. Autorizaciones en Áreas Patrimoniales."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-56",
+      "Artículo 56. Autorizaciones de las actividades arqueoló"
     ]
   ],
   "halle": [
@@ -27599,6 +27617,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonificación de las aguas a efectos pesque"
     ]
   ],
   "habilitantes": [
@@ -33973,6 +33997,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-43",
       "Artículo 43. Obligaciones de las personas operadoras al"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title3",
+      "art-14",
+      "Artículo 14. Exención de la evaluación y calificación d"
     ]
   ],
   "habil": [
@@ -39407,6 +39443,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-46",
       "Artículo 46. Extinción o transformación de derechos y c"
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-14",
+      "Artículo 14. Deberes de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividad de comprobación y verificación."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-16",
+      "Artículo 16. Declaración responsable de incompatibilida"
     ]
   ],
   "habidas": [
@@ -42379,6 +42433,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión técnica de desaparecidos y fosas."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-14",
+      "Artículo 14. Titularidad de los bienes."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-38",
+      "Artículo 38. Otros deberes específicos."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-56",
+      "Artículo 56. Autorizaciones de las actividades arqueoló"
     ]
   ],
   "habilitada": [
@@ -44431,6 +44503,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-70",
       "Artículo 70. Derecho a relacionarse por medios electrón"
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title4",
+      "art-13",
+      "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos."
     ]
   ],
   "habitaciones": [
@@ -44835,6 +44919,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de relaciones familiares y si"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-19",
+      "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-22",
+      "Artículo 22. Características básicas de las viviendas."
     ]
   ],
   "haciendas": [
@@ -50459,6 +50561,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y deberes de las madres y padres o"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-22",
+      "Artículo 22. Fomento de la igualdad y de la conciliació"
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones."
     ]
   ],
   "habersela": [
@@ -54107,6 +54221,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "habitualidad": [
@@ -57763,6 +57883,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-15",
+      "Artículo 15. Especies autóctonas pescables."
     ]
   ],
   "habilitando": [
@@ -57963,6 +58095,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-9",
       "Artículo 9. Cooperación con el Tercer Sector de Acción "
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title3",
+      "art-11",
+      "Artículo 11. Colaboración en los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "habilitaran": [
@@ -58787,6 +58931,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. Uso de medios telemáticos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-15",
+      "Artículo 15. Colaboradores sociales de los espacios pro"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-9",
+      "Artículo 9. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-165",
+      "Artículo 165. La igualdad de género en el teletrabajo."
     ]
   ],
   "habilitaba": [
@@ -60041,6 +60203,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-69",
+      "Artículo 69. La Academia Aragonesa de Emergencias."
     ]
   ],
   "haberes": [
@@ -62037,6 +62205,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y garantía de cumplimi"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "hablantes": [
@@ -62569,6 +62749,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-145",
       "Artículo 145. Funciones del Consejo Vasco para la Inclu"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a la información."
     ]
   ],
   "haberlas": [
@@ -63399,6 +63585,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos reproductivos de las personas tra"
     ]
   ],
   "habitacional": [
@@ -63977,6 +64169,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-64",
       "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title3",
+      "art-11",
+      "Artículo 11. Colaboración en los sistemas de responsabi"
     ]
   ],
   "habilitare": [
@@ -64233,6 +64437,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-21",
       "Artículo 21. Provisiones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-56",
+      "Artículo 56. Autorizaciones de las actividades arqueoló"
     ]
   ],
   "hallarsele": [
@@ -64817,6 +65027,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias de los órganos de la comunidad"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-26",
+      "Artículo 26. Campañas públicas de sensibilización."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-96",
+      "Artículo 96. Materias instrumentales y adquisición de l"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-100",
+      "Artículo 100. Aprendizajes."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-135",
+      "Artículo 135. La biblioteca escolar."
     ]
   ],
   "hacerle": [
@@ -65439,6 +65673,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10. Crímenes contra la humanidad y comparecenc"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-38",
+      "Artículo 38. Otros deberes específicos."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "hablen": [
@@ -65773,6 +66019,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la información clínica en el proc"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la información clínica."
     ]
   ],
   "habitada": [
@@ -67907,6 +68159,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hallando": [
@@ -68023,6 +68281,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-104",
       "Artículo 104. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-38",
+      "Artículo 38. Otros deberes específicos."
     ]
   ],
   "habitasen": [
@@ -69593,6 +69857,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-95",
       "Artículo 95. Efectos de la inclusión en el Catálogo gal"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "hacemos": [

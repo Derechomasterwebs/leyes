@@ -21483,6 +21483,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-8",
+      "Artículo 8. Permuta y mutación demanial."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-22",
+      "Artículo 22. Distancias."
     ]
   ],
   "liderazgo": [
@@ -22007,6 +22025,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-62",
       "Artículo 62. Fomento de la formación, el desarrollo tec"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-34",
+      "Artículo 34. Política preventiva orientada a resultados"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-145",
+      "Artículo 145. El equipo directivo de los centros públic"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-146",
+      "Artículo 146. La Dirección de los centros públicos."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de la igualdad efectiva y preven"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-49",
+      "Artículo 49. Perspectiva de género en la universidad y "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-67",
+      "Artículo 67. Empleo y trabajo digital con perspectiva d"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-119",
+      "Artículo 119. Fomento del emprendimiento femenino."
     ]
   ],
   "ligados": [
@@ -30289,6 +30349,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-25",
       "Art. 25."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title1",
+      "art-4",
+      "Artículo 4. Conflictos de intereses."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title3",
+      "art-17",
+      "Artículo 17. Consultas preceptivas."
     ]
   ],
   "licenciados": [
@@ -30765,6 +30837,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Colaboración de los profesionales farmacéut"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-30",
+      "Artículo 30. Cuotas."
     ]
   ],
   "limiten": [
@@ -37651,6 +37729,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de los grupos de clasificación de "
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title3",
+      "art-14",
+      "Artículo 14. Exención de la evaluación y calificación d"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title4",
+      "art-18",
+      "Artículo 18. Reconocimiento del profesorado que vehicul"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-12",
+      "Artículo 12. Patrimonio Cultural de Castilla y León."
     ]
   ],
   "linguistica": [
@@ -39131,6 +39233,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-151",
+      "Artículo 151. Atribución de competencias."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title4",
+      "art-17",
+      "Artículo 17. Requisitos del profesorado para impartir d"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title5",
+      "art-21",
+      "Artículo 21. Plan de uso de las lenguas en el ámbito no"
     ]
   ],
   "libres": [
@@ -40509,6 +40629,60 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-18",
       "Artículo 18. Gestión del conocimiento y el aprendizaje."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito del servicio público de comunicación"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-6",
+      "Artículo 6. Educación Primaria."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-7",
+      "Artículo 7. Educación Secundaria Obligatoria y Bachille"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación Primaria."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-12",
+      "Artículo 12. Educación Secundaria Obligatoria y Bachill"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title5",
+      "art-19",
+      "Artículo 19. Utilización de las lenguas cooficiales en "
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title5",
+      "art-20",
+      "Artículo 20. Utilización de las lenguas cooficiales en "
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-22",
+      "Artículo 22. Bienes inmateriales de interés cultural."
     ]
   ],
   "litoral": [
@@ -41737,6 +41911,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-110",
       "Artículo 110. Patrimonio bibliográfico de Galicia."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-20",
+      "Artículo 20. Áreas Patrimoniales de interés cultural."
     ]
   ],
   "licuados": [
@@ -42435,6 +42615,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-10",
       "Artículo 10. Suspensión de facturas de electricidad, ga"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
     ]
   ],
   "liquidarlos": [
@@ -45463,6 +45649,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-28",
       "Artículo 28. Órganos de gobierno en funciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-34",
+      "Artículo 34. Medidas de conservación, protección y recu"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-35",
+      "Artículo 35. De las zonas protegidas de interés pesquer"
     ]
   ],
   "licitacion": [
@@ -49577,6 +49775,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-38",
+      "Artículo 38. Compromisos para la adhesión."
     ]
   ],
   "licitaciones": [
@@ -50161,6 +50365,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-21",
       "Art. 21."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de impulso y fomento de la producci"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-29",
+      "Artículo 29. Contratación pública."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-51",
+      "Artículo 51. Contratación pública de innovación."
+    ],
+    [
+      "BOE-A-2024-8369",
+      "title3",
+      "art-10",
+      "Artículo 10. Confidencialidad de la documentación y pub"
     ]
   ],
   "licitadores": [
@@ -51891,6 +52119,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-44",
       "Artículo 44. Exenciones."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-25",
+      "Artículo 25. Conciliación de la vida personal, familiar"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-57",
+      "Artículo 57. Huella de carbono de productos, servicios "
     ]
   ],
   "licite": [
@@ -51983,6 +52223,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-107",
       "Artículo 107. Subcontratación."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-57",
+      "Artículo 57. Huella de carbono de productos, servicios "
     ]
   ],
   "liberara": [
@@ -59509,6 +59755,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-14",
       "Artículo 14. Liquidación del presupuesto."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-185",
+      "Artículo 185. Cuotas."
     ]
   ],
   "liquidadas": [
@@ -60527,6 +60779,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-6",
+      "Artículo 6. Educación Primaria."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-7",
+      "Artículo 7. Educación Secundaria Obligatoria y Bachille"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación Primaria."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-12",
+      "Artículo 12. Educación Secundaria Obligatoria y Bachill"
     ]
   ],
   "licitos": [
@@ -61349,6 +61625,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas de protección."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación, recuperación posesoria, deli"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-145",
+      "Artículo 145. Finalidad y organización de los bancos mu"
     ]
   ],
   "limitados": [
@@ -63735,6 +64023,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-56",
       "Artículo 56. Información sobre el personal al servicio "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-116",
+      "Artículo 116. Fomento de la contratación de mujeres en "
     ]
   ],
   "libere": [
@@ -68993,6 +69287,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-21",
       "Artículo 21. Fiscalidad ambiental."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-21",
+      "Artículo 21. Cadena de valor de la construcción y edifi"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-31",
+      "Artículo 31. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-58",
+      "Artículo 58. Promoción de técnicas y tecnologías para e"
     ]
   ],
   "limpio": [
@@ -70819,6 +71131,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-18",
       "Artículo 18. El director o la directora gerente y demás"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-39",
+      "Artículo 39. Personal."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-41",
+      "Artículo 41. Servicios de farmacia hospitalaria y depós"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-42",
+      "Artículo 42. Depósitos de medicamentos de centros penit"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title3",
+      "art-50",
+      "Artículo 50. Personal farmacéutico."
     ]
   ],
   "liquidan": [
@@ -73473,6 +73809,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-75",
+      "Artículo 75. Funciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-42",
+      "Artículo 42. Mejora de la recogida y gestión de residuo"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-70",
+      "Artículo 70. Gestión de residuos de construcción y demo"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-22",
+      "Artículo 22. Cadena de valor del equipamiento eléctrico"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-31",
+      "Artículo 31. Dotación de puntos limpios y otros puntos "
     ]
   ],
   "lisboa": [
@@ -75761,6 +76127,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-175",
       "Artículo 175. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-97",
+      "Artículo 97. Medidas previas."
     ]
   ],
   "limito": [
@@ -77659,6 +78031,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-58",
+      "Artículo 58. Cuotas."
     ]
   ],
   "licuado": [
@@ -78189,6 +78567,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-14",
       "Artículo 14. Antigüedad y sustitución de vehículos."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
     ]
   ],
   "linealmente": [
@@ -79403,6 +79787,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-146",
+      "Artículo 146. Cuotas."
     ]
   ],
   "line": [
@@ -79477,6 +79867,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-19",
+      "Artículo 19. Autorización y modificación de instalacion"
     ]
   ],
   "liberalizadas": [
@@ -81415,6 +81811,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-17",
+      "Artículo 17. Gestión de bienes no vendidos."
     ]
   ],
   "licenciatario": [
@@ -82107,6 +82515,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia a través de Osakidetza-Servicio"
     ]
   ],
   "libranza": [
@@ -82523,6 +82937,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de las personas jugadoras."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "licitadas": [
@@ -82777,6 +83203,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-31",
       "Artículo 31. Ámbito universitario."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-6",
+      "Artículo 6. Enfoque e implantación efectiva de la persp"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-50",
+      "Artículo 50. Universidades públicas de Galicia."
     ]
   ],
   "libera": [
@@ -84533,6 +84971,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-123",
       "Artículo 123. Currículum educativo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-31",
+      "Artículo 31. Definición del uso no sexista del lenguaje"
     ]
   ],
   "litigaran": [
@@ -85083,6 +85527,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-72",
       "Artículo 72. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-69",
+      "Artículo 69. Creación cultural y artística."
     ]
   ],
   "licitud": [
@@ -88625,6 +89075,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Embarque, transporte y desembarque."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-112",
+      "Artículo 112. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "ligamento": [
@@ -89049,6 +89511,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-21",
       "Artículo 21. Información relativa a convenios de colabo"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-19",
+      "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-23",
+      "Artículo 23. Características básicas de los centros de "
     ]
   ],
   "lima": [
@@ -90425,6 +90899,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Función de investigación."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-24",
+      "Artículo 24. Cadena de valor textil."
     ]
   ],
   "linterna": [
@@ -92079,6 +92559,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "libertara": [
@@ -92095,6 +92581,22 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-30",
       "Artículo 30. Bonificaciones para la liquidación anticip"
+    ]
+  ],
+  "lithophaga": [
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitaciones."
+    ]
+  ],
+  "listeria": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuotas."
     ]
   ]
 };

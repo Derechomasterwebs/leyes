@@ -12615,6 +12615,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-33",
       "Artículo 33. Medidas para promover la igualdad."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "afinidad": [
@@ -18107,6 +18119,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-61",
       "Artículo 61. Régimen económico."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-62",
+      "Artículo 62. Representatividad de los órganos rectores."
     ]
   ],
   "afectarles": [
@@ -18355,6 +18373,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-44",
       "Artículo 44. Acciones administrativas de protección."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-74",
+      "Artículo 74. Función inspectora en materia de patrimoni"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-75",
+      "Artículo 75. Personal encargado de la función inspector"
     ]
   ],
   "afronta": [
@@ -19285,6 +19315,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-18",
       "Artículo 18. Fianzas."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas de apoyo al desarrollo de infraest"
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title2",
+      "art-84",
+      "Artículo 84. Régimen concertado."
     ]
   ],
   "afectaran": [
@@ -20579,6 +20621,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-28",
+      "Artículo 28. Medidas en materia de salud."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaración de actividades, bienes y rentas"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-35",
+      "Artículo 35. Actuaciones en el ámbito educativo."
     ]
   ],
   "afloren": [
@@ -22861,6 +22921,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-43",
       "Artículo 43. Fiestas de interés turístico de la Comunid"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de sostenibilidad."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-4",
+      "Artículo 4. Techo insular de vehículos."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso restringido a determinados espacios."
     ]
   ],
   "afirmada": [
@@ -25285,6 +25369,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-73",
       "Artículo 73. Clases."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
     ]
   ],
   "afiliarse": [
@@ -25795,6 +25885,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-66",
+      "Artículo 66. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-150",
+      "Artículo 150. Cuotas."
     ]
   ],
   "afecciones": [
@@ -27391,6 +27493,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-28",
       "Artículo 28. Información en materia de vivienda."
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title2",
+      "art-84",
+      "Artículo 84. Régimen concertado."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-139",
+      "Artículo 139. Promoción autonómica de medidas municipal"
     ]
   ],
   "afirma": [
@@ -28163,6 +28277,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-142",
       "Artículo 142. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-96",
+      "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-18",
+      "Artículo 18. Bienes inmuebles."
     ]
   ],
   "afianzar": [
@@ -28447,6 +28573,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-105",
       "Artículo 105. Objeto de los avales."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-91",
+      "Artículo 91. Objeto y organización de la etapa."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "afinidades": [
@@ -28485,6 +28623,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-82",
       "Artículo 82. Facultades y escuelas."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito del servicio público de comunicación"
     ]
   ],
   "afectivo": [
@@ -29117,6 +29261,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-84",
+      "Artículo 84. Objeto y organización."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyecto de vida, historia de vida y plan d"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades significativas de las personas "
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de relaciones familiares y si"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-14",
+      "Artículo 14. Ordenación de la vida en los centros."
     ]
   ],
   "afectivas": [
@@ -31373,6 +31547,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-21",
       "Artículo 21. Consejo de Participación de las Mujeres."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-30",
+      "Artículo 30. Investigación y análisis."
     ]
   ],
   "afd612": [
@@ -31455,6 +31635,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación de las entidades de"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title2",
+      "art-8",
+      "Artículo 8. Diálogo ciudadano."
     ]
   ],
   "afd614": [
@@ -31925,6 +32123,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Mapa de fosas."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-4",
+      "Artículo 4. Otras entidades del Tercer Sector."
     ]
   ],
   "afeitado": [
@@ -31971,6 +32175,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Prevención."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-48",
+      "Artículo 48. Autoprotección."
     ]
   ],
   "afd160": [
@@ -32067,6 +32277,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-101",
       "Artículo 101. Intervención en la situación de riesgo."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-35",
+      "Artículo 35. Formación de los profesionales."
     ]
   ],
   "afectandolas": [
@@ -32201,6 +32417,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones del Tercer Sector Social de "
     ]
   ],
   "afec": [
@@ -32413,6 +32635,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-41",
       "Artículo 41. Devengo."
+    ]
+  ],
+  "afectuoso": [
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-15",
+      "Artículo 15. Derechos de las personas usuarias."
     ]
   ]
 };

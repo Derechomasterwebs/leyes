@@ -6647,6 +6647,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-183",
       "Artículo 183. Sanciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-82",
+      "Artículo 82. Sanciones."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title4",
+      "art-26",
+      "Artículo 26. Violencia en el ámbito familiar."
     ]
   ],
   "agencias": [
@@ -8981,6 +8993,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-91",
       "Artículo 91. Impulso de las actividades agroforestales."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-47",
+      "Artículo 47. Sector agroforestal, ganadero y pesquero."
     ]
   ],
   "agricolas": [
@@ -10377,6 +10395,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-149",
       "Artículo 149. Estructura orgánica y derecho de voto."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-95",
+      "Artículo 95. Objeto y organización de la etapa."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-19",
+      "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-23",
+      "Artículo 23. Características básicas de los centros de "
     ]
   ],
   "agroalimentaria": [
@@ -13217,6 +13253,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. El Consejo Social: composición y funciones."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-12",
+      "Artículo 12. Organismos públicos de investigación, cent"
     ]
   ],
   "agrario": [
@@ -17085,6 +17133,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-25",
       "Artículo 25. Unidades de convivencia."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "agilidad": [
@@ -23589,6 +23643,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-13",
       "Artículo 13. El pleno."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-129",
+      "Artículo 129. Denominación de los centros públicos."
     ]
   ],
   "agregada": [
@@ -25487,6 +25547,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-69",
       "Artículo 69. Derechos de las personas."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de relaciones familiares y si"
     ]
   ],
   "agrupados": [
@@ -26673,6 +26739,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Servicio de atención integral."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-82",
+      "Artículo 82. Mujeres en situación de prostitución."
     ]
   ],
   "agregadas": [
@@ -27385,6 +27457,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de la cooperación para el desarro"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-37",
+      "Artículo 37. Iniciativa andaluza Red de Ciudades Indust"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-67",
+      "Artículo 67. Procedimiento y contenido de la declaració"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-7",
+      "Artículo 7. Oficina Andaluza de Economía Circular."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de agilización administrativa."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-40",
+      "Artículo 40. Recuperación de materias primas fundamenta"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-70",
+      "Artículo 70. Gestión de residuos de construcción y demo"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-63",
+      "Artículo 63. Simplificación de la tramitación administr"
     ]
   ],
   "agrupa": [
@@ -33261,6 +33381,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-70",
       "Artículo 70. Centros de atención y asistencia psicológi"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-69",
+      "Artículo 69. Medidas de protección."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-9",
+      "Artículo 9. Tipificación de las conductas que perturban"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-144",
+      "Artículo 144. Contenido de los programas municipales de"
     ]
   ],
   "agotaren": [
@@ -34389,6 +34527,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-12",
+      "Artículo 12. Personas voluntarias."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-9",
+      "Artículo 9. Tipificación de las conductas que perturban"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-12",
+      "Artículo 12. Asunción de responsabilidades y reparación"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-35",
+      "Artículo 35. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-82",
+      "Artículo 82. Reparación del daño."
     ]
   ],
   "agrupado": [
@@ -35413,6 +35587,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-101",
       "Artículo 101. Planes y programas de mejora de la calida"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso restringido a determinados espacios."
     ]
   ],
   "agregar": [
@@ -35559,6 +35745,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-123",
       "Artículo 123. Formación y remisión de la Cuenta General"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación farmacéutica."
     ]
   ],
   "agravar": [
@@ -35861,6 +36053,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-189",
       "Artículo 189. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-9",
+      "Artículo 9. Deber de colaboración."
     ]
   ],
   "agilizar": [
@@ -36739,6 +36937,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2021-19807",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen especial de concesión de subvencion"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-19",
+      "Artículo 19. Implantación de la economía circular en la"
     ]
   ],
   "agregaciones": [
@@ -36873,6 +37083,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-56",
       "Artículo 56. Autorización de obras."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios de intervención en Áreas Patrimo"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-60",
+      "Artículo 60. Instrumentos de protección de Áreas Patrim"
     ]
   ],
   "agil": [
@@ -37571,6 +37793,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-22",
       "Artículo 22. Recursos económicos."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-19",
+      "Artículo 19. Programas de innovación."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "agotamiento": [
@@ -39971,6 +40205,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-46",
       "Artículo 46. Efectos de la suspensión."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen jurídico."
     ]
   ],
   "agruparan": [
@@ -41087,6 +41327,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-165",
       "Artículo 165. Naturaleza, composición y funciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-119",
+      "Artículo 119. Fomento del emprendimiento femenino."
     ]
   ],
   "agricultora": [
@@ -42541,6 +42787,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-59",
       "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-25",
+      "Artículo 25. Bien mueble inventariado."
     ]
   ],
   "agraviada": [
@@ -42925,6 +43177,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-55",
       "Artículo 55. Gestión de la demanda."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-75",
+      "Artículo 75. Funciones."
     ]
   ],
   "agregador": [
@@ -44155,6 +44413,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-41",
       "Artículo 41. Reducción de ratios por agrupamientos de a"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-96",
+      "Artículo 96. Materias instrumentales y adquisición de l"
     ]
   ],
   "agilice": [
@@ -45049,6 +45313,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-118",
       "Artículo 118. Concepto y objeto de los planes de dinami"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title5",
+      "art-27",
+      "Artículo 27. Centros tecnológicos agroalimentarios y pe"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-35",
+      "Artículo 35. Logotipo ecológico europeo y marca de cali"
     ]
   ],
   "agrifish": [
@@ -46043,6 +46319,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-92",
       "Artículo 92. Sostenibilidad de las actividades agrofore"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades agrícolas, ganaderas, forestal"
     ]
   ],
   "agendas": [
@@ -46195,6 +46477,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficina de integridad: asignación de funcio"
     ]
   ],
   "agregando": [
@@ -47207,6 +47495,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-63",
       "Artículo 63. Valoración de las sanciones."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-9",
+      "Artículo 9. Tipificación de las conductas que perturban"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-11",
+      "Artículo 11. Graduación de medidas correctoras."
     ]
   ],
   "agonistas": [
@@ -47487,6 +47787,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-35",
       "Artículo 35. Del destino de los bienes adscritos a la C"
+    ],
+    [
+      "BOE-A-2025-17857",
+      "title1",
+      "articulo-segundo-criterios-para-la-determinacion-de-la-repre",
+      "Artículo segundo. Criterios para la determinación de la"
     ]
   ],
   "agregara": [
@@ -47905,6 +48211,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-36",
       "Artículo 36. Áreas industriales."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-73",
+      "Artículo 73. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-77",
+      "Artículo 77. Otras obligaciones."
     ]
   ],
   "agotando": [
@@ -50397,6 +50715,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-32",
       "Artículo 32. Coordinación con los instrumentos de orden"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades agrícolas, ganaderas, forestal"
     ]
   ],
   "agresivas": [
@@ -51089,6 +51413,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-138",
       "Artículo 138. Carácter de actividad complementaria de l"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aglutinar": [
@@ -51109,6 +51439,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-37",
       "Artículo 37. Causas de inadmisión de las solicitudes."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-21",
+      "Artículo 21. Plataforma audiovisual valenciana."
     ]
   ],
   "agrupandolos": [
@@ -51699,6 +52035,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-95",
       "Artículo 95. Innovación y tecnología en el medio rural "
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title3",
+      "art-9",
+      "Artículo 9. Procesos de cambio en el ámbito laboral y e"
     ]
   ],
   "agudo": [
@@ -52487,6 +52829,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-28",
       "Artículo 28. Simplificación y agilización de procedimie"
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title3",
+      "art-30",
+      "Artículo 30. Fomento del voluntariado."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title6",
+      "art-22",
+      "Artículo 22. Competencias de las Administraciones públi"
     ]
   ],
   "agrupables": [
@@ -52921,6 +53275,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-126",
       "Artículo 126. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades agrícolas, ganaderas, forestal"
     ]
   ],
   "agarrotamiento": [
@@ -54371,6 +54731,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho de los pacientes a la administraci"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "aglo": [
@@ -54761,6 +55127,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-23",
       "Artículo 23. Atención psicológica."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-21",
+      "Artículo 21. Cadena de valor de la construcción y edifi"
     ]
   ],
   "aguino": [
@@ -54837,6 +55209,132 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de la violencia de género y ámbi"
+    ]
+  ],
+  "aglutinen": [
+    [
+      "BOE-A-2025-11648",
+      "title6",
+      "art-23",
+      "Artículo 23. Competencias de la Generalitat."
+    ]
+  ],
+  "agroalimentacion": [
+    [
+      "BOE-A-2024-25455",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-4",
+      "Artículo 4. Representación."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-6",
+      "Artículo 6. Empoderamiento."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-7",
+      "Artículo 7. Mesa de mujeres rurales y del mar andaluzas"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title3",
+      "art-8",
+      "Artículo 8. Información y difusión."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title3",
+      "art-9",
+      "Artículo 9. Procesos de cambio en el ámbito laboral y e"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title4",
+      "art-11",
+      "Artículo 11. Reconocimiento del trabajo."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title4",
+      "art-12",
+      "Artículo 12. Estudios, estadísticas e informes."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title4",
+      "art-13",
+      "Artículo 13. Comunicación y difusión."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title5",
+      "art-15",
+      "Artículo 15. Sensibilización y formación del personal a"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title5",
+      "art-16",
+      "Artículo 16. Formación en materia agraria, agroalimenta"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title5",
+      "art-17",
+      "Artículo 17. Organización de actividades formativas."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title5",
+      "art-18",
+      "Artículo 18. Tecnologías de la información y sociedad d"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title6",
+      "art-20",
+      "Artículo 20. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title6",
+      "art-21",
+      "Artículo 21. Acceso al crédito."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title6",
+      "art-22",
+      "Artículo 22. Ayudas y subvenciones a entidades de mujer"
+    ]
+  ],
+  "aglutinadas": [
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ]
 };

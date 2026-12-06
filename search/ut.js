@@ -15947,6 +15947,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-21",
       "Artículo 21. Procedimiento de adjudicación directa."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipos de voluntariado."
     ]
   ],
   "utensilios": [
@@ -16381,6 +16387,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-16",
       "Artículo 16. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-84",
+      "Artículo 84. Sanciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-85",
+      "Artículo 85. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-119",
+      "Artículo 119. Deducciones."
     ]
   ],
   "utilizo": [
@@ -18409,6 +18433,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-4",
       "Artículo 4. El Consejo de la Xunta."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-68",
+      "Artículo 68. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbitos de actuación del voluntariado."
     ]
   ],
   "utilizable": [
@@ -19049,6 +19085,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-7",
+      "Artículo 7. Desafectación."
     ]
   ],
   "uti": [

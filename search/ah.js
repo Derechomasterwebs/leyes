@@ -2150,5 +2150,13 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "art-95",
       "Artículo 95."
     ]
+  ],
+  "ahorren": [
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-22",
+      "Artículo 22. Impulso de la circularidad en los procesos"
+    ]
   ]
 };

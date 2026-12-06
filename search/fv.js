@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["fv"] = {
       "title4",
       "art-36",
       "Artículo 36. Apoyo al comercio de proximidad."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title1",
+      "art-3",
+      "Artículo 3. Cooperación."
     ]
   ]
 };

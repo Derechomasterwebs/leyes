@@ -14099,6 +14099,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-54",
       "Artículo 54. Participación accionarial."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-16",
+      "Artículo 16. Declaración responsable de incompatibilida"
     ]
   ],
   "hereditario": [
@@ -14847,6 +14853,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-239",
       "Artículo 239. Ejecución."
+    ],
+    [
+      "BOE-A-2024-15000",
+      "title1",
+      "art-2",
+      "Artículo 2. Reconocimiento de la antigüedad de las dist"
     ]
   ],
   "helvetica": [
@@ -14985,6 +14997,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "helados": [
@@ -16655,6 +16673,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-122",
       "Artículo 122. Cuota."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-185",
+      "Artículo 185. Cuotas."
     ]
   ],
   "helipuerto": [
@@ -17987,6 +18011,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-134",
       "Artículo 134. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-100",
+      "Artículo 100. Cuotas."
     ]
   ],
   "hertzianas": [
@@ -20363,6 +20393,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-14",
       "Artículo 14. Previsión de transferencias de pequeña cua"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-62",
+      "Artículo 62. Economía circular para alcanzar los objeti"
     ]
   ],
   "herbaceo": [
@@ -20747,6 +20783,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title14",
       "art-22-2",
       "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-19",
+      "Artículo 19. Autorización y modificación de instalacion"
     ]
   ],
   "herrumbre": [
@@ -21869,6 +21911,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-32",
       "Artículo 32. Transmisión mortis causa de la explotación"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-27",
+      "Artículo 27. Supuestos de transmisión."
     ]
   ],
   "heniles": [
@@ -22525,6 +22573,22 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "hemos": [
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "hercianas": [
+    [
+      "BOE-A-2025-6193",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito del servicio público de comunicación"
     ]
   ]
 };

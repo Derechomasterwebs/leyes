@@ -3897,6 +3897,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-35",
       "Artículo 35. Relación entre instrumentos de planificaci"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-16",
+      "Artículo 16. Reglamentación."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-58",
+      "Artículo 58. Cuotas."
     ]
   ],
   "zoonosis": [
@@ -4235,6 +4247,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones sanitarias específicas para lo"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-80",
+      "Artículo 80. Exención y bonificación."
     ]
   ],
   "zootecnica": [
@@ -5699,6 +5717,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-66",
+      "Artículo 66. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "zoosanitario": [
@@ -6987,6 +7017,14 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ]
+  ],
+  "zonifican": [
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonificación de las aguas a efectos pesque"
     ]
   ]
 };

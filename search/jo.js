@@ -4315,6 +4315,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-94",
+      "Artículo 94. Sujetos responsables por llamadas al númer"
     ]
   ],
   "jocosas": [
@@ -4365,6 +4371,24 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-85",
+      "Artículo 85. Llamadas al Centro de Emergencias de Aragó"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-96",
+      "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-97",
+      "Artículo 97. Infracciones leves."
     ]
   ],
   "jove": [

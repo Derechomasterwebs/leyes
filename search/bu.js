@@ -3675,6 +3675,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes específicos de actuación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-30",
+      "Artículo 30. Intervenciones para la modernización y reg"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-65",
+      "Artículo 65. Alcance de los proyectos tractores de la i"
     ]
   ],
   "buenas": [
@@ -7519,6 +7537,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-16",
       "Artículo 16. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-14",
+      "Artículo 14. Útiles de pesca."
     ]
   ],
   "bursatil": [
@@ -7955,6 +7979,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-11",
       "Artículo 11. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-26",
+      "Artículo 26. Otorgamiento de concesiones o derechos de "
     ]
   ],
   "buscador": [
@@ -9907,6 +9937,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento para aprobar el Catálogo mun"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-51",
+      "Artículo 51. Procedimiento de homologación de rutas."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-4",
+      "Artículo 4. Techo insular de vehículos."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso restringido a determinados espacios."
+    ],
+    [
+      "BOE-A-2024-8369",
+      "title3",
+      "art-8",
+      "Artículo 8. Organización y funciones."
     ]
   ],
   "busquedas": [
@@ -10549,6 +10615,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-25",
       "Artículo 25. Impuesto complementario nacional."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del sistema educativo extremeño."
     ]
   ],
   "bucodental": [
@@ -11195,6 +11267,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-42",
       "Artículo 42. Principios de la promoción turística."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-23",
+      "Artículo 23. Grupos de investigación reconocidos por el"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyecto de vida, historia de vida y plan d"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-39",
+      "Artículo 39. Edificación y rehabilitación de edificios."
     ]
   ],
   "buscaran": [
@@ -11335,6 +11437,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-44",
       "Artículo 44. Acciones en el patrimonio edificado existe"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-148",
+      "Artículo 148. Criterios de actuación en la Administraci"
     ]
   ],
   "burunduky": [
@@ -11693,6 +11801,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "burgos": [
@@ -11947,6 +12061,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-77",
       "Artículo 77. Modalidades."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
     ]
   ],
   "buceador": [
@@ -12659,6 +12779,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-26",
       "Artículo 26. Desarrollo del recurso turístico."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-82",
+      "Artículo 82. Competencia emocional."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-22",
+      "Artículo 22. Las personas en los espacios productivos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-69",
+      "Artículo 69. Alcance de la colaboración en la captación"
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-6",
+      "Artículo 6. El apoyo para la activación del proyecto de"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-17",
+      "Artículo 17. Promoción de la igualdad de oportunidades."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-146",
+      "Artículo 146. Funcionamiento de los bancos municipales "
     ]
   ],
   "buzon": [
@@ -12775,6 +12931,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-12",
       "Artículo 12. Buzón."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-14",
+      "Artículo 14. Pases de pesca."
     ]
   ],
   "buscadores": [
@@ -13719,6 +13881,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-118",
       "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-52",
+      "Artículo 52. Reducción del desperdicio alimentario."
     ]
   ],
   "buceadoras": [
@@ -14299,6 +14467,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-18",
       "Artículo 18. Garantía del derecho a la libertad de expr"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-95",
+      "Artículo 95. Infracciones muy graves."
     ]
   ],
   "burocracia": [
@@ -14363,6 +14537,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-127",
       "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en igualdad del personal del sec"
     ]
   ],
   "built": [
@@ -14453,6 +14633,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "burundiky": [

@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-43",
+      "Artículo 43. Desembarque."
     ]
   ],
   "municipal": [
@@ -9597,6 +9603,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-17",
       "Artículo 17. Desechos de origen animal y residuos sanit"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-73",
+      "Artículo 73. Sanciones accesorias."
     ]
   ],
   "muladares": [
@@ -10063,6 +10075,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-23",
+      "Artículo 23. Ayudas para menores víctimas de violencia "
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-76",
+      "Artículo 76. Decomiso de artes y ejemplares pescados."
     ]
   ],
   "muestreo": [
@@ -12337,6 +12367,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación y estructura."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-24",
+      "Artículo 24. Régimen del personal."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-92",
+      "Artículo 92. Áreas instrumentales y metodología."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-9",
+      "Artículo 9. Institutos de investigación."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-49",
+      "Artículo 49. Criterios de intervención en los Bienes de"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-107",
+      "Artículo 107. Integración del principio de igualdad en "
     ]
   ],
   "multilingues": [
@@ -12345,6 +12411,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-21",
       "Artículo 21. Estructuras curriculares específicas y de "
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-42",
+      "Artículo 42. Funciones."
     ]
   ],
   "muestren": [
@@ -13135,6 +13207,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-43",
       "Artículo 43. Atención integral especializada."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title4",
+      "art-22",
+      "Artículo 22. Atención profesional a la persona con enfe"
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-15",
+      "Artículo 15. Apoyo familiar para la promoción de la aut"
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title3",
+      "art-22",
+      "Artículo 22. Metodología de trabajo profesional en los "
     ]
   ],
   "mundial": [
@@ -14741,6 +14831,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones específicas en el acceso."
     ]
   ],
   "mutuo": [
@@ -23011,6 +23107,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-156",
       "Artículo 156. Criterios y reglas para la planificación "
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-31",
+      "Artículo 31. Movilidad sostenible."
     ]
   ],
   "museos": [
@@ -24611,6 +24713,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-37",
+      "Artículo 37. Cerramientos laterales de los caminos."
     ]
   ],
   "multilaterales": [
@@ -27155,6 +27263,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-13",
       "Artículo 13. El Registro de Solicitantes de Vivienda Pr"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-22",
+      "Artículo 22. Distancias."
     ]
   ],
   "mutua": [
@@ -32801,6 +32921,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos de mecenazgo cultural, científico"
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title1",
+      "art-3",
+      "Artículo 3. Cooperación."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title2",
+      "art-8",
+      "Artículo 8. Del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-19",
+      "Artículo 19. Pluralidad."
     ]
   ],
   "murales": [
@@ -34463,6 +34607,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibición de la mutilación y modificació"
     ]
   ],
   "mutualismo": [
@@ -35187,6 +35337,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-42",
       "Artículo 42. Clasificación de las actividades feriales."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-17",
+      "Artículo 17. Empresas y agrupaciones empresariales inno"
     ]
   ],
   "murcia": [
@@ -36433,6 +36589,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto social."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-85",
+      "Artículo 85. Aprendizajes."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-69",
+      "Artículo 69. Creación cultural y artística."
     ]
   ],
   "municipalizacion": [
@@ -37423,6 +37591,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-21",
       "Artículo 21. Formación a la ciudadanía en movilidad sos"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-31",
+      "Artículo 31. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-38",
+      "Artículo 38. Ordenación del territorio, planeamiento ur"
     ]
   ],
   "mundiales": [
@@ -38589,6 +38769,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-16",
       "Artículo 16. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-25",
+      "Artículo 25. Bien mueble inventariado."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-37",
+      "Artículo 37. Deberes de los titulares de bienes del Pat"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos de tanteo y de retracto."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-55",
+      "Artículo 55. Autorizaciones en bienes muebles de interé"
     ]
   ],
   "mutualista": [
@@ -39831,6 +40035,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9",
       "Artículo 9. Indemnización."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-36",
+      "Artículo 36. Actuaciones específicas en materia de salu"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en igualdad del personal del sec"
     ]
   ],
   "muface": [
@@ -42405,6 +42621,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-38",
+      "Artículo 38. Conservación de los márgenes y paredes de "
     ]
   ],
   "muelle": [
@@ -45707,6 +45929,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-101",
       "Artículo 101. Difusión."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-41",
+      "Artículo 41. Expropiación forzosa."
     ]
   ],
   "museistico": [
@@ -45817,6 +46045,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-100",
       "Artículo 100. Suspensión de la actividad por motivos ar"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-97",
+      "Artículo 97. Medidas previas."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-38",
+      "Artículo 38. Otros deberes específicos."
     ]
   ],
   "museograficos": [
@@ -47905,6 +48145,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-24",
+      "Artículo 24. Transporte de piezas de pesca."
     ]
   ],
   "multidivisa": [
@@ -48177,6 +48423,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-47",
       "Artículo 47. Obligación de información."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-18",
+      "Artículo 18. Centros de I+D privados."
     ]
   ],
   "muflon": [
@@ -49327,6 +49579,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-60",
       "Artículo 60. Gastos subvencionables y no subvencionable"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
     ]
   ],
   "muevan": [
@@ -49991,6 +50249,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-26",
       "Artículo 26. Procedimiento para la asunción por parte d"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-27",
+      "Artículo 27. Integración de la perspectiva de género en"
     ]
   ],
   "mudas": [
@@ -50753,6 +51017,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-23",
       "Artículo 23. Depuración física y jurídica de bienes inm"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-8",
+      "Artículo 8. Permuta y mutación demanial."
     ]
   ],
   "mutilado": [
@@ -52091,6 +52361,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-58",
       "Artículo 58. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-12",
+      "Artículo 12. Redacción del Catálogo municipal de camino"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "mucosas": [
@@ -52727,6 +53009,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-24",
       "Artículo 24. Aceptación de mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-8",
+      "Artículo 8. Permuta y mutación demanial."
     ]
   ],
   "musicas": [
@@ -55501,6 +55789,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-36",
       "Artículo 36. Apoyo al comercio de proximidad."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de centros de carácter residencia"
     ]
   ],
   "munidades": [
@@ -57151,6 +57445,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-54-bis",
       "Artículo 54 bis. Fomento de la actividad comercial en l"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de centros de carácter residencia"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "municipes": [
@@ -57283,6 +57589,50 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-90",
       "Artículo 90. Prescripción de las sanciones."
+    ]
+  ],
+  "multicompartimental": [
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "multiambito": [
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-14",
+      "Artículo 14. Centros tecnológicos."
+    ]
+  ],
+  "multiactividad": [
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de centros de carácter residencia"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-23",
+      "Artículo 23. Características básicas de los centros de "
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-31",
+      "Artículo 31. Profesionales técnicos en los centros."
+    ]
+  ],
+  "multitudinarias": [
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-73",
+      "Artículo 73. Actividades de ocio."
     ]
   ]
 };

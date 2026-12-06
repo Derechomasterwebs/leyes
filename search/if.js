@@ -293,6 +293,24 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "title3",
       "art-19",
       "Artículo 19. Unidades de Investigación de la Dehesa."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title5",
+      "art-21",
+      "Artículo 21. Formación y capacitación."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title5",
+      "art-22",
+      "Artículo 22. Asesoramiento."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title5",
+      "art-23",
+      "Artículo 23. Investigación y transferencia."
     ]
   ],
   "ifcg": [

@@ -8081,6 +8081,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-40",
+      "Artículo 40. Instalaciones subterráneas y aéreas en los"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-16",
+      "Artículo 16. Derechos de las personas menores de edad."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-49",
+      "Artículo 49. Criterios de intervención en los Bienes de"
     ]
   ],
   "evaluara": [
@@ -15603,6 +15621,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-58",
       "Artículo 58. Planes Generales Municipales."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentos de planificación de ámbito loc"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-72",
+      "Artículo 72. Gastos y ayudas."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "evaluaciones": [
@@ -18003,6 +18039,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Información de medicamentos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-10",
+      "Artículo 10. Plan director de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-82",
+      "Artículo 82. Sanciones."
     ]
   ],
   "evita": [
@@ -18101,6 +18149,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores que informan esta ley f"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-19",
+      "Artículo 19. Consumo sostenible y responsable."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evidentes": [
@@ -18839,6 +18899,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Cobertura del sistema."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-19",
+      "Artículo 19. Autorización y modificación de instalacion"
     ]
   ],
   "evacuar": [
@@ -19501,6 +19567,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Procedimiento para el otorgamiento de la a"
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title5",
+      "art-28",
+      "Artículo 28. Plazo."
     ]
   ],
   "evaluadas": [
@@ -20049,6 +20121,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-25",
       "Artículo 25. La Dirección."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-54",
+      "Artículo 54. Corporación Radio y Televisión de Galicia."
     ]
   ],
   "evaluables": [
@@ -21653,6 +21731,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-22",
       "Artículo 22. Derechos y deberes de los farmacéuticos."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-9",
+      "Artículo 9. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-16",
+      "Artículo 16. Unidad Especializada de Atención a la Tran"
     ]
   ],
   "evaporada": [
@@ -24927,6 +25017,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-37",
       "Artículo 37. Invalidez de la resolución de concesión."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-94",
+      "Artículo 94. Premios Espacios Productivos de Andalucía."
     ]
   ],
   "evitable": [
@@ -26873,6 +26969,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-115",
       "Artículo 115. Multas coercitivas y ejecución subsidiari"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title6",
+      "art-47",
+      "Artículo 47. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "evacuen": [
@@ -29119,6 +29221,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-95-ter",
       "Artículo 95 ter. Control de los fondos europeos."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-68",
+      "Artículo 68. El Plan de convivencia."
     ]
   ],
   "evaluadoras": [
@@ -29229,6 +29337,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-12",
       "Artículo 12. Aprobación y contenido de las bases regula"
+    ],
+    [
+      "BOE-A-2021-19807",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación y contenido de las bases regulad"
     ]
   ],
   "evocaciones": [
@@ -29425,6 +29539,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-132",
       "Artículo 132. Principios de gestión de los edificios ad"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-146",
+      "Artículo 146. La Dirección de los centros públicos."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-167",
+      "Artículo 167. Declaración de principios de tolerancia c"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-170",
+      "Artículo 170. El procedimiento disciplinario."
     ]
   ],
   "evitaran": [
@@ -30329,6 +30461,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-46",
       "Artículo 46. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-11",
+      "Artículo 11. Protocolos de fomento de la integridad."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-144",
+      "Artículo 144. Contenido de los programas municipales de"
     ]
   ],
   "evacuada": [
@@ -31115,6 +31259,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-58",
+      "Artículo 58. Control por parte de la autoridad audiovis"
     ]
   ],
   "evisceracion": [
@@ -31337,6 +31487,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-26",
+      "Artículo 26. Cadena de valor del agua."
     ]
   ],
   "evocacion": [
@@ -31489,6 +31645,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-85",
       "Artículo 85. Efectos económicos y administrativos de la"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-40",
+      "Artículo 40. Calidad en los centros de carácter residen"
     ]
   ],
   "evitarle": [
@@ -33437,6 +33599,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-97",
       "Artículo 97. Índice de protección."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-19",
+      "Artículo 19. Evolución de los conceptos."
     ]
   ],
   "evacuarla": [

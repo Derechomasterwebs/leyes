@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["kc"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-58",
+      "Artículo 58. Materiales naturales procedentes de la ind"
     ]
   ],
   "kconsumidores": [

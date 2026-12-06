@@ -1215,6 +1215,24 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title6",
       "art-82",
       "Artículo 82. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligados al pago."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-113",
+      "Artículo 113. Sujeto pasivo."
     ]
   ],
   "yacente": [

@@ -908,5 +908,13 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "art-2",
       "Artículo 2. Funciones."
     ]
+  ],
+  "sma": [
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
+    ]
   ]
 };

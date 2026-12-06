@@ -1629,6 +1629,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-65",
+      "Artículo 65. Alcance de los proyectos tractores de la i"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-185",
+      "Artículo 185. Cuotas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-19",
+      "Artículo 19. Implantación de la economía circular en la"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-24",
+      "Artículo 24. Cadena de valor textil."
     ]
   ],
   "lograr": [
@@ -3219,6 +3249,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-15",
+      "Artículo 15. Servicio de guardia."
     ]
   ],
   "localizacion": [
@@ -6535,6 +6571,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-39",
+      "Artículo 39. Procedimiento para la adhesión a la inicia"
     ]
   ],
   "lotes": [
@@ -8095,6 +8137,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-67",
       "Artículo 67. Uso esporádico de bienes y derechos patrim"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-35",
+      "Artículo 35. Logotipo ecológico europeo y marca de cali"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-79",
+      "Artículo 79. Servicio de atención de llamadas de urgenc"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-111",
+      "Artículo 111. La Certificación Gallega de Excelencia en"
     ]
   ],
   "localizara": [
@@ -11503,6 +11563,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-43",
       "Artículo 43. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-18",
+      "Artículo 18. Características básicas de las residencias"
     ]
   ],
   "lonjas": [
@@ -11931,6 +11997,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-45",
+      "Artículo 45. Comercialización."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-46",
+      "Artículo 46. Primera venta."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-49",
+      "Artículo 49. Autorización de lonjas pesqueras."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-75",
+      "Artículo 75. Personas responsables."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "localizados": [
@@ -12401,6 +12497,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Intervenciones en las fosas de la Guerra Ci"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-7",
+      "Artículo 7. Oficinas locales de espacios productivos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-62",
+      "Artículo 62. Programa específico de apoyo."
     ]
   ],
   "localizadas": [
@@ -12787,6 +12901,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los entes públicos represe"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-53",
+      "Artículo 53. Autorizaciones en los bienes inmuebles de "
     ]
   ],
   "logra": [
@@ -12855,6 +12975,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lograrse": [
@@ -13465,6 +13591,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-54",
       "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-28",
+      "Artículo 28. Fomento de los ecosistemas industriales lo"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-30",
+      "Artículo 30. Intervenciones para la modernización y reg"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-45",
+      "Artículo 45. Objeto."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-31",
+      "Artículo 31. Movilidad sostenible."
     ]
   ],
   "logren": [
@@ -13575,6 +13737,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos de la delimitación espacial de un "
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-59",
+      "Artículo 59. Fiscalidad en materia de transición energé"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-71",
+      "Artículo 71. Deporte."
     ]
   ],
   "loterias": [
@@ -15453,6 +15633,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-6",
       "Artículo 6. Preservación de las fosas."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-28",
+      "Artículo 28. Notificación y efectos de la iniciación."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-59",
+      "Artículo 59. Planeamiento urbanístico y patrimonio cult"
     ]
   ],
   "lograre": [
@@ -15739,6 +15931,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-28",
       "Artículo 28. Estrategia de detección y atención social."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-37",
+      "Artículo 37. Sistemas de responsabilidad ampliada del p"
     ]
   ],
   "longitudinal": [
@@ -16785,6 +16989,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-26",
       "Artículo 26. Centros para alojamiento temporal."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-15",
+      "Artículo 15. Derechos de las personas usuarias."
     ]
   ],
   "longitud": [
@@ -18691,6 +18901,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-18",
       "Artículo 18. Lodos de estaciones depuradoras de aguas r"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-65",
+      "Artículo 65. Plan para la reutilización de los lodos pr"
     ]
   ],
   "logran": [
@@ -18905,6 +19127,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-17",
+      "Artículo 17. Emplazamiento y entorno de los centros."
     ]
   ],
   "lo3": [
@@ -20445,6 +20673,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-65",
       "Artículo 65. Bonificaciones en tasas por ocupación priv"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-44",
+      "Artículo 44. Control técnico y sanitario de los product"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-45",
+      "Artículo 45. Comercialización."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-47",
+      "Artículo 47. Comunicación de ventas."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-97",
+      "Artículo 97. Medidas previas."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-104",
+      "Artículo 104. Destino del decomiso de los artes, aparej"
     ]
   ],
   "logrono": [
@@ -20875,6 +21133,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-225",
       "Artículo 225. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-35",
+      "Artículo 35. Señalización."
     ]
   ],
   "localmente": [
@@ -22139,6 +22403,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-71",
+      "Artículo 71. Principios del currículo."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "localizables": [
@@ -22497,6 +22773,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "localizaron": [
@@ -23585,6 +23867,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-27",
       "Artículo 27. Plazo para dictar el laudo."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
     ]
   ],
   "loro": [
@@ -24011,6 +24299,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-20",
       "Artículo 20. Comisión para la Igualdad de Género."
+    ]
+  ],
+  "lobulo": [
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-16",
+      "Artículo 16. Reglamentación."
+    ]
+  ],
+  "logista": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-180",
+      "Artículo 180. Cuotas."
+    ]
+  ],
+  "localizando": [
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-41",
+      "Artículo 41. Mapa de riesgos de Aragón."
     ]
   ]
 };

@@ -8989,6 +8989,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación de las entidades de"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-10",
+      "Artículo 10. Correcciones y medidas educativas."
     ]
   ],
   "llevan": [
@@ -14113,6 +14125,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-11",
+      "Artículo 11. Duración del cargo de consejera o consejer"
     ]
   ],
   "llegasen": [
@@ -16529,6 +16547,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-63",
       "Artículo 63. Responsabilidad."
+    ],
+    [
+      "BOE-A-2024-20163",
+      "title1",
+      "art-4",
+      "Artículo 4. Lugares y documentos de la concordia."
     ]
   ],
   "lleguen": [
@@ -18213,6 +18237,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-60",
       "Artículo 60. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de voluntariado."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title5",
+      "art-19",
+      "Artículo 19. El Plan de voluntariado."
     ]
   ],
   "llamada": [
@@ -19091,6 +19127,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-103",
       "Artículo 103. Prescripción."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-94",
+      "Artículo 94. Sujetos responsables por llamadas al númer"
     ]
   ],
   "llamamientos": [
@@ -20253,6 +20301,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-48",
       "Artículo 48. Funcionamiento del consejo rector."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-58",
+      "Artículo 58. Principios que rigen la protección y la tr"
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-5",
+      "Artículo 5. De los apoyos y su tipología."
     ]
   ],
   "llamados": [
@@ -20951,6 +21011,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-68",
       "Artículo 68. Régimen jurídico de los títulos-valores de"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-51",
+      "Artículo 51. Planes de protección civil."
     ]
   ],
   "llamando": [
@@ -21827,6 +21899,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-72",
+      "Artículo 72. Régimen de protección de «Los Caminos a Sa"
     ]
   ],
   "llamaran": [
@@ -22381,6 +22465,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-55",
       "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-31",
+      "Artículo 31. Control de especies exóticas invasoras."
     ]
   ],
   "llegaran": [
@@ -23689,6 +23779,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-40",
+      "Artículo 40. Actuaciones subsidiarias y de control de l"
     ]
   ],
   "llenadores": [
@@ -23971,6 +24067,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-21",
       "Artículo 21. Personas socias de trabajo."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title3",
+      "art-26",
+      "Artículo 26. Órgano competente."
     ]
   ],
   "llano": [
@@ -24943,6 +25045,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "llegase": [
@@ -26869,6 +26977,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-38",
+      "Artículo 38. Ordenación del territorio, planeamiento ur"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-43",
+      "Artículo 43. Protección del territorio, de la estructur"
     ]
   ],
   "llevandolas": [
@@ -27739,6 +27859,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ],
   "llegaron": [
@@ -28267,6 +28393,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "llei": [
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ]
 };

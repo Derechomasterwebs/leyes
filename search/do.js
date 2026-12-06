@@ -1283,6 +1283,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-104",
+      "Artículo 104. Medidas para promover la participación de"
     ]
   ],
   "dominio": [
@@ -6293,6 +6299,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-75",
       "Artículo 75. Ordenanzas municipales complementarias de "
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "documentos": [
@@ -15471,6 +15483,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-69",
       "Artículo 69. Derecho a la protección efectiva."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-7",
+      "Artículo 7. Oficinas locales de espacios productivos."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-7",
+      "Artículo 7. Servicios profesionales orientados a la cal"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-23",
+      "Artículo 23. Características básicas de los centros de "
     ]
   ],
   "doctorado": [
@@ -24247,6 +24277,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-32",
       "Artículo 32. Convocatoria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "domiciliario": [
@@ -27033,6 +27069,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-71",
       "Artículo 71. Afectación de los recursos procedentes de "
+    ],
+    [
+      "BOE-A-2025-715",
+      "title1",
+      "art-2",
+      "Artículo 2. Dotación."
     ]
   ],
   "dotada": [
@@ -27929,6 +27971,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Autonomía local."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-135",
+      "Artículo 135. La biblioteca escolar."
     ]
   ],
   "dolor": [
@@ -28303,6 +28351,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho de los pacientes al tratamiento de"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes con respecto a la adecuación del e"
     ]
   ],
   "domestico": [
@@ -29825,6 +29885,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de los grupos de clasificación de "
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title4",
+      "art-24",
+      "Artículo 24. Comisión de Estudios y Análisis Normativo."
     ]
   ],
   "documentales": [
@@ -31499,6 +31565,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones de las entidades integrantes "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-43",
+      "Artículo 43. Erradicación de prejuicios en los centros "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-50",
+      "Artículo 50. Universidades públicas de Galicia."
     ]
   ],
   "documentar": [
@@ -32389,6 +32467,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos de mecenazgo cultural, científico"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-48",
+      "Artículo 48. Tipos de intervención."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-12",
+      "Artículo 12. El profesional de referencia."
     ]
   ],
   "domiciliado": [
@@ -32991,6 +33081,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Supuestos de exención."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
     ]
   ],
   "domiciliados": [
@@ -34257,6 +34353,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-61",
       "Artículo 61. Declaración de inhabitabilidad."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-30",
+      "Artículo 30. Alumnado con dificultades de asistencia re"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-37",
+      "Artículo 37. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-16",
+      "Artículo 16. Derechos de las personas menores de edad."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-31",
+      "Artículo 31. Dotación de puntos limpios y otros puntos "
     ]
   ],
   "domiciliada": [
@@ -36773,6 +36899,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonificación de las aguas a efectos pesque"
     ]
   ],
   "documentados": [
@@ -39661,6 +39793,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y reconocimiento previos y "
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-71",
+      "Artículo 71. Clasificación de «Los Caminos a Santiago»."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención libre de restricciones."
     ]
   ],
   "documentada": [
@@ -40413,6 +40557,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-106",
       "Artículo 106. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-49",
+      "Artículo 49. Criterios de intervención en los Bienes de"
     ]
   ],
   "dolosa": [
@@ -41087,6 +41237,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-11",
+      "Artículo 11. Graduación de medidas correctoras."
     ]
   ],
   "dotandola": [
@@ -41119,6 +41275,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-52",
       "Artículo 52. La Junta Arbitral de Consumo de las Illes "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "documentarios": [
@@ -42037,6 +42199,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-30",
       "Artículo 30. Financiación."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-96",
+      "Artículo 96. Infracciones graves."
     ]
   ],
   "documenten": [
@@ -44991,6 +45159,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridad en el acceso."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-28",
+      "Artículo 28. Cuenta satélite de producción doméstica."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-36",
+      "Artículo 36. Actuaciones específicas en materia de salu"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en igualdad del personal del sec"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-124",
+      "Artículo 124. Contenidos obligatorios en las actividade"
     ]
   ],
   "domicilios": [
@@ -45833,6 +46037,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-27",
       "Artículo 27. Promoción del voluntariado."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-56",
+      "Artículo 56. Compostaje doméstico individual y comunita"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-112",
+      "Artículo 112. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-124",
+      "Artículo 124. Cuotas."
     ]
   ],
   "doctrinal": [
@@ -52121,6 +52343,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-154",
       "Artículo 154. Deber de protección y defensa."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-46",
+      "Artículo 46. Iniciativa para constituir las rutas sende"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistemas de certificación voluntarios gene"
     ]
   ],
   "documentes": [
@@ -52609,6 +52843,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-90",
       "Artículo 90. Concepto."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title3",
+      "art-21",
+      "Artículo 21. Infracciones en materia de incompatibilida"
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones en relación con la actividad "
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-91",
+      "Artículo 91. Ámbito del ejercicio de la potestad sancio"
     ]
   ],
   "documentandose": [
@@ -54165,6 +54417,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones de la ciudadanía."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-41",
+      "Artículo 41. Servicios de farmacia hospitalaria y depós"
     ]
   ],
   "domesticas": [
@@ -54641,6 +54917,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-102",
       "Artículo 102. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-9",
+      "Artículo 9. Sensibilización."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title3",
+      "art-10",
+      "Artículo 10. Corresponsabilidad."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-16",
+      "Artículo 16. Los derechos de conciliación de la vida pe"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-41",
+      "Artículo 41. El currículo educativo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-59",
+      "Artículo 59. Publicidad institucional."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-145",
+      "Artículo 145. Finalidad y organización de los bancos mu"
     ]
   ],
   "donantes": [
@@ -55369,6 +55693,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-34",
       "Artículo 34. Reducción propia por donación de dinero a "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-53",
+      "Artículo 53. Acuerdos voluntarios de carácter social en"
     ]
   ],
   "dote": [
@@ -56043,6 +56373,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-24",
+      "Artículo 24. Funcionamiento de los centros."
     ]
   ],
   "dor": [
@@ -57003,6 +57339,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Domicilio."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-72",
+      "Artículo 72. Naturaleza y régimen jurídico."
     ]
   ],
   "doctoradas": [
@@ -57885,6 +58227,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Domicilio."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-17",
+      "Artículo 17. Emplazamiento y entorno de los centros."
     ]
   ],
   "dorado": [
@@ -58175,6 +58523,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-70",
       "Artículo 70. La distribución y dispensación de medicame"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title6",
+      "art-54",
+      "Artículo 54. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-23",
+      "Artículo 23. Cadena de valor del envase y del embalaje."
     ]
   ],
   "docup": [
@@ -60431,6 +60791,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-31",
       "Artículo 31. Protección."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-50",
+      "Artículo 50. Autorregulación y corregulación."
     ]
   ],
   "dorso": [
@@ -60851,6 +61217,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-41",
+      "Artículo 41. El currículo educativo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-43",
+      "Artículo 43. Erradicación de prejuicios en los centros "
     ]
   ],
   "dozava": [
@@ -61245,6 +61623,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-98",
       "Artículo 98. Disposición y funcionamiento del fondo Rex"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-49",
+      "Artículo 49. Impulso de la innovación, tecnología e inv"
     ]
   ],
   "donasen": [
@@ -62015,6 +62399,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-24",
       "Artículo 24. Zona Básica de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title5",
+      "art-21",
+      "Artículo 21. Deberes de las entidades de voluntariado."
     ]
   ],
   "domiciliarla": [
@@ -64063,6 +64453,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-21",
       "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención libre de restricciones."
     ]
   ],
   "doctrinales": [
@@ -64629,6 +65025,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-38",
+      "Artículo 38. Mejora de la conectividad."
     ]
   ],
   "downstream": [

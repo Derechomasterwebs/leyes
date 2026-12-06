@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["mv"] = {
       "title2",
       "art-8",
       "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones para la garantía y el restablec"
     ]
   ],
   "mvdi": [

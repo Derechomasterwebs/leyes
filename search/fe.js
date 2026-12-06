@@ -4175,6 +4175,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-27",
       "Artículo 27. Currículum."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fermentacion": [
@@ -7237,6 +7249,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-57",
       "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-15",
+      "Artículo 15. Servicio de guardia."
     ]
   ],
   "fenomenos": [
@@ -8323,6 +8341,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-164",
       "Artículo 164. Uniones, federaciones y confederaciones d"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-45",
+      "Artículo 45. Funciones de la Federación Balear de Monta"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas específicas para las competiciones"
     ]
   ],
   "federacion": [
@@ -16599,6 +16629,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-91",
+      "Artículo 91. La iniciativa emblemática «Espacios produc"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en igualdad del personal del sec"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-74",
+      "Artículo 74. Mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-84",
+      "Artículo 84. Promoción de la igualdad en el mercado de "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-101",
+      "Artículo 101. Fomento de la elaboración e implementació"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-117",
+      "Artículo 117. Fomento de la contratación de mujeres en "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-119",
+      "Artículo 119. Fomento del emprendimiento femenino."
     ]
   ],
   "fedatario": [
@@ -18019,6 +18091,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-122",
       "Artículo 122. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades agrícolas, ganaderas, forestal"
     ]
   ],
   "fermentada": [
@@ -19457,6 +19541,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-126",
       "Artículo 126. Licencia por riesgo en el embarazo o dura"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-110",
+      "Artículo 110. Protección de la salud reproductiva y de "
     ]
   ],
   "felicitaciones": [
@@ -20059,6 +20149,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-71",
+      "Artículo 71. Deporte."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-88",
+      "Artículo 88. Actuaciones transversales en el ámbito del"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-119",
+      "Artículo 119. Fomento del emprendimiento femenino."
     ]
   ],
   "federativa": [
@@ -20475,6 +20589,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-148-3",
       "Artículo 148 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-93",
+      "Artículo 93. Exenciones y bonificaciones."
     ]
   ],
   "federativos": [
@@ -20735,6 +20855,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Actividad deportiva."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-92",
+      "Artículo 92. Cuotas."
     ]
   ],
   "federada": [
@@ -20797,6 +20923,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-45",
       "Artículo 45. Clubes."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-64",
+      "Artículo 64. Federaciones de cofradías."
     ]
   ],
   "federativo": [
@@ -21863,6 +21995,90 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-38",
       "Artículo 38. Promoción empresarial."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title6",
+      "art-19",
+      "Artículo 19. Objetivos."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title6",
+      "art-24",
+      "Artículo 24. Trabajo autónomo y economía social."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-20",
+      "Artículo 20. Significado de la transversalidad y criter"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-31",
+      "Artículo 31. Definición del uso no sexista del lenguaje"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-33",
+      "Artículo 33. Erradicación del sexismo en el lenguaje so"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-63",
+      "Artículo 63. Políticas de turismo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-67",
+      "Artículo 67. Empleo y trabajo digital con perspectiva d"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-84",
+      "Artículo 84. Promoción de la igualdad en el mercado de "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-96",
+      "Artículo 96. Medidas de bienestar laboral."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-118",
+      "Artículo 118. Fomento de la mejora de la calidad del em"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-119",
+      "Artículo 119. Fomento del emprendimiento femenino."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-120",
+      "Artículo 120. El Plan gallego de empleo femenino."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-153",
+      "Artículo 153. Actuaciones especiales en casos de infrar"
     ]
   ],
   "fehacientes": [
@@ -22515,6 +22731,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "ferreas": [
@@ -23273,6 +23495,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title12",
       "art-185",
       "Artículo 185. Infracciones en materia de estiércol."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
     ]
   ],
   "fechado": [
@@ -23403,6 +23631,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-45",
       "Artículo 45. Igualdad laboral en el sector privado."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-105",
+      "Artículo 105. Medidas e instrumentos para el seguimient"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-107",
+      "Artículo 107. Integración del principio de igualdad en "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-129",
+      "Artículo 129. Promoción de la cualificación profesional"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-130",
+      "Artículo 130. Economía sumergida en actividades feminiz"
     ]
   ],
   "fernando": [
@@ -26631,6 +26883,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-26",
+      "Artículo 26. Cadena de valor del agua."
     ]
   ],
   "ferreteria": [
@@ -27047,6 +27305,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-45",
       "Artículo 45. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-28",
+      "Artículo 28. Medidas en materia de salud."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades agrícolas, ganaderas, forestal"
     ]
   ],
   "fechara": [
@@ -28429,6 +28699,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-63",
       "Artículo 63. Participación social de las mujeres."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-64",
+      "Artículo 64. Políticas de acción exterior y de cooperac"
     ]
   ],
   "fenosa": [
@@ -28685,6 +28961,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title1",
+      "art-59",
+      "Artículo 59. Vinculación de los créditos."
     ]
   ],
   "fepyme": [
@@ -29151,6 +29433,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-100",
       "Artículo 100. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "fetos": [
@@ -29587,6 +29875,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-8",
+      "Artículo 8. Estadísticas, estudios y proyectos."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-128",
+      "Artículo 128. Sector turístico, hostelería y restauraci"
     ]
   ],
   "fenecido": [
@@ -29957,6 +30257,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-45",
+      "Artículo 45. Objetivos de reducción de plásticos y enva"
     ]
   ],
   "federarse": [
@@ -30343,6 +30649,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en igualdad del personal del sec"
     ]
   ],
   "ferreos": [
@@ -30415,6 +30727,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-160",
       "Artículo 160. La perspectiva de igualdad de género."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-41",
+      "Artículo 41. El currículo educativo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-48",
+      "Artículo 48. Fomento de las vocaciones profesionales fe"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-49",
+      "Artículo 49. Perspectiva de género en la universidad y "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-122",
+      "Artículo 122. Integración de la perspectiva de género e"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title8",
+      "art-175",
+      "Artículo 175. Funciones de la unidad administrativa de "
     ]
   ],
   "ferrico": [
@@ -30789,6 +31131,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-20",
       "Artículo 20. Comisión para la Igualdad de Género."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo de Dirección. Naturaleza y comp"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-17",
+      "Artículo 17. Composición."
     ]
   ],
   "feminizados": [
@@ -30809,6 +31163,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-122",
       "Artículo 122. Prevención y detección de situaciones de "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-27",
+      "Artículo 27. Integración de la perspectiva de género en"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-88",
+      "Artículo 88. Actuaciones transversales en el ámbito del"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-96",
+      "Artículo 96. Medidas de bienestar laboral."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-108",
+      "Artículo 108. La Comisión para la Integración de la Igu"
     ]
   ],
   "feminicidios": [
@@ -31385,6 +31763,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-20",
       "Artículo 20. Comisión para la Igualdad de Género."
+    ]
+  ],
+  "felidos": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ]
 };

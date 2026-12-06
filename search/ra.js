@@ -541,6 +541,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-44",
       "Artículo 44. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones."
     ]
   ],
   "razon": [
@@ -6839,6 +6851,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-32",
+      "Artículo 32. Especies y razas ganaderas autóctonas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-55",
+      "Artículo 55. Vedados de pesca."
     ]
   ],
   "raza": [
@@ -9869,6 +9893,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-20-bis",
       "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "ratificara": [
@@ -11783,6 +11813,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-28",
       "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-6",
+      "Artículo 6. Enfoque e implantación efectiva de la persp"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "razonable": [
@@ -12837,6 +12885,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title12",
       "art-178",
       "Artículo 178. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-93",
+      "Artículo 93. Medidas provisionales."
     ]
   ],
   "razonado": [
@@ -19537,6 +19591,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-38",
       "Artículo 38. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-62",
+      "Artículo 62. Representatividad de los órganos rectores."
     ]
   ],
   "ratificar": [
@@ -20133,6 +20193,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-39",
       "Artículo 39. Procedimiento de mediación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-84",
+      "Artículo 84. Funciones de la asamblea general."
     ]
   ],
   "rastrojeras": [
@@ -20327,6 +20393,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-75",
+      "Artículo 75. Base y tipo de gravamen."
     ]
   ],
   "radiodifusion": [
@@ -25079,6 +25157,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-47",
       "Artículo 47. Suspensión cautelar de la prestación."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-11",
+      "Artículo 11. Duración del cargo de consejera o consejer"
     ]
   ],
   "ratifican": [
@@ -26321,6 +26405,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-59",
       "Artículo 59. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-104",
+      "Artículo 104. Medidas preventivas."
     ]
   ],
   "ratificase": [
@@ -26777,6 +26867,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-30",
       "Artículo 30. Tasa por la prestación de servicios admini"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-54",
+      "Artículo 54. Cuotas."
     ]
   ],
   "rama": [
@@ -27481,6 +27577,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-131",
       "Artículo 131. Normas complementarias."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-117",
+      "Artículo 117. Fomento de la contratación de mujeres en "
     ]
   ],
   "razonadamente": [
@@ -28059,6 +28161,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-5",
+      "Artículo 5. Zona de protección."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-35",
+      "Artículo 35. Subproductos."
     ]
   ],
   "ratio": [
@@ -28955,6 +29069,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios en la enseñanza."
     ]
   ],
   "ratios": [
@@ -29401,6 +29521,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-77",
       "Artículo 77. Coordinación interinstitucional."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización de nuevas oficinas de farmaci"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-34",
+      "Artículo 34. Ratios de profesionales."
     ]
   ],
   "rangos": [
@@ -30871,6 +31003,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title8",
+      "art-53",
+      "Artículo 53. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-64",
+      "Artículo 64. Fiscalidad."
     ]
   ],
   "ramos": [
@@ -36625,6 +36775,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-33",
       "Artículo 33. Objetivos de la formación y la educación."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "radica": [
@@ -37427,6 +37583,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-15",
       "Artículo 15. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-28",
+      "Artículo 28. Los medios de comunicación social."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección, nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-23",
+      "Artículo 23. Control parlamentario."
     ]
   ],
   "radicado": [
@@ -40455,6 +40629,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido mínimo de la información al cons"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-6",
+      "Artículo 6. Derecho a la protección."
     ]
   ],
   "racionalmente": [
@@ -41577,6 +41757,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title12",
       "art-47",
       "Artículo 47. Obligación de información."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización de nuevas oficinas de farmaci"
     ]
   ],
   "ratificarla": [
@@ -41683,6 +41869,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-140",
       "Artículo 140. Miembros del consejo de administración."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-59",
+      "Artículo 59. Economía circular en las aguas."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-43",
+      "Artículo 43. Protección del territorio, de la estructur"
     ]
   ],
   "ramon": [
@@ -42677,6 +42875,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-40",
+      "Artículo 40. Instalaciones subterráneas y aéreas en los"
     ]
   ],
   "radiactivos": [
@@ -43599,6 +43803,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-19",
+      "Artículo 19. Autorización y modificación de instalacion"
     ]
   ],
   "radiaciones": [
@@ -45295,6 +45505,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rastreo": [
@@ -46117,6 +46333,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-20",
+      "Artículo 20. Red autonómica de sinergia audiovisual."
     ]
   ],
   "rampa": [
@@ -47409,6 +47631,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-53",
       "Artículo 53. El servicio público radiofónico de ámbito "
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito del servicio público de comunicación"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-14",
+      "Artículo 14. Principio de universalidad en el acceso al"
     ]
   ],
   "rasco": [
@@ -47539,6 +47779,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "radican": [
@@ -49077,6 +49323,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-73",
       "Artículo 73. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios de intervención en Áreas Patrimo"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-60",
+      "Artículo 60. Instrumentos de protección de Áreas Patrim"
     ]
   ],
   "ratificandolo": [
@@ -49341,6 +49599,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-34",
       "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "radicalmente": [
@@ -52487,6 +52751,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-18",
+      "Artículo 18. Concepto de género."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-4",
+      "Artículo 4. Modalidades de las actividades artesanales."
     ]
   ],
   "ratificandola": [
@@ -52821,6 +53097,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-45",
+      "Artículo 45. Unidades de radiofarmacia."
     ]
   ],
   "radiactiva": [
@@ -53571,6 +53853,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-201",
       "Artículo 201. Cuota."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
     ]
   ],
   "rastreos": [
@@ -56339,6 +56627,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-69",
       "Artículo 69. Adquisición y dispensación."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-4",
+      "Artículo 4. Establecimientos, servicios y depósitos far"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-45",
+      "Artículo 45. Unidades de radiofarmacia."
     ]
   ],
   "radiofarmaco": [
@@ -56535,6 +56841,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-49",
       "Artículo 49. Autorización de unidades de radiofarmacia."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-4",
+      "Artículo 4. Establecimientos, servicios y depósitos far"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-45",
+      "Artículo 45. Unidades de radiofarmacia."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "rancio": [
@@ -59169,6 +59499,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "rasve": [
@@ -60483,6 +60819,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
     ]
   ],
   "raseles": [
@@ -61451,6 +61793,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-48",
       "Artículo 48. Empleo en el sector público riojano."
+    ]
+  ],
+  "rall": [
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-14",
+      "Artículo 14. Útiles de pesca."
+    ]
+  ],
+  "radiofarmaceutica": [
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -178,5 +178,13 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "art-73",
       "Artículo 73. Instrumentos de gestión forestal sostenibl"
     ]
+  ],
+  "ptia": [
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-65",
+      "Artículo 65. Alcance de los proyectos tractores de la i"
+    ]
   ]
 };

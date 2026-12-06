@@ -1717,6 +1717,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-24",
       "Artículo 24. Apoyo a la familia y a las personas cuidad"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title4",
+      "art-23",
+      "Artículo 23. Apoyo e información a las familias y las p"
     ]
   ],
   "dure": [
@@ -4185,6 +4191,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-26",
       "Artículo 26. Consulta preceptiva al órgano ambiental de"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-38",
+      "Artículo 38. Circulación interna de medicamentos."
     ]
   ],
   "duplo": [
@@ -4499,6 +4511,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-183",
       "Artículo 183. Sanciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-82",
+      "Artículo 82. Sanciones."
     ]
   ],
   "dudas": [
@@ -7387,6 +7405,54 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-41",
+      "Artículo 41. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-58",
+      "Artículo 58. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-138",
+      "Artículo 138. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-180",
+      "Artículo 180. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-196",
+      "Artículo 196. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-199",
+      "Artículo 199. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-200",
+      "Artículo 200. Exenciones y bonificaciones."
     ]
   ],
   "duda": [
@@ -8223,6 +8289,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-15",
       "Artículo 15. Información de medicamentos."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de las personas trans."
     ]
   ],
   "duren": [
@@ -8429,6 +8501,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-163",
+      "Artículo 163. Derechos preferentes para acceder al tele"
     ]
   ],
   "dueno": [
@@ -12537,6 +12615,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "duchas": [
@@ -14263,6 +14347,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-46",
       "Art. 46."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "durabilidad": [
@@ -14577,6 +14667,54 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-35",
       "Artículo 35. Principios rectores de la actividad de reh"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de circularidad en la contratación"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-15",
+      "Artículo 15. Aplicación de los principios de sostenibil"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-18",
+      "Artículo 18. Impulso de la reparabilidad y prolongación"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-72",
+      "Artículo 72. Impulso de la rehabilitación de viviendas "
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-11",
+      "Artículo 11. Fomento de la economía circular en la cont"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-21",
+      "Artículo 21. Cadena de valor de la construcción y edifi"
     ]
   ],
   "duraderos": [
@@ -14657,6 +14795,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Principio de desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-38",
+      "Artículo 38. Arrecifes artificiales."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-15",
+      "Artículo 15. Aplicación de los principios de sostenibil"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-48",
+      "Artículo 48. Investigación, desarrollo e innovación en "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-67",
+      "Artículo 67. Ecodiseño y requisitos aplicables a la con"
     ]
   ],
   "duales": [
@@ -15641,6 +15803,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-4",
+      "Artículo 4. Techo insular de vehículos."
     ]
   ],
   "duplicar": [
@@ -16223,6 +16391,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-28",
       "Artículo 28. Condiciones para el acceso y la utilizació"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-19",
+      "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-23",
+      "Artículo 23. Características básicas de los centros de "
     ]
   ],
   "dudara": [
@@ -16951,6 +17131,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "durane": [
@@ -17021,6 +17207,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "durables": [

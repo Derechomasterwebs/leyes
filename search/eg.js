@@ -406,5 +406,13 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-68",
       "Artículo 68. Cuota."
     ]
+  ],
+  "egm": [
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-74",
+      "Artículo 74. Estatutos."
+    ]
   ]
 };

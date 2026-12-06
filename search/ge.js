@@ -19865,6 +19865,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-36",
+      "Artículo 36. Actuaciones específicas en materia de salu"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en igualdad del personal del sec"
     ]
   ],
   "genetico": [
@@ -20653,6 +20671,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. Investigación en materia de pesca continen"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-33",
+      "Artículo 33. Semillas y material de reproducción vegeta"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-46",
+      "Artículo 46. Reservas Genéticas."
     ]
   ],
   "genetica": [
@@ -24131,6 +24161,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de fomento y apoyo a la creación e"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-80",
+      "Artículo 80. La lectura en el ámbito escolar."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-60",
+      "Artículo 60. Líneas directas para autoconsumo industria"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "generalista": [
@@ -24223,6 +24271,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-41",
       "Artículo 41. Garantía estadística."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-16",
+      "Artículo 16. Garantía de ingresos."
     ]
   ],
   "genericas": [
@@ -24801,6 +24855,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-19",
       "Artículo 19. Resguardo de depósito."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-129",
+      "Artículo 129. Denominación de los centros públicos."
     ]
   ],
   "gestionado": [
@@ -28955,6 +29015,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-42",
       "Artículo 42. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas técnicas en materia de servicios s"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-33",
+      "Artículo 33. Colaboración socio-sanitaria."
     ]
   ],
   "generalizada": [
@@ -31321,6 +31399,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-54",
       "Artículo 54. Órgano representativo de las organizacione"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición del servicio público de comunica"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-49",
+      "Artículo 49. Contrato plurianual de gestión."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "geotermicos": [
@@ -35363,6 +35459,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-17",
       "Artículo 17. Acción social."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "generado": [
@@ -36729,6 +36831,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-106",
       "Artículo 106. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación en materia de bioeconomía cir"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-15",
+      "Artículo 15. Parques científicos y/o tecnológicos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-59",
+      "Artículo 59. Promoción de la transferencia de resultado"
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyos para la inserción sociolaboral."
     ]
   ],
   "generadora": [
@@ -37031,6 +37163,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-27",
+      "Artículo 27. Integración de la perspectiva de género en"
     ]
   ],
   "gestiones": [
@@ -46929,6 +47073,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-65",
+      "Artículo 65. Alcance de los proyectos tractores de la i"
     ]
   ],
   "genital": [
@@ -47207,6 +47357,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-17",
+      "Artículo 17. Atención sanitaria en el ámbito de la salu"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibición de la mutilación y modificació"
     ]
   ],
   "genocidio": [
@@ -48689,6 +48857,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-36",
       "Artículo 36. Puestos directivos públicos de las entidad"
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "gestionaran": [
@@ -49333,6 +49507,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-32-bis",
       "Artículo 32 bis. Plan integral personal de carácter soc"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-145",
+      "Artículo 145. Finalidad y organización de los bancos mu"
     ]
   ],
   "gestoria": [
@@ -49739,6 +49919,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. El sector público de la Administración gene"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-62",
+      "Artículo 62. Programa específico de apoyo."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos de las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-14",
+      "Artículo 14. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-33",
+      "Artículo 33. Plan Asturiano de Ciencia, Tecnología e In"
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-11",
+      "Artículo 11. Discriminación sexista múltiple e intersec"
     ]
   ],
   "generaria": [
@@ -50097,6 +50325,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-18",
       "Artículo 18. Desafectación de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "genericamente": [
@@ -51547,6 +51781,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-33",
       "Artículo 33. Concepto."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-45",
+      "Artículo 45. Personal de alta dirección y personal dire"
     ]
   ],
   "geologicas": [
@@ -52595,6 +52835,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-61",
       "Artículo 61. Patrimonio Arqueológico."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-27",
+      "Artículo 27. Servicios operativos."
     ]
   ],
   "geologico": [
@@ -53239,6 +53485,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-150",
+      "Artículo 150. Cuotas."
     ]
   ],
   "generaran": [
@@ -54059,6 +54311,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-69",
       "Artículo 69. Generación de crédito."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la declaración de PIER."
     ]
   ],
   "generaron": [
@@ -55107,6 +55365,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-23",
       "Artículo 23. Las personas usuarias."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-30",
+      "Artículo 30. Cuotas."
     ]
   ],
   "germenes": [
@@ -55321,6 +55585,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-36",
       "Artículo 36. Situaciones especiales."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-16",
+      "Artículo 16. Declaración responsable de incompatibilida"
     ]
   ],
   "geotermicas": [
@@ -55981,6 +56251,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "genealogicos": [
@@ -56455,6 +56731,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-22",
       "Artículo 22. Personas transexuales. Medidas en el ámbit"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-40",
+      "Artículo 40. Redes de apoyo a la mujer embarazada."
     ]
   ],
   "generalistas": [
@@ -56487,6 +56769,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-44",
       "Artículo 44. Definición y alcance del servicio público "
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-6",
+      "Artículo 6. Impulso de la producción propia."
     ]
   ],
   "generalizacion": [
@@ -56873,6 +57161,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-119",
       "Artículo 119. Sistemas adicionales de control de obje­t"
+    ],
+    [
+      "BOE-A-2024-15000",
+      "title4",
+      "art-10",
+      "Artículo 10. Ámbito."
     ]
   ],
   "geologia": [
@@ -57079,6 +57373,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la declaración de PIER."
     ]
   ],
   "ged": [
@@ -57107,6 +57407,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-53",
       "Artículo 53. Derecho a los tratamientos ofertados en la"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos reproductivos de las personas tra"
     ]
   ],
   "geneticas": [
@@ -57469,6 +57775,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-62",
       "Artículo 62. Repoblaciones piscícolas."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-13",
+      "Artículo 13. Principio de respeto de la dignidad humana"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-45",
+      "Artículo 45. Aguas en régimen especial."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-46",
+      "Artículo 46. Reservas Genéticas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-55",
+      "Artículo 55. Vedados de pesca."
     ]
   ],
   "gerontologica": [
@@ -59045,6 +59375,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Definición de otros conceptos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-45",
+      "Artículo 45. Objeto."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-43",
+      "Artículo 43. Protección del territorio, de la estructur"
     ]
   ],
   "gespro": [
@@ -59323,6 +59665,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de circularidad en la contratación"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "genuina": [
@@ -61619,6 +61973,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-45",
+      "Artículo 45. Objeto."
     ]
   ],
   "germinales": [
@@ -63033,6 +63393,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-94",
       "Artículo 94. Relevo generacional en el medio rural y co"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2025-715",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-715",
+      "title3",
+      "art-7",
+      "Artículo 7. Ayuda para favorecer el relevo generacional"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "genica": [
@@ -63857,6 +64241,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-87",
+      "Artículo 87. Oferta de plazas escolares."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-96",
+      "Artículo 96. Materias instrumentales y adquisición de l"
     ]
   ],
   "germen": [
@@ -64849,6 +65245,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-35",
       "Artículo 35. Principios rectores de la actividad de reh"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-71",
+      "Artículo 71. Promoción de la rehabilitación de vivienda"
     ]
   ],
   "gestiono": [
@@ -64957,6 +65359,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones de los servicios sociales de ate"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-31",
+      "Artículo 31. Profesionales técnicos en los centros."
     ]
   ],
   "germosplasmico": [
@@ -65043,6 +65451,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "generandole": [
@@ -65081,6 +65495,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la acción voluntaria."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "gestionandolas": [
@@ -65383,6 +65803,22 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-40",
       "Artículo 40. Denominaciones geoturísticas."
+    ]
+  ],
+  "gerontologia": [
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-31",
+      "Artículo 31. Profesionales técnicos en los centros."
+    ]
+  ],
+  "genesica": [
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-36",
+      "Artículo 36. Actuaciones específicas en materia de salu"
     ]
   ]
 };

@@ -37041,6 +37041,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-74",
       "Artículo 74. Información para la efectividad de la part"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-24",
+      "Artículo 24. Cadena de valor textil."
     ]
   ],
   "fijan": [
@@ -41185,6 +41191,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-37",
       "Artículo 37. Derechos de las personas denunciantes."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-11",
+      "Artículo 11. Apoyos para un envejecimiento activo."
     ]
   ],
   "firmeza": [
@@ -53015,6 +53027,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-39",
       "Artículo 39. Acta de asamblea general."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-7",
+      "Artículo 7. Comité Científico en materia de Transición "
     ]
   ],
   "fijo": [
@@ -56029,6 +56047,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-43",
       "Artículo 43. Fiestas de interés turístico de la Comunid"
+    ],
+    [
+      "BOE-A-2024-15000",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento para su concesión."
     ]
   ],
   "finalizara": [
@@ -58147,6 +58171,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-36",
       "Artículo 36. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-64",
+      "Artículo 64. Federaciones de cofradías."
     ]
   ],
   "finalizadas": [
@@ -59977,6 +60007,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y afectación del impuesto."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-23",
+      "Artículo 23. Ayudas para menores víctimas de violencia "
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title1",
+      "art-59",
+      "Artículo 59. Vinculación de los créditos."
     ]
   ],
   "finalizo": [
@@ -60309,6 +60351,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-106",
       "Artículo 106. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-90",
+      "Artículo 90. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-62",
+      "Artículo 62. Prescripción."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-103",
+      "Artículo 103. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-69",
+      "Artículo 69. Prescripción de las infracciones."
     ]
   ],
   "firmas": [
@@ -63215,6 +63281,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-24",
       "Artículo 24. Ayudas y subvenciones a proyectos."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-46",
+      "Artículo 46. Iniciativa para constituir las rutas sende"
     ]
   ],
   "ficheros": [
@@ -68795,6 +68867,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-47-bis",
       "Artículo 47 bis. Endeudamiento de otros entes."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-62",
+      "Artículo 62. Titularidad y carácter patrimonial de los "
     ]
   ],
   "firmara": [
@@ -70087,6 +70165,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes en relación con el respeto de los "
     ]
   ],
   "fiscalidad": [
@@ -70437,6 +70521,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-77",
       "Artículo 77. Sujeción a otros regímenes."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title4",
+      "art-17",
+      "Artículo 17. Estrategia de promoción del Tercer Sector "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-7",
+      "Artículo 7. Oficina Andaluza de Economía Circular."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-64",
+      "Artículo 64. Fiscalidad."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-59",
+      "Artículo 59. Fiscalidad en materia de transición energé"
     ]
   ],
   "figuras": [
@@ -75823,6 +75937,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-19",
+      "Artículo 19. Disposiciones comunes a los catálogos de c"
     ]
   ],
   "finalizados": [
@@ -76443,6 +76563,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-106",
       "Artículo 106. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-87",
+      "Artículo 87. Reducción de la sanción pecuniaria en mate"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-27",
+      "Artículo 27. Supuestos de transmisión."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-28",
+      "Artículo 28. Obligaciones del heredero legal que curse "
     ]
   ],
   "fiabilidad": [
@@ -80535,6 +80673,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-27",
+      "Artículo 27. Funciones de la dirección de centro de car"
     ]
   ],
   "figuraban": [
@@ -88143,6 +88287,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-21",
       "Artículo 21. Criterios a tener en cuenta en las medidas"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-11",
+      "Artículo 11. Promoción del desarrollo del sector audiov"
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-17",
+      "Artículo 17. Carta de servicios y contrato programa."
     ]
   ],
   "fitosanitario": [
@@ -89039,6 +89195,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-57",
       "Artículo 57. Tasa por emisión de certificados fitosanit"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
     ]
   ],
   "fiscalmente": [
@@ -91095,6 +91257,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-30",
       "Artículo 30. Formación."
+    ],
+    [
+      "BOE-A-2024-20163",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidad Valenciana de la Concordia."
     ]
   ],
   "fijandose": [
@@ -94543,6 +94711,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-84",
       "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-29",
+      "Artículo 29. Estatuto personal."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-37",
+      "Artículo 37. Estatuto personal."
     ]
   ],
   "ficticios": [
@@ -96741,6 +96921,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-36",
       "Artículo 36. Los Consejeros."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-65",
+      "Artículo 65. Prescripción de la infracción."
     ]
   ],
   "fisiologia": [
@@ -97957,6 +98143,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-71",
       "Artículo 71. Incorporaciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-45",
+      "Artículo 45. Objeto."
     ]
   ],
   "finalizando": [
@@ -98479,6 +98671,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-71",
+      "Artículo 71. Base imponible."
     ]
   ],
   "fiscalizados": [
@@ -99197,6 +99395,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
     ]
   ],
   "finas": [
@@ -99451,6 +99655,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-60",
       "Artículo 60. Incorporaciones de crédito."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-64",
+      "Artículo 64. Procedimiento de comunicación de los resul"
     ]
   ],
   "filmacion": [
@@ -100533,6 +100743,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "fina": [
@@ -101055,6 +101271,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-88",
+      "Artículo 88. Actuaciones transversales en el ámbito del"
     ]
   ],
   "fitogeneticos": [
@@ -101477,6 +101705,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-33",
+      "Artículo 33. Semillas y material de reproducción vegeta"
     ]
   ],
   "fitopatologia": [
@@ -105283,6 +105517,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-57",
       "Artículo 57. Tasa por emisión de certificados fitosanit"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-66",
+      "Artículo 66. Cuotas."
     ]
   ],
   "fiae": [
@@ -106271,6 +106511,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-36",
       "Artículo 36. Otros usos del fuego."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
     ]
   ],
   "ficticia": [
@@ -106977,6 +107223,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-11",
       "Artículo 11. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-187",
+      "Artículo 187. Hecho imponible."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-21",
+      "Artículo 21. Bienes muebles de interés cultural."
     ]
   ],
   "filetes": [
@@ -107283,6 +107541,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-38",
+      "Artículo 38. Ordenación del territorio, planeamiento ur"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-43",
+      "Artículo 43. Protección del territorio, de la estructur"
     ]
   ],
   "fiduciaria": [
@@ -107773,6 +108043,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-35",
       "Artículo 35. Convocatoria."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-20",
+      "Artículo 20. Red autonómica de sinergia audiovisual."
     ]
   ],
   "figuradas": [
@@ -107981,6 +108257,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ficticiamente": [
@@ -110429,6 +110711,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-13",
       "Artículo 13. Medios de colaboración público-privada par"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title8",
+      "art-54",
+      "Artículo 54. Acciones prioritarias."
     ]
   ],
   "fiambres": [
@@ -110795,6 +111083,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-151",
       "Artículo 151. Relaciones entre el agente urbanizador y "
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title8",
+      "art-30",
+      "Artículo 30. Medidas de fomento del voluntariado."
     ]
   ],
   "finalizarla": [
@@ -111955,6 +112249,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-77",
       "Artículo 77. Biodiversidad y sector forestal."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades agrícolas, ganaderas, forestal"
     ]
   ],
   "fisicoquimicos": [
@@ -113239,6 +113539,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "files": [
@@ -113441,6 +113747,44 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "fitonutrientes": [
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-55",
+      "Artículo 55. Recuperación de nutrientes."
+    ]
+  ],
+  "firmase": [
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-56",
+      "Artículo 56. Inspección."
+    ]
+  ],
+  "filmados": [
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-29",
+      "Artículo 29. Estatuto personal."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-37",
+      "Artículo 37. Estatuto personal."
+    ]
+  ],
+  "fibromialgia": [
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en igualdad del personal del sec"
     ]
   ]
 };

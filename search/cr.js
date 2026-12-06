@@ -12835,6 +12835,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-101",
       "Artículo 101. La Intervención General de la Junta de An"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-99",
+      "Artículo 99. Objeto y organización."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-19",
+      "Artículo 19. Consumo sostenible y responsable."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios que rigen la actividad voluntari"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-39",
+      "Artículo 39. Actuaciones de las Entidades Locales."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-59",
+      "Artículo 59. Planeamiento urbanístico y patrimonio cult"
     ]
   ],
   "criticos": [
@@ -13503,6 +13533,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-67",
       "Artículo 67. Control oficial."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-4",
+      "Artículo 4. Declaración de PIER."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-42",
+      "Artículo 42. Infraestructuras críticas y sensibles."
     ]
   ],
   "creadas": [
@@ -16979,6 +17021,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-16",
+      "Artículo 16. Garantía de ingresos."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-20",
+      "Artículo 20. Directrices generales de la transición ene"
     ]
   ],
   "crearse": [
@@ -22891,6 +22945,66 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-18",
       "Artículo 18. Participación y solidaridad."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios que rigen la actividad voluntari"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes en relación con el respeto de los "
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-13",
+      "Artículo 13. Principio de respeto de la dignidad humana"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-9",
+      "Artículo 9. Tipificación de las conductas que perturban"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades significativas de las personas "
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de relaciones familiares y si"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-15",
+      "Artículo 15. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-43",
+      "Artículo 43. Erradicación de prejuicios en los centros "
     ]
   ],
   "creatividad": [
@@ -23619,6 +23733,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido prestacional técnico de los serv"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-81",
+      "Artículo 81. La capacidad emprendedora."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-91",
+      "Artículo 91. Objeto y organización de la etapa."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "crimen": [
@@ -25841,6 +25973,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-15",
       "Artículo 15. Proyectos excluidos y exceptuables de la e"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-42",
+      "Artículo 42. Infraestructuras críticas y sensibles."
     ]
   ],
   "criados": [
@@ -29691,6 +29835,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-11",
       "Artículo 11. Bienes inmuebles: Tipos."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-20",
+      "Artículo 20. Áreas Patrimoniales de interés cultural."
     ]
   ],
   "creibles": [
@@ -31673,6 +31823,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-68",
       "Artículo 68. Publicidad ilícita."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-158",
+      "Artículo 158. Formación permanente."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title6",
+      "art-77",
+      "Artículo 77. Centro de Innovación Digital de Economía C"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-10",
+      "Artículo 10. Alfabetización mediática y digital."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-35",
+      "Artículo 35. Actuaciones en el ámbito educativo."
     ]
   ],
   "crecidas": [
@@ -31831,6 +32017,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-44",
+      "Artículo 44. Protección del medio acuático continental,"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-45",
+      "Artículo 45. Recursos hídricos y gestión de sequías e i"
     ]
   ],
   "croquis": [
@@ -32827,6 +33025,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas en el ámbito de la salud integral,"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "crucetas": [
@@ -34269,6 +34473,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-61",
       "Artículo 61. Competencias en materia de investigación b"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-71",
+      "Artículo 71. Principios del currículo."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-70",
+      "Artículo 70. Gestión de residuos de construcción y demo"
     ]
   ],
   "creativa": [
@@ -34427,6 +34643,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación y Formación Perma"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del sistema educativo extremeño."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "criticamente": [
@@ -34501,6 +34729,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-10",
+      "Artículo 10. Alfabetización mediática y digital."
     ]
   ],
   "crediticios": [
@@ -34793,6 +35027,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-54",
       "Artículo 54. Estrategias regionales de salud y programa"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-33",
+      "Artículo 33. Colaboración socio-sanitaria."
     ]
   ],
   "crece": [
@@ -35647,6 +35887,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-28",
+      "Artículo 28. Medidas en materia de salud."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-20",
+      "Artículo 20. Significado de la transversalidad y criter"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-36",
+      "Artículo 36. Actuaciones específicas en materia de salu"
     ]
   ],
   "criminalizacion": [
@@ -36503,6 +36767,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-118",
+      "Artículo 118. Cuotas de la tasa por controles sanitario"
     ]
   ],
   "criadores": [
@@ -37331,6 +37601,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-20",
+      "Artículo 20. Ámbito."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cruciales": [
@@ -37807,6 +38089,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-62",
       "Artículo 62. Bienestar animal."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cronograma": [
@@ -38127,6 +38415,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-67",
       "Artículo 67. Cierre de la instalación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-76",
+      "Artículo 76. Plan de actuación."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-40",
+      "Artículo 40. Recuperación voluntaria de suelos contamin"
     ]
   ],
   "creador": [
@@ -38713,6 +39013,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-32",
       "Artículo 32. Participación en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cristalizacion": [
@@ -39747,6 +40053,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Cría con fines comerciales y venta de anim"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-112",
+      "Artículo 112. Hecho imponible."
     ]
   ],
   "criadero": [
@@ -40071,6 +40383,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "cruzaron": [
@@ -41297,6 +41615,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-32",
+      "Artículo 32. Servicios de farmacia de atención primaria"
     ]
   ],
   "cristianas": [
@@ -41459,6 +41783,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "crioscopico": [
@@ -41499,6 +41829,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
     ]
   ],
   "criarlos": [
@@ -42633,6 +42969,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-17",
       "Artículo 17. Tramitación ambiental."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-25",
+      "Artículo 25. Bien mueble inventariado."
     ]
   ],
   "crt": [
@@ -43327,6 +43669,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-82",
       "Artículo 82. Plan territorial integrado de los Caminos "
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-50",
+      "Artículo 50. Criterios de intervención en bienes inmueb"
     ]
   ],
   "credios": [
@@ -43673,6 +44021,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "crecido": [

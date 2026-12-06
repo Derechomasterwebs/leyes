@@ -665,6 +665,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "oxigeno": [

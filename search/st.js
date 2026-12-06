@@ -143,6 +143,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title4",
       "art-56",
       "Artículo 56. Instrumentos específicos de financiación p"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-67",
+      "Artículo 67. Empleo y trabajo digital con perspectiva d"
     ]
   ],
   "stocks": [
@@ -1033,6 +1039,18 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-25",
       "Artículo 25. Startups de estudiantes."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes específicos de actuación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-90",
+      "Artículo 90. La iniciativa emblemática «Espacios produc"
     ]
   ],
   "station": [

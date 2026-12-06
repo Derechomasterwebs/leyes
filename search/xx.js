@@ -259,6 +259,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title9",
       "art-44",
       "Artículo 44. Modificación del texto refundido de las di"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del sistema educativo extremeño."
     ]
   ],
   "xxii": [

@@ -20545,6 +20545,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-112",
+      "Artículo 112. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-122",
+      "Artículo 122. Hecho imponible."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-18",
+      "Artículo 18. Sacrificio de las especies exóticas invaso"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-24",
+      "Artículo 24. Transporte de piezas de pesca."
     ]
   ],
   "sacrificio": [
@@ -21581,6 +21605,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-124",
+      "Artículo 124. Cuotas."
     ]
   ],
   "salado": [
@@ -24963,6 +24993,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-63",
       "Artículo 63. Centros ictiogénicos."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones sanitarias."
     ]
   ],
   "sanitaria": [
@@ -27093,6 +27129,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-18",
       "Artículo 18. Gestión del conocimiento y el aprendizaje."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-71",
+      "Artículo 71. Principios del currículo."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title4",
+      "art-11",
+      "Artículo 11. Reconocimiento del trabajo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-61",
+      "Artículo 61. Políticas ambientales."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "salariales": [
@@ -32241,6 +32301,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-129",
       "Artículo 129. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-86",
+      "Artículo 86. Graduación de las sanciones."
     ]
   ],
   "satisfaga": [
@@ -35977,6 +36043,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-22",
       "Artículo 22. Constitución tras las elecciones."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones en el ámbito comunitario."
     ]
   ],
   "sancionadores": [
@@ -38419,6 +38497,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-130",
       "Artículo 130. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-76",
+      "Artículo 76. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-91",
+      "Artículo 91. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title5",
+      "art-24",
+      "Artículo 24. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title5",
+      "art-28",
+      "Artículo 28. Sanciones."
     ]
   ],
   "satisfactoria": [
@@ -39009,6 +39111,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-32",
       "Artículo 32. Reclamaciones de los consumidores."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-72",
+      "Artículo 72. Competencias básicas."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-98",
+      "Artículo 98. Programas de cualificación profesional ini"
     ]
   ],
   "sancionaran": [
@@ -43019,6 +43133,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-29",
       "Artículo 29. Responsabilidades y obligaciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-32",
+      "Artículo 32. Fomento de la permanencia en el sistema ed"
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-11",
+      "Artículo 11. Apoyos para un envejecimiento activo."
     ]
   ],
   "salvaguardando": [
@@ -43399,6 +43525,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-98",
       "Artículo 98. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-15",
+      "Artículo 15. Presentación y gestión de las declaracione"
+    ],
+    [
+      "BOE-A-2024-8369",
+      "title3",
+      "art-10",
+      "Artículo 10. Confidencialidad de la documentación y pub"
     ]
   ],
   "satisfacerla": [
@@ -46145,6 +46283,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Principio de capacidad económica."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuota tributaria."
     ]
   ],
   "satisfactoriamente": [
@@ -47061,6 +47205,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-181",
       "Artículo 181. Principios."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades significativas de las personas "
     ]
   ],
   "satisfagan": [
@@ -48837,6 +48987,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-42",
       "Artículo 42. Creación, fines y objetivos."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia a través de Osakidetza-Servicio"
     ]
   ],
   "sanatorios": [
@@ -49075,6 +49231,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayuda humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-91",
+      "Artículo 91. La iniciativa emblemática «Espacios produc"
     ]
   ],
   "salgan": [
@@ -49551,6 +49713,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-6",
+      "Artículo 6. Vehículos de alquiler."
     ]
   ],
   "sake": [
@@ -50135,6 +50303,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-20",
       "Artículo 20. Empresas titulares de salones de juego."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-41",
+      "Artículo 41. Cuotas."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones en el ámbito comunitario."
     ]
   ],
   "sabia": [
@@ -51579,6 +51759,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "santa": [
@@ -52211,6 +52397,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-82",
       "Artículo 82. Documentos de entidades privadas."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title1",
+      "art-10",
+      "Artículo 10. Cooperación con la Iglesia católica y otra"
     ]
   ],
   "salvoconductos": [
@@ -57525,6 +57717,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-42",
       "Artículo 42. Concepto y clases de infracciones."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title5",
+      "art-28",
+      "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-8",
+      "Artículo 8. Conductas que perturban la convivencia."
     ]
   ],
   "salvado": [
@@ -59551,6 +59755,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-25",
       "Artículo 25. Información sobre estudios, estadísticas y"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-28",
+      "Artículo 28. Cuenta satélite de producción doméstica."
     ]
   ],
   "saludables": [
@@ -60441,6 +60657,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-7",
       "Articulo 7. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-28",
+      "Artículo 28. Medidas en materia de salud."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-196",
+      "Artículo 196. Medios de comunicación social."
     ]
   ],
   "sancionen": [
@@ -60629,6 +60857,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-226",
       "Artículo 226. Sanciones urbanísticas."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-100",
+      "Artículo 100. Criterios de gradación."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title6",
+      "art-45",
+      "Artículo 45. Potestad sancionadora."
     ]
   ],
   "sad": [
@@ -61425,6 +61665,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title3",
+      "art-11",
+      "Artículo 11. Políticas de movilidad y transporte."
     ]
   ],
   "saca": [
@@ -62345,6 +62597,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-156-4",
       "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-29",
+      "Artículo 29. Informes de los órganos competentes en mat"
     ]
   ],
   "sacas": [
@@ -63077,6 +63335,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-33",
       "Artículo 33. Tramitación."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
     ]
   ],
   "satisfacerlos": [
@@ -63617,6 +63881,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "salvaguardas": [
@@ -63805,6 +64075,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. El conocimiento y la ciencia como bienes pú"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-4",
+      "Artículo 4. La ciencia, la tecnología y la innovación c"
     ]
   ],
   "sabores": [
@@ -64461,6 +64737,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-37",
       "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title7",
+      "art-26",
+      "Artículo 26. Sanciones."
     ]
   ],
   "sanos": [
@@ -64837,6 +65119,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-25",
       "Artículo 25. Garantía del derecho a la educación y a la"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades agrícolas, ganaderas, forestal"
     ]
   ],
   "salvaguarde": [
@@ -65337,6 +65625,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-69",
       "Artículo 69. Medidas de limitación sanitaria."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-63",
+      "Artículo 63. Medidas cautelares."
     ]
   ],
   "satisfacen": [
@@ -66749,6 +67043,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-24",
       "Artículo 24. Elección del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización de nuevas oficinas de farmaci"
     ]
   ],
   "satelitales": [
@@ -68159,6 +68459,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "articulo-51-concepto-y-ambito-de-aplicacion",
       "Artículo. 51. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-70",
+      "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-71",
+      "Artículo 71. Clasificación de «Los Caminos a Santiago»."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-72",
+      "Artículo 72. Régimen de protección de «Los Caminos a Sa"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-73",
+      "Artículo 73. Gestión del Sistema de Patrimonio Cultural"
     ]
   ],
   "salamanca": [
@@ -69821,6 +70145,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "salieran": [
@@ -70349,6 +70679,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuotas."
     ]
   ],
   "sancionando": [
@@ -71381,6 +71717,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-60",
+      "Artículo 60. Planificación de medidas de circularidad e"
     ]
   ],
   "salinos": [
@@ -71481,6 +71823,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonificación de las aguas a efectos pesque"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-48",
+      "Artículo 48. Aguas de Pesca Intensiva."
     ]
   ],
   "salinizacion": [
@@ -71965,6 +72319,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "salobres": [
@@ -72133,6 +72493,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-21",
       "Artículo 21. Manteca de palma."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "sabiendo": [
@@ -72321,6 +72687,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "saludo": [
@@ -73659,6 +74031,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-41",
+      "Artículo 41. Cuotas."
     ]
   ],
   "sazonadores": [
@@ -73821,6 +74199,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-17",
       "Artículo 17. Notificación de incidentes y accidentes en"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "salinetas": [
@@ -77123,6 +77507,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-34",
       "Artículo 34. Artes, medios y modalidades de pesca permi"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "sacadera": [
@@ -77187,6 +77577,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title13",
       "art-170-bis",
       "Artículo 170 bis. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de circularidad en la contratación"
     ]
   ],
   "salobrar": [
@@ -77575,6 +77971,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-144",
       "Artículo 144. Tarifas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-22",
+      "Artículo 22. Distancias."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ],
   "salmoneros": [
@@ -77623,6 +78031,328 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ]
+  ],
+  "sargazos": [
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de la actividad relacionada con la"
+    ]
+  ],
+  "sacarimetrico": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
+    ]
+  ],
+  "saci": [
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-5",
+      "Artículo 5. Sensibilización, divulgación y participació"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-6",
+      "Artículo 6. Enfoque e implantación efectiva de la persp"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-7",
+      "Artículo 7. Agentes del Sistema Asturiano de Ciencia, T"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-8",
+      "Artículo 8. Universidad de Oviedo, institutos universit"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-9",
+      "Artículo 9. Institutos de investigación."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-10",
+      "Artículo 10. Sistema de Formación Profesional y enseñan"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-11",
+      "Artículo 11. Red de centros sociosanitarios, sanitarios"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-12",
+      "Artículo 12. Organismos públicos de investigación, cent"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-13",
+      "Artículo 13. Fundaciones."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-16",
+      "Artículo 16. Unidades de cultura científica y de la inn"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-17",
+      "Artículo 17. Empresas y agrupaciones empresariales inno"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-18",
+      "Artículo 18. Centros de I+D privados."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-19",
+      "Artículo 19. Agentes de difusión y divulgación de la ci"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-20",
+      "Artículo 20. Centros de transferencia."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-21",
+      "Artículo 21. Infraestructuras y equipamientos de I+D+i."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-24",
+      "Artículo 24. Agentes singulares."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-25",
+      "Artículo 25. Actividades investigadoras en los centros "
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes de igualdad de género en el ámbito "
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-27",
+      "Artículo 27. Naturaleza."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-28",
+      "Artículo 28. Objeto."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-29",
+      "Artículo 29. Inscripción y acreditación de los agentes "
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-30",
+      "Artículo 30. Cancelación."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-31",
+      "Artículo 31. Observatorio Asturiano de la Innovación."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-33",
+      "Artículo 33. Plan Asturiano de Ciencia, Tecnología e In"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-34",
+      "Artículo 34. Estrategias en I+D+i."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación privada, mecenazgo y micromec"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title5",
+      "art-38",
+      "Artículo 38. Clasificación."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title5",
+      "art-44",
+      "Artículo 44. Movilidad del personal de investigación."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-47",
+      "Artículo 47. Fomento, impulso y apoyo público de la cie"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-48",
+      "Artículo 48. Participación en el modelo educativo y for"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-50",
+      "Artículo 50. Investigación cooperativa y en redes."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-54",
+      "Artículo 54. Internacionalización del SACI."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-55",
+      "Artículo 55. Cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-56",
+      "Artículo 56. Cooperación de los agentes públicos con el"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-57",
+      "Artículo 57. Coordinación con otros planes de investiga"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-60",
+      "Artículo 60. Valorización y transferencia del conocimie"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-61",
+      "Artículo 61. Protección jurídica de los resultados de l"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title7",
+      "art-67",
+      "Artículo 67. Innovación y servicios públicos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title7",
+      "art-68",
+      "Artículo 68. Subvenciones y ayudas en el ámbito de la i"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title7",
+      "art-69",
+      "Artículo 69. Convenios de colaboración."
+    ]
+  ],
+  "salmonicola": [
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-22",
+      "Artículo 22. Distancias."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonificación de las aguas a efectos pesque"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-48",
+      "Artículo 48. Aguas de Pesca Intensiva."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
+    ]
+  ],
+  "salmonero": [
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-22",
+      "Artículo 22. Distancias."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonificación de las aguas a efectos pesque"
     ]
   ]
 };

@@ -10833,6 +10833,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-60",
       "Artículo 60. Toma de muestras y control analítico."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "nitratos": [
@@ -11285,6 +11291,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "nieve": [
@@ -13029,6 +13041,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-47",
       "Artículo 47. Cuota del canon de gestión de depuradoras "
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "niif": [
@@ -13087,6 +13111,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nib": [
@@ -13719,6 +13749,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "nitrogenados": [
@@ -13867,6 +13903,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title33",
       "art-526",
       "Artículo 526."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "nicho": [

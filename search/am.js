@@ -8007,6 +8007,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-103",
       "Artículo 103. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-32",
+      "Artículo 32. Adaptación del espacio a la capacidad prod"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-34",
+      "Artículo 34. Tramitación de proyectos de relocalización"
     ]
   ],
   "ampliara": [
@@ -8885,6 +8897,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-44",
       "Artículo 44. Requisitos y tipología de los centros de a"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title5",
+      "art-16",
+      "Artículo 16. Formación en materia agraria, agroalimenta"
     ]
   ],
   "ambientales": [
@@ -13047,6 +13065,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-37",
       "Artículo 37. Solicitud."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-25",
+      "Artículo 25. Órganos de dirección y asesoramiento."
     ]
   ],
   "ampliando": [
@@ -13543,6 +13567,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-31",
       "Artículo 31. Personas al servicio de la Oficina."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades de voluntariado."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title1",
+      "art-4",
+      "Artículo 4. Conflictos de intereses."
     ]
   ],
   "ampliables": [
@@ -14855,6 +14897,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-40",
       "Artículo 40. Sanciones correspondientes a las infraccio"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "ampliaciones": [
@@ -16127,6 +16175,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-60",
       "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-58",
+      "Artículo 58. Cuotas."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
     ]
   ],
   "amejoramiento": [
@@ -16629,6 +16689,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-31",
       "Artículo 31. Servicio de formación para el trabajo."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-4",
+      "Artículo 4. Declaración de PIER."
     ]
   ],
   "amarillo": [
@@ -17491,6 +17557,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-16",
       "Artículo 16. Procedimiento."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-20",
+      "Artículo 20. Variantes de trazado de instalaciones de t"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores y principios de la acción voluntari"
     ]
   ],
   "ampliarse": [
@@ -23805,6 +23883,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la cooperación para "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-65",
+      "Artículo 65. Alcance de los proyectos tractores de la i"
     ]
   ],
   "amparandose": [
@@ -28927,6 +29011,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-174",
       "Artículo 174. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación, recuperación posesoria, deli"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-150",
+      "Artículo 150. Cuotas."
     ]
   ],
   "amarres": [
@@ -30339,6 +30441,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-59",
+      "Artículo 59. Planes de Gestión de Especies Piscícolas."
     ]
   ],
   "amparen": [
@@ -33863,6 +33971,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-58",
       "Artículo 58. Servicios sociocomunitarios."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-16",
+      "Artículo 16. Actuaciones en el ámbito de la ocupación p"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-27",
+      "Artículo 27. Integración de la perspectiva de género en"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas específicas para las competiciones"
     ]
   ],
   "ambulatorio": [
@@ -34147,6 +34273,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-20",
       "Artículo 20. Atención especializada."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-28",
+      "Artículo 28. Medidas en materia de salud."
     ]
   ],
   "amistosos": [
@@ -35151,6 +35283,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-69",
       "Artículo 69. Derechos de las personas."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title7",
+      "art-166",
+      "Artículo 166. Finalidades."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-47",
+      "Artículo 47. Fomento, impulso y apoyo público de la cie"
     ]
   ],
   "amenace": [
@@ -35695,6 +35839,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-29",
       "Artículo 29. Participación ciudadana y voluntariado."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de relaciones familiares y si"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-15",
+      "Artículo 15. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "amiotrofica": [
@@ -38515,6 +38683,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-13",
+      "Artículo 13. Horario de atención al público."
     ]
   ],
   "amenazas": [
@@ -39667,6 +39841,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-57",
       "Artículo 57. Garantías de accesibilidad e igualdad de o"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes específicos de actuación."
     ]
   ],
   "ambiguedades": [
@@ -40021,6 +40201,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-44",
       "Artículo 44. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-37",
+      "Artículo 37. Dispensación de medicamentos."
     ]
   ],
   "amarras": [
@@ -40977,6 +41163,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-58",
       "Artículo 58. Planes Generales Municipales."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-37",
+      "Artículo 37. Sumideros de carbono."
     ]
   ],
   "amplificacion": [
@@ -41631,6 +41823,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. La cohesión social y económica y la perspec"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ambientacion": [
@@ -43697,6 +43895,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-12",
       "Artículo 12. Condiciones generales."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-5",
+      "Artículo 5. Zona de protección."
     ]
   ],
   "amaestrados": [
@@ -43893,6 +44097,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-44",
       "Artículo 44. Licencias directas."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-18",
+      "Artículo 18. Bienes inmuebles."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-30",
+      "Artículo 30. Resolución."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-53",
+      "Artículo 53. Autorizaciones en los bienes inmuebles de "
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-62",
+      "Artículo 62. Valoración de la incidencia sobre los bien"
     ]
   ],
   "americanos": [
@@ -44251,6 +44479,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10. Información."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-161",
+      "Artículo 161. Salas de reposo y salas de lactancia."
     ]
   ],
   "amortiza": [
@@ -44489,6 +44723,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title13",
       "art-192",
       "Artículo 192. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-150",
+      "Artículo 150. Cuotas."
     ]
   ],
   "amoldarlo": [
@@ -45089,6 +45329,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-94",
+      "Artículo 94. Sujetos responsables por llamadas al númer"
     ]
   ],
   "amenazadoras": [
@@ -45139,6 +45385,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-85",
+      "Artículo 85. Llamadas al Centro de Emergencias de Aragó"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-96",
+      "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-97",
+      "Artículo 97. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-11",
+      "Artículo 11. Graduación de medidas correctoras."
     ]
   ],
   "ampararle": [
@@ -45329,6 +45599,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas específicas de gestión de la rehabi"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-51",
+      "Artículo 51. Sistema de financiación."
     ]
   ],
   "aministracion": [

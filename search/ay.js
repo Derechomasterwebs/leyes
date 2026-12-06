@@ -2995,6 +2995,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-201",
+      "Artículo 201. Hecho imponible."
     ]
   ],
   "ayudar": [
@@ -3777,6 +3783,36 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-41",
       "Artículo 41. Garantía estadística."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-15",
+      "Artículo 15. Colaboradores sociales de los espacios pro"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-28",
+      "Artículo 28. Objeto."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "ayuntamiento": [
@@ -5311,6 +5347,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la información clínica en el proc"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la información clínica."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-12",
+      "Artículo 12. El profesional de referencia."
     ]
   ],
   "ayuden": [
@@ -5709,6 +5757,54 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-26",
       "Artículo 26. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-31",
+      "Artículo 31. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title8",
+      "art-53",
+      "Artículo 53. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-38",
+      "Artículo 38. Herramientas generales para la implantació"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-10",
+      "Artículo 10. Alfabetización mediática y digital."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-6",
+      "Artículo 6. Enfoque e implantación efectiva de la persp"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficina Vasca de Transición Energética y Ca"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-64",
+      "Artículo 64. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-14",
+      "Artículo 14. Apoyo a familias y personas cuidadoras en "
     ]
   ],
   "ayude": [
@@ -5909,6 +6005,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-18",
       "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-12",
+      "Artículo 12. Personas voluntarias."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de relaciones familiares y si"
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyos durante la atención educativa."
     ]
   ],
   "ayudara": [
@@ -5941,6 +6055,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-44",
       "Artículo 44. Asistencia en el uso de medios electrónico"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación de las entidades de"
     ]
   ],
   "ayudarles": [
@@ -6251,6 +6371,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-30",
       "Artículo 30. Personal auxiliar."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "ayudase": [
@@ -6279,6 +6405,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "art-92",
       "Artículo 92. Profesión de entrenador o entrenadora depo"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ayegui": [
@@ -6383,6 +6515,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-2",
       "Artículo 2. Formulación y alcance del derecho a la info"
+    ]
+  ],
+  "ayudandole": [
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-85",
+      "Artículo 85. Aprendizajes."
     ]
   ]
 };

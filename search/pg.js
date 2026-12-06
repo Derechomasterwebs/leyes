@@ -104,5 +104,21 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "art-16",
       "Artículo 16. Planeamiento municipal de prevención y def"
     ]
+  ],
+  "pgear": [
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-84",
+      "Artículo 84. Gestión integrada."
+    ]
+  ],
+  "pg3": [
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
+    ]
   ]
 };

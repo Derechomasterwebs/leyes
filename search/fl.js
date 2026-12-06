@@ -1921,6 +1921,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-80",
       "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-12",
+      "Artículo 12. Licencias de pesca recreativa."
     ]
   ],
   "flote": [
@@ -7079,6 +7085,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-49",
       "Artículo 49. Concepto."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-30",
+      "Artículo 30. Investigación y análisis."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-38",
+      "Artículo 38. Mejora de la conectividad."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de fomento de la actividad pesquer"
     ]
   ],
   "flujo": [
@@ -8553,6 +8583,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-72",
       "Artículo 72. Plan especial de protección y conservación"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-46",
+      "Artículo 46. Protección del patrimonio natural."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-22",
+      "Artículo 22. Distancias."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-38",
+      "Artículo 38. Mejora de la conectividad."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de fomento de la actividad pesquer"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ],
   "fletamento": [
@@ -9235,6 +9295,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-60",
       "Artículo 60. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "fletamiento": [
@@ -9415,6 +9481,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Asistencia a terceros."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-75",
+      "Artículo 75. Personas responsables."
     ]
   ],
   "flete": [
@@ -10297,6 +10369,66 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-54",
       "Artículo 54. Conciliación en el empleo público."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-24",
+      "Artículo 24. Régimen de escolarización."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-27",
+      "Artículo 27. Alumnado con altas capacidades intelectual"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-13",
+      "Artículo 13. Acciones de fomento de la conciliación per"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-16",
+      "Artículo 16. Actuaciones en el ámbito de la ocupación p"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-96",
+      "Artículo 96. Medidas de bienestar laboral."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-98",
+      "Artículo 98. Medidas de fomento y apoyo económico a la "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-99",
+      "Artículo 99. Medidas especiales para integrar la perspe"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-164",
+      "Artículo 164. Derechos de conciliación de las personas "
     ]
   ],
   "flexibles": [
@@ -10743,6 +10875,48 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-58",
       "Artículo 58. Servicios sociocomunitarios."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-96",
+      "Artículo 96. Materias instrumentales y adquisición de l"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-121",
+      "Artículo 121. Derecho al aprendizaje a lo largo de la v"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-16",
+      "Artículo 16. Actuaciones en el ámbito de la ocupación p"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones en el ámbito de los servicios "
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-22",
+      "Artículo 22. Fomento de la igualdad y de la conciliació"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-5",
+      "Artículo 5. Sensibilización, divulgación y participació"
     ]
   ],
   "fluye": [
@@ -11071,6 +11245,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-28",
       "Artículo 28. Aparatos de flotación."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-10",
+      "Artículo 10. Pesca desde embarcación u otros sistemas d"
     ]
   ],
   "fluido": [
@@ -11881,6 +12067,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-44",
+      "Artículo 44. Mejora de la gestión de residuos de vehícu"
     ]
   ],
   "fluorado": [
@@ -12911,6 +13103,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-60",
       "Artículo 60. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title6",
+      "art-23",
+      "Artículo 23. Competencias de la Generalitat."
     ]
   ],
   "flexibilizada": [
@@ -13205,6 +13403,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-81",
       "Artículo 81. Movilidad."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-79",
+      "Artículo 79. Servicio de atención de llamadas de urgenc"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-25",
+      "Artículo 25. Cadena de valor del transporte y la movili"
     ]
   ],
   "flojamente": [
@@ -13343,6 +13559,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-6",
       "Artículo 6. Prescripciones de seguridad de los buques d"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "florencia": [

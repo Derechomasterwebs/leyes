@@ -673,6 +673,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title8",
       "art-128",
       "Artículo 128. Contenidos generales."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-70",
+      "Artículo 70. Gestión de residuos de construcción y demo"
     ]
   ],
   "rcds": [

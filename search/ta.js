@@ -10557,6 +10557,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-59",
       "Artículo 59. Personas interesadas."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-71",
+      "Artículo 71. Régimen de aplicación."
     ]
   ],
   "tablon": [
@@ -14169,6 +14175,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
     ]
   ],
   "tabaquica": [
@@ -19385,6 +19397,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-32",
       "Artículo 32. Inspección: Competencia."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "tanques": [
@@ -20029,6 +20047,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-51",
       "Artículo 51. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-61",
+      "Artículo 61. Técnicas de drenaje sostenibles."
     ]
   ],
   "tarjetas": [
@@ -27175,6 +27199,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Subrogación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes específicos de actuación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-90",
+      "Artículo 90. La iniciativa emblemática «Espacios produc"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-92",
+      "Artículo 92. La iniciativa emblemática «Espacios produc"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-24",
+      "Artículo 24. Agentes singulares."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-33",
+      "Artículo 33. Plan Asturiano de Ciencia, Tecnología e In"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-49",
+      "Artículo 49. Perspectiva de género en la universidad y "
     ]
   ],
   "tamanos": [
@@ -27345,6 +27405,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-10",
+      "Artículo 10. Ordenaciones específicas."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitaciones."
     ]
   ],
   "tacticos": [
@@ -30475,6 +30553,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-40",
       "Artículo 40. Incentivos a la contratación de mujeres."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-28",
+      "Artículo 28. Alumnado de incorporación tardía al sistem"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title3",
+      "art-14",
+      "Artículo 14. Exención de la evaluación y calificación d"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención a las diferencias individuales de"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title5",
+      "art-19",
+      "Artículo 19. Utilización de las lenguas cooficiales en "
     ]
   ],
   "tacha": [
@@ -32733,6 +32835,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-68",
       "Artículo 68. Red de centros educativos y acceso a la ed"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-28",
+      "Artículo 28. Alumnado de incorporación tardía al sistem"
     ]
   ],
   "tantum": [
@@ -33347,6 +33455,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Extinción de las Empresas Públicas Hospital"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-26",
+      "Artículo 26. Cadena de valor del agua."
     ]
   ],
   "taibilla": [
@@ -33603,6 +33717,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-20",
+      "Artículo 20. Áreas Patrimoniales de interés cultural."
     ]
   ],
   "tacitos": [
@@ -35249,6 +35369,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-54",
       "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-16",
+      "Artículo 16. Reglamentación."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-45",
+      "Artículo 45. Comercialización."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-75",
+      "Artículo 75. Personas responsables."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-19",
+      "Artículo 19. Tallas mínimas de captura de las distintas"
     ]
   ],
   "tallas": [
@@ -35311,6 +35461,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-75",
       "Artículo 75. Zonas de marisqueo, especies permitidas y "
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-34",
+      "Artículo 34. Medidas de conservación, protección y recu"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-19",
+      "Artículo 19. Tallas mínimas de captura de las distintas"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-60",
+      "Artículo 60. Planes Técnicos de Gestión Pesquera y Plan"
     ]
   ],
   "tacos": [
@@ -37393,6 +37561,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-109",
       "Artículo 109. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-58",
+      "Artículo 58. Cuotas."
     ]
   ],
   "taludes": [
@@ -39945,6 +40119,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Cálculo de los precios de los términos de p"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "tapado": [
@@ -40157,6 +40337,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title3",
+      "art-9",
+      "Artículo 9. Procesos de cambio en el ámbito laboral y e"
     ]
   ],
   "tambor": [
@@ -41627,6 +41813,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Subrogación."
+    ]
+  ],
+  "talofitas": [
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

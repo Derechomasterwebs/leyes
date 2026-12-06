@@ -1099,6 +1099,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-76",
       "Artículo 76. Régimen de ingresos y pagos de la Tesorerí"
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title1",
+      "art-70",
+      "Artículo 70. Sistemas de ingreso y medios de pago."
     ]
   ],
   "gitana": [
@@ -1209,6 +1215,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-17",
       "Artículo 17. Medidas de sensibilización social e inform"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-20",
+      "Artículo 20. Significado de la transversalidad y criter"
     ]
   ],
   "gire": [
@@ -2441,6 +2453,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-14",
       "Artículo 14. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-39",
+      "Artículo 39. Prestación de servicios obstétricos y gine"
     ]
   ],
   "ginecologico": [
@@ -2467,6 +2485,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-17",
+      "Artículo 17. Atención sanitaria en el ámbito de la salu"
     ]
   ],
   "ginetas": [
@@ -3185,6 +3209,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-78",
+      "Artículo 78. Mujeres de etnias minoritarias."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-116",
+      "Artículo 116. Fomento de la contratación de mujeres en "
     ]
   ],
   "gipuzkoa": [

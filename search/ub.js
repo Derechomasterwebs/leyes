@@ -4227,6 +4227,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-71",
       "Artículo 71. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-34",
+      "Artículo 34. Otros usos y aprovechamientos."
     ]
   ],
   "ubicaciones": [
@@ -4643,6 +4649,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-119",
       "Artículo 119. Fiscalización e intervención previa de mu"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-36",
+      "Artículo 36. Conservación de hábitats de las especies p"
     ]
   ],
   "ubiquen": [
@@ -6285,6 +6297,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-146",
+      "Artículo 146. La Dirección de los centros públicos."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
     ]
   ],
   "ubicada": [
@@ -7497,6 +7521,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-49",
       "Artículo 49. Concepto."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-55",
+      "Artículo 55. Inventario técnico de calidad y capacidad "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-92",
+      "Artículo 92. La iniciativa emblemática «Espacios produc"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-17",
+      "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-20",
+      "Artículo 20. Áreas Patrimoniales de interés cultural."
     ]
   ],
   "ubicado": [
@@ -9057,6 +9111,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-83",
       "Artículo 83. Informe de impacto ambiental abreviado."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la declaración de PIER."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-17",
+      "Artículo 17. Emplazamiento y entorno de los centros."
     ]
   ],
   "ubicara": [
@@ -9257,6 +9323,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-1",
       "Artículo 1. Principios generales y Ley 9/2007, de 22 de"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-29",
+      "Artículo 29. Cierre."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de centros de carácter residencia"
     ]
   ],
   "ubicuidad": [

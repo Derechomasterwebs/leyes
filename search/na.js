@@ -2567,6 +2567,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title8",
+      "art-55",
+      "Artículo 55. Promoción de la formación profesional."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "nacional": [
@@ -7297,6 +7309,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title12",
       "art-233",
       "Artículo 233. Tasa T-8. Tasa de suministros de agua y e"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas."
     ]
   ],
   "navales": [
@@ -8995,6 +9013,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-64",
       "Artículo 64. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-8",
+      "Artículo 8. La Presidencia."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-10",
+      "Artículo 10. La Vicepresidencia."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-11",
+      "Artículo 11. Duración del cargo de consejera o consejer"
     ]
   ],
   "naviero": [
@@ -16843,6 +16879,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-18",
       "Artículo 18. Domingos y otros festivos de apertura come"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones en el ámbito comunitario."
     ]
   ],
   "natividad": [
@@ -17105,6 +17147,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title13",
       "art-244",
       "Artículo 244. Exenciones."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibición de la mutilación y modificació"
     ]
   ],
   "nacido": [
@@ -19613,6 +19667,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-14",
       "Artículo 14. De la coordinación general."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejeras o consejeros natos."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title2",
+      "art-11",
+      "Artículo 11. Duración del cargo de consejera o consejer"
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title4",
+      "art-22",
+      "Artículo 22. Pleno."
     ]
   ],
   "nauticos": [
@@ -25121,6 +25199,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-552-10",
       "Artículo 552-10. Facultad de pedir la división."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-222",
+      "Artículo 222. Cuotas."
     ]
   ],
   "nacidos": [
@@ -25855,6 +25939,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-20",
+      "Artículo 20. Ayudas por parto múltiple o adopción."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-28",
+      "Artículo 28. Medidas en materia de salud."
     ]
   ],
   "nacionalizado": [
@@ -28103,6 +28199,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-9",
+      "Artículo 9. Artes prohibidas."
     ]
   ],
   "naranja": [
@@ -28689,6 +28791,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-15",
       "Artículo 15. Responsables."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-74",
+      "Artículo 74. Estatutos."
     ]
   ],
   "nazantini": [
@@ -29287,6 +29395,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "naturalizada": [
@@ -29593,6 +29707,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-15",
       "Artículo 15. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-15",
+      "Artículo 15. Derechos de las personas usuarias."
     ]
   ],
   "naturalistica": [
@@ -30091,6 +30211,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-15",
       "Artículo 15. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
     ]
   ],
   "naufragada": [
@@ -30543,6 +30669,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-52",
       "Artículo 52. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-14",
+      "Artículo 14. Impuestos cedidos a la comunidad autónoma."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "naoh": [
@@ -31299,6 +31443,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "nacederas": [
@@ -31759,6 +31909,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-107",
       "Artículo 107. Colaboración interterritorial."
+    ]
+  ],
+  "nadando": [
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
+    ]
+  ],
+  "nacra": [
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitaciones."
     ]
   ]
 };

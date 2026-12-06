@@ -4711,6 +4711,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-16",
       "Artículo 16. Devolución de los documentos aportados al "
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-15",
+      "Artículo 15. Presentación y gestión de las declaracione"
     ]
   ],
   "omitiran": [
@@ -5151,6 +5157,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-9",
       "Artículo 9. Publicidad de las secciones registrales y d"
+    ],
+    [
+      "BOE-A-2024-8369",
+      "title3",
+      "art-10",
+      "Artículo 10. Confidencialidad de la documentación y pub"
     ]
   ],
   "omitiese": [

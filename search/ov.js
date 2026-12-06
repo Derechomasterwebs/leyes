@@ -349,6 +349,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-30",
       "Artículo 30. Modificación del capítulo III del título I"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "ovino": [
@@ -867,6 +873,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "ovalos": [
@@ -1241,6 +1259,72 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title5",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-8",
+      "Artículo 8. Universidad de Oviedo, institutos universit"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-9",
+      "Artículo 9. Institutos de investigación."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-15",
+      "Artículo 15. Parques científicos y/o tecnológicos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title5",
+      "art-42",
+      "Artículo 42. Personal de investigación de la Universida"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-48",
+      "Artículo 48. Participación en el modelo educativo y for"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-49",
+      "Artículo 49. Impulso de la innovación, tecnología e inv"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-54",
+      "Artículo 54. Internacionalización del SACI."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-59",
+      "Artículo 59. Promoción de la transferencia de resultado"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-62",
+      "Artículo 62. Titularidad y carácter patrimonial de los "
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-65",
+      "Artículo 65. Procedimiento de contratación para la tran"
     ]
   ],
   "overa": [
@@ -1749,6 +1833,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title4",
       "art-286",
       "Artículo 286. Cuota tributaria de la tasa por controles"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-112",
+      "Artículo 112. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-118",
+      "Artículo 118. Cuotas de la tasa por controles sanitario"
     ]
   ],
   "ovejas": [

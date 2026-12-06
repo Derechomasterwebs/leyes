@@ -721,6 +721,18 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title5",
       "art-41",
       "Artículo 41. Inscripción como productor."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-45",
+      "Artículo 45. Objeto."
     ]
   ],
   "cnig": [

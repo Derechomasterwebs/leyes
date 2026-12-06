@@ -379,6 +379,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title3",
       "art-46",
       "Artículo 46. Tipo de gravamen reducido para la adquisic"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-27",
+      "Artículo 27. Promoción de la participación local en pro"
     ]
   ],
   "eolicidad": [
@@ -793,6 +805,48 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-41",
       "Artículo 41. Presentación de declaraciones y autoliquid"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-64",
+      "Artículo 64. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-65",
+      "Artículo 65. Objeto y naturaleza del canon."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-68",
+      "Artículo 68. Contribuyentes."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-70",
+      "Artículo 70. Presentación de declaraciones y autoliquid"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-71",
+      "Artículo 71. Base imponible."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-72",
+      "Artículo 72. Cuota íntegra."
     ]
   ],
   "eolicas": [
@@ -921,6 +975,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title3",
       "art-20",
       "Artículo 20. Redes de fajas de gestión de biomasa."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-68",
+      "Artículo 68. Contribuyentes."
     ]
   ],
   "eod": [
@@ -1351,6 +1411,30 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title6",
       "art-71",
       "Artículo 71. Afectación de los recursos procedentes de "
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-68",
+      "Artículo 68. Contribuyentes."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-69",
+      "Artículo 69. Periodo impositivo y devengo."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-70",
+      "Artículo 70. Presentación de declaraciones y autoliquid"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-71",
+      "Artículo 71. Base imponible."
     ]
   ],
   "eot": [

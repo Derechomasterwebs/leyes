@@ -12635,6 +12635,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-27",
       "Artículo 27. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-90",
+      "Artículo 90. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-90",
+      "Artículo 90. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-62",
+      "Artículo 62. Prescripción."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-103",
+      "Artículo 103. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title6",
+      "art-44",
+      "Artículo 44. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-75",
+      "Artículo 75. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -16471,6 +16507,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-22",
       "Artículo 22. Régimen de los traslados de oficinas de fa"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-50",
+      "Artículo 50. Universidades públicas de Galicia."
     ]
   ],
   "volcanicas": [
@@ -17195,6 +17237,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-105",
       "Artículo 105. Movilidad por necesidades organizativas."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-154",
+      "Artículo 154. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-94",
+      "Artículo 94. La vigilancia y el control."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-96",
+      "Artículo 96. Medidas de bienestar laboral."
     ]
   ],
   "volado": [
@@ -22271,6 +22331,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-26",
       "Artículo 26. Actuaciones y consideraciones para la impl"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-6",
+      "Artículo 6. Enfoque e implantación efectiva de la persp"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-41",
+      "Artículo 41. El currículo educativo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-48",
+      "Artículo 48. Fomento de las vocaciones profesionales fe"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-49",
+      "Artículo 49. Perspectiva de género en la universidad y "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-122",
+      "Artículo 122. Integración de la perspectiva de género e"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "voladizas": [
@@ -23285,6 +23381,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-20",
       "Artículo 20. Comisión para el Impulso Demográfico."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title7",
+      "art-28",
+      "Artículo 28. Composición."
     ]
   ],
   "voluminosos": [
@@ -23743,6 +23845,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-35",
       "Articulo 35. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "voltio": [
@@ -24127,6 +24235,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-26",
+      "Artículo 26. Obligaciones de la entidad titular del cen"
     ]
   ],
   "volviesen": [
@@ -25033,6 +25147,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "volumetria": [
@@ -25221,6 +25341,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-50",
+      "Artículo 50. Criterios de intervención en bienes inmueb"
     ]
   ],
   "voladizos": [

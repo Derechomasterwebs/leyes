@@ -7957,6 +7957,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-27",
       "Artículo 27. El puesto de trabajo."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-145",
+      "Artículo 145. El equipo directivo de los centros públic"
     ]
   ],
   "jerez": [

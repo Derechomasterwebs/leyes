@@ -3803,6 +3803,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias del Gobierno y de la Administr"
     ]
   ],
   "kilometrica": [

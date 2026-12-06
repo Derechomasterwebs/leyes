@@ -4741,6 +4741,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-119",
+      "Artículo 119. Deducciones."
     ]
   ],
   "lucrativos": [
@@ -6089,6 +6101,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-123",
       "Artículo 123. Publicidad y Base de Datos de Subvencione"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title3",
+      "art-15",
+      "Artículo 15. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-81",
+      "Artículo 81. Erradicación de la pobreza y perspectiva d"
     ]
   ],
   "lugano": [
@@ -8581,6 +8611,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración en la provisión de servicios "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-13",
+      "Artículo 13. Cooperación administrativa para el desarro"
     ]
   ],
   "luminica": [
@@ -8817,6 +8865,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-107",
       "Artículo 107. Criterios generales de competencia munici"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-22",
+      "Artículo 22. Directrices de eficiencia energética."
     ]
   ],
   "lucrativamente": [
@@ -9355,6 +9409,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-14",
+      "Artículo 14. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "lucernarios": [
@@ -9685,6 +9751,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-7",
       "Artículo 7. Contingentación específica del número máxim"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-144",
+      "Artículo 144. Contenido de los programas municipales de"
     ]
   ],
   "ludicas": [
@@ -10511,6 +10583,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "luna": [
@@ -10791,6 +10869,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-22",
       "Artículo 22. Finalidad."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "lumbreras": [
@@ -11223,6 +11307,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-93",
+      "Artículo 93. La iniciativa emblemática «Espacios produc"
     ]
   ],
   "lubricar": [
@@ -11961,6 +12051,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-22",
+      "Artículo 22. Fomento de la igualdad y de la conciliació"
     ]
   ],
   "luminicas": [
@@ -12007,6 +12103,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-37",
       "Artículo 37. Centro de Memoria Histórica y Documentació"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades de intervención social y activi"
     ]
   ],
   "lucidez": [
@@ -12173,6 +12275,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ]
+  ],
+  "luchara": [
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-83",
+      "Artículo 83. Mujeres en situación de trata con fines de"
     ]
   ]
 };

@@ -2923,6 +2923,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-46",
       "Artículo 46. Estructura de los estados de ingresos."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-4",
+      "Artículo 4. Modalidades de las actividades artesanales."
     ]
   ],
   "clausulas": [
@@ -19695,6 +19701,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-55",
       "Artículo 55. De la calidad."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-12",
+      "Artículo 12. Asamblea Ciudadana de Transición Energétic"
     ]
   ],
   "clave": [
@@ -21141,6 +21159,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Políticas de juego responsable y seguro."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "clasificaciones": [
@@ -24429,6 +24453,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-21",
       "Artículo 21. Estructura."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title5",
+      "art-38",
+      "Artículo 38. Clasificación."
     ]
   ],
   "claros": [
@@ -25157,6 +25187,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-68",
       "Artículo 68. Medidas de control sanitario."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-33",
+      "Artículo 33. Proyectos de relocalización industrial y r"
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-11",
+      "Artículo 11. Protocolos de fomento de la integridad."
     ]
   ],
   "claro": [
@@ -27437,6 +27479,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
     ]
   ],
   "clinicas": [
@@ -31955,6 +32003,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-12",
       "Artículo 12. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-10",
+      "Artículo 10. Participación social."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades agrícolas, ganaderas, forestal"
     ]
   ],
   "climaticamente": [
@@ -31969,6 +32041,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-22",
       "Artículo 22. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-32",
+      "Artículo 32. Economía circular."
     ]
   ],
   "claustro": [
@@ -32661,6 +32739,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title11",
       "art-129",
       "Artículo 129. Calidad normativa de las universidades pú"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-59",
+      "Artículo 59. Educadores sociales."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-146",
+      "Artículo 146. La Dirección de los centros públicos."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-147",
+      "Artículo 147. El Consejo Escolar."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-148",
+      "Artículo 148. El Claustro del profesorado."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "clasico": [
@@ -33169,6 +33277,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto y clases de personal empleado públ"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title5",
+      "art-42",
+      "Artículo 42. Personal de investigación de la Universida"
     ]
   ],
   "clasifiquen": [
@@ -34459,6 +34573,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficina Vasca de Transición Energética y Ca"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-7",
+      "Artículo 7. Comité Científico en materia de Transición "
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title3",
+      "art-15",
+      "Artículo 15. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-43",
+      "Artículo 43. Protección del territorio, de la estructur"
     ]
   ],
   "cloro": [
@@ -35077,6 +35227,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title1",
+      "art-6",
+      "Artículo 6. Investigación en el patrimonio cultural."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "clarificar": [
@@ -35207,6 +35369,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-12",
       "Artículo 12. Consejo Alimentario de Galicia."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-16",
+      "Artículo 16. Fortalecimiento de la economía de funciona"
     ]
   ],
   "clasica": [
@@ -35349,6 +35517,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-11-bis",
       "Artículo 11 bis. Investigación, recopilación y producci"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-36",
+      "Artículo 36. Actuaciones específicas en materia de salu"
     ]
   ],
   "clh": [
@@ -35799,6 +35973,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-83",
       "Artículo 83. Foro Vasco de Empleo."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title6",
+      "art-74",
+      "Artículo 74. Apoyo a la investigación en materia de eco"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title5",
+      "art-24",
+      "Artículo 24. Estrategias de investigación e innovación "
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title5",
+      "art-28",
+      "Artículo 28. Digitalización."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-17",
+      "Artículo 17. Empresas y agrupaciones empresariales inno"
     ]
   ],
   "clinometrico": [
@@ -36085,6 +36283,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-12",
+      "Artículo 12. Personas voluntarias."
     ]
   ],
   "clausurar": [
@@ -36491,6 +36701,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-15",
       "Artículo 15. Zonas Básicas de Salud."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "climatizado": [
@@ -36735,6 +36951,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-30",
       "Artículo 30. Limitación al derecho de transmisión."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación farmacéutica."
     ]
   ],
   "climatologico": [
@@ -36981,6 +37203,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "clausure": [
@@ -37281,6 +37509,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes con respecto a la adecuación del e"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibición de la mutilación y modificació"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos reproductivos de las personas tra"
     ]
   ],
   "cloracion": [
@@ -38559,6 +38805,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "climatizada": [
@@ -38633,6 +38885,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ]
+  ],
+  "clembuterol": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ]
 };

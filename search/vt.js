@@ -69,6 +69,12 @@ window.BOE_SEARCH_SHARDS["vt"] = {
       "title2",
       "art-74-quinquies",
       "Artículo 74 quinquies. Requisitos de las personas condu"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-25",
+      "Artículo 25. Cadena de valor del transporte y la movili"
     ]
   ]
 };

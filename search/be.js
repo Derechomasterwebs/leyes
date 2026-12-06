@@ -7007,6 +7007,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-97",
+      "Artículo 97. Medidas previas."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-104",
+      "Artículo 104. Destino del decomiso de los artes, aparej"
     ]
   ],
   "benefico": [
@@ -7339,6 +7357,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-26",
       "Artículo 26. Requisitos de constitución de las empresas"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-97",
+      "Artículo 97. Medidas previas."
     ]
   ],
   "becas": [
@@ -10323,6 +10347,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-136",
       "Artículo 136. Órgano responsable de la gestión y admini"
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-11",
+      "Artículo 11. Deberes de las personas destinatarias de l"
     ]
   ],
   "beneficiarse": [
@@ -11911,6 +11941,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-132",
       "Artículo 132. Sanciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-86",
+      "Artículo 86. Graduación de las sanciones."
     ]
   ],
   "beneficencia": [
@@ -12771,6 +12807,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas destinatarias de "
     ]
   ],
   "becada": [
@@ -13461,6 +13503,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-113",
       "Artículo 113. Concepto y enumeración de los servicios g"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title3",
+      "art-35",
+      "Artículo 35. Fomento de la participación."
     ]
   ],
   "beneficiara": [
@@ -14219,6 +14267,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-156-5",
       "Artículo 156 séptimo. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligados al pago."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-183",
+      "Artículo 183. Sujetos pasivos."
     ]
   ],
   "benefactores": [
@@ -16113,6 +16179,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-83",
       "Artículo 83. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title5",
+      "art-18",
+      "Artículo 18. Sanciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-16",
+      "Artículo 16. Especies silvestres en régimen de protecci"
     ]
   ],
   "beneficiosas": [
@@ -16385,6 +16463,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-14",
       "Artículo 14. Oferta, promoción y publicidad."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-36",
+      "Artículo 36. Gestión del patrimonio natural."
     ]
   ],
   "belleza": [
@@ -16903,6 +16993,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-91",
       "Artículo 91. Adaptación al ambiente y protección del pa"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-37",
+      "Artículo 37. Cerramientos laterales de los caminos."
     ]
   ],
   "beneficiaren": [
@@ -17341,6 +17437,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-20",
       "Artículo 20. Compra y contratación pública verde."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "beneficiase": [
@@ -18109,6 +18211,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "berd": [
@@ -18571,6 +18685,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "becados": [
@@ -19739,6 +19859,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "beaume": [
@@ -19753,6 +19879,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "beam": [
@@ -20023,6 +20155,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "benkelman": [
@@ -20063,6 +20201,22 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ]
+  ],
+  "belier": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
+    ]
+  ],
+  "bencimidazoles": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ]
 };

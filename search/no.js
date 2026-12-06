@@ -13375,6 +13375,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-109",
       "Artículo 109. Infracciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-12",
+      "Artículo 12. Patrimonio Cultural de Castilla y León."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-23",
+      "Artículo 23. Concepto."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-26",
+      "Artículo 26. Bien inmaterial inventariado."
     ]
   ],
   "notorio": [
@@ -14525,6 +14543,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas de continuidad respecto de la puest"
+    ],
+    [
+      "BOE-A-2021-19807",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación y contenido de las bases regulad"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-14",
+      "Artículo 14. Departamento competente en materia de prot"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-65",
+      "Artículo 65. Recuperación de la normalidad."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-72",
+      "Artículo 72. Gastos y ayudas."
     ]
   ],
   "notificado": [
@@ -27885,6 +27933,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-103",
       "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-15",
+      "Artículo 15. Servicio de guardia."
     ]
   ],
   "noventa": [
@@ -29455,6 +29509,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-99",
+      "Artículo 99. Objeto y organización."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-142",
+      "Artículo 142. Reglas generales para la aplicación de la"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-149",
+      "Artículo 149. Reglas generales para aplicación de las c"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-10",
+      "Artículo 10. Farmacéutico sustituto."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-15",
+      "Artículo 15. Servicio de guardia."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "noche": [
@@ -29901,6 +29991,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-15-bis",
       "Artículo 15 bis."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-23",
+      "Artículo 23. Movilidad sostenible y accesibilidad a los"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-144",
+      "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-13",
+      "Artículo 13. Permisos de pesca."
     ]
   ],
   "normalmente": [
@@ -37769,6 +37883,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-49",
       "Artículo 49. Composición y estatuto personal."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title3",
+      "art-50",
+      "Artículo 50. Personal farmacéutico."
     ]
   ],
   "nominativas": [
@@ -45133,6 +45253,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
     ]
   ],
   "notificarlo": [
@@ -45741,6 +45867,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-76",
       "Artículo 76. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos de tanteo y de retracto."
     ]
   ],
   "normalizados": [
@@ -47511,6 +47643,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-53",
       "Artículo 53. Deber de abstención."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-31",
+      "Artículo 31. Plazo de resolución del expediente y órgan"
     ]
   ],
   "notoriamente": [
@@ -48803,6 +48941,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-31",
       "Artículo 31. Devolución en el régimen concertado."
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title2",
+      "art-84",
+      "Artículo 84. Régimen concertado."
     ]
   ],
   "notificados": [
@@ -49995,6 +50139,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-37",
       "Artículo 37. Derechos de las personas denunciantes."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
     ]
   ],
   "norte": [
@@ -54411,6 +54561,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title5",
+      "art-30",
+      "Artículo 30. Documentación, asesoramiento externo y aud"
     ]
   ],
   "nombrarse": [
@@ -56175,6 +56331,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Brecha digital."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-10",
+      "Artículo 10. Alfabetización mediática y digital."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-31",
+      "Artículo 31. Observatorio Asturiano de la Innovación."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title1",
+      "art-3",
+      "Artículo 3. Cooperación."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenidos."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-95",
+      "Artículo 95. Infracciones muy graves."
     ]
   ],
   "nombro": [
@@ -56387,6 +56573,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-53",
       "Artículo 53. Deber de abstención."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-13",
+      "Artículo 13. Detección temprana de conflicto de interes"
     ]
   ],
   "nombrada": [
@@ -57889,6 +58081,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimiento de elaboración y aprobación "
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-16",
+      "Artículo 16. Reglamentación."
     ]
   ],
   "nominas": [
@@ -59583,6 +59781,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-70",
       "Artículo 70. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "notificarla": [
@@ -65307,6 +65511,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-15",
+      "Artículo 15. Aplicación de los principios de sostenibil"
     ]
   ],
   "novedad": [
@@ -65647,6 +65863,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-41",
+      "Artículo 41. Innovación."
     ]
   ],
   "nociones": [
@@ -65697,6 +65919,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-47",
       "Artículo 47. Gobierno abierto."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
     ]
   ],
   "normalizar": [
@@ -65861,6 +66089,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-22",
       "Artículo 22. Parcelas sobrantes."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-35",
+      "Artículo 35. Señalización."
     ]
   ],
   "notificarselo": [
@@ -66235,6 +66469,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-65",
       "Artículo 65. Pesca continental de carácter etnográfico."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-144",
+      "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-9",
+      "Artículo 9. Periodos y días hábiles de pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas específicas para las competiciones"
     ]
   ],
   "novatorios": [
@@ -66353,6 +66611,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-50",
+      "Artículo 50. Autorregulación y corregulación."
     ]
   ],
   "nox": [
@@ -66871,6 +67135,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-125",
       "Artículo 125. Entidad con competencias en desarrollo di"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-16",
+      "Artículo 16. Colaboración público-privada."
     ]
   ],
   "notificare": [
@@ -67159,6 +67435,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-106",
       "Artículo 106. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-7",
+      "Artículo 7. Agentes del Sistema Asturiano de Ciencia, T"
     ]
   ],
   "novedosa": [
@@ -68329,6 +68611,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-98",
       "Artículo 98. Coste efectivo de los servicios públicos l"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
     ]
   ],
   "novatorio": [
@@ -69327,6 +69615,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-92",
+      "Artículo 92. Responsabilidades en otros ámbitos."
     ]
   ],
   "notificandolas": [
@@ -69525,6 +69819,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "novilladas": [
@@ -69711,6 +70011,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitaciones y prohibiciones de fondeo."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitaciones."
     ]
   ],
   "normobarico": [
@@ -70681,6 +70987,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-88",
       "Artículo 88. Graduación de las sanciones."
+    ]
+  ],
+  "notificandoselas": [
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividad de comprobación y verificación."
     ]
   ]
 };

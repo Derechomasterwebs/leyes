@@ -4551,6 +4551,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-19",
       "Artículo 19. Derechos de las personas investigadas."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-181",
+      "Artículo 181. Inspección educativa."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-18",
+      "Artículo 18. Comisión de la Industria y los Espacios Pr"
     ]
   ],
   "ostentada": [
@@ -7593,6 +7605,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-25",
       "Artículo 25. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-93",
+      "Artículo 93. Sujetos responsables."
     ]
   ],
   "oscilara": [
@@ -9367,6 +9385,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-14",
       "Artículo 14. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia a través de Osakidetza-Servicio"
     ]
   ],
   "oseo": [
@@ -9975,6 +9999,48 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-88",
       "Artículo 88. Carrera profesional horizontal. Desarrollo"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-9",
+      "Artículo 9. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia a través de Osakidetza-Servicio"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de las personas trans."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-16",
+      "Artículo 16. Unidad Especializada de Atención a la Tran"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibición de la mutilación y modificació"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-21",
+      "Artículo 21. Estadísticas y tratamiento de datos."
     ]
   ],
   "osteomielitis": [

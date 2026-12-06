@@ -10327,6 +10327,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-45",
       "Artículo 45. Fomento de los estudios turísticos."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-5",
+      "Artículo 5. Buena fe ocupacional."
     ]
   ],
   "ocupaciones": [
@@ -15115,6 +15133,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-81",
       "Artículo 81. Medidas de publicidad."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2024-13825",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipología y régimen jurídico del personal d"
     ]
   ],
   "ocupe": [
@@ -18225,6 +18255,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-44",
       "Artículo 44. Traslados forzosos."
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title1",
+      "art-76",
+      "Artículo 76. Creación del Cuerpo Superior Facultativo d"
     ]
   ],
   "ocurra": [
@@ -26583,6 +26619,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-92",
       "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-7",
+      "Artículo 7. Familias monoparentales."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "occitano": [
@@ -27937,6 +28009,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-49",
+      "Artículo 49. Impulso de la innovación, tecnología e inv"
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de la igualdad efectiva y preven"
     ]
   ],
   "ocultos": [
@@ -28203,6 +28287,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-92",
       "Artículo 92. La comprobación material del gasto."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios de intervención en Áreas Patrimo"
     ]
   ],
   "ocasionalmente": [
@@ -29435,6 +29525,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-44",
       "Artículo 44. Concepto."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-91",
+      "Artículo 91. La iniciativa emblemática «Espacios produc"
     ]
   ],
   "ocasionan": [
@@ -30121,6 +30217,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-23",
       "Artículo 23. Alojamientos dotacionales."
+    ],
+    [
+      "BOE-A-2024-15000",
+      "title5",
+      "art-14",
+      "Artículo 14. Tratamiento de los distinguidos y límites "
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-6",
+      "Artículo 6. Memoria."
     ]
   ],
   "ocuparen": [
@@ -31315,6 +31423,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-22",
       "Artículo 22. Atención de urgencia."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-44",
+      "Artículo 44. El Registro de emergencias de protección c"
     ]
   ],
   "ocasionada": [
@@ -33233,6 +33353,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-16",
+      "Artículo 16. Declaración de emergencia integral."
     ]
   ],
   "ocean": [
@@ -34859,6 +34985,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-135",
       "Artículo 135. Infracciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "ocasionara": [
@@ -35257,6 +35389,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "ochoa": [
@@ -35611,6 +35749,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ocurriera": [
@@ -36315,6 +36459,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de los servicios meteorológicos, cli"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-89",
+      "Artículo 89. Destino del importe de las sanciones pecun"
     ]
   ],
   "oceanos": [
@@ -37271,6 +37421,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "oceanico": [
@@ -38337,6 +38493,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-33",
       "Artículo 33. El personal de la Sindicatura de Comptes."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-19",
+      "Artículo 19. Zona de unidades de convivencia."
     ]
   ],
   "ocultasen": [

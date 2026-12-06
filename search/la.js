@@ -6045,6 +6045,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-21",
+      "Artículo 21. Zona de servicios generales."
     ]
   ],
   "laboratorios": [
@@ -9445,6 +9451,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-44",
       "Artículo 44. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-110",
+      "Artículo 110. Protección de la salud reproductiva y de "
     ]
   ],
   "laborables": [
@@ -9921,6 +9933,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen de los servicios públicos portuari"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-15",
+      "Artículo 15. Servicio de guardia."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones en el ámbito comunitario."
     ]
   ],
   "laborable": [
@@ -10091,6 +10121,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-142",
+      "Artículo 142. Reglas generales para la aplicación de la"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-149",
+      "Artículo 149. Reglas generales para aplicación de las c"
     ]
   ],
   "labores": [
@@ -12137,6 +12179,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-57",
       "Artículo 57. Acuerdos abiertos."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-73",
+      "Artículo 73. Sanciones accesorias."
     ]
   ],
   "laboratorio": [
@@ -13529,6 +13583,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-161",
+      "Artículo 161. Salas de reposo y salas de lactancia."
     ]
   ],
   "laser": [
@@ -13591,6 +13651,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-68",
       "Artículo 68. Dispositivos auxiliares prohibidos."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-127",
+      "Artículo 127. Cuotas."
     ]
   ],
   "lana": [
@@ -14695,6 +14761,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-37",
+      "Artículo 37. Cerramientos laterales de los caminos."
     ]
   ],
   "laicos": [
@@ -14885,6 +14957,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de relaciones familiares y si"
     ]
   ],
   "lamina": [
@@ -15133,6 +15211,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-64",
       "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lateral": [
@@ -17213,6 +17297,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-5",
+      "Artículo 5. Zona de protección."
     ]
   ],
   "lapso": [
@@ -17693,6 +17783,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-145",
       "Artículo 145. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title6",
+      "art-47",
+      "Artículo 47. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "laboratoriales": [
@@ -17749,6 +17845,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-143",
       "Artículo 143. Facultades inspectoras."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "laurel": [
@@ -18757,6 +18859,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title13",
       "art-178",
       "Artículo 178. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-112",
+      "Artículo 112. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-118",
+      "Artículo 118. Cuotas de la tasa por controles sanitario"
     ]
   ],
   "largos": [
@@ -18891,6 +19005,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-140",
       "Artículo 140. Actuación directa o a través de una socie"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-31",
+      "Artículo 31. Ecodesarrollo industrial de los espacios p"
     ]
   ],
   "latentes": [
@@ -19719,6 +19839,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-31",
       "Artículo 31. Devengo."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lavaderos": [
@@ -20377,6 +20503,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-88",
       "Artículo 88. Prevención y lucha contra la contaminación"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "langostinos": [
@@ -20543,6 +20675,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lazaretos": [
@@ -20757,6 +20895,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-23",
+      "Artículo 23. Movilidad sostenible y accesibilidad a los"
     ]
   ],
   "lanar": [
@@ -21763,6 +21907,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-61",
       "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "laude": [
@@ -22603,6 +22753,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-10",
       "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-21",
+      "Artículo 21. Zona de servicios generales."
     ]
   ],
   "last": [
@@ -23487,6 +23643,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-9",
       "Artículo 9. Escalas y especialidades de los cuerpos de "
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-21",
+      "Artículo 21. Zona de servicios generales."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-33",
+      "Artículo 33. Profesionales de servicios generales."
     ]
   ],
   "lavable": [
@@ -23799,6 +23967,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-70",
       "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-119",
+      "Artículo 119. Deducciones."
     ]
   ],
   "latiguillos": [
@@ -24851,6 +25031,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-19",
+      "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-23",
+      "Artículo 23. Características básicas de los centros de "
     ]
   ],
   "lavadora": [
@@ -26171,6 +26363,22 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "labrada": [
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación, recuperación posesoria, deli"
+    ]
+  ],
+  "largadas": [
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-9",
+      "Artículo 9. Artes prohibidas."
     ]
   ]
 };

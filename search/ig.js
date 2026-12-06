@@ -4399,6 +4399,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-34",
+      "Artículo 34. Imagen pública igualitaria."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-71",
+      "Artículo 71. Deporte."
     ]
   ],
   "iglesia": [
@@ -5025,6 +5037,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Colaboración de la Iglesia Católica."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title1",
+      "art-10",
+      "Artículo 10. Cooperación con la Iglesia católica y otra"
     ]
   ],
   "ignorancia": [
@@ -5557,6 +5575,66 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-61",
       "Artículo 61. Los medios de comunicación social."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-13",
+      "Artículo 13. Principio de respeto de la dignidad humana"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-34",
+      "Artículo 34. Imagen pública igualitaria."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-54",
+      "Artículo 54. Corporación Radio y Televisión de Galicia."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-56",
+      "Artículo 56. Medios de comunicación participados y subv"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-57",
+      "Artículo 57. Medios de comunicación privados."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-58",
+      "Artículo 58. Formación en igualdad."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-65",
+      "Artículo 65. Principios generales de la actuación públi"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-96",
+      "Artículo 96. Medidas de bienestar laboral."
     ]
   ],
   "igc": [
@@ -6739,6 +6817,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-28",
       "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "igualitarias": [
@@ -6849,6 +6933,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-26",
       "Artículo 26. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title4",
+      "art-13",
+      "Artículo 13. Comunicación y difusión."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-41",
+      "Artículo 41. El currículo educativo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-63",
+      "Artículo 63. Políticas de turismo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-71",
+      "Artículo 71. Deporte."
     ]
   ],
   "igps": [

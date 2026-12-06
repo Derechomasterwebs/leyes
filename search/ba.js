@@ -8211,6 +8211,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-19",
+      "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-10",
+      "Artículo 10. Pesca desde embarcación u otros sistemas d"
     ]
   ],
   "balizadas": [
@@ -26319,6 +26331,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-17",
       "Artículo 17. Accesibilidad en el transporte de personas"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title8",
+      "art-54",
+      "Artículo 54. Acciones prioritarias."
     ]
   ],
   "basa": [
@@ -28919,6 +28943,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-165",
       "Artículo 165. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-21",
+      "Artículo 21. Hecho imponible."
     ]
   ],
   "bancarias": [
@@ -31499,6 +31529,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-66",
+      "Artículo 66. Requisitos para la declaración de proyecto"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-33",
+      "Artículo 33. Seguimiento y control de la fauna piscícol"
     ]
   ],
   "bastantes": [
@@ -33187,6 +33229,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-86",
       "Artículo 86. Utilización de sistemas de inteligencia ar"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-20",
+      "Artículo 20. Significado de la transversalidad y criter"
     ]
   ],
   "bandas": [
@@ -36811,6 +36859,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de los grupos de clasificación de "
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-138",
+      "Artículo 138. Cuotas."
     ]
   ],
   "bachillerato": [
@@ -39219,6 +39273,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-129",
       "Artículo 129. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-144",
+      "Artículo 144. Contenido de los programas municipales de"
     ]
   ],
   "barrio": [
@@ -41147,6 +41213,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-22",
       "Artículo 22. Personas transexuales. Medidas en el ámbit"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-23",
+      "Artículo 23. Características básicas de los centros de "
     ]
   ],
   "basicamente": [
@@ -42089,6 +42167,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-171",
       "Artículo 171. Deducciones."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
     ]
   ],
   "bateas": [
@@ -42999,6 +43083,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5",
       "Artículo 5. Forma de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2024-13825",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipología y régimen jurídico del personal d"
     ]
   ],
   "baterias": [
@@ -43547,6 +43637,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-44",
+      "Artículo 44. Mejora de la gestión de residuos de vehícu"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-25",
+      "Artículo 25. Cadena de valor del transporte y la movili"
     ]
   ],
   "bajada": [
@@ -44373,6 +44481,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-51",
       "Artículo 51. Definición."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-35",
+      "Artículo 35. Prevención y recogida de basuras marinas."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-36",
+      "Artículo 36. Concienciación y formación sobre prevenció"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-45",
+      "Artículo 45. Objetivos de reducción de plásticos y enva"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-34",
+      "Artículo 34. Responsabilidad en casos de abandonos inco"
     ]
   ],
   "basilea": [
@@ -44695,6 +44833,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-42",
       "Artículo 42. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-51",
+      "Artículo 51. Sistema de financiación."
     ]
   ],
   "basando": [
@@ -45163,6 +45307,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-23",
+      "Artículo 23. Movilidad sostenible y accesibilidad a los"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-33",
+      "Artículo 33. Proyectos de relocalización industrial y r"
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipos de voluntariado."
     ]
   ],
   "basar": [
@@ -46333,6 +46495,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-74",
       "Artículo 74. Medidas para garantizar la seguridad en lo"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-34",
+      "Artículo 34. Medidas de conservación, protección y recu"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-83",
+      "Artículo 83. Apercibimiento y sanción de multa."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-84",
+      "Artículo 84. Sanciones y grados."
     ]
   ],
   "baremada": [
@@ -47083,6 +47269,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-68",
       "Artículo 68. Vertidos."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-35",
+      "Artículo 35. Prevención y recogida de basuras marinas."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-36",
+      "Artículo 36. Concienciación y formación sobre prevenció"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-37",
+      "Artículo 37. Incentivos a la prevención y recogida de b"
     ]
   ],
   "bastare": [
@@ -47743,6 +47947,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-37",
       "Artículo 37. Requisitos específicos de las entidades be"
+    ],
+    [
+      "BOE-A-2024-8368",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "ballesteros": [
@@ -50367,6 +50577,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-207",
       "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-73",
+      "Artículo 73. Sanciones accesorias."
     ]
   ],
   "banistas": [
@@ -51331,6 +51553,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-26",
       "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-60",
+      "Artículo 60. Planificación de medidas de circularidad e"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-26",
+      "Artículo 26. Cadena de valor del agua."
     ]
   ],
   "barbadun": [
@@ -51757,6 +51991,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-70",
       "Artículo 70. Adición de un capítulo IX al título XIV de"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-6",
+      "Artículo 6. Vehículos de alquiler."
     ]
   ],
   "bajadas": [
@@ -51933,6 +52179,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "barra": [
@@ -52443,6 +52695,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-39",
       "Artículo 39. Condiciones generales de las edificaciones"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-38",
+      "Artículo 38. Conservación de los márgenes y paredes de "
     ]
   ],
   "barbara": [
@@ -52789,6 +53047,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-112",
       "Artículo 112. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "balizaje": [
@@ -55067,6 +55331,32 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ]
+  ],
+  "bauhaus": [
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-7",
+      "Artículo 7. Oficinas locales de espacios productivos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Gabinete Técnico de Espacios "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes específicos de actuación."
     ]
   ]
 };

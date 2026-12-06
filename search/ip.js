@@ -1221,6 +1221,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-14",
       "Artículo 14. Cuantía máxima y mínima de la prestación."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-7",
+      "Artículo 7. Familias monoparentales."
     ]
   ],
   "ipeem": [
@@ -1279,6 +1285,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-3",
       "Artículo 3. Estimación de las emisiones de los años 200"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-7",
+      "Artículo 7. Comité Científico en materia de Transición "
     ]
   ],
   "ipso": [

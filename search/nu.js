@@ -4613,6 +4613,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-21",
+      "Artículo 21. Plataforma audiovisual valenciana."
     ]
   ],
   "numeracion": [
@@ -7261,6 +7267,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-134",
       "Artículo 134. Constitución y composición de las mesas d"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-118",
+      "Artículo 118. Escuelas Oficiales de Idiomas."
     ]
   ],
   "nulo": [
@@ -17757,6 +17769,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-16",
       "Artículo 16. Plazos."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-85",
+      "Artículo 85. Aprendizajes."
     ]
   ],
   "nupcias": [
@@ -18691,6 +18709,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-57",
+      "Artículo 57. Coordinación con otros planes de investiga"
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "nucleares": [
@@ -20299,6 +20335,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-120-bis",
       "Artículo 120 bis. Procedimiento de gestión presupuestar"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de circularidad en la contratación"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-34",
+      "Artículo 34. Fin de la condición de residuo."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-37",
+      "Artículo 37. Incentivos a la prevención y recogida de b"
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "nutren": [
@@ -20885,6 +20951,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-62",
       "Artículo 62. Responsabilidad por los daños que causan l"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title4",
+      "art-12",
+      "Artículo 12. Fondos para la sostenibilidad."
     ]
   ],
   "nuda": [
@@ -22945,6 +23017,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-46",
       "Artículo 46. Marca de Excelencia en Igualdad."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-104",
+      "Artículo 104. Oferta de formación profesional."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2024-20163",
+      "title1",
+      "art-2",
+      "Artículo 2. Derechos de las víctimas y sus familiares."
     ]
   ],
   "nube": [
@@ -23605,6 +23701,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-37",
       "Artículo 37. El aprovechamiento circular de recursos y "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-50",
+      "Artículo 50. Objeto."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-55",
+      "Artículo 55. Recuperación de nutrientes."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-26",
+      "Artículo 26. Cadena de valor del agua."
     ]
   ],
   "numera": [
@@ -25035,6 +25155,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2024-20163",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "numeraciones": [
@@ -25467,6 +25605,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-67",
+      "Artículo 67. Objetivos y obligaciones."
     ]
   ],
   "nutritivas": [

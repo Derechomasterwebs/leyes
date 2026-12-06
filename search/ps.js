@@ -1329,6 +1329,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-122",
       "Artículo 122. Permiso por adopción, guarda con fines de"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "psicologica": [
@@ -4869,6 +4875,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y reconocimiento previos y "
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title4",
+      "art-26",
+      "Artículo 26. Violencia en el ámbito familiar."
     ]
   ],
   "psiquicamente": [
@@ -5311,6 +5329,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-69",
       "Artículo 69. Derecho a la protección efectiva."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-107",
+      "Artículo 107. Integración del principio de igualdad en "
     ]
   ],
   "psiquicas": [
@@ -5919,6 +5943,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-70",
       "Artículo 70. Centros de atención y asistencia psicológi"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantía de igualdad efectiva."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-66",
+      "Artículo 66. El derecho y el deber de convivencia."
     ]
   ],
   "psiquicos": [
@@ -6455,6 +6491,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title4",
+      "art-22",
+      "Artículo 22. Atención profesional a la persona con enfe"
     ]
   ],
   "psicotecnicas": [
@@ -6869,6 +6911,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-23",
+      "Artículo 23. Prevención, detección y atención temprana."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-84",
+      "Artículo 84. Objeto y organización."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-91",
+      "Artículo 91. Objeto y organización de la etapa."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-35",
+      "Artículo 35. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-36",
+      "Artículo 36. Protocolo de atención a las realidades tra"
     ]
   ],
   "psicofisica": [
@@ -8705,6 +8777,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas en el ámbito de la salud integral,"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "psicosocial": [
@@ -9217,6 +9301,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-57",
       "Artículo 57. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-31",
+      "Artículo 31. Profesionales técnicos en los centros."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "psicofisico": [
@@ -9581,6 +9683,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-58",
       "Artículo 58. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-50",
+      "Artículo 50. Autorregulación y corregulación."
     ]
   ],
   "psicotropicos": [
@@ -9739,6 +9847,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención libre de restricciones."
     ]
   ],
   "psicologicas": [
@@ -10101,6 +10215,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia a través de Osakidetza-Servicio"
     ]
   ],
   "psicopedagogia": [
@@ -10231,6 +10351,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-60",
       "Artículo 60. Funciones del personal docente."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso al patrimonio cultural."
     ]
   ],
   "psicologia": [
@@ -10647,6 +10773,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-70",
       "Artículo 70. Centros de atención y asistencia psicológi"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-35",
+      "Artículo 35. Formación de los profesionales."
     ]
   ],
   "psicofarmacos": [
@@ -11003,6 +11135,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-18",
       "Artículo 18. Segundo nivel."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-32",
+      "Artículo 32. Profesionales de atención directa en los c"
     ]
   ],
   "psicopedagogico": [
@@ -11059,6 +11197,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-20",
       "Artículo 20. Beneficiarios, prestación y procedimiento."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-178",
+      "Artículo 178. Distritos Educativos"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-179",
+      "Artículo 179. Asesoramiento psicopedagógico."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-35",
+      "Artículo 35. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-36",
+      "Artículo 36. Protocolo de atención a las realidades tra"
     ]
   ],
   "psicoterapia": [
@@ -11207,6 +11369,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-9",
       "Artículo 9. Escalas y especialidades de los cuerpos de "
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "psicotropos": [
@@ -11425,6 +11599,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-22",
       "Artículo 22. Derechos y deberes de los farmacéuticos."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones."
     ]
   ],
   "psitacidas": [
@@ -12527,6 +12713,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-21",
       "Artículo 21. Actuaciones en materia de identidad de gén"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-35",
+      "Artículo 35. Actuaciones en el ámbito educativo."
     ]
   ],
   "psicomedicas": [

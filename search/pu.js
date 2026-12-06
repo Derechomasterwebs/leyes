@@ -21299,6 +21299,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "puro": [
@@ -22353,6 +22359,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-33",
       "Artículo 33. Deportistas profesionales."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-29",
+      "Artículo 29. Estatuto personal."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-37",
+      "Artículo 37. Estatuto personal."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección, nombramiento y mandato."
     ]
   ],
   "publicara": [
@@ -29417,6 +29441,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-81",
       "Artículo 81. Medidas de publicidad."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title2",
+      "art-10",
+      "Artículo 10. Fomento del consumo."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-50",
+      "Artículo 50. Autorregulación y corregulación."
     ]
   ],
   "pura": [
@@ -32017,6 +32053,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-53",
       "Artículo 53. Derechos de las trabajadoras."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-9",
+      "Artículo 9. Tipificación de las conductas que perturban"
     ]
   ],
   "publicandose": [
@@ -32463,6 +32505,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-42",
       "Artículo 42. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-38",
+      "Artículo 38. Arrecifes artificiales."
     ]
   ],
   "publicaciones": [
@@ -36185,6 +36233,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-192",
+      "Artículo 192. Portugal e Iberoamérica."
     ]
   ],
   "pueblo": [
@@ -40343,6 +40397,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-48",
       "Artículo 48. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-85",
+      "Artículo 85. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-80",
+      "Artículo 80. Mujeres refugiadas o solicitantes de prote"
     ]
   ],
   "publicandolos": [
@@ -41231,6 +41297,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "publicitarios": [
@@ -42717,6 +42795,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-16",
       "Artículo 16. Prácticas comerciales agresivas."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title4",
+      "art-31",
+      "Artículo 31. Financiación."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-94",
+      "Artículo 94. La vigilancia y el control."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-104",
+      "Artículo 104. Medidas para promover la participación de"
     ]
   ],
   "puros": [
@@ -46781,6 +46877,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-36",
       "Artículo 36. Régimen financiero."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-76",
+      "Artículo 76. Deberes de los interesados."
     ]
   ],
   "publiquen": [
@@ -47455,6 +47557,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-21",
       "Artículo 21. Tipos de vivienda de protección pública."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-60",
+      "Artículo 60. Valorización y transferencia del conocimie"
     ]
   ],
   "pudo": [
@@ -47865,6 +47973,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-24",
       "Artículo 24. Prescripción de los derechos."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-90",
+      "Artículo 90. Prescripción de infracciones y sanciones."
     ]
   ],
   "puso": [
@@ -48775,6 +48889,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos de la madre."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-36",
+      "Artículo 36. Actuaciones específicas en materia de salu"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-39",
+      "Artículo 39. Prestación de servicios obstétricos y gine"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-40",
+      "Artículo 40. Redes de apoyo a la mujer embarazada."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-110",
+      "Artículo 110. Protección de la salud reproductiva y de "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-154",
+      "Artículo 154. Coincidencia de la fecha del examen con e"
     ]
   ],
   "puntales": [
@@ -49687,6 +49831,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-17",
       "Artículo 17.Trámites, documentación y plazos de la eval"
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones para la garantía y el restablec"
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title4",
+      "art-13",
+      "Artículo 13. Diseño de la red y capacidad de las instal"
     ]
   ],
   "publiciten": [
@@ -49973,6 +50129,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-79",
+      "Artículo 79. Servicio de atención de llamadas de urgenc"
     ]
   ],
   "publicandolas": [
@@ -50297,6 +50459,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-7",
       "Artículo 7. Requisitos de las donaciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-46",
+      "Artículo 46. Reservas Genéticas."
     ]
   ],
   "puntualmente": [
@@ -50881,6 +51049,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-62",
       "Artículo 62. Competencias."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-46",
+      "Artículo 46. Deberes."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-19",
+      "Artículo 19. Los municipios de Aragón."
     ]
   ],
   "puntuaciones": [
@@ -52379,6 +52559,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "puno": [
@@ -52445,6 +52631,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
     ]
   ],
   "puntilleros": [
@@ -53097,6 +53289,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-19",
       "Artículo 19. Menores de edad."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-12",
+      "Artículo 12. Guía sanitaria."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "purines": [
@@ -53315,6 +53519,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades agrícolas, ganaderas, forestal"
     ]
   ],
   "publicitarlos": [
@@ -53659,6 +53869,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-94",
+      "Artículo 94. Sujetos responsables por llamadas al númer"
     ]
   ],
   "pulverizada": [
@@ -54649,6 +54865,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-15",
       "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-40",
+      "Artículo 40. Calidad en los centros de carácter residen"
     ]
   ],
   "puntuable": [

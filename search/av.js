@@ -4063,6 +4063,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de la condición de m"
     ]
   ],
   "avocacion": [
@@ -4947,6 +4953,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-107-bis",
       "Artículo 107 bis. Información al Parlamento de Andalucí"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-36",
+      "Artículo 36. Adquisición de medicamentos."
     ]
   ],
   "avalados": [
@@ -5799,6 +5811,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-26",
       "Artículo 26. Presentación y proclamación de candidatura"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-38",
+      "Artículo 38. Circulación interna de medicamentos."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-42",
+      "Artículo 42. Depósitos de medicamentos de centros penit"
     ]
   ],
   "avalar": [
@@ -6451,6 +6475,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-14-septies",
       "Artículo 14 septies. Deducción por gastos de formación "
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes específicos de actuación."
     ]
   ],
   "avalista": [
@@ -10647,6 +10683,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-10",
       "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-118",
+      "Artículo 118. Escuelas Oficiales de Idiomas."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-138",
+      "Artículo 138. Cuotas."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-80",
+      "Artículo 80. La actuación ante emergencias."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "avanzar": [
@@ -11417,6 +11483,96 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-68",
       "Artículo 68. Prevención."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-65",
+      "Artículo 65. Corresponsabilidad en la educación."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-15",
+      "Artículo 15. Aplicación de los principios de sostenibil"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-29",
+      "Artículo 29. Gestión circular de los residuos municipal"
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title3",
+      "art-29",
+      "Artículo 29. Plan Estratégico del Voluntariado en Canta"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title6",
+      "art-25",
+      "Artículo 25. Plan del Voluntariado de la Comunitat Vale"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-20",
+      "Artículo 20. Directrices generales de la transición ene"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-24",
+      "Artículo 24. Directrices en energías renovables."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-33",
+      "Artículo 33. Descarbonización de procesos industriales."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-34",
+      "Artículo 34. Actividades de comercio, turismo y resto d"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-47",
+      "Artículo 47. Sector agroforestal, ganadero y pesquero."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-48",
+      "Artículo 48. Actividades industriales, de comercio, tur"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-52",
+      "Artículo 52. Fomento del conocimiento y la educación."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyos durante la atención educativa."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-50",
+      "Artículo 50. Universidades públicas de Galicia."
     ]
   ],
   "averiguacion": [
@@ -12115,6 +12271,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title12",
       "art-192",
       "Artículo 192. Infracciones por obstrucción a la inspecc"
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title2",
+      "art-88",
+      "Artículo 88. Sanciones."
     ]
   ],
   "avenidas": [
@@ -13879,6 +14041,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-106",
       "Artículo 106. Marco gallego de competencias digitales."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title6",
+      "art-77",
+      "Artículo 77. Centro de Innovación Digital de Economía C"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-4",
+      "Artículo 4. Declaración de PIER."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-16",
+      "Artículo 16. Unidad Especializada de Atención a la Tran"
     ]
   ],
   "avisar": [
@@ -18357,6 +18549,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades de intervención social y activi"
     ]
   ],
   "avalado": [
@@ -18689,6 +18887,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-125",
       "Artículo 125. Limitación de riesgos."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-84",
+      "Artículo 84. Exenciones y bonificaciones."
     ]
   ],
   "avise": [
@@ -18813,6 +19017,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-7",
       "Artículo 7. Medidas de promoción del Tercer Sector de A"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación de las entidades de"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title2",
+      "art-6",
+      "Artículo 6. Fomento de la transformación y comercializa"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title4",
+      "art-20",
+      "Artículo 20. Fomento de la transformación y comercializ"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "avituallarse": [
@@ -19355,6 +19583,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-10",
       "Artículo 10. Escalas y especialidades de los cuerpos de"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-25",
+      "Artículo 25. Cadena de valor del transporte y la movili"
     ]
   ],
   "avisara": [
@@ -20079,6 +20313,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-69",
       "Artículo 69. Pago de las muestras."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-46",
+      "Artículo 46. Reservas Genéticas."
     ]
   ],
   "avd": [
@@ -20753,6 +20993,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-63",
       "Artículo 63. Participación social de las mujeres."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-6",
+      "Artículo 6. Empoderamiento."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-41",
+      "Artículo 41. Innovación."
     ]
   ],
   "avisador": [
@@ -20823,6 +21081,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "aviares": [
@@ -20955,6 +21219,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-35",
       "Artículo 35. Régimen general."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title3",
+      "art-10",
+      "Artículo 10. Planes generales de inversión."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-21",
+      "Artículo 21. Medidas de protección de la avifauna."
     ]
   ],
   "aviar": [
@@ -21499,6 +21775,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "averigua": [
@@ -21529,6 +21811,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-6",
       "Artículo 6. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia a través de Osakidetza-Servicio"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "avalador": [
@@ -21819,6 +22113,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los estados de gastos e ingre"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-40",
+      "Artículo 40. Efectos de la adhesión a la iniciativa Red"
     ]
   ],
   "aventuren": [

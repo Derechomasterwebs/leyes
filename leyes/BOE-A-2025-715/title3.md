@@ -1,0 +1,4 @@
+<!-- ART:art-7 -->
+# Artículo 7. Ayuda para favorecer el relevo generacional mediante la cooperación para la sucesión en las explotaciones agrarias y ganaderas.
+
+El departamento competente en materia de agricultura, ganadería, pesca, alimentación y desarrollo rural debe incluir una dotación en su presupuesto para habilitar una línea de ayuda que incentive la cooperación para la sucesión en las explotaciones agrarias y ganaderas con la cesión de la explotación a jóvenes que quieran dedicarse a la actividad agraria y ganadera, que permita a las personas jubiladas o que están a punto de jubilarse obtener una compensación por ceder la explotación a los jóvenes que quieran incorporarse a la actividad o que se hayan incorporado a ella en los últimos cinco años, de forma que lo hagan en una explotación que está funcionando y que puedan consolidar su dimensión.

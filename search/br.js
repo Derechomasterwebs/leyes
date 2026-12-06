@@ -1873,6 +1873,156 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-39",
       "Artículo 39. Calidad en el empleo."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-43",
+      "Artículo 43. Fondos circulares de conectividad digital."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-6",
+      "Artículo 6. Transversalidad."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración, cooperación y coordinación."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-8",
+      "Artículo 8. Estadísticas, estudios y proyectos."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-10",
+      "Artículo 10. Planificación autonómica, insular y local."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-11",
+      "Artículo 11. Órgano de seguimiento de las medidas."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-12",
+      "Artículo 12. Participación y asesoramiento."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-24",
+      "Artículo 24. Transparencia retributiva en el ámbito pri"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-6",
+      "Artículo 6. Enfoque e implantación efectiva de la persp"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-6",
+      "Artículo 6. Empoderamiento."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title3",
+      "art-9",
+      "Artículo 9. Procesos de cambio en el ámbito laboral y e"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title5",
+      "art-18",
+      "Artículo 18. Tecnologías de la información y sociedad d"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title6",
+      "art-19",
+      "Artículo 19. Objetivos."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-54",
+      "Artículo 54. Sensibilización e información pública."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-20",
+      "Artículo 20. Significado de la transversalidad y criter"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-66",
+      "Artículo 66. La perspectiva de género en las políticas "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-67",
+      "Artículo 67. Empleo y trabajo digital con perspectiva d"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-75",
+      "Artículo 75. Mujeres mayores."
     ]
   ],
   "breve": [
@@ -5363,6 +5513,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-87",
       "Artículo 87. Base imponible."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-66",
+      "Artículo 66. Incentivación de la explotación de los res"
     ]
   ],
   "bruta": [
@@ -6711,6 +6873,48 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-63",
       "Artículo 63. Participación social de las mujeres."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-19",
+      "Artículo 19. Programas de innovación."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-21",
+      "Artículo 21. Transparencia retributiva en el ámbito púb"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-24",
+      "Artículo 24. Transparencia retributiva en el ámbito pri"
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title4",
+      "art-12",
+      "Artículo 12. Estudios, estadísticas e informes."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title6",
+      "art-21",
+      "Artículo 21. Acceso al crédito."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-23",
+      "Artículo 23. Enfoque de género en el proyecto de ley de"
     ]
   ],
   "brinden": [
@@ -7149,6 +7353,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-33",
       "Artículo 33. Artes menores de anzuelo."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "brillante": [
@@ -7473,6 +7683,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-45",
+      "Artículo 45. Derechos."
     ]
   ],
   "brea": [
@@ -9953,6 +10169,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ]
+  ],
+  "brandys": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
+    ]
+  ],
+  "brokeres": [
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-4",
+      "Artículo 4. Establecimientos, servicios y depósitos far"
+    ]
+  ],
+  "bromatologia": [
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones."
     ]
   ]
 };

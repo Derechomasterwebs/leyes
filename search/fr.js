@@ -3393,6 +3393,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-43",
+      "Artículo 43. Desembarque."
     ]
   ],
   "frondosas": [
@@ -4749,6 +4755,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-64",
       "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-44",
+      "Artículo 44. Control técnico y sanitario de los product"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-46",
+      "Artículo 46. Primera venta."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-48",
+      "Artículo 48. Acreditación del producto."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
     ]
   ],
   "frontera": [
@@ -8549,6 +8579,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-189",
       "Artículo 189. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title2",
+      "art-88",
+      "Artículo 88. Sanciones."
     ]
   ],
   "francas": [
@@ -11825,6 +11861,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-20",
       "Artículo 20. Información sobre contratación pública."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-32",
+      "Artículo 32. Servicios de farmacia de atención primaria"
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-11",
+      "Artículo 11. Protocolos de fomento de la integridad."
     ]
   ],
   "francesa": [
@@ -16711,6 +16759,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-73",
       "Artículo 73. Concepto de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-71",
+      "Artículo 71. Clasificación de «Los Caminos a Santiago»."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-72",
+      "Artículo 72. Régimen de protección de «Los Caminos a Sa"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-73",
+      "Artículo 73. Gestión del Sistema de Patrimonio Cultural"
     ]
   ],
   "fronteras": [
@@ -19073,6 +19139,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "fraccionados": [
@@ -21433,6 +21505,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-12",
       "Artículo 12. Base imponible."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-13",
+      "Artículo 13. Horario de atención al público."
     ]
   ],
   "frustrar": [
@@ -22789,6 +22867,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-16",
       "Artículo 16. Pago."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-38",
+      "Artículo 38. Circulación interna de medicamentos."
     ]
   ],
   "fraccionamientos": [
@@ -23363,6 +23447,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-56",
       "Artículo 56. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones."
     ]
   ],
   "fracaso": [
@@ -23485,6 +23581,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención libre de restricciones."
     ]
   ],
   "framework": [
@@ -23555,6 +23657,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-10",
       "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-21",
+      "Artículo 21. Zona de servicios generales."
     ]
   ],
   "frigorificos": [
@@ -24021,6 +24129,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
     ]
   ],
   "frenado": [
@@ -25299,6 +25413,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-5",
+      "Artículo 5. Las redes del Tercer Sector Social."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-34",
+      "Artículo 34. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fracturacion": [
@@ -26753,6 +26891,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-65",
       "Artículo 65. Bonificaciones en tasas por ocupación priv"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-112",
+      "Artículo 112. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "frustracion": [
@@ -27611,6 +27761,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-64",
       "Artículo 64. Operaciones de crédito a largo plazo."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-156",
+      "Artículo 156. Devengo y pago."
     ]
   ],
   "frasco": [
@@ -27877,6 +28033,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-22",
       "Artículo 22. Otra información de interés general a publ"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-30",
+      "Artículo 30. Alumnado con dificultades de asistencia re"
     ]
   ],
   "fraccionandose": [
@@ -28363,6 +28525,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "franquista": [
@@ -30071,6 +30239,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-55",
       "Artículo 55. Gestión de la demanda."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-99",
+      "Artículo 99. Medidas especiales para integrar la perspe"
     ]
   ],
   "franquearlas": [
@@ -32099,6 +32273,28 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-24",
       "Artículo 24. Obligaciones de los usuarios."
+    ]
+  ],
+  "fruticultura": [
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-66",
+      "Artículo 66. Cuotas."
+    ]
+  ],
+  "fregadero": [
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-19",
+      "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-23",
+      "Artículo 23. Características básicas de los centros de "
     ]
   ]
 };

@@ -4215,6 +4215,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-34",
       "Artículo 34. Limitaciones a la participación en el proc"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección de la lengua base."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-9",
+      "Artículo 9. Elección de la lengua base."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de las personas trans."
     ]
   ],
   "ofrecer": [
@@ -15653,6 +15671,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-54",
       "Artículo 54. El alojamiento en habitaciones de vivienda"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-114",
+      "Artículo 114. Enseñanzas artísticas superiores."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-118",
+      "Artículo 118. Escuelas Oficiales de Idiomas."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-126",
+      "Artículo 126. Centros de educación de personas adultas."
     ]
   ],
   "ofrecido": [
@@ -16743,6 +16779,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-15",
       "Artículo 15. Conductas gravemente perjudiciales para la"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-9",
+      "Artículo 9. Tipificación de las conductas que perturban"
     ]
   ],
   "ofrezca": [
@@ -18493,6 +18535,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-45",
       "Artículo 45. Tipo de gravamen reducido para determinada"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-15",
+      "Artículo 15. Deberes."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-26",
+      "Artículo 26. Obligaciones de la entidad titular del cen"
     ]
   ],
   "ofrecen": [
@@ -21671,6 +21725,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-12",
       "Artículo 12. Educación."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho al consentimiento por representaci"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-53",
+      "Artículo 53. Planes de formación."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-102",
+      "Artículo 102. Medidas de formación para fomentar la imp"
     ]
   ],
   "ofreciera": [
@@ -23185,6 +23257,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-75",
       "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-166",
+      "Artículo 166. Cuotas."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title6",
+      "art-54",
+      "Artículo 54. Dispensación de medicamentos veterinarios."
     ]
   ],
   "oferte": [
@@ -23755,6 +23857,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-41",
       "Artículo 41. Procedimiento de adjudicación de nuevas of"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title5",
+      "art-21",
+      "Artículo 21. Formación y capacitación."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title5",
+      "art-22",
+      "Artículo 22. Asesoramiento."
     ]
   ],
   "ofendido": [
@@ -24307,6 +24421,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-54",
       "Artículo 54. El alojamiento en habitaciones de vivienda"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-104",
+      "Artículo 104. Oferta de formación profesional."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-125",
+      "Artículo 125. Modalidades."
     ]
   ],
   "oficios": [
@@ -24981,6 +25107,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-69",
       "Artículo 69. Patrimonio Etnográfico."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de la condición de m"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-9",
+      "Artículo 9. Puntos de especial interés artesanal."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title5",
+      "art-13",
+      "Artículo 13. Fundación Pública Artesanía de Galicia."
     ]
   ],
   "ofimaticos": [
@@ -26301,6 +26445,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración en la provisión de servicios "
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-49",
+      "Artículo 49. Impulso de la innovación, tecnología e inv"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-2",
+      "Artículo 2. Modelo de atención."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-13",
+      "Artículo 13. Apoyo a transiciones vitales profundas y d"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title3",
+      "art-10",
+      "Artículo 10. Marca Artesanía de Galicia."
     ]
   ],
   "ofrecerla": [
@@ -26569,6 +26755,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-127",
       "Artículo 127. Programas para la adquisición de competen"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-7",
+      "Artículo 7. Educación Secundaria Obligatoria y Bachille"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-12",
+      "Artículo 12. Educación Secundaria Obligatoria y Bachill"
     ]
   ],
   "ofrecerles": [
@@ -26963,6 +27161,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-6",
+      "Artículo 6. Acoso por razón de sexo y acoso sexual."
     ]
   ],
   "off": [

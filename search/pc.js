@@ -81,6 +81,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-58",
+      "Artículo 58. Materiales naturales procedentes de la ind"
     ]
   ],
   "pco2l": [
@@ -599,6 +605,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "pcm": [

@@ -7759,6 +7759,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-28",
       "Artículo 28. Señalización, publicidad y promoción de la"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
     ]
   ],
   "usando": [
@@ -9057,6 +9063,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-127",
       "Artículo 127. Identificación de los productos agrarios "
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-30",
+      "Artículo 30. Uso general."
     ]
   ],
   "usaran": [
@@ -10569,6 +10581,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "usufructuario": [
@@ -12095,6 +12113,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-50",
       "Artículo 50. Contenido mínimo del acto de otorgamiento."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-34",
+      "Artículo 34. Fin de la condición de residuo."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title5",
+      "art-16",
+      "Artículo 16. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-36",
+      "Artículo 36. Fin de la condición de residuo."
     ]
   ],
   "usual": [
@@ -12685,6 +12721,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "usa": [
@@ -14415,6 +14457,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-182",
       "Artículo 182. Infracciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación, recuperación posesoria, deli"
     ]
   ],
   "usurpados": [
@@ -14913,6 +14961,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-76",
       "Artículo 76. Daños en el dominio público."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación, recuperación posesoria, deli"
     ]
   ],
   "usucapir": [
@@ -15137,6 +15191,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-70",
       "Artículo 70. Competencia para acordar el desahucio."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación, recuperación posesoria, deli"
     ]
   ],
   "usucapido": [

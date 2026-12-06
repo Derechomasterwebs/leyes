@@ -3606,5 +3606,13 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "art-3",
       "Artículo 3. Obligaciones de información y confidenciali"
     ]
+  ],
+  "ucocal": [
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-20",
+      "Artículo 20. Las comarcas de Aragón."
+    ]
   ]
 };

@@ -1849,6 +1849,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-61",
+      "Artículo 61. Técnicas de drenaje sostenibles."
     ]
   ],
   "dragados": [
@@ -2425,6 +2431,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuota."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-111",
+      "Artículo 111. Aspectos generales."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-114",
+      "Artículo 114. Enseñanzas artísticas superiores."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-138",
+      "Artículo 138. Cuotas."
     ]
   ],
   "drenajes": [
@@ -3281,6 +3305,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-19",
       "Artículo 19. Subrogación."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-116",
+      "Artículo 116. Fomento de la contratación de mujeres en "
     ]
   ],
   "drogodependientes": [

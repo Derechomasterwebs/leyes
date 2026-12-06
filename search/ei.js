@@ -821,6 +821,90 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de sostenibilidad."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-4",
+      "Artículo 4. Techo insular de vehículos."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-6",
+      "Artículo 6. Vehículos de alquiler."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-7",
+      "Artículo 7. Vehículos de servicio público."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso restringido a determinados espacios."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-9",
+      "Artículo 9. Razones imperiosas de interés general que j"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title3",
+      "art-10",
+      "Artículo 10. Plan de Acción para la Movilidad Sostenibl"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title4",
+      "art-12",
+      "Artículo 12. Fondos para la sostenibilidad."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title4",
+      "art-13",
+      "Artículo 13. Programas conjuntos de subvenciones."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title5",
+      "art-15",
+      "Artículo 15. Inspección."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title5",
+      "art-16",
+      "Artículo 16. Infracciones administrativas."
     ]
   ],
   "einecs": [

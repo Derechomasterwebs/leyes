@@ -3243,6 +3243,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación espacial."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "militar": [
@@ -13051,6 +13057,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-30",
       "Artículo 30. Financiación."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones para la garantía y el restablec"
     ]
   ],
   "mientras": [
@@ -21933,6 +21945,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-70",
       "Artículo 70. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-91",
+      "Artículo 91. Concurrencia de sanciones."
     ]
   ],
   "mixtas": [
@@ -27953,6 +27971,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-8",
       "Artículo 8. Convenios de colaboración y participación i"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-58",
+      "Artículo 58. Cuotas."
     ]
   ],
   "mixta": [
@@ -29715,6 +29745,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-24",
       "Art. 24."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title3",
+      "art-11",
+      "Artículo 11. Colaboración en los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-51",
+      "Artículo 51. Sistema de financiación."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title4",
+      "art-31",
+      "Artículo 31. Financiación."
     ]
   ],
   "minoraran": [
@@ -34421,6 +34469,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-33",
       "Artículo 33. Planes de salud."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-46",
+      "Artículo 46. Deberes."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-66",
+      "Artículo 66. El derecho y el deber de convivencia."
     ]
   ],
   "microfilmes": [
@@ -34763,6 +34823,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-150",
+      "Artículo 150. Cuotas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minoraciones": [
@@ -42039,6 +42111,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title11",
       "art-224",
       "Artículo 224. Bonificaciones."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-29",
+      "Artículo 29. Campañas de información a las pymes y micr"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-34",
+      "Artículo 34. Política preventiva orientada a resultados"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-53",
+      "Artículo 53. Reserva para pymes y economía social."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-170",
+      "Artículo 170. Cuotas."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-17",
+      "Artículo 17. Empresas y agrupaciones empresariales inno"
     ]
   ],
   "miento": [
@@ -44313,6 +44415,78 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-203",
       "Artículo 203. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title3",
+      "art-10",
+      "Artículo 10. Planes generales de inversión."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-49",
+      "Artículo 49. Reutilización y reciclaje de textiles."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-11",
+      "Artículo 11. Fomento de la economía circular en la cont"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-23",
+      "Artículo 23. Cadena de valor del envase y del embalaje."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-28",
+      "Artículo 28. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-43",
+      "Artículo 43. Protección del territorio, de la estructur"
     ]
   ],
   "microrredes": [
@@ -46623,6 +46797,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-43",
       "Artículo 43. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-100",
+      "Artículo 100. Criterios de gradación."
     ]
   ],
   "mililitros": [
@@ -49657,6 +49837,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "minimice": [
@@ -49857,6 +50043,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-123",
       "Artículo 123. Principios e instrumentos de economía cir"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-22",
+      "Artículo 22. Directrices de eficiencia energética."
     ]
   ],
   "minuto": [
@@ -50509,6 +50707,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-142",
       "Artículo 142. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-47",
+      "Artículo 47. Sector agroforestal, ganadero y pesquero."
     ]
   ],
   "minimizados": [
@@ -50793,6 +50997,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-19",
+      "Artículo 19. Tallas mínimas de captura de las distintas"
     ]
   ],
   "microfragmentos": [
@@ -51035,6 +51245,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "mitiguen": [
@@ -51317,6 +51533,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-155",
       "Artículo 155. Cooperativas mixtas."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-20",
+      "Artículo 20. Significado de la transversalidad y criter"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-41",
+      "Artículo 41. El currículo educativo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-78",
+      "Artículo 78. Mujeres de etnias minoritarias."
     ]
   ],
   "minimizaran": [
@@ -51657,6 +51891,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-68",
       "Artículo 68. Diseño de los procedimientos y servicios d"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-33",
+      "Artículo 33. Proyectos de relocalización industrial y r"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-72",
+      "Artículo 72. Impulso de la rehabilitación de viviendas "
     ]
   ],
   "mimeticas": [
@@ -51719,6 +51977,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-57",
       "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-49",
+      "Artículo 49. Criterios de intervención en los Bienes de"
     ]
   ],
   "mitades": [
@@ -52457,6 +52721,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-12",
+      "Artículo 12. Guía sanitaria."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-20",
+      "Artículo 20. Significado de la transversalidad y criter"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-64",
+      "Artículo 64. Políticas de acción exterior y de cooperac"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-79",
+      "Artículo 79. Mujeres migrantes."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-116",
+      "Artículo 116. Fomento de la contratación de mujeres en "
     ]
   ],
   "mitos": [
@@ -55605,6 +55899,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-67",
       "Artículo 67. Control oficial."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "microorganismos": [
@@ -55943,6 +56243,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuotas."
     ]
   ],
   "migas": [
@@ -56179,6 +56485,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "mirando": [
@@ -56207,6 +56519,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-101",
       "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "mimbre": [
@@ -56995,6 +57313,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-76",
       "Artículo 76. Establecimientos de primera transformación"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-112",
+      "Artículo 112. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-118",
+      "Artículo 118. Cuotas de la tasa por controles sanitario"
     ]
   ],
   "microbios": [
@@ -57081,6 +57411,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "minimizara": [
@@ -57171,6 +57507,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "microbiologica": [
@@ -57835,6 +58177,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-28",
       "Artículo 28. Inversiones de interés foral."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-64",
+      "Artículo 64. Inversiones prioritarias."
     ]
   ],
   "microirrigacion": [
@@ -58487,6 +58835,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-19",
+      "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-23",
+      "Artículo 23. Características básicas de los centros de "
     ]
   ],
   "minorandolo": [
@@ -58891,6 +59251,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-67",
+      "Artículo 67. Ecodiseño y requisitos aplicables a la con"
     ]
   ],
   "minimum": [
@@ -58979,6 +59345,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-101",
       "Artículo 101. Planes y programas de mejora de la calida"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mitma": [
@@ -59727,6 +60099,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-43",
       "Artículo 43. Elección de las personas administradoras."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-6",
+      "Artículo 6. Enfoque e implantación efectiva de la persp"
     ]
   ],
   "minetur": [
@@ -60267,6 +60645,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2024-15000",
+      "title5",
+      "art-14",
+      "Artículo 14. Tratamiento de los distinguidos y límites "
     ]
   ],
   "miura": [
@@ -60595,6 +60979,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-43",
+      "Artículo 43. Erradicación de prejuicios en los centros "
     ]
   ],
   "mios": [
@@ -60701,6 +61091,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos de mecenazgo cultural, científico"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación privada, mecenazgo y micromec"
     ]
   ],
   "misoginos": [
@@ -60709,6 +61105,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación de los poderes públ"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-68",
+      "Artículo 68. Contenidos sexistas difundidos a través de"
     ]
   ],
   "microscopica": [
@@ -61715,6 +62117,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-106",
       "Artículo 106. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-32",
+      "Artículo 32. Economía circular."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-33",
+      "Artículo 33. Descarbonización de procesos industriales."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-34",
+      "Artículo 34. Actividades de comercio, turismo y resto d"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades agrícolas, ganaderas, forestal"
     ]
   ],
   "microscopicas": [
@@ -61731,6 +62157,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-41",
       "Artículo 41. Retribuciones de los funcionarios que dese"
+    ]
+  ],
+  "minihidraulica": [
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

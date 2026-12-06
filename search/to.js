@@ -559,6 +559,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-64",
       "Artículo 64. Endeudamiento de la Junta de Andalucía."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-87",
+      "Artículo 87. La secretaría."
     ]
   ],
   "totalidad": [
@@ -6615,6 +6621,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades de la cooperación riojana."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-34",
+      "Artículo 34. Tramitación de proyectos de relocalización"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-20",
+      "Artículo 20. Centros educativos y universidades."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title8",
+      "art-32",
+      "Artículo 32. Promoción del voluntariado desde las unive"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-5",
+      "Artículo 5. Sensibilización, divulgación y participació"
     ]
   ],
   "torax": [
@@ -6641,6 +6683,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "toracico": [
@@ -13969,6 +14017,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "toxinicas": [
@@ -14829,6 +14883,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-4",
       "Artículo 4. Condiciones previas para la producción y co"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones."
     ]
   ],
   "toponimos": [
@@ -22525,6 +22585,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "toponimia": [
@@ -22689,6 +22755,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-65",
       "Artículo 65. Espacios Arqueológicos."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-12",
+      "Artículo 12. Redacción del Catálogo municipal de camino"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-22",
+      "Artículo 22. Bienes inmateriales de interés cultural."
     ]
   ],
   "topografico": [
@@ -24751,6 +24829,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-14",
       "Artículo 14. Límite salarial en el sector público empre"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "toxicidad": [
@@ -26331,6 +26415,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tolerancias": [
@@ -26927,6 +27017,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-68",
       "Artículo 68. Áreas naturales de acampada."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la declaración de PIER."
     ]
   ],
   "tocante": [
@@ -27129,6 +27225,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-21",
       "Artículo 21. Actualización de datos catastrales."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-50",
+      "Artículo 50. Criterios de intervención en bienes inmueb"
     ]
   ],
   "topograficamente": [
@@ -27609,6 +27711,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
     ]
   ],
   "tomarlos": [
@@ -29605,6 +29713,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "totalizadas": [
@@ -32173,6 +32287,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-86",
       "Artículo 86. Situaciones excepcionales."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-61",
+      "Artículo 61. Técnicas de drenaje sostenibles."
     ]
   ],
   "tobarra": [
@@ -34451,6 +34571,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-10",
       "Artículo 10. Asistencia sanitaria a través del Servicio"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "torica": [
@@ -34927,6 +35053,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title4",
+      "art-13",
+      "Artículo 13. Diseño de la red y capacidad de las instal"
     ]
   ],
   "toneres": [
@@ -35101,6 +35233,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y reconocimiento previos y "
+    ]
+  ],
+  "topologica": [
+    [
+      "BOE-A-2009-1259",
+      "title4",
+      "art-13",
+      "Artículo 13. Diseño de la red y capacidad de las instal"
     ]
   ]
 };

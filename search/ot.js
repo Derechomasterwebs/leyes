@@ -15133,6 +15133,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-127",
       "Artículo 127. Oferta pública permanente."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title2",
+      "art-7",
+      "Artículo 7. Coordinación y garantía de los servicios mu"
     ]
   ],
   "otorgaren": [
@@ -15389,6 +15395,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-54",
       "Artículo 54. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-61",
+      "Artículo 61. Redes cerradas en los espacios productivos"
     ]
   ],
   "otorgandose": [
@@ -15583,6 +15595,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title3",
+      "art-7",
+      "Artículo 7. Consecuencias de la declaración de PIER."
     ]
   ],
   "otc": [

@@ -529,6 +529,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-74",
       "Artículo 74. Procedimiento de actuación."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-57",
+      "Artículo 57. Coordinación de las políticas sectoriales."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-62",
+      "Artículo 62. Valoración de la incidencia sobre los bien"
     ]
   ],
   "iran": [
@@ -3491,6 +3503,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-41",
       "Artículo 41. Procedimiento de adjudicación de nuevas of"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-56",
+      "Artículo 56. La función docente."
     ]
   ],
   "irretroactividad": [
@@ -6215,6 +6233,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-29",
       "Artículo 29. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividad de comprobación y verificación."
     ]
   ],
   "irrevocable": [
@@ -7183,6 +7213,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
     ]
   ],
   "irrelevante": [
@@ -7897,6 +7933,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-24",
       "Artículo 24. Obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-11",
+      "Artículo 11. Graduación de medidas correctoras."
     ]
   ],
   "irreversible": [
@@ -8403,6 +8445,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-142",
       "Artículo 142. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-86",
+      "Artículo 86. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-33",
+      "Artículo 33. Pérdida de valores y procedimiento para de"
     ]
   ],
   "irrogarian": [
@@ -8715,6 +8769,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-105",
       "Artículo 105. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title6",
+      "art-43",
+      "Artículo 43. Sanciones."
     ]
   ],
   "irrenunciables": [
@@ -9597,6 +9657,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones en el ámbito de los servicios "
     ]
   ],
   "irrogase": [

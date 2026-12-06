@@ -3661,6 +3661,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-30",
+      "Artículo 30. Alumnado con dificultades de asistencia re"
     ]
   ],
   "ites": [

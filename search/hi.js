@@ -8239,6 +8239,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-7",
+      "Artículo 7. Familias monoparentales."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-13",
+      "Artículo 13. Acciones de fomento de la conciliación per"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-50",
+      "Artículo 50. Universidades públicas de Galicia."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-51",
+      "Artículo 51. Evaluación de los méritos, curriculum vita"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-119",
+      "Artículo 119. Fomento del emprendimiento femenino."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-161",
+      "Artículo 161. Salas de reposo y salas de lactancia."
     ]
   ],
   "historica": [
@@ -10753,6 +10789,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-34",
       "Artículo 34. Bienes no solicitados por sus ocupantes no"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios de intervención en Áreas Patrimo"
     ]
   ],
   "hidraulicos": [
@@ -12017,6 +12059,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-75",
+      "Artículo 75. Base y tipo de gravamen."
     ]
   ],
   "higiene": [
@@ -24287,6 +24341,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-62",
       "Artículo 62. Convenios."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hipotecados": [
@@ -31887,6 +31947,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones sanitarias específicas para lo"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-23",
+      "Artículo 23. Traslado provisional."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificaciones de local."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-30",
+      "Artículo 30. Botiquín farmacéutico."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-42",
+      "Artículo 42. Depósitos de medicamentos de centros penit"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "hidrologico": [
@@ -35121,6 +35211,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-86",
       "Artículo 86. Infracciones graves y muy graves."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-45",
+      "Artículo 45. Recursos hídricos y gestión de sequías e i"
     ]
   ],
   "hidroelectricas": [
@@ -37277,6 +37373,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-62",
       "Artículo 62. Autorización de aumentos de potencia insta"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-64",
+      "Artículo 64. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-32",
+      "Artículo 32. Peces modificados genéticamente."
     ]
   ],
   "hibridas": [
@@ -39457,6 +39565,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-18",
       "Artículo 18. Efectos de la declaración de especial inte"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-33",
+      "Artículo 33. Descarbonización de procesos industriales."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-56",
+      "Artículo 56. Digitalización para la descarbonización de"
     ]
   ],
   "historias": [
@@ -39747,6 +39867,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-125",
+      "Artículo 125. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-127-bis",
+      "Artículo 127 bis. Exención."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-127-ter",
+      "Artículo 127 ter. Normas específicas de la tasa por cop"
     ]
   ],
   "hincapie": [
@@ -40293,6 +40431,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Valoración de los servicios ecosistémicos."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-59",
+      "Artículo 59. Economía circular en las aguas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-26",
+      "Artículo 26. Cadena de valor del agua."
     ]
   ],
   "hidromorfologicas": [
@@ -41615,6 +41765,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-56",
       "Artículo 56. Vehículos de transporte."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-65",
+      "Artículo 65. Plan para la reutilización de los lodos pr"
     ]
   ],
   "historiales": [
@@ -42381,6 +42537,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "hidratacion": [
@@ -42547,6 +42709,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "historiografica": [
@@ -42641,6 +42809,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-58",
+      "Artículo 58. Cuotas."
     ]
   ],
   "hidrogeologia": [
@@ -43279,6 +43453,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-25",
       "Artículo 25. Otorgamiento de concesiones de aguas subte"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-26",
+      "Artículo 26. Cadena de valor del agua."
     ]
   ],
   "hidronivel": [
@@ -43805,6 +43985,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-569-35",
       "Artículo 569-35. Hipoteca sobre los derechos de adquisi"
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-26",
+      "Artículo 26. Titularidad."
     ]
   ],
   "hipotequen": [
@@ -45747,6 +45933,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consell Assessor del Mecenatge."
+    ],
+    [
+      "BOE-A-2024-20163",
+      "title1",
+      "art-4",
+      "Artículo 4. Lugares y documentos de la concordia."
     ]
   ],
   "hidrotratamiento": [
@@ -45921,6 +46113,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "hijar": [
@@ -46131,6 +46329,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "hidroximetilfurfural": [
@@ -46139,6 +46343,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "hipovolemia": [
@@ -46389,6 +46599,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title14",
       "art-147",
       "Artículo 147. Mejora de la conectividad del hábitat."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-56",
+      "Artículo 56. Planificación."
     ]
   ],
   "hidrobombeo": [
@@ -46463,6 +46679,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hipersexualice": [

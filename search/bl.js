@@ -2561,6 +2561,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-176",
+      "Artículo 176. Cuotas."
     ]
   ],
   "bloqueada": [
@@ -2617,6 +2623,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-27",
+      "Artículo 27. Supuestos de transmisión."
     ]
   ],
   "blanca": [
@@ -3623,6 +3635,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas en el ámbito de la salud integral,"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "bloque": [
@@ -5689,6 +5707,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-28",
       "Artículo 28. Inversiones de interés foral."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-64",
+      "Artículo 64. Inversiones prioritarias."
     ]
   ],
   "blanquet": [

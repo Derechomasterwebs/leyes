@@ -1617,6 +1617,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de admisión del alumnado."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-137",
+      "Artículo 137. Fomento de la composición equilibrada de "
     ]
   ],
   "vulnerado": [
@@ -7247,6 +7259,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-61",
       "Artículo 61. Deberes del/de la cazador/a."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-65",
+      "Artículo 65. Recuperación de la normalidad."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-13",
+      "Artículo 13. Apoyo a transiciones vitales profundas y d"
     ]
   ],
   "vulnerabilidad": [
@@ -8879,6 +8903,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-15",
       "Artículo 15. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-97",
+      "Artículo 97. Infracciones leves."
     ]
   ],
   "vuelvan": [
@@ -9935,6 +9965,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-56",
       "Artículo 56. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-9",
+      "Artículo 9. Tipificación de las conductas que perturban"
     ]
   ],
   "vui": [
@@ -10423,6 +10459,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Perspectiva inclusiva."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-45",
+      "Artículo 45. Recursos hídricos y gestión de sequías e i"
     ]
   ],
   "vuelven": [
@@ -11501,6 +11543,14 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-31",
       "Artículo 31. Concertación en la vía pública."
+    ]
+  ],
+  "vulva": [
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-17",
+      "Artículo 17. Atención sanitaria en el ámbito de la salu"
     ]
   ]
 };

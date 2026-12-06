@@ -8811,6 +8811,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-36",
       "Artículo 36. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-88",
+      "Artículo 88. Actuaciones transversales en el ámbito del"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-111",
+      "Artículo 111. La Certificación Gallega de Excelencia en"
     ]
   ],
   "equivalentes": [
@@ -12679,6 +12691,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-54",
       "Artículo 54. Conciliación en el empleo público."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "equilibrio": [
@@ -15075,6 +15093,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-30",
       "Artículo 30. Renta familiar estandarizada."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-36",
+      "Artículo 36. Protocolo de atención a las realidades tra"
     ]
   ],
   "equiparada": [
@@ -15543,6 +15567,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-119",
+      "Artículo 119. Deducciones."
     ]
   ],
   "equivalent": [
@@ -17835,6 +17865,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-58-bis",
       "Artículo 58 bis. Financiación de las entidades del sect"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-21",
+      "Artículo 21. Transparencia retributiva en el ámbito púb"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title3",
+      "art-10",
+      "Artículo 10. Corresponsabilidad."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "equitativos": [
@@ -18795,6 +18849,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-4",
       "Artículo 4. Cobertura del sistema."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-115",
+      "Artículo 115. Integración de la perspectiva de género e"
     ]
   ],
   "equipaje": [
@@ -19967,6 +20027,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-34",
       "Artículo 34. Estructura de los estados de gastos y de i"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equitativas": [
@@ -20535,6 +20601,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimientos de declaración en materia de"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-7",
+      "Artículo 7. Familias monoparentales."
     ]
   ],
   "equino": [
@@ -20741,6 +20813,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "equilibrios": [
@@ -20911,6 +20989,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-27",
+      "Artículo 27. Actividades sometidas a autorización admin"
     ]
   ],
   "equivalga": [
@@ -22457,6 +22541,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "equidistribucion": [
@@ -24461,6 +24551,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-20",
+      "Artículo 20. Ámbito."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-21",
+      "Artículo 21. Regulación de la actividad y de los medios"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones sanitarias."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-44",
+      "Artículo 44. Control técnico y sanitario de los product"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-46",
+      "Artículo 46. Primera venta."
     ]
   ],
   "equipe": [

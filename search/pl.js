@@ -17391,6 +17391,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-156",
+      "Artículo 156. La carrera formativa docente."
     ]
   ],
   "planteadas": [
@@ -20495,6 +20501,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-72",
       "Artículo 72. Seguimiento de los procesos de participaci"
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la declaración de PIER."
     ]
   ],
   "planteara": [
@@ -22073,6 +22085,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-132",
       "Artículo 132. Principios generales."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-12",
+      "Artículo 12. Cooperación, colaboración y coordinación i"
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title2",
+      "art-8",
+      "Artículo 8. Del Consejo de Administración."
     ]
   ],
   "planteamiento": [
@@ -23673,6 +23697,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title5",
+      "art-30",
+      "Artículo 30. Documentación, asesoramiento externo y aud"
     ]
   ],
   "pluralidad": [
@@ -25691,6 +25721,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-96-ter",
       "Artículo 96 ter. Proceso de supervisión continua."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-6",
+      "Artículo 6. El apoyo para la activación del proyecto de"
     ]
   ],
   "plenipotenciario": [
@@ -26527,6 +26563,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-130",
       "Artículo 130. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-72",
+      "Artículo 72. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-80",
+      "Artículo 80. Prestación de servicios en polígonos indus"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades significativas de las personas "
     ]
   ],
   "plenaria": [
@@ -27225,6 +27279,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-26",
       "Artículo 26. Procedimiento para la asunción por parte d"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-41",
+      "Artículo 41. Composición."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-48",
+      "Artículo 48. Mandato estratégico."
     ]
   ],
   "plenas": [
@@ -27671,6 +27737,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-17",
       "Artículo 17. Acción social."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-6",
+      "Artículo 6. Acción pública."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "pluralismo": [
@@ -28195,6 +28273,72 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-81",
       "Artículo 81. Consultas sectoriales o de ámbito territor"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-28",
+      "Artículo 28. Alumnado de incorporación tardía al sistem"
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores del voluntariado."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title6",
+      "art-22",
+      "Artículo 22. Competencias de las Administraciones públi"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-4",
+      "Artículo 4. Misión."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-13",
+      "Artículo 13. Principio de respeto de la dignidad humana"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-15",
+      "Artículo 15. Principio de veracidad de la información."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-42",
+      "Artículo 42. Funciones."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección, nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-71",
+      "Artículo 71. Deporte."
     ]
   ],
   "plen": [
@@ -33527,6 +33671,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "plasticos": [
@@ -33901,6 +34051,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-37",
+      "Artículo 37. Incentivos a la prevención y recogida de b"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-44",
+      "Artículo 44. Mejora de la gestión de residuos de vehícu"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-45",
+      "Artículo 45. Objetivos de reducción de plásticos y enva"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-32",
+      "Artículo 32. Economía circular."
     ]
   ],
   "plasma": [
@@ -35835,6 +36015,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-23",
       "Artículo 23. Utilización de bolsas de plástico, de prod"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-29",
+      "Artículo 29. Gestión circular de los residuos municipal"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-45",
+      "Artículo 45. Objetivos de reducción de plásticos y enva"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-46",
+      "Artículo 46. Uso eficiente de los recursos."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-12",
+      "Artículo 12. Guía sanitaria."
     ]
   ],
   "plaguicidas": [
@@ -41199,6 +41403,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-136",
       "Artículo 136. Competencias del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-64",
+      "Artículo 64. Políticas de acción exterior y de cooperac"
     ]
   ],
   "pluripatologias": [
@@ -44103,6 +44325,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-51",
       "Artículo 51. Planificación."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-37",
+      "Artículo 37. Incentivos a la prevención y recogida de b"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-52",
+      "Artículo 52. Reducción del desperdicio alimentario."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-56",
+      "Artículo 56. Planificación."
     ]
   ],
   "plenario": [
@@ -44603,6 +44843,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-18",
       "Artículo 18. Gestión de los servicios por las provincia"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-61",
+      "Artículo 61. Estatutos."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-62",
+      "Artículo 62. Representatividad de los órganos rectores."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-63",
+      "Artículo 63. Recursos económicos, régimen presupuestari"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title3",
+      "art-10",
+      "Artículo 10. Plan de Acción para la Movilidad Sostenibl"
     ]
   ],
   "plural": [
@@ -45133,6 +45397,54 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-61",
       "Artículo 61. Los medios de comunicación social."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios que rigen la actividad voluntari"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-4",
+      "Artículo 4. Misión."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-54",
+      "Artículo 54. Corporación Radio y Televisión de Galicia."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-56",
+      "Artículo 56. Medios de comunicación participados y subv"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-57",
+      "Artículo 57. Medios de comunicación privados."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-58",
+      "Artículo 58. Formación en igualdad."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-65",
+      "Artículo 65. Principios generales de la actuación públi"
     ]
   ],
   "plenarias": [
@@ -45465,6 +45777,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de los grupos de clasificación de "
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-19",
+      "Artículo 19. Funcionamiento."
     ]
   ],
   "plenarios": [
@@ -45617,6 +45935,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-18",
       "Artículo 18. Gestión de los servicios por las provincia"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-60",
+      "Artículo 60. Creación, modificación y disolución."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-64",
+      "Artículo 64. Federaciones de cofradías."
     ]
   ],
   "plurianualidad": [
@@ -46793,6 +47123,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-46",
       "Artículo 46. Constitución, órganos de gobierno y régime"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-40",
+      "Artículo 40. Calidad en los centros de carácter residen"
     ]
   ],
   "planificadas": [
@@ -47185,6 +47521,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-25",
       "Artículo 25. Funciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-29",
+      "Artículo 29. Tipologías de intervención en los espacios"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title4",
+      "art-34",
+      "Artículo 34. Estrategias en I+D+i."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios de intervención en Áreas Patrimo"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-68",
+      "Artículo 68. Concepto."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-20",
+      "Artículo 20. Directrices generales de la transición ene"
     ]
   ],
   "pluviales": [
@@ -47703,6 +48069,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-17",
       "Artículo 17. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-61",
+      "Artículo 61. Técnicas de drenaje sostenibles."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "planificaciones": [
@@ -47909,6 +48293,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-14",
       "Artículo 14. Planificación."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-8",
+      "Artículo 8. Estrategia Andaluza para la Economía Circul"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-38",
+      "Artículo 38. Ordenación del territorio, planeamiento ur"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-43",
+      "Artículo 43. Protección del territorio, de la estructur"
     ]
   ],
   "planificador": [
@@ -49417,6 +49819,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-9",
+      "Artículo 9. Artes prohibidas."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-12",
+      "Artículo 12. Licencias de pesca recreativa."
     ]
   ],
   "plastica": [
@@ -50233,6 +50647,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plurilingues": [
@@ -50265,6 +50703,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-16",
       "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-75",
+      "Artículo 75. Educación plurilingüe."
     ]
   ],
   "plateadas": [
@@ -51383,6 +51827,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-28",
       "Artículo 28. Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-91",
+      "Artículo 91. La iniciativa emblemática «Espacios produc"
     ]
   ],
   "planificados": [
@@ -51601,6 +52051,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-97",
       "Artículo 97. Auditorías de seguridad de la información."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-50",
+      "Artículo 50. Ejercicios y simulacros."
     ]
   ],
   "pleamar": [
@@ -51741,6 +52197,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan de Conservación."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistemas de certificación voluntarios gene"
     ]
   ],
   "pliegue": [
@@ -51781,6 +52243,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-425",
       "Artículo 425 (1)."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pleon": [
@@ -53449,6 +53917,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-87",
       "Artículo 87. La formación en el empleo público."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-24",
+      "Artículo 24. Directrices en energías renovables."
     ]
   ],
   "plasencia": [
@@ -53685,6 +54159,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title12",
       "art-231",
       "Artículo 231. Tasa T-6. Servicios de elevación."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "planifique": [
@@ -53771,6 +54251,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Beneficios de la incorporación a la Red de"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-54",
+      "Artículo 54. Internacionalización del SACI."
     ]
   ],
   "plaguicida": [
@@ -53835,6 +54321,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "articulo-setenta",
       "Artículo setenta"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-68",
+      "Artículo 68. Concepto."
     ]
   ],
   "platos": [
@@ -54321,6 +54813,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-61",
+      "Artículo 61. Técnicas de drenaje sostenibles."
     ]
   ],
   "pliegues": [
@@ -54601,6 +55099,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-46",
       "Artículo 46. Principios de buena regulación aplicables "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-92",
+      "Artículo 92. Fomento de la dimensión interna de la sost"
     ]
   ],
   "placebo": [
@@ -55115,6 +55619,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-75",
+      "Artículo 75. Educación plurilingüe."
     ]
   ],
   "planificadoras": [
@@ -55301,6 +55811,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-79",
       "Artículo 79. Instrumentos de internacionalización."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-61",
+      "Artículo 61. Otro personal de apoyo."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-74",
+      "Artículo 74. El fomento del plurilingüismo."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-193",
+      "Artículo 193. Colaboración con las Universidades."
     ]
   ],
   "plateada": [
@@ -56163,6 +56691,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-109",
       "Artículo 109. Objetivos."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "plasme": [
@@ -56455,6 +56989,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-46",
       "Artículo 46. Finalidad."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-60",
+      "Artículo 60. Perspectiva energética y climática en norm"
     ]
   ],
   "planimetria": [
@@ -56481,6 +57021,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-24",
       "Artículo 24. Información relativa a ordenación del terr"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento para aprobar el Catálogo mun"
     ]
   ],
   "pluriinsular": [
@@ -57189,6 +57735,28 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ]
+  ],
+  "pluricelulares": [
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "platear": [
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-53",
+      "Artículo 53. El Plan Territorial de Protección Civil de"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-58",
+      "Artículo 58. Elaboración de los planes de protección ci"
     ]
   ]
 };

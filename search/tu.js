@@ -7315,6 +7315,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-58",
+      "Artículo 58. Funciones del profesorado."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-152",
+      "Artículo 152. Ingreso en la función pública docente."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-37",
+      "Artículo 37. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-119",
+      "Artículo 119. Fomento del emprendimiento femenino."
     ]
   ],
   "tutora": [
@@ -7875,6 +7905,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-7",
+      "Artículo 7. Familias monoparentales."
     ]
   ],
   "tutor": [
@@ -17031,6 +17067,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-142",
       "Artículo 142. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "turistico": [
@@ -20919,6 +20961,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-73",
       "Artículo 73. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-153",
+      "Artículo 153. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8369",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-50",
+      "Artículo 50. Escenarios de Pesca."
     ]
   ],
   "tutelando": [
@@ -22607,6 +22673,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-50",
+      "Artículo 50. Formación y apoyo a las familias."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-51",
+      "Artículo 51. Derechos de las familias."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-36",
+      "Artículo 36. Protocolo de atención a las realidades tra"
     ]
   ],
   "turbinado": [
@@ -23429,6 +23513,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-77",
       "Artículo 77. Non bis in idem."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title3",
+      "art-48",
+      "Artículo 48. Procedimientos."
     ]
   ],
   "tutelante": [
@@ -24259,6 +24349,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-12",
       "Artículo 12. Educación."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-59",
+      "Artículo 59. Educadores sociales."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-88",
+      "Artículo 88. Principios generales."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-92",
+      "Artículo 92. Áreas instrumentales y metodología."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-96",
+      "Artículo 96. Materias instrumentales y adquisición de l"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-141",
+      "Artículo 141. Autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-37",
+      "Artículo 37. Planes y contenidos educativos."
     ]
   ],
   "tutoras": [
@@ -24765,6 +24891,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones en el ámbito de los servicios "
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title8",
+      "art-33",
+      "Artículo 33. Promoción del voluntariado desde los Centr"
     ]
   ],
   "turbinacion": [
@@ -25265,6 +25403,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-46",
       "Artículo 46. La promoción y protección de la pilota val"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-38",
+      "Artículo 38. Ejercicio de las funciones de inspección s"
     ]
   ],
   "turones": [
@@ -25311,6 +25455,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tuberculosis": [
@@ -26033,6 +26183,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-27",
       "Artículo 27. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-18",
+      "Artículo 18. Condiciones de la pesca-turismo."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas."
     ]
   ],
   "tundido": [
@@ -26831,6 +26993,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-63",
+      "Artículo 63. Aguas regeneradas."
     ]
   ],
   "turbinados": [
@@ -27823,6 +27991,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-20",
+      "Artículo 20. Ámbito."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-21",
+      "Artículo 21. Regulación de la actividad y de los medios"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones sanitarias."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-44",
+      "Artículo 44. Control técnico y sanitario de los product"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-46",
+      "Artículo 46. Primera venta."
     ]
   ],
   "tubuladura": [

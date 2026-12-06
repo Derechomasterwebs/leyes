@@ -6477,6 +6477,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-80",
       "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "garantizan": [
@@ -22355,6 +22361,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-10",
+      "Artículo 10. Protección del derecho a la salud física y"
     ]
   ],
   "gases": [
@@ -27023,6 +27035,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Factores de riesgo de exclusión cultural."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-62",
+      "Artículo 62. Valoración de la incidencia sobre los bien"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-40",
+      "Artículo 40. Redes de apoyo a la mujer embarazada."
     ]
   ],
   "gaciones": [
@@ -27173,6 +27197,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-17",
       "Artículo 17. Especificidades de los concursos de ideas "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-94",
+      "Artículo 94. Premios Espacios Productivos de Andalucía."
     ]
   ],
   "gasolinas": [
@@ -27697,6 +27727,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
     ]
   ],
   "gasoleos": [
@@ -28185,6 +28221,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
     ]
   ],
   "garajes": [
@@ -28691,6 +28733,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-48",
       "Artículo 48. Rehabilitación subvencionada de viviendas "
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title1",
+      "art-68",
+      "Artículo 68. Ampliación del objeto de la Empresa Públic"
     ]
   ],
   "galvanicos": [
@@ -30055,6 +30103,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-50",
       "Artículo 50. Tipo de gravamen reducido para promover un"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-222",
+      "Artículo 222. Cuotas."
     ]
   ],
   "gaseosas": [
@@ -33127,6 +33181,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-50",
+      "Artículo 50. Universidades públicas de Galicia."
     ]
   ],
   "gallegas": [
@@ -33861,6 +33921,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Participación activa y autonomía profesiona"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-32",
+      "Artículo 32. Erradicación del sexismo en el lenguaje in"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-49",
+      "Artículo 49. Perspectiva de género en la universidad y "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title8",
+      "art-179",
+      "Artículo 179. Observatorio de las Mujeres Rurales y del"
     ]
   ],
   "galleguidad": [
@@ -35687,6 +35765,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-14",
       "Artículo 14. Incentivos a la inversión turística."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-34",
+      "Artículo 34. Fomento del turismo y la gastronomía."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-22",
+      "Artículo 22. Bienes inmateriales de interés cultural."
     ]
   ],
   "ganados": [
@@ -38845,6 +38935,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-28",
       "Artículo 28. Inversiones de interés foral."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-64",
+      "Artículo 64. Inversiones prioritarias."
     ]
   ],
   "galvanica": [
@@ -39647,6 +39743,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-21",
       "Artículo 21. Redes secundarias de fajas de gestión de b"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
     ]
   ],
   "gancho": [
@@ -41127,6 +41229,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title6",
+      "art-54",
+      "Artículo 54. Dispensación de medicamentos veterinarios."
     ]
   ],
   "gala": [
@@ -41893,6 +42001,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-73",
       "Artículo 73. Uso de tecnologías de inteligencia artific"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-64",
+      "Artículo 64. Promoción de la huella industrial en Andal"
     ]
   ],
   "ganaderias": [
@@ -43163,6 +43277,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "gallinero": [
@@ -43493,6 +43613,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "gasteropodos": [
@@ -43525,6 +43651,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-21",
+      "Artículo 21. Regulación de la actividad y de los medios"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones sanitarias."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-44",
+      "Artículo 44. Control técnico y sanitario de los product"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-46",
+      "Artículo 46. Primera venta."
     ]
   ],
   "galopando": [
@@ -43603,6 +43753,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Lugar de realización las inspecciones técni"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-146",
+      "Artículo 146. Cuotas."
     ]
   ],
   "gasificar": [
@@ -43803,6 +43959,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-26",
+      "Artículo 26. Campañas públicas de sensibilización."
     ]
   ],
   "gazapos": [
@@ -44007,6 +44169,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "galones": [
@@ -44351,6 +44519,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de Bienes de Interés Turístic"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-34",
+      "Artículo 34. Fomento del turismo y la gastronomía."
     ]
   ],
   "garantizarlos": [
@@ -44359,6 +44533,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-25",
+      "Artículo 25. Promoción y divulgación de valores relativ"
     ]
   ],
   "gallos": [
@@ -44653,6 +44833,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-51",
       "Artículo 51. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-92",
+      "Artículo 92. Cuotas."
     ]
   ],
   "garra": [
@@ -44681,6 +44867,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "garfios": [
@@ -44689,6 +44881,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "ganadas": [

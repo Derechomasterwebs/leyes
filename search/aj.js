@@ -4157,6 +4157,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-109",
       "Artículo 109. Régimen de intervención."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes especiales de caminos."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración, cooperación y coordinación."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title5",
+      "art-16",
+      "Artículo 16. Formación en materia agraria, agroalimenta"
     ]
   ],
   "ajena": [
@@ -11367,6 +11391,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title1",
+      "art-58",
+      "Artículo 58. Procedimiento de elaboración del Presupues"
     ]
   ],
   "ajustandose": [

@@ -1425,6 +1425,72 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title4",
       "art-83",
       "Artículo 83. Objeto de la subvención para empresas turí"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-29",
+      "Artículo 29. Campañas de información a las pymes y micr"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-52",
+      "Artículo 52. Incentivos para el acceso a bienes inmuebl"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-53",
+      "Artículo 53. Reserva para pymes y economía social."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-65",
+      "Artículo 65. Alcance de los proyectos tractores de la i"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-14",
+      "Artículo 14. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-17",
+      "Artículo 17. Empresas y agrupaciones empresariales inno"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-54",
+      "Artículo 54. Internacionalización del SACI."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-60",
+      "Artículo 60. Valorización y transferencia del conocimie"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación y empleo."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pygmaeus": [

@@ -12257,6 +12257,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-74",
       "Artículo 74. Métodos de análisis y laboratorios."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-7",
+      "Artículo 7. Servicios profesionales orientados a la cal"
     ]
   ],
   "vayan": [
@@ -29397,6 +29403,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-140",
       "Artículo 140. Miembros del consejo de administración."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
     ]
   ],
   "vasco": [
@@ -30637,6 +30649,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimientos de declaración en materia de"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-24",
+      "Artículo 24. Directrices en energías renovables."
     ]
   ],
   "valorado": [
@@ -31485,6 +31503,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-70",
+      "Artículo 70. Elementos."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-145",
+      "Artículo 145. El equipo directivo de los centros públic"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-222",
+      "Artículo 222. Cuotas."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a la toma de decisiones y al conse"
     ]
   ],
   "valoren": [
@@ -31841,6 +31889,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos, concesiones mineras y proyectos "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-35",
+      "Artículo 35. Espacio industrial protegido."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones."
     ]
   ],
   "variar": [
@@ -34257,6 +34317,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-170",
       "Artículo 170. Modificación de las condiciones de adjudi"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-43",
+      "Artículo 43. Depósitos de medicamentos de centros sanit"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title3",
+      "art-18",
+      "Artículo 18. Planes de clima y energía de los territori"
     ]
   ],
   "validas": [
@@ -35827,6 +35899,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-20",
+      "Artículo 20. Variantes de trazado de instalaciones de t"
     ]
   ],
   "variaran": [
@@ -36749,6 +36827,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-96",
       "Artículo 96. Reglas generales para las adquisiciones a "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-57",
+      "Artículo 57. Bioindustrias."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "valorados": [
@@ -39115,6 +39205,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-43",
+      "Artículo 43. Depósitos de medicamentos de centros sanit"
     ]
   ],
   "valencia": [
@@ -42141,6 +42243,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-17",
+      "Artículo 17. Carta de servicios y contrato programa."
     ]
   ],
   "valencianidad": [
@@ -42931,6 +43045,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Prolongación excepcional de la duración del"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title7",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title8",
+      "art-30",
+      "Artículo 30. Medidas de fomento del voluntariado."
+    ],
+    [
+      "BOE-A-2024-20163",
+      "title1",
+      "art-2",
+      "Artículo 2. Derechos de las víctimas y sus familiares."
     ]
   ],
   "valencianes": [
@@ -43119,6 +43251,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-57",
       "Artículo 57. Plan de gobierno."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección, nombramiento y mandato."
     ]
   ],
   "valldigna": [
@@ -43393,6 +43531,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-68",
       "Artículo 68. Áreas naturales de acampada."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas en materia de cultura, deporte, oc"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-29",
+      "Artículo 29. Cierre."
     ]
   ],
   "valorarlo": [
@@ -44283,6 +44433,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-18",
       "Artículo 18. Particularidades en la tramitación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-35",
+      "Artículo 35. Espacio industrial protegido."
     ]
   ],
   "vacacional": [
@@ -44495,6 +44651,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-61",
       "Artículo 61. Vacaciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-16",
+      "Artículo 16. Vacaciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "validado": [
@@ -45153,6 +45321,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "valuable": [
@@ -48423,6 +48597,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-52",
+      "Artículo 52. Cancelación de la homologación."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-20",
+      "Artículo 20. Variantes de trazado de instalaciones de t"
     ]
   ],
   "vaselina": [
@@ -48655,6 +48841,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-140",
       "Artículo 140. Características de la educación inclusiva"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas trans e intersexuales."
     ]
   ],
   "valiosos": [
@@ -49581,6 +49773,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-23",
       "Artículo 23. Escorias."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-18",
+      "Artículo 18. Investigación, desarrollo e innovación."
     ]
   ],
   "vainilla": [
@@ -50749,6 +50947,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-31",
       "Artículo 31. Régimen de los traslados de residuos en el"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-34",
+      "Artículo 34. Fin de la condición de residuo."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-36",
+      "Artículo 36. Fin de la condición de residuo."
     ]
   ],
   "valorizados": [
@@ -50847,6 +51057,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-34",
+      "Artículo 34. Fin de la condición de residuo."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-70",
+      "Artículo 70. Gestión de residuos de construcción y demo"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-11",
+      "Artículo 11. Fomento de la economía circular en la cont"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-36",
+      "Artículo 36. Fin de la condición de residuo."
     ]
   ],
   "valorizables": [
@@ -50939,6 +51173,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-54",
+      "Artículo 54. Recogida selectiva de biorresiduos."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-28",
+      "Artículo 28. Medidas de prevención."
     ]
   ],
   "valoricen": [
@@ -50977,6 +51223,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-28",
       "Artículo 28. Operaciones de valorización de los residuo"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación en materia de bioeconomía cir"
     ]
   ],
   "variedad": [
@@ -52511,6 +52763,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-46",
+      "Artículo 46. Servicios farmacéuticos de la Administraci"
     ]
   ],
   "variados": [
@@ -52997,6 +53255,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. De las enseñanzas formales."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-38",
+      "Artículo 38. Circulación interna de medicamentos."
     ]
   ],
   "validarlo": [
@@ -53809,6 +54073,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuotas."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-46",
+      "Artículo 46. Servicios farmacéuticos de la Administraci"
     ]
   ],
   "varsovia": [
@@ -56419,6 +56695,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-71",
       "Artículo 71. Otros apoyos a la formación turística."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-53",
+      "Artículo 53. Investigación, desarrollo e innovación."
     ]
   ],
   "varia": [
@@ -59083,6 +59365,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "vascos": [
@@ -59373,6 +59661,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-19",
       "Artículo 19. Comunicación."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistema de evaluación, seguimiento e imple"
     ]
   ],
   "valija": [
@@ -60655,6 +60955,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-48",
       "Artículo 48. Funcionamiento del consejo rector."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de relaciones familiares y si"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-12",
+      "Artículo 12. El profesional de referencia."
     ]
   ],
   "val": [
@@ -61953,6 +62265,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-48",
       "Artículo 48. Medidas de protección de la salud infantil"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuotas."
     ]
   ],
   "valiosas": [
@@ -62487,6 +62805,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-54",
+      "Artículo 54. Cuotas."
     ]
   ],
   "valdes": [
@@ -64577,6 +64901,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-35-bis",
       "Artículo 35 bis. Naturaleza y competencias."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title9",
+      "art-181",
+      "Artículo 181. Valedor del Pueblo."
     ]
   ],
   "valedera": [
@@ -65103,6 +65439,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "valorizadas": [
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-21",
+      "Artículo 21. Cadena de valor de la construcción y edifi"
     ]
   ]
 };

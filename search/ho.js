@@ -1575,6 +1575,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-10",
+      "Artículo 10. Plan director de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title3",
+      "art-17",
+      "Artículo 17. Estrategias de transición energética y cam"
     ]
   ],
   "homologaciones": [
@@ -1949,6 +1961,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-109",
       "Artículo 109. Cuota."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-38",
+      "Artículo 38. Hecho imponible."
     ]
   ],
   "homologacion": [
@@ -4637,6 +4655,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-69",
       "Artículo 69. Información de los medicamentos."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-33",
+      "Artículo 33. Autorización y responsabilidad."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-37",
+      "Artículo 37. Dispensación de medicamentos."
     ]
   ],
   "hora": [
@@ -8029,6 +8065,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluación de la obsolescencia e incidenci"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-66",
+      "Artículo 66. Requisitos para la declaración de proyecto"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-34",
+      "Artículo 34. De la planificación funcional."
     ]
   ],
   "homogeneidad": [
@@ -17749,6 +17803,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-26",
       "Artículo 26. Estancia en habitación individual para per"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-37",
+      "Artículo 37. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-16",
+      "Artículo 16. Derechos de las personas menores de edad."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-13",
+      "Artículo 13. Apoyo a transiciones vitales profundas y d"
     ]
   ],
   "hospitalizados": [
@@ -18033,6 +18105,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-113",
       "Artículo 113. Permiso por nacimiento de hijos prematuro"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-4",
+      "Artículo 4. Establecimientos, servicios y depósitos far"
     ]
   ],
   "hospitalaria": [
@@ -21181,6 +21259,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-41-bis",
       "Artículo 41 bis. Centros municipales de información a l"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-35",
+      "Artículo 35. Señalización."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-41",
+      "Artículo 41. Objetivos."
     ]
   ],
   "hoteles": [
@@ -21687,6 +21777,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento en canal Horeca y distribución."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hostales": [
@@ -22663,6 +22765,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-75",
+      "Artículo 75. Personas responsables."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-52",
+      "Artículo 52. Reducción del desperdicio alimentario."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title6",
+      "art-29",
+      "Artículo 29. Contratación pública."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-27",
+      "Artículo 27. Gestión circular de los residuos."
     ]
   ],
   "homofobia": [
@@ -23447,6 +23579,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-107",
       "Artículo 107. Atención a domicilio y acompañamiento par"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-12",
+      "Artículo 12. Familias con dos hogares a causa de separa"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-16",
+      "Artículo 16. Fortalecimiento de la economía de funciona"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-52",
+      "Artículo 52. Reducción del desperdicio alimentario."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Comunidad de Madrid y de"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-27",
+      "Artículo 27. Gestión circular de los residuos."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title3",
+      "art-15",
+      "Artículo 15. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-20",
+      "Artículo 20. Directrices generales de la transición ene"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-28",
+      "Artículo 28. Cuenta satélite de producción doméstica."
     ]
   ],
   "honorabilidad": [
@@ -25185,6 +25365,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-28",
+      "Artículo 28. Medidas en materia de salud."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title6",
+      "art-54",
+      "Artículo 54. Dispensación de medicamentos veterinarios."
     ]
   ],
   "honorables": [
@@ -29133,6 +29331,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-13",
       "Artículo 13. Derechos y obligaciones de las empresas de"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-42",
+      "Artículo 42. Definiciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-43",
+      "Artículo 43. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-45",
+      "Artículo 45. Funciones de la Federación Balear de Monta"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-53",
+      "Artículo 53. Registro de rutas senderistas."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-119",
+      "Artículo 119. Organización de las enseñanzas."
     ]
   ],
   "homologada": [
@@ -29429,6 +29657,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-41",
       "Artículo 41. Límites de sostenibilidad."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-42",
+      "Artículo 42. Definiciones."
     ]
   ],
   "hotelera": [
@@ -29733,6 +29967,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-31",
       "Artículo 31. Otorgamiento de licencias y documentación "
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-20",
+      "Artículo 20. Cadena de valor forestal, agroalimentaria "
     ]
   ],
   "homenaje": [
@@ -30917,6 +31157,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-77",
       "Artículo 77. Actuaciones que no requieren de la práctic"
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title2",
+      "art-10",
+      "Artículo 10. Fomento del consumo."
     ]
   ],
   "hospedaje": [
@@ -32573,6 +32819,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-15000",
+      "title5",
+      "art-15",
+      "Artículo 15. Revocación."
     ]
   ],
   "horarias": [
@@ -33331,6 +33583,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-12",
       "Artículo 12. Base imponible."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-13",
+      "Artículo 13. Horario de atención al público."
     ]
   ],
   "honorifica": [
@@ -36079,6 +36337,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-113",
       "Artículo 113. Actividades y usos autorizables en suelo "
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-66",
+      "Artículo 66. Cuotas."
     ]
   ],
   "horcajadas": [
@@ -36155,6 +36419,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-26",
       "Artículo 26. Personal de las bibliotecas públicas de la"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-51",
+      "Artículo 51. Procedimiento de homologación de rutas."
     ]
   ],
   "honorificos": [
@@ -37117,6 +37387,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias de los órganos de la comunidad"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-45",
+      "Artículo 45. Funciones de la Federación Balear de Monta"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones del Consejo de protección civil "
     ]
   ],
   "homologarse": [
@@ -37723,6 +38005,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-36",
+      "Artículo 36. Conservación del firme de los caminos."
     ]
   ],
   "homopolar": [
@@ -37925,6 +38213,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-88",
       "Artículo 88. Voluntariado ambiental."
+    ],
+    [
+      "BOE-A-2024-15000",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "honorifico": [
@@ -38203,6 +38497,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-89",
       "Artículo 89. Medidas de reconocimiento público."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-94",
+      "Artículo 94. Premios Espacios Productivos de Andalucía."
+    ],
+    [
+      "BOE-A-2024-15000",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2024-15000",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito."
+    ],
+    [
+      "BOE-A-2024-15000",
+      "title5",
+      "art-14",
+      "Artículo 14. Tratamiento de los distinguidos y límites "
     ]
   ],
   "horquillas": [
@@ -38693,6 +39011,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-6",
+      "Artículo 6. Acoso por razón de sexo y acoso sexual."
     ]
   ],
   "hostiles": [
@@ -38841,6 +39165,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-12",
+      "Artículo 12. Guía sanitaria."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-19",
+      "Artículo 19. Atención de menores transexuales."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos reproductivos de las personas tra"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title8",
+      "art-42",
+      "Artículo 42. Justicia y orden público."
     ]
   ],
   "horticola": [
@@ -39997,6 +40357,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-10",
       "Artículo 10. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-27",
+      "Artículo 27. Servicios operativos."
     ]
   ],
   "homonimas": [
@@ -41529,6 +41895,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-21",
+      "Artículo 21. Zona de servicios generales."
     ]
   ],
   "hormigonado": [
@@ -42135,6 +42507,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-26",
       "Artículo 26. Otros sistemas de gestión."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento en canal Horeca y distribución."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-27",
+      "Artículo 27. Gestión circular de los residuos."
     ]
   ],
   "hosp": [
@@ -42417,6 +42807,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-15",
       "Artículo 15. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-36",
+      "Artículo 36. Protocolo de atención a las realidades tra"
     ]
   ],
   "hostilizar": [
@@ -42705,6 +43101,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "homosexuales": [
@@ -42787,6 +43189,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-41",
       "Artículo 41. Medidas de fomento en los medios de comuni"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "homosexual": [
@@ -42929,6 +43337,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-22",
       "Artículo 22. Personas transexuales. Medidas en el ámbit"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia a través de Osakidetza-Servicio"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-12",
+      "Artículo 12. Guía sanitaria."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "honorificamente": [
@@ -43667,6 +44093,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la intimidad personal y familiar "
     ]
   ],
   "hostele": [
@@ -43951,6 +44383,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-64",
       "Artículo 64. Declaración de fuera de ordenación."
+    ],
+    [
+      "BOE-A-2024-8368",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "hour": [

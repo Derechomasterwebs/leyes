@@ -14359,6 +14359,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-24",
       "Artículo 24. Deberes de las personas titulares de la ta"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-28",
+      "Artículo 28. Gestión circular de los residuos."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-23",
+      "Artículo 23. Acreditación identificativa."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title7",
+      "art-40",
+      "Artículo 40. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title7",
+      "art-41",
+      "Artículo 41. Deporte, ocio y tiempo libre."
     ]
   ],
   "ideas": [
@@ -14889,6 +14913,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-81",
+      "Artículo 81. La capacidad emprendedora."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios que rigen la actividad voluntari"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "identificarse": [
@@ -19225,6 +19267,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-126",
       "Artículo 126. Inspecciones ambientales."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-14",
+      "Artículo 14. Deberes de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-23",
+      "Artículo 23. Acreditación identificativa."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos."
     ]
   ],
   "idoneo": [
@@ -20285,6 +20351,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-11",
       "Artículo 11. Colaboración con otros gobiernos y con ent"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de admisión del alumnado."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title3",
+      "art-10",
+      "Artículo 10. Personas destinatarias de la acción volunt"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title5",
+      "art-20",
+      "Artículo 20. Derechos de las entidades de voluntariado."
     ]
   ],
   "idae": [
@@ -21777,6 +21867,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-112",
       "Artículo 112. Competencias."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-48",
+      "Artículo 48. Proyecto de ruta senderista."
     ]
   ],
   "identifique": [
@@ -23209,6 +23305,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-39",
       "Artículo 39. Publicidad de la información relativa a la"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de centros de carácter residencia"
     ]
   ],
   "idiomas": [
@@ -24299,6 +24401,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-20",
+      "Artículo 20. Significado de la transversalidad y criter"
     ]
   ],
   "identidades": [
@@ -25023,6 +25131,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-81",
       "Artículo 81. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-48",
+      "Artículo 48. Tipos de intervención."
     ]
   ],
   "identificador": [
@@ -28275,6 +28389,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-20",
+      "Artículo 20. Áreas Patrimoniales de interés cultural."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades significativas de las personas "
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title3",
+      "art-10",
+      "Artículo 10. Marca Artesanía de Galicia."
     ]
   ],
   "identificandose": [
@@ -29121,6 +29265,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho de los pacientes al tratamiento de"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al alivio del sufrimiento."
     ]
   ],
   "ideales": [
@@ -29689,6 +29839,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-22",
       "Artículo 22. Personas transexuales. Medidas en el ámbit"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios de intervención en Áreas Patrimo"
     ]
   ],
   "identification": [
@@ -29777,6 +29933,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento administrativo de la identidad"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-35",
+      "Artículo 35. Señalización."
     ]
   ],
   "identificativas": [
@@ -30091,6 +30253,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-39",
       "Artículo 39. Derechos."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de admisión del alumnado."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas destinatarias de "
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title3",
+      "art-10",
+      "Artículo 10. Personas destinatarias de la acción volunt"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-25",
+      "Artículo 25. Elección y nombramiento de los miembros de"
+    ],
+    [
+      "BOE-A-2024-20163",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ideologia": [
@@ -30591,6 +30783,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-37",
       "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios que rigen la actividad voluntari"
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos de las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos."
     ]
   ],
   "identificarlas": [
@@ -31167,6 +31377,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-92",
+      "Artículo 92. Responsabilidades en otros ámbitos."
     ]
   ],
   "ido": [
@@ -31211,6 +31427,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-30",
       "Artículo 30. Evaluación."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "identificadoras": [
@@ -31311,6 +31533,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-13",
+      "Artículo 13. Principio de respeto de la dignidad humana"
     ]
   ],
   "ideologicos": [
@@ -31735,6 +31963,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "identitarios": [

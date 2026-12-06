@@ -43,6 +43,18 @@ window.BOE_SEARCH_SHARDS["td"] = {
       "title1",
       "art-8",
       "Artículo 8. Fase 2. Condiciones e indicadores para su e"
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-20",
+      "Artículo 20. Red autonómica de sinergia audiovisual."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-21",
+      "Artículo 21. Plataforma audiovisual valenciana."
     ]
   ],
   "tdf": [

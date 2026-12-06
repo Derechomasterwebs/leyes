@@ -4823,6 +4823,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-44",
       "Artículo 44. Tipo de gravamen reducido para la adquisic"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-36",
+      "Artículo 36. Cese."
     ]
   ],
   "ciudadano": [
@@ -24663,6 +24669,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-101",
       "Artículo 101. Planes y programas de mejora de la calida"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-169",
+      "Artículo 169. El procedimiento informal de solución."
     ]
   ],
   "circunscrita": [
@@ -30655,6 +30679,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-178",
+      "Artículo 178. Distritos Educativos"
     ]
   ],
   "circunscripcion": [
@@ -32047,6 +32077,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-8",
+      "Artículo 8. Límites de la actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-9",
+      "Artículo 9. Deber de colaboración."
     ]
   ],
   "cinegeticos": [
@@ -33605,6 +33647,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-72",
       "Artículo 72. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-11",
+      "Artículo 11. Promoción del desarrollo del sector audiov"
     ]
   ],
   "circo": [
@@ -34139,6 +34187,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-50",
       "Artículo 50. Tramitación de denuncias y reclamaciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-56",
+      "Artículo 56. Inspección."
     ]
   ],
   "circular": [
@@ -35337,6 +35391,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-187",
       "Artículo 187. Cuota."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibición de la mutilación y modificació"
     ]
   ],
   "circulares": [
@@ -39545,6 +39605,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-72",
       "Artículo 72. Exenciones."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones del Tercer Sector Social de "
     ]
   ],
   "circuitos": [
@@ -40273,6 +40339,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-60",
       "Artículo 60. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title6",
+      "art-19",
+      "Artículo 19. Autorización y modificación de instalacion"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-14",
+      "Artículo 14. Registro público andaluz de análisis de ci"
     ]
   ],
   "cigarrillos": [
@@ -44535,6 +44613,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-46",
       "Artículo 46. Tipo de gravamen reducido para la adquisic"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
     ]
   ],
   "cinegeticas": [
@@ -46153,6 +46237,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-21",
       "Artículo 21. Criterios a tener en cuenta en las medidas"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de centros de carácter residencia"
     ]
   ],
   "circuito": [
@@ -48143,6 +48233,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-31",
       "Artículo 31. Concepto de Presupuesto de la Junta de And"
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title1",
+      "art-56",
+      "Artículo 56. Concepto del Presupuesto."
     ]
   ],
   "circulo": [
@@ -48457,6 +48553,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-41",
       "Artículo 41. Límites de sostenibilidad."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-6",
+      "Artículo 6. El apoyo para la activación del proyecto de"
     ]
   ],
   "cinematografia": [
@@ -49375,6 +49477,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-12-ter",
       "Artículo 12 ter. Objetivos y funciones de la Oficina de"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-31",
+      "Artículo 31. Movilidad sostenible."
     ]
   ],
   "ciberneticos": [
@@ -50733,6 +50841,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-31",
       "Artículo 31. Limitaciones de acceso, circulación y perm"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title5",
+      "art-20",
+      "Artículo 20. Competencia sancionadora y procedimiento s"
     ]
   ],
   "circenses": [
@@ -51039,6 +51153,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-69",
+      "Artículo 69. Creación cultural y artística."
     ]
   ],
   "cisternas": [
@@ -51779,6 +51899,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-54",
       "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "cisterna": [
@@ -53205,6 +53331,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-146",
       "Artículo 146. Discrepancias."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-14",
+      "Artículo 14. Pases de pesca."
     ]
   ],
   "cite": [
@@ -54523,6 +54655,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-76",
       "Artículo 76. Modelo de ciberseguridad de las universida"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-42",
+      "Artículo 42. Infraestructuras críticas y sensibles."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-67",
+      "Artículo 67. Empleo y trabajo digital con perspectiva d"
     ]
   ],
   "circulada": [
@@ -55379,6 +55523,204 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-29",
       "Artículo 29. Utilización de la huella de carbono en la "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-20",
+      "Artículo 20. Ecosistema industrial y cadena de valor."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-28",
+      "Artículo 28. Fomento de los ecosistemas industriales lo"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-31",
+      "Artículo 31. Ecodesarrollo industrial de los espacios p"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-7",
+      "Artículo 7. Oficina Andaluza de Economía Circular."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-8",
+      "Artículo 8. Estrategia Andaluza para la Economía Circul"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-10",
+      "Artículo 10. Integración de la circularidad en los inst"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de circularidad en la contratación"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-15",
+      "Artículo 15. Aplicación de los principios de sostenibil"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-19",
+      "Artículo 19. Consumo sostenible y responsable."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-20",
+      "Artículo 20. Promoción del consumo sostenible y respons"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-21",
+      "Artículo 21. Impulso de la circularidad en los servicio"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-22",
+      "Artículo 22. Impulso de la circularidad en los procesos"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-23",
+      "Artículo 23. Mecanismos de promoción de las actividades"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividades prioritarias."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-38",
+      "Artículo 38. Herramientas generales para la implantació"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-59",
+      "Artículo 59. Economía circular en las aguas."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-60",
+      "Artículo 60. Planificación de medidas de circularidad e"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-68",
+      "Artículo 68. Fomento de la circularidad y el ecodiseño "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-70",
+      "Artículo 70. Gestión de residuos de construcción y demo"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-71",
+      "Artículo 71. Promoción de la rehabilitación de vivienda"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title6",
+      "art-73",
+      "Artículo 73. Promoción de la formación, investigación, "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title6",
+      "art-75",
+      "Artículo 75. Impulso a la circularidad."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title6",
+      "art-76",
+      "Artículo 76. Investigación, desarrollo e innovación en "
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación y empleo."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-19",
+      "Artículo 19. Implantación de la economía circular en la"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-21",
+      "Artículo 21. Cadena de valor de la construcción y edifi"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-33",
+      "Artículo 33. Descarbonización de procesos industriales."
     ]
   ],
   "citi": [
@@ -55969,6 +56311,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-82",
       "Artículo 82. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-31",
+      "Artículo 31. Profesionales técnicos en los centros."
     ]
   ],
   "cic": [
@@ -56281,6 +56629,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-42",
+      "Artículo 42. Funciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-99",
+      "Artículo 99. Medidas especiales para integrar la perspe"
     ]
   ],
   "cinta": [
@@ -56543,6 +56903,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Emblema oficial."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circunscribe": [
@@ -57261,6 +57627,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-69",
       "Artículo 69. Medidas de limitación sanitaria."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-65",
+      "Artículo 65. Alcance de los proyectos tractores de la i"
     ]
   ],
   "ciemat": [
@@ -57835,6 +58207,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-65",
+      "Artículo 65. Principios generales de la actuación públi"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-67",
+      "Artículo 67. Empleo y trabajo digital con perspectiva d"
     ]
   ],
   "cisa": [
@@ -58771,6 +59155,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-105",
       "Artículo 105. Exenciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-23",
+      "Artículo 23. Movilidad sostenible y accesibilidad a los"
     ]
   ],
   "circunstanciales": [
@@ -60279,6 +60669,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-29",
+      "Artículo 29. Cierre."
     ]
   ],
   "circunferencia": [
@@ -61277,6 +61679,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-23",
       "Artículo 23. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación y revisión."
     ]
   ],
   "cinturones": [
@@ -64315,6 +64723,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "citometria": [
@@ -67047,6 +67461,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-105",
       "Artículo 105. Instrucción y clausura."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-38",
+      "Artículo 38. Conservación de los márgenes y paredes de "
     ]
   ],
   "cilindricos": [
@@ -67781,6 +68201,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-34",
       "Artículo 34. Artes, medios y modalidades de pesca permi"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonificación de las aguas a efectos pesque"
     ]
   ],
   "ciri": [
@@ -68489,6 +68915,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-81",
       "Artículo 81. Investigación, experimentación e innovació"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-9",
+      "Artículo 9. Funcionamiento del Comité Científico en mat"
     ]
   ],
   "cigarrera": [
@@ -68583,6 +69015,34 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ]
+  ],
+  "cinen": [
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-19",
+      "Artículo 19. Disposiciones comunes a los catálogos de c"
+    ]
+  ],
+  "ciprinicola": [
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-22",
+      "Artículo 22. Distancias."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonificación de las aguas a efectos pesque"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-48",
+      "Artículo 48. Aguas de Pesca Intensiva."
     ]
   ]
 };

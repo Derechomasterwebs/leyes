@@ -14927,6 +14927,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-133",
       "Artículo 133. Infracciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones muy graves."
     ]
   ],
   "facultado": [
@@ -23455,6 +23461,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-22",
       "Artículo 22. Derechos y deberes de los farmacéuticos."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title3",
+      "art-18",
+      "Artículo 18. Consultas facultativas."
     ]
   ],
   "fase": [
@@ -27725,6 +27743,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-56",
+      "Artículo 56. Digitalización para la descarbonización de"
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-17",
+      "Artículo 17. Apoyo a la capacidad jurídica de las perso"
     ]
   ],
   "factores": [
@@ -34985,6 +35015,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-60",
       "Artículo 60. Información, promoción y publicidad de med"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación, recuperación posesoria, deli"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-31",
+      "Artículo 31. Ordenanzas."
     ]
   ],
   "fabricacion": [
@@ -37717,6 +37759,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title2",
+      "art-88",
+      "Artículo 88. Sanciones."
     ]
   ],
   "falsos": [
@@ -40583,6 +40631,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-84",
       "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title9",
+      "art-58",
+      "Artículo 58. Funciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-71",
+      "Artículo 71. Del personal inspector."
     ]
   ],
   "facilmente": [
@@ -45073,6 +45133,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-31",
       "Artículo 31. Accesibilidad en los elementos de informac"
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas de apoyo al desarrollo de infraest"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-21",
+      "Artículo 21. Colaboración de los consejos insulares en "
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-29",
+      "Artículo 29. Control administrativo."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones en el ámbito comunitario."
     ]
   ],
   "favoreceran": [
@@ -45777,6 +45861,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-57",
       "Artículo 57. Políticas urbanas, de ordenación territori"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-13",
+      "Artículo 13. Plan para la mejora del éxito educativo."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-50",
+      "Artículo 50. Formación y apoyo a las familias."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-65",
+      "Artículo 65. Corresponsabilidad en la educación."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-196",
+      "Artículo 196. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-7",
+      "Artículo 7. Vehículos de servicio público."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación del sector público "
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-20",
+      "Artículo 20. Directrices generales de la transición ene"
     ]
   ],
   "fabricas": [
@@ -47427,6 +47553,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-41",
       "Artículo 41. Administración electrónica."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación de incidencias en el suministr"
     ]
   ],
   "favoritismo": [
@@ -48043,6 +48175,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-81",
       "Artículo 81. Consultas de interés del mercado."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title5",
+      "art-16",
+      "Artículo 16. Infracciones administrativas."
     ]
   ],
   "falsee": [
@@ -51413,6 +51557,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-40",
+      "Artículo 40. Residencias escolares."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-70",
+      "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-6",
+      "Artículo 6. El apoyo para la activación del proyecto de"
     ]
   ],
   "facilitadas": [
@@ -51985,6 +52153,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-95",
       "Artículo 95. Deber de colaboración con las administraci"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-38",
+      "Artículo 38. Compromisos para la adhesión."
     ]
   ],
   "favorecera": [
@@ -52839,6 +53013,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-43",
       "Artículo 43. Atención integral especializada."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-28",
+      "Artículo 28. Alumnado de incorporación tardía al sistem"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-32",
+      "Artículo 32. Fomento de la permanencia en el sistema ed"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-70",
+      "Artículo 70. Elementos."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-84",
+      "Artículo 84. Objeto y organización."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-106",
+      "Artículo 106. Programas europeos y de innovación en cen"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-158",
+      "Artículo 158. Formación permanente."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-159",
+      "Artículo 159. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-161",
+      "Artículo 161. Incentivos económicos y profesionales."
     ]
   ],
   "fabriquen": [
@@ -56749,6 +56971,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación farmacéutica."
     ]
   ],
   "fachada": [
@@ -57165,6 +57393,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificaciones de local."
     ]
   ],
   "facial": [
@@ -61031,6 +61271,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-15",
       "Artículo 15. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios en la enseñanza."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-42",
+      "Artículo 42. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-109",
+      "Artículo 109. Colaboración con las Universidades."
     ]
   ],
   "falsificacion": [
@@ -61657,6 +61915,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-78",
       "Artículo 78. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title4",
+      "art-39",
+      "Artículo 39. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-9",
+      "Artículo 9. Tipificación de las conductas que perturban"
     ]
   ],
   "factico": [
@@ -63569,6 +63845,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Brecha digital."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-10",
+      "Artículo 10. Alfabetización mediática y digital."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-85",
+      "Artículo 85. Llamadas al Centro de Emergencias de Aragó"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-95",
+      "Artículo 95. Infracciones muy graves."
     ]
   ],
   "farmaceuticas": [
@@ -69053,6 +69353,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-84",
+      "Artículo 84. Reparación de daños."
     ]
   ],
   "facilitan": [
@@ -69445,6 +69751,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-28",
+      "Artículo 28. Fomento de los ecosistemas industriales lo"
     ]
   ],
   "favorecen": [
@@ -69645,6 +69963,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-72",
       "Artículo 72. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-182",
+      "Artículo 182. Funciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-90",
+      "Artículo 90. Conceptos de sostenibilidad social empresa"
     ]
   ],
   "falseando": [
@@ -69985,6 +70315,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbitos de actuación del voluntariado."
     ]
   ],
   "facticos": [
@@ -70517,6 +70853,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-42",
       "Artículo 42. Formas de prestación."
+    ],
+    [
+      "BOE-A-2025-21452",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "farmacologicos": [
@@ -70825,6 +71167,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-62",
       "Artículo 62. Actuaciones de los distritos de atención p"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención libre de restricciones."
     ]
   ],
   "falseen": [
@@ -70953,6 +71307,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-57",
       "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-49",
+      "Artículo 49. Criterios de intervención en los Bienes de"
     ]
   ],
   "falsea": [
@@ -71155,6 +71515,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Tramitación."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-15",
+      "Artículo 15. Derechos de las personas usuarias."
     ]
   ],
   "facilitarlo": [
@@ -71661,6 +72027,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-38",
       "Artículo 38. Procedimiento ordinario de reclamaciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-67",
+      "Artículo 67. Ecodiseño y requisitos aplicables a la con"
     ]
   ],
   "fajas": [
@@ -74089,6 +74461,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-36",
+      "Artículo 36. Adquisición de medicamentos."
     ]
   ],
   "fabricarse": [
@@ -75337,6 +75715,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
     ]
   ],
   "fallido": [
@@ -75737,6 +76121,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-101",
       "Artículo 101. Objeto de los avales."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención libre de restricciones."
     ]
   ],
   "falso": [
@@ -77701,6 +78091,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-67",
       "Artículo 67. Autoliquidaciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
     ]
   ],
   "facturado": [
@@ -78567,6 +78963,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-129",
       "Artículo 129. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención libre de restricciones."
     ]
   ],
   "farmacopea": [
@@ -81707,6 +82109,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-65",
       "Artículo 65. Órganos de apoyo y asesoramiento para el u"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-32",
+      "Artículo 32. Servicios de farmacia de atención primaria"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-57",
+      "Artículo 57. Disposiciones generales."
     ]
   ],
   "farmacoepidemiologia": [
@@ -81897,6 +82329,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-27",
       "Artículo 27. Administraciones públicas."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyecto de vida, historia de vida y plan d"
     ]
   ],
   "facilitadoras": [
@@ -81953,6 +82391,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-27",
       "Artículo 27. Actuaciones facilitadoras para el acceso o"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-22",
+      "Artículo 22. Las personas en los espacios productivos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-28",
+      "Artículo 28. Fomento de los ecosistemas industriales lo"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-75",
+      "Artículo 75. Funciones."
     ]
   ],
   "fao": [
@@ -82071,6 +82527,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbitos de actuación del voluntariado."
     ]
   ],
   "favorece": [
@@ -82369,6 +82831,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-8",
       "Artículo 8. Del patrimonio escénico."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-28",
+      "Artículo 28. Fomento de los ecosistemas industriales lo"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-30",
+      "Artículo 30. Intervenciones para la modernización y reg"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-35",
+      "Artículo 35. Espacio industrial protegido."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-37",
+      "Artículo 37. Iniciativa andaluza Red de Ciudades Indust"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-62",
+      "Artículo 62. Programa específico de apoyo."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-65",
+      "Artículo 65. Alcance de los proyectos tractores de la i"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-81",
+      "Artículo 81. Convenios para la mejora de infraestructur"
     ]
   ],
   "faltasen": [
@@ -82785,6 +83289,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-38",
+      "Artículo 38. Circulación interna de medicamentos."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al alivio del sufrimiento."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención libre de restricciones."
     ]
   ],
   "favorecedora": [
@@ -82811,6 +83345,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-30",
       "Artículo 30. Principios básicos."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "facultar": [
@@ -84209,6 +84749,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-44",
       "Artículo 44. Promoción de marcas de garantía sectoriale"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-17",
+      "Artículo 17. Emplazamiento y entorno de los centros."
     ]
   ],
   "falsean": [
@@ -85165,6 +85711,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-20",
       "Artículo 20. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-12",
+      "Artículo 12. Participación y asesoramiento."
     ]
   ],
   "facto": [
@@ -85439,6 +85997,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-37",
       "Artículo 37. Proyectos de absorción de emisiones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-25",
+      "Artículo 25. Zonas aptas y zonas de interés."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-35",
+      "Artículo 35. De las zonas protegidas de interés pesquer"
     ]
   ],
   "falda": [
@@ -85711,6 +86281,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-71",
       "Artículo 71. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-97",
+      "Artículo 97. Medidas previas."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-14",
+      "Artículo 14. Principio de universalidad en el acceso al"
     ]
   ],
   "fardos": [
@@ -86127,6 +86709,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-30",
       "Artículo 30. Medidas para la prevención, detección y tr"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-36",
+      "Artículo 36. Declaración de zonas protegidas."
     ]
   ],
   "facultando": [
@@ -86269,6 +86857,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyos para la inserción sociolaboral."
     ]
   ],
   "fallecieran": [
@@ -86429,6 +87023,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-23",
+      "Artículo 23. Concepto."
     ]
   ],
   "factibilidad": [
@@ -86667,6 +87273,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-55",
       "Artículo 55. Atención farmacéutica en los centros socio"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-32",
+      "Artículo 32. Servicios de farmacia de atención primaria"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-41",
+      "Artículo 41. Servicios de farmacia hospitalaria y depós"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-42",
+      "Artículo 42. Depósitos de medicamentos de centros penit"
     ]
   ],
   "farmacologicas": [
@@ -87831,6 +88461,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-60",
       "Artículo 60. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "facility": [
@@ -88257,6 +88893,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16",
       "Artículo 16. Seguimiento del tratamiento farmacoterapéu"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficinas de farmacia."
     ]
   ],
   "farmacodinamicos": [
@@ -88559,6 +89201,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-44",
       "Artículo 44. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-32",
+      "Artículo 32. Servicios de farmacia de atención primaria"
     ]
   ],
   "farmacocinetica": [
@@ -88609,6 +89257,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-44",
       "Artículo 44. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones."
     ]
   ],
   "farmacoeconomica": [
@@ -88775,6 +89429,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-54",
       "Artículo 54. Prestaciones farmacéuticas."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-32",
+      "Artículo 32. Servicios de farmacia de atención primaria"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-38",
+      "Artículo 38. Circulación interna de medicamentos."
     ]
   ],
   "fabril": [
@@ -88891,6 +89557,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-51",
       "Artículo 51. Condiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-35",
+      "Artículo 35. Espacio industrial protegido."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-63",
+      "Artículo 63. Priorización en las medidas de apoyo."
     ]
   ],
   "favoreciendose": [
@@ -89029,6 +89713,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-57",
       "Artículo 57. Promoción de la conciliación en la contrat"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-25",
+      "Artículo 25. Conciliación de la vida personal, familiar"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-27",
+      "Artículo 27. Medidas en materia de empleo."
     ]
   ],
   "favorecido": [
@@ -91057,6 +91753,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-58",
       "Artículo 58. Áreas funcionales de los servicios de farm"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones."
     ]
   ],
   "falsifiquen": [
@@ -91413,6 +92115,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"
+    ]
+  ],
+  "facultandola": [
+    [
+      "BOE-A-2025-3123",
+      "title3",
+      "art-11",
+      "Artículo 11. Colaboración con los concejos."
     ]
   ]
 };

@@ -61,6 +61,18 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-127",
+      "Artículo 127. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-189",
+      "Artículo 189. Cuotas."
     ]
   ],
   "dvb": [

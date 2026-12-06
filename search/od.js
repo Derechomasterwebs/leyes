@@ -879,6 +879,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title6",
       "art-53",
       "Artículo 53. Tipificación de las infracciones muy grave"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-42",
+      "Artículo 42. Funciones."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title8",
+      "art-42",
+      "Artículo 42. Justicia y orden público."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-99",
+      "Artículo 99. Medidas especiales para integrar la perspe"
     ]
   ],
   "odontologo": [

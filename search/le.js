@@ -15523,6 +15523,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-47",
       "Artículo 47. Accesibilidad de los recursos y servicios "
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title5",
+      "art-17",
+      "Artículo 17. Organización de actividades formativas."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-9",
+      "Artículo 9. Tipificación de las conductas que perturban"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-10",
+      "Artículo 10. Correcciones y medidas educativas."
     ]
   ],
   "lectiva": [
@@ -20321,6 +20351,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-90",
       "Artículo 90. La fiscalización previa."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
     ]
   ],
   "legitimacion": [
@@ -27095,6 +27131,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-31",
       "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen jurídico."
     ]
   ],
   "legados": [
@@ -31381,6 +31429,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "legislaciones": [
@@ -32043,6 +32097,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-140",
       "Artículo 140. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-39",
+      "Artículo 39. Uso agrícola y forestal en la zona de prot"
     ]
   ],
   "leve": [
@@ -37645,6 +37705,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14",
       "Artículo 14. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-92",
+      "Artículo 92. Áreas instrumentales y metodología."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-96",
+      "Artículo 96. Materias instrumentales y adquisición de l"
     ]
   ],
   "legalizadas": [
@@ -38057,6 +38129,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-35",
       "Artículo 35. Funciones de inspección y control."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-94",
+      "Artículo 94. Vigilancia, inspección y denuncia."
     ]
   ],
   "letrada": [
@@ -39297,6 +39375,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-59",
       "Artículo 59. Botiquines de urgencia de medicamentos vet"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title6",
+      "art-54",
+      "Artículo 54. Dispensación de medicamentos veterinarios."
     ]
   ],
   "lesa": [
@@ -41579,6 +41663,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Acceso a los cuerpos propios."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title6",
+      "art-32",
+      "Artículo 32. Letradas y letrados."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title6",
+      "art-33",
+      "Artículo 33. Procedimiento de acceso a los puestos de l"
     ]
   ],
   "leera": [
@@ -42387,6 +42483,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title5",
+      "art-42",
+      "Artículo 42. Personal de investigación de la Universida"
     ]
   ],
   "lesionen": [
@@ -44267,6 +44369,84 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Respuesta educativa."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-15",
+      "Artículo 15. Actividades complementarias."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-83",
+      "Artículo 83. La actividad física y el deporte."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-135",
+      "Artículo 135. La biblioteca escolar."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-187",
+      "Artículo 187. Cooperación con la Administración Local."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-5",
+      "Artículo 5. Educación Infantil."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-6",
+      "Artículo 6. Educación Primaria."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-7",
+      "Artículo 7. Educación Secundaria Obligatoria y Bachille"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-9",
+      "Artículo 9. Elección de la lengua base."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación Infantil."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación Primaria."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-12",
+      "Artículo 12. Educación Secundaria Obligatoria y Bachill"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-10",
+      "Artículo 10. Correcciones y medidas educativas."
     ]
   ],
   "lesionan": [
@@ -45039,6 +45219,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-16",
       "Artículo 16. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-93",
+      "Artículo 93. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-80",
+      "Artículo 80. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-85",
+      "Artículo 85. Medidas provisionales."
     ]
   ],
   "legalizada": [
@@ -45919,6 +46117,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-26",
       "Artículo 26. Actas de la inspección del juego."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-96",
+      "Artículo 96. Incoación."
     ]
   ],
   "legatarios": [
@@ -47179,6 +47383,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Deducción autonómica por gastos educativos"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-39",
+      "Artículo 39. Aulas matinales."
     ]
   ],
   "lechos": [
@@ -47313,6 +47523,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-14",
       "Artículo 14. Ámbito de aplicación de la evaluación de i"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "levantarla": [
@@ -50325,6 +50541,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-26",
+      "Artículo 26. Campañas públicas de sensibilización."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-77",
+      "Artículo 77. Mujeres lesbianas, bisexuales y trans."
     ]
   ],
   "legatario": [
@@ -52163,6 +52391,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-20",
+      "Artículo 20. Cadena de valor forestal, agroalimentaria "
     ]
   ],
   "lenosas": [
@@ -52829,6 +53063,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Declaración de interés social a instancia d"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-112",
+      "Artículo 112. Enseñanzas elementales y profesionales de"
     ]
   ],
   "lecto": [
@@ -53061,6 +53301,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-50",
       "Artículo 50. Responsabilidad de las personas administra"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibición de la mutilación y modificació"
     ]
   ],
   "lecciones": [
@@ -53379,6 +53625,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-172",
       "Artículo 172. Reducción de sanciones por reconocimiento"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-38",
+      "Artículo 38. Otros deberes específicos."
     ]
   ],
   "lex": [
@@ -53429,6 +53681,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-22",
       "Artículo 22. Deberes respecto a la aplicación de tratam"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes con respecto a la adecuación del e"
     ]
   ],
   "leidos": [
@@ -54699,6 +54957,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-21",
+      "Artículo 21. Zona de servicios generales."
     ]
   ],
   "levan": [
@@ -55203,6 +55467,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-97",
       "Artículo 97. Actividades sin autorización, licencia o c"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-60",
+      "Artículo 60. Infracciones leves."
     ]
   ],
   "levantes": [
@@ -55589,6 +55859,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-32",
       "Artículo 32. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-66",
+      "Artículo 66. Restitución e indemnización de daños."
     ]
   ],
   "lejona": [
@@ -57299,6 +57575,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-46",
       "Artículo 46. Escenarios deportivo-sociales y de formaci"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-11",
+      "Artículo 11. Graduación de medidas correctoras."
     ]
   ],
   "leonardo": [
@@ -60043,6 +60325,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Normalización bibliográfica y cooperación i"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-71",
+      "Artículo 71. Principios del currículo."
     ]
   ],
   "lector": [
@@ -60099,6 +60387,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-37",
       "Artículo 37. Tasa por expedición de duplicados de la ta"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-100",
+      "Artículo 100. Aprendizajes."
     ]
   ],
   "leishmaniosis": [
@@ -60499,6 +60793,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-45",
+      "Artículo 45. Derechos."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-5",
+      "Artículo 5. Educación Infantil."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-6",
+      "Artículo 6. Educación Primaria."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación Infantil."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación Primaria."
     ]
   ],
   "legion": [
@@ -60711,6 +61041,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-52",
       "Artículo 52. Elaboración."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title1",
+      "art-7",
+      "Artículo 7. Cooperación con la Administración General d"
     ]
   ],
   "leoneses": [
@@ -62001,6 +62337,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-19",
       "Artículo 19. La iniciativa legislativa."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-121",
+      "Artículo 121. Integración de la igualdad en la intermed"
     ]
   ],
   "legitimadoras": [
@@ -62095,6 +62437,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-28",
       "Artículo 28. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-22",
+      "Artículo 22. Plan Director Sectorial de Caminos."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-48",
+      "Artículo 48. Proyecto de ruta senderista."
     ]
   ],
   "legalizarlas": [
@@ -62159,6 +62513,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-70",
       "Artículo 70. Composición del Consejo Vasco de Políticas"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title2",
+      "art-13",
+      "Artículo 13. Coordinación interinstitucional en materia"
     ]
   ],
   "legem": [
@@ -62263,6 +62623,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-77",
+      "Artículo 77. Mujeres lesbianas, bisexuales y trans."
     ]
   ],
   "lentejuela": [

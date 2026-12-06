@@ -24491,6 +24491,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-30",
       "Art. 30."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-57",
+      "Artículo 57. Coordinación con otros planes de investiga"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-66",
+      "Artículo 66. Incentivación de la explotación de los res"
     ]
   ],
   "eficientes": [
@@ -25977,6 +25995,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-67",
       "Artículo 67. Información sobre las condiciones de subro"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-10",
+      "Artículo 10. Correcciones y medidas educativas."
     ]
   ],
   "efectuarlas": [
@@ -26883,6 +26907,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-10",
       "Artículo 10. Mandato."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title3",
+      "art-26",
+      "Artículo 26. Órgano competente."
     ]
   ],
   "efluente": [
@@ -27059,6 +27089,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-53",
       "Artículo 53. Contenido específico para vertidos de agua"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-60",
+      "Artículo 60. Planificación de medidas de circularidad e"
     ]
   ],
   "efluentes": [
@@ -27487,6 +27523,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-83",
       "Artículo 83. Normas sobre vertidos de aguas residuales "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación en materia de bioeconomía cir"
     ]
   ],
   "efectuarle": [
@@ -27655,6 +27697,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-19",
+      "Artículo 19. Consumo sostenible y responsable."
     ]
   ],
   "efe": [
@@ -28457,6 +28505,14 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ]
+  ],
+  "efectuarian": [
+    [
+      "BOE-A-2002-976",
+      "title2",
+      "art-12",
+      "Artículo 12. Gestión."
     ]
   ]
 };

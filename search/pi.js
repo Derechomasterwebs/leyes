@@ -3645,6 +3645,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-151",
       "Artículo 151. Competencia."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-9",
+      "Artículo 9. Razones imperiosas de interés general que j"
     ]
   ],
   "pierdan": [
@@ -4617,6 +4629,96 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-16",
+      "Artículo 16. Especies silvestres en régimen de protecci"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-19",
+      "Artículo 19. Tallas mínimas de captura de las distintas"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-27",
+      "Artículo 27. Actividades sometidas a autorización admin"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-30",
+      "Artículo 30. Investigación y análisis."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-33",
+      "Artículo 33. Seguimiento y control de la fauna piscícol"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-34",
+      "Artículo 34. Estado sanitario de la fauna piscícola."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-35",
+      "Artículo 35. Mejora del hábitat de las especies piscíco"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-36",
+      "Artículo 36. Conservación de hábitats de las especies p"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-37",
+      "Artículo 37. Conservación y mejora de la vegetación de "
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-49",
+      "Artículo 49. Cotos de Pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrumentos de ordenación y gestión pesqu"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-59",
+      "Artículo 59. Planes de Gestión de Especies Piscícolas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ],
   "pisos": [
@@ -5093,6 +5195,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-17",
       "Artículo 17. Acción social."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-20",
+      "Artículo 20. La Unidad de Enfermedades Profesionales."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "pignoraticios": [
@@ -6071,6 +6185,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de vivienda habitual."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-7",
+      "Artículo 7. Familias monoparentales."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-15",
+      "Artículo 15. Registro insular de caminos públicos."
     ]
   ],
   "pignoracion": [
@@ -6355,6 +6481,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-25",
       "Artículo 25. Supuestos de exención de los procedimiento"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-92",
+      "Artículo 92. Áreas instrumentales y metodología."
     ]
   ],
   "pinacotecas": [
@@ -9157,6 +9289,216 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-55",
       "Artículo 55. El aprovechamiento de otras riquezas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-2",
+      "Artículo 2. Sostenibilidad del recurso."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-6",
+      "Artículo 6. Gestión de los recursos pesqueros."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Asesora de Pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-11",
+      "Artículo 11. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-13",
+      "Artículo 13. Permisos de pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-15",
+      "Artículo 15. Especies autóctonas pescables."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-25",
+      "Artículo 25. Organización de competiciones deportivas d"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-28",
+      "Artículo 28. Repoblaciones y sueltas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-29",
+      "Artículo 29. Cría de especies autóctonas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-30",
+      "Artículo 30. Investigación y análisis."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-33",
+      "Artículo 33. Seguimiento y control de la fauna piscícol"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-34",
+      "Artículo 34. Estado sanitario de la fauna piscícola."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-35",
+      "Artículo 35. Mejora del hábitat de las especies piscíco"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-36",
+      "Artículo 36. Conservación de hábitats de las especies p"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-37",
+      "Artículo 37. Conservación y mejora de la vegetación de "
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-38",
+      "Artículo 38. Mejora de la conectividad."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-42",
+      "Artículo 42. Señalización de las aguas a efectos pesque"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-50",
+      "Artículo 50. Escenarios de Pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-51",
+      "Artículo 51. Aguas de Formación de Pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-52",
+      "Artículo 52. Aguas de Control de Especies Exóticas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-56",
+      "Artículo 56. Planificación."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrumentos de ordenación y gestión pesqu"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-58",
+      "Artículo 58. Planes Directores de Ordenación Pesquera."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-59",
+      "Artículo 59. Planes de Gestión de Especies Piscícolas."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-60",
+      "Artículo 60. Planes Técnicos de Gestión Pesquera y Plan"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-61",
+      "Artículo 61. Disposiciones generales de vedas de pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-62",
+      "Artículo 62. Cotos Públicos de Pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-63",
+      "Artículo 63. Cotos Privados de Pesca."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-64",
+      "Artículo 64. Deberes de las personas titulares de los a"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-65",
+      "Artículo 65. Medidas de control."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-76",
+      "Artículo 76. Decomiso de artes y ejemplares pescados."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-78",
+      "Artículo 78. Presunción de veracidad y deber de colabor"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-83",
+      "Artículo 83. Indemnizaciones."
     ]
   ],
   "piedra": [
@@ -9309,6 +9651,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-119",
       "Artículo 119. Cerramientos de las explotaciones agraria"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-56",
+      "Artículo 56. La función docente."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-21",
+      "Artículo 21. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "piezometros": [
@@ -10119,6 +10473,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-25",
+      "Artículo 25. Zonas aptas y zonas de interés."
     ]
   ],
   "pivat": [
@@ -12743,6 +13103,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-22",
+      "Artículo 22. Cadena de valor del equipamiento eléctrico"
     ]
   ],
   "pidan": [
@@ -14157,6 +14523,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-31",
       "Artículo 31. Personas usuarias."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-222",
+      "Artículo 222. Cuotas."
     ]
   ],
   "pii": [
@@ -14197,6 +14569,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-cuarto-inicio-de-las-obras-preparatorias-de-acondic",
       "Artículo cuarto. Inicio de las obras preparatorias de a"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-41",
+      "Artículo 41. Innovación."
     ]
   ],
   "pid": [
@@ -15711,6 +16089,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones en el ámbito comunitario."
     ]
   ],
   "pignorado": [
@@ -15757,6 +16141,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title3",
+      "art-26",
+      "Artículo 26. Titularidad."
     ]
   ],
   "piscifactorias": [
@@ -20103,6 +20493,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "pistolas": [
@@ -21015,6 +21411,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Autorizaciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-11",
+      "Artículo 11. Catálogo municipal de caminos públicos."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-22",
+      "Artículo 22. Traslados."
     ]
   ],
   "piadosas": [
@@ -21963,6 +22371,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-11",
       "Artículo 11. Naturaleza y contenido."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-41",
+      "Artículo 41. Innovación."
     ]
   ],
   "pizarras": [
@@ -22477,6 +22891,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitaciones y prohibiciones de fondeo."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitaciones."
     ]
   ],
   "pintada": [
@@ -24223,6 +24643,68 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-79",
       "Artículo 79. Programa de actuación plurianual."
+    ]
+  ],
+  "pier": [
+    [
+      "BOE-A-2025-3123",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title1",
+      "art-3",
+      "Artículo 3. Organización competencial."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-4",
+      "Artículo 4. Declaración de PIER."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la declaración de PIER."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title3",
+      "art-7",
+      "Artículo 7. Consecuencias de la declaración de PIER."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title3",
+      "art-8",
+      "Artículo 8. Duración de la declaración de un PIER."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title3",
+      "art-9",
+      "Artículo 9. Seguimiento de los PIER."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title3",
+      "art-10",
+      "Artículo 10. Pérdida de los efectos de la declaración c"
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title3",
+      "art-11",
+      "Artículo 11. Colaboración con los concejos."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title3",
+      "art-12",
+      "Artículo 12. Informe anual."
     ]
   ]
 };

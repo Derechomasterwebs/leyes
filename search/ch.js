@@ -891,6 +891,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-17",
       "Artículo 17. Potestad de investigación."
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title1",
+      "art-70",
+      "Artículo 70. Sistemas de ingreso y medios de pago."
     ]
   ],
   "chipre": [
@@ -997,6 +1003,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "champinon": [
@@ -1307,6 +1319,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-41",
+      "Artículo 41. Cuotas."
     ]
   ],
   "champinones": [
@@ -1527,6 +1545,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "chambel": [

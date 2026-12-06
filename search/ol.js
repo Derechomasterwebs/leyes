@@ -1599,6 +1599,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-29",
+      "Artículo 29. Informes de los órganos competentes en mat"
     ]
   ],
   "olvido": [
@@ -1789,6 +1795,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-20",
       "Artículo 20. Impactos principales del cambio climático."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-43",
+      "Artículo 43. Protección del territorio, de la estructur"
     ]
   ],
   "oleoducto": [
@@ -3303,6 +3321,20 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-27",
       "Artículo 27. Recursos paisajísticos."
+    ]
+  ],
+  "olep": [
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-7",
+      "Artículo 7. Oficinas locales de espacios productivos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-38",
+      "Artículo 38. Compromisos para la adhesión."
     ]
   ]
 };

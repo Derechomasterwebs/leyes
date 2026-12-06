@@ -625,6 +625,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de la actividad relacionada con la"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-35",
+      "Artículo 35. Mejora del hábitat de las especies piscíco"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-37",
+      "Artículo 37. Conservación y mejora de la vegetación de "
     ]
   ],
   "rias": [
@@ -3901,6 +3919,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-13",
       "Artículo 13. Supresión del Instituto Andaluz de Reforma"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-32",
+      "Artículo 32. Adaptación del espacio a la capacidad prod"
     ]
   ],
   "rinones": [
@@ -5323,6 +5347,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión técnica de desaparecidos y fosas."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title4",
+      "art-29",
+      "Artículo 29. Rigor presupuestario."
     ]
   ],
   "ritmo": [
@@ -5811,6 +5841,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Principio de desarrollo sostenible."
+    ],
+    [
+      "BOE-A-1998-2572",
+      "title1",
+      "art-71",
+      "Artículo 71. Reajuste de anualidades de los contratos."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title2",
+      "art-14",
+      "Artículo 14. Promoción internacional de productos ecoló"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title3",
+      "art-16",
+      "Artículo 16. Hoja de Ruta de Largo Plazo de Transición "
     ]
   ],
   "rigen": [
@@ -10101,6 +10149,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Art. 3."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title6",
+      "art-33",
+      "Artículo 33. Régimen del personal."
     ]
   ],
   "rite": [
@@ -11165,6 +11219,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-60",
       "Artículo 60. Información, promoción y publicidad de med"
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-30",
+      "Artículo 30. Empresas de nueva creación."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores y principios de la acción voluntari"
     ]
   ],
   "riqueza": [
@@ -14787,6 +14853,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-16",
       "Artículo 16. Sustitución y/o traslado."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-45",
+      "Artículo 45. Derechos."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-88",
+      "Artículo 88. Principios generales."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-179",
+      "Artículo 179. Asesoramiento psicopedagógico."
     ]
   ],
   "rindan": [
@@ -17793,6 +17883,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-9",
       "Artículo 9. Naturaleza de los bienes."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-22",
+      "Artículo 22. Bienes inmateriales de interés cultural."
     ]
   ],
   "riola": [
@@ -19153,6 +19249,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-48",
       "Artículo 48. Empleo en el sector público riojano."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-4",
+      "Artículo 4. Establecimientos, servicios y depósitos far"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-32",
+      "Artículo 32. Servicios de farmacia de atención primaria"
     ]
   ],
   "rivadedeva": [

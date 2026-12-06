@@ -14139,6 +14139,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-16",
       "Artículo 16. Registro de personas prestadoras de servic"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-30",
+      "Artículo 30. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title2",
+      "art-13",
+      "Artículo 13. Objeto, organización y funciones."
     ]
   ],
   "editor": [
@@ -17227,6 +17239,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-27",
       "Artículo 27. Currículum."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-29",
+      "Artículo 29. Estatuto personal."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-37",
+      "Artículo 37. Estatuto personal."
     ]
   ],
   "editara": [
@@ -18713,6 +18737,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-76",
       "Artículo 76. Venta o sustitución forzosa."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-38",
+      "Artículo 38. Ordenación del territorio, planeamiento ur"
     ]
   ],
   "edificatorio": [
@@ -19359,6 +19389,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-97",
       "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-59",
+      "Artículo 59. Educadores sociales."
     ]
   ],
   "educadores": [
@@ -19565,6 +19601,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-33",
       "Artículo 33. Objetivos de la formación y la educación."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-59",
+      "Artículo 59. Educadores sociales."
     ]
   ],
   "ede": [
@@ -21407,6 +21449,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-27",
       "Artículo 27. Precio del suelo con destino a vivienda de"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-59",
+      "Artículo 59. Planeamiento urbanístico y patrimonio cult"
     ]
   ],
   "edificada": [
@@ -21887,6 +21935,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-48",
       "Artículo 48. Funciones de las oficinas de información a"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del sistema educativo extremeño."
     ]
   ],
   "edu": [
@@ -23393,6 +23447,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores y principios de la acción voluntari"
     ]
   ],
   "edi": [
@@ -23881,6 +23941,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-115",
       "Artículo 115. Interés público de la cooperación. Princi"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-9",
+      "Artículo 9. Sensibilización."
     ]
   ],
   "educacionales": [
@@ -24241,6 +24307,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ]
+  ],
+  "edadistas": [
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-75",
+      "Artículo 75. Mujeres mayores."
     ]
   ]
 };

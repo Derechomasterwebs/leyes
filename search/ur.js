@@ -12449,6 +12449,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-11",
       "Artículo 11. Clasificación del suelo urbano."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-44",
+      "Artículo 44. Protección del medio acuático continental,"
     ]
   ],
   "url": [
@@ -13281,6 +13287,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistemas de certificación voluntarios gene"
     ]
   ],
   "urbanas": [
@@ -15069,6 +15081,54 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-38",
+      "Artículo 38. Circulación interna de medicamentos."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-43",
+      "Artículo 43. Depósitos de medicamentos de centros sanit"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-27",
+      "Artículo 27. Servicios operativos."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-78",
+      "Artículo 78. El Centro de Emergencias de Aragón."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-79",
+      "Artículo 79. Servicio de atención de llamadas de urgenc"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-94",
+      "Artículo 94. Sujetos responsables por llamadas al númer"
     ]
   ],
   "urbanizado": [
@@ -15755,6 +15815,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "art-72",
       "Artículo 72. Expropiación forzosa de viviendas y anejos"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-40",
+      "Artículo 40. Efectos de la adhesión a la iniciativa Red"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación farmacéutica."
     ]
   ],
   "urbanizables": [
@@ -16339,6 +16411,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-11",
       "Artículo 11. Particularidades de la evaluación ambienta"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la declaración de PIER."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-59",
+      "Artículo 59. Planeamiento urbanístico y patrimonio cult"
     ]
   ],
   "urbanisticamente": [
@@ -16503,6 +16593,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-12",
       "Artículo 12. Planes especiales de ordenación de los pue"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3123",
+      "title3",
+      "art-7",
+      "Artículo 7. Consecuencias de la declaración de PIER."
     ]
   ],
   "urbanizadas": [
@@ -16679,6 +16781,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-18",
       "Artículo 18. Solares."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-44",
+      "Artículo 44. Protección del medio acuático continental,"
     ]
   ],
   "urbanizada": [
@@ -19839,6 +19947,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-17",
+      "Artículo 17. Atención sanitaria en el ámbito de la salu"
     ]
   ],
   "uretrografia": [

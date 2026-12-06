@@ -11555,6 +11555,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-82",
       "Artículo 82. Evaluación del desempeño del personal empl"
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-9",
+      "Artículo 9. Control de la situación patrimonial de los "
     ]
   ],
   "dada": [
@@ -12939,6 +12945,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-36",
       "Artículo 36. Información pública."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-17",
+      "Artículo 17. Consulta pública del Registro insular de c"
     ]
   ],
   "danoso": [
@@ -14399,6 +14411,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title13",
       "art-79",
       "Artículo 79. Servicios accesorios incluidos en el régim"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "dados": [
@@ -15681,6 +15699,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-27",
       "Artículo 27. Formación del personal de atención al públ"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de la condición de m"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "dacion": [
@@ -16493,6 +16529,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-95",
       "Artículo 95. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-93",
+      "Artículo 93. Medidas provisionales."
     ]
   ],
   "danar": [
@@ -16975,6 +17017,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-28",
+      "Artículo 28. Gestión circular de los residuos."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-11",
+      "Artículo 11. Deberes de las personas destinatarias de l"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-29",
+      "Artículo 29. Informes de los órganos competentes en mat"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ],
   "danando": [
@@ -18377,6 +18449,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-58",
+      "Artículo 58. Materiales naturales procedentes de la ind"
     ]
   ],
   "danada": [
@@ -19483,6 +19561,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-9-bis",
       "Artículo 9 bis. Régimen especial del gasóleo industrial"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "daten": [
@@ -19791,6 +19875,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-21",
       "Artículo 21. Subvenciones crediticias."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-66",
+      "Artículo 66. Planes de recuperación."
     ]
   ],
   "dactilologico": [
@@ -20821,6 +20911,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-10",
       "Artículo 10. Presunción de conformidad y normas armoniz"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-11",
+      "Artículo 11. Fomento de la economía circular en la cont"
     ]
   ],
   "danase": [
@@ -21871,6 +21967,14 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-110",
       "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ]
+  ],
+  "datil": [
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitaciones."
     ]
   ]
 };

@@ -679,6 +679,150 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-41",
       "Artículo 41. Ayudas para la promoción de la accesibilid"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-8",
+      "Artículo 8. Permuta y mutación demanial."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-12",
+      "Artículo 12. Redacción del Catálogo municipal de camino"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-23",
+      "Artículo 23. Contenido mínimo del Plan Director Sectori"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-31",
+      "Artículo 31. Ordenanzas."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-35",
+      "Artículo 35. Señalización."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-41",
+      "Artículo 41. Objetivos."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-42",
+      "Artículo 42. Definiciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-43",
+      "Artículo 43. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-44",
+      "Artículo 44. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-45",
+      "Artículo 45. Funciones de la Federación Balear de Monta"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-46",
+      "Artículo 46. Iniciativa para constituir las rutas sende"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-47",
+      "Artículo 47. Planes especiales de ordenación de rutas s"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-48",
+      "Artículo 48. Proyecto de ruta senderista."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-49",
+      "Artículo 49. Ordenanzas."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-50",
+      "Artículo 50. Efectos de los planes especiales y de los "
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-51",
+      "Artículo 51. Procedimiento de homologación de rutas."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-53",
+      "Artículo 53. Registro de rutas senderistas."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-54",
+      "Artículo 54. De la prohibición de nuevas rutas al marge"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-55",
+      "Artículo 55. De la conservación y policía de las rutas "
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-56",
+      "Artículo 56. Señalización."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-57",
+      "Artículo 57. Definición y tipificación."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-71",
+      "Artículo 71. Clasificación de «Los Caminos a Santiago»."
     ]
   ],
   "rural": [
@@ -2345,6 +2489,90 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-8",
+      "Artículo 8. Permuta y mutación demanial."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-42",
+      "Artículo 42. Definiciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-44",
+      "Artículo 44. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-46",
+      "Artículo 46. Iniciativa para constituir las rutas sende"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-48",
+      "Artículo 48. Proyecto de ruta senderista."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-49",
+      "Artículo 49. Ordenanzas."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-51",
+      "Artículo 51. Procedimiento de homologación de rutas."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-52",
+      "Artículo 52. Cancelación de la homologación."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-55",
+      "Artículo 55. De la conservación y policía de las rutas "
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title6",
+      "art-71",
+      "Artículo 71. Clasificación de «Los Caminos a Santiago»."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title3",
+      "art-15",
+      "Artículo 15. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title3",
+      "art-16",
+      "Artículo 16. Hoja de Ruta de Largo Plazo de Transición "
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title3",
+      "art-17",
+      "Artículo 17. Estrategias de transición energética y cam"
     ]
   ],
   "ruct": [
@@ -3677,6 +3905,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-50",
       "Artículo 50. Fondo de contingencia de ejecución presupu"
+    ],
+    [
+      "BOE-A-2024-14392",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-las-leyes",
+      "Artículo único. Modificación del texto refundido de las"
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 9/2022, de 20 de jul"
     ]
   ],
   "rurales": [
@@ -6245,6 +6485,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-72",
       "Artículo 72. Expropiación forzosa de viviendas y anejos"
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-45",
+      "Artículo 45. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "ruptura": [
@@ -6859,6 +7111,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title3",
+      "art-8",
+      "Artículo 8. Información y difusión."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title3",
+      "art-9",
+      "Artículo 9. Procesos de cambio en el ámbito laboral y e"
     ]
   ],
   "ruinosas": [
@@ -12489,6 +12753,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-135",
       "Artículo 135. Infracciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-32",
+      "Artículo 32. Limitaciones al uso."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-59",
+      "Artículo 59. Infracciones graves."
     ]
   ],
   "rumania": [
@@ -12663,6 +12939,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-63",
       "Artículo 63. Autorización de intervenciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title4",
+      "art-48",
+      "Artículo 48. Tipos de intervención."
     ]
   ],
   "ruralidad": [
@@ -12707,6 +12989,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-18",
       "Artículo 18. Desarrollo de los presupuestos participati"
+    ],
+    [
+      "BOE-A-2024-25051",
+      "title1",
+      "art-6",
+      "Artículo 6. Integración de las escuelas municipales."
     ]
   ],
   "russvi": [
@@ -13649,6 +13937,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "ruleta": [
@@ -14419,6 +14713,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-30",
       "Artículo 30. Finalidad."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de relaciones familiares y si"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-26",
+      "Artículo 26. Obligaciones de la entidad titular del cen"
     ]
   ],
   "runitaria": [

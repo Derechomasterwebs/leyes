@@ -122,5 +122,13 @@ window.BOE_SEARCH_SHARDS["ls"] = {
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
+  ],
+  "lse": [
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto."
+    ]
   ]
 };

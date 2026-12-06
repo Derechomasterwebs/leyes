@@ -6033,6 +6033,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-62",
       "Artículo 62. Información sobre valores."
+    ],
+    [
+      "BOE-A-2024-16885",
+      "title1",
+      "art-4",
+      "Artículo 4. Consulta y dictámenes."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-35",
+      "Artículo 35. Subproductos."
     ]
   ],
   "ultimacion": [
@@ -6823,6 +6835,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-8",
       "Artículo 8. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-71",
+      "Artículo 71. Infracciones cometidas por no residentes e"
     ]
   ],
   "ultraperiferica": [
@@ -7741,6 +7759,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "ultrarrapidas": [

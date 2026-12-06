@@ -17799,6 +17799,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-168",
       "Artículo 168. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones en relación con la actividad "
     ]
   ],
   "obstaculizar": [
@@ -28805,6 +28811,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Dotación del Fondo en los ejercicios poster"
+    ],
+    [
+      "BOE-A-2024-2664",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento oficial de la condición de t"
     ]
   ],
   "obran": [
@@ -28999,6 +29011,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-60",
       "Artículo 60. Reutilización de la información."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-18",
+      "Artículo 18. Registros de Actividades y de Bienes y Der"
     ]
   ],
   "obstaculos": [
@@ -30113,6 +30131,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-37",
       "Artículo 37. Graduación."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-73",
+      "Artículo 73. Sanciones accesorias."
     ]
   ],
   "obtenga": [
@@ -42911,6 +42941,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-26",
       "Artículo 26. Actas de la inspección del juego."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-59",
+      "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación."
     ]
   ],
   "obsta": [
@@ -47689,6 +47731,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Objeción de conciencia."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones en relación con la actividad "
     ]
   ],
   "obligarse": [
@@ -50957,6 +51011,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-86",
+      "Artículo 86. Retirada temporal de la licencia de pesca "
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-16",
+      "Artículo 16. Relación entre las personas voluntarias y "
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title2",
+      "art-12",
+      "Artículo 12. Circunstancias impeditivas para la obtenci"
     ]
   ],
   "obtuviese": [
@@ -54649,6 +54721,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-72",
+      "Artículo 72. Otros órganos de inspección."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title1",
+      "art-9",
+      "Artículo 9. Cooperación y acción ciudadana."
     ]
   ],
   "obre": [
@@ -58063,6 +58147,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-52",
       "Artículo 52. Tipificación de las infracciones graves."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización de nuevas oficinas de farmaci"
     ]
   ],
   "obrase": [
@@ -58405,6 +58495,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Titularidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-154",
+      "Artículo 154. Provisión de puestos de trabajo."
     ]
   ],
   "obligara": [
@@ -59007,6 +59103,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-116",
       "Artículo 116. Suelos contaminados."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos pasivos y responsables."
     ]
   ],
   "obstaculizada": [
@@ -59815,6 +59917,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-116",
       "Artículo 116. Planes económico-financieros de las entid"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title6",
+      "art-47",
+      "Artículo 47. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "observaren": [
@@ -60311,6 +60419,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-45",
       "Artículo 45. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos de tanteo y de retracto."
     ]
   ],
   "obsolescencia": [
@@ -60709,6 +60823,66 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-165",
       "Artículo 165. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-7",
+      "Artículo 7. Oficinas locales de espacios productivos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluación de la obsolescencia e incidenci"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-30",
+      "Artículo 30. Intervenciones para la modernización y reg"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-35",
+      "Artículo 35. Espacio industrial protegido."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-38",
+      "Artículo 38. Compromisos para la adhesión."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-62",
+      "Artículo 62. Programa específico de apoyo."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-63",
+      "Artículo 63. Priorización en las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title3",
+      "art-15",
+      "Artículo 15. Aplicación de los principios de sostenibil"
     ]
   ],
   "obliterados": [
@@ -62027,6 +62201,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-97",
       "Artículo 97. Cobertura presupuestaria de los gastos der"
+    ],
+    [
+      "BOE-A-2025-17857",
+      "title2",
+      "articulo-sexto-vigencia-del-reconocimiento",
+      "Artículo sexto. Vigencia del reconocimiento."
     ]
   ],
   "obteniendo": [
@@ -63803,6 +63983,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-52",
       "Artículo 52. Programa de valoración de competencias."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title3",
+      "art-10",
+      "Artículo 10. Planes generales de inversión."
     ]
   ],
   "obesidad": [
@@ -64731,6 +64917,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Trato respetuoso de la diversidad sexual pe"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-4",
+      "Artículo 4. Tratamiento de las Administraciones pública"
     ]
   ],
   "objetivables": [
@@ -65161,6 +65353,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-48",
       "Artículo 48. Registro de la denominación."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-56",
+      "Artículo 56. Cooperación de los agentes públicos con el"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-62",
+      "Artículo 62. Titularidad y carácter patrimonial de los "
     ]
   ],
   "obligaran": [
@@ -65349,6 +65553,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-103",
       "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-85",
+      "Artículo 85. Régimen de acuerdos de la asamblea general"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-52",
+      "Artículo 52. Reducción del desperdicio alimentario."
     ]
   ],
   "obtienen": [
@@ -66221,6 +66437,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Servicio de interés general."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title3",
+      "art-50",
+      "Artículo 50. Efectos de los planes especiales y de los "
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "obrante": [
@@ -66863,6 +67091,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-302",
       "Artículo 302. Comisión Central."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
     ]
   ],
   "obste": [
@@ -66907,6 +67141,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-85",
       "Artículo 85. Periodos de prueba."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento."
     ]
   ],
   "observe": [
@@ -67671,6 +67911,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-108",
       "Artículo 108. Formalización de los avales."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las organizaciones del Ter"
     ]
   ],
   "obtendria": [
@@ -67997,6 +68243,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-80",
       "Artículo 80. Base imponible."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización de nuevas oficinas de farmaci"
     ]
   ],
   "obedeciere": [
@@ -68161,6 +68413,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-65",
       "Artículo 65. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-36",
+      "Artículo 36. Efectos de la condición de espacio industr"
     ]
   ],
   "obice": [
@@ -68985,6 +69243,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-135",
       "Artículo 135. Infracciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-59",
+      "Artículo 59. Infracciones graves."
     ]
   ],
   "observadora": [
@@ -69949,6 +70213,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-22",
       "Artículo 22. Red de Observatorios de Cambio Climático d"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title2",
+      "art-5",
+      "Artículo 5. Sensibilización, divulgación y participació"
     ]
   ],
   "obteniendose": [
@@ -70097,6 +70367,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-32",
       "Artículo 32. Servicios públicos reservados."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-46",
+      "Artículo 46. Ordenación del territorio y urbanismo."
     ]
   ],
   "objetoras": [
@@ -70355,6 +70631,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-165",
+      "Artículo 165. Exención."
     ]
   ],
   "observadoras": [
@@ -72817,6 +73099,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Derechos de las personas titulares de la t"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "obligadamente": [
@@ -73079,6 +73367,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-199",
       "Artículo 199. Cuota."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-166",
+      "Artículo 166. Cuotas."
     ]
   ],
   "obstruya": [
@@ -74393,6 +74687,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-51",
       "Artículo 51. Atención hospitalaria."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-39",
+      "Artículo 39. Prestación de servicios obstétricos y gine"
     ]
   ],
   "obstructiva": [
@@ -74495,6 +74795,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-21",
       "Artículo 21. Deberes respecto a la adecuación de medida"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "obte": [
@@ -74597,6 +74903,22 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ]
+  ],
+  "obispos": [
+    [
+      "BOE-A-2024-15102",
+      "title1",
+      "art-10",
+      "Artículo 10. Cooperación con la Iglesia católica y otra"
+    ]
+  ],
+  "objecto": [
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-68",
+      "Artículo 68. Contenidos sexistas difundidos a través de"
     ]
   ]
 };

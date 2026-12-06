@@ -54,5 +54,13 @@ window.BOE_SEARCH_SHARDS["ds"] = {
       "art-54",
       "Artículo 54. Responsables."
     ]
+  ],
+  "dsear": [
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-60",
+      "Artículo 60. Planificación de medidas de circularidad e"
+    ]
   ]
 };

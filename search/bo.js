@@ -3543,6 +3543,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Embarque, transporte y desembarque."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "bonos": [
@@ -5317,6 +5323,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-21",
       "Artículo 21. Documentación en la entrega de viviendas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-142",
+      "Artículo 142. Reglas generales para la aplicación de la"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-149",
+      "Artículo 149. Reglas generales para aplicación de las c"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-182",
+      "Artículo 182. Hecho imponible."
     ]
   ],
   "bolsa": [
@@ -9083,6 +9113,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-19",
+      "Artículo 19. Bienes Individuales de interés cultural."
     ]
   ],
   "botella": [
@@ -9951,6 +9987,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-56",
       "Artículo 56. Normas sobre administración del patrimonio"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-60",
+      "Artículo 60. Planificación de medidas de circularidad e"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-47",
+      "Artículo 47. Sector agroforestal, ganadero y pesquero."
     ]
   ],
   "botanica": [
@@ -10507,6 +10555,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-27",
       "Artículo 27. Eventos públicos."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-143",
+      "Artículo 143. Cuotas."
     ]
   ],
   "borja": [
@@ -12835,6 +12889,66 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-75",
       "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-166",
+      "Artículo 166. Cuotas."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-4",
+      "Artículo 4. Establecimientos, servicios y depósitos far"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-14",
+      "Artículo 14. Ampliación y reducción de horario."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-26",
+      "Artículo 26. Transmisiones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-29",
+      "Artículo 29. Cierre."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-30",
+      "Artículo 30. Botiquín farmacéutico."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title6",
+      "art-54",
+      "Artículo 54. Dispensación de medicamentos veterinarios."
     ]
   ],
   "bocas": [
@@ -14335,6 +14449,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-35",
+      "Artículo 35. Espacio industrial protegido."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-75",
+      "Artículo 75. Funciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-27",
+      "Artículo 27. Servicios operativos."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-33",
+      "Artículo 33. De la planificación territorial."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-36",
+      "Artículo 36. De la coordinación del Gobierno de Aragón."
     ]
   ],
   "borde": [
@@ -16635,6 +16779,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-116",
+      "Artículo 116. Cuotas de la tasa por inspecciones y cont"
     ]
   ],
   "bonn": [
@@ -17331,6 +17487,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-59",
       "Artículo 59. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "boyas": [
@@ -17477,6 +17639,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "boya": [
@@ -18291,6 +18465,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-30",
       "Artículo 30. Artes menores de enmalle y/o enredo."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bocados": [
@@ -18385,6 +18565,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "boligrafo": [
@@ -18567,6 +18753,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "bovinos": [
@@ -19535,6 +19727,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-39",
       "Artículo 39. Condiciones generales de las edificaciones"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-59",
+      "Artículo 59. Infracciones graves."
     ]
   ],
   "bordillo": [
@@ -20669,6 +20867,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-48",
       "Artículo 48. Requisitos básicos y procedimientos de aut"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-14",
+      "Artículo 14. Ampliación y reducción de horario."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización de nuevas oficinas de farmaci"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-29",
+      "Artículo 29. Cierre."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-30",
+      "Artículo 30. Botiquín farmacéutico."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-31",
+      "Artículo 31. Botiquín farmacéutico excepcional de carác"
     ]
   ],
   "borrado": [
@@ -21911,6 +22145,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-65",
       "Artículo 65. Bonificaciones en tasas por ocupación priv"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-59",
+      "Artículo 59. Fiscalidad en materia de transición energé"
     ]
   ],
   "bombon": [
@@ -23373,6 +23613,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-57",
       "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ]
+  ],
+  "boliche": [
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-9",
+      "Artículo 9. Artes prohibidas."
     ]
   ]
 };

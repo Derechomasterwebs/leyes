@@ -769,6 +769,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-10",
       "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes específicos de actuación."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title5",
+      "art-144",
+      "Artículo 144. Contenido de los programas municipales de"
     ]
   ],
   "ilicitas": [
@@ -1281,6 +1293,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-141",
       "Artículo 141. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-82",
+      "Artículo 82. Sanciones."
     ]
   ],
   "ilegal": [
@@ -5577,6 +5595,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-99",
       "Artículo 99. Responsabilidades."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-57",
+      "Artículo 57. Definición y tipificación."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title5",
+      "art-18",
+      "Artículo 18. Sanciones."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-8",
+      "Artículo 8. Conductas que perturban la convivencia."
     ]
   ],
   "ilustrisima": [
@@ -8369,6 +8405,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-32",
       "Artículo 32. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title1",
+      "art-7",
+      "Artículo 7. Cooperación con la Administración General d"
     ]
   ],
   "ilustrada": [
@@ -9265,6 +9307,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-71",
       "Artículo 71. El procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen demanial y servidumbres públicas."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-68",
+      "Artículo 68. Contenidos sexistas difundidos a través de"
     ]
   ],
   "ilegitimidad": [
@@ -10161,6 +10215,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-69",
       "Artículo 69. Derechos de las personas."
+    ]
+  ],
+  "ilusiones": [
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-6",
+      "Artículo 6. El apoyo para la activación del proyecto de"
     ]
   ]
 };

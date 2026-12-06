@@ -6573,6 +6573,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-81",
       "Artículo 81. Quebranto de la garantía."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title3",
+      "art-21",
+      "Artículo 21. Infracciones en materia de incompatibilida"
     ]
   ],
   "quedara": [
@@ -8911,6 +8917,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de los Ingresos Tributarios d"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "quality": [
@@ -9769,6 +9793,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-61",
       "Artículo 61. Sanciones para las infracciones graves."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-125",
+      "Artículo 125. Medidas de conciliación en las actividade"
     ]
   ],
   "quorum": [
@@ -16671,6 +16701,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Calidad de la prestación y evaluación del s"
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title3",
+      "art-10",
+      "Artículo 10. Planes generales de inversión."
     ]
   ],
   "quinquenal": [
@@ -16961,6 +16997,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-131",
       "Artículo 131. Plan Vasco de Inclusión."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-10",
+      "Artículo 10. Planificación autonómica, insular y local."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-61",
+      "Artículo 61. Perspectiva energética y climática en los "
     ]
   ],
   "quintos": [
@@ -17329,6 +17377,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-20",
       "Artículo 20. Comisión para el Impulso Demográfico."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-25",
+      "Artículo 25. Elección y nombramiento de los miembros de"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-34",
+      "Artículo 34. Definición, elección y nombramiento."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-41",
+      "Artículo 41. Composición."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-48",
+      "Artículo 48. Mandato estratégico."
+    ],
+    [
+      "BOE-A-2024-16512",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección, nombramiento y mandato."
     ]
   ],
   "quieran": [
@@ -21591,6 +21669,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-40",
       "Artículo 40. Asamblea de delegadas y delegados."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-157",
+      "Artículo 157. Niveles de conocimiento."
     ]
   ],
   "quepa": [
@@ -24319,6 +24403,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-ley-foral-general-tributaria",
       "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-169",
+      "Artículo 169. El procedimiento informal de solución."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-170",
+      "Artículo 170. El procedimiento disciplinario."
     ]
   ],
   "quebrantamiento": [
@@ -28831,6 +28927,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-12",
+      "Artículo 12. Guía sanitaria."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-16",
+      "Artículo 16. Unidad Especializada de Atención a la Tran"
     ]
   ],
   "quirurgicas": [
@@ -29133,6 +29241,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia a través de Osakidetza-Servicio"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-12",
+      "Artículo 12. Guía sanitaria."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de las personas trans."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "queriendo": [
@@ -30037,6 +30169,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-38",
+      "Artículo 38. Circulación interna de medicamentos."
     ]
   ],
   "qualifications": [
@@ -30549,6 +30687,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes especiales de caminos."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos."
     ]
   ],
   "quemador": [
@@ -30681,6 +30831,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-35",
       "Artículo 35. Estándares urbanísticos."
+    ],
+    [
+      "BOE-A-2025-17857",
+      "title1",
+      "articulo-primero-requisitos-para-poder-solicitar-el-reconoci",
+      "Artículo primero. Requisitos para poder solicitar el re"
     ]
   ],
   "quirurgico": [
@@ -31451,6 +31607,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-15",
       "Artículo 15. Penetración de energías renovables."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes especiales de caminos."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-92",
+      "Artículo 92. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-96",
+      "Artículo 96. Cuotas."
     ]
   ],
   "quinquenio": [
@@ -32339,6 +32513,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-11",
       "Artículo 11. Naturaleza jurídica de los consejos regula"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ],
   "quebranten": [
@@ -34335,6 +34515,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-167",
       "Artículo 167. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-114",
+      "Artículo 114. Responsables."
     ]
   ],
   "quebrantase": [
@@ -35183,6 +35369,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "queridas": [
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-2",
+      "Artículo 2. Modelo de atención."
     ]
   ]
 };

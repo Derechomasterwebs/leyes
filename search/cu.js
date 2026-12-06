@@ -10103,6 +10103,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. Derechos y deberes de los farmacéuticos."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
     ]
   ],
   "cuenten": [
@@ -27187,6 +27193,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-24",
       "Artículo 24. Ámbito y plazo."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "cultura": [
@@ -29611,6 +29623,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-33",
+      "Artículo 33. Erradicación del sexismo en el lenguaje so"
     ]
   ],
   "cubierto": [
@@ -46243,6 +46261,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-14-sexies",
       "Artículo 14 sexies. Deducción por gastos de transporte "
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title4",
+      "art-37",
+      "Artículo 37. Formación profesional."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones específicas en el acceso."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-14",
+      "Artículo 14. La escuela rural."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-48",
+      "Artículo 48. Asociaciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-28",
+      "Artículo 28. Obligaciones del heredero legal que curse "
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-10",
+      "Artículo 10. Correcciones y medidas educativas."
     ]
   ],
   "cuentan": [
@@ -49101,6 +49155,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-27",
       "Artículo 27. Currículum."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-27",
+      "Artículo 27. Alumnado con altas capacidades intelectual"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-35",
+      "Artículo 35. Ayudas para material curricular."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-79",
+      "Artículo 79. Las tecnologías de la información y la com"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-85",
+      "Artículo 85. Aprendizajes."
     ]
   ],
   "cultural": [
@@ -52325,6 +52415,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-32",
       "Artículo 32. Procedimiento de adjudicación de las vivie"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-16",
+      "Artículo 16. Reglamentación."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title6",
+      "art-34",
+      "Artículo 34. Medidas de conservación, protección y recu"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title3",
+      "art-33",
+      "Artículo 33. Seguimiento y control de la fauna piscícol"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-60",
+      "Artículo 60. Planes Técnicos de Gestión Pesquera y Plan"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-76",
+      "Artículo 76. Decomiso de artes y ejemplares pescados."
     ]
   ],
   "culminara": [
@@ -52863,6 +52983,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-31",
       "Artículo 31. Exención de obligaciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-43",
+      "Artículo 43. Igualdad de derechos y deberes."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-27",
+      "Artículo 27. Supuestos de transmisión."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-28",
+      "Artículo 28. Obligaciones del heredero legal que curse "
     ]
   ],
   "cumplimentaran": [
@@ -55469,6 +55607,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-55",
       "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
     ]
   ],
   "cumplimentados": [
@@ -56235,6 +56379,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenido de la Estrategia Vasca de Empleo"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-91",
+      "Artículo 91. La iniciativa emblemática «Espacios produc"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "curriculo": [
@@ -57769,6 +57925,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-16",
       "Artículo 16. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title4",
+      "art-15",
+      "Artículo 15. Deberes."
     ]
   ],
   "cumpliran": [
@@ -59153,6 +59315,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-65",
       "Artículo 65. Bonificaciones en tasas por ocupación priv"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-96",
+      "Artículo 96. Incoación."
     ]
   ],
   "cuidado": [
@@ -70737,6 +70905,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-231",
       "Artículo 231. Graduación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones."
     ]
   ],
   "custodiar": [
@@ -72517,6 +72691,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-59",
       "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-58",
+      "Artículo 58. Cuotas."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación."
     ]
   ],
   "cuantitativos": [
@@ -74383,6 +74569,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-69",
       "Artículo 69. Sanciones."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-6",
+      "Artículo 6. Acción pública."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title7",
+      "art-82",
+      "Artículo 82. Sanciones."
     ]
   ],
   "cubiertos": [
@@ -76549,6 +76747,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-103",
       "Artículo 103. Mancomunidades de municipios pertenecient"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
     ]
   ],
   "cualitativos": [
@@ -79463,6 +79667,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. Eliminación."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-187",
+      "Artículo 187. Hecho imponible."
     ]
   ],
   "custodiados": [
@@ -83417,6 +83627,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-51",
       "Artículo 51. Retribuciones."
+    ],
+    [
+      "BOE-A-2024-25051",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de integración de las escuel"
     ]
   ],
   "cubran": [
@@ -86447,6 +86663,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de las entidades que realizan ac"
     ]
   ],
   "curva": [
@@ -87297,6 +87519,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-13",
       "Artículo 13. El Registro de Solicitantes de Vivienda Pr"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación Primaria."
     ]
   ],
   "cuantitativas": [
@@ -87955,6 +88183,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-22",
       "Artículo 22. Registros de los productos."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "cumplimente": [
@@ -89043,6 +89277,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-47",
       "Artículo 47. Procedimientos de selección."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-73",
+      "Artículo 73. Actividades de ocio."
     ]
   ],
   "cuidara": [
@@ -89645,6 +89885,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-68",
       "Artículo 68. Medidas de control sanitario."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-32",
+      "Artículo 32. Erradicación del sexismo en el lenguaje in"
     ]
   ],
   "cumpliendose": [
@@ -90623,6 +90869,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-26",
       "Artículo 26. Resolución, plazo para resolver, notificac"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title3",
+      "art-14",
+      "Artículo 14. Exención de la evaluación y calificación d"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title3",
+      "art-16",
+      "Artículo 16. Fomento y reconocimiento del nivel de vale"
     ]
   ],
   "cuidar": [
@@ -92271,6 +92529,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-140",
       "Artículo 140. Obligación de reponer, restaurar e indemn"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-105",
+      "Artículo 105. Medidas e instrumentos para el seguimient"
     ]
   ],
   "cuantificandolos": [
@@ -92559,6 +92823,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-23-bis",
       "Artículo 23 bis. Cobertura de la actividad asistencial "
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "curve": [
@@ -94377,6 +94647,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-67-quinquies",
       "Artículo 67 quinquies. Procedimiento simplificado."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-65",
+      "Artículo 65. Alcance de los proyectos tractores de la i"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title3",
+      "art-53",
+      "Artículo 53. Separación estructural de actividades y si"
     ]
   ],
   "cuadernos": [
@@ -94523,6 +94805,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-38",
+      "Artículo 38. Compromisos para la adhesión."
     ]
   ],
   "cultivadas": [
@@ -94855,6 +95143,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-122",
       "Artículo 122. Bancos de tierras."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cuarter": [
@@ -96345,6 +96639,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-91",
+      "Artículo 91. Objeto y organización de la etapa."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-114",
+      "Artículo 114. Enseñanzas artísticas superiores."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-6",
+      "Artículo 6. Educación Primaria."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-7",
+      "Artículo 7. Educación Secundaria Obligatoria y Bachille"
     ]
   ],
   "cumplian": [
@@ -97515,6 +97833,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-35",
       "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-11",
+      "Artículo 11. Apoyos para un envejecimiento activo."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-15",
+      "Artículo 15. Apoyo familiar para la promoción de la aut"
     ]
   ],
   "culto": [
@@ -98799,6 +99135,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-27",
       "Artículo 27. Currículum."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-18",
+      "Artículo 18. Registros de Actividades y de Bienes y Der"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-51",
+      "Artículo 51. Evaluación de los méritos, curriculum vita"
     ]
   ],
   "cubriran": [
@@ -100089,6 +100437,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Custodia y conservación de medicamentos y "
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
     ]
   ],
   "curacion": [
@@ -102523,6 +102877,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12. Racionalización en la gestión del Registro"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-38",
+      "Artículo 38. Compromisos para la adhesión."
     ]
   ],
   "curativas": [
@@ -103153,6 +103513,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-28",
       "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-28",
+      "Artículo 28. Alumnado de incorporación tardía al sistem"
     ]
   ],
   "cuidando": [
@@ -104913,6 +105279,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title12",
       "art-233",
       "Artículo 233. Tasa T-8. Tasa de suministros de agua y e"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-62",
+      "Artículo 62. Economía circular para alcanzar los objeti"
     ]
   ],
   "cup": [
@@ -105451,6 +105823,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-49",
       "Artículo 49. Efectos de la extinción de la prestación."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-53",
+      "Artículo 53. Acuerdos voluntarios de carácter social en"
     ]
   ],
   "cumplirla": [
@@ -105721,6 +106099,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-50",
       "Artículo 50. Atención de las necesidades puntuales de c"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones en el ámbito de los servicios "
     ]
   ],
   "cumplio": [
@@ -106071,6 +106455,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "cubas": [
@@ -106351,6 +106741,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-28",
       "Artículo 28. Valor de enajenación."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cuatrienal": [
@@ -107723,6 +108119,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-99",
       "Artículo 99. Emisión de valores."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "culpas": [
@@ -108871,6 +109273,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-22",
       "Artículo 22. Procedimiento para el otorgamiento."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones y derechos del farmacéutico re"
     ]
   ],
   "curativos": [
@@ -108981,6 +109389,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-23",
       "Artículo 23. Comunicación e información."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title6",
+      "art-54",
+      "Artículo 54. Dispensación de medicamentos veterinarios."
     ]
   ],
   "cuali": [
@@ -110101,6 +110515,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-60",
       "Artículo 60. Sanciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-58",
+      "Artículo 58. Promoción de técnicas y tecnologías para e"
     ]
   ],
   "cualitativamente": [
@@ -110903,6 +111323,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-54",
       "Artículo 54. Infracciones de las personas que realizan "
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-32",
+      "Artículo 32. Erradicación del sexismo en el lenguaje in"
     ]
   ],
   "cunicultura": [
@@ -111225,6 +111651,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Adquisición en procedimientos administrati"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-99",
+      "Artículo 99. Objeto y organización."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-115",
+      "Artículo 115. Otras enseñanzas de música o danza."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-124",
+      "Artículo 124. Enseñanzas."
     ]
   ],
   "cualificar": [
@@ -111771,6 +112215,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-59",
+      "Artículo 59. Planeamiento urbanístico y patrimonio cult"
     ]
   ],
   "custodian": [
@@ -112379,6 +112829,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-29",
       "Artículo 29. Facultades de comprobación."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-7",
+      "Artículo 7. Familias monoparentales."
     ]
   ],
   "cursa": [
@@ -112691,6 +113147,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-56",
       "Artículo 56. Tarifas."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-23",
+      "Artículo 23. Acreditación identificativa."
     ]
   ],
   "cuantificara": [
@@ -112879,6 +113341,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-79",
       "Artículo 79. Programa de actuación plurianual."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-28",
+      "Artículo 28. Cuenta satélite de producción doméstica."
     ]
   ],
   "cuidarla": [
@@ -114037,6 +114511,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-22",
       "Artículo 22. Uso de la tarjeta."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-33",
+      "Artículo 33. Colaboración socio-sanitaria."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención libre de restricciones."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-6",
+      "Artículo 6. El apoyo para la activación del proyecto de"
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-14",
+      "Artículo 14. Apoyo a familias y personas cuidadoras en "
     ]
   ],
   "cundo": [
@@ -115303,6 +115807,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-140",
       "Artículo 140. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-150",
+      "Artículo 150. Cuotas."
     ]
   ],
   "curtido": [
@@ -115399,6 +115909,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "curricanes": [
@@ -115559,6 +116075,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-17",
       "Artículo 17. Categorías de los bienes inmateriales."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title2",
+      "art-22",
+      "Artículo 22. Bienes inmateriales de interés cultural."
     ]
   ],
   "culinaria": [
@@ -117357,6 +117879,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-27",
       "Artículo 27. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-54",
+      "Artículo 54. Corporación Radio y Televisión de Galicia."
     ]
   ],
   "cuatrocientos": [
@@ -118033,6 +118561,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-39",
       "Artículo 39. Inspección y vigilancia de los animales."
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cuidarlas": [
@@ -118289,6 +118823,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-24",
       "Artículo 24. Apoyo a la familia y a las personas cuidad"
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones en el ámbito de los servicios "
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a recibir cuidados paliativos integ"
+    ],
+    [
+      "BOE-A-2025-13560",
+      "title4",
+      "art-23",
+      "Artículo 23. Apoyo e información a las familias y las p"
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-11",
+      "Artículo 11. Apoyos para un envejecimiento activo."
+    ],
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-14",
+      "Artículo 14. Apoyo a familias y personas cuidadoras en "
     ]
   ],
   "cuasi": [
@@ -118563,6 +119127,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-34",
       "Artículo 34. Usos y actividades en suelo urbano consoli"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-61",
+      "Artículo 61. Implantación de los planes de protección c"
     ]
   ],
   "cuadruplicado": [
@@ -119935,6 +120505,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-160",
       "Artículo 160. Personas responsables."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-93",
+      "Artículo 93. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-94",
+      "Artículo 94. Sujetos responsables por llamadas al númer"
     ]
   ],
   "cuadradosy": [
@@ -120685,6 +121267,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title41",
       "art-1908",
       "Artículo 1908."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-2",
+      "Artículo 2. Modelo de atención."
     ]
   ],
   "curiales": [
@@ -121591,6 +122179,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-140",
       "Artículo 140. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-150",
+      "Artículo 150. Cuotas."
     ]
   ],
   "curricaneros": [
@@ -122993,6 +123587,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Medidas extraordinarias en materia de selec"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title8",
+      "art-35",
+      "Artículo 35. Promoción del voluntariado en contenidos e"
     ]
   ],
   "culminado": [
@@ -123425,6 +124025,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-85",
       "Artículo 85. Calificación de infracciones leves."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones."
     ]
   ],
   "cugat": [
@@ -123665,6 +124271,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas obligadas y sus deberes."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title3",
+      "art-37",
+      "Artículo 37. Deberes de los titulares de bienes del Pat"
     ]
   ],
   "cuorums": [
@@ -123757,6 +124369,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-2",
+      "Artículo 2. Modelo de atención."
     ]
   ],
   "cuidadosa": [
@@ -124365,6 +124989,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ]
+  ],
+  "culminadas": [
+    [
+      "BOE-A-2024-4289",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyos para la inserción sociolaboral."
     ]
   ]
 };

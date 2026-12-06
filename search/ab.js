@@ -879,6 +879,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-19",
       "Artículo 19. Exenciones aplicables a cánones concesiona"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title2",
+      "art-12",
+      "Artículo 12. Licencias de pesca recreativa."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
     ]
   ],
   "abril": [
@@ -7631,6 +7643,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Perspectiva de género en las políticas públ"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-32",
+      "Artículo 32. Fomento de la permanencia en el sistema ed"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización de nuevas oficinas de farmaci"
     ]
   ],
   "abandono": [
@@ -8973,6 +9003,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-108",
       "Artículo 108. Prevención y atención de la soledad no de"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención libre de restricciones."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title2",
+      "art-35",
+      "Artículo 35. Formación de los profesionales."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-36",
+      "Artículo 36. Protocolo de atención a las realidades tra"
     ]
   ],
   "abusiva": [
@@ -9641,6 +9689,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-52",
       "Artículo 52. Tipificación de las infracciones graves."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-94",
+      "Artículo 94. Sujetos responsables por llamadas al númer"
     ]
   ],
   "abono": [
@@ -21989,6 +22043,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-45",
       "Artículo 45. Suspensión por incumplimiento de obligacio"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-31",
+      "Artículo 31. Medidas de prevención del absentismo escol"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-37",
+      "Artículo 37. Transporte escolar."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-58",
+      "Artículo 58. Funciones del profesorado."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-182",
+      "Artículo 182. Funciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title8",
+      "art-187",
+      "Artículo 187. Cooperación con la Administración Local."
     ]
   ],
   "abarca": [
@@ -22717,6 +22801,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-28",
       "Artículo 28. Órganos de gobierno en funciones."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-14",
+      "Artículo 14. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-22",
+      "Artículo 22. Las personas en los espacios productivos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-62",
+      "Artículo 62. Programa específico de apoyo."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-67",
+      "Artículo 67. Procedimiento y contenido de la declaració"
     ]
   ],
   "abstenerse": [
@@ -29315,6 +29435,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-133",
       "Artículo 133. Infracciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-100",
+      "Artículo 100. Tramitación abreviada."
     ]
   ],
   "abiotica": [
@@ -29925,6 +30051,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-85",
+      "Artículo 85. Llamadas al Centro de Emergencias de Aragó"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-96",
+      "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-97",
+      "Artículo 97. Infracciones leves."
     ]
   ],
   "absolutos": [
@@ -30191,6 +30335,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-44",
       "Artículo 44. Medios de comprobación."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-115",
+      "Artículo 115. Integración de la perspectiva de género e"
     ]
   ],
   "abarcar": [
@@ -30853,6 +31003,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-44",
       "Artículo 44. Centros de Iniciativas Turísticas."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-10",
+      "Artículo 10. Plan director de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes específicos de actuación."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-29",
+      "Artículo 29. Tipologías de intervención en los espacios"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-65",
+      "Artículo 65. Alcance de los proyectos tractores de la i"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-119",
+      "Artículo 119. Fomento del emprendimiento femenino."
     ]
   ],
   "abonado": [
@@ -33391,6 +33571,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-17",
       "Artículo 17. Acción social."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title7",
+      "art-163",
+      "Artículo 163. Derechos preferentes para acceder al tele"
     ]
   ],
   "absorbidas": [
@@ -34699,6 +34891,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "abarcara": [
@@ -36481,6 +36679,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-232",
       "Artículo 232. Exención de responsabilidad y reducción d"
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-88",
+      "Artículo 88. Cuotas."
     ]
   ],
   "abstractas": [
@@ -36857,6 +37061,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de relaciones familiares y si"
     ]
   ],
   "abonarsele": [
@@ -37897,6 +38107,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-82",
+      "Artículo 82. Órganos."
     ]
   ],
   "abstenciones": [
@@ -38891,6 +39107,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-73",
       "Artículo 73. Abandono de barcos, vehículos y otros ense"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Comunidad de Madrid y de"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-34",
+      "Artículo 34. Responsabilidad en casos de abandonos inco"
     ]
   ],
   "abstractos": [
@@ -42731,6 +42959,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-91",
       "Artículo 91. Infracciones constitutivas de infracción p"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title7",
+      "art-92",
+      "Artículo 92. Remisión a la jurisdicción penal."
     ]
   ],
   "absolutoria": [
@@ -43117,6 +43351,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-120",
       "Artículo 120. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-92",
+      "Artículo 92. Responsabilidades en otros ámbitos."
     ]
   ],
   "abstenga": [
@@ -43511,6 +43751,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-46",
       "Artículo 46. Efectos de la suspensión."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-93",
+      "Artículo 93. Sujetos responsables."
     ]
   ],
   "absueltos": [
@@ -44513,6 +44759,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-28",
       "Artículo 28. Órganos de gobierno en funciones."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-63",
+      "Artículo 63. Deber de colaboración y comunicación de re"
     ]
   ],
   "abstracta": [
@@ -44927,6 +45179,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-32",
       "Artículo 32. Caducidad."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuotas."
     ]
   ],
   "abonandose": [
@@ -45975,6 +46233,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Definición de otros conceptos."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title5",
+      "art-73",
+      "Artículo 73. Procedimiento de constitución."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title5",
+      "art-19",
+      "Artículo 19. El Plan de voluntariado."
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-6",
+      "Artículo 6. Impulso de la producción propia."
+    ],
+    [
+      "BOE-A-2024-8369",
+      "title2",
+      "art-3",
+      "Artículo 3. Declaración de patrimonio y de actividades "
     ]
   ],
   "abreviados": [
@@ -48877,6 +49159,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-17",
       "Artículo 17. Plan gallego de estadística."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes especiales de caminos."
     ]
   ],
   "abogadas": [
@@ -49767,6 +50055,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-17",
       "Artículo 17. Fomento de la inscripción en el registro d"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-55",
+      "Artículo 55. Registro Vasco de Iniciativas de Transició"
     ]
   ],
   "abastecidas": [
@@ -50207,6 +50501,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-63",
       "Artículo 63. Repercusión del canon."
+    ],
+    [
+      "BOE-A-2009-1259",
+      "title4",
+      "art-13",
+      "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "abarquen": [
@@ -51407,6 +51713,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-24",
       "Artículo 24. Formación a profesionales de la salud."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title2",
+      "art-31",
+      "Artículo 31. Medidas en materia de nuevas tecnologías."
     ]
   ],
   "absolvire": [
@@ -52069,6 +52381,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-107",
       "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-66",
+      "Artículo 66. Principios generales."
     ]
   ],
   "absorber": [
@@ -52737,6 +53055,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "abandonaron": [
@@ -53343,6 +53667,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicidad de las sesiones."
+    ],
+    [
+      "BOE-A-2024-25455",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación."
     ]
   ],
   "abastecer": [
@@ -53853,6 +54183,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades turísticas."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-70",
+      "Artículo 70. Adhesión para la colaboración en la captac"
     ]
   ],
   "abe": [
@@ -54815,6 +55151,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-11",
       "Artículo 11. Exclusión de la renta derivada del transpo"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-42",
+      "Artículo 42. Despliegue acelerado de tecnología de ener"
     ]
   ],
   "abandonarian": [
@@ -55809,6 +56151,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-31",
       "Artículo 31. Educación."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title5",
+      "art-34",
+      "Artículo 34. Responsabilidad en casos de abandonos inco"
     ]
   ],
   "abanderen": [
@@ -56529,6 +56877,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-54",
       "Artículo 54. Estrategias regionales de salud y programa"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-60",
+      "Artículo 60. Espacios electorales."
     ]
   ],
   "abortos": [
@@ -58885,6 +59239,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title6",
+      "art-91",
+      "Artículo 91. La iniciativa emblemática «Espacios produc"
     ]
   ],
   "abres": [
@@ -59323,6 +59683,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-167",
       "Artículo 167. Concurso de normas punitivas y de infracc"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "abc": [
@@ -59919,6 +60285,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Establecimiento de circunscripciones económ"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-39",
+      "Artículo 39. Procedimiento para la adhesión a la inicia"
     ]
   ],
   "abanderar": [
@@ -60743,6 +61121,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-30",
       "Artículo 30. Afectación de responsabilidades."
+    ]
+  ],
+  "aboga": [
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

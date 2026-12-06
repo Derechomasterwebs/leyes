@@ -11305,6 +11305,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-82",
       "Artículo 82. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-9",
+      "Artículo 9. Tipificación de las conductas que perturban"
     ]
   ],
   "negarse": [
@@ -12679,6 +12685,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-127",
+      "Artículo 127. Cuotas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-189",
+      "Artículo 189. Cuotas."
     ]
   ],
   "negociaciones": [
@@ -15919,6 +15937,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias y facultades."
+    ],
+    [
+      "BOE-A-2025-412",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la participación institucional"
     ]
   ],
   "negociadoras": [
@@ -16299,6 +16323,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-41",
       "Artículo 41. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-131",
+      "Artículo 131. La Comisión Consultiva Autonómica para la"
     ]
   ],
   "negociacion": [
@@ -24539,6 +24569,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-145",
       "Artículo 145. Acuerdos sociales sometidos a autorizació"
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title3",
+      "art-32",
+      "Artículo 32. Registro de Entidades de Voluntariado de C"
+    ],
+    [
+      "BOE-A-2024-13825",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipología y régimen jurídico del personal d"
     ]
   ],
   "negociadores": [
@@ -25237,6 +25279,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-37",
       "Artículo 37. Concepto de establecimientos de alojamient"
+    ],
+    [
+      "BOE-A-2025-6193",
+      "title2",
+      "art-10",
+      "Artículo 10. Alfabetización mediática y digital."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "negociara": [
@@ -30213,6 +30267,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-7",
       "Artículo 7. Otras medidas en materia de servicios socia"
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-74",
+      "Artículo 74. Mujeres con discapacidad."
     ]
   ],
   "negase": [
@@ -32639,6 +32699,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de centros de carácter residencia"
     ]
   ],
   "negar": [
@@ -34665,6 +34731,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-19",
+      "Artículo 19. Atención de menores transexuales."
     ]
   ],
   "negado": [
@@ -34977,6 +35049,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-176",
       "Artículo 176. Tarifa."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-103",
+      "Artículo 103. Cuotas."
     ]
   ],
   "negociantes": [
@@ -35131,6 +35209,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-40",
       "Artículo 40. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title6",
+      "art-41",
+      "Artículo 41. Competencia en inspección y sancionadora."
     ]
   ],
   "negociada": [
@@ -35711,6 +35795,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-32",
+      "Artículo 32. Economía circular."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-4",
+      "Artículo 4. Igualdad de trato entre mujeres y hombres."
     ]
   ],
   "neonatal": [
@@ -36629,6 +36725,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-46",
       "Artículo 46. Entidad constitutiva de propiedad minorita"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "necesitase": [
@@ -37279,6 +37381,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-32",
+      "Artículo 32. Economía circular."
     ]
   ],
   "neutrales": [
@@ -37845,6 +37965,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-43",
       "Artículo 43. Tarifas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "network": [
@@ -40119,6 +40251,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "nefelometrica": [
@@ -40975,6 +41113,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-81",
+      "Artículo 81. Cuotas."
     ]
   ],
   "neonata": [

@@ -7203,6 +7203,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-181",
       "Artículo 181. Beneficiarios."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-22",
+      "Artículo 22. Traslados."
     ]
   ],
   "futuro": [
@@ -8395,6 +8407,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Sistema de Concejo."
+    ],
+    [
+      "BOE-A-2025-715",
+      "title3",
+      "art-7",
+      "Artículo 7. Ayuda para favorecer el relevo generacional"
     ]
   ],
   "funcionarios": [
@@ -24187,6 +24205,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-46",
+      "Artículo 46. Deberes."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-73",
+      "Artículo 73. Educación en valores."
     ]
   ],
   "fundamento": [
@@ -26501,6 +26531,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-48",
       "Artículo 48. Ejecución de modificaciones o mejoras."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title2",
+      "art-10",
+      "Artículo 10. Discriminación sexista por error."
     ]
   ],
   "funcionalmente": [
@@ -36247,6 +36283,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Funcionamiento."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title10",
+      "art-70",
+      "Artículo 70. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-32",
+      "Artículo 32. Servicios de farmacia de atención primaria"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-25",
+      "Artículo 25. Funcionamiento del Consejo de protección c"
     ]
   ],
   "fuesen": [
@@ -37903,6 +37957,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-22",
       "Artículo 22. Concepto y ámbito."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title2",
+      "art-19",
+      "Artículo 19. Funcionamiento."
     ]
   ],
   "fundacional": [
@@ -40901,6 +40961,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-79",
       "Artículo 79. Principios generales."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-11",
+      "Artículo 11. Catálogo municipal de caminos públicos."
     ]
   ],
   "funde": [
@@ -45555,6 +45621,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-8",
       "Artículo 8. Estrategia de Promoción del Tercer Sector d"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title3",
+      "art-66",
+      "Artículo 66. El derecho y el deber de convivencia."
     ]
   ],
   "funerales": [
@@ -47513,6 +47585,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16",
       "Artículo 16. Funcionamiento y medios."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-33",
+      "Artículo 33. Autorización y responsabilidad."
     ]
   ],
   "fundamentaran": [
@@ -48009,6 +48087,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-86",
       "Artículo 86. Funciones del Consejo Vasco de Políticas P"
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores y principios de la acción voluntari"
     ]
   ],
   "fundamentadas": [
@@ -48537,6 +48621,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-215",
       "Artículo 215. Contenido de la memoria de gestión."
+    ],
+    [
+      "BOE-A-2025-21451",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto."
     ]
   ],
   "funcionarias": [
@@ -51313,6 +51403,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-72",
       "Artículo 72. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-35",
+      "Artículo 35. Espacio industrial protegido."
     ]
   ],
   "fusionado": [
@@ -51931,6 +52027,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-22",
       "Artículo 22. Farmacéutico/a sustituto/a."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-29",
+      "Artículo 29. Abandono de energías no renovables por par"
     ]
   ],
   "funerarias": [
@@ -54033,6 +54135,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Localización, exhumación e identificación d"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
     ]
   ],
   "fueloleos": [
@@ -55499,6 +55607,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-17",
       "Artículo 17. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuotas."
     ]
   ],
   "fuertes": [
@@ -56415,6 +56529,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-100",
       "Artículo 100. Contenido de la autorización de emisiones"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-25",
+      "Artículo 25. Zonas aptas y zonas de interés."
     ]
   ],
   "fungible": [
@@ -58339,6 +58459,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-40",
       "Artículo 40. Objeto, ámbito y funciones de los proyecto"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-49",
+      "Artículo 49. Cotos de Pesca."
     ]
   ],
   "fundadora": [
@@ -58767,6 +58893,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-31",
       "Artículo 31. Servicio de información turística."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-35",
+      "Artículo 35. Señalización."
     ]
   ],
   "fusiona": [
@@ -62065,6 +62197,22 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ]
+  ],
+  "futiles": [
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-96",
+      "Artículo 96. Infracciones graves."
+    ]
+  ],
+  "funcionabilidad": [
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-11",
+      "Artículo 11. Fomento de la economía circular en la cont"
     ]
   ]
 };

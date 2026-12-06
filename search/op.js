@@ -3417,6 +3417,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos en la prestación de los servicio"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "optimizacion": [
@@ -11951,6 +11957,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes locales de Economía Circular."
     ]
   ],
   "operadores": [
@@ -15953,6 +15965,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-11",
       "Artículo 11. Carga lectiva y carga global."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-81",
+      "Artículo 81. La capacidad emprendedora."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-112",
+      "Artículo 112. Enseñanzas elementales y profesionales de"
     ]
   ],
   "oportuna": [
@@ -18583,6 +18607,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-57",
       "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-78",
+      "Artículo 78. El Centro de Emergencias de Aragón."
     ]
   ],
   "optara": [
@@ -18927,6 +18957,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de centros de carácter residencia"
     ]
   ],
   "optar": [
@@ -22451,6 +22487,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-20",
       "Artículo 20. Regulación del procedimiento electoral y d"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-9",
+      "Artículo 9. Elección de la lengua base."
     ]
   ],
   "opte": [
@@ -31607,6 +31649,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-13",
       "Artículo 13. Plan de excavación selectiva."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2025-26848",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "optarse": [
@@ -32385,6 +32439,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades de la cooperación riojana."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-7",
+      "Artículo 7. Familias monoparentales."
     ]
   ],
   "operarse": [
@@ -39355,6 +39415,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12. Planes especiales de ordenación de los pue"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-20",
+      "Artículo 20. Las comarcas de Aragón."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title2",
+      "art-34",
+      "Artículo 34. De la planificación funcional."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-52",
+      "Artículo 52. Tipos de planes."
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title3",
+      "art-60",
+      "Artículo 60. Adaptación y revisión de los planes de pro"
+    ],
+    [
+      "BOE-A-2024-15350",
+      "title4",
+      "art-96",
+      "Artículo 96. Infracciones graves."
     ]
   ],
   "optimicen": [
@@ -41475,6 +41571,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-76",
       "Artículo 76. Prerrogativas de la Administración."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-136",
+      "Artículo 136. Principios."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-119",
+      "Artículo 119. Deducciones."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-13825",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "oponible": [
@@ -42537,6 +42657,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenido de la Estrategia Vasca de Empleo"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-163",
+      "Artículo 163. Premios."
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "opusieron": [
@@ -43519,6 +43651,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Control de las ayudas."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones en relación con la actividad "
     ]
   ],
   "opuestas": [
@@ -43599,6 +43737,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones en el ámbito del sector público d"
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficina de integridad: asignación de funcio"
     ]
   ],
   "opone": [
@@ -44483,6 +44627,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-23",
       "Artículo 23. Requisitos de los locales e instalaciones "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-38",
+      "Artículo 38. Herramientas generales para la implantació"
+    ],
+    [
+      "BOE-A-2025-18522",
+      "title2",
+      "art-6",
+      "Artículo 6. Oficinas de farmacia."
     ]
   ],
   "opcionales": [
@@ -44973,6 +45129,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-104",
       "Artículo 104. Procedimiento para la modificación y revi"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-7",
+      "Artículo 7. Educación Secundaria Obligatoria y Bachille"
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title2",
+      "art-12",
+      "Artículo 12. Educación Secundaria Obligatoria y Bachill"
     ]
   ],
   "operados": [
@@ -46579,6 +46747,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-34",
       "Artículo 34. Tribunales de selección."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-29",
+      "Artículo 29. Sujeto pasivo."
     ]
   ],
   "operaba": [
@@ -46601,6 +46775,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-24",
       "Artículo 24. Solicitud."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title6",
+      "art-56",
+      "Artículo 56. Digitalización para la descarbonización de"
     ]
   ],
   "opositoras": [
@@ -46805,6 +46985,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-187",
       "Artículo 187. Cuota."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-31",
+      "Artículo 31. Movilidad sostenible."
     ]
   ],
   "optimistas": [
@@ -48267,6 +48453,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-31",
       "Artículo 31. Del Presidente."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-32",
+      "Artículo 32. Economía circular."
     ]
   ]
 };

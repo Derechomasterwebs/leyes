@@ -978,5 +978,13 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "art-5",
       "Artículo 5. Concepto de informe de evaluación de los ed"
     ]
+  ],
+  "ieca": [
+    [
+      "BOE-A-2026-422",
+      "title4",
+      "art-39",
+      "Artículo 39. Procedimiento para la adhesión a la inicia"
+    ]
   ]
 };

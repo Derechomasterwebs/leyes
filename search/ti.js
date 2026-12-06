@@ -14317,6 +14317,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-135",
       "Artículo 135. Infracciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title5",
+      "art-67",
+      "Artículo 67. Clasificación de las infracciones."
     ]
   ],
   "titulados": [
@@ -16961,6 +16973,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-47",
       "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title11",
+      "art-74",
+      "Artículo 74. Ámbito del régimen sancionador."
     ]
   ],
   "tir": [
@@ -17625,6 +17649,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-10",
       "Artículo 10. Asistencia sanitaria a través del Servicio"
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
     ]
   ],
   "tiendas": [
@@ -18661,6 +18691,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-19",
       "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios en la enseñanza."
+    ],
+    [
+      "BOE-A-2025-4169",
+      "title2",
+      "art-11",
+      "Artículo 11. Protocolos de fomento de la integridad."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-54",
+      "Artículo 54. Corporación Radio y Televisión de Galicia."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-74",
+      "Artículo 74. Mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title4",
+      "art-92",
+      "Artículo 92. Fomento de la dimensión interna de la sost"
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-58",
+      "Artículo 58. Planes Directores de Ordenación Pesquera."
     ]
   ],
   "ticu": [
@@ -21479,6 +21545,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-67",
       "Artículo 67. Criterios de evaluación de solicitudes."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-11648",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbitos de actuación del voluntariado."
     ]
   ],
   "tipifique": [
@@ -21517,6 +21601,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-84",
+      "Artículo 84. Promoción de la igualdad en el mercado de "
     ]
   ],
   "titulizar": [
@@ -25321,6 +25411,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-236",
       "Artículo 236. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2024-14006",
+      "title6",
+      "art-9",
+      "Artículo 9. Tipificación de las conductas que perturban"
     ]
   ],
   "titulizadas": [
@@ -27475,6 +27571,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "tipologicas": [
@@ -31567,6 +31675,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-30",
       "Artículo 30. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title4",
+      "art-39",
+      "Artículo 39. Régimen sancionador."
     ]
   ],
   "tirfaa": [
@@ -31727,6 +31841,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-55",
       "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2019-995",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "tipo1": [
@@ -31993,6 +32113,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-31",
       "Artículo 31. Contenido de protección de los planes."
+    ],
+    [
+      "BOE-A-2024-15102",
+      "title5",
+      "art-60",
+      "Artículo 60. Instrumentos de protección de Áreas Patrim"
     ]
   ],
   "tica": [
@@ -32447,6 +32573,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-21",
       "Artículo 21. Ámbito."
+    ]
+  ],
+  "tiroplastia": [
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestaciones sanitarias en materia trans."
+    ]
+  ],
+  "tipificando": [
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-84",
+      "Artículo 84. Promoción de la igualdad en el mercado de "
     ]
   ]
 };

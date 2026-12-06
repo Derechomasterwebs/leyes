@@ -8695,6 +8695,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-41",
       "Artículo 41. Ayudas para la promoción de la accesibilid"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas."
     ]
   ],
   "billetes": [
@@ -10235,6 +10241,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-83",
       "Artículo 83. Objeto e inicio del procedimiento de contr"
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title2",
+      "art-4",
+      "Artículo 4. Techo insular de vehículos."
     ]
   ],
   "biblioteca": [
@@ -13337,6 +13349,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-25",
       "Artículo 25. Bibliotecas y centros de documentación de "
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title5",
+      "art-135",
+      "Artículo 135. La biblioteca escolar."
     ]
   ],
   "bibliografico": [
@@ -15845,6 +15863,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-41",
+      "Artículo 41. Cuotas."
     ]
   ],
   "bisuteria": [
@@ -16333,6 +16357,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2018-8160",
+      "title2",
+      "art-8",
+      "Artículo 8. Diálogo ciudadano."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title6",
+      "art-60",
+      "Artículo 60. Valorización y transferencia del conocimie"
     ]
   ],
   "biotecnologia": [
@@ -18053,6 +18089,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-110",
       "Artículo 110. Patrimonio bibliográfico de Galicia."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-12",
+      "Artículo 12. Redacción del Catálogo municipal de camino"
     ]
   ],
   "bibliotecarios": [
@@ -18989,6 +19031,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-58",
       "Artículo 58. Biocombustibles."
+    ],
+    [
+      "BOE-A-2026-422",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-20",
+      "Artículo 20. Cadena de valor forestal, agroalimentaria "
     ]
   ],
   "bioetanol": [
@@ -19593,6 +19647,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-64",
       "Artículo 64. Promoción de sistemas de valorización inte"
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-32",
+      "Artículo 32. Economía circular."
     ]
   ],
   "biodegradable": [
@@ -19718,6 +19778,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
     ],
     [
       "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -19881,6 +19947,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "biocombustible": [
@@ -20101,6 +20173,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2018-13192",
+      "title3",
+      "art-26",
+      "Artículo 26. Campañas públicas de sensibilización."
+    ],
+    [
+      "BOE-A-2024-2663",
+      "title3",
+      "art-77",
+      "Artículo 77. Mujeres lesbianas, bisexuales y trans."
     ]
   ],
   "bilateralmente": [
@@ -20309,6 +20393,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-7",
       "Artículo 7. Características de las materias primas."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-54",
+      "Artículo 54. Recogida selectiva de biorresiduos."
     ]
   ],
   "bifurcaciones": [
@@ -20373,6 +20463,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-63",
       "Artículo 63. Planes de biometanización de los residuos "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública de productos clave."
     ]
   ],
   "biorresiduo": [
@@ -20581,6 +20677,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-40",
       "Artículo 40. Principios reguladores de la intervención "
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-32",
+      "Artículo 32. Economía circular."
     ]
   ],
   "biorresiduos": [
@@ -20709,6 +20811,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-63",
       "Artículo 63. Planes de biometanización de los residuos "
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title4",
+      "art-29",
+      "Artículo 29. Gestión circular de los residuos municipal"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación en materia de bioeconomía cir"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-54",
+      "Artículo 54. Recogida selectiva de biorresiduos."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-56",
+      "Artículo 56. Compostaje doméstico individual y comunita"
     ]
   ],
   "bisfenol": [
@@ -20871,6 +20997,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-51",
       "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-54",
+      "Artículo 54. Recogida selectiva de biorresiduos."
     ]
   ],
   "bioproteccion": [
@@ -22277,6 +22409,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-57",
       "Artículo 57. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuotas."
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-25",
+      "Artículo 25. Actividades investigadoras en los centros "
     ]
   ],
   "bilingue": [
@@ -22417,6 +22561,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-87",
       "Artículo 87. Las actas de inspección."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-74",
+      "Artículo 74. El fomento del plurilingüismo."
+    ],
+    [
+      "BOE-A-2024-16511",
+      "title5",
+      "art-21",
+      "Artículo 21. Plan de uso de las lenguas en el ámbito no"
     ]
   ],
   "bilingues": [
@@ -22491,6 +22647,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-13",
       "Artículo 13. Competencia lingüística."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title4",
+      "art-74",
+      "Artículo 74. El fomento del plurilingüismo."
+    ],
+    [
+      "BOE-A-2011-5297",
+      "title6",
+      "art-161",
+      "Artículo 161. Incentivos económicos y profesionales."
     ]
   ],
   "bienales": [
@@ -22645,6 +22813,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades significativas de las personas "
     ]
   ],
   "biologia": [
@@ -23039,6 +23213,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-122",
       "Artículo 122. Espacios agrarios de experimentación."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title2",
+      "art-8",
+      "Artículo 8. Estrategia Andaluza para la Economía Circul"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-50",
+      "Artículo 50. Objeto."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación en materia de bioeconomía cir"
     ]
   ],
   "bicicleta": [
@@ -23347,6 +23545,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-23",
+      "Artículo 23. Contenido mínimo del Plan Director Sectori"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-30",
+      "Artículo 30. Uso general."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de sostenibilidad."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title4",
+      "art-14",
+      "Artículo 14. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title4",
+      "art-31",
+      "Artículo 31. Movilidad sostenible."
     ]
   ],
   "bianualmente": [
@@ -23391,6 +23625,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-92",
       "Artículo 92. Inventario Arqueológico Regional."
+    ],
+    [
+      "BOE-A-2024-8834",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyecto de vida, historia de vida y plan d"
     ]
   ],
   "bioetica": [
@@ -23507,6 +23747,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-28",
       "Artículo 28. Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibición de la mutilación y modificació"
     ]
   ],
   "bioliquido": [
@@ -24435,6 +24681,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-60",
       "Artículo 60. Informe urbanístico."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación en materia de bioeconomía cir"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-57",
+      "Artículo 57. Bioindustrias."
     ]
   ],
   "bicicletas": [
@@ -25025,6 +25289,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-46",
       "Artículo 46. Tipo de gravamen reducido para la adquisic"
+    ],
+    [
+      "BOE-A-2019-995",
+      "title2",
+      "art-32",
+      "Artículo 32. Limitaciones al uso."
     ]
   ],
   "biosfera": [
@@ -26011,6 +26281,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Derecho a la protección específica de las s"
+    ],
+    [
+      "BOE-A-2018-13193",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "biblio": [
@@ -27199,6 +27475,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-17",
       "Artículo 17. Recogida, transporte e identificación."
+    ],
+    [
+      "BOE-A-2025-15047",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "bia": [
@@ -27369,6 +27651,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-40",
       "Artículo 40. Principios reguladores de la intervención "
+    ],
+    [
+      "BOE-A-2024-4783",
+      "title5",
+      "art-43",
+      "Artículo 43. Protección del territorio, de la estructur"
     ]
   ],
   "bici": [
@@ -27473,6 +27761,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-18",
       "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2024-26254",
+      "title3",
+      "art-11",
+      "Artículo 11. Políticas de movilidad y transporte."
     ]
   ],
   "biosimilar": [
@@ -28151,6 +28445,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ],
   "bitumen": [
@@ -28393,6 +28699,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-73",
       "Artículo 73. Apoyo a la bioeconomía."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-50",
+      "Artículo 50. Objeto."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación en materia de bioeconomía cir"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-57",
+      "Artículo 57. Bioindustrias."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-20",
+      "Artículo 20. Cadena de valor forestal, agroalimentaria "
     ]
   ],
   "bienio": [
@@ -28439,6 +28775,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-28",
       "Artículo 28. Principios rectores de la calidad de las v"
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-66",
+      "Artículo 66. Principios generales."
     ]
   ],
   "bies": [
@@ -28511,6 +28853,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-44",
       "Artículo 44. Reservas fluviales."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title4",
+      "art-60",
+      "Artículo 60. Planes Técnicos de Gestión Pesquera y Plan"
     ]
   ],
   "bigamia": [
@@ -28659,6 +29007,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4867",
+      "title6",
+      "art-36",
+      "Artículo 36. Protocolo de atención a las realidades tra"
     ]
   ],
   "binominal": [
@@ -28877,6 +29231,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title3",
+      "art-21",
+      "Artículo 21. Regulación de la actividad y de los medios"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones sanitarias."
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-44",
+      "Artículo 44. Control técnico y sanitario de los product"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title7",
+      "art-46",
+      "Artículo 46. Primera venta."
     ]
   ],
   "birf": [
@@ -29721,6 +30099,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2002-976",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuotas."
     ]
   ],
   "bioiliquidos": [
@@ -30339,6 +30723,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-21",
       "Artículo 21. Plan Regional de Ordenación de la Acuicult"
+    ],
+    [
+      "BOE-A-2017-2424",
+      "title5",
+      "art-25",
+      "Artículo 25. Zonas aptas y zonas de interés."
     ]
   ],
   "bifobicos": [
@@ -30651,6 +31041,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-83",
       "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2024-1208",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bicheros": [
@@ -30731,6 +31127,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-60",
       "Artículo 60. Investigación científica"
+    ],
+    [
+      "BOE-A-2025-4911",
+      "title3",
+      "art-25",
+      "Artículo 25. Actividades investigadoras en los centros "
     ]
   ],
   "bito": [
@@ -30895,6 +31297,58 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ]
+  ],
+  "biologicamente": [
+    [
+      "BOE-A-2017-2424",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ]
+  ],
+  "biomasicos": [
+    [
+      "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-55",
+      "Artículo 55. Recuperación de nutrientes."
+    ]
+  ],
+  "bioindustria": [
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación en materia de bioeconomía cir"
+    ]
+  ],
+  "bioindustrias": [
+    [
+      "BOE-A-2023-9957",
+      "title5",
+      "art-57",
+      "Artículo 57. Bioindustrias."
+    ],
+    [
+      "BOE-A-2024-14999",
+      "title4",
+      "art-20",
+      "Artículo 20. Cadena de valor forestal, agroalimentaria "
+    ]
+  ],
+  "bituminoso": [
+    [
+      "BOE-A-2024-14999",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas ambientales de las prescripciones "
     ]
   ]
 };
