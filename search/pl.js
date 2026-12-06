@@ -21073,6 +21073,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-48",
       "Artículo 48. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-3",
+      "Artículo 3. Sectores de interés concurrente."
     ]
   ],
   "planteados": [
@@ -21591,6 +21597,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-37",
       "Artículo 37. Incentivos."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-28",
+      "Artículo 28. Naturaleza y funciones del Pleno del Conse"
     ]
   ],
   "plantearse": [
@@ -24141,6 +24153,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-18",
       "Artículo 18. Documentación."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title4",
+      "art-41",
+      "Artículo 41. Historia Social Única."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-99",
+      "Artículo 99. Cuestión de confianza."
     ]
   ],
   "pluralidad": [
@@ -27127,6 +27151,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-157",
+      "Artículo 157. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-28",
+      "Artículo 28. Los Concejales no adscritos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-70",
+      "Artículo 70. Régimen jurídico."
     ]
   ],
   "plenaria": [
@@ -27903,6 +27945,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-26",
       "Artículo 26. Estatuto personal de la dirección de la ag"
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title3",
+      "art-18",
+      "Artículo 18. Participación en el Pleno."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-27",
+      "Artículo 27. Constitución de los grupos políticos munic"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-97",
+      "Artículo 97. Propuestas no decisorias."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-99",
+      "Artículo 99. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title1",
+      "art-1",
+      "Artículo 1. Nombramiento y cese."
     ]
   ],
   "plenas": [
@@ -28484,6 +28562,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
     ],
     [
       "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2015-5015",
       "title2",
       "art-7",
       "Artículo 7. Apoyo y protección a colectivos vulnerables"
@@ -29251,6 +29335,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos para el restablecimiento de la pr"
+    ],
+    [
+      "BOE-A-2015-6128",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores del voluntariado."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-15",
+      "Artículo 15. Medios de participación juvenil."
     ]
   ],
   "plen": [
@@ -42705,6 +42801,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pluripatologias": [
@@ -45711,6 +45813,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title3",
+      "art-41",
+      "Artículo 41. Juventud y medio rural."
     ]
   ],
   "plenario": [
@@ -46295,6 +46403,66 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-48",
       "Artículo 48. Iniciativa para las consultas participativ"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los Ayuntamientos de Castil"
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-9",
+      "Articulo 9. Fusión de Cámaras."
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-11",
+      "Artículo 11. Disposiciones comunes de procedimiento."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento para la creación por segrega"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-39",
+      "Artículo 39. Áreas de gobierno."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-72",
+      "Artículo 72. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-76",
+      "Artículo 76. Extinción y liquidación."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-98",
+      "Artículo 98. Periodicidad de las sesiones plenarias ord"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title7",
+      "art-107",
+      "Artículo 107. Responsabilidad patrimonial."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title1",
+      "art-1",
+      "Artículo 1. Nombramiento y cese."
     ]
   ],
   "plural": [
@@ -47137,6 +47305,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos para el restablecimiento de la pr"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-49",
+      "Artículo 49. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title2",
+      "art-9",
+      "Artículo 9. Del Consejo Asesor Regional de la Actividad"
     ]
   ],
   "plenarias": [
@@ -47517,6 +47697,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-16",
       "Artículo 16. Las comisiones."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title3",
+      "art-17",
+      "Artículo 17. Instrumentos participativos."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-38",
+      "Artículo 38. Junta de Portavoces."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-98",
+      "Artículo 98. Periodicidad de las sesiones plenarias ord"
     ]
   ],
   "plenarios": [
@@ -47717,6 +47915,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-26",
       "Artículo 26. Impugnación de actos de naturaleza adminis"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-9",
+      "Artículo 9. Fusión, integración y disolución."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias del Alcalde."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-120",
+      "Artículo 120. Legitimación para la impugnación de actos"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-124",
+      "Artículo 124. Actos nulos."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-125",
+      "Artículo 125. Actos anulables."
     ]
   ],
   "plurianualidad": [
@@ -47791,6 +48019,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-41",
       "Artículo 41. Elaboración del presupuesto."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-38",
+      "Artículo 38. Elaboración de los presupuestos."
     ]
   ],
   "plagas": [
@@ -51045,6 +51279,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-119",
       "Artículo 119. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-166",
+      "Artículo 166. Normas básicas de los procedimientos sanc"
     ]
   ],
   "plato": [
@@ -51961,6 +52201,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-69",
       "Artículo 69. Plan de Promoción Turística."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title8",
+      "art-81",
+      "Artículo 81. Programas de tecnificación deportiva y ser"
     ]
   ],
   "plastica": [
@@ -52449,6 +52695,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-71",
       "Artículo 71. Convenios."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-5",
+      "Artículo 5. Los convenios de colaboración."
     ]
   ],
   "ploidia": [
@@ -52863,6 +53115,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-26",
       "Artículo 26. Accesibilidad en espacios públicos natural"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-20",
+      "Artículo 20. Sesión inicial."
     ]
   ],
   "plurinacionales": [
@@ -53255,6 +53519,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-15",
+      "Artículo 15. Deportistas populares y de recreación y oc"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-56",
+      "Artículo 56. Concepto y objeto."
     ]
   ],
   "plc": [
@@ -53361,6 +53637,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Entrenadora Deportiva/Entrenador Deportivo."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-6",
+      "Artículo 6. Estrategia catalana para el empleo."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
     ]
   ],
   "plenipotenciarios": [
@@ -55565,6 +55853,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-18",
       "Artículo 18. Sacrificio de animales."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-116",
+      "Artículo 116. Control de plagas ocasionadas por la faun"
     ]
   ],
   "plasmen": [
@@ -55879,6 +56173,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-108",
       "Artículo 108. Contenido de la convocatoria."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas drogodependientes."
     ]
   ],
   "platica": [
@@ -56647,6 +56947,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-70",
       "Artículo 70. Plan sobre Adicciones de Euskadi."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-55",
+      "Artículo 55. Concepto y objeto."
     ]
   ],
   "plasencia": [
@@ -56761,6 +57073,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "pluma": [
@@ -59799,6 +60117,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
     ]
   ],
   "plasme": [
@@ -59831,6 +60155,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-40",
       "Artículo 40. Apertura de datos."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-23",
+      "Artículo 23. Apertura de datos."
     ]
   ],
   "pluviometrico": [
@@ -60819,6 +61149,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "pluralistas": [
@@ -61145,6 +61481,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "plantios": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-121",
+      "Artículo 121. Alcance de las reservas."
     ]
   ]
 };

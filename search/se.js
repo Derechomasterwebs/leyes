@@ -6855,6 +6855,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-13",
+      "Artículo 13. Restitución de aportaciones."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias comarcales."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias municipales."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-54",
+      "Artículo 54. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-72",
+      "Artículo 72. Recursos económicos."
     ]
   ],
   "sector": [
@@ -33327,6 +33357,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "sexies": [
@@ -39163,6 +39199,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-7",
       "Artículo 7. Reconocimiento de asturianía."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title4",
+      "art-14",
+      "Artículo 14. Pérdida de la condición de miembros del Pl"
     ]
   ],
   "separar": [
@@ -39993,6 +40035,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen de comunicación y estancia."
     ]
   ],
   "semana": [
@@ -49709,6 +49757,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-30",
       "Artículo 30. Salud y seguridad laboral."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-13",
+      "Artículo 13. Fomento de la actividad físico-deportiva l"
     ]
   ],
   "secundarias": [
@@ -53673,6 +53727,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-29",
       "Artículo 29. Instituto de Formación Integral en Segurid"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-41",
+      "Artículo 41. Modalidades."
     ]
   ],
   "sexta": [
@@ -61431,6 +61491,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title4",
+      "art-24",
+      "Artículo 24. Comités de ética asistencial"
     ]
   ],
   "sesgos": [
@@ -68105,6 +68171,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-116",
+      "Artículo 116. Colaterales."
     ]
   ],
   "secretos": [
@@ -87763,6 +87835,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "senalizada": [
@@ -95613,6 +95691,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. La Oficina de Control Económico."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "severa": [
@@ -96427,6 +96511,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-98",
+      "Artículo 98. Periodicidad de las sesiones plenarias ord"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividades deportivas ordinarias."
     ]
   ],
   "secuelas": [
@@ -97107,6 +97203,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-58",
       "Artículo 58. Coordinación entre los servicios sociales "
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "sensorial": [
@@ -98773,6 +98875,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Objetivos de la promoción de la salud en e"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de actuación."
     ]
   ],
   "senalaran": [
@@ -99507,6 +99615,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-55",
       "Artículo 55. Movilidad."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-11",
+      "Artículo 11. Deber de comunicación al Registro."
     ]
   ],
   "serian": [
@@ -102235,6 +102349,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-85",
+      "Artículo 85. Constitución de federaciones deportivas."
     ]
   ],
   "semestralmente": [
@@ -108409,6 +108529,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-22",
+      "Artículo 22. Designación y cese del personal directivo "
     ]
   ],
   "seleccionara": [
@@ -112783,6 +112909,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-81",
       "Artículo 81. Primera venta."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-120",
+      "Artículo 120. Reserva a favor de los hijos del cónyuge "
     ]
   ],
   "secuestro": [
@@ -117505,6 +117637,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la información asistencial"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas de actuación de los poderes públicos"
     ]
   ],
   "semovientes": [
@@ -117723,6 +117867,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. El Inventario General de la Junta de Comun"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title2",
+      "art-12",
+      "Artículo 12. El caserío."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-71",
+      "Artículo 71. Bienes incluidos en la transmisión a títul"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-97",
+      "Artículo 97. El caserío."
     ]
   ],
   "sexiesdecies": [
@@ -118607,6 +118769,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-31",
       "Articulo 31. Fomento de la participación de las pymes e"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-116",
+      "Artículo 116. Colaterales."
     ]
   ],
   "separador": [
@@ -119163,6 +119331,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-19",
       "Artículo 19. Transparencia."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-6",
+      "Artículo 6. Concepto."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-9",
+      "Artículo 9. Información."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento para la presentación de las "
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-33",
+      "Artículo 33. Formalización del acceso."
     ]
   ],
   "selladas": [
@@ -121113,6 +121305,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-22",
       "Artículo 22. Escrito de presentación de candidaturas y "
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-38",
+      "Artículo 38. Estatuto general de las personas usuarias:"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para realizar una venta en liqu"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-39",
+      "Artículo 39. Requisitos para realizar ventas de saldos."
     ]
   ],
   "seminaristas": [
@@ -122715,6 +122925,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-121",
       "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-34",
+      "Artículo 34. Tratamientos protocolarios."
     ]
   ],
   "servirlas": [
@@ -123795,6 +124011,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-63",
       "Artículo 63. Resolución de solicitudes."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-98",
+      "Artículo 98. Periodicidad de las sesiones plenarias ord"
     ]
   ],
   "servidas": [
@@ -123967,6 +124189,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-67",
       "Artículo 67. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title4",
+      "art-15",
+      "Artículo 15. Del transporte a la demanda."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-19",
+      "Artículo 19. Del transporte a la demanda."
     ]
   ],
   "senalizados": [
@@ -125197,6 +125431,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-17",
       "Artículo 17. Entidades locales beneficiarias."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-88",
+      "Artículo 88. Principios rectores del acceso al empleo p"
     ]
   ],
   "senador": [
@@ -126251,6 +126491,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-106",
       "Artículo 106. Preparación de la venta."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-49",
+      "Artículo 49. Constitución y revocación de federaciones "
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos generales."
     ]
   ],
   "segregaciones": [
@@ -126878,6 +127130,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
     ],
     [
       "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -127529,6 +127787,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-29",
       "Artículo 29. Del nombramiento, principios, incompatibil"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-111",
+      "Artículo 111. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-121",
+      "Artículo 121. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-61",
+      "Artículo 61. Reconocimiento oficial."
     ]
   ],
   "sectorialmente": [
@@ -130519,6 +130795,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-18",
+      "Artículo 18. Programa de actividad física y deporte en "
     ]
   ],
   "selecciones": [
@@ -130869,6 +131151,84 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-110",
       "Artículo 110. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones públicas delegadas."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Dirección General compet"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-51",
+      "Artículo 51. Delegación de funciones públicas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-52",
+      "Artículo 52. Adscripción federativa."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-53",
+      "Artículo 53. Selecciones de la Región de Murcia."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title8",
+      "art-80",
+      "Artículo 80. Medidas de apoyo y condiciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-111",
+      "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-49",
+      "Artículo 49. Las selecciones deportivas de la Comunidad"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-87",
+      "Artículo 87. Funciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
     ]
   ],
   "serofobia": [
@@ -132771,6 +133131,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "sequia": [
@@ -136639,6 +137005,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-44",
       "Artículo 44. Documentación."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-152",
+      "Artículo 152. Tramitación de los expedientes."
     ]
   ],
   "serias": [
@@ -139899,6 +140271,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-74",
+      "Artículo 74. Limitación del derecho en función de la cl"
     ]
   ],
   "sectorizados": [
@@ -141135,6 +141513,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de las personas a recibir cuidados"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho del paciente a recibir cuidados pa"
     ]
   ],
   "sestra": [
@@ -142747,6 +143137,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "seriado": [
@@ -145687,6 +146083,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-15",
       "Artículo 15. Proyecto de escritura pública del préstamo"
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title4",
+      "art-19",
+      "Artículo 19. Ejercicio del voto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-78",
+      "Artículo 78. Régimen contable de los clubes deportivos."
     ]
   ],
   "secuestros": [
@@ -147425,6 +147833,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-18",
+      "Artículo 18. De la constitución, reducción y ampliación"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "semirremolque": [
@@ -147689,6 +148109,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title23",
       "art-586",
       "Artículo 586."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "sentenciadora": [
@@ -147777,6 +148203,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "seve": [
@@ -148641,6 +149073,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-88",
       "Artículo 88. Escisión de la cooperativa."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos generales."
     ]
   ],
   "septuagesima": [
@@ -149549,6 +149987,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2015-4105",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y ámbito territorial."
     ]
   ],
   "semaforico": [
@@ -151311,6 +151755,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-26",
       "Artículo 26. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-15",
+      "Artículo 15. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-31",
+      "Artículo 31. De las zonas no cinegéticas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "semen": [
@@ -151483,6 +151945,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-89",
       "Artículo 89. Señalización."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-31",
+      "Artículo 31. De las zonas no cinegéticas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "seminales": [
@@ -152155,6 +152629,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-36",
       "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-12",
+      "Artículo 12. De la señalización de los terrenos."
     ]
   ],
   "semiautomatico": [
@@ -153363,6 +153843,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "seguiria": [
@@ -155311,6 +155797,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "secuenciacio": [
@@ -156615,6 +157107,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-14",
       "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-15",
+      "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-144",
+      "Artículo 144. Contenido."
     ]
   ],
   "semiequipadas": [
@@ -158123,6 +158639,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "serial": [
@@ -159335,6 +159857,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-117",
       "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
     ]
   ],
   "sepulcros": [
@@ -160193,6 +160727,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-36",
       "Artículo 36. Utilización de aves de cetrería y hurones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-49",
+      "Artículo 49. De la cetrería."
     ]
   ],
   "sexenal": [
@@ -160775,6 +161315,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-47",
       "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "seccionadas": [
@@ -162823,6 +163369,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
     ]
   ],
   "selenio": [
@@ -163947,6 +164499,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Presentación y selección de ofertas de suel"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-49",
+      "Artículo 49. Las selecciones deportivas de la Comunidad"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-87",
+      "Artículo 87. Funciones."
     ]
   ],
   "sendero": [

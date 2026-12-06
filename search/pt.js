@@ -204,5 +204,13 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "art-65",
       "Artículo 65. Alcance de los proyectos tractores de la i"
     ]
+  ],
+  "pterocles": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ]
   ]
 };

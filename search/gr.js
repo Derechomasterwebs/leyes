@@ -15699,6 +15699,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Profesión de Director Deportivo o Directora"
+    ],
+    [
+      "BOE-A-2015-8777",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "grados": [
@@ -19441,6 +19447,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-117",
       "Artículo 117. Composición."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-6",
+      "Artículo 6. Estrategia catalana para el empleo."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-37",
+      "Artículo 37. Órganos jurisdiccionales de las federacion"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-141",
+      "Artículo 141. Composición."
     ]
   ],
   "grabarse": [
@@ -19757,6 +19781,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-36",
       "Artículo 36. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-56",
+      "Artículo 56. Especificaciones de infracciones o sancion"
     ]
   ],
   "gravedad": [
@@ -21165,6 +21195,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-159",
+      "Artículo 159. Criterios de graduación de las faltas y d"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-166",
+      "Artículo 166. Normas básicas de los procedimientos sanc"
     ]
   ],
   "graduaran": [
@@ -21905,6 +21947,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-58",
       "Artículo 58. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title5",
+      "art-23",
+      "Artículo 23. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -26901,6 +26949,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Previsiones en materia tributaria. Escritur"
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
     ]
   ],
   "gratuitas": [
@@ -28261,6 +28315,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-14",
       "Artículo 14. Contenido del acuerdo de inicio y document"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "gratuitos": [
@@ -29729,6 +29789,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-47",
       "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "gratuitamente": [
@@ -33901,6 +33967,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-92",
+      "Artículo 92. Caracteres del usufructo poderoso."
     ]
   ],
   "graven": [
@@ -34779,6 +34851,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-16",
       "Artículo 16. Información y publicidad."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-31",
+      "Artículo 31. Ventas a pérdida."
     ]
   ],
   "granalla": [
@@ -37877,6 +37955,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto del impuesto."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-48",
+      "Artículo 48. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-54",
+      "Artículo 54. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-79",
+      "Artículo 79. Destino de los recursos económicos y regla"
     ]
   ],
   "gravimetrica": [
@@ -39227,6 +39323,66 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-49",
+      "Artículo 49. De la cetrería."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-58",
+      "Artículo 58. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-60",
+      "Artículo 60. De la comercialización de las piezas de ca"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-64",
+      "Artículo 64. Repoblación y suelta de piezas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-84",
+      "Artículo 84. Sanciones."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-63",
+      "Artículo 63. Tipos de actividades."
     ]
   ],
   "gravan": [
@@ -39826,6 +39982,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
     ],
     [
       "BOE-A-2018-10580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-10200",
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
@@ -40601,6 +40763,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Publicidad en materia de bebidas alcohólic"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-29",
+      "Artículo 29. Vigencia y adecuación de los PORN."
     ]
   ],
   "grande": [
@@ -43211,6 +43379,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-58",
+      "Artículo 58. De las granjas cinegéticas."
     ]
   ],
   "graciosa": [
@@ -43279,6 +43459,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "graduando": [
@@ -44819,6 +45005,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-18",
       "Artículo 18. Sanciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-38",
+      "Artículo 38. Sanciones."
     ]
   ],
   "grifos": [
@@ -45175,6 +45367,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-69",
       "Artículo 69. Sanciones disciplinarias en el ámbito doce"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-100",
+      "Artículo 100. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-109",
+      "Artículo 109. Sanciones."
     ]
   ],
   "grabo": [
@@ -45481,6 +45685,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-45",
       "Artículo 45. Modelo básico de intervención."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones de los Servicios Sociales de Ate"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones de los Servicios Sociales de Ate"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "grupaje": [
@@ -46301,6 +46523,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-51",
       "Artículo 51. Administración y disposición del patrimoni"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title8",
+      "art-45",
+      "Artículo 45. Contratación y régimen patrimonial."
     ]
   ],
   "gravare": [
@@ -46419,6 +46647,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-84",
       "Artículo 84. Contenido mínimo de la normativa disciplin"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-109",
+      "Artículo 109. Disposiciones disciplinarias de las feder"
     ]
   ],
   "gri": [
@@ -46975,6 +47209,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-11",
       "Artículo 11. Limitaciones en cuanto a la disponibilidad"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-68",
+      "Artículo 68. Fuentes de financiación."
     ]
   ],
   "graban": [
@@ -47759,6 +47999,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-34",
+      "Artículo 34. Actividades extractivas."
     ]
   ],
   "gross": [
@@ -48305,6 +48551,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-49",
       "Artículo 49. Otras sustancias."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-25",
+      "Artículo 25. Control de otras sustancias adictivas o no"
     ]
   ],
   "graveras": [

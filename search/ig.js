@@ -4041,6 +4041,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-8",
+      "Artículo 8. Otros sujetos obligados."
     ]
   ],
   "iguale": [
@@ -4639,6 +4645,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-32",
+      "Artículo 32. Tratamiento igualitario de la información "
     ]
   ],
   "iglesia": [
@@ -6145,6 +6157,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidad del Sistema Público de Servicios "
     ]
   ],
   "igc": [
@@ -7049,6 +7067,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-187",
+      "Artículo 187. Comunicaciones y notificaciones electróni"
     ]
   ],
   "igualar": [

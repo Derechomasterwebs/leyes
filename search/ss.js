@@ -267,6 +267,12 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "title2",
       "art-11",
       "Artículo 11. Capacitación profesional de adiestrador o "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title3",
+      "art-11",
+      "Artículo 11. Capacitación profesional de adiestrador o "
     ]
   ],
   "sscci0112": [

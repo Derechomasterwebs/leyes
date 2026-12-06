@@ -25741,6 +25741,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición de zonas prioritarias."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-16",
+      "Artículo 16. Servicios ocupacionales."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-23",
+      "Artículo 23. Misión y finalidades del Servicio Público "
     ]
   ],
   "paises": [
@@ -29941,6 +29953,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2015-4617",
+      "title3",
+      "art-12",
+      "Artículo 12. Mesa de Diálogo Social de la Comunitat Val"
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición."
     ]
   ],
   "partidas": [
@@ -33583,6 +33607,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-40",
       "Artículo 40. Cambios de actividad de forestal a agrícol"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-30",
+      "Artículo 30. La actividad agropecuaria."
     ]
   ],
   "padre": [
@@ -43909,6 +43939,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-13",
+      "Artículo 13. Objetivos."
     ]
   ],
   "pasara": [
@@ -49209,6 +49245,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title2",
+      "art-4",
+      "Artículo 4. Pactos en previsión de ruptura de la conviv"
     ]
   ],
   "parientes": [
@@ -51843,6 +51885,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen de control, inspección y sanción."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-13",
+      "Artículo 13. Cuota líquida. Bonificaciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-107",
+      "Artículo 107. Pacto de comunidad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-69",
+      "Artículo 69. Responsabilidad por daños producidos por e"
     ]
   ],
   "padres": [
@@ -59505,6 +59565,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Articulo 14. Modificación de la Ley de Cantabria 1/2005"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-62",
+      "Artículo 62. Retribuciones del personal laboral."
     ]
   ],
   "pactaran": [
@@ -59943,6 +60009,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-47",
       "Artículo 47. Plan de infraestructuras de servicios soci"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-10",
+      "Artículo 10. Pensión de alimentos, cargas familiares y "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-17",
+      "Artículo 17. De la integración de fincas en los cotos d"
     ]
   ],
   "pagas": [
@@ -63293,6 +63371,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-10",
+      "Artículo 10. Cuentas únicas para la recaudación de fond"
     ]
   ],
   "pagandose": [
@@ -64163,6 +64247,48 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho del paciente a recibir cuidados pa"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los pacientes a recibir cuidado"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title4",
+      "art-23",
+      "Artículo 23. Asesoramiento en cuidados paliativos"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title4",
+      "art-25",
+      "Artículo 25. Formación continua en cuidados paliativos"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title4",
+      "art-26",
+      "Artículo 26. Investigación en cuidados paliativos"
     ]
   ],
   "pareja": [
@@ -66107,6 +66233,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a un trato digno"
     ]
   ],
   "paralizara": [
@@ -67299,6 +67431,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de actuación."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Convenio regulador."
     ]
   ],
   "paso": [
@@ -69329,6 +69473,48 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-88",
       "Artículo 88. Escrutinio final y proclamación del result"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-14",
+      "Artículo 14. Concepto."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-19",
+      "Artículo 19. Cuantía de las subvenciones para gastos el"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-23",
+      "Artículo 23. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-26",
+      "Artículo 26. Concesión de anticipos."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-27",
+      "Artículo 27. Informe de fiscalización."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title5",
+      "art-30",
+      "Artículo 30. Convocatoria de elecciones, publicidad y c"
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title5",
+      "art-22",
+      "Artículo 22. Contenido de la convocatoria de elecciones"
     ]
   ],
   "paralizada": [
@@ -84859,6 +85045,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de control de la venta, suministro"
     ]
   ],
   "paralelo": [
@@ -99579,6 +99771,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-23",
+      "Artículo 23. Testamento en peligro de muerte o «hilburu"
     ]
   ],
   "pasado": [
@@ -104273,6 +104471,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-71",
       "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-102",
+      "Artículo 102. Del Registro Autonómico de Infractores de"
     ]
   ],
   "participada": [
@@ -108703,6 +108907,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y composición."
     ]
   ],
   "paralimpico": [
@@ -108879,6 +109089,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title8",
+      "art-84",
+      "Artículo 84. Ámbito objetivo de la política de prevenci"
     ]
   ],
   "paralizadas": [
@@ -111529,6 +111745,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title5",
+      "art-12",
+      "Artículo 12. Atribución del uso de la vivienda y del aj"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-18",
+      "Artículo 18. Información sobre subvenciones."
     ]
   ],
   "participaba": [
@@ -112627,6 +112855,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-74",
       "Artículo 74. Hallazgos de bienes de interés arqueológic"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
     ]
   ],
   "pague": [
@@ -116425,6 +116659,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de las personas a recibir cuidados"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
     ]
   ],
   "parada": [
@@ -118459,6 +118699,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "pair": [
@@ -119111,6 +119357,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-98",
       "Artículo 98. Actuaciones preventivas de la Generalitat "
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Convenio regulador."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-9",
+      "Artículo 9. Guarda y custodia de los hijos e hijas."
     ]
   ],
   "padezca": [
@@ -119377,6 +119635,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la administración de la sedación"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-14",
+      "Artículo 14. Integración e inclusión de la actividad fí"
     ]
   ],
   "paterno": [
@@ -120047,6 +120317,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-12",
       "Artículo 12. Ámbito de aplicación de la participación i"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-29",
+      "Artículo 29. Protección sanitaria."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-113",
+      "Artículo 113. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-159",
+      "Artículo 159. Infracciones leves."
     ]
   ],
   "paternidad": [
@@ -121289,6 +121577,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Orden de colocación de las banderas."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-43",
+      "Artículo 43. Organización y funcionamiento."
     ]
   ],
   "pareceres": [
@@ -121557,6 +121851,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-25",
       "Artículo 25. Horario general de las actividades permane"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades de venta ambulante."
     ]
   ],
   "pasivas": [
@@ -122869,6 +123169,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Impuesto sobre sucesiones y donaciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-63",
+      "Artículo 63. Bienes troncales y parentesco troncal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-70",
+      "Artículo 70. Troncalidad y sucesión forzosa."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-72",
+      "Artículo 72. Adquisición preferente de los bienes tronc"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-73",
+      "Artículo 73. Preferencia en línea y grado."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-79",
+      "Artículo 79. Otorgamiento de la escritura de la comprav"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-80",
+      "Artículo 80. Libertad de enajenación de bienes troncale"
     ]
   ],
   "paralizados": [
@@ -122931,6 +123267,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-18",
       "Artículo 18. Caducidad del título habilitante."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-204",
+      "Artículo 204. Prescripción de infracciones y sanciones."
     ]
   ],
   "palma": [
@@ -124411,6 +124753,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-50",
       "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento"
     ]
   ],
   "participasen": [
@@ -126971,6 +127319,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-16",
       "Artículo 16. Recogida y atención de animales extraviado"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los pacientes a recibir cuidado"
     ]
   ],
   "padecido": [
@@ -127587,6 +127941,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas y actuaciones en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "particularidad": [
@@ -133065,6 +133431,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Especialidades de los cuerpos y de las esca"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-40",
+      "Artículo 40. Especialidades."
     ]
   ],
   "pagadora": [
@@ -136881,6 +137253,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-464-5",
       "Artículo 464-5. Partición por albacea o contador partid"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-36",
+      "Artículo 36. Características del cargo de comisario y p"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-60",
+      "Artículo 60. Fijación del valor de los bienes en el cas"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-142",
+      "Artículo 142. Autoadjudicación de bienes por el cónyuge"
     ]
   ],
   "pantanosas": [
@@ -138119,6 +138509,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-31",
       "Artículo 31. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-21",
+      "Artículo 21. Gastos de la sucesión y beneficio de separ"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
     ]
   ],
   "pagando": [
@@ -138531,6 +138933,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-90",
       "Artículo 90. Composición."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones en el ámbito laboral."
     ]
   ],
   "patologia": [
@@ -139693,6 +140101,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-70",
+      "Artículo 70. Troncalidad y sucesión forzosa."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-145",
+      "Artículo 145. Disolución por muerte de uno de los cónyu"
     ]
   ],
   "padecida": [
@@ -140051,6 +140471,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-136",
+      "Artículo 136. Conceptos básicos."
     ]
   ],
   "palomillas": [
@@ -142255,6 +142681,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones de accesibilidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-21",
+      "Artículo 21. Gastos de la sucesión y beneficio de separ"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-70",
+      "Artículo 70. Troncalidad y sucesión forzosa."
     ]
   ],
   "pagare": [
@@ -142879,6 +143317,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-27",
+      "Artículo 27. Revocación o modificación unilateral en vi"
     ]
   ],
   "participaron": [
@@ -143651,6 +144095,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-23",
       "Artículo 23. Protocolo de atención educativa."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
     ]
   ],
   "parecen": [
@@ -144667,6 +145117,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-59",
+      "Artículo 59. Valor de las donaciones computables y cola"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-138",
+      "Artículo 138. Deudas y obligaciones."
     ]
   ],
   "partible": [
@@ -148741,6 +149203,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-26",
       "Artículo 26. Instrumentos de consulta popular."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-53",
+      "Artículo 53. Instrumentos de consulta popular."
     ]
   ],
   "patines": [
@@ -151395,6 +151863,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-71",
       "Artículo 71. Memoria de las actividades arqueológicas y"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-83",
+      "Artículo 83. Concepto."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-90",
+      "Artículo 90. Lugares geológicos o paleontológicos de in"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-92",
+      "Artículo 92. Acuerdos de gestión."
     ]
   ],
   "parpadeo": [
@@ -152215,6 +152707,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2015-5014",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2015-5014",
+      "title1",
+      "art-5",
+      "Artículo 5. Promoción de la convivencia."
     ]
   ],
   "pacificamente": [
@@ -152441,6 +152945,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-28",
       "Artículo 28. Definición de los lugares de la memoria de"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-29",
+      "Artículo 29. Del libro de registro de las batidas reali"
     ]
   ],
   "parajes": [
@@ -154367,6 +154877,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-39",
       "Artículo 39. Escisión."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title2",
+      "art-16",
+      "Artículo 16. Presidencia ejecutiva."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-69",
+      "Artículo 69. Plan Director de la REN."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-78",
+      "Artículo 78. Patronatos de los espacios naturales prote"
     ]
   ],
   "patologica": [
@@ -154927,6 +155455,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-25",
       "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-20",
+      "Artículo 20. Plan integral sobre educación y diversidad"
     ]
   ],
   "palancas": [
@@ -155393,6 +155927,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito familiar."
     ]
   ],
   "padecerlos": [
@@ -155587,6 +156139,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-17",
       "Artículo 17. Atención infantil temprana."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "pacificos": [
@@ -158289,6 +158847,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-14",
       "Artículo 14. Condiciones generales de la cría, venta y "
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-30",
+      "Artículo 30. La actividad agropecuaria."
     ]
   ],
   "pasten": [
@@ -158877,6 +159441,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento"
     ]
   ],
   "pasasen": [
@@ -158909,6 +159479,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-84",
       "Artículo 84. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-23",
+      "Artículo 23. Testamento en peligro de muerte o «hilburu"
     ]
   ],
   "parametricas": [
@@ -159321,6 +159897,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4105",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y ámbito territorial."
     ]
   ],
   "pausa": [
@@ -160575,6 +161157,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la Universidad de las Hes"
+    ],
+    [
+      "BOE-A-2015-4285",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad del Atlán"
     ]
   ],
   "palinurus": [
@@ -161813,6 +162401,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "patentados": [
@@ -163361,6 +163955,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-82",
       "Artículo 82. Cierre de la mesa de consulta."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-35",
+      "Artículo 35. Abono."
     ]
   ],
   "paperia": [
@@ -163553,6 +164153,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "pastar": [
@@ -165477,6 +166083,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsables."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-37",
+      "Artículo 37. Personas responsables."
     ]
   ],
   "patrocinados": [
@@ -165955,6 +166567,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
     ]
   ],
   "pasatiempo": [
@@ -166685,6 +167303,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "paramagnetica": [
@@ -166895,6 +167519,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
     ]
   ],
   "paraestatal": [
@@ -167013,6 +167643,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-138",
       "Artículo 138. Convivencia en los centros."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title4",
+      "art-20",
+      "Artículo 20. Censo electoral."
     ]
   ],
   "partio": [
@@ -168731,6 +169373,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación territorial."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "pantano": [
@@ -169277,6 +169925,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-621-5",
       "Artículo 621-5. Determinación del precio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-145",
+      "Artículo 145. Disolución por muerte de uno de los cónyu"
     ]
   ],
   "paguese": [
@@ -169429,6 +170083,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho del paciente a recibir cuidados pa"
     ]
   ],
   "paletizados": [
@@ -169592,6 +170258,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
     ],
     [
       "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
@@ -171967,6 +172645,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-109",
       "Artículo 109. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-121",
+      "Artículo 121. Ejecutividad de las sanciones."
     ]
   ],
   "pals": [
@@ -173067,6 +173751,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitación de la publicidad mediante patroc"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-26",
+      "Artículo 26. Los representantes."
     ]
   ],
   "pasarlos": [
@@ -173117,6 +173807,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-111",
+      "Artículo 111. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-121",
+      "Artículo 121. Causas modificativas y extintivas de la r"
     ]
   ],
   "pagaron": [
@@ -173303,6 +174005,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-61",
       "Artículo 61. Valoración de la solicitud."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-73",
+      "Artículo 73. Clasificación de las competiciones."
     ]
   ],
   "parciarios": [
@@ -175693,6 +176401,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "paracaidista": [
@@ -176509,6 +177223,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-73",
       "Artículo 73. Intervenciones directas de las diputacione"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-90",
+      "Artículo 90. Lugares geológicos o paleontológicos de in"
     ]
   ],
   "padeciera": [
@@ -177443,6 +178163,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "paralizantes": [
@@ -177505,6 +178237,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "parafarmacia": [
@@ -177953,6 +178697,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-39",
       "Artículo 39. Normas para las modalidades de caza menor."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-49",
+      "Artículo 49. De la cetrería."
     ]
   ],
   "papila": [
@@ -178873,6 +179623,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "palistas": [
@@ -179445,6 +180201,14 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ]
+  ],
+  "pardilla": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ]
 };

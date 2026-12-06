@@ -2107,6 +2107,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-3",
       "Artículo 3. Grasas animales."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
     ]
   ],
   "ovinas": [

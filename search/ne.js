@@ -13789,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
     ]
   ],
   "necesitara": [
@@ -14505,6 +14511,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-3",
+      "Artículo 3. Del derecho a cazar."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title5",
+      "art-27",
+      "Artículo 27. Operaciones especiales."
     ]
   ],
   "negociados": [
@@ -16117,6 +16135,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimientos negociados."
+    ],
+    [
+      "BOE-A-2015-4617",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y deberes en el ejercicio de la pa"
     ]
   ],
   "negociadoras": [
@@ -24893,6 +24917,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-21",
       "Artículo 21. Licencias para los establecimientos públic"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
     ]
   ],
   "negociadores": [
@@ -25343,6 +25373,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-61",
       "Artículo 61. Documentación de inspecciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-135",
+      "Artículo 135. Actos de disposición de bienes."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-73",
+      "Artículo 73. Actas de inspección."
     ]
   ],
   "necesitados": [
@@ -26131,6 +26173,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-22",
       "Artículo 22. Evaluación de la responsabilidad social. L"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-7",
+      "Artículo 7. Igualdad, neutralidad e imparcialidad."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de la persona mediadora."
     ]
   ],
   "negocian": [
@@ -33317,6 +33377,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-16",
+      "Artículo 16. Servicios ocupacionales."
     ]
   ],
   "negar": [
@@ -33901,6 +33967,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "negociable": [
@@ -34429,6 +34501,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-82",
       "Artículo 82. Objetivo de la actuación administrativa."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-132",
+      "Artículo 132. Medidas provisionales."
     ]
   ],
   "nes": [
@@ -35927,6 +36005,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-15",
       "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "negrita": [
@@ -36307,6 +36391,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-35",
       "Artículo 35. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-31",
+      "Artículo 31. Cooperación internacional al desarrollo."
     ]
   ],
   "negociada": [
@@ -37007,6 +37097,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "neonatal": [
@@ -38457,6 +38553,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-42",
       "Artículo 42. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-38",
+      "Artículo 38. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-41",
+      "Artículo 41. Obstáculos, pasos y escalas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-129",
+      "Artículo 129. Indemnización por daños y perjuicios."
     ]
   ],
   "negandoles": [
@@ -38633,6 +38747,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-56",
       "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
     ]
   ],
   "net": [
@@ -38985,6 +39105,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios técnicos."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "necesitado": [
@@ -39089,6 +39215,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-16",
       "Artículo 16. Concepto de viviendas colaborativas de int"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title5",
+      "art-12",
+      "Artículo 12. Atribución del uso de la vivienda y del aj"
     ]
   ],
   "necesitare": [
@@ -41717,6 +41849,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-106",
+      "Artículo 106. La Red de centros de recuperación de anim"
     ]
   ],
   "nectarina": [
@@ -42069,6 +42207,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "nefelometrica": [
@@ -43263,6 +43407,20 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ]
+  ],
+  "nevados": [
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ]
 };

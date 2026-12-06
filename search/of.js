@@ -4383,6 +4383,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos o servicios accesorios."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title6",
+      "art-74",
+      "Artículo 74. Normativa básica de construcción y funcion"
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad e información de los servicios "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title8",
+      "art-80",
+      "Artículo 80. Medidas de apoyo y condiciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-147",
+      "Artículo 147. Información en las instalaciones deportiv"
     ]
   ],
   "ofrecer": [
@@ -5383,6 +5407,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-20",
       "Artículo 20. Acciones formativas y de apoyo a la formac"
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-12",
+      "Artículo 12. Director Deportivo."
     ]
   ],
   "oficinas": [
@@ -13635,6 +13665,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-33",
+      "Artículo 33. Ventas en rebajas."
     ]
   ],
   "ofrecerse": [
@@ -14207,6 +14243,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-41",
+      "Artículo 41. Modalidades."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-70",
+      "Artículo 70. Derecho a la formación."
     ]
   ],
   "ofertadas": [
@@ -16151,6 +16199,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-37",
       "Artículo 37. Condiciones de accesibilidad para el acces"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-31",
+      "Artículo 31. Ventas a pérdida."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-34",
+      "Artículo 34. Artículos objeto de rebajas."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-39",
+      "Artículo 39. Requisitos para realizar ventas de saldos."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-101",
+      "Artículo 101. Adjudicación de puestos de trabajo al per"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-22",
+      "Artículo 22. Limitaciones a la promoción de bebidas alc"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación de técnicos, árbitros y jueces d"
     ]
   ],
   "ofrecido": [
@@ -17295,6 +17379,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-112",
+      "Artículo 112. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "ofrezca": [
@@ -22523,6 +22625,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Información personalizada."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-23",
+      "Artículo 23. Servicios básicos."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-27",
+      "Artículo 27. Mapa de Servicios Sociales de Extremadura."
     ]
   ],
   "ofreciera": [
@@ -24345,6 +24459,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-36",
       "Artículo 36. De la oferta de empleo público u otro inst"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de protección y apoyo a los deport"
     ]
   ],
   "ofendida": [
@@ -24769,6 +24889,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-58",
       "Artículo 58. Viviendas reservadas."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-101",
+      "Artículo 101. Adjudicación de puestos de trabajo al per"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-56",
+      "Artículo 56. Concepto y objeto."
     ]
   ],
   "ofendido": [
@@ -26163,6 +26295,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-37",
       "Artículo 37. Adscripción de personal de apoyo."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-18",
+      "Artículo 18. Personal laboral."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-59",
+      "Artículo 59. Funciones de las Escalas y Subescalas del "
     ]
   ],
   "ofimaticos": [
@@ -27705,6 +27849,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-49",
       "Artículo 49. Funciones del protectorado."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-55",
+      "Artículo 55. Definición y fines."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-15",
+      "Artículo 15. Servicios Sociales de Atención Social Bási"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title4",
+      "art-39",
+      "Artículo 39. Coordinación sociosanitaria."
     ]
   ],
   "ofrecerla": [
@@ -28269,6 +28437,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-99",
       "Artículo 99. El acogimiento familiar."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes con respecto a la limitación del e"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title4",
+      "art-21",
+      "Artículo 21. Acompañamiento a las personas enfermas ter"
     ]
   ],
   "ofenda": [
@@ -28685,6 +28865,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "off": [
@@ -30103,6 +30295,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-13",
+      "Artículo 13. Fomento de la actividad físico-deportiva l"
     ]
   ],
   "ofensor": [
@@ -30577,6 +30775,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
     ]
   ],
   "oficioal": [

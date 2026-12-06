@@ -16031,6 +16031,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-48",
       "Artículo 48. Conceptos."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-124",
+      "Artículo 124. Comisión de servicios forzosa."
     ]
   ],
   "afiliado": [
@@ -16811,6 +16817,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-87",
       "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-24",
+      "Artículo 24. Entidades que conformarán el Consejo Arago"
     ]
   ],
   "afirmativo": [
@@ -18341,6 +18353,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-107",
       "Artículo 107. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-25",
+      "Artículo 25. De los cotos deportivos de caza."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-15",
+      "Artículo 15. Medios de participación juvenil."
     ]
   ],
   "afectarles": [
@@ -19609,6 +19633,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas de apoyo al desarrollo de infraest"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones de los intervinient"
     ]
   ],
   "afectaran": [
@@ -21059,6 +21089,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-14",
       "Articulo 14. Modificación de la Ley de Cantabria 1/2005"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-9",
+      "Artículo 9. Guarda y custodia de los hijos e hijas."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades y funciones del sistema de form"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-35",
+      "Artículo 35. Documentación."
     ]
   ],
   "afloren": [
@@ -23641,6 +23689,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-45",
       "Artículo 45. Vigilancia policial."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-21",
+      "Artículo 21. Denegación de la licencia comercial."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-87",
+      "Artículo 87. Zonas naturales de esparcimiento."
     ]
   ],
   "afirmada": [
@@ -26129,6 +26189,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-20",
       "Artículo 20. De las escuelas de música y su régimen de "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-20",
+      "Artículo 20. Consideración y tipología de deportistas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-27",
+      "Artículo 27. Los espectadores."
     ]
   ],
   "aficion": [
@@ -26367,6 +26439,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-36",
       "Artículo 36. Derechos sindicales."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-24",
+      "Artículo 24. Colaboración de los poderes públicos. Part"
     ]
   ],
   "afrontarse": [
@@ -28313,6 +28391,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
     ]
   ],
   "afianzamiento": [
@@ -29381,6 +29483,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-70",
       "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-23",
+      "Artículo 23. Comunicación previa."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-43",
+      "Artículo 43. Objeto y organización."
     ]
   ],
   "afianzar": [
@@ -31081,6 +31195,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-22",
       "Artículo 22. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones en el ámbito educativo."
     ]
   ],
   "afianzando": [
@@ -32203,6 +32341,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-69",
       "Artículo 69. Modificación de la Ley Orgánica 1/1990, de"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-54",
+      "Artículo 54. Órganos especiales de administración."
     ]
   ],
   "afianzamientos": [
@@ -32291,6 +32435,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-147",
       "Artículo 147. Cargas de urbanización. Concepto."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title2",
+      "art-14",
+      "Artículo 14. La servidumbre de paso."
     ]
   ],
   "aforaran": [
@@ -32801,6 +32951,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-99",
       "Artículo 99. Procedimiento de evaluación."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-63",
+      "Artículo 63. Procedimiento de evaluación."
     ]
   ],
   "afrontarlo": [
@@ -33799,6 +33955,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-27",
       "Artículo 27. Primera comparecencia para el traslado de "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-10",
+      "Artículo 10. Ámbito de aplicación personal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "afirmar": [
@@ -34301,6 +34469,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación"
     ]
   ],
   "afec": [

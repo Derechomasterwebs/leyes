@@ -19547,6 +19547,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-62",
       "Artículo 62. Administradores únicos, solidarios y manco"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-24",
+      "Artículo 24. El testamento mancomunado."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-40",
+      "Artículo 40. Designación de varios comisarios."
     ]
   ],
   "maniobras": [
@@ -26543,6 +26555,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Persona representante designada en el docum"
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-14",
+      "Artículo 14. Planes Sectoriales y/o territoriales de Se"
     ]
   ],
   "matricula": [
@@ -39139,6 +39163,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
     ]
   ],
   "matadero": [
@@ -45387,6 +45417,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
     ]
   ],
   "mantendran": [
@@ -61763,6 +61799,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-21",
       "Artículo 21. La sociedad cooperativa en formación."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-88",
+      "Artículo 88. Responsabilidad de las personas jurídicas."
     ]
   ],
   "mayorias": [
@@ -72921,6 +72963,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title4",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title5",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "manifestadas": [
@@ -73289,6 +73343,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-47",
+      "Artículo 47. Actas de inspección."
     ]
   ],
   "magistrados": [
@@ -77743,6 +77803,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la confidencialidad"
     ]
   ],
   "madres": [
@@ -81521,6 +81587,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-82",
       "Artículo 82. Los servicios juveniles de información y d"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-36",
+      "Artículo 36. Características del cargo de comisario y p"
     ]
   ],
   "manteniendose": [
@@ -85907,6 +85979,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Fianzas."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-97",
+      "Artículo 97. Órganos de selección."
     ]
   ],
   "materializado": [
@@ -90135,6 +90213,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-40",
       "Artículo 40. Régimen de incentivos a la inversión."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-38",
+      "Artículo 38. Junta de Portavoces."
     ]
   ],
   "marcan": [
@@ -92769,6 +92853,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Órgano de administración."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-62",
+      "Artículo 62. Régimen jurídico."
     ]
   ],
   "manifestados": [
@@ -93059,6 +93149,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. El derecho de las personas en situación de"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-47",
+      "Artículo 47. Actas de inspección."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title6",
+      "art-47",
+      "Artículo 47. Criterios y objetivos de calidad."
     ]
   ],
   "mandamientos": [
@@ -94849,6 +94951,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes de los profesionales sanitarios en"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-9",
+      "Artículo 9. Guarda y custodia de los hijos e hijas."
     ]
   ],
   "manuales": [
@@ -101893,6 +102001,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-11",
+      "Artículo 11. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-32",
+      "Artículo 32. Incorporación social."
     ]
   ],
   "maltratadas": [
@@ -103731,6 +103851,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-452-6",
       "Artículo 452-6. Extinción de la cuarta viudal."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title5",
+      "art-12",
+      "Artículo 12. Atribución del uso de la vivienda y del aj"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-54",
+      "Artículo 54. Derecho de habitación del cónyuge o miembr"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-55",
+      "Artículo 55. Extinción de la legítima viudal o del miem"
     ]
   ],
   "matrimonios": [
@@ -110087,6 +110225,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-44",
       "Artículo 44. Patrimonio bibliográfico de Canarias."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "mallorca": [
@@ -114705,6 +114849,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-60",
       "Artículo 60. Responsabilidades de las infracciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-85",
+      "Artículo 85. De las circunstancias modificativas de la "
     ]
   ],
   "manuel": [
@@ -116619,6 +116769,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen de la titularidad compartida."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-31",
+      "Artículo 31. Nombramiento del comisario."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-125",
+      "Artículo 125. Régimen económico matrimonial."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-126",
+      "Artículo 126. Modificación del régimen económico matrim"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-130",
+      "Artículo 130. Alcance y cese de la comunicación foral d"
     ]
   ],
   "marisquera": [
@@ -117403,6 +117577,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-68",
       "Artículo 68. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del testamento mancomunado."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-36",
+      "Artículo 36. Órganos de gestión de las federaciones dep"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-56",
+      "Artículo 56. Intervención administrativa."
     ]
   ],
   "materializaciones": [
@@ -118463,6 +118655,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-33",
       "Artículo 33. Preferencia en los asientos y plazas reser"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "madera": [
@@ -123769,6 +123967,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Control oficial."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad comercial mayorista."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación de la actividad comercial."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "manejen": [
@@ -124953,6 +125169,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-3",
       "Artículo 3. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
     ]
   ],
   "maestros": [
@@ -128425,6 +128647,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-10",
       "Artículo 10. Cooperación en los sistemas de responsabil"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-32",
+      "Artículo 32. Licencias federativas e inscripción de clu"
     ]
   ],
   "marginales": [
@@ -130803,6 +131031,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-114",
+      "Artículo 114. Anillamiento y marcaje científico."
     ]
   ],
   "maltrato": [
@@ -133957,6 +134191,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-77",
       "Artículo 77. Reducción de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-12",
+      "Artículo 12. Asistencia y cooperación de los Cabildos i"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-135",
+      "Artículo 135. Prescripción."
     ]
   ],
   "matroneria": [
@@ -135741,6 +135987,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Educación para la salud."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-115",
+      "Artículo 115. Homologación de procedimientos de captura"
     ]
   ],
   "macroeconomicos": [
@@ -136971,6 +137229,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-30",
       "Artículo 30. Fomento de la contratación de trabajadores"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-19",
+      "Artículo 19. Urbanismo."
     ]
   ],
   "manipulables": [
@@ -137461,6 +137725,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "manipuladas": [
@@ -139411,6 +139681,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "maerl": [
@@ -139521,6 +139797,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-22",
+      "Artículo 22. Acciones de formación y divulgación."
     ]
   ],
   "marroqui": [
@@ -139711,6 +139993,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-52",
       "Artículo 52. Procedimiento de evaluación."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-26",
+      "Artículo 26. La Asamblea General."
     ]
   ],
   "manto": [
@@ -140855,6 +141143,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-49",
       "Artículo 49. Actuaciones en materia de fomento vinícola"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-24",
+      "Artículo 24. Ayudas públicas y subvenciones a deportist"
     ]
   ],
   "maquinista": [
@@ -141105,6 +141399,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-21",
+      "Artículo 21. De la suspensión de la actividad cinegétic"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
     ]
   ],
   "marcacion": [
@@ -141413,6 +141719,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones de las entidades de gestión."
+    ],
+    [
+      "BOE-A-2015-4033",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "marchamadores": [
@@ -141799,6 +142111,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-123",
       "Artículo 123. Control de los fondos museísticos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
     ]
   ],
   "marchamar": [
@@ -143703,6 +144021,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-24",
+      "Artículo 24. El testamento mancomunado."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del testamento mancomunado."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-26",
+      "Artículo 26. Revocación o modificación conjunta."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-28",
+      "Artículo 28. Revocación o modificación a la muerte del "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-29",
+      "Artículo 29. Fallecimiento de uno de los testadores."
     ]
   ],
   "maltratarlos": [
@@ -148101,6 +148449,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-40",
       "Artículo 40. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-63",
+      "Artículo 63. Tipos de actividades."
     ]
   ],
   "manipularse": [
@@ -148707,6 +149061,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación territorial."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "malaguide": [
@@ -148793,6 +149153,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "magro": [
@@ -150763,6 +151135,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-14",
       "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-15",
+      "Artículo 15. Cualificación necesaria para el ejercicio "
     ]
   ],
   "materializandose": [
@@ -154231,6 +154609,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "mansedumbre": [
@@ -154589,6 +154973,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-23",
       "Artículo 23. Prevención en el ámbito del medio ambiente"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de actuación."
     ]
   ],
   "maximum": [
@@ -155767,6 +156157,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-35",
+      "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-36",
+      "Artículo 36. Infracciones leves."
     ]
   ],
   "maderable": [
@@ -156581,6 +156983,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistema de Formación e Investigación en Sal"
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-3",
+      "Artículo 3. Sectores de interés concurrente."
     ]
   ],
   "matematicamente": [
@@ -156891,6 +157299,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "manilva": [
@@ -158611,6 +159025,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Suspensión y pérdida de las condiciones de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión y pérdida de las condiciones de "
     ]
   ],
   "mainstreaming": [
@@ -158957,6 +159377,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Deber de información a las personas consumi"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-114",
+      "Artículo 114. Anillamiento y marcaje científico."
     ]
   ],
   "masculinizados": [
@@ -159645,6 +160071,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-17",
       "Artículo 17. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "madrilena": [
@@ -159887,6 +160319,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2015-6128",
+      "title6",
+      "art-19",
+      "Artículo 19. Responsabilidad social empresarial y volun"
     ]
   ],
   "machacar": [
@@ -160361,6 +160799,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-58",
       "Artículo 58. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-24",
+      "Artículo 24. El testamento mancomunado."
     ]
   ],
   "mathematics": [
@@ -160615,6 +161059,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-52",
       "Artículo 52. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "maximizarlo": [
@@ -161215,6 +161665,14 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas transexuales"
+    ]
+  ],
+  "marche": [
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ]
 };

@@ -13781,6 +13781,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-25",
       "Artículo 25. Actuaciones en memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de los usuarios de las biblioteca"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-26",
+      "Artículo 26. Las bibliotecas públicas comarcales."
     ]
   ],
   "bibliografico": [
@@ -15219,6 +15231,66 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios y prestaciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-7",
+      "Artículo 7. Mapa de Bibliotecas de Aragón."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-8",
+      "Artículo 8. Órgano directivo."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de los usuarios de las biblioteca"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-23",
+      "Artículo 23. Servicios básicos."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-28",
+      "Artículo 28. Las bibliotecas de los centros públicos de"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-29",
+      "Artículo 29. Las bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-36",
+      "Artículo 36. Infracciones leves."
     ]
   ],
   "biometricos": [
@@ -18847,6 +18919,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-40",
       "Artículo 40. Competencias de los cabildos insulares."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-8",
+      "Artículo 8. Órgano directivo."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-26",
+      "Artículo 26. Las bibliotecas públicas comarcales."
     ]
   ],
   "bibliotecarias": [
@@ -18921,6 +19005,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-32",
       "Artículo 32. Profesionalización de los sectores cultura"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-17",
+      "Artículo 17. La Red de Bibliotecas Públicas de Aragón."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de los usuarios de las biblioteca"
     ]
   ],
   "bibliograficas": [
@@ -19145,6 +19247,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-44",
       "Artículo 44. Patrimonio bibliográfico de Canarias."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-5",
+      "Artículo 5. El Sistema de Bibliotecas de Aragón."
     ]
   ],
   "bibliotecarios": [
@@ -19789,6 +19897,60 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-5",
+      "Artículo 5. El Sistema de Bibliotecas de Aragón."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-17",
+      "Artículo 17. La Red de Bibliotecas Públicas de Aragón."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones de los usuarios de las biblio"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-22",
+      "Artículo 22. Fondos bibliotecarios."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-27",
+      "Artículo 27. Las bibliotecas públicas municipales."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-36",
+      "Artículo 36. Infracciones leves."
     ]
   ],
   "bicentenario": [
@@ -21703,6 +21865,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación de la Ley de Cantabria 7/2002"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención sanitaria a mujeres lesbianas y b"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-21",
+      "Artículo 21. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-38",
+      "Artículo 38. Evaluación de impacto sobre orientación se"
     ]
   ],
   "bilateralmente": [
@@ -21821,6 +22031,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-127",
       "Artículo 127. Régimen de funcionamiento del Consejo de "
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-28",
+      "Artículo 28. Naturaleza y funciones del Pleno del Conse"
     ]
   ],
   "bimestre": [
@@ -24893,6 +25109,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "biopsicosociales": [
@@ -25085,6 +25313,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de apoyo y fomento para la prevenc"
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
     ]
   ],
   "bicicleta": [
@@ -25615,6 +25849,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-14",
       "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-15",
+      "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-57",
+      "Artículo 57. Actividades asociadas a la locomoción."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-144",
+      "Artículo 144. Contenido."
     ]
   ],
   "bianualmente": [
@@ -25671,6 +25929,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-54",
       "Artículo 54. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-13",
+      "Artículo 13. Plan Estratégico de Servicios Sociales."
     ]
   ],
   "bioetica": [
@@ -25805,6 +26069,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-30",
       "Artículo 30. Comités de Ética para la Atención Sanitari"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title4",
+      "art-25",
+      "Artículo 25. Formación continua en cuidados paliativos"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title4",
+      "art-26",
+      "Artículo 26. Investigación en cuidados paliativos"
     ]
   ],
   "bioliquido": [
@@ -27853,6 +28129,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-93",
+      "Artículo 93. Las reservas de la biosfera en Castilla y "
     ]
   ],
   "bilbao": [
@@ -28221,6 +28503,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-77",
       "Artículo 77. Límites a la edificabilidad urbanística."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "bibliometricos": [
@@ -28535,6 +28823,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-23",
+      "Artículo 23. Servicios básicos."
     ]
   ],
   "bibliometria": [
@@ -28821,6 +29127,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos de la titularidad compartida."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-10",
+      "Artículo 10. Ámbito de aplicación personal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-47",
+      "Artículo 47. Los legitimarios."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-62",
+      "Artículo 62. La troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-63",
+      "Artículo 63. Bienes troncales y parentesco troncal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-65",
+      "Artículo 65. Villas, ciudad y troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-127",
+      "Artículo 127. Régimen económico matrimonial en ausencia"
     ]
   ],
   "biologos": [
@@ -29551,6 +29899,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-25",
+      "Artículo 25. Planificación hidrológica."
     ]
   ],
   "bioticas": [
@@ -31463,6 +31817,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-74",
       "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-39",
+      "Artículo 39. Régimen de caudales ecológicos."
     ]
   ],
   "bigamia": [
@@ -31703,6 +32063,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-36",
+      "Artículo 36. Consideraciones generales."
     ]
   ],
   "bid": [
@@ -31933,6 +32299,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-29",
       "Artículo 29. Universidad."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención a víctimas de violencia por homofo"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-23",
+      "Artículo 23. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-24",
+      "Artículo 24. Universidad."
     ]
   ],
   "bison": [
@@ -32395,6 +32785,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "biotransformacion": [
@@ -32469,6 +32871,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-66",
       "Artículo 66. Creación de la categoría estatutaria de in"
+    ],
+    [
+      "BOE-A-2015-4329",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2015-4329",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-4329",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2015-4329",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
     ]
   ],
   "bioestadistico": [
@@ -33153,6 +33579,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-20",
       "Artículo 20. Información sobre altos cargos y personal "
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-12",
+      "Artículo 12. Información institucional y organizativa."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-13",
+      "Artículo 13. Transparencia política."
     ]
   ],
   "biberon": [
@@ -33367,6 +33805,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-144",
+      "Artículo 144. Contenido."
     ]
   ],
   "bioclimatico": [
@@ -33525,6 +33969,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "bibloteca": [
@@ -33570,6 +34020,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
     ],
     [
       "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
       "title1",
       "art-3",
       "Artículo 3. Principios."
@@ -33647,6 +34103,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-28",
       "Artículo 28. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-23",
+      "Artículo 23. Protocolo de prevención de comportamientos"
     ]
   ],
   "bibliobus": [
@@ -34011,6 +34473,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-43",
       "Artículo 43. Concepto y definición de espacio natural p"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-39",
+      "Artículo 39. Régimen de caudales ecológicos."
     ]
   ],
   "bicheros": [
@@ -34175,6 +34643,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-18",
       "Artículo 18. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-13",
+      "Artículo 13. Formación de los profesionales sanitarios."
     ]
   ],
   "bifobica": [
@@ -34243,6 +34717,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-30",
+      "Artículo 30. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-49",
+      "Artículo 49. Graduación de las sanciones."
     ]
   ],
   "bipolaridad": [
@@ -34609,6 +35095,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de asistencia."
+    ]
+  ],
+  "biogenica": [
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-39",
+      "Artículo 39. Régimen de caudales ecológicos."
     ]
   ]
 };

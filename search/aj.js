@@ -16239,6 +16239,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-12",
       "Artículo 12. Patrimonio no computable de la unidad fami"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Convenio regulador."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title5",
+      "art-12",
+      "Artículo 12. Atribución del uso de la vivienda y del aj"
     ]
   ],
   "ajustaren": [
@@ -17261,6 +17273,14 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ]
+  ],
+  "ajedrez": [
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-52",
+      "Artículo 52. Las campañas de promoción deportiva."
     ]
   ]
 };

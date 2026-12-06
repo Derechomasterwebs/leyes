@@ -16097,6 +16097,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-10",
       "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "utensilios": [
@@ -17273,6 +17279,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-92",
+      "Artículo 92. Obligaciones de buen gobierno."
     ]
   ],
   "utiliza": [
@@ -18811,6 +18823,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-20",
       "Artículo 20. Acreditación profesional."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "utilizable": [

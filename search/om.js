@@ -2485,6 +2485,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-34",
+      "Artículo 34. Realización de inventario."
     ]
   ],
   "omitir": [
@@ -3827,6 +3833,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title14",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title5",
+      "art-38",
+      "Artículo 38. De los planes anuales de aprovechamientos "
     ]
   ],
   "omitida": [
@@ -4667,6 +4679,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-133",
       "Artículo 133. Participación de la ciudadanía en el proc"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-13",
+      "Artículo 13. Consentimiento de las personas menores de "
     ]
   ],
   "omfn": [

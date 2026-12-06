@@ -937,6 +937,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-35",
       "Artículo 35. Modificación de la Ley 8/2009, de 22 de di"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title2",
+      "art-19",
+      "Artículo 19. Criterios para la conservación del paisaje"
     ]
   ],
   "eolicas": [

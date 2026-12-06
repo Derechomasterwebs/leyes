@@ -259,6 +259,18 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de la economía circular."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-38",
+      "Artículo 38. Ventas de saldo."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-39",
+      "Artículo 39. Requisitos para realizar ventas de saldos."
     ]
   ],
   "status": [
@@ -285,6 +297,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones del Consejo de Capitalidad."
     ]
   ],
   "sta": [

@@ -7921,6 +7921,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-153",
+      "Artículo 153. Faltas graves."
     ]
   ],
   "ateniendose": [
@@ -8331,6 +8337,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-123",
       "Artículo 123. Funciones de los liquidadores."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-88",
+      "Artículo 88. Órdenes del día."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-43",
+      "Artículo 43. Ámbitos del deporte."
     ]
   ],
   "atribuciones": [
@@ -9673,6 +9691,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-74",
       "Artículo 74. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-54",
+      "Artículo 54. Modificación en la graduación de las sanci"
     ]
   ],
   "atender": [
@@ -16451,6 +16475,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-72",
+      "Artículo 72. Facultades inspectoras."
     ]
   ],
   "atribuir": [
@@ -17975,6 +18005,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen de la titularidad compartida."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "atribuira": [
@@ -20633,6 +20669,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title5",
+      "art-12",
+      "Artículo 12. Atribución del uso de la vivienda y del aj"
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-31",
+      "Artículo 31. Clases de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "atendera": [
@@ -24839,6 +24899,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-112",
+      "Artículo 112. Infracciones graves."
     ]
   ],
   "atmosferico": [
@@ -25111,6 +25177,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "atestigua": [
@@ -25259,6 +25331,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-66",
+      "Artículo 66. Potestades y competencias de las Áreas met"
     ]
   ],
   "atmosfera": [
@@ -29075,6 +29153,48 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-91",
       "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-111",
+      "Artículo 111. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-121",
+      "Artículo 121. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-95",
+      "Artículo 95. Del procedimiento administrativo sancionad"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-38",
+      "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-40",
+      "Artículo 40. Circunstancias modificativas de la respons"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-115",
+      "Artículo 115. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-163",
+      "Artículo 163. Circunstancias modificativas."
     ]
   ],
   "atribuible": [
@@ -31671,6 +31791,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-40",
       "Artículo 40. Recogida y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-13",
+      "Artículo 13. Plan Estratégico de Servicios Sociales."
     ]
   ],
   "atribuyendola": [
@@ -32867,6 +32999,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2015-4285",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad del Atlán"
+    ],
+    [
+      "BOE-A-2015-4285",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros y enseñanzas de la Universidad del "
+    ],
+    [
+      "BOE-A-2015-4285",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de actos y negocios jurídicos."
     ]
   ],
   "atomica": [
@@ -38183,6 +38333,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-36",
       "Artículo 36. Recursos Económicos."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos económicos y régimen presupuestar"
     ]
   ],
   "atmosferas": [
@@ -40067,6 +40223,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen de comunicación y estancia."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "atane": [
@@ -40657,6 +40831,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-177",
       "Artículo 177. Acción administrativa e interés público."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-55",
+      "Artículo 55. Funciones de la Secretaría General."
     ]
   ],
   "atraviesen": [
@@ -41597,6 +41777,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-30",
       "Artículo 30. Barracas y atracciones de feria."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "atarjeas": [
@@ -42123,6 +42309,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-18",
       "Artículo 18. Atribución de competencias municipales pro"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-4",
+      "Artículo 4. Expresión de la autonomía municipal."
     ]
   ],
   "atendible": [
@@ -43993,6 +44185,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-49",
       "Artículo 49. Otras sustancias."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-2",
+      "Artículo 2. De la acción de cazar."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-25",
+      "Artículo 25. Control de otras sustancias adictivas o no"
     ]
   ],
   "atenuacion": [
@@ -44661,6 +44871,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-24",
       "Artículo 24. Recursos humanos del sistema de I+D+i de C"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
     ]
   ],
   "atributos": [
@@ -45381,6 +45597,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-8",
       "Artículo 8. Planes de ahorro y eficiencia energética: c"
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "ataque": [
@@ -45647,6 +45869,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-132",
       "Artículo 132. Principios generales."
+    ],
+    [
+      "BOE-A-2015-5014",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aterrizaje": [
@@ -47147,6 +47375,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     [
       "BOE-A-2017-9487",
       "title2",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
@@ -50569,6 +50803,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "atenderle": [
@@ -51739,6 +51979,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
     ]
   ],
   "atravesarla": [
@@ -52021,6 +52267,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-22",
       "Artículo 22. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección de la diversidad familiar."
     ]
   ],
   "atraidos": [
@@ -53203,6 +53455,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-84",
       "Artículo 84. Contenido mínimo de la normativa disciplin"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-109",
+      "Artículo 109. Disposiciones disciplinarias de las feder"
     ]
   ],
   "atribuyendosele": [
@@ -53605,6 +53863,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-28",
       "Artículo 28. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-23",
+      "Artículo 23. Protocolo de prevención de comportamientos"
     ]
   ],
   "atravesarlos": [
@@ -54343,6 +54607,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "atraidas": [
@@ -54383,6 +54653,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "atestiguando": [
@@ -54727,6 +55003,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas de conectividad ecológica."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
     ]
   ],
   "atascos": [
@@ -54863,6 +55145,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "atenuarse": [
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-61",
+      "Artículo 61. Reconocimiento oficial."
     ]
   ]
 };

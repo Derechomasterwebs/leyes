@@ -7241,6 +7241,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-29",
       "Artículo 29. Condiciones de accesibilidad en el sistema"
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones de embalse, corrección y encau"
     ]
   ],
   "flujo": [
@@ -8787,6 +8799,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-11",
       "Artículo 11. Socorrista Deportiva/Deportivo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-41",
+      "Artículo 41. Obstáculos, pasos y escalas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "fletamento": [
@@ -10831,6 +10855,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-59",
       "Artículo 59. Conciliación en la función pública."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-36",
+      "Artículo 36. Formación profesional dual."
     ]
   ],
   "flexibles": [
@@ -11415,6 +11445,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-35",
+      "Artículo 35. Prácticas obligatorias y en alternancia."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fluye": [
@@ -12207,6 +12249,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-15",
       "Artículo 15. Formación de los cuerpos y fuerzas de segu"
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "flexibilizarse": [
@@ -12275,6 +12323,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-32",
       "Artículo 32. Suministro de información relativa al volu"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-41",
+      "Artículo 41. Modalidades."
     ]
   ],
   "fluorados": [
@@ -14833,6 +14887,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "flag": [

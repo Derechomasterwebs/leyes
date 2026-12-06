@@ -13167,6 +13167,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ampliando": [
@@ -13813,6 +13819,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-8",
       "Artículo 8. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-14",
+      "Artículo 14. Causas de abstención."
+    ],
+    [
+      "BOE-A-2015-6128",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores del voluntariado."
+    ],
+    [
+      "BOE-A-2015-6128",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos de los destinatarios de las activi"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-19",
+      "Artículo 19. Técnicos sin dedicación profesional."
     ]
   ],
   "ampliables": [
@@ -17405,6 +17441,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21",
       "Artículo 21. Establecimiento de niveles de alerta."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "ampara": [
@@ -21359,6 +21401,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-82",
       "Artículo 82. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-115",
+      "Artículo 115. Concurso de provisión de puestos de traba"
     ]
   ],
   "ambulancia": [
@@ -24659,6 +24707,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones graves."
     ]
   ],
   "amplia": [
@@ -27669,6 +27723,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-32",
       "Artículo 32. Consejo de la Unión Europea."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
     ]
   ],
   "amortizado": [
@@ -27983,6 +28043,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-104",
       "Artículo 104. Adscripción provisional tras el cese."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title10",
+      "art-147",
+      "Artículo 147. Situaciones administrativas del personal "
     ]
   ],
   "ampliatorio": [
@@ -28247,6 +28313,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Entidades locales y competencias de los te"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-5",
+      "Artículo 5. El principio de solidaridad y la función so"
     ]
   ],
   "amonestados": [
@@ -29561,6 +29633,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-19",
       "Artículo 19. Medidas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-72",
+      "Artículo 72. Zonificación de los espacios naturales pro"
     ]
   ],
   "amojonamiento": [
@@ -30001,6 +30079,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-43",
       "Artículo 43. Delimitación, alteración y mejora geométri"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-54",
+      "Artículo 54. Señalización de la RANP."
     ]
   ],
   "amarres": [
@@ -31393,6 +31477,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-16",
       "Artículo 16. Conservación del germoplasma."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-30",
+      "Artículo 30. De los vedados de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title5",
+      "art-37",
+      "Artículo 37. Del plan técnico de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-89",
+      "Artículo 89. Responsabilidad subsidiaria de los titular"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-106",
+      "Artículo 106. La Red de centros de recuperación de anim"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-125",
+      "Artículo 125. Infracciones leves."
     ]
   ],
   "amplian": [
@@ -36127,6 +36247,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-23",
+      "Artículo 23. Ventas ambulantes."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-39",
+      "Artículo 39. Requisitos para realizar ventas de saldos."
     ]
   ],
   "amparar": [
@@ -41893,6 +42025,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Prestaciones farmacéuticas y ortoprotésicas"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-16",
+      "Artículo 16. Actuaciones en el ámbito de la justicia ju"
     ]
   ],
   "amarras": [
@@ -46501,6 +46639,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-88",
+      "Artículo 88. Ámbito territorial."
     ]
   ],
   "amperio": [
@@ -47043,6 +47187,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
     ]
   ],
   "amarraderos": [
@@ -47147,6 +47309,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-47",
       "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "ampliacio": [

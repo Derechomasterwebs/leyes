@@ -355,6 +355,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title4",
       "art-18",
       "Artículo 18. El Consejo Asesor Dental."
+    ],
+    [
+      "BOE-A-2015-4105",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2015-4105",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y ámbito territorial."
     ]
   ],
   "odio": [
@@ -1227,6 +1239,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-9",
       "Artículo 9. Deberes de las personas espectadoras y usua"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-34",
+      "Artículo 34. Protocolo de atención policial ante delito"
     ]
   ],
   "odontologo": [

@@ -9467,6 +9467,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-5014",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "quinientos": [
@@ -10021,6 +10027,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-42",
       "Artículo 42. Forma y contenido de la convocatoria."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-126",
+      "Artículo 126. Sanciones."
     ]
   ],
   "quorum": [
@@ -15171,6 +15183,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-28",
       "Artículo 28. Cese."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-42",
+      "Artículo 42. Disolución."
     ]
   ],
   "queja": [
@@ -19305,6 +19323,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-32",
+      "Artículo 32. Beneficiarias de las subvenciones para gas"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title4",
+      "art-17",
+      "Artículo 17. Pérdida de la condición de miembro del Ple"
     ]
   ],
   "quedado": [
@@ -22143,6 +22173,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-142",
       "Artículo 142. Obligaciones de los titulares de las inst"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-16",
+      "Artículo 16. De la clasificación de los cotos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-31",
+      "Artículo 31. De las zonas no cinegéticas."
     ]
   ],
   "quepa": [
@@ -24299,6 +24347,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-162",
       "Artículo 162. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-22",
+      "Artículo 22. Terminación del procedimiento de mediación"
     ]
   ],
   "querella": [
@@ -25689,6 +25743,90 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-43",
       "Artículo 43. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-94",
+      "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title11",
+      "art-95",
+      "Artículo 95. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title11",
+      "art-96",
+      "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-111",
+      "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-112",
+      "Artículo 112. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-152",
+      "Artículo 152. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-158",
+      "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-169",
+      "Artículo 169. Reglas para la imposición de sanciones pe"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-200",
+      "Artículo 200. Clases de infracciones administrativas."
     ]
   ],
   "quebrantado": [
@@ -29743,6 +29881,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-16",
       "Artículo 16. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-11",
+      "Artículo 11. Protocolo de atención integral a personas "
     ]
   ],
   "quirurgicas": [
@@ -30731,6 +30881,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-27",
       "Artículo 27. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title4",
+      "art-22",
+      "Artículo 22. Apoyo a la familia y a las personas cuidad"
     ]
   ],
   "quedare": [
@@ -31159,6 +31315,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "qualifications": [
@@ -31755,6 +31917,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-13",
       "Artículo 13. Orden público y privación de libertad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-44",
+      "Artículo 44. Irrevocabilidad de las disposiciones del c"
     ]
   ],
   "quemador": [
@@ -32473,6 +32641,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-18",
       "Artículo 18. Presentación de candidaturas para la elecc"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-89",
+      "Artículo 89. Libertad de testar en el valle de Ayala."
     ]
   ],
   "querellante": [
@@ -34013,6 +34187,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Aplazamientos."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones del Consejo de Capitalidad."
     ]
   ],
   "quedaron": [
@@ -35831,6 +36011,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-102",
       "Artículo 102. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-165",
+      "Artículo 165. Prescripción de infracciones y sanciones."
     ]
   ],
   "quinques": [
@@ -36589,6 +36775,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "quilometros": [
@@ -36791,6 +36983,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "qualificacio": [
+    [
+      "BOE-A-2015-7739",
+      "title3",
+      "art-21",
+      "Artículo 21. Integrantes."
     ]
   ]
 };

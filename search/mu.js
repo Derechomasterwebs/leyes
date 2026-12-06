@@ -9699,6 +9699,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-26",
       "Artículo 26. Servicio de captura y recogida."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-123",
+      "Artículo 123. Reversión de los bienes donados."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-65",
+      "Artículo 65. Tenencia de ejemplares vivos de especies d"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-105",
+      "Artículo 105. Situaciones de riesgo grave para la fauna"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-106",
+      "Artículo 106. La Red de centros de recuperación de anim"
     ]
   ],
   "muladares": [
@@ -13603,6 +13639,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-26",
       "Artículo 26. Atención profesional a la persona en el pr"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-17",
+      "Artículo 17. Centro de Servicios Sociales de Atención S"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-21",
+      "Artículo 21. Red de Servicios Sociales de Atención Espe"
     ]
   ],
   "mundial": [
@@ -15323,6 +15371,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-16",
       "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-38",
+      "Artículo 38. Promoción cultural."
     ]
   ],
   "mutuo": [
@@ -33599,6 +33653,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-29",
+      "Artículo 29. Las bibliotecas escolares."
     ]
   ],
   "murales": [
@@ -48569,6 +48641,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "mutatis": [
@@ -49813,6 +49891,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-63",
+      "Artículo 63. Importación y exportación de piezas de caz"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
     ]
   ],
   "multidivisa": [
@@ -50141,6 +50249,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-56",
       "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
     ]
   ],
   "mudanzas": [
@@ -51613,6 +51733,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-89",
+      "Artículo 89. Libertad de testar en el valle de Ayala."
     ]
   ],
   "multicultural": [
@@ -51657,6 +51783,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. De la identidad canaria."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title1",
+      "art-1",
+      "Artículo 1. Nombramiento y cese."
     ]
   ],
   "multisectorial": [
@@ -52485,6 +52617,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "mutacion": [
@@ -53253,6 +53403,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Armamento y medios materiales."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "multipunto": [
@@ -53719,6 +53881,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-15",
+      "Artículo 15.–Deporte para personas mayores."
     ]
   ],
   "murcianas": [
@@ -53733,6 +53901,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Sobre el perfeccionamiento y excelencia mus"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title2",
+      "art-7",
+      "Artículo 7. Uso de medios electrónicos, informáticos y "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-53",
+      "Artículo 53. Selecciones de la Región de Murcia."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-54",
+      "Artículo 54. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title8",
+      "art-80",
+      "Artículo 80. Medidas de apoyo y condiciones."
     ]
   ],
   "murciano": [
@@ -53873,6 +54071,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Dirección General compet"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-15",
+      "Artículo 15.–Deporte para personas mayores."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-32",
+      "Artículo 32. Plan Director de Instalaciones y Equipamie"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-78",
+      "Artículo 78. Medidas de protección para los deportistas"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title8",
+      "art-80",
+      "Artículo 80. Medidas de apoyo y condiciones."
     ]
   ],
   "multipantalla": [
@@ -54989,6 +55217,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-73",
       "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
     ]
   ],
   "muda": [
@@ -55217,6 +55457,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title9",
+      "art-128",
+      "Artículo 128. Actos de comunicación."
     ]
   ],
   "musicas": [
@@ -55549,6 +55795,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "mutxamel": [
@@ -55827,6 +56079,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-82",
       "Artículo 82. Criterios de la política pública autonómic"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "multiprofesional": [
@@ -57789,6 +58053,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4285",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad del Atlán"
     ]
   ],
   "multifuncional": [
@@ -58205,6 +58475,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-10",
       "Artículo 10. Pleno y Comisión Permanente."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-13",
+      "Artículo 13. Objetivos."
     ]
   ],
   "multirreincidencia": [
@@ -59887,6 +60163,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-61",
       "Artículo 61. Naturaleza y efectos de la licencia multid"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-18",
+      "Artículo 18. Programa de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-52",
+      "Artículo 52. Las campañas de promoción deportiva."
     ]
   ],
   "mustelidos": [
@@ -59985,6 +60273,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Dotaciones iniciales y financiación de los "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Dirección General compet"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-27",
+      "Artículo 27. Investigación."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-34",
+      "Artículo 34. Planes locales de instalaciones deportivas"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title8",
+      "art-80",
+      "Artículo 80. Medidas de apoyo y condiciones."
     ]
   ],
   "multicanales": [
@@ -60001,6 +60313,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "munitibar": [
@@ -60583,6 +60901,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "mut": [
@@ -60599,6 +60923,28 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-14",
       "Artículo 14. Aprovechamiento agrícola y fomento."
+    ]
+  ],
+  "musimon": [
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
+    ]
+  ],
+  "multiaventura": [
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-144",
+      "Artículo 144. Contenido."
     ]
   ]
 };

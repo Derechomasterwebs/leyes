@@ -3709,6 +3709,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-40",
+      "Artículo 40. Vaciado de embalses, canales y obras de de"
     ]
   ],
   "ostentaran": [
@@ -7343,6 +7349,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-63",
       "Artículo 63. Funciones y composición."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "ostentaria": [
@@ -7481,6 +7493,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-28",
       "Artículo 28. Modificación de la Ley de Cantabria 9/2010"
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title3",
+      "art-10",
+      "Artículo 10. Pérdida de la condición de miembro del ple"
     ]
   ],
   "ostentadas": [
@@ -8293,6 +8311,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios de representatividad en el ámbito"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-97",
+      "Artículo 97. Órganos de selección."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-119",
+      "Artículo 119. Comisión Técnica de Valoración."
     ]
   ],
   "ostentaban": [
@@ -8783,6 +8813,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-73",
       "Artículo 73. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-38",
+      "Artículo 38. Ventas de saldo."
     ]
   ],
   "oscile": [
@@ -9191,6 +9227,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-147",
       "Artículo 147. Declaración de lesividad de actos anulabl"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-4",
+      "Artículo 4. Del cazador y de las cuadrillas."
     ]
   ],
   "ostento": [
@@ -9229,6 +9271,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title10",
       "art-167",
       "Artículo 167. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-149",
+      "Artículo 149. Exigencia de responsabilidad disciplinari"
     ]
   ],
   "oscilaran": [

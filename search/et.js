@@ -5883,6 +5883,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-71",
       "Artículo 71. Comité de Ética de los Servicios Sociales."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes con respecto a la limitación del e"
     ]
   ],
   "etnologico": [
@@ -12371,6 +12377,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "etanol": [
@@ -12406,6 +12418,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
     ],
     [
       "BOE-A-2026-3386",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -13243,6 +13261,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de la persona mediadora."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-35",
+      "Artículo 35. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del Sistema Público de "
     ]
   ],
   "etnicos": [
@@ -14589,6 +14637,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-25",
       "Artículo 25. Régimen de protección y conservación."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-86",
+      "Artículo 86. Vías pecuarias de interés especial."
     ]
   ],
   "etcs": [
@@ -15395,6 +15449,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuaciones de asistencia sanitaria ante e"
     ]
   ],
   "etimues": [

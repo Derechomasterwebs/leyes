@@ -9063,6 +9063,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-51",
+      "Artículo 51. Apartamiento y preterición de legitimarios"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-113",
+      "Artículo 113. Sucesores por derecho propio o por derech"
     ]
   ],
   "ninas": [
@@ -11785,6 +11797,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-4",
       "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "nicotina": [
@@ -12153,6 +12177,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-95",
       "Artículo 95. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-23",
+      "Artículo 23. Regulación."
     ]
   ],
   "nieguen": [
@@ -12305,6 +12335,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-7",
       "Artículo 7. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-54",
+      "Artículo 54. Régimen económico."
     ]
   ],
   "niepi": [
@@ -13471,6 +13507,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-25",
+      "Artículo 25. Control de otras sustancias adictivas o no"
     ]
   ],
   "nib": [
@@ -13869,6 +13917,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-73",
       "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "nitrico": [
@@ -14063,6 +14123,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "nieblas": [
@@ -14359,6 +14431,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "nicho": [
@@ -14747,6 +14825,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title10",
       "art-71",
       "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones de embalse, corrección y encau"
     ]
   ],
   "nigra": [

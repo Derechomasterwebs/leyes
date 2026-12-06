@@ -9031,6 +9031,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-43",
       "Artículo 43. Destino del patrimonio sobrante."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title7",
+      "art-66",
+      "Artículo 66. Infracciones graves."
     ]
   ],
   "luminica": [
@@ -9303,6 +9309,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-29",
+      "Artículo 29. Transparencia sobre la situación medioambi"
     ]
   ],
   "lucrativamente": [
@@ -11029,6 +11041,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-21",
       "Artículo 21. Entidades socialmente responsables de la C"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-18",
+      "Artículo 18. Programa de actividad física y deporte en "
     ]
   ],
   "lusitania": [
@@ -11363,6 +11381,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-84",
       "Artículo 84. Información, señalización y seguridad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "luna": [
@@ -11389,6 +11413,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "luminarias": [
@@ -11907,6 +11955,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-15",
+      "Artículo 15. Actividad física y deporte en edad escolar"
     ]
   ],
   "lumbreras": [
@@ -11921,6 +11975,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "lux": [
@@ -12989,6 +13049,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "lucar": [
@@ -13203,6 +13269,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-27",
       "Artículo 27. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
     ]
   ],
   "luminicas": [

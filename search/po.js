@@ -27567,6 +27567,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-44",
       "Artículo 44. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-115",
+      "Artículo 115. Circunstancias modificativas de la respon"
     ]
   ],
   "posibiliten": [
@@ -33439,6 +33445,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8",
       "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-105",
+      "Artículo 105. Designación sucesoria con transmisión pos"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-106",
+      "Artículo 106. Disposición de los derechos del instituid"
     ]
   ],
   "porciones": [
@@ -41731,6 +41749,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-7",
       "Artículo 7. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-152",
+      "Artículo 152. Tramitación de los expedientes."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-153",
+      "Artículo 153. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-179",
+      "Artículo 179. Procedimiento de instancia."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-183",
+      "Artículo 183. Procedimiento arbitral en vía de recurso."
     ]
   ],
   "posibilitan": [
@@ -43123,6 +43165,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-35",
       "Artículo 35. Igualdad de oportunidades en la enseñanza "
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title6",
+      "art-54",
+      "Artículo 54. Investigación y formación."
     ]
   ],
   "porcentajes": [
@@ -46931,6 +46979,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-52",
       "Artículo 52. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title6",
+      "art-72",
+      "Artículo 72. Contenido del plan director de infraestruc"
     ]
   ],
   "posiciones": [
@@ -48261,6 +48315,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-46",
       "Artículo 46. El Observatorio Extremeño del Voluntariado"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-150",
+      "Artículo 150. Ejercicio de la potestad disciplinaria."
     ]
   ],
   "portavoces": [
@@ -48965,6 +49025,54 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-14",
       "Artículo 14. Dictámenes."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title3",
+      "art-18",
+      "Artículo 18. Participación en el Pleno."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-38",
+      "Artículo 38. Junta de Portavoces."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-97",
+      "Artículo 97. Propuestas no decisorias."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-98",
+      "Artículo 98. Periodicidad de las sesiones plenarias ord"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-100",
+      "Artículo 100. Debates."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-101",
+      "Artículo 101. Comparecencias."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-102",
+      "Artículo 102. Ruegos y preguntas."
     ]
   ],
   "ponderandose": [
@@ -51025,6 +51133,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-82",
       "Artículo 82. Concepto de colaboración."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title7",
+      "art-54",
+      "Artículo 54. De la mejora y conservación del hábitat."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-203",
+      "Artículo 203. Criterios para la graduación."
     ]
   ],
   "portados": [
@@ -59805,6 +59925,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-41",
+      "Artículo 41. Actuación de la Administración pública en "
     ]
   ],
   "poblaciones": [
@@ -63097,6 +63223,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title8",
+      "art-113",
+      "Artículo 113. Evaluación del desempeño."
     ]
   ],
   "potestativa": [
@@ -63699,6 +63831,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-12",
       "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-32",
+      "Artículo 32. Resolución."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-48",
+      "Artículo 48. Consejos de sector."
     ]
   ],
   "ponderara": [
@@ -79471,6 +79615,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-53",
       "Artículo 53. Criterios en la prestación de asistencia."
+    ],
+    [
+      "BOE-A-2015-6128",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos de los destinatarios de las activi"
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-7",
+      "Artículo 7. Compromisos del Ayuntamiento de Mérida deri"
     ]
   ],
   "porcentuales": [
@@ -80849,6 +81005,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title7",
+      "art-54",
+      "Artículo 54. De la mejora y conservación del hábitat."
     ]
   ],
   "postor": [
@@ -83101,6 +83263,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-152",
+      "Artículo 152. Tramitación de los expedientes."
     ]
   ],
   "posponer": [
@@ -88743,6 +88917,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title6",
+      "art-69",
+      "Artículo 69. Infraestructuras para la actividad física "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-33",
+      "Artículo 33. Instalaciones deportivas en centros públic"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
     ]
   ],
   "policial": [
@@ -90839,6 +91037,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-77",
       "Artículo 77. Biodiversidad y sector forestal."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-47",
+      "Artículo 47. Servicios de transferencia tecnológica."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title5",
+      "art-52",
+      "Artículo 52. Innovación y formación permanente."
     ]
   ],
   "pontevedra": [
@@ -91689,6 +91899,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-16",
       "Artículo 16. Prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-70",
+      "Artículo 70. Derecho a la formación."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-11",
+      "Artículo 11. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-29",
+      "Artículo 29. Protección sanitaria."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-48",
+      "Artículo 48. Usos turísticos y no consuntivos."
     ]
   ],
   "potencialmente": [
@@ -99253,6 +99493,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-40",
       "Artículo 40. Participación en la tramitación parlamenta"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "posicionamiento": [
@@ -100031,6 +100277,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-19",
       "Artículo 19. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-21",
+      "Articulo 21. Comité de Actividad Física y Deporte en Ed"
     ]
   ],
   "potencialidades": [
@@ -100885,6 +101137,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title11",
       "art-103",
       "Artículo 103. Equipamientos deportivos y de actividad f"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-46",
+      "Artículo 46. Exclusividad."
     ]
   ],
   "polideportivas": [
@@ -101411,6 +101669,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-41",
       "Artículo 41. Instrucción."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-2",
+      "Artículo 2. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-163",
+      "Artículo 163. Circunstancias modificativas."
     ]
   ],
   "potenciados": [
@@ -102861,6 +103131,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-67",
       "Artículo 67. Faltas leves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-89",
+      "Artículo 89. Libertad de testar en el valle de Ayala."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-99",
+      "Artículo 99. Especies amenazadas."
     ]
   ],
   "portamerica": [
@@ -103515,6 +103797,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-88",
+      "Artículo 88. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-63",
+      "Artículo 63. Tipos de actividades."
     ]
   ],
   "pondere": [
@@ -107547,6 +107841,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-62",
       "Artículo 62. Recuperación posesoria y desahucio adminis"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title9",
+      "art-130",
+      "Artículo 130. Multas coercitivas."
     ]
   ],
   "poseyera": [
@@ -110207,6 +110507,60 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-43",
       "Artículo 43. Ámbito."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-17",
+      "Artículo 17. Concepto de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-50",
+      "Artículo 50. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-95",
+      "Artículo 95. Concepto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-96",
+      "Artículo 96. Representación y gobierno."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-97",
+      "Artículo 97. Funcionamiento ordinario."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-98",
+      "Artículo 98. Tramitación de las licencias y habilitacio"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-118",
+      "Artículo 118. Tipos de asientos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-119",
+      "Artículo 119. Condiciones para la práctica de los asien"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-121",
+      "Artículo 121. Cancelación."
     ]
   ],
   "porosos": [
@@ -110547,6 +110901,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-87",
       "Artículo 87. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
     ]
   ],
   "poliuretano": [
@@ -111831,6 +112191,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-15",
       "Artículo 15. Los grupos municipales."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias del Alcalde."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-91",
+      "Artículo 91. Uso de palabra."
     ]
   ],
   "potencialidad": [
@@ -113155,6 +113527,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "articulo-cuarto-puesta-en-servicio-de-instalaciones-y-establ",
       "Artículo cuarto. Puesta en servicio de instalaciones y "
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-13",
+      "Artículo 13. Transparencia política."
     ]
   ],
   "poderdantes": [
@@ -115519,6 +115897,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-7",
       "Artículo 7. Representación y defensa."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-203",
+      "Artículo 203. Criterios para la graduación."
     ]
   ],
   "poca": [
@@ -116467,6 +116851,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-19",
+      "Artículo 19. Información financiera, presupuestaria y e"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-25",
+      "Artículo 25. Zonas Básicas de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-27",
+      "Artículo 27. Mapa de Servicios Sociales de Extremadura."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-116",
+      "Artículo 116. Control de plagas ocasionadas por la faun"
     ]
   ],
   "postergara": [
@@ -120327,6 +120741,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "posesionara": [
@@ -121487,6 +121907,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-83-bis",
       "Artículo 83 bis. Determinación del precio de venta máxi"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
     ]
   ],
   "polarizacion": [
@@ -123761,6 +124187,54 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title10",
       "art-168",
       "Artículo 168. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-27",
+      "Artículo 27. Definición y contenidos."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-28",
+      "Artículo 28. Procedimiento de aprobación de los PORN."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-29",
+      "Artículo 29. Vigencia y adecuación de los PORN."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-68",
+      "Artículo 68. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-69",
+      "Artículo 69. Plan Director de la REN."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-70",
+      "Artículo 70. Planes rectores de uso y gestión."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
     ]
   ],
   "porrino": [
@@ -124005,6 +124479,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-24",
       "Artículo 24. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-18",
+      "Artículo 18. Personal laboral."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-59",
+      "Artículo 59. Funciones de las Escalas y Subescalas del "
     ]
   ],
   "ponderarlas": [
@@ -124694,6 +125180,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
     ],
     [
       "BOE-A-2017-9487",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación e identificación de perros de "
+    ],
+    [
+      "BOE-A-2015-6129",
       "title2",
       "art-6",
       "Artículo 6. Acreditación e identificación de perros de "
@@ -125527,6 +126019,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title16",
       "art-396",
       "Artículo 396."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-136",
+      "Artículo 136. Conceptos básicos."
     ]
   ],
   "porcionero": [
@@ -125555,6 +126053,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-38",
       "Artículo 38. Bibliotecas universitarias."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-123",
+      "Artículo 123. Reversión de los bienes donados."
     ]
   ],
   "podia": [
@@ -125667,6 +126171,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-67",
+      "Artículo 67. Extensión de la troncalidad."
     ]
   ],
   "posaderos": [
@@ -125827,6 +126337,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-39",
       "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de control de la venta, suministro"
     ]
   ],
   "potabilizadoras": [
@@ -126897,6 +127413,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-111",
+      "Artículo 111. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-121",
+      "Artículo 121. Causas modificativas y extintivas de la r"
     ]
   ],
   "pornograficas": [
@@ -127581,6 +128109,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "ponedoras": [
@@ -128391,6 +128925,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-27",
+      "Artículo 27. La Asamblea Ejecutiva."
     ]
   ],
   "posibilitado": [
@@ -128411,6 +128951,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-62",
       "Artículo 62. Derecho a formular propuestas o actuacione"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho a formular propuestas de actuación"
     ]
   ],
   "poderlo": [
@@ -130165,6 +130711,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-91",
+      "Artículo 91. La constitución del usufructo poderoso."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-92",
+      "Artículo 92. Caracteres del usufructo poderoso."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-93",
+      "Artículo 93. Ejercicio del usufructo poderoso."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-94",
+      "Artículo 94. Obligaciones del usufructuario."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-95",
+      "Artículo 95. Fianza del usufructuario."
     ]
   ],
   "postfin": [
@@ -130833,6 +131409,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "pornogafico": [
@@ -131553,6 +132135,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Competencia lingüística."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-13",
+      "Artículo 13. Objetivos."
     ]
   ],
   "pom": [
@@ -131612,6 +132200,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
   "poderles": [
     [
       "BOE-A-2018-5393",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2015-5332",
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
@@ -131771,6 +132365,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-26",
       "Artículo 26. Objetivos y principios."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-21",
+      "Artículo 21. De los transportes metropolitanos."
     ]
   ],
   "poderan": [
@@ -131787,6 +132387,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-35-bis",
       "Artículo 35 bis. Naturaleza y competencias."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-15",
+      "Artículo 15. Quejas."
     ]
   ],
   "posologico": [
@@ -132319,6 +132925,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ]
+  ],
+  "poseyeron": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-86",
+      "Artículo 86. Ejercicio de los derechos de adquisición p"
+    ]
+  ],
+  "posobligatorio": [
+    [
+      "BOE-A-2015-7739",
+      "title3",
+      "art-21",
+      "Artículo 21. Integrantes."
+    ]
+  ],
+  "postularse": [
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-88",
+      "Artículo 88. Órganos de gobierno y representación."
     ]
   ]
 };

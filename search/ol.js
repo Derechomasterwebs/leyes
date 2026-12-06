@@ -389,6 +389,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title8",
+      "art-84",
+      "Artículo 84. Ámbito objetivo de la política de prevenci"
     ]
   ],
   "oleaginosos": [
@@ -1075,6 +1081,42 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-44",
       "Artículo 44. Estructura y organización."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-34",
+      "Artículo 34. Órganos de gobierno de las federaciones de"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-35",
+      "Artículo 35. Órganos de representación de las federacio"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-71",
+      "Artículo 71. Protección del nombre, símbolos y emblemas"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión Intersectorial del Ejercicio Físi"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-88",
+      "Artículo 88. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-95",
+      "Artículo 95. Concepto."
     ]
   ],
   "olimpiadas": [

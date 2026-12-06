@@ -30435,6 +30435,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Tenencia y responsabilidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de cierre de heredades y servidumb"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-68",
+      "Artículo 68. De la responsabilidad del cazador durante "
     ]
   ],
   "capitanias": [
@@ -39997,6 +40009,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "carecer": [
@@ -52147,6 +52165,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "canas": [
@@ -55277,6 +55301,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-2",
       "Artículo 2. Nombramiento."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-159",
+      "Artículo 159. Criterios de graduación de las faltas y d"
     ]
   ],
   "cancelaran": [
@@ -60903,6 +60933,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-30",
       "Artículo 30. Ejercicio del marisqueo."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-51",
+      "Artículo 51. De la caza con fines técnicos y científico"
     ]
   ],
   "canceladas": [
@@ -61589,6 +61625,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-141",
       "Artículo 141. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-83",
+      "Artículo 83. La saca foral."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-86",
+      "Artículo 86. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-162",
+      "Artículo 162. Cancelación de sanciones."
     ]
   ],
   "campos": [
@@ -68955,6 +69009,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-47",
       "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "capaciten": [
@@ -69047,6 +69107,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Medidas de apoyo al uso de infraestructura"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title3",
+      "art-21",
+      "Artículo 21. Integrantes."
     ]
   ],
   "carezcan": [
@@ -75341,6 +75407,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-52",
+      "Artículo 52. Permisos y reducciones de jornada por razo"
     ]
   ],
   "catorce": [
@@ -88785,6 +88857,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones comunes a las competiciones "
     ]
   ],
   "causalidad": [
@@ -91891,6 +91969,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios básicos."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-62",
+      "Artículo 62. Garantía de compatibilidad y clasificación"
     ]
   ],
   "carpetas": [
@@ -101917,6 +102007,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Delimitación de funciones y colaboración."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-24",
+      "Artículo 24. Entidades que conformarán el Consejo Arago"
     ]
   ],
   "casinos": [
@@ -112273,6 +112369,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-22",
       "Artículo 22. Encuentros geográficos de comunidades cata"
+    ],
+    [
+      "BOE-A-2015-9677",
+      "title1",
+      "art-7",
+      "Artículo 7. Acuerdos."
     ]
   ],
   "catalunya": [
@@ -113369,6 +113471,84 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-51",
       "Artículo 51. Transparencia del Consejo de Cámaras Ofici"
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-10",
+      "Artículo 10. Extinción."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes Camerales Autonómicos."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-36",
+      "Artículo 36. Financiación."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-38",
+      "Artículo 38. Elaboración de los presupuestos."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title8",
+      "art-46",
+      "Artículo 46. Funciones y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title8",
+      "art-54",
+      "Artículo 54. Convenios."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title4",
+      "art-19",
+      "Artículo 19. Ejercicio del voto."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title5",
+      "art-24",
+      "Artículo 24. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title6",
+      "art-26",
+      "Artículo 26. Relaciones con la Cámara Oficial de Comerc"
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-32",
+      "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-41",
+      "Artículo 41. Planes camerales de internacionalización y"
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-42",
+      "Artículo 42. Transparencia."
     ]
   ],
   "cartografia": [
@@ -121087,6 +121267,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-31",
       "Artículo 31. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-22",
+      "Artículo 22. Fines."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones."
     ]
   ],
   "capitalizacion": [
@@ -122381,6 +122573,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-46",
       "Artículo 46. Suspensión de actividades."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title2",
+      "art-4",
+      "Artículo 4. Delegaciones territoriales."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-7",
+      "Artículo 7. Delegaciones territoriales."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito territorial."
     ]
   ],
   "cancelado": [
@@ -122925,6 +123135,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2015-9677",
+      "title1",
+      "art-11",
+      "Artículo 11. Infracciones."
     ]
   ],
   "causaren": [
@@ -131881,6 +132097,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-15",
       "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-74",
+      "Artículo 74. Organización de competiciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación del suelo."
     ]
   ],
   "cautelares": [
@@ -134733,6 +134961,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-20",
       "Artículo 20. Concesiones administrativas."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-34",
+      "Artículo 34. Ordenación."
     ]
   ],
   "cancelada": [
@@ -137259,6 +137493,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de las competiciones deportivas of"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de las competiciones deportivas of"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-23",
+      "Artículo 23. Deportistas de alto nivel y de alto rendim"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-94",
+      "Artículo 94. De la devolución de armas retiradas."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-48",
+      "Artículo 48. Reconocimiento de modalidades y especialid"
     ]
   ],
   "caracterizacion": [
@@ -140169,6 +140439,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-44",
       "Artículo 44. Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones de embalse, corrección y encau"
     ]
   ],
   "cableado": [
@@ -141771,6 +142047,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-12",
+      "Artículo 12. Delegaciones territoriales."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-38",
+      "Artículo 38. Sanciones."
     ]
   ],
   "cancelen": [
@@ -143297,6 +143585,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "cargaderos": [
@@ -148997,6 +149291,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-27",
       "Artículo 27. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias del Instituto Aragonés de la "
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias comarcales."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-55",
+      "Artículo 55. Definición y fines."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-60",
+      "Artículo 60. Censo de instalaciones juveniles."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-63",
+      "Artículo 63. Tipos de actividades."
     ]
   ],
   "carpinteria": [
@@ -149899,6 +150229,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     [
       "BOE-A-2017-9487",
       "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
@@ -159637,6 +159973,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "cadiz": [
@@ -162677,6 +163019,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-38",
+      "Artículo 38. Estatuto general de las personas usuarias:"
     ]
   ],
   "calificador": [
@@ -166671,6 +167019,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-59",
       "Artículo 59. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-80",
+      "Artículo 80. Libertad de enajenación de bienes troncale"
     ]
   ],
   "careciese": [
@@ -171903,6 +172257,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-24",
+      "Artículo 24. Aseguramiento de la responsabilidad civil."
     ]
   ],
   "calificarian": [
@@ -172569,6 +172929,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-11",
+      "Artículo 11. La Biblioteca de Aragón."
     ]
   ],
   "cautelas": [
@@ -173039,6 +173405,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen de comunicación y estancia."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
     ]
   ],
   "carecera": [
@@ -173311,6 +173689,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-43",
       "Artículo 43. Derechos de formación y de retención."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-55",
+      "Artículo 55. Extinción de la legítima viudal o del miem"
     ]
   ],
   "caserios": [
@@ -174265,6 +174649,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
     ]
   ],
   "cartografico": [
@@ -174885,6 +175275,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-48",
       "Artículo 48. Sistema de Información sobre servicios soc"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title5",
+      "art-37",
+      "Artículo 37. Del plan técnico de caza."
     ]
   ],
   "catastrales": [
@@ -176991,6 +177387,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-32",
       "Artículo 32. Las titulaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-7",
+      "Artículo 7. Máxima proximidad."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-8",
+      "Artículo 8. Igualdad de la ciudadanía en el acceso a lo"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribución de competencias propias."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-29",
+      "Artículo 29. Fuentes."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title10",
+      "art-132",
+      "Artículo 132. Pago en especie de los tributos locales."
     ]
   ],
   "causada": [
@@ -184605,6 +185037,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-48",
       "Artículo 48. Sistema de Información sobre servicios soc"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-29",
+      "Artículo 29. Vigencia y adecuación de los PORN."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-70",
+      "Artículo 70. Planes rectores de uso y gestión."
     ]
   ],
   "capacitismo": [
@@ -185023,6 +185467,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-15",
       "Artículo 15. Autorizaciones interurbanas de taxi con sa"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title5",
+      "art-37",
+      "Artículo 37. Del plan técnico de caza."
     ]
   ],
   "campeonato": [
@@ -185169,6 +185619,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-81",
       "Artículo 81. Licencias deportivas y títulos habilitante"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Administración autonómic"
     ]
   ],
   "campeones": [
@@ -185439,6 +185895,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-4",
+      "Artículo 4. Del cazador y de las cuadrillas."
     ]
   ],
   "canjeables": [
@@ -192395,6 +192857,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-29",
       "Artículo 29. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "cante": [
@@ -195217,6 +195685,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-29",
       "Artículo 29. Portal de Transparencia."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-30",
+      "Artículo 30. De los vedados de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title5",
+      "art-37",
+      "Artículo 37. Del plan técnico de caza."
     ]
   ],
   "canto": [
@@ -196329,6 +196809,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-22",
       "Artículo 22. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección de la diversidad familiar."
     ]
   ],
   "canerias": [
@@ -197333,6 +197819,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title21",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-65",
+      "Artículo 65. El Programa Carné Joven."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-66",
+      "Artículo 66. Características y contenido."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-68",
+      "Artículo 68. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "callejeras": [
@@ -198823,6 +199345,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-116",
+      "Artículo 116. Colaterales."
     ]
   ],
   "cartilla": [
@@ -199056,6 +199584,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2017-9487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6129",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -199813,6 +200347,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-64",
       "Artículo 64. Actuación en emergencias."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-36",
+      "Artículo 36. Protección civil."
     ]
   ],
   "carbonico": [
@@ -199997,6 +200537,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "cartuchos": [
@@ -200347,6 +200893,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "carroceria": [
@@ -201041,6 +201593,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Cálculo del valor estimado de las concesion"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-48",
+      "Artículo 48. La legítima."
     ]
   ],
   "calentamiento": [
@@ -202965,6 +203523,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen de la titularidad compartida."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-31",
+      "Artículo 31. Nombramiento del comisario."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-125",
+      "Artículo 125. Régimen económico matrimonial."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-126",
+      "Artículo 126. Modificación del régimen económico matrim"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-127",
+      "Artículo 127. Régimen económico matrimonial en ausencia"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-130",
+      "Artículo 130. Alcance y cese de la comunicación foral d"
     ]
   ],
   "cambiaria": [
@@ -204035,6 +204623,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-69",
       "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-6",
+      "Artículo 6. De las especies cinegéticas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-48",
+      "Artículo 48. Condiciones y normas de las zonas de adies"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
     ]
   ],
   "cargoso": [
@@ -205289,6 +205901,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title2",
+      "art-18",
+      "Artículo 18. Catálogo de Paisajes Sobresalientes de Cas"
     ]
   ],
   "cajetilla": [
@@ -205523,6 +206147,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "cajetillas": [
@@ -206295,6 +206925,72 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Extinción de una Cámara provincial o local"
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes Camerales Autonómicos."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-16",
+      "Artículo 16. El Presidente."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-20",
+      "Artículo 20. La Secretaría General."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-8",
+      "Artículo 8. Planes de fomento de la Internacionalizació"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title7",
+      "art-41",
+      "Artículo 41. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title6",
+      "art-29",
+      "Artículo 29. Representación en instituciones y organism"
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-41",
+      "Artículo 41. Planes camerales de internacionalización y"
     ]
   ],
   "causarles": [
@@ -206471,6 +207167,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title5",
+      "art-23",
+      "Artículo 23. Presupuestos y cuentas."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title4",
+      "art-38",
+      "Artículo 38. Presupuestos y transparencia."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title6",
+      "art-38",
+      "Artículo 38. Contabilidad y transparencia."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title5",
+      "art-25",
+      "Artículo 25. Presupuestos y fiscalización."
     ]
   ],
   "carril": [
@@ -208043,6 +208763,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-26",
       "Artículo 26. Colonias felinas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title5",
+      "art-38",
+      "Artículo 38. De los planes anuales de aprovechamientos "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-51",
+      "Artículo 51. De la caza con fines técnicos y científico"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
     ]
   ],
   "caramelos": [
@@ -208221,6 +208959,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "capacitar": [
@@ -210849,6 +211593,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-47",
       "Artículo 47. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-33",
+      "Artículo 33. Planificación."
+    ],
+    [
+      "BOE-A-2015-6128",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Formación especializada."
     ]
   ],
   "catalogacion": [
@@ -212963,6 +213719,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-51",
+      "Artículo 51. De la caza con fines técnicos y científico"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-60",
+      "Artículo 60. De la comercialización de las piezas de ca"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
     ]
   ],
   "canalizados": [
@@ -213483,6 +214257,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-25",
       "Artículo 25. Representación del Gobierno ante el Parlam"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento para la aprobación de Conven"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title3",
+      "art-13",
+      "Artículo 13. Consejo de Participación Ciudadana."
     ]
   ],
   "cafeteria": [
@@ -213745,6 +214537,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-41",
       "Artículo 41. Catálogo de Prestaciones del Sistema Públi"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "cableados": [
@@ -213845,6 +214643,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "casuales": [
@@ -218613,6 +219417,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-26",
       "Artículo 26. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-21",
+      "Artículo 21. Planes y contenidos educativos."
     ]
   ],
   "castigo": [
@@ -219697,6 +220507,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-11",
       "Artículo 11. Identificación de animales de compañía."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-106",
+      "Artículo 106. La Red de centros de recuperación de anim"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-107",
+      "Artículo 107. De la cría de las especies de la fauna si"
     ]
   ],
   "cartografias": [
@@ -221799,6 +222627,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "canalizan": [
@@ -222395,6 +223229,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title6",
+      "art-26",
+      "Artículo 26. Transparencia."
     ]
   ],
   "califica": [
@@ -223027,6 +223867,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Nulidad de autorizaciones de plantación."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-10",
+      "Artículo 10. Pensión de alimentos, cargas familiares y "
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-156",
+      "Artículo 156. Normas generales del procedimiento discip"
     ]
   ],
   "calificables": [
@@ -224539,6 +225391,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-57",
+      "Artículo 57. Actividades asociadas a la locomoción."
     ]
   ],
   "carsharing": [
@@ -227023,6 +227881,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-86",
       "Artículo 86. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de control de la venta, suministro"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones leves."
     ]
   ],
   "carcel": [
@@ -233715,6 +234585,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-57",
       "Artículo 57. Aplicación de estiércol y purines con valo"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title7",
+      "art-41",
+      "Artículo 41. Composición y funcionamiento."
     ]
   ],
   "caudillo": [
@@ -235267,6 +236149,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones."
     ]
   ],
   "cajitas": [
@@ -236201,6 +237089,102 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-2",
+      "Artículo 2. De la acción de cazar."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-3",
+      "Artículo 3. Del derecho a cazar."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-4",
+      "Artículo 4. Del cazador y de las cuadrillas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-15",
+      "Artículo 15. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-25",
+      "Artículo 25. De los cotos deportivos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-40",
+      "Artículo 40. De los requisitos para el ejercicio de la "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-49",
+      "Artículo 49. De la cetrería."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-50",
+      "Artículo 50. De los hurones para la caza del conejo."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-51",
+      "Artículo 51. De la caza con fines técnicos y científico"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-81",
+      "Artículo 81. De las infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-84",
+      "Artículo 84. Sanciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-91",
+      "Artículo 91. De la inhabilitación para cazar."
     ]
   ],
   "cacle": [
@@ -237235,6 +238219,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen específico de los núcleos rurales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title2",
+      "art-12",
+      "Artículo 12. El caserío."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-71",
+      "Artículo 71. Bienes incluidos en la transmisión a títul"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-75",
+      "Artículo 75. Enajenación de varias fincas."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-96",
+      "Artículo 96. Ordenación sucesoria del caserío."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-97",
+      "Artículo 97. El caserío."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-98",
+      "Artículo 98. Los ondazilegis."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-99",
+      "Artículo 99. Bienes incluidos en la transmisión a títul"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-146",
+      "Artículo 146. Otras reglas particulares para el caso de"
     ]
   ],
   "caballar": [
@@ -239097,6 +240129,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación e identificación de perros de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones."
     ]
   ],
   "catch": [
@@ -239323,6 +240379,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-21",
+      "Articulo 21. Comité de Actividad Física y Deporte en Ed"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-25",
+      "Artículo 25. Comité de Actividad Física y Deporte Unive"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title11",
+      "art-91",
+      "Artículo 91. Planes de inspección deportiva."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los municipios."
     ]
   ],
   "causo": [
@@ -239889,6 +240969,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Registros para la protección animal."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "carruseles": [
@@ -242657,6 +243749,78 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley 13/2013, de 23 de d"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-4",
+      "Artículo 4. Del cazador y de las cuadrillas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-23",
+      "Artículo 23. De los cotos sociales de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-24",
+      "Artículo 24. De los cotos municipales de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-25",
+      "Artículo 25. De los cotos deportivos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title4",
+      "art-32",
+      "Artículo 32. De las licencias de caza y pruebas de apti"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title5",
+      "art-38",
+      "Artículo 38. De los planes anuales de aprovechamientos "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-40",
+      "Artículo 40. De los requisitos para el ejercicio de la "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title10",
+      "art-74",
+      "Artículo 74. De las entidades colaboradoras en materia "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "campeo": [
@@ -244139,6 +245303,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-77",
       "Artículo 77. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
     ]
   ],
   "cavidades": [
@@ -244279,6 +245449,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
     ]
   ],
   "cardiopatia": [
@@ -245651,6 +246827,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "captan": [
@@ -245691,6 +246873,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "campotejar": [
@@ -246491,6 +247679,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
     ]
   ],
   "capte": [
@@ -247207,6 +248401,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "cazadas": [
@@ -247233,6 +248439,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title5",
+      "art-38",
+      "Artículo 38. De los planes anuales de aprovechamientos "
     ]
   ],
   "cazador": [
@@ -247715,6 +248927,72 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-75",
       "Artículo 75. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-4",
+      "Artículo 4. Del cazador y de las cuadrillas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-25",
+      "Artículo 25. De los cotos deportivos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-40",
+      "Artículo 40. De los requisitos para el ejercicio de la "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-52",
+      "Artículo 52. Del anillamiento científico."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-68",
+      "Artículo 68. De la responsabilidad del cazador durante "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-81",
+      "Artículo 81. De las infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-93",
+      "Artículo 93. De la retirada de las armas."
     ]
   ],
   "caceria": [
@@ -247957,6 +249235,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
     ]
   ],
   "carnivoros": [
@@ -248381,6 +249671,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title14",
       "art-143",
       "Artículo 143. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-96",
+      "Artículo 96. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones."
     ]
   ],
   "caballitos": [
@@ -250669,6 +251971,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
     ]
   ],
   "caed": [
@@ -251301,6 +252609,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-57",
+      "Artículo 57. Tipos de instalaciones juveniles."
     ]
   ],
   "catolico": [
@@ -251461,6 +252775,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-30",
+      "Artículo 30. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "castanas": [
@@ -254543,6 +255863,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-47",
       "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "campesinas": [
@@ -254874,6 +256206,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
@@ -255727,6 +257071,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
     ]
   ],
   "capturara": [
@@ -259749,6 +261099,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "caulerpa": [
@@ -260963,6 +262319,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-48",
+      "Artículo 48. Condiciones y normas de las zonas de adies"
     ]
   ],
   "cangrejeras": [
@@ -261403,6 +262765,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-85",
       "Artículo 85. Retirada de armas o medios y ocupación de "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-22",
+      "Artículo 22. De la extinción de los cotos de caza."
     ]
   ],
   "capd": [
@@ -261943,6 +263311,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-40",
       "Artículo 40. Apertura de datos."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-24",
+      "Artículo 24. La reutilización de la información pública"
     ]
   ],
   "calentador": [
@@ -263373,6 +264747,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-32",
+      "Artículo 32. Beneficiarias de las subvenciones para gas"
     ]
   ],
   "caducifolias": [
@@ -263477,6 +264857,88 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ]
+  ],
+  "cav": [
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "cazados": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-29",
+      "Artículo 29. Del libro de registro de las batidas reali"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
+    ]
+  ],
+  "capillo": [
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ]
+  ],
+  "carcaj": [
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
+    ]
+  ],
+  "capra": [
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
+    ]
+  ],
+  "capreolus": [
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
+    ]
+  ],
+  "cabrillanes": [
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "canastas": [
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-136",
+      "Artículo 136. Conceptos básicos."
     ]
   ]
 };

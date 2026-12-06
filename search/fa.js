@@ -2863,6 +2863,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "facilitando": [
@@ -28001,6 +28007,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title3",
+      "art-27",
+      "Artículo 27. Fases de mediación."
     ]
   ],
   "factores": [
@@ -33865,6 +33883,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-32",
       "Artículo 32. Presentación, depósito y publicidad de las"
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-11",
+      "Artículo 11. El presidente y los vicepresidentes."
     ]
   ],
   "facultativa": [
@@ -35411,6 +35435,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen de control, inspección y sanción."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
     ]
   ],
   "fabricacion": [
@@ -37131,6 +37167,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-57",
+      "Artículo 57. Actividades asociadas a la locomoción."
     ]
   ],
   "falsa": [
@@ -41177,6 +41219,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-22",
       "Artículo 22. Promoción de la autoprotección."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias del Instituto Aragonés de la "
     ]
   ],
   "facilmente": [
@@ -45859,6 +45907,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas de apoyo al desarrollo de infraest"
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-16",
+      "Artículo 16. Servicios ocupacionales."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-6",
+      "Artículo 6. Concepto."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-121",
+      "Artículo 121. Vigilancia e inspección."
     ]
   ],
   "favoreceran": [
@@ -49183,6 +49255,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title7",
+      "art-66",
+      "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title7",
+      "art-67",
+      "Artículo 67. Infracciones muy graves."
     ]
   ],
   "falsee": [
@@ -52655,6 +52745,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Cláusula social referente a la subrogación."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-31",
+      "Artículo 31. Finalidades y alcance."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-40",
+      "Artículo 40. Finalidad."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la información pública."
     ]
   ],
   "facilitadas": [
@@ -55225,6 +55333,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-31",
+      "Artículo 31. Ventas a pérdida."
     ]
   ],
   "facturacion": [
@@ -61677,6 +61791,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "favorezca": [
@@ -63295,6 +63415,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-21",
       "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-61",
+      "Artículo 61. Medidas cautelares."
     ]
   ],
   "factico": [
@@ -66387,6 +66513,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-60",
       "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "faltaran": [
@@ -69967,6 +70099,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-19",
       "Artículo 19. Medidas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-72",
+      "Artículo 72. Adquisición preferente de los bienes tronc"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-116",
+      "Artículo 116. Colaterales."
     ]
   ],
   "falsedades": [
@@ -71015,6 +71159,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-38",
+      "Artículo 38. Estatuto general de las personas usuarias:"
     ]
   ],
   "facilitan": [
@@ -71503,6 +71653,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Explicaciones adecuadas."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-29",
+      "Artículo 29. Las bibliotecas escolares."
     ]
   ],
   "favorecen": [
@@ -71745,6 +71901,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas de prevención en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de actuación."
     ]
   ],
   "falseando": [
@@ -73195,6 +73357,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Prestaciones farmacéuticas y ortoprotésicas"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title8",
+      "art-84",
+      "Artículo 84. Ámbito objetivo de la política de prevenci"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-87",
+      "Artículo 87. Funciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-173",
+      "Artículo 173. Listado de sustancias, grupos farmacológi"
     ]
   ],
   "falseen": [
@@ -79451,6 +79631,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-93",
+      "Artículo 93. Ejercicio del usufructo poderoso."
     ]
   ],
   "facultarse": [
@@ -79545,6 +79731,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-17",
       "Artículo 17. Pensión de viudedad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-59",
+      "Artículo 59. Valor de las donaciones computables y cola"
     ]
   ],
   "facturaciones": [
@@ -82521,6 +82713,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-46",
       "Artículo 46. Concepto y obligaciones."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad comercial mayorista."
     ]
   ],
   "farmaceutico": [
@@ -85155,6 +85353,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. La responsabilidad social y la cooperación"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones en el ámbito laboral."
     ]
   ],
   "favorece": [
@@ -85415,6 +85619,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-43",
+      "Artículo 43. Informe sobre planeamiento urbanístico."
     ]
   ],
   "facilitadores": [
@@ -86085,6 +86295,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-62",
       "Artículo 62. Investigación."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "favorecedora": [
@@ -87289,6 +87505,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes con respecto a la información clín"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-8",
+      "Artículo 8. Recibimiento, acogida y orientación."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-25",
+      "Artículo 25. Acceso a la información."
     ]
   ],
   "facilitarlos": [
@@ -87429,6 +87663,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-153",
+      "Artículo 153. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-154",
+      "Artículo 154. Faltas leves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-92",
+      "Artículo 92. Obligaciones de buen gobierno."
     ]
   ],
   "faltara": [
@@ -87527,6 +87779,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-27",
       "Artículo 27. Farmacéutico regente."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-127",
+      "Artículo 127. Conservación por omisión de la audiencia."
     ]
   ],
   "factu": [
@@ -87879,6 +88137,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-30",
       "Artículo 30. Elecciones parciales."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-21",
+      "Artículo 21. De la suspensión de la actividad cinegétic"
     ]
   ],
   "faenen": [
@@ -88699,6 +88963,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de las personas usuarias de centr"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-124",
+      "Artículo 124. Comisión de servicios forzosa."
     ]
   ],
   "facto": [
@@ -89829,6 +90099,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-40",
+      "Artículo 40. Finalidad."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title7",
+      "art-128",
+      "Artículo 128. Objeto."
     ]
   ],
   "facultando": [
@@ -90203,6 +90491,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-50",
       "Artículo 50. Alfabetización y formación mediática y cin"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "factibilidad": [
@@ -91573,6 +91867,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-63",
       "Artículo 63. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-23",
+      "Artículo 23. Testamento en peligro de muerte o «hilburu"
     ]
   ],
   "fallecio": [
@@ -93149,6 +93449,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-25",
       "Artículo 25. Reducción en las donaciones de empresas in"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-107",
+      "Artículo 107. Pacto de comunidad."
     ]
   ],
   "familiarmente": [
@@ -94103,6 +94409,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del testamento mancomunado."
     ]
   ],
   "fama": [
@@ -95483,6 +95795,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-52",
       "Artículo 52. Apoyo a las personas valencianas en el ext"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-93",
+      "Artículo 93. Ejercicio del usufructo poderoso."
     ]
   ],
   "familiaris": [
@@ -95815,6 +96133,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-20",
       "Artículo 20. Apoyo y colaboración con otros agentes que"
+    ]
+  ],
+  "fancinegay": [
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-29",
+      "Artículo 29. Centro Memoria Democrática y Documentación"
     ]
   ]
 };

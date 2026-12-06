@@ -12875,6 +12875,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-134",
       "Artículo 134. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-112",
+      "Artículo 112. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title5",
+      "art-26",
+      "Artículo 26. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-43",
+      "Artículo 43. Prescripción."
     ]
   ],
   "votado": [
@@ -13929,6 +13947,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-124",
+      "Artículo 124. Actos nulos."
     ]
   ],
   "votada": [
@@ -16061,6 +16085,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-45",
       "Artículo 45. Otras formas de publicidad."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "vocacion": [
@@ -16843,6 +16873,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-21",
       "Artículo 21. Adición del artículo 10 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-11",
+      "Artículo 11. Deber de comunicación al Registro."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales permanentes."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-16",
+      "Artículo 16. Establecimiento comercial no permanente."
     ]
   ],
   "volcanicas": [
@@ -17699,6 +17753,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Voluntariedad de la colegiación."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-6",
+      "Artículo 6. Voluntariedad."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-126",
+      "Artículo 126. Redistribución de efectivos."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
     ]
   ],
   "volado": [
@@ -18563,6 +18653,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-101",
       "Artículo 101. Régimen de prescripción."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-204",
+      "Artículo 204. Prescripción de infracciones y sanciones."
     ]
   ],
   "voluntarios": [
@@ -20465,6 +20561,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-10",
       "Artículo 10. Ejercicio de la participación instituciona"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-154",
+      "Artículo 154. Resoluciones."
     ]
   ],
   "votarse": [
@@ -20551,6 +20653,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-97",
+      "Artículo 97. Propuestas no decisorias."
     ]
   ],
   "votaran": [
@@ -21413,6 +21521,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-26",
       "Artículo 26. Sistema de expresión."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title4",
+      "art-19",
+      "Artículo 19. Ejercicio del voto."
     ]
   ],
   "volantes": [
@@ -24113,6 +24227,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-50",
       "Artículo 50. Composición."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-28",
+      "Artículo 28. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-10",
+      "Artículo 10. El Comité Ejecutivo."
     ]
   ],
   "voluminosos": [
@@ -25829,6 +25955,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-126",
       "Artículo 126. La titularidad de la presidencia de las e"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-94",
+      "Artículo 94. Solicitud de sesiones extraordinarias."
     ]
   ],
   "votasen": [
@@ -26675,6 +26807,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-53",
       "Artículo 53. Publicidad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-49",
+      "Artículo 49. De la cetrería."
     ]
   ],
   "voladores": [
@@ -27575,6 +27713,22 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-8",
       "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ]
+  ],
+  "voleibol": [
+    [
+      "BOE-A-2015-4749",
+      "title8",
+      "art-81",
+      "Artículo 81. Programas de tecnificación deportiva y ser"
+    ]
+  ],
+  "voley": [
+    [
+      "BOE-A-2015-4749",
+      "title8",
+      "art-81",
+      "Artículo 81. Programas de tecnificación deportiva y ser"
     ]
   ]
 };

@@ -177,6 +177,30 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-56",
+      "Artículo 56. Concepto y composición."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-58",
+      "Artículo 58. Declaración de las zonas Red Natura 2000."
     ]
   ],
   "zec": [
@@ -377,6 +401,24 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-56",
+      "Artículo 56. Concepto y composición."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-58",
+      "Artículo 58. Declaración de las zonas Red Natura 2000."
     ]
   ],
   "zee": [

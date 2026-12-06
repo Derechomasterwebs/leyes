@@ -11897,6 +11897,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-15",
+      "Artículo 15. Concertación territorial."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-31",
+      "Artículo 31. Concentración parcelaria."
     ]
   ],
   "buscaran": [
@@ -12515,6 +12533,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-23",
+      "Artículo 23. Misión y finalidades del Servicio Público "
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-21",
+      "Articulo 21. Comité de Actividad Física y Deporte en Ed"
     ]
   ],
   "burgos": [
@@ -12763,6 +12805,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-4105",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y ámbito territorial."
     ]
   ],
   "burlon": [
@@ -13167,6 +13215,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-119",
+      "Artículo 119. Condiciones para la práctica de los asien"
     ]
   ],
   "bucle": [
@@ -13799,6 +13853,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-53",
       "Artículo 53. Criterios en la prestación de asistencia."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios de prestación de la asistencia."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title3",
+      "art-11",
+      "Artículo 11. Coordinación en los transportes urbanos."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-25",
+      "Artículo 25. Planificación hidrológica."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-26",
+      "Artículo 26. Planificación de infraestructuras."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-90",
+      "Artículo 90. Lugares geológicos o paleontológicos de in"
     ]
   ],
   "buzon": [
@@ -14223,6 +14307,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "bursaphelenchus": [
@@ -15225,6 +15315,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "buteno": [
@@ -16163,6 +16259,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho a otorgar instrucciones previas."
+    ]
+  ],
+  "bustos": [
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ]
 };

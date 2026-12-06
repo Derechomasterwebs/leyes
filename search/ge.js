@@ -20989,6 +20989,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-113",
+      "Artículo 113. Inventario Regional de Bancos de Material"
     ]
   ],
   "genetica": [
@@ -24569,6 +24575,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-16",
+      "Artículo 16. Actividad deportiva en el medio natural."
     ]
   ],
   "generalista": [
@@ -27539,6 +27551,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-21",
       "Artículo 21. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title10",
+      "art-141",
+      "Artículo 141. Excedencia voluntaria para el cuidado de "
     ]
   ],
   "gestora": [
@@ -29959,6 +29977,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-189",
       "Artículo 189. Descalificación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
     ]
   ],
   "generalizado": [
@@ -38135,6 +38159,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-28",
       "Artículo 28. Estudios, investigaciones y estadísticas."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "gestiones": [
@@ -42999,6 +43029,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-38",
       "Artículo 38. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-142",
+      "Artículo 142. Objeto."
     ]
   ],
   "gestionandose": [
@@ -46623,6 +46659,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-53",
       "Artículo 53. El concurso."
+    ],
+    [
+      "BOE-A-2015-9677",
+      "title1",
+      "art-8",
+      "Artículo 8. Extensión de normas."
     ]
   ],
   "gestacion": [
@@ -47117,6 +47159,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-22",
       "Artículo 22. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección de la diversidad familiar."
     ]
   ],
   "gestiona": [
@@ -48773,6 +48821,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de atención integral a personas "
     ]
   ],
   "genocidio": [
@@ -51641,6 +51695,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones de los Servicios Sociales de Ate"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "generaria": [
@@ -52065,6 +52137,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-32",
       "Artículo 32. Gestión de las figuras de calidad."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-12",
+      "Artículo 12. Director Deportivo."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "genericamente": [
@@ -54093,6 +54177,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title5",
+      "art-37",
+      "Artículo 37. Del plan técnico de caza."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-50",
+      "Artículo 50. Objetivos de la RANP."
     ]
   ],
   "geologicos": [
@@ -54905,6 +55001,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-83",
+      "Artículo 83. Concepto."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-90",
+      "Artículo 90. Lugares geológicos o paleontológicos de in"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-92",
+      "Artículo 92. Acuerdos de gestión."
     ]
   ],
   "geologico": [
@@ -55711,6 +55831,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de declaración de aguas terma"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
     ]
   ],
   "generaran": [
@@ -56277,6 +56403,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-15",
       "Artículo 15. Relación entre las personas voluntarias y "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-101",
+      "Artículo 101. Ingresos por sanciones de carácter pecuni"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-42",
+      "Artículo 42. Definición, contenido y aprobación."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title5",
+      "art-45",
+      "Artículo 45. Participación económica de las personas us"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title7",
+      "art-55",
+      "Artículo 55. Compromisos presupuestarios."
     ]
   ],
   "generarse": [
@@ -56651,6 +56801,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-21",
+      "Artículo 21. De la suspensión de la actividad cinegétic"
     ]
   ],
   "generaron": [
@@ -57943,6 +58099,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Declaración responsable de incompatibilida"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-81",
+      "Artículo 81. Grupos deportivos."
     ]
   ],
   "geotermicas": [
@@ -58145,6 +58307,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Otras retribuciones."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "geometricos": [
@@ -59723,6 +59891,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-51",
       "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-32",
+      "Artículo 32. Plan Director de Instalaciones y Equipamie"
     ]
   ],
   "generalizaran": [
@@ -60487,6 +60661,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Traslado de restos y pruebas genéticas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-107",
+      "Artículo 107. De la cría de las especies de la fauna si"
     ]
   ],
   "gerontologica": [
@@ -62985,6 +63165,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-90",
+      "Artículo 90. Lugares geológicos o paleontológicos de in"
     ]
   ],
   "gestcuotas": [
@@ -64649,6 +64835,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-48",
+      "Artículo 48. Usos turísticos y no consuntivos."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "geoparques": [
@@ -64841,6 +65039,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-48",
       "Artículo 48. Parque natural."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-50",
+      "Artículo 50. Objetivos de la RANP."
     ]
   ],
   "gerencial": [
@@ -64909,6 +65113,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-18",
       "Artículo 18. Comisión Regional de Coordinación en Atenc"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-54",
+      "Artículo 54. Órganos especiales de administración."
     ]
   ],
   "geotecnica": [
@@ -67809,6 +68019,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "georeferenciada": [
@@ -68363,6 +68579,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "geografos": [
@@ -68967,6 +69189,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-18",
       "Artículo 18. Divulgación de la memoria histórica."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "gelves": [
@@ -69281,6 +69509,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-41",
       "Artículo 41. Competencias municipales."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "gec": [
@@ -69633,6 +69867,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Reutilización de la información pública."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-24",
+      "Artículo 24. La reutilización de la información pública"
     ]
   ],
   "georreferenciarse": [
@@ -69641,6 +69881,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Reutilización de la información pública."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-24",
+      "Artículo 24. La reutilización de la información pública"
     ]
   ],
   "gerenta": [
@@ -70059,6 +70305,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de las personas consumidoras y us"
+    ]
+  ],
+  "generativas": [
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ]
 };

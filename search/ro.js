@@ -1577,6 +1577,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-9",
       "Artículo 9. Descripción del escudo de Navarra."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "rotacion": [
@@ -2997,6 +3003,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-28",
       "Artículo 28. Estudios, investigaciones y estadísticas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-18",
+      "Artículo 18. Programa de actividad física y deporte en "
     ]
   ],
   "rodeado": [
@@ -3525,6 +3537,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-7",
       "Artículo 7. La Secretaría de la Junta Arbitral."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-69",
+      "Artículo 69. Organización y funcionamiento."
     ]
   ],
   "robo": [
@@ -4599,6 +4617,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-23",
       "Artículo 23. Salud en el trabajo."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento"
     ]
   ],
   "ropas": [
@@ -4781,6 +4805,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-23",
       "Artículo 23. Obligaciones de los espectadores, de los a"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title5",
+      "art-12",
+      "Artículo 12. Atribución del uso de la vivienda y del aj"
     ]
   ],
   "ronda": [
@@ -5295,6 +5325,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-35",
       "Artículo 35. Estructura y funcionamiento de la Comisión"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-25",
+      "Artículo 25. Comité de Actividad Física y Deporte Unive"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-96",
+      "Artículo 96. Representación y gobierno."
     ]
   ],
   "rotulacion": [
@@ -5707,6 +5749,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-30",
       "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "rotura": [
@@ -6147,6 +6195,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-102",
       "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
     ]
   ],
   "rodaje": [
@@ -10871,6 +10925,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "rosarios": [
@@ -13547,6 +13607,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-39",
+      "Artículo 39. Requisitos para realizar ventas de saldos."
     ]
   ],
   "rotaran": [
@@ -13709,6 +13775,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-2",
       "Artículo 2. Determinaciones sobre suelo urbano con urba"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-31",
+      "Artículo 31. De las zonas no cinegéticas."
     ]
   ],
   "roscas": [
@@ -14689,6 +14761,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos de las víctimas y sus familiares."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title3",
+      "art-25",
+      "Artículo 25. Responsables de la mediación."
     ]
   ],
   "rompiera": [
@@ -14937,6 +15015,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "rocin": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ]
 };

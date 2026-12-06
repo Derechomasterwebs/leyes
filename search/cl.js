@@ -781,6 +781,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-59",
       "Artículo 59. Medidas de fomento para las fusiones de mu"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title3",
+      "art-15",
+      "Artículo 15. Deber de confidencialidad"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-61",
+      "Artículo 61. Contenidos y procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-72",
+      "Artículo 72. Zonificación de los espacios naturales pro"
     ]
   ],
   "clasificacion": [
@@ -3007,6 +3025,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-37",
+      "Artículo 37. Cuerpos y escalas de funcionarios."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-72",
+      "Artículo 72. Zonificación de los espacios naturales pro"
     ]
   ],
   "clausulas": [
@@ -17607,6 +17637,84 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-84",
       "Artículo 84. Clubes privados de personas fumadoras."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos de formación."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-32",
+      "Artículo 32. Licencias federativas e inscripción de clu"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-34",
+      "Artículo 34. Órganos de gobierno de las federaciones de"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-45",
+      "Artículo 45. Constitución."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-49",
+      "Artículo 49. Disolución."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-61",
+      "Artículo 61. Reconocimiento oficial."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-62",
+      "Artículo 62. Inscripción en el Registro de Entidades De"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-144",
+      "Artículo 144. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de protección a los deportistas fe"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-74",
+      "Artículo 74. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-76",
+      "Artículo 76. Clubes de práctica deportiva."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-77",
+      "Artículo 77. Clubes de promoción deportiva."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "climatica": [
@@ -21537,6 +21645,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones de las escalas."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de transparencia."
     ]
   ],
   "clasificaciones": [
@@ -24873,6 +24987,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-9",
       "Artículo 9. Clasificación profesional del personal labo"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-8",
+      "Artículo 8. De la clasificación de los terrenos."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-31",
+      "Artículo 31. Clases de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-41",
+      "Artículo 41. Clasificación profesional del personal lab"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-138",
+      "Artículo 138. Tipología de las instalaciones deportivas"
     ]
   ],
   "claros": [
@@ -25721,6 +25859,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y funciones"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
     ]
   ],
   "claro": [
@@ -31767,6 +31911,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title13",
       "art-126",
       "Artículo 126. Sanciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-114",
+      "Artículo 114. Sanciones."
     ]
   ],
   "climaticas": [
@@ -34111,6 +34261,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Personal directivo."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto y clases de personal empleado púb"
     ]
   ],
   "clasifiquen": [
@@ -34443,6 +34599,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-72",
+      "Artículo 72. Zonificación de los espacios naturales pro"
     ]
   ],
   "clasifique": [
@@ -34715,6 +34883,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-9",
       "Artículo 9. Planeamiento insular."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-28",
+      "Artículo 28. Plantillas presupuestarias."
     ]
   ],
   "climaticos": [

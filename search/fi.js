@@ -46249,6 +46249,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title6",
+      "art-52",
+      "Artículo 52. Observatorio sobre Drogas y adicción a las"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-56",
+      "Artículo 56. Intervención administrativa."
     ]
   ],
   "fiel": [
@@ -53189,6 +53201,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Asamblea general."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-154",
+      "Artículo 154. Resoluciones."
     ]
   ],
   "fijo": [
@@ -62473,6 +62491,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones al cese."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-150",
+      "Artículo 150. Ejercicio de la potestad disciplinaria."
     ]
   ],
   "fijando": [
@@ -63869,6 +63893,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Agentes de la Red."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-17",
+      "Artículo 17. Información sobre convenios, acuerdos de a"
     ]
   ],
   "ficheros": [
@@ -66715,6 +66745,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. No consideración como gasto computable."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-41",
+      "Artículo 41. Actuación de la Administración pública en "
     ]
   ],
   "firmante": [
@@ -67491,6 +67527,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title5",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "fiscalizacion": [
@@ -70507,6 +70555,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-59",
       "Artículo 59. Medidas de fomento para las fusiones de mu"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-22",
+      "Artículo 22. Terminación del procedimiento de mediación"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-29",
+      "Artículo 29. Del libro de registro de las batidas reali"
     ]
   ],
   "fiscalizador": [
@@ -71159,6 +71219,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-19",
       "Artículo 19. Funciones de la Comisión de Coordinación d"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-19",
+      "Artículo 19. Cuantía de las subvenciones para gastos el"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-21",
+      "Artículo 21. Control por la Junta Electoral de Galicia."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-22",
+      "Artículo 22. Alcance de la fiscalización del Consejo de"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-25",
+      "Artículo 25. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-27",
+      "Artículo 27. Informe de fiscalización."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title3",
+      "art-43",
+      "Artículo 43. Fiscalización por el Consejo de Cuentas y "
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title10",
+      "art-134",
+      "Artículo 134. Reparos de fiscalización."
     ]
   ],
   "filosoficas": [
@@ -71251,6 +71353,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-15",
       "Artículo 15. Obligaciones en torno a la toma de decisio"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes con respecto a las decisiones clín"
     ]
   ],
   "fiscalidad": [
@@ -77841,6 +77949,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Actuaciones relativas a los bienes objeto d"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-12",
+      "Artículo 12. Información particular."
     ]
   ],
   "fiabilidad": [
@@ -83479,6 +83593,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-20",
       "Artículo 20. Transparencia y acceso a la información."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
     ]
   ],
   "fisicamente": [
@@ -84225,6 +84345,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-27",
+      "Artículo 27. Venta de artículos fuera de temporada (out"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-39",
+      "Artículo 39. Requisitos para realizar ventas de saldos."
     ]
   ],
   "financien": [
@@ -86659,6 +86791,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-114",
       "Artículo 114. Modificación de los contratos."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-9",
+      "Artículo 9. El Pleno."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title4",
+      "art-21",
+      "Artículo 21. Electores y elegibles."
     ]
   ],
   "fianza": [
@@ -89557,6 +89701,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-34",
+      "Artículo 34. El pleno."
     ]
   ],
   "ficcion": [
@@ -93125,6 +93275,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-22",
+      "Artículo 22. Plan Director de Transportes de la Región "
     ]
   ],
   "finalizada": [
@@ -96869,6 +97025,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-33",
       "Artículo 33. Elaboración y aprobación de presupuestos d"
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-37",
+      "Artículo 37. Presupuestos."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title4",
+      "art-38",
+      "Artículo 38. Presupuestos y transparencia."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title6",
+      "art-37",
+      "Artículo 37. Régimen presupuestario y cuentas anuales."
     ]
   ],
   "fiador": [
@@ -97279,6 +97453,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5-ter",
       "Artículo 5 ter."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-49",
+      "Artículo 49. De la cetrería."
     ]
   ],
   "fiscalizar": [
@@ -100797,6 +100977,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title14",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-27",
+      "Artículo 27. Informe de fiscalización."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title10",
+      "art-134",
+      "Artículo 134. Reparos de fiscalización."
     ]
   ],
   "fiscalizaciones": [
@@ -101597,6 +101789,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-146",
+      "Artículo 146. Otras reglas particulares para el caso de"
     ]
   ],
   "financiador": [
@@ -101859,6 +102057,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-9",
+      "Artículo 9. Información sobre el patrimonio natural."
     ]
   ],
   "filmaciones": [
@@ -101939,6 +102143,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-9",
+      "Artículo 9. Información sobre el patrimonio natural."
     ]
   ],
   "fiadores": [
@@ -102571,6 +102781,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title5",
+      "art-25",
+      "Artículo 25. Presupuestos y fiscalización."
     ]
   ],
   "fibra": [
@@ -103521,6 +103737,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fitogeneticos": [
@@ -104775,6 +104997,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-59",
       "Artículo 59. Medidas de fomento para las fusiones de mu"
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title5",
+      "art-24",
+      "Artículo 24. Régimen económico."
     ]
   ],
   "fisionables": [
@@ -105699,6 +105927,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-569-41",
       "Artículo 569-41. Hipoteca en caso de sustitución fideic"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-32",
+      "Artículo 32. Capacidad jurídica y ejercicio del poder t"
     ]
   ],
   "fiduciario": [
@@ -109415,6 +109649,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-26",
       "Artículo 26. Actos de disposición o gravamen."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-23",
+      "Artículo 23. Documentación de los acuerdos alcanzados."
     ]
   ],
   "fijarlas": [
@@ -109791,6 +110031,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-50",
       "Artículo 50. Alfabetización y formación mediática y cin"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-29",
+      "Artículo 29. Centro Memoria Democrática y Documentación"
     ]
   ],
   "filetes": [
@@ -110811,6 +111057,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-60",
       "Artículo 60. Actos que ponen fin a la vía administrativ"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-88",
+      "Artículo 88. Órdenes del día."
     ]
   ],
   "finos": [
@@ -112371,6 +112623,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-43",
       "Artículo 43. Relaciones con el Tribunal de Cuentas."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-27",
+      "Artículo 27. Informe de fiscalización."
     ]
   ],
   "fidedignas": [
@@ -112719,6 +112977,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-35",
       "Artículo 35. De la actuación inspectora."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-47",
+      "Artículo 47. Actas de inspección."
     ]
   ],
   "finalizaciones": [
@@ -116221,6 +116485,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-49",
       "Artículo 49. Fondo de Cooperación Local de Cataluña. Ar"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "fisiograficas": [
@@ -116295,6 +116565,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-169",
       "Artículo 169. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "filio": [

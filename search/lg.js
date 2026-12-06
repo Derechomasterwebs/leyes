@@ -2027,6 +2027,192 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title4",
       "art-55",
       "Artículo 55. Competencia."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-5",
+      "Artículo 5. Observatorio Extremeño contra la discrimina"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección del derecho a la salud física, m"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-13",
+      "Artículo 13. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-14",
+      "Artículo 14. Campañas de prevención de enfermedades de "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-20",
+      "Artículo 20. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-21",
+      "Artículo 21. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-22",
+      "Artículo 22. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-24",
+      "Artículo 24. Universidad."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-25",
+      "Artículo 25. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-26",
+      "Artículo 26. La realidad LGBTI en el ámbito de la respo"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de los jóvenes LGBTI."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-28",
+      "Artículo 28. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-29",
+      "Artículo 29. Centro Memoria Democrática y Documentación"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-30",
+      "Artículo 30. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-31",
+      "Artículo 31. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-32",
+      "Artículo 32. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-35",
+      "Artículo 35. Documentación."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-38",
+      "Artículo 38. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-40",
+      "Artículo 40. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-41",
+      "Artículo 41. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-42",
+      "Artículo 42. Concepto de interesado."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-44",
+      "Artículo 44. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-51",
+      "Artículo 51. Competencia."
     ]
   ],
   "lgtbifobico": [
@@ -2209,6 +2395,14 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-8",
       "Artículo 8. Órgano Coordinador para la Igualdad LGTBI+."
+    ]
+  ],
+  "lgbt": [
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-29",
+      "Artículo 29. Centro Memoria Democrática y Documentación"
     ]
   ]
 };

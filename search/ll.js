@@ -10817,6 +10817,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-21",
       "Artículo 21. Intervención administrativa en los órganos"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-44",
+      "Artículo 44. Irrevocabilidad de las disposiciones del c"
     ]
   ],
   "llegue": [
@@ -15727,6 +15733,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Gastos preparatorios del préstamo hipoteca"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-67",
+      "Artículo 67. Extensión de la troncalidad."
     ]
   ],
   "llegado": [
@@ -18537,6 +18549,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-8",
       "Artículo 8. De los programas de voluntariado."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-43",
+      "Artículo 43. Evaluación y acreditación de competencias "
     ]
   ],
   "llamada": [
@@ -19729,6 +19747,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-113",
       "Artículo 113. Mejora de empleo."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-83",
+      "Artículo 83. La saca foral."
     ]
   ],
   "llevados": [
@@ -21389,6 +21413,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Protección expresa por la Comunidad Autónom"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "llamando": [
@@ -22307,6 +22337,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de la Ley 1/2002, de 28 de fe"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-22",
+      "Artículo 22. Formas de testar."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-139",
+      "Artículo 139. Repudiación y aceptación de herencias."
     ]
   ],
   "llamaran": [
@@ -23435,6 +23477,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Transporte de los animales de compañía."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title6",
+      "art-25",
+      "Artículo 25. Relaciones institucionales e intercamerale"
     ]
   ],
   "llenado": [
@@ -25937,6 +25985,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-56",
+      "Artículo 56. Intervención administrativa."
     ]
   ],
   "llegan": [
@@ -26257,6 +26311,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-47",
+      "Artículo 47. Los legitimarios."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-62",
+      "Artículo 62. La troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-63",
+      "Artículo 63. Bienes troncales y parentesco troncal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-65",
+      "Artículo 65. Villas, ciudad y troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-127",
+      "Artículo 127. Régimen económico matrimonial en ausencia"
     ]
   ],
   "llenada": [
@@ -27733,6 +27823,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "llevandolas": [
@@ -28407,6 +28509,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-22",
       "Artículo 22. Corredores Ecológicos y de Biodiversidad."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones de embalse, corrección y encau"
     ]
   ],
   "lleno": [
@@ -28669,6 +28777,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-81",
+      "Artículo 81. De las infracciones leves."
     ]
   ],
   "llegaron": [
@@ -28809,6 +28923,48 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-10",
+      "Artículo 10. Ámbito de aplicación personal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-47",
+      "Artículo 47. Los legitimarios."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-62",
+      "Artículo 62. La troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-63",
+      "Artículo 63. Bienes troncales y parentesco troncal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-68",
+      "Artículo 68. Nacimiento y extinción de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-127",
+      "Artículo 127. Régimen económico matrimonial en ausencia"
     ]
   ],
   "llenables": [

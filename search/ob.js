@@ -17949,6 +17949,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-64",
       "Artículo 64. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-152",
+      "Artículo 152. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-25",
+      "Artículo 25. Acceso a la información."
     ]
   ],
   "obstaculizar": [
@@ -20927,6 +20945,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-40",
       "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-31",
+      "Artículo 31. Ventas a pérdida."
     ]
   ],
   "obtendra": [
@@ -29311,6 +29335,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "obstaculos": [
@@ -30467,6 +30497,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-60",
       "Artículo 60. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-100",
+      "Artículo 100. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-203",
+      "Artículo 203. Criterios para la graduación."
     ]
   ],
   "obtenga": [
@@ -33077,6 +33119,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-22",
       "Artículo 22. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-25",
+      "Artículo 25. Oficina de defensa de las personas usuaria"
     ]
   ],
   "obrantes": [
@@ -37119,6 +37167,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-12",
       "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-21",
+      "Artículo 21. Denegación de la licencia comercial."
     ]
   ],
   "objetividad": [
@@ -46869,6 +46923,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Trámite de admisión."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-112",
+      "Artículo 112. Carácter reglado."
     ]
   ],
   "obren": [
@@ -48433,6 +48493,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-17",
       "Artículo 17. Plazos."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-40",
+      "Artículo 40. Liquidación de los presupuestos."
     ]
   ],
   "obligarse": [
@@ -51153,6 +51219,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-14",
       "Artículo 14. Elección."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Carrera profesional y promoción de lo"
     ]
   ],
   "obtenerla": [
@@ -51881,6 +51953,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-14",
       "Artículo 14. Supuestos de falta de autorización interur"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-85",
+      "Artículo 85. De las circunstancias modificativas de la "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-95",
+      "Artículo 95. Del procedimiento administrativo sancionad"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-161",
+      "Artículo 161. Sanciones por infracciones graves."
     ]
   ],
   "obtuviese": [
@@ -52111,6 +52207,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de organización."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-19",
+      "Artículo 19. Cuantía de las subvenciones para gastos el"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-35",
+      "Artículo 35. Abono."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-128",
+      "Artículo 128. Adscripción provisional."
     ]
   ],
   "obtiene": [
@@ -54121,6 +54235,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-16",
       "Artículo 16. Conclusión de las actuaciones."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones."
     ]
   ],
   "obli": [
@@ -54995,6 +55115,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de los conciertos."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-12",
+      "Artículo 12. Información institucional y organizativa."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-111",
+      "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
     ]
   ],
   "observen": [
@@ -59263,6 +59401,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-44",
       "Artículo 44. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-38",
+      "Artículo 38. Estatuto general de las personas usuarias:"
     ]
   ],
   "obrase": [
@@ -59331,6 +59475,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-24",
       "Artículo 24. Ámbito y plazo."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-23",
+      "Artículo 23. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-29",
+      "Artículo 29. Adjudicación y pago de las subvenciones."
     ]
   ],
   "obligase": [
@@ -61141,6 +61297,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-21",
       "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4033",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento de los órganos de gestión."
     ]
   ],
   "observaren": [
@@ -62191,6 +62353,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de préstamo. Finalidad y principios"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-38",
+      "Artículo 38. Ventas de saldo."
     ]
   ],
   "obliterados": [
@@ -63665,6 +63833,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-42",
       "Artículo 42. Movilidad."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-19",
+      "Artículo 19. Cuantía de las subvenciones para gastos el"
     ]
   ],
   "obteniendo": [
@@ -64535,6 +64709,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-22",
       "Artículo 22. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-153",
+      "Artículo 153. Faltas graves."
     ]
   ],
   "obtuviere": [
@@ -65089,6 +65269,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-34",
       "Artículo 34. Derechos de retención, prórroga forzosa, c"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos de formación."
     ]
   ],
   "obstaculizarles": [
@@ -67329,6 +67515,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-24",
       "Artículo 24. Funciones y régimen de funcionamiento de l"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title2",
+      "art-4",
+      "Artículo 4. Pactos en previsión de ruptura de la conviv"
     ]
   ],
   "obtienen": [
@@ -68957,6 +69149,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-24",
+      "Artículo 24. Entidades que conformarán el Consejo Arago"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-97",
+      "Artículo 97. Órganos de selección."
     ]
   ],
   "obste": [
@@ -71325,6 +71529,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-35",
+      "Artículo 35. Clases de infracciones."
     ]
   ],
   "observadora": [
@@ -72349,6 +72559,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. La senda social del sistema regional de I+D"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-24",
+      "Artículo 24. Barómetro de la calidad."
     ]
   ],
   "obteniendose": [
@@ -73053,6 +73269,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
     ]
   ],
   "observandose": [
@@ -73699,6 +73921,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-60",
       "Artículo 60. Distintivo de calidad."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-109",
+      "Artículo 109. Sanciones."
     ]
   ],
   "obligacionista": [
@@ -76461,6 +76689,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-111",
+      "Artículo 111. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-121",
+      "Artículo 121. Causas modificativas y extintivas de la r"
     ]
   ],
   "obscena": [
@@ -76743,6 +76983,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-132",
       "Artículo 132. Acta de inspección."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-25",
+      "Artículo 25. Acceso a la información."
     ]
   ],
   "obstruidas": [
@@ -77357,6 +77603,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes con respecto a la limitación del e"
     ]
   ],
   "obte": [
@@ -77531,6 +77789,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Elección y funciones de la Vicepresidencia"
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-18",
+      "Artículo 18. Elección y atribuciones."
     ]
   ],
   "obstruccionistas": [

@@ -295,6 +295,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-32",
+      "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "ferroviarias": [
@@ -4487,6 +4499,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-62",
       "Artículo 62. Investigación."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title6",
+      "art-50",
+      "Artículo 50. Consejo Asesor en materia de drogodependen"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title6",
+      "art-52",
+      "Artículo 52. Observatorio sobre Drogas y adicción a las"
     ]
   ],
   "fermentacion": [
@@ -8935,6 +8965,126 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-15",
       "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-17",
+      "Artículo 17. Beneficiarias de las subvenciones para gas"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-32",
+      "Artículo 32. Beneficiarias de las subvenciones para gas"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-25",
+      "Artículo 25. De los cotos deportivos de caza."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-24",
+      "Artículo 24. Colaboración de los poderes públicos. Part"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-52",
+      "Artículo 52. Adscripción federativa."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-53",
+      "Artículo 53. Selecciones de la Región de Murcia."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-73",
+      "Artículo 73. Clasificación de las competiciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-74",
+      "Artículo 74. Organización de competiciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-75",
+      "Artículo 75. Necesidad de licencia."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-108",
+      "Artículo 108. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-20",
+      "Artículo 20. Jueces."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-25",
+      "Artículo 25. Los organizadores de actividades deportiva"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividades deportivas ordinarias."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-40",
+      "Artículo 40. Eventos y actividades deportivas ordinaria"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-41",
+      "Artículo 41. Requisitos generales de los eventos y acti"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-87",
+      "Artículo 87. Funciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-103",
+      "Artículo 103. Necesidad de licencia."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-111",
+      "Artículo 111. Habilitaciones federativas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-152",
+      "Artículo 152. Ámbito disciplinario."
     ]
   ],
   "federacion": [
@@ -14661,6 +14811,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8",
       "Artículo 8. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "ferial": [
@@ -14777,6 +14933,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-31",
       "Artículo 31. Comercio, ferias y mercados."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "feria": [
@@ -15073,6 +15235,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-30",
       "Artículo 30. Barracas y atracciones de feria."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ferroviarios": [
@@ -17981,6 +18149,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de las personas consumidoras y us"
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-23",
+      "Artículo 23. Testamento en peligro de muerte o «hilburu"
     ]
   ],
   "federal": [
@@ -21189,6 +21369,138 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-32",
+      "Artículo 32. Licencias federativas e inscripción de clu"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-124",
+      "Artículo 124. La vigilancia de los procesos electorales"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-14",
+      "Artículo 14. Integración e inclusión de la actividad fí"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-29",
+      "Artículo 29. Protección sanitaria."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-37",
+      "Artículo 37. Normativa de instalaciones y equipamientos"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-43",
+      "Artículo 43. Clasificación de las entidades deportivas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-47",
+      "Artículo 47. Estructura interna y funcionamiento."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-51",
+      "Artículo 51. Delegación de funciones públicas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-54",
+      "Artículo 54. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-56",
+      "Artículo 56. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-77",
+      "Artículo 77. Emisión de licencias federativas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-78",
+      "Artículo 78. Medidas de protección para los deportistas"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-111",
+      "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-98",
+      "Artículo 98. Tramitación de las licencias y habilitacio"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-106",
+      "Artículo 106. Expedición de licencias."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-108",
+      "Artículo 108. Naturaleza y efectos de las licencias fed"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-109",
+      "Artículo 109. Tipos de licencias federativas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-111",
+      "Artículo 111. Habilitaciones federativas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-112",
+      "Artículo 112. Carácter reglado."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-134",
+      "Artículo 134. Obligatoriedad."
     ]
   ],
   "fes": [
@@ -22185,6 +22497,228 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de las competiciones deportivas of"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de las competiciones deportivas of"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones comunes a las competiciones "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen de las competiciones deportivas po"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-20",
+      "Artículo 20. Consideración y tipología de deportistas."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-23",
+      "Artículo 23. Deportistas de alto nivel y de alto rendim"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-24",
+      "Artículo 24. Ayudas públicas y subvenciones a deportist"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones públicas delegadas."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-32",
+      "Artículo 32. Licencias federativas e inscripción de clu"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-35",
+      "Artículo 35. Órganos de representación de las federacio"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-36",
+      "Artículo 36. Órganos de gestión de las federaciones dep"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title8",
+      "art-83",
+      "Artículo 83. Ámbito subjetivo de la política de prevenc"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-104",
+      "Artículo 104. Ámbito material de la disciplina deportiv"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-113",
+      "Artículo 113. Ámbito subjetivo y principios aplicables."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-114",
+      "Artículo 114. Órganos competentes."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-115",
+      "Artículo 115. Sujetos responsables, procedimiento, obli"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-118",
+      "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-119",
+      "Artículo 119. Sanciones por infracciones cometidas por "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-120",
+      "Artículo 120. Sanciones por infracciones cometidas por "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-123",
+      "Artículo 123. Tutela del ejercicio de las funciones púb"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-124",
+      "Artículo 124. La vigilancia de los procesos electorales"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title10",
+      "art-127",
+      "Artículo 127. Composición."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-47",
+      "Artículo 47. Estructura interna y funcionamiento."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-52",
+      "Artículo 52. Adscripción federativa."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-75",
+      "Artículo 75. Necesidad de licencia."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-77",
+      "Artículo 77. Emisión de licencias federativas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-137",
+      "Artículo 137. Órganos y plazos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-20",
+      "Artículo 20. Jueces."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de protección a los deportistas fe"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title5",
+      "art-63",
+      "Artículo 63. Titulaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-83",
+      "Artículo 83. Concepto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-92",
+      "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-93",
+      "Artículo 93. Facultades de control sobre las federacion"
     ]
   ],
   "federativos": [
@@ -22715,6 +23249,126 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-120",
       "Artículo 120. Competencias."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-32",
+      "Artículo 32. Licencias federativas e inscripción de clu"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-33",
+      "Artículo 33. Estructura orgánica y territorial."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-37",
+      "Artículo 37. Órganos jurisdiccionales de las federacion"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-56",
+      "Artículo 56. Asociación a una federación deportiva de C"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-115",
+      "Artículo 115. Sujetos responsables, procedimiento, obli"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title1",
+      "art-4",
+      "Artículo 4. Igualdad de mujeres y hombres."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-51",
+      "Artículo 51. Delegación de funciones públicas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-54",
+      "Artículo 54. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-55",
+      "Artículo 55. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-72",
+      "Artículo 72. Actos sujetos a inscripción."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title10",
+      "art-86",
+      "Artículo 86. Medidas de prevención, control y represión"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-120",
+      "Artículo 120. Garantías de los procedimientos disciplin"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-139",
+      "Artículo 139. Concurrencia de responsabilidades discipl"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-148",
+      "Artículo 148. Funciones del Comité."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-40",
+      "Artículo 40. Eventos y actividades deportivas ordinaria"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-93",
+      "Artículo 93. Facultades de control sobre las federacion"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-108",
+      "Artículo 108. Naturaleza y efectos de las licencias fed"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-113",
+      "Artículo 113. Derechos de las personas con licencia fed"
     ]
   ],
   "federada": [
@@ -22987,6 +23641,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-9",
       "Artículo 9. Entrenadora Deportiva/Entrenador Deportivo."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-20",
+      "Artículo 20. Anticipos de las subvenciones para gastos "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-73",
+      "Artículo 73. Clasificación de las competiciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-78",
+      "Artículo 78. Medidas de protección para los deportistas"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-20",
+      "Artículo 20. Jueces."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de protección a los deportistas fe"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-153",
+      "Artículo 153. Ámbito organizativo-competicional."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "federativo": [
@@ -23163,6 +23865,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-47",
       "Artículo 47. Estatutos."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-106",
+      "Artículo 106. Órganos competentes."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-16",
+      "Artículo 16. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-56",
+      "Artículo 56. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-109",
+      "Artículo 109. Disposiciones disciplinarias de las feder"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-139",
+      "Artículo 139. Concurrencia de responsabilidades discipl"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-157",
+      "Artículo 157. Naturaleza de las resoluciones y recursos"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-92",
+      "Artículo 92. Obligaciones de buen gobierno."
     ]
   ],
   "federado": [
@@ -23555,6 +24299,186 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-38",
       "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-17",
+      "Artículo 17. Concepto de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-108",
+      "Artículo 108. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-118",
+      "Artículo 118. Causas de extinción de la responsabilidad"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-12",
+      "Artículo 12. Deportistas del ámbito federado."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-16",
+      "Artículo 16. Deportistas profesionales sin licencia dep"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-19",
+      "Artículo 19. Técnicos sin dedicación profesional."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-20",
+      "Artículo 20. Jueces."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de protección a los deportistas fe"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-40",
+      "Artículo 40. Eventos y actividades deportivas ordinaria"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-42",
+      "Artículo 42. Autorizaciones y comunicaciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-43",
+      "Artículo 43. Ámbitos del deporte."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-44",
+      "Artículo 44. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-49",
+      "Artículo 49. Las selecciones deportivas de la Comunidad"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-55",
+      "Artículo 55. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title5",
+      "art-63",
+      "Artículo 63. Titulaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-74",
+      "Artículo 74. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-86",
+      "Artículo 86. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-87",
+      "Artículo 87. Funciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-139",
+      "Artículo 139. Licencias y autorizaciones de instalacion"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-152",
+      "Artículo 152. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-153",
+      "Artículo 153. Ámbito organizativo-competicional."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-158",
+      "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-170",
+      "Artículo 170. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-174",
+      "Artículo 174. Obligatoriedad del control del dopaje."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-180",
+      "Artículo 180. Revisión administrativa especial con fórm"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-200",
+      "Artículo 200. Clases de infracciones administrativas."
     ]
   ],
   "federados": [
@@ -23815,6 +24739,90 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-84",
       "Artículo 84. Protección de la salud del deportista."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-20",
+      "Artículo 20. Consideración y tipología de deportistas."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos de los deportistas."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones de los deportistas."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones públicas delegadas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-29",
+      "Artículo 29. Protección sanitaria."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-47",
+      "Artículo 47. Estructura interna y funcionamiento."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-55",
+      "Artículo 55. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-73",
+      "Artículo 73. Clasificación de las competiciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title10",
+      "art-87",
+      "Artículo 87. Aplicación de la legislación estatal."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-12",
+      "Artículo 12. Deportistas del ámbito federado."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de protección a los deportistas fe"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-86",
+      "Artículo 86. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-200",
+      "Artículo 200. Clases de infracciones administrativas."
     ]
   ],
   "federatario": [
@@ -23949,6 +24957,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-29",
+      "Artículo 29. Centro Memoria Democrática y Documentación"
     ]
   ],
   "femenino": [
@@ -25751,6 +26765,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-29",
       "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-69",
+      "Artículo 69. Responsabilidad por daños producidos por e"
     ]
   ],
   "ferrea": [
@@ -29847,6 +30873,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-52",
       "Artículo 52. Limitaciones adicionales relativas a la fe"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-30",
+      "Artículo 30. La actividad agropecuaria."
     ]
   ],
   "ferreteria": [
@@ -33101,6 +34133,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-32",
       "Artículo 32. Requisitos de acceso específicos a los cic"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
     ]
   ],
   "fermentescibles": [
@@ -33591,6 +34629,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-115",
       "Artículo 115. Permisos para la realización de tratamien"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-53",
+      "Artículo 53. Otros permisos."
     ]
   ],
   "ferrosos": [
@@ -35091,6 +36135,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-45",
       "Artículo 45. Fondo de financiación incondicionado para "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title2",
+      "art-11",
+      "Artículo 11. Comisión de Coordinación Interadministrati"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title6",
+      "art-75",
+      "Artículo 75. Mesa Común de Negociación de las Administr"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title6",
+      "art-76",
+      "Artículo 76. Mesa de Negociación de la Administración L"
     ]
   ],
   "federeciones": [
@@ -35483,6 +36551,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho a la cultura y al ocio y promoción"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "feminidad": [

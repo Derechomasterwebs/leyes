@@ -679,6 +679,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-32",
       "Artículo 32. Suministro de información relativa al volu"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-32",
+      "Artículo 32. La gestión forestal."
     ]
   ],
   "rias": [
@@ -4153,6 +4159,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y exclusión."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-120",
+      "Artículo 120. Garantías de los procedimientos disciplin"
     ]
   ],
   "rinones": [
@@ -10587,6 +10599,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-93",
       "Artículo 93. Retribuciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-11",
+      "Artículo 11. Constancia de la vecindad civil."
+    ],
+    [
+      "BOE-A-2015-4617",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rite": [
@@ -11317,6 +11341,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-40",
       "Artículo 40. Funciones de las agrupaciones de voluntari"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-111",
+      "Artículo 111. Habilitaciones federativas."
     ]
   ],
   "rigiendo": [
@@ -11717,6 +11747,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-39",
+      "Artículo 39. Modelo de evaluación."
     ]
   ],
   "riqueza": [
@@ -12749,6 +12785,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-92",
       "Artículo 92. Objetivos."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones."
     ]
   ],
   "rigurosas": [
@@ -13245,6 +13287,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-27",
       "Artículo 27. Medio ambiente y cambio climático."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-32",
+      "Artículo 32. La gestión forestal."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-36",
+      "Artículo 36. Consideraciones generales."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-37",
+      "Artículo 37. Vegetación de cauces y riberas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones de embalse, corrección y encau"
     ]
   ],
   "rio": [
@@ -15313,6 +15385,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-18",
       "Artículo 18. Secreto profesional."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-92",
+      "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-179",
+      "Artículo 179. Procedimiento de instancia."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-183",
+      "Artículo 183. Procedimiento arbitral en vía de recurso."
     ]
   ],
   "ritmos": [
@@ -16925,6 +17015,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-7",
+      "Artículo 7. Cooperativas y economatos."
     ]
   ],
   "rina": [
@@ -19347,6 +19443,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-36",
       "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-24",
+      "Artículo 24. Planes y programas de desarrollo rural."
     ]
   ],
   "rigio": [
@@ -19507,6 +19609,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-36",
       "Artículo 36. Compromiso de no repetición."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-12",
+      "Artículo 12. Deportistas del ámbito federado."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-74",
+      "Artículo 74. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-87",
+      "Artículo 87. Funciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-99",
+      "Artículo 99. Objeto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-135",
+      "Artículo 135. Contenido."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-9",
+      "Artículo 9. El Pleno."
     ]
   ],
   "riojanas": [
@@ -19833,6 +19977,306 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-41",
       "Artículo 41. Concepto de persona interesada."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-5",
+      "Artículo 5. De las administraciones públicas, autonómic"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión Intersectorial del Ejercicio Físi"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-12",
+      "Artículo 12. Deportistas del ámbito federado."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas de protección a los deportistas en"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de protección y apoyo a los deport"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-40",
+      "Artículo 40. Eventos y actividades deportivas ordinaria"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-42",
+      "Artículo 42. Autorizaciones y comunicaciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-43",
+      "Artículo 43. Ámbitos del deporte."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-46",
+      "Artículo 46. La tecnificación deportiva."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-49",
+      "Artículo 49. Las selecciones deportivas de la Comunidad"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-50",
+      "Artículo 50. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-51",
+      "Artículo 51. Los Juegos Deportivos de La Rioja."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-53",
+      "Artículo 53. La actividad deportiva extraescolar en los"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-55",
+      "Artículo 55. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title5",
+      "art-64",
+      "Artículo 64. Colaboración con las federaciones deportiv"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title5",
+      "art-66",
+      "Artículo 66. Investigación en el deporte."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-67",
+      "Artículo 67. Concepto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-70",
+      "Artículo 70. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-72",
+      "Artículo 72. Protección de datos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-83",
+      "Artículo 83. Concepto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-84",
+      "Artículo 84. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-85",
+      "Artículo 85. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-86",
+      "Artículo 86. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-87",
+      "Artículo 87. Funciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-88",
+      "Artículo 88. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-90",
+      "Artículo 90. Instrucciones de contratación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-91",
+      "Artículo 91. Racionalización de servicios."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-92",
+      "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-93",
+      "Artículo 93. Facultades de control sobre las federacion"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-101",
+      "Artículo 101. Concepto de licencia deportiva."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-103",
+      "Artículo 103. Necesidad de licencia."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-106",
+      "Artículo 106. Expedición de licencias."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-110",
+      "Artículo 110. Aptitud física."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-111",
+      "Artículo 111. Habilitaciones federativas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-119",
+      "Artículo 119. Condiciones para la práctica de los asien"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-120",
+      "Artículo 120. Efectos de la inscripción en el Registro "
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-123",
+      "Artículo 123. Protección del nombre."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-132",
+      "Artículo 132. Ámbito."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-134",
+      "Artículo 134. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-145",
+      "Artículo 145. Participación social."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-152",
+      "Artículo 152. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-155",
+      "Artículo 155. Ámbito asociativo."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-160",
+      "Artículo 160. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-161",
+      "Artículo 161. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-162",
+      "Artículo 162. Sanciones por infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-169",
+      "Artículo 169. Reglas para la imposición de sanciones pe"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-174",
+      "Artículo 174. Obligatoriedad del control del dopaje."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "riojana": [
@@ -20321,6 +20765,126 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-32",
       "Artículo 32. Campañas de sensibilización y formación co"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión Intersectorial del Ejercicio Físi"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-12",
+      "Artículo 12. Deportistas del ámbito federado."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de protección y apoyo a los deport"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-37",
+      "Artículo 37. Reconocimiento y calificación de modalidad"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-40",
+      "Artículo 40. Eventos y actividades deportivas ordinaria"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-44",
+      "Artículo 44. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-49",
+      "Artículo 49. Las selecciones deportivas de la Comunidad"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title5",
+      "art-60",
+      "Artículo 60. Escuela Riojana del Deporte."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title5",
+      "art-61",
+      "Artículo 61. Funciones de la Escuela Riojana del Deport"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-74",
+      "Artículo 74. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-83",
+      "Artículo 83. Concepto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-85",
+      "Artículo 85. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-87",
+      "Artículo 87. Funciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-89",
+      "Artículo 89. Del tesorero interventor."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-113",
+      "Artículo 113. Derechos de las personas con licencia fed"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-119",
+      "Artículo 119. Condiciones para la práctica de los asien"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-145",
+      "Artículo 145. Participación social."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-162",
+      "Artículo 162. Sanciones por infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-177",
+      "Artículo 177. Composición."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-9",
+      "Artículo 9. El Pleno."
     ]
   ],
   "riojano": [
@@ -21121,6 +21685,78 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-3",
       "Artículo 3. Creación del Consejo Riojano del Diálogo So"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-12",
+      "Artículo 12. Deportistas del ámbito federado."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de protección y apoyo a los deport"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-110",
+      "Artículo 110. Aptitud física."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-116",
+      "Artículo 116. Aptitud física para la participación en l"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-131",
+      "Artículo 131. Objeto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-132",
+      "Artículo 132. Ámbito."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-133",
+      "Artículo 133. Centro Médico del Deporte."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-134",
+      "Artículo 134. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-135",
+      "Artículo 135. Contenido."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-148",
+      "Artículo 148. Equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-33",
+      "Artículo 33. Colaboración con la Comunidad Autónoma y l"
     ]
   ],
   "rivadedeva": [
@@ -21447,6 +22083,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-33",
       "Artículo 33. Elaboración, ejecución y seguimiento de la"
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title2",
+      "art-19",
+      "Artículo 19. Atribuciones."
     ]
   ],
   "rigidizadas": [
@@ -21725,6 +22367,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "ribadedeva": [

@@ -2621,6 +2621,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-13",
       "Artículo 13. Requisitos de núcleos zoológicos de animal"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-110",
+      "Artículo 110. Parques zoológicos."
     ]
   ],
   "zoologia": [
@@ -4643,6 +4649,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title8",
       "art-34",
       "Artículo 34. Distribución competencial."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title7",
+      "art-55",
+      "Artículo 55. De las enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-58",
+      "Artículo 58. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-64",
+      "Artículo 64. Repoblación y suelta de piezas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "zootecnica": [
@@ -4939,6 +4969,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-55",
       "Artículo 55. Restricción de nuevas explotaciones porcin"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-58",
+      "Artículo 58. De las granjas cinegéticas."
     ]
   ],
   "zootecnico": [
@@ -7554,6 +7590,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
     ],
     [
       "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "

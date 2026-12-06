@@ -8681,6 +8681,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-59",
+      "Artículo 59. Valor de las donaciones computables y cola"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-119",
+      "Artículo 119. Reserva de bienes raíces donados para un "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-123",
+      "Artículo 123. Reversión de los bienes donados."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "donaciones": [
@@ -15705,6 +15735,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-27",
       "Artículo 27. Medidas de acción positiva en la edificaci"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-49",
+      "Artículo 49. Las selecciones deportivas de la Comunidad"
     ]
   ],
   "doctorado": [
@@ -16954,6 +16990,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
     ],
     [
       "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -24287,6 +24329,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-11-2006-de-22-de-dic",
       "Artículo primero. Modificación de la Ley 11/2006, de 22"
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title4",
+      "art-17",
+      "Artículo 17. Régimen jurídico."
     ]
   ],
   "domingo": [
@@ -28939,6 +28987,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de las personas a recibir cuidados"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho del paciente a recibir cuidados pa"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes con respecto a la limitación del e"
     ]
   ],
   "domestico": [
@@ -30527,6 +30599,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-30",
       "Artículo 30. Comunicación con el Consejo Consultivo de "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-2",
+      "Artículo 2. La jurisprudencia."
     ]
   ],
   "documentales": [
@@ -32357,6 +32435,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-16",
       "Artículo 16. Órganos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones de las entidades que forman p"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-73",
+      "Artículo 73. Zonas periféricas de protección."
     ]
   ],
   "documentar": [
@@ -35313,6 +35403,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-11",
       "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho del paciente a recibir cuidados pa"
     ]
   ],
   "domiciliada": [
@@ -39231,6 +39327,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-48",
       "Artículo 48. Contratación previa y supuestos especiales"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
     ]
   ],
   "dotar": [
@@ -41697,6 +41799,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-23",
+      "Artículo 23. Presentación de documentación."
     ]
   ],
   "dolosa": [
@@ -42497,6 +42605,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Sanciones aplicables a otros sujetos."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-35",
+      "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-200",
+      "Artículo 200. Clases de infracciones administrativas."
     ]
   ],
   "dotandola": [
@@ -43603,6 +43723,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-12",
       "Artículo 12. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-36",
+      "Artículo 36. Financiación."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title5",
+      "art-24",
+      "Artículo 24. Régimen económico."
     ]
   ],
   "documenten": [
@@ -46767,6 +46911,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Cantabria 2/2014,"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen de comunicación y estancia."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-49",
+      "Artículo 49. De la cetrería."
     ]
   ],
   "domicilios": [
@@ -47787,6 +47943,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-15",
       "Artículo 15. De la administración socialmente responsab"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title7",
+      "art-114",
+      "Artículo 114. Registros de entrada y salida de document"
     ]
   ],
   "dotado": [
@@ -50153,6 +50315,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-83",
+      "Artículo 83. La saca foral."
     ]
   ],
   "dominada": [
@@ -52815,6 +52983,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-59",
+      "Artículo 59. Valor de las donaciones computables y cola"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-123",
+      "Artículo 123. Reversión de los bienes donados."
     ]
   ],
   "donativo": [
@@ -56915,6 +57095,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "donantes": [
@@ -58425,6 +58611,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-40",
       "Artículo 40. Formación permanente."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-146",
+      "Artículo 146. Otras reglas particulares para el caso de"
     ]
   ],
   "dor": [
@@ -64863,6 +65055,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-93",
       "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento"
     ]
   ],
   "dossier": [
@@ -66857,6 +67055,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-28",
+      "Artículo 28. Revocación o modificación a la muerte del "
     ]
   ],
   "dona": [
@@ -68177,6 +68381,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Junta de Comunidades de "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title8",
+      "art-85",
+      "Artículo 85. Planificación de las acciones de prevenció"
     ]
   ],
   "dominicana": [
@@ -68403,6 +68625,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-46",
+      "Artículo 46. La tecnificación deportiva."
     ]
   ],
   "dolphin": [

@@ -3049,6 +3049,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-10",
+      "Artículo 10. Organización de las Cámaras Oficiales de C"
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title8",
+      "art-47",
+      "Artículo 47. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-73",
+      "Artículo 73. Actas de inspección."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title4",
+      "art-8",
+      "Artículo 8. Organización."
     ]
   ],
   "gozar": [
@@ -8383,6 +8407,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-96",
       "Artículo 96. Actas de inspección."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title1",
+      "art-3",
+      "Artículo 3. Autonomía."
     ]
   ],
   "gocen": [

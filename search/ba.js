@@ -5815,6 +5815,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Presentación."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-57",
+      "Artículo 57. Funciones de la Tesorería."
     ]
   ],
   "baja": [
@@ -7687,6 +7693,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "bano": [
@@ -19775,6 +19793,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-34",
+      "Artículo 34. Estructura territorial."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-186",
+      "Artículo 186. Motivación."
     ]
   ],
   "bajas": [
@@ -23237,6 +23273,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
     ]
   ],
   "bancaria": [
@@ -29447,6 +29495,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-87",
       "Artículo 87. Requisitos de la transformación."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-54",
+      "Artículo 54. Órganos especiales de administración."
     ]
   ],
   "bancarias": [
@@ -32099,6 +32153,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores y directrices de las po"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios de prestación de la asistencia."
     ]
   ],
   "bastantes": [
@@ -32401,6 +32461,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-27",
       "Artículo 27. Agrupaciones para la presentación de solic"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-144",
+      "Artículo 144. Adjudicación de los bienes comunicados."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-145",
+      "Artículo 145. Disolución por muerte de uno de los cónyu"
     ]
   ],
   "baso": [
@@ -33841,6 +33913,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-16",
       "Artículo 16. De las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-14",
+      "Artículo 14. Información sobre planificación."
     ]
   ],
   "bandas": [
@@ -37507,6 +37585,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-29",
       "Artículo 29. Grupos de clasificación y titulación."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-38",
+      "Artículo 38. Grupos y subgrupos de clasificación profes"
     ]
   ],
   "bachillerato": [
@@ -40017,6 +40101,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-29",
       "Artículo 29. Centro de servicios sociales comunitarios."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-45",
+      "Artículo 45. Consejos de barrio."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-38",
+      "Artículo 38. Promoción cultural."
     ]
   ],
   "barrio": [
@@ -40259,6 +40367,66 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-12",
       "Artículo 12. El Alcalde."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title3",
+      "art-17",
+      "Artículo 17. Instrumentos participativos."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias del Alcalde."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-40",
+      "Artículo 40. Concejales de Área."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos complementarios."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-45",
+      "Artículo 45. Consejos de barrio."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-46",
+      "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-47",
+      "Artículo 47. Organización."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title7",
+      "art-114",
+      "Artículo 114. Registros de entrada y salida de document"
     ]
   ],
   "balear": [
@@ -41397,6 +41565,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-12",
       "Artículo 12. El Alcalde."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title7",
+      "art-105",
+      "Artículo 105. Publicación de disposiciones de carácter "
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-124",
+      "Artículo 124. Actos nulos."
     ]
   ],
   "bastar": [
@@ -42523,6 +42703,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-37",
       "Artículo 37. Ámbito."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-19",
+      "Artículo 19. Ejecución de los programas de actividad fí"
     ]
   ],
   "baile": [
@@ -43241,6 +43427,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimientos negociados."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-30",
+      "Artículo 30. Concepto y clasificación."
     ]
   ],
   "bateas": [
@@ -43719,6 +43911,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "barracas": [
@@ -43867,6 +44065,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-52",
       "Artículo 52. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-29",
+      "Artículo 29. Del libro de registro de las batidas reali"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
     ]
   ],
   "bastando": [
@@ -45927,6 +46155,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "barata": [
@@ -46699,6 +46933,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "basar": [
@@ -50725,6 +50965,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-297",
       "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "bastida": [
@@ -51611,6 +51857,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-54",
       "Artículo 54. Observatorio de la Infancia y la Adolescen"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-21",
+      "Artículo 21. Análisis de la demanda y del grado de sati"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-24",
+      "Artículo 24. Barómetro de la calidad."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-25",
+      "Artículo 25. Oficina de defensa de las personas usuaria"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title6",
+      "art-52",
+      "Artículo 52. Observatorio sobre Drogas y adicción a las"
     ]
   ],
   "barandillas": [
@@ -53083,6 +53353,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
     ]
   ],
   "barias": [
@@ -53791,6 +54067,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-127",
       "Artículo 127. Porcentajes de pérdidas admisibles."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-29",
+      "Artículo 29. Del libro de registro de las batidas reali"
     ]
   ],
   "bacteriologico": [
@@ -55293,6 +55575,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-64",
       "Artículo 64. Bastanteos."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-55",
+      "Artículo 55. Funciones de la Secretaría General."
     ]
   ],
   "bastanteos": [
@@ -55575,6 +55863,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "balling": [
@@ -56709,6 +57003,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-29",
+      "Artículo 29. Del libro de registro de las batidas reali"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title4",
+      "art-33",
+      "Artículo 33. Excepción a la exigencia de licencia de ca"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
     ]
   ],
   "bario": [
@@ -56871,6 +57207,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "bagaje": [
@@ -57009,6 +57351,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "bai": [
@@ -57107,6 +57455,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "barrika": [
@@ -57521,6 +57875,40 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ]
+  ],
+  "bastaren": [
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-144",
+      "Artículo 144. Adjudicación de los bienes comunicados."
+    ]
+  ],
+  "babia": [
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ]
 };

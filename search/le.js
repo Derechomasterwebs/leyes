@@ -631,6 +631,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-28",
       "Artículo 28. Principios de actuación y funcionamiento."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-41",
+      "Artículo 41. Actuación de la Administración pública en "
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "lecho": [
@@ -20711,6 +20723,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-17",
+      "Artículo 17. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-66",
+      "Artículo 66. Potestades y competencias de las Áreas met"
     ]
   ],
   "legitimacion": [
@@ -26009,6 +26033,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-15",
+      "Artículo 15. Información de relevancia jurídica."
     ]
   ],
   "legislador": [
@@ -27719,6 +27749,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Dictámenes de carácter preceptivo."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico."
     ]
   ],
   "legados": [
@@ -31275,6 +31311,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Trámite de admisión."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-14",
+      "Artículo 14. Información sobre planificación."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de funcionamiento del Consejo de l"
     ]
   ],
   "legitimos": [
@@ -32913,6 +32967,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-65",
+      "Artículo 65. Tenencia de ejemplares vivos de especies d"
     ]
   ],
   "leve": [
@@ -35993,6 +36053,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-51",
       "Artículo 51. Constitución, reconocimiento e inscripción"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-154",
+      "Artículo 154. Resoluciones."
     ]
   ],
   "lenas": [
@@ -37047,6 +37113,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-120",
       "Artículo 120. Los liquidadores."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
     ]
   ],
   "leyendas": [
@@ -38901,6 +38973,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-223",
       "Artículo 223. Límites de la legalización."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
     ]
   ],
   "levantaran": [
@@ -39203,6 +39281,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
     ]
   ],
   "letrada": [
@@ -45899,6 +45983,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-39",
       "Artículo 39. Educación."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-15",
+      "Artículo 15. Actividad física y deporte en edad escolar"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-33",
+      "Artículo 33. Instalaciones deportivas en centros públic"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-38",
+      "Artículo 38. Aplicación de la normativa de instalacione"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-13",
+      "Artículo 13. Deportistas en edad escolar."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-53",
+      "Artículo 53. La actividad deportiva extraescolar en los"
     ]
   ],
   "lesionan": [
@@ -45949,6 +46063,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-121",
       "Artículo 121. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-21",
+      "Artículo 21. Denegación de la licencia comercial."
     ]
   ],
   "levantadas": [
@@ -46839,6 +46959,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-89",
       "Artículo 89. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title11",
+      "art-104",
+      "Artículo 104. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-195",
+      "Artículo 195. Procedimiento sancionador."
     ]
   ],
   "legalizada": [
@@ -46961,6 +47093,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-43",
       "Artículo 43. Cuota."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-119",
+      "Artículo 119. Condiciones para la práctica de los asien"
     ]
   ],
   "leerse": [
@@ -47791,6 +47929,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-47",
       "Artículo 47. Incoación de procedimiento."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-21",
+      "Artículo 21. De la suspensión de la actividad cinegétic"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-72",
+      "Artículo 72. Facultades inspectoras."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-73",
+      "Artículo 73. Actas de inspección."
     ]
   ],
   "legatarios": [
@@ -48273,6 +48429,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-21",
+      "Artículo 21. Gastos de la sucesión y beneficio de separ"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
     ]
   ],
   "leasing": [
@@ -49105,6 +49273,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Gestión del sistema de préstamo."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-16",
+      "Artículo 16. Incentivos al personal docente participant"
     ]
   ],
   "lechos": [
@@ -49251,6 +49425,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-35",
       "Artículo 35. Proyecto y memoria de intervención."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación del suelo."
     ]
   ],
   "levantarla": [
@@ -51485,6 +51665,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-96",
+      "Artículo 96. Excepciones al régimen general de protecci"
     ]
   ],
   "lento": [
@@ -52049,6 +52235,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title4",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title5",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen económico."
     ]
   ],
   "legitiman": [
@@ -52629,6 +52833,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación de la Ley de Cantabria 7/2002"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención sanitaria a mujeres lesbianas y b"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-21",
+      "Artículo 21. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-38",
+      "Artículo 38. Evaluación de impacto sobre orientación se"
     ]
   ],
   "legatario": [
@@ -53321,6 +53573,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-14",
       "Artículo 14. Transmisión de títulos habilitantes."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-19",
+      "Artículo 19. Sucesión universal y particular."
     ]
   ],
   "leidas": [
@@ -57231,6 +57489,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
     ]
   ],
   "lena": [
@@ -58613,6 +58877,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-51",
+      "Artículo 51. Apartamiento y preterición de legitimarios"
     ]
   ],
   "letristas": [
@@ -59117,6 +59387,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Acceso a la información."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-21",
+      "Artículo 21. De la suspensión de la actividad cinegétic"
     ]
   ],
   "lema": [
@@ -60867,6 +61143,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-32",
       "Artículo 32. Entrega de los envíos postales. Normas gen"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-23",
+      "Artículo 23. Testamento en peligro de muerte o «hilburu"
     ]
   ],
   "lean": [
@@ -62311,6 +62593,66 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-47",
+      "Artículo 47. Los legitimarios."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-48",
+      "Artículo 48. La legítima."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-50",
+      "Artículo 50. Sustitución y representación de los legiti"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-51",
+      "Artículo 51. Apartamiento y preterición de legitimarios"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-55",
+      "Artículo 55. Extinción de la legítima viudal o del miem"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-59",
+      "Artículo 59. Valor de las donaciones computables y cola"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-89",
+      "Artículo 89. Libertad de testar en el valle de Ayala."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-93",
+      "Artículo 93. Ejercicio del usufructo poderoso."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-114",
+      "Artículo 114. Cónyuge viudo o miembro superviviente de "
     ]
   ],
   "legarse": [
@@ -62555,6 +62897,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-47",
+      "Artículo 47. Los legitimarios."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-48",
+      "Artículo 48. La legítima."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-70",
+      "Artículo 70. Troncalidad y sucesión forzosa."
     ]
   ],
   "legarla": [
@@ -63291,6 +63651,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14",
       "Artículo 14. Libro y bibliotecas."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-29",
+      "Artículo 29. Las bibliotecas escolares."
     ]
   ],
   "leishmaniosis": [
@@ -63362,6 +63728,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
     ],
     [
       "BOE-A-2017-9487",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento de la condición de perro de "
@@ -63803,6 +64175,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-99",
       "Artículo 99. Régimen de los valores representativos de "
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title7",
+      "art-106",
+      "Artículo 106. Entrada en vigor de normas reglamentarias"
     ]
   ],
   "leg": [
@@ -64035,6 +64413,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-19",
       "Artículo 19. Medidas urgentes."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-9",
+      "Artículo 9. Información sobre el patrimonio natural."
     ]
   ],
   "leoneses": [
@@ -64757,6 +65141,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "lerma": [
@@ -65021,6 +65411,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "legislen": [
@@ -65241,6 +65643,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-29",
       "Artículo 29. Universidad."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención a víctimas de violencia por homofo"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-23",
+      "Artículo 23. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-24",
+      "Artículo 24. Universidad."
     ]
   ],
   "lesionarse": [
@@ -65316,6 +65742,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
     ],
     [
       "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
       "title1",
       "art-3",
       "Artículo 3. Principios."
@@ -66013,6 +66445,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-30",
+      "Artículo 30. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-49",
+      "Artículo 49. Graduación de las sanciones."
     ]
   ],
   "lentejuela": [
@@ -66307,6 +66751,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-28",
       "Artículo 28. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-23",
+      "Artículo 23. Protocolo de prevención de comportamientos"
     ]
   ],
   "leonado": [

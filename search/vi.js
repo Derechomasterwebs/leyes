@@ -25571,6 +25571,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-31",
+      "Artículo 31. Ejercicio profesional de actividades vincu"
     ]
   ],
   "virtuales": [
@@ -28939,6 +28945,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-22",
       "Artículo 22. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-51",
+      "Artículo 51. Apartamiento y preterición de legitimarios"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-102",
+      "Artículo 102. Planes de manejo."
     ]
   ],
   "viceversa": [
@@ -29793,6 +29817,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title8",
+      "art-112",
+      "Artículo 112. Promoción interna cruzada."
     ]
   ],
   "vinculos": [
@@ -50563,6 +50593,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-13",
       "Artículo 13. Informe y evaluación anual de publicidad y"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-99",
+      "Artículo 99. Convocatorias."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-150",
+      "Artículo 150. Ejercicio de la potestad disciplinaria."
     ]
   ],
   "viviendas": [
@@ -54509,6 +54551,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-72",
+      "Artículo 72. Adquisición preferente de los bienes tronc"
     ]
   ],
   "viniendo": [
@@ -55259,6 +55307,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-36",
       "Artículo 36. Beneficios de los deportistas de alto nive"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-53",
+      "Artículo 53. Conmutación del usufructo viudal o del mie"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-85",
+      "Artículo 85. Ejercicio de los derechos de adquisición p"
     ]
   ],
   "vincula": [
@@ -61057,6 +61117,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación de la Ley 7/2014, de 23 de di"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-17",
+      "Artículo 17. Grandes superficies comerciales."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-21",
+      "Artículo 21. Denegación de la licencia comercial."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-3",
+      "Artículo 3. Sectores de interés concurrente."
     ]
   ],
   "visitas": [
@@ -63687,6 +63765,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-25",
       "Artículo 25. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-9677",
+      "title1",
+      "art-7",
+      "Artículo 7. Acuerdos."
     ]
   ],
   "vivas": [
@@ -64301,6 +64385,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Portadores del patrimonio cultural inmateri"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-63",
+      "Artículo 63. Importación y exportación de piezas de caz"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
     ]
   ],
   "viaductos": [
@@ -74595,6 +74703,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Deberes de las personas espectadoras y usua"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title6",
+      "art-74",
+      "Artículo 74. Normativa básica de construcción y funcion"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title10",
+      "art-86",
+      "Artículo 86. Medidas de prevención, control y represión"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-52",
+      "Artículo 52. Las campañas de promoción deportiva."
     ]
   ],
   "viven": [
@@ -76623,6 +76767,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-45",
+      "Artículo 45. Inspección de comercio."
     ]
   ],
   "vicio": [
@@ -77827,6 +77977,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
     ]
   ],
   "vinieren": [
@@ -77901,6 +78057,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-80",
       "Artículo 80. Contenido."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-12",
+      "Artículo 12. Asistencia y cooperación de los Cabildos i"
     ]
   ],
   "vigesimo": [
@@ -78647,6 +78809,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-20",
+      "Artículo 20. Anticipos de las subvenciones para gastos "
     ]
   ],
   "vinculaciones": [
@@ -78931,6 +79099,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto y clases de personal empleado púb"
     ]
   ],
   "vinculandose": [
@@ -80507,6 +80681,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "violentos": [
@@ -81205,6 +81385,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-45",
       "Artículo 45. Vigilancia policial."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-94",
+      "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones."
     ]
   ],
   "virus": [
@@ -85851,6 +86043,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-13",
       "Artículo 13. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-8",
+      "Artículo 8. Del acceso y el tránsito por el medio natur"
     ]
   ],
   "videos": [
@@ -87019,6 +87217,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-49",
+      "Artículo 49. Graduación de las sanciones."
     ]
   ],
   "visibilizando": [
@@ -87707,6 +87917,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-45",
       "Artículo 45. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-41",
+      "Artículo 41. Disposiciones generales."
     ]
   ],
   "viera": [
@@ -89855,6 +90077,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-11",
       "Artículo 11. Cambio de vivienda."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-107",
+      "Artículo 107. Pacto de comunidad."
     ]
   ],
   "videollamada": [
@@ -90645,6 +90873,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-76",
+      "Artículo 76. Llamamiento previo a la enajenación."
     ]
   ],
   "viernes": [
@@ -91553,6 +91787,138 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-33",
+      "Artículo 33. Límites del poder testatorio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-37",
+      "Artículo 37. Representante y administración de la heren"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-41",
+      "Artículo 41. Plazo del ejercicio del poder testatorio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-47",
+      "Artículo 47. Los legitimarios."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-52",
+      "Artículo 52. La legítima del cónyuge viudo o miembro su"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-53",
+      "Artículo 53. Conmutación del usufructo viudal o del mie"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-54",
+      "Artículo 54. Derecho de habitación del cónyuge o miembr"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-55",
+      "Artículo 55. Extinción de la legítima viudal o del miem"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-56",
+      "Artículo 56. Intangibilidad de la legítima."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-57",
+      "Artículo 57. Usufructo universal del cónyuge viudo o mi"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-70",
+      "Artículo 70. Troncalidad y sucesión forzosa."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-111",
+      "Artículo 111. Sucesión legal de los bienes troncales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-112",
+      "Artículo 112. Sucesión legal de los bienes no troncales"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-114",
+      "Artículo 114. Cónyuge viudo o miembro superviviente de "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-120",
+      "Artículo 120. Reserva a favor de los hijos del cónyuge "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-140",
+      "Artículo 140. Disolución por muerte de uno de los cónyu"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-141",
+      "Artículo 141. Disolución por muerte de uno de los cónyu"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-142",
+      "Artículo 142. Autoadjudicación de bienes por el cónyuge"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-143",
+      "Artículo 143. Aceptación de herencias por los sucesores"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-144",
+      "Artículo 144. Adjudicación de los bienes comunicados."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-146",
+      "Artículo 146. Otras reglas particulares para el caso de"
     ]
   ],
   "viuda": [
@@ -97147,6 +97513,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-19",
       "Artículo 19. Campañas de prevención de enfermedades de "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-14",
+      "Artículo 14. Campañas de prevención de enfermedades de "
     ]
   ],
   "visor": [
@@ -98547,6 +98919,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-27",
       "Artículo 27. Reconocimiento del trabajo de las mujeres."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-28",
+      "Artículo 28. Promoción de una cultura inclusiva."
     ]
   ],
   "viesen": [
@@ -99053,6 +99437,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17. Deberes de las personas usuarias."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de actuación."
     ]
   ],
   "visitara": [
@@ -106859,6 +107249,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-64",
       "Artículo 64. Presupuesto general del Colegio."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "vilanova": [
@@ -107631,6 +108027,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Organización comarcal. Órganos."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "vilafranca": [
@@ -108999,6 +109401,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-39",
       "Artículo 39. Protección del consumidor y usuario."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Administración autonómic"
     ]
   ],
   "violando": [
@@ -109353,6 +109761,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "viviere": [
@@ -109373,6 +109793,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-41",
+      "Artículo 41. Plazo del ejercicio del poder testatorio."
     ]
   ],
   "violar": [
@@ -111373,6 +111799,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Vigilantes de Carreteras. Encuadramiento en"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title10",
+      "art-75",
+      "Artículo 75. De la guardería en materia de caza."
     ]
   ],
   "virtudes": [
@@ -112321,6 +112753,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-452-6",
       "Artículo 452-6. Extinción de la cuarta viudal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-53",
+      "Artículo 53. Conmutación del usufructo viudal o del mie"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-55",
+      "Artículo 55. Extinción de la legítima viudal o del miem"
     ]
   ],
   "victimizar": [
@@ -112461,6 +112905,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-115",
+      "Artículo 115. Ascendientes."
     ]
   ],
   "viudez": [
@@ -113175,6 +113625,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-65",
+      "Artículo 65. Villas, ciudad y troncalidad."
     ]
   ],
   "virica": [
@@ -116177,6 +116639,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "vitamina": [
@@ -116253,6 +116721,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4033",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "viticultura": [
@@ -119051,6 +119525,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-36",
       "Artículo 36. Anticipos de subvenciones."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-20",
+      "Artículo 20. Anticipos de las subvenciones para gastos "
     ]
   ],
   "vigesimoprimero": [
@@ -119059,6 +119539,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-36",
       "Artículo 36. Anticipos de subvenciones."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-20",
+      "Artículo 20. Anticipos de las subvenciones para gastos "
     ]
   ],
   "vigesimonoveno": [
@@ -119177,6 +119663,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ]
+  ],
+  "visitarles": [
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen de comunicación y estancia."
+    ]
+  ],
+  "vizcaina": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-68",
+      "Artículo 68. Nacimiento y extinción de la troncalidad."
     ]
   ]
 };

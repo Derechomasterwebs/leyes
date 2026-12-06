@@ -3003,6 +3003,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-18",
       "Artículo 18. Objeto y datos del Registro."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "bloqueo": [
@@ -5223,6 +5229,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-27",
       "Artículo 27. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "blandas": [
@@ -5383,6 +5395,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-47",
       "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "bloquearan": [
@@ -5983,6 +6001,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-50",
       "Artículo 50. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-92",
+      "Artículo 92. Obligaciones de buen gobierno."
     ]
   ],
   "blindado": [

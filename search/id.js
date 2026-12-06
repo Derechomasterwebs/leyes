@@ -15147,6 +15147,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-66",
       "Artículo 66. Emprendimiento e innovación social."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del Sistema Público de "
     ]
   ],
   "identificarse": [
@@ -19627,6 +19633,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Acciones y medidas."
+    ],
+    [
+      "BOE-A-2015-6128",
+      "title2",
+      "art-7",
+      "Artículo 7. Deberes."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-30",
+      "Artículo 30. Sigilo profesional e identificación en las"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-42",
+      "Artículo 42. Definición, contenido y aprobación."
     ]
   ],
   "idoneo": [
@@ -23863,6 +23887,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas generales."
     ]
   ],
   "idiomas": [
@@ -25079,6 +25109,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "identidades": [
@@ -26001,6 +26037,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Registro electrónico de comunicaciones de l"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-125",
+      "Artículo 125. Infracciones leves."
     ]
   ],
   "identificador": [
@@ -27277,6 +27325,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-58",
       "Artículo 58. Asignación presupuestaria y gestión orient"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-72",
+      "Artículo 72. Protección de datos."
     ]
   ],
   "ida": [
@@ -29553,6 +29607,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-39",
+      "Artículo 39. Naturaleza y organización."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "identificandose": [
@@ -30543,6 +30609,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-26",
       "Artículo 26. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho del paciente a recibir cuidados pa"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title5",
+      "art-12",
+      "Artículo 12. Atribución del uso de la vivienda y del aj"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-49",
+      "Artículo 49. Jornadas especiales."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-73",
+      "Artículo 73. Derecho a la protección eficaz en materia "
     ]
   ],
   "ideales": [
@@ -31273,6 +31363,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Cuentas Abiertas."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-35",
+      "Artículo 35. Documentación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Administración autonómic"
     ]
   ],
   "identification": [
@@ -32475,6 +32583,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la confidencialidad"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-49",
+      "Artículo 49. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del Sistema Público de "
     ]
   ],
   "identificarlas": [
@@ -33345,6 +33489,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-15",
+      "Artículo 15. Medios de participación juvenil."
     ]
   ],
   "ideologicos": [
@@ -33413,6 +33563,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-35-bis",
       "Artículo 35 bis. Declaración de reconocimiento y repara"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "ideduero": [

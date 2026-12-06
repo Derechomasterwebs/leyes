@@ -8455,6 +8455,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "localizara": [
@@ -12615,6 +12621,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "localizados": [
@@ -14461,6 +14503,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-26",
       "Artículo 26. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Comunidad Autónoma."
     ]
   ],
   "logren": [
@@ -16737,6 +16785,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Localización, exhumación e identificación."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-32",
+      "Artículo 32. Funciones."
     ]
   ],
   "lograre": [
@@ -17457,6 +17511,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-28",
       "Artículo 28. Atención Primaria."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones de embalse, corrección y encau"
     ]
   ],
   "logros": [
@@ -18031,6 +18091,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Compatibilidad."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-52",
+      "Artículo 52. Las campañas de promoción deportiva."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-56",
+      "Artículo 56. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-57",
+      "Artículo 57. Actividades asociadas a la locomoción."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-144",
+      "Artículo 144. Contenido."
     ]
   ],
   "localizado": [
@@ -18333,6 +18417,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones en el ámbito educativo."
     ]
   ],
   "longitud": [
@@ -19321,6 +19411,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-23",
       "Artículo 23. Transparencia, rendición de cuentas y eval"
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title6",
+      "art-28",
+      "Artículo 28. Fiscalización."
     ]
   ],
   "lograse": [
@@ -19371,6 +19467,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-28",
       "Artículo 28. Órganos de gobierno en funciones."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title5",
+      "art-34",
+      "Artículo 34. Órganos de gobierno en funciones."
     ]
   ],
   "localice": [
@@ -20697,6 +20799,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos de la persona mediadora."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-18",
+      "Artículo 18. Información sobre subvenciones."
     ]
   ],
   "longevidad": [
@@ -20765,6 +20879,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas generales."
     ]
   ],
   "lon": [
@@ -22661,6 +22781,270 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-49",
       "Artículo 49. Modificación de la Ley 5/2006, de 2 de may"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title1",
+      "art-2",
+      "Artículo 2. Símbolos."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title1",
+      "art-3",
+      "Artículo 3. Autonomía."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-5",
+      "Artículo 5. Organización como municipio de gran poblaci"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidad metropolitana."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-7",
+      "Artículo 7. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de la Capitalidad."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Consejo de la Capitalidad."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de funcionamiento del Consejo de l"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consejo de la Capitalidad."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisión Ejecutiva del Consejo de la Capit"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-14",
+      "Artículo 14. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias propias de la capital."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias atribuidas por la Comunidad A"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-17",
+      "Artículo 17. Delegación de competencias y encomienda de"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-18",
+      "Artículo 18. Ordenación del territorio."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-19",
+      "Artículo 19. Urbanismo."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-20",
+      "Artículo 20. Colaboración con la Comunidad Autónoma par"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias en materia de vivienda."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-22",
+      "Artículo 22. Colaboración con la Comunidad Autónoma en "
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-23",
+      "Artículo 23. Promoción de infraestructuras."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-24",
+      "Artículo 24. Grandes infraestructuras."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-25",
+      "Artículo 25. Transporte de viajeros urbano y metropolit"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-26",
+      "Artículo 26. Formación para el empleo."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-27",
+      "Artículo 27. Pactos locales por el empleo."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-28",
+      "Artículo 28. Políticas medioambientales del municipio."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas específicas para la mejora del med"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-31",
+      "Artículo 31. Colaboración con la Comunidad Autónoma en "
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-32",
+      "Artículo 32. Competencias en materia de servicios socia"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-33",
+      "Artículo 33. Colaboración con la Comunidad Autónoma y l"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-34",
+      "Artículo 34. Competencias en materia de educación."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-35",
+      "Artículo 35. Colaboración con la Comunidad Autónoma en "
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-36",
+      "Artículo 36. Protección civil."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-37",
+      "Artículo 37. Extinción de incendios y salvamentos."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-40",
+      "Artículo 40. Protección del patrimonio cultural, histór"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-41",
+      "Artículo 41. Informe en las ocupaciones de propiedad pr"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-42",
+      "Artículo 42. Promoción del turismo."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-43",
+      "Artículo 43. Colaboración con la Comunidad Autónoma en "
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-44",
+      "Artículo 44. Comercio."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title4",
+      "art-45",
+      "Artículo 45. Recursos de la Hacienda municipal."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title4",
+      "art-46",
+      "Artículo 46. Financiación de la capitalidad."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title4",
+      "art-47",
+      "Artículo 47. Garantía de suficiencia financiera."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento electoral."
     ]
   ],
   "longitudes": [
@@ -23073,6 +23457,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "locomotores": [
@@ -23591,6 +23981,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-58",
       "Artículo 58. Modificación de la Ley 5/2011, de 26 de di"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title7",
+      "art-41",
+      "Artículo 41. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title8",
+      "art-81",
+      "Artículo 81. Programas de tecnificación deportiva y ser"
     ]
   ],
   "loteria": [
@@ -24923,6 +25331,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "lodon": [
@@ -26701,6 +27115,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-63",
       "Artículo 63. Sanciones aplicables a otras personas por "
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-8",
+      "Artículo 8. Otros sujetos obligados."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-13",
+      "Artículo 13. Transparencia política."
     ]
   ],
   "lobistas": [
@@ -26751,6 +27177,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-63",
       "Artículo 63. Sanciones aplicables a otras personas por "
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-8",
+      "Artículo 8. Otros sujetos obligados."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-13",
+      "Artículo 13. Transparencia política."
     ]
   ],
   "lobista": [

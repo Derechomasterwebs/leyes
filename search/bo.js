@@ -10969,6 +10969,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-30",
+      "Artículo 30. Causas de inadmisión."
     ]
   ],
   "borrara": [
@@ -13183,6 +13189,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-131",
+      "Artículo 131. Objeto."
     ]
   ],
   "bocas": [
@@ -17511,6 +17523,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-49",
       "Artículo 49. Actuaciones en materia de fomento vinícola"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-22",
+      "Artículo 22. Limitaciones a la promoción de bebidas alc"
     ]
   ],
   "bolsos": [
@@ -18773,6 +18791,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios y fines de las enseñanzas artíst"
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-21",
+      "Artículo 21. Adaptación de los requisitos de titulación"
     ]
   ],
   "bonito": [
@@ -21485,6 +21509,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-33",
       "Artículo 33. Cierre de botiquines farmacéuticos."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-41",
+      "Artículo 41. Información en instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-134",
+      "Artículo 134. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-148",
+      "Artículo 148. Equipamientos deportivos."
     ]
   ],
   "borrado": [
@@ -24301,6 +24343,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-7",
       "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-22",
+      "Artículo 22. Plan Director de Transportes de la Región "
     ]
   ],
   "boligrafos": [

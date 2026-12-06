@@ -8629,6 +8629,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "ull": [
@@ -8691,6 +8697,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-201",
       "Artículo 201. Sanciones en materia de producción integr"
+    ],
+    [
+      "BOE-A-2015-9677",
+      "title1",
+      "art-12",
+      "Artículo 12. Sanciones."
     ]
   ],
   "ultracondensadores": [

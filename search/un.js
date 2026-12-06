@@ -14939,6 +14939,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios del control económico interno."
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title5",
+      "art-23",
+      "Artículo 23. Presupuestos y cuentas."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-41",
+      "Artículo 41. Transparencia."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title4",
+      "art-38",
+      "Artículo 38. Presupuestos y transparencia."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title6",
+      "art-38",
+      "Artículo 38. Contabilidad y transparencia."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title4",
+      "art-19",
+      "Artículo 19. Ejercicio del voto."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title5",
+      "art-26",
+      "Artículo 26. Contabilidad."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title6",
+      "art-29",
+      "Artículo 29. Contabilidad."
     ]
   ],
   "unilateral": [
@@ -19639,6 +19681,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-7",
       "Artículo 7. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-81",
+      "Artículo 81. Enajenación a terceros no tronqueros."
     ]
   ],
   "unidas": [
@@ -22219,6 +22267,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-38",
+      "Artículo 38. Estatuto general de las personas usuarias:"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-45",
+      "Artículo 45. Pliegos para la contratación del servicio."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-53",
+      "Artículo 53. Prerrogativas y derechos de la Administrac"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos."
     ]
   ],
   "unificacion": [
@@ -23091,6 +23175,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title2",
+      "art-11",
+      "Artículo 11. Comisión de Coordinación Interadministrati"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-40",
+      "Artículo 40. Especialidades."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-17",
+      "Artículo 17. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento para la aprobación de Conven"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-51",
+      "Artículo 51. Coherencia y coordinación de los instrumen"
     ]
   ],
   "unitario": [
@@ -26913,6 +27027,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos de la titularidad compartida."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-17",
+      "Artículo 17. Beneficiarias de las subvenciones para gas"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-32",
+      "Artículo 32. Beneficiarias de las subvenciones para gas"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title3",
+      "art-42",
+      "Artículo 42. Requisitos para ser beneficiarias de las s"
     ]
   ],
   "unido": [
@@ -27611,6 +27743,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-136",
+      "Artículo 136. Conceptos básicos."
     ]
   ],
   "unipersonales": [
@@ -34019,6 +34157,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-19",
+      "Artículo 19. Sucesión universal y particular."
     ]
   ],
   "uniran": [
@@ -36705,6 +36849,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10. Otorgamiento de licencias de taxi y de aut"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-2",
+      "Artículo 2. La jurisprudencia."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title5",
+      "art-28",
+      "Artículo 28. Junta Electoral."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title2",
+      "art-7",
+      "Artículo 7. Uso de medios electrónicos, informáticos y "
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title5",
+      "art-23",
+      "Artículo 23. La Junta Electoral."
     ]
   ],
   "unira": [
@@ -38059,6 +38227,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-64",
+      "Artículo 64. Los bienes raíces."
     ]
   ],
   "unificadas": [
@@ -40295,6 +40469,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-61",
       "Artículo 61. Información a la Asamblea Regional."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "unifilar": [
@@ -42725,6 +42905,22 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "unha": [
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ]
+  ],
+  "unideportivas": [
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-14",
+      "Artículo 14. Integración e inclusión de la actividad fí"
     ]
   ]
 };

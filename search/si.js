@@ -17259,6 +17259,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-50",
       "Artículo 50. Promoción del turismo LGTBI y apoyo a fech"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de control de la venta, suministro"
     ]
   ],
   "significar": [
@@ -17983,6 +17995,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Bienestar animal en el medio audiovisual."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-153",
+      "Artículo 153. Faltas graves."
     ]
   ],
   "signos": [
@@ -21071,6 +21089,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley de Cantabria 2/2008"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "sitio": [
@@ -34987,6 +35011,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto de personal directivo profesional"
     ]
   ],
   "similar": [
@@ -37383,6 +37413,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Lugar de publicación."
+    ],
+    [
+      "BOE-A-2015-4617",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sigilo": [
@@ -38521,6 +38557,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-44",
       "Artículo 44. Estructura y organización."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-30",
+      "Artículo 30. Ventas promocionales."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-88",
+      "Artículo 88. Órganos de gobierno y representación."
     ]
   ],
   "singularmente": [
@@ -41799,6 +41847,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Creación de Cuerpos de policía local."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-73",
+      "Artículo 73. Derecho a la protección eficaz en materia "
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-45",
+      "Artículo 45. Modificación de puntos de alta siniestrali"
     ]
   ],
   "significativas": [
@@ -44819,6 +44879,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-37",
       "Artículo 37. Modificación de la ley 6/2004, de 28 de di"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Interdepartamental de Información "
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "siendole": [
@@ -45295,6 +45367,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-40",
       "Artículo 40. Contratación."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-5",
+      "Artículo 5. Organización como municipio de gran poblaci"
     ]
   ],
   "similares": [
@@ -47887,6 +47965,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Los ayuntamientos."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-54",
+      "Artículo 54. Régimen económico."
     ]
   ],
   "situa": [
@@ -52339,6 +52423,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-63",
       "Artículo 63. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "signatario": [
@@ -53291,6 +53381,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-26",
+      "Artículo 26. Concepto, naturaleza y régimen jurídico."
     ]
   ],
   "simple": [
@@ -67921,6 +68017,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-50",
       "Artículo 50. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-120",
+      "Artículo 120. Remoción de los funcionarios que hayan ob"
     ]
   ],
   "siga": [
@@ -69641,6 +69743,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title2",
+      "art-7",
+      "Artículo 7. Uso de medios electrónicos, informáticos y "
     ]
   ],
   "signifiquen": [
@@ -69799,6 +69907,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-35",
       "Artículo 35. Comisión para el Impulso de la Actividad E"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-31",
+      "Artículo 31. Ventas a pérdida."
     ]
   ],
   "sistemicos": [
@@ -70497,6 +70611,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title28",
       "art-90",
       "Artículo 90. Creación de la Autoridad de Transporte Met"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-8",
+      "Artículo 8. Reconocimiento de modalidades deportivas."
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title1",
+      "art-4",
+      "Artículo 4. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-7",
+      "Artículo 7. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-71",
+      "Artículo 71. Protección del nombre, símbolos y emblemas"
     ]
   ],
   "siembra": [
@@ -71141,6 +71279,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-64",
+      "Artículo 64. Los bienes raíces."
     ]
   ],
   "sillas": [
@@ -72565,6 +72709,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Mejora de la coordinación del Sistema Estad"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-39",
+      "Artículo 39. Naturaleza y organización."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho al deporte e interés general de la "
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title1",
+      "art-1",
+      "Artículo 1. Nombramiento y cese."
     ]
   ],
   "simbologia": [
@@ -74283,6 +74451,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-62",
+      "Artículo 62. La troncalidad."
     ]
   ],
   "sirvieren": [
@@ -74515,6 +74689,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "singularizados": [
@@ -74877,6 +75063,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-53",
       "Artículo 53. El concurso."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-16",
+      "Artículo 16. Nombramiento de personal funcionario inter"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-115",
+      "Artículo 115. Concurso de provisión de puestos de traba"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-117",
+      "Artículo 117. Méritos valorables."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-128",
+      "Artículo 128. Adscripción provisional."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-60",
+      "Artículo 60. Organización de Unidades administrativas."
     ]
   ],
   "singularizada": [
@@ -76341,6 +76557,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley de Cantabria 2/2008"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de las competiciones deportivas of"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-32",
+      "Artículo 32. Licencias federativas e inscripción de clu"
     ]
   ],
   "simplificada": [
@@ -78595,6 +78823,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-9-2010-de-23-de-diciem",
       "Artículo único. Modificación de la Ley 9/2010, de 23 de"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title10",
+      "art-144",
+      "Artículo 144. Excedencia forzosa."
     ]
   ],
   "significa": [
@@ -79577,6 +79811,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
     ]
   ],
   "sistemica": [
@@ -80649,6 +80895,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-24",
       "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-25",
+      "Artículo 25. Oficina de defensa de las personas usuaria"
     ]
   ],
   "simplificara": [
@@ -81013,6 +81265,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-566-12",
       "Artículo 566-12. Modificaciones de las fincas y extinci"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title2",
+      "art-14",
+      "Artículo 14. La servidumbre de paso."
     ]
   ],
   "sinteticas": [
@@ -81641,6 +81899,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-70",
       "Artículo 70. Actualización de aportaciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-85",
+      "Artículo 85. Ejercicio de los derechos de adquisición p"
     ]
   ],
   "simulada": [
@@ -82197,6 +82461,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Adscripción y sede."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-151",
+      "Artículo 151. Sesiones y demás actuaciones del Pleno y "
     ]
   ],
   "siguiendose": [
@@ -82803,6 +83073,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-83",
       "Artículo 83. Fase de ejecución."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title4",
+      "art-16",
+      "Artículo 16. Financiación de la capitalidad."
     ]
   ],
   "simultaneas": [
@@ -83915,6 +84191,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-63",
+      "Artículo 63. Bienes troncales y parentesco troncal."
     ]
   ],
   "situarles": [
@@ -83937,6 +84219,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-31",
       "Artículo 31. Informe de auditoría."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-154",
+      "Artículo 154. Resoluciones."
     ]
   ],
   "sintetico": [
@@ -84477,6 +84765,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-63",
       "Artículo 63. Funciones y composición."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
     ]
   ],
   "sinteticos": [
@@ -85415,6 +85709,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición y objeto del sistema."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title8",
+      "art-102",
+      "Artículo 102. Concepto y principios."
     ]
   ],
   "sirviendo": [
@@ -85795,6 +86095,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-26",
       "Artículo 26. Asamblea de las personas y entidades socia"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-50",
+      "Artículo 50. Objetivos de la RANP."
     ]
   ],
   "simulaciones": [
@@ -93567,6 +93873,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-42",
       "Artículo 42. Servidumbre de señalización."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-54",
+      "Artículo 54. Señalización de la RANP."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "sirde": [
@@ -95319,6 +95637,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-41",
       "Artículo 41. Movilidad."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-50",
+      "Artículo 50. Obligaciones del contratista."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-34",
+      "Artículo 34. Contenido de las relaciones de puestos de "
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-101",
+      "Artículo 101. Adjudicación de puestos de trabajo al per"
     ]
   ],
   "simbolicas": [
@@ -95783,6 +96119,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho a los cuidados paliativos integral"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "sintomatico": [
@@ -95923,6 +96265,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-68",
       "Artículo 68. Dispositivos auxiliares prohibidos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "sintonia": [
@@ -96895,6 +97243,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-58-bis",
       "Artículo 58 bis. Financiación de las entidades del sect"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title3",
+      "art-23",
+      "Artículo 23. Centros de formación."
     ]
   ],
   "sidenor": [
@@ -97267,6 +97621,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title4",
+      "art-39",
+      "Artículo 39. Coordinación sociosanitaria."
     ]
   ],
   "sinac": [
@@ -100229,6 +100589,22 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "sintomatica": [
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ]
+  ],
+  "sison": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ]
 };

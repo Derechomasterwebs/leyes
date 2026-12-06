@@ -24313,6 +24313,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-55",
       "Artículo 55. Protocolo de atención a las víctimas."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del Sistema Público de "
     ]
   ],
   "fundamento": [
@@ -26669,6 +26675,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-57",
       "Artículo 57. Convenio bilateral económico-financiero en"
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-121",
+      "Artículo 121. Ejecutividad de las sanciones."
     ]
   ],
   "funcionalmente": [
@@ -28751,6 +28769,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-21",
       "Artículo 21. Licencias para los establecimientos públic"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-136",
+      "Artículo 136. Conceptos básicos."
     ]
   ],
   "fundacion": [
@@ -29973,6 +29997,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-16",
       "Artículo 16. Aprobación de los dictámenes y publicidad."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-183",
+      "Artículo 183. Procedimiento arbitral en vía de recurso."
     ]
   ],
   "futura": [
@@ -31203,6 +31233,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-38",
       "Artículo 38. Fusión."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-9",
+      "Artículo 9. Fusión, integración y disolución."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento para la aprobación de Conven"
     ]
   ],
   "futuros": [
@@ -33465,6 +33507,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-72",
       "Artículo 72. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-45",
+      "Artículo 45. Constitución."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-85",
+      "Artículo 85. Régimen jurídico."
     ]
   ],
   "funcionalidades": [
@@ -38729,6 +38783,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Igualdad de trato."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title6",
+      "art-32",
+      "Artículo 32. Suspensión y disolución de los órganos de "
     ]
   ],
   "funciona": [
@@ -42185,6 +42245,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorización de las actividades deportivas"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen de comunicación y estancia."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "funde": [
@@ -43347,6 +43419,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-88",
       "Artículo 88. Concepto y finalidad."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-17",
+      "Artículo 17. Grandes superficies comerciales."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title6",
+      "art-31",
+      "Artículo 31. Aprobaciones."
     ]
   ],
   "fundamente": [
@@ -43979,6 +44063,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-24",
       "Artículo 24. Contrato Programa de las organizaciones de"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-36",
+      "Artículo 36. Reclamación en materia de acceso a la info"
     ]
   ],
   "fundacionales": [
@@ -45087,6 +45183,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimiento de fusión e integración de la"
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-9",
+      "Articulo 9. Fusión de Cámaras."
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-10",
+      "Artículo 10. Extinción."
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-11",
+      "Artículo 11. Disposiciones comunes de procedimiento."
     ]
   ],
   "fundados": [
@@ -47863,6 +47977,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-23",
       "Artículo 23. La nulidad de la sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-51",
+      "Artículo 51. Constitución."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-61",
+      "Artículo 61. Reconocimiento oficial."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-76",
+      "Artículo 76. Clubes de práctica deportiva."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-77",
+      "Artículo 77. Clubes de promoción deportiva."
     ]
   ],
   "fundicion": [
@@ -49271,6 +49409,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-17",
       "Artículo 17. Consejos Territoriales de Salud."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases de sesiones."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-104",
+      "Artículo 104. Reglas generales de funcionamiento de los"
     ]
   ],
   "fundamentaran": [
@@ -50385,6 +50535,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title10",
+      "art-134",
+      "Artículo 134. Reparos de fiscalización."
     ]
   ],
   "funcionarias": [
@@ -53209,6 +53365,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de actuación."
     ]
   ],
   "fusionado": [
@@ -53935,6 +54097,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-29",
+      "Artículo 29. Las bibliotecas escolares."
     ]
   ],
   "funerarias": [
@@ -54227,6 +54395,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-15",
       "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title8",
+      "art-112",
+      "Artículo 112. Promoción interna cruzada."
     ]
   ],
   "fundamentaron": [
@@ -55549,6 +55723,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-59",
       "Artículo 59. Medidas de fomento para las fusiones de mu"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-9",
+      "Artículo 9. Fusión, integración y disolución."
     ]
   ],
   "funcionariado": [
@@ -56107,6 +56287,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-47",
       "Artículo 47. Inversión de la carga de la prueba."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-43",
+      "Artículo 43. Inversión de la carga de la prueba."
     ]
   ],
   "funebres": [
@@ -60919,6 +61105,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-13",
+      "Artículo 13. Cuota líquida. Bonificaciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fundadora": [
@@ -61273,6 +61477,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-38",
       "Artículo 38. Fusión."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-85",
+      "Artículo 85. Constitución de federaciones deportivas."
     ]
   ],
   "funcione": [
@@ -61449,6 +61659,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones graves."
     ]
   ],
   "fusiona": [
@@ -62739,6 +62955,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-43",
       "Artículo 43. Tarifas."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades de venta ambulante."
     ]
   ],
   "fumat": [
@@ -64109,6 +64331,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-4",
       "Artículo 4. Fusión de entidades deportivas de Cataluña."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento para la aprobación de Conven"
     ]
   ],
   "fundido": [
@@ -64881,6 +65109,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-70",
       "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "funcionabilidad": [

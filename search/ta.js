@@ -3783,6 +3783,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen tarifario del transporte público."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-17",
+      "Artículo 17. Información sobre convenios, acuerdos de a"
     ]
   ],
   "tarifario": [
@@ -4661,6 +4667,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-21",
+      "Artículo 21. De los transportes metropolitanos."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-22",
+      "Artículo 22. Plan Director de Transportes de la Región "
     ]
   ],
   "tasa": [
@@ -7139,6 +7157,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-43",
       "Artículo 43. Autorización de tráficos coincidentes."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-51",
+      "Artículo 51. Apartamiento y preterición de legitimarios"
     ]
   ],
   "tareas": [
@@ -10803,6 +10827,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-42",
       "Artículo 42. Interesados."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-48",
+      "Artículo 48. La legítima."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-134",
+      "Artículo 134. Proposición y práctica de prueba."
     ]
   ],
   "tablon": [
@@ -12115,6 +12151,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-89",
+      "Artículo 89. Exposición pública de convocatorias."
     ]
   ],
   "tasacion": [
@@ -14113,6 +14155,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-32",
       "Artículo 32. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-23",
+      "Artículo 23. Regulación."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "taxis": [
@@ -14541,6 +14595,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas para el ejercicio del derecho de ac"
     ]
   ],
   "tabaquica": [
@@ -19447,6 +19513,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-8",
+      "Artículo 8. Patria potestad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-48",
+      "Artículo 48. La legítima."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-90",
+      "Artículo 90. El apartamiento."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-29",
+      "Artículo 29. Principios generales."
     ]
   ],
   "tasador": [
@@ -23071,6 +23161,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-14",
       "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-64",
+      "Artículo 64. Los bienes raíces."
     ]
   ],
   "tampones": [
@@ -28259,6 +28355,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-2",
+      "Artículo 2. Ejercicio físico y deporte."
     ]
   ],
   "tanteo": [
@@ -33403,6 +33505,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "talar": [
@@ -39105,6 +39213,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-95",
+      "Artículo 95. Principios generales."
     ]
   ],
   "tavernes": [
@@ -39327,6 +39441,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-113",
       "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-15",
+      "Artículo 15. Actividad física y deporte en edad escolar"
     ]
   ],
   "talentos": [
@@ -39631,6 +39751,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-42",
       "Artículo 42. Tácticas operativas y movilización de recu"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tarifadas": [
@@ -40447,6 +40573,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-67",
+      "Artículo 67. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-112",
+      "Artículo 112. Taxidermia."
     ]
   ],
   "taquigrafia": [
@@ -42535,6 +42679,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-21",
       "Artículo 21. Comisión para la Facilitación de la Activi"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ],
   "tarimas": [
@@ -43519,6 +43669,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "tarden": [
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-146",
+      "Artículo 146. Otras reglas particulares para el caso de"
     ]
   ]
 };

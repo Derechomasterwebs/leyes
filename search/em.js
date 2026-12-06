@@ -16347,6 +16347,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de la asistencia."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-123",
+      "Artículo 123. Sistema de recursos administrativos."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-32",
+      "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "emanadas": [
@@ -18939,6 +18981,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Ley 9/2010, de 30 de julio, de Aguas de And"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "empleados": [
@@ -25387,6 +25435,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-26",
       "Artículo 26. Reconocimiento social de la actividad empr"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-41",
+      "Artículo 41. Actuación de la Administración pública en "
     ]
   ],
   "emprendimiento": [
@@ -28467,6 +28521,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Transporte de los animales de compañía."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
     ]
   ],
   "embutida": [
@@ -29005,6 +29065,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-123",
+      "Artículo 123. Tutela del ejercicio de las funciones púb"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-32",
+      "Artículo 32. Tratamiento igualitario de la información "
     ]
   ],
   "empleen": [
@@ -35069,6 +35141,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-8",
+      "Artículo 8. Del acceso y el tránsito por el medio natur"
     ]
   ],
   "empleara": [
@@ -42649,6 +42727,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-26",
       "Artículo 26. Publicidad en materia de bebidas alcohólic"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-53",
+      "Artículo 53. Otros permisos."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "embriaguez": [
@@ -50841,6 +50931,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas y objetivos de emprendimiento en e"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "emprendedores": [
@@ -57299,6 +57395,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-15",
+      "Artículo 15. Límites."
     ]
   ],
   "emisor": [
@@ -60425,6 +60527,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-2",
+      "Artículo 2. La jurisprudencia."
     ]
   ],
   "empleadora": [
@@ -62845,6 +62953,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-15",
+      "Artículo 15. Actividad física y deporte en edad escolar"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
     ]
   ],
   "emprestitos": [
@@ -64229,6 +64349,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-23",
       "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-124",
+      "Artículo 124. La vigilancia de los procesos electorales"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-204",
+      "Artículo 204. Prescripción de infracciones y sanciones."
     ]
   ],
   "emitiendose": [
@@ -66479,6 +66611,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-7",
       "Artículo 7. Incumplimientos."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de asesoramiento y comisiones de t"
     ]
   ],
   "empezada": [
@@ -67125,6 +67263,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-22",
       "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-21",
+      "Artículo 21. Gastos de la sucesión y beneficio de separ"
     ]
   ],
   "empezando": [
@@ -67567,6 +67711,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Articulo 14. Modificación de la Ley de Cantabria 1/2005"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-13",
+      "Artículo 13. Consentimiento de las personas menores de "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-45",
+      "Artículo 45. Constitución."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-47",
+      "Artículo 47. Estructura orgánica y funcionamiento."
     ]
   ],
   "empadronamiento": [
@@ -68621,6 +68783,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-44",
       "Artículo 44. Iniciativa institucional para las consulta"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación de la ley."
     ]
   ],
   "empadronados": [
@@ -68803,6 +68971,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-48",
       "Artículo 48. Iniciativa para las consultas participativ"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title2",
+      "art-6",
+      "Artículo 6. Titulares de Derecho."
     ]
   ],
   "emanar": [
@@ -68969,6 +69143,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-34",
       "Artículo 34. Presidencia."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la confidencialidad"
     ]
   ],
   "emitiera": [
@@ -69417,6 +69597,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Apoyo a la innovación de las entidades de "
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-41",
+      "Artículo 41. Actuación de la Administración pública en "
     ]
   ],
   "emblematicos": [
@@ -69787,6 +69973,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios básicos."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos"
     ]
   ],
   "emblemas": [
@@ -70191,6 +70383,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Junta de Comunidades de "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-96",
+      "Artículo 96. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-71",
+      "Artículo 71. Protección del nombre, símbolos y emblemas"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-123",
+      "Artículo 123. Protección del nombre."
     ]
   ],
   "emblema": [
@@ -72313,6 +72535,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-37",
       "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones de embalse, corrección y encau"
     ]
   ],
   "embarcaderos": [
@@ -73523,6 +73751,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos exigidos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-4",
+      "Artículo 4. Del cazador y de las cuadrillas."
     ]
   ],
   "embotellado": [
@@ -73711,6 +73945,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-22",
+      "Artículo 22. Limitaciones a la promoción de bebidas alc"
     ]
   ],
   "embotelladas": [
@@ -76015,6 +76255,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-10",
+      "Artículo 10. Pensión de alimentos, cargas familiares y "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-24",
+      "Artículo 24. El testamento mancomunado."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-9",
+      "Artículo 9. Inmediación."
+    ],
+    [
+      "BOE-A-2015-6128",
+      "title2",
+      "art-5",
+      "Artículo 5. El voluntario."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-4",
+      "Artículo 4. Del cazador y de las cuadrillas."
     ]
   ],
   "emplazando": [
@@ -79191,6 +79461,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Día Internacional de la Cataluña Exterior."
+    ],
+    [
+      "BOE-A-2015-4617",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ema": [
@@ -79443,6 +79719,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-23",
       "Artículo 23. Cese."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title5",
+      "art-12",
+      "Artículo 12. Atribución del uso de la vivienda y del aj"
     ]
   ],
   "embajador": [
@@ -79875,6 +80157,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-13",
+      "Artículo 13. Consentimiento de las personas menores de "
     ]
   ],
   "empatica": [
@@ -80205,6 +80493,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-58",
       "Artículo 58. Conciliación en las empresas privadas."
+    ],
+    [
+      "BOE-A-2015-4617",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "emancipado": [
@@ -80567,6 +80861,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-25",
       "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-3",
+      "Artículo 3. Del derecho a cazar."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-20",
+      "Artículo 20. Plan integral sobre educación y diversidad"
     ]
   ],
   "empeorado": [
@@ -81373,6 +81679,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
     ]
   ],
   "empalme": [
@@ -82467,6 +82779,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "empiricas": [
@@ -83335,6 +83659,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
     ]
   ],
   "emshi": [
@@ -83565,6 +83895,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Comunidad Autónoma."
     ]
   ],
   "embriagado": [
@@ -86217,6 +86553,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-15",
       "Artículo 15. Funciones del personal funcionario y labor"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones reservadas al personal funcionar"
     ]
   ],
   "empirico": [
@@ -88419,6 +88761,20 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-15",
       "Artículo 15. Censo Virtual de Asturianos en el Exterior"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
+    ]
+  ],
+  "emiliano": [
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

@@ -859,6 +859,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title4",
+      "art-35",
+      "Artículo 35. De los permisos para la caza."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-76",
+      "Artículo 76. Clubes de práctica deportiva."
     ]
   ],
   "dnsh": [

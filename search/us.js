@@ -2273,6 +2273,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-24",
       "Artículo 24. Obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación de la actividad comercial."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title4",
+      "art-19",
+      "Artículo 19. Ejercicio del voto."
     ]
   ],
   "uso": [
@@ -5545,6 +5557,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-44",
       "Artículo 44. Inspección ambiental."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-93",
+      "Artículo 93. De la retirada de las armas."
     ]
   ],
   "usados": [
@@ -10719,6 +10737,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-36",
       "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "usufructuario": [
@@ -11477,6 +11501,48 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-30",
       "Artículo 30. Impuesto sobre la Renta de las Personas Fí"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-21",
+      "Artículo 21. Gastos de la sucesión y beneficio de separ"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-41",
+      "Artículo 41. Plazo del ejercicio del poder testatorio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-53",
+      "Artículo 53. Conmutación del usufructo viudal o del mie"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-91",
+      "Artículo 91. La constitución del usufructo poderoso."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-93",
+      "Artículo 93. Ejercicio del usufructo poderoso."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-94",
+      "Artículo 94. Obligaciones del usufructuario."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-95",
+      "Artículo 95. Fianza del usufructuario."
     ]
   ],
   "usufructos": [
@@ -12667,6 +12733,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-156",
       "Artículo 156. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title9",
+      "art-129",
+      "Artículo 129. Aplazamiento del pago."
     ]
   ],
   "usura": [
@@ -13703,6 +13775,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-11",
       "Artículo 11. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
     ]
   ],
   "usb": [
@@ -14459,6 +14537,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos económicos."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-47",
+      "Artículo 47. Los legitimarios."
     ]
   ],
   "usarlo": [
@@ -14829,6 +14913,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-111",
+      "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
     ]
   ],
   "usurpados": [

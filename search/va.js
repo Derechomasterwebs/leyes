@@ -15965,6 +15965,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas de integración paisajística y ambie"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "valores": [
@@ -16995,6 +17001,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores de los servicios de ate"
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-13",
+      "Artículo 13. Cuota líquida. Bonificaciones."
     ]
   ],
   "validez": [
@@ -32333,6 +32345,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-75",
       "Artículo 75. Transportes públicos discrecionales de via"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-44",
+      "Artículo 44. Planeamiento urbanístico de iniciativa pri"
     ]
   ],
   "variar": [
@@ -46091,6 +46109,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Viviendas vacacionales."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-51",
+      "Artículo 51. Vacaciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividades deportivas ordinarias."
     ]
   ],
   "validado": [
@@ -47317,6 +47347,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-66",
       "Artículo 66. Liquidaciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-40",
+      "Artículo 40. Vaciado de embalses, canales y obras de de"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "varie": [
@@ -50709,6 +50751,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-22",
       "Artículo 22. De las colecciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas en materia de conservación y reprod"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-36",
+      "Artículo 36. Consideraciones generales."
     ]
   ],
   "valle": [
@@ -51017,6 +51071,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. Sistema de asignación variable."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-88",
+      "Artículo 88. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-89",
+      "Artículo 89. Libertad de testar en el valle de Ayala."
     ]
   ],
   "vallado": [
@@ -51391,6 +51457,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-66",
       "Artículo 66. Documentación precisa para la solicitud de"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "valorizar": [
@@ -52085,6 +52157,96 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-17",
       "Artículo 17. Infracciones leves"
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial de aplicación."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-3",
+      "Artículo 3. Afectación."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-4",
+      "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-8",
+      "Artículo 8. Causas justificadas de desocupación de una "
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-9",
+      "Artículo 9. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-11",
+      "Artículo 11. Base imponible."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-12",
+      "Artículo 12. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-13",
+      "Artículo 13. Cuota líquida. Bonificaciones."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-14",
+      "Artículo 14. Devengo."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-15",
+      "Artículo 15. Autoliquidación."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-16",
+      "Artículo 16. Gestión, recaudación e inspección."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-17",
+      "Artículo 17. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-18",
+      "Artículo 18. Recursos y reclamaciones."
     ]
   ],
   "varian": [
@@ -55129,6 +55291,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-43",
       "Artículo 43. Procedimiento general para la constitución"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title3",
+      "art-29",
+      "Artículo 29. Informe valorativo."
     ]
   ],
   "vajdmi": [
@@ -55371,6 +55539,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-21",
       "Artículo 21. Control de asistencia y rendimientos."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-7",
+      "Artículo 7. Cómputo del período de dos años."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "vales": [
@@ -55547,6 +55739,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-32",
+      "Artículo 32. Ventas con prima."
     ]
   ],
   "vacunacion": [
@@ -57689,6 +57887,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-26",
       "Artículo 26. Instrumentos de consulta popular."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-53",
+      "Artículo 53. Instrumentos de consulta popular."
     ]
   ],
   "varada": [
@@ -58247,6 +58451,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-4105",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y ámbito territorial."
     ]
   ],
   "valoran": [
@@ -60983,6 +61193,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Valoración de las proposiciones."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-117",
+      "Artículo 117. Méritos valorables."
     ]
   ],
   "validara": [
@@ -61117,6 +61333,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Los planes de desarrollo local (PDL)."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-120",
+      "Artículo 120. Efectos de la inscripción en el Registro "
     ]
   ],
   "vabt": [
@@ -61376,6 +61598,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
     ],
     [
       "BOE-A-2017-9487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6129",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -61735,6 +61963,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-41",
+      "Artículo 41. Actuación de la Administración pública en "
     ]
   ],
   "vascos": [
@@ -63563,6 +63797,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "valiosa": [
@@ -64147,6 +64387,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title14",
       "art-144",
       "Artículo 144. Gestión de caudales y volúmenes hidráulic"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "vaciarse": [
@@ -64725,6 +64971,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10. Temporalidad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
     ]
   ],
   "valdecanas": [
@@ -64831,6 +65083,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "vacuna": [
@@ -65347,6 +65605,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "vacunadas": [
@@ -65505,6 +65775,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-22",
       "Artículo 22. Plan Estratégico de Políticas Públicas LGT"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-92",
+      "Artículo 92. Obligaciones de buen gobierno."
     ]
   ],
   "vajilla": [
@@ -68201,6 +68477,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-181",
       "Artículo 181. Valedor del Pueblo."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-15",
+      "Artículo 15. Quejas."
     ]
   ],
   "valedera": [
@@ -68907,6 +69189,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ]
+  ],
+  "vacatio": [
+    [
+      "BOE-A-2015-4620",
+      "title7",
+      "art-106",
+      "Artículo 106. Entrada en vigor de normas reglamentarias"
     ]
   ]
 };

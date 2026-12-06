@@ -4311,6 +4311,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-39",
       "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de control de la venta, suministro"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-24",
+      "Artículo 24. Grandes infraestructuras."
     ]
   ],
   "ubicaciones": [
@@ -6513,6 +6525,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-35",
+      "Artículo 35. Infracciones graves."
     ]
   ],
   "ubicada": [
@@ -8941,6 +8959,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-36",
       "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-72",
+      "Artículo 72. Zonificación de los espacios naturales pro"
     ]
   ],
   "ubicar": [
@@ -9695,6 +9719,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-16",
       "Artículo 16. Organización y sede."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-25",
+      "Artículo 25. Zonas Básicas de Servicios Sociales."
     ]
   ],
   "ubicuidad": [

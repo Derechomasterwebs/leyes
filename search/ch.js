@@ -2825,6 +2825,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-39",
       "Artículo 39. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "chasis": [
@@ -3693,6 +3699,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title10",
       "art-109",
       "Artículo 109. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "charters": [
@@ -4785,6 +4797,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "chelva": [
@@ -4829,6 +4853,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "chanza": [
@@ -5093,6 +5123,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-9",
       "Artículo 9. Confidencialidad y respeto a la privacidad."
+    ]
+  ],
+  "chersophilus": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ]
 };

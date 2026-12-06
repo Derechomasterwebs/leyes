@@ -1527,6 +1527,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-9",
+      "Artículo 9. Guarda y custodia de los hijos e hijas."
     ]
   ],
   "psicologica": [
@@ -5271,6 +5283,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a la información clínica."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la información asistencial"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-37",
+      "Artículo 37. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
     ]
   ],
   "psiquicamente": [
@@ -6651,6 +6693,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Impuesto sobre sucesiones y donaciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-16",
+      "Artículo 16. Nombramiento de personal funcionario inter"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-28",
+      "Artículo 28. Niveles de asistencia."
     ]
   ],
   "psiquicos": [
@@ -7501,6 +7561,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-36",
       "Artículo 36. Los sistemas de selección."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-94",
+      "Artículo 94. Principios."
     ]
   ],
   "ps40": [
@@ -10747,6 +10813,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-54",
       "Artículo 54. Servicios sanitarios y sociosanitarios."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones en el ámbito educativo."
     ]
   ],
   "psicofisico": [
@@ -11171,6 +11249,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-62",
       "Artículo 62. Investigación."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios de prestación de la asistencia."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-28",
+      "Artículo 28. Niveles de asistencia."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-32",
+      "Artículo 32. Incorporación social."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title6",
+      "art-52",
+      "Artículo 52. Observatorio sobre Drogas y adicción a las"
     ]
   ],
   "psicotropicos": [
@@ -11335,6 +11449,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-13",
       "Artículo 13. Atención libre de restricciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-24",
+      "Artículo 24. Control de medicamentos, estupefacientes y"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-25",
+      "Artículo 25. Control de otras sustancias adictivas o no"
     ]
   ],
   "psicologicas": [
@@ -12611,6 +12737,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-60",
       "Artículo 60. Concepto de trastorno adictivo, adicción y"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-24",
+      "Artículo 24. Control de medicamentos, estupefacientes y"
     ]
   ],
   "psa": [
@@ -14099,6 +14231,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-23",
       "Artículo 23. Procedimiento para la declaración de adecu"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "psicotecnico": [
@@ -14413,6 +14563,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-54",
       "Artículo 54. Servicios sanitarios y sociosanitarios."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "psl": [
@@ -15159,6 +15315,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ]
+  ],
+  "psicopatologicos": [
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuaciones de asistencia sanitaria ante e"
     ]
   ]
 };

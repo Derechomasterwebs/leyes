@@ -1749,6 +1749,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title3",
+      "art-25",
+      "Artículo 25. Responsables de la mediación."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "vulnerado": [
@@ -2171,6 +2183,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-117",
       "Artículo 117. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-73",
+      "Artículo 73. Actas de inspección."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-153",
+      "Artículo 153. Faltas graves."
     ]
   ],
   "vuelva": [
@@ -2617,6 +2641,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-17",
       "Artículo 17. No caducidad."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "vulnera": [
@@ -8783,6 +8813,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-54",
       "Artículo 54. Sanciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-38",
+      "Artículo 38. Sanciones."
     ]
   ],
   "vulneradas": [
@@ -9353,6 +9389,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho de acceso en el entorno laboral."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-14",
+      "Artículo 14. Derecho de acceso en el entorno laboral."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-124",
+      "Artículo 124. Actos nulos."
+    ],
+    [
+      "BOE-A-2015-4329",
+      "title1",
+      "art-3",
+      "Artículo 3. Igualdad de género y composición equilibrad"
     ]
   ],
   "vuelvan": [
@@ -9607,6 +9661,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-17",
       "Artículo 17. No caducidad."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "vuelen": [
@@ -9639,6 +9699,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-49",
+      "Artículo 49. De la cetrería."
     ]
   ],
   "vulnerable": [

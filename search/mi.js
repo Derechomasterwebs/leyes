@@ -13135,6 +13135,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-17-bis",
       "Artículo 17 bis. Ayudas para familias afectadas por eje"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-131",
+      "Artículo 131. Competencia sancionadora."
     ]
   ],
   "mientras": [
@@ -34287,6 +34293,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Carrera profesional y promoción de lo"
     ]
   ],
   "minorias": [
@@ -38411,6 +38423,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-4617",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "misiones": [
@@ -41191,6 +41209,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Diversidad de las mujeres agrarias."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-18",
+      "Artículo 18. Inicio de la mediación."
     ]
   ],
   "miras": [
@@ -52219,6 +52243,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-44",
+      "Artículo 44. Líneas de transporte y distribución de ene"
     ]
   ],
   "minimizados": [
@@ -54007,6 +54037,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-115",
+      "Artículo 115. Ascendientes."
     ]
   ],
   "milimetro": [
@@ -57459,6 +57495,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-71",
       "Artículo 71. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-26",
+      "Artículo 26. Planificación de infraestructuras."
     ]
   ],
   "minuciosamente": [
@@ -57891,6 +57933,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "minos": [
@@ -58921,6 +58969,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Objeto de la subvención."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito familiar."
     ]
   ],
   "mintur": [
@@ -59137,6 +59191,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones."
     ]
   ],
   "mimos": [
@@ -60259,6 +60331,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-47",
       "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "mitigarlo": [
@@ -62631,6 +62709,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12",
       "Artículo 12. Contratación y subvenciones públicas."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-24",
+      "Artículo 24. Entidades que conformarán el Consejo Arago"
     ]
   ],
   "minetur": [
@@ -63805,6 +63889,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-50",
       "Artículo 50. Monumento natural."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-83",
+      "Artículo 83. Concepto."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-88",
+      "Artículo 88. Microrreservas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-92",
+      "Artículo 92. Acuerdos de gestión."
     ]
   ],
   "mideste": [
@@ -65229,6 +65337,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "microplataformas": [
@@ -65327,6 +65441,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ]
+  ],
+  "millidarcy": [
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
+    ]
+  ],
+  "microchips": [
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
+    ]
+  ],
+  "microrreserva": [
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
     ]
   ]
 };

@@ -2207,6 +2207,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones del Institut Valencià de la Joven"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-68",
+      "Artículo 68. Fuentes de financiación."
     ]
   ],
   "homologacion": [
@@ -8383,6 +8389,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-13",
       "Artículo 13. Contabilidad."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-29",
+      "Artículo 29. Modelo de información y orientación académ"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-25",
+      "Artículo 25. Oficina de defensa de las personas usuaria"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-43",
+      "Artículo 43. Objeto y organización."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-39",
+      "Artículo 39. Áreas de gobierno."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-42",
+      "Artículo 42. Número y funciones."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title7",
+      "art-36",
+      "Artículo 36. Creación de Cámaras Oficiales de Comercio,"
     ]
   ],
   "homogeneidad": [
@@ -18247,6 +18289,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a un trato digno"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-52",
+      "Artículo 52. Permisos y reducciones de jornada por razo"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-53",
+      "Artículo 53. Otros permisos."
     ]
   ],
   "hospitalizados": [
@@ -18567,6 +18633,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-52",
+      "Artículo 52. Permisos y reducciones de jornada por razo"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-53",
+      "Artículo 53. Otros permisos."
     ]
   ],
   "hospitalaria": [
@@ -21811,6 +21889,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-34",
       "Artículo 34. Nombramiento y funciones de la persona tit"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-98",
+      "Artículo 98. Funcionamiento."
     ]
   ],
   "hoteles": [
@@ -23661,6 +23745,102 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-29",
       "Artículo 29. Universidad."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de las competiciones deportivas of"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de las competiciones deportivas of"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones comunes a las competiciones "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen de las competiciones deportivas po"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-23",
+      "Artículo 23. Deportistas de alto nivel y de alto rendim"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-24",
+      "Artículo 24. Ayudas públicas y subvenciones a deportist"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-32",
+      "Artículo 32. Licencias federativas e inscripción de clu"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title8",
+      "art-89",
+      "Artículo 89. Seguridad en competiciones deportivas, act"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title8",
+      "art-90",
+      "Artículo 90. Política en materia de prevención y lucha "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title10",
+      "art-127",
+      "Artículo 127. Composición."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención a víctimas de violencia por homofo"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-23",
+      "Artículo 23. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-24",
+      "Artículo 24. Universidad."
     ]
   ],
   "hogares": [
@@ -35101,6 +35281,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title4",
+      "art-15",
+      "Artículo 15. Del transporte a la demanda."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-19",
+      "Artículo 19. Del transporte a la demanda."
     ]
   ],
   "honorifica": [
@@ -35301,6 +35493,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-53",
       "Artículo 53. Acción honorífica de la Junta de Andalucía"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title1",
+      "art-2",
+      "Artículo 2. Símbolos."
     ]
   ],
   "honradez": [
@@ -35471,6 +35669,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-42",
       "Artículo 42. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-67",
+      "Artículo 67. Deberes. Código de conducta."
     ]
   ],
   "horizontales": [
@@ -36097,6 +36301,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-33",
       "Artículo 33. Las Secretarías Generales Técnicas."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-34",
+      "Artículo 34. Ordenación."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-104",
+      "Artículo 104. Planes y estrategias horizontales o de gr"
     ]
   ],
   "honorario": [
@@ -36437,6 +36653,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title4",
+      "art-32",
+      "Artículo 32. De las licencias de caza y pruebas de apti"
     ]
   ],
   "hoc": [
@@ -39187,6 +39409,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-12",
       "Artículo 12. Requisitos de inclusión de actuaciones est"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-115",
+      "Artículo 115. Homologación de procedimientos de captura"
     ]
   ],
   "homologarse": [
@@ -40091,6 +40319,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-64",
       "Artículo 64. Reconocimientos en materia de adicciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Junta de Comunidades de "
     ]
   ],
   "honorifico": [
@@ -41057,6 +41291,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hostiles": [
@@ -41397,6 +41637,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-15",
       "Artículo 15. Atención sanitaria de menores trans."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de atención integral a personas "
     ]
   ],
   "horticola": [
@@ -42433,6 +42679,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "homogeneizados": [
@@ -43199,6 +43451,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-52",
+      "Artículo 52. Las campañas de promoción deportiva."
     ]
   ],
   "horizontalidad": [
@@ -43455,6 +43713,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "homenajes": [
@@ -45603,6 +45867,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-34",
       "Artículo 34. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-30",
+      "Artículo 30. Deporte, ocio y tiempo libre."
     ]
   ],
   "hostilizar": [
@@ -46331,6 +46601,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-17",
       "Artículo 17. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
     ]
   ],
   "honorificamente": [
@@ -47015,6 +47291,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-28",
       "Artículo 28. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-23",
+      "Artículo 23. Protocolo de prevención de comportamientos"
     ]
   ],
   "homonimos": [
@@ -47331,6 +47613,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-34",
       "Artículo 34. Optimización de recursos, sostenibilidad y"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-55",
+      "Artículo 55. Funciones de la Secretaría General."
     ]
   ],
   "holgadamente": [
@@ -47511,6 +47799,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-18",
       "Artículo 18. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-13",
+      "Artículo 13. Formación de los profesionales sanitarios."
     ]
   ],
   "homofobica": [
@@ -47591,6 +47885,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-30",
+      "Artículo 30. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-49",
+      "Artículo 49. Graduación de las sanciones."
     ]
   ],
   "horreos": [
@@ -47802,6 +48108,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
     ],
     [
       "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
       "title1",
       "art-3",
       "Artículo 3. Principios."

@@ -14339,6 +14339,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-121",
+      "Artículo 121. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias del Alcalde."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-66",
+      "Artículo 66. Potestades y competencias de las Áreas met"
     ]
   ],
   "ejes": [
@@ -25399,6 +25417,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-135",
       "Artículo 135. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-72",
+      "Artículo 72. Adquisición preferente de los bienes tronc"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-83",
+      "Artículo 83. La saca foral."
     ]
   ],
   "ejercerlos": [
@@ -32633,6 +32663,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-33",
       "Artículo 33. Municipios."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ejercerse": [
@@ -37379,6 +37415,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-34",
       "Artículo 34. Procedimiento de restitución de cultivos."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones."
     ]
   ],
   "ejecutando": [
@@ -37675,6 +37717,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title35",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de las Diputaciones Provincial"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title5",
+      "art-35",
+      "Artículo 35. Funcionamiento de los órganos de gobierno "
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-16",
+      "Artículo 16. Actuaciones en el ámbito de la justicia ju"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-47",
+      "Artículo 47. Estructura interna y funcionamiento."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-88",
+      "Artículo 88. Órganos de gobierno y representación."
     ]
   ],
   "ejecutase": [
@@ -38905,6 +38977,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejecución de las funciones de la Agencia."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-6",
+      "Artículo 6. Estrategia catalana para el empleo."
     ]
   ],
   "ejecute": [
@@ -42573,6 +42651,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-20",
       "Artículo 20. De los Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title4",
+      "art-24",
+      "Artículo 24. Comités de ética asistencial"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-73",
+      "Artículo 73. Preferencia en línea y grado."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-66",
+      "Artículo 66. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title10",
+      "art-135",
+      "Artículo 135. Servicios especiales."
     ]
   ],
   "ejercerlo": [
@@ -43683,6 +43785,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-29",
       "Artículo 29. Del nombramiento, principios, incompatibil"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-47",
+      "Artículo 47. Derechos individuales ejercidos colectivam"
     ]
   ],
   "ejemplaridad": [
@@ -43991,6 +44099,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-5",
       "Artículo 5. Valores."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-88",
+      "Artículo 88. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-67",
+      "Artículo 67. Deberes. Código de conducta."
     ]
   ],
   "ejercientes": [
@@ -47547,6 +47667,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-26",
       "Artículo 26. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-136",
+      "Artículo 136. Derechos de crédito."
     ]
   ],
   "ejercitandose": [
@@ -48353,6 +48479,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-142",
       "Artículo 142. Restitución, reposición e indemnización."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-88",
+      "Artículo 88. Órdenes del día."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-97",
+      "Artículo 97. Propuestas no decisorias."
     ]
   ],
   "ejemplos": [
@@ -48779,6 +48917,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad"
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title2",
+      "art-10",
+      "Artículo 10. Otros órganos competentes en materia de fu"
     ]
   ],
   "ejecutor": [

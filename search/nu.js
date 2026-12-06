@@ -4649,6 +4649,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-23",
       "Artículo 23. Fines y funciones del Consell de la Jovent"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "numeracion": [
@@ -7327,6 +7333,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-47",
       "Artículo 47. Estructura orgánica y relación de puestos."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-33",
+      "Artículo 33. Orden de sustitución y precedencias."
     ]
   ],
   "nulo": [
@@ -16035,6 +16047,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title7",
+      "art-112",
+      "Artículo 112. Forma de los actos."
     ]
   ],
   "numismatico": [
@@ -18035,6 +18053,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-45",
+      "Artículo 45. Extinción del poder testatorio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-120",
+      "Artículo 120. Reserva a favor de los hijos del cónyuge "
     ]
   ],
   "nuestro": [
@@ -22761,6 +22791,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-53",
+      "Artículo 53. Conmutación del usufructo viudal o del mie"
     ]
   ],
   "numericamente": [
@@ -25505,6 +25541,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "numerandolos": [
@@ -25981,6 +26023,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-60",
       "Artículo 60. Fundamentación de la solicitud de nulidad "
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "nuestros": [
@@ -26139,6 +26187,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos para el restablecimiento de la pr"
+    ],
+    [
+      "BOE-A-2015-5014",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "numeraciones": [
@@ -27097,6 +27151,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2015-8777",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-8777",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2015-8777",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2015-8777",
+      "title1",
+      "art-5",
+      "Artículo 5. Uso del gallego en las comunicaciones,"
     ]
   ],
   "nutrir": [
@@ -27579,6 +27657,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-24",
       "Artículo 24. Finalidad, objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title11",
+      "art-135",
+      "Artículo 135. Fuentes de financiación."
     ]
   ],
   "nucleido": [
@@ -27740,6 +27824,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
     ],
     [
       "BOE-A-2017-7176",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2015-8777",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2015-8777",
       "title1",
       "art-4",
       "Artículo 4. Colegiación."

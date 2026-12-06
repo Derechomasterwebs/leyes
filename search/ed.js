@@ -3067,6 +3067,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-75",
       "Artículo 75. Gestión y recaudación de tasas por máquina"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-76",
+      "Artículo 76. Llamamiento previo a la enajenación."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-77",
+      "Artículo 77. Comparecencia para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-80",
+      "Artículo 80. Libertad de enajenación de bienes troncale"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-82",
+      "Artículo 82. Constancia en la escritura de enajenación "
     ]
   ],
   "editar": [
@@ -3243,6 +3267,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-29",
+      "Artículo 29. Centro Memoria Democrática y Documentación"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title5",
+      "art-61",
+      "Artículo 61. Funciones de la Escuela Riojana del Deport"
     ]
   ],
   "educacion": [
@@ -14349,6 +14385,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-18",
       "Artículo 18. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones."
     ]
   ],
   "editor": [
@@ -16061,6 +16103,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-4",
       "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "edictal": [
@@ -17733,6 +17781,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-45",
       "Artículo 45. Actuaciones administrativas en materia de "
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title3",
+      "art-23",
+      "Artículo 23. Boletín informativo municipal."
     ]
   ],
   "editaran": [
@@ -19765,6 +19819,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-51",
       "Artículo 51. Limitaciones sobre la oferta de medios sus"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "educador": [
@@ -20049,6 +20109,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
     ]
   ],
   "educadores": [
@@ -20369,6 +20441,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-17",
       "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación e identificación de perros de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title3",
+      "art-37",
+      "Artículo 37. Juventud, salud y prevención."
     ]
   ],
   "ede": [
@@ -22091,6 +22187,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-129",
       "Artículo 129. Extinción del derecho de superficie."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-64",
+      "Artículo 64. Los bienes raíces."
     ]
   ],
   "edafoclimaticas": [
@@ -22525,6 +22627,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Evaluación ambiental estratégica de instrum"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-17",
+      "Artículo 17. Grandes superficies comerciales."
     ]
   ],
   "edifico": [
@@ -22889,6 +22997,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-26",
       "Artículo 26. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-21",
+      "Artículo 21. Planes y contenidos educativos."
     ]
   ],
   "edu": [
@@ -23961,6 +24075,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-74",
       "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "edifact": [
@@ -24007,6 +24133,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-12",
       "Artículo 12. Competencias de la Junta de Coordinación d"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-29",
+      "Artículo 29. Centro Memoria Democrática y Documentación"
     ]
   ],
   "educarlos": [
@@ -24311,6 +24443,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-28",
       "Artículo 28. Tasa por la expedición de productos de car"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones."
     ]
   ],
   "edafoclimatico": [
@@ -24829,6 +24967,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-44",
       "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-29",
+      "Artículo 29. Las bibliotecas escolares."
     ]
   ],
   "edipsa": [
@@ -25111,6 +25255,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-30",
       "Artículo 30. Equipos profesionales de servicios sociale"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edulcorado": [

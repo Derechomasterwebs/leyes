@@ -23563,6 +23563,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-24",
       "Artículo 24. Actuaciones en materia de protección."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones."
     ]
   ],
   "mejor": [
@@ -26769,6 +26775,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title6",
+      "art-27",
+      "Artículo 27. Relaciones intercamerales entre las cámara"
     ]
   ],
   "mencion": [
@@ -43887,6 +43899,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-33",
       "Artículo 33. De la enseñanza."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-22",
+      "Artículo 22. Información sobre ordenación del territori"
     ]
   ],
   "memorias": [
@@ -52183,6 +52201,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-74",
       "Artículo 74. Prohibiciones y obligaciones de aplicación"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-105",
+      "Artículo 105. Situaciones de riesgo grave para la fauna"
     ]
   ],
   "mecanismo": [
@@ -53291,6 +53315,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-83",
       "Artículo 83. Jubilación."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
     ]
   ],
   "medie": [
@@ -57067,6 +57097,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-121",
       "Artículo 121. Creación y extinción."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-17",
+      "Artículo 17. Carta de servicios."
     ]
   ],
   "metalica": [
@@ -62885,6 +62921,54 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-39",
       "Artículo 39. Participación de la Comisión de Garantías "
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-25",
+      "Artículo 25. Acceso a la información."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-34",
+      "Artículo 34. Tratamientos protocolarios."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-65",
+      "Artículo 65. Constitución."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-66",
+      "Artículo 66. Potestades y competencias de las Áreas met"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-69",
+      "Artículo 69. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-123",
+      "Artículo 123. Sistema de recursos administrativos."
     ]
   ],
   "medicina": [
@@ -66667,6 +66751,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-9677",
+      "title1",
+      "art-8",
+      "Artículo 8. Extensión de normas."
     ]
   ],
   "metodologias": [
@@ -71137,6 +71227,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Diálogo civil."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-69",
+      "Artículo 69. Régimen de incompatibilidades."
     ]
   ],
   "meramente": [
@@ -76969,6 +77077,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Conservación. Plan de ayudas, incentivos y "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-152",
+      "Artículo 152. Faltas muy graves."
     ]
   ],
   "mencionar": [
@@ -77301,6 +77421,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos o servicios accesorios."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-30",
+      "Artículo 30. Causas de inadmisión."
     ]
   ],
   "mensurables": [
@@ -84901,6 +85027,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
     ]
   ],
   "mezclados": [
@@ -86775,6 +86907,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title11",
       "art-27",
       "Artículo 27. Principios del procedimiento y derechos de"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-48",
+      "Artículo 48. Colaboración con centros tecnológicos."
     ]
   ],
   "menguadas": [
@@ -90517,6 +90655,132 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-26",
       "Artículo 26. Modificación del Decreto 159/2003, de 31 d"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title3",
+      "art-6",
+      "Artículo 6. De la mediación familiar."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones en materia de mediación social y "
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-7",
+      "Artículo 7. Igualdad, neutralidad e imparcialidad."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-8",
+      "Artículo 8. Confidencialidad del procedimiento y secret"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-9",
+      "Artículo 9. Inmediación."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos de la persona mediadora."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de la persona mediadora."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-14",
+      "Artículo 14. Causas de abstención."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos de las partes en la mediación."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de las partes en la mediación"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-19",
+      "Artículo 19. Designación de la persona mediadora."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-20",
+      "Artículo 20. Sesión inicial."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Duración del procedimiento de mediación."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-22",
+      "Artículo 22. Terminación del procedimiento de mediación"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-23",
+      "Artículo 23. Documentación de los acuerdos alcanzados."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title3",
+      "art-26",
+      "Artículo 26. Persona mediadora para la búsqueda de oríg"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-33",
+      "Artículo 33. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-35",
+      "Artículo 35. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-36",
+      "Artículo 36. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas cautelares."
     ]
   ],
   "menorca": [
@@ -92569,6 +92833,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-43",
       "Artículo 43. Autorización de tráficos coincidentes."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-65",
+      "Artículo 65. Constitución."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-67",
+      "Artículo 67. Obras y servicios."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-68",
+      "Artículo 68. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-69",
+      "Artículo 69. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidad metropolitana."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-25",
+      "Artículo 25. Transporte de viajeros urbano y metropolit"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-33",
+      "Artículo 33. Colaboración con la Comunidad Autónoma y l"
     ]
   ],
   "menosprecien": [
@@ -95707,6 +96013,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de las personas a recibir cuidados"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
     ]
   ],
   "mejoraran": [
@@ -95769,6 +96087,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-46",
       "Artículo 46. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-37",
+      "Artículo 37. Vegetación de cauces y riberas."
     ]
   ],
   "metropolitano": [
@@ -96281,6 +96605,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantía de la prestación de servicios en e"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-21",
+      "Artículo 21. De los transportes metropolitanos."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-25",
+      "Artículo 25. Transporte de viajeros urbano y metropolit"
     ]
   ],
   "metas": [
@@ -96949,6 +97291,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-23",
       "Artículo 23. Salud en el trabajo."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-24",
+      "Artículo 24. Responsabilidad por la gestión: evaluación"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-18",
+      "Artículo 18. El Plan de Atención Social."
     ]
   ],
   "mediatica": [
@@ -98087,6 +98441,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-22",
+      "Artículo 22. Información sobre ordenación del territori"
     ]
   ],
   "medien": [
@@ -101413,6 +101773,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-55",
       "Artículo 55. Principios generales de otras políticas se"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-152",
+      "Artículo 152. Faltas muy graves."
     ]
   ],
   "mejoran": [
@@ -101601,6 +101967,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan de micromedidas de eficiencia energéti"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
     ]
   ],
   "metilico": [
@@ -104223,6 +104595,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-98",
       "Artículo 98. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title4",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title5",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "meros": [
@@ -106719,6 +107103,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "mencionando": [
@@ -106999,6 +107389,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "metalicas": [
@@ -107181,6 +107577,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "metacrilatos": [
@@ -107769,6 +108171,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-24",
       "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-24",
+      "Artículo 24. La reutilización de la información pública"
     ]
   ],
   "mecu": [
@@ -107957,6 +108365,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "merecido": [
@@ -111215,6 +111629,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2015-5014",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "metropolitanos": [
@@ -111355,6 +111775,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title28",
       "art-90",
       "Artículo 90. Creación de la Autoridad de Transporte Met"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones de los intervinient"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-21",
+      "Artículo 21. De los transportes metropolitanos."
     ]
   ],
   "mejilloneras": [
@@ -112815,6 +113253,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-145",
       "Artículo 145. Sociedades cooperativas de profesionales."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title2",
+      "art-16",
+      "Artículo 16. Presidencia ejecutiva."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-46",
+      "Artículo 46. Derechos individuales."
     ]
   ],
   "mezcladas": [
@@ -113861,6 +114311,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades de venta ambulante."
     ]
   ],
   "mejorandolas": [
@@ -113955,6 +114411,84 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11. Principio de diferenciación en la concreci"
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-2",
+      "Artículo 2. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-3",
+      "Artículo 3. Sectores de interés concurrente."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-4",
+      "Artículo 4. Formas de cooperación."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-5",
+      "Artículo 5. Los convenios de colaboración."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-7",
+      "Artículo 7. Compromisos del Ayuntamiento de Mérida deri"
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title3",
+      "art-8",
+      "Artículo 8. Consejo de Capitalidad."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones del Consejo de Capitalidad."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title3",
+      "art-13",
+      "Artículo 13. Consejo de Participación Ciudadana."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title4",
+      "art-14",
+      "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title4",
+      "art-15",
+      "Artículo 15. Aportaciones de la Junta de Extremadura."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title4",
+      "art-16",
+      "Artículo 16. Financiación de la capitalidad."
     ]
   ],
   "medina": [
@@ -114149,6 +114683,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-58",
       "Artículo 58. Puestos de segunda actividad."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes con respecto a la limitación del e"
     ]
   ],
   "membrana": [
@@ -114489,6 +115029,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
     ]
   ],
   "mercadotecnia": [
@@ -114951,6 +115503,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-33",
       "Artículo 33. Protección de la juventud LGTBI+."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones en materia de mediación social y "
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-11",
+      "Artículo 11. De las personas, entidades e instituciones"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-18",
+      "Artículo 18. Inicio de la mediación."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-23",
+      "Artículo 23. Documentación de los acuerdos alcanzados."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-33",
+      "Artículo 33. Sujetos infractores."
     ]
   ],
   "mecanicamente": [
@@ -119453,6 +120035,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-134",
       "Artículo 134. Normas comunes: Uniones, federaciones y c"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de la persona mediadora."
     ]
   ],
   "mezquitas": [
@@ -122897,6 +123485,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-82",
       "Artículo 82. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "memoristica": [
@@ -124017,6 +124617,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ]
+  ],
+  "mendieta": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-88",
+      "Artículo 88. Ámbito territorial."
     ]
   ]
 };

@@ -123,6 +123,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title1",
       "art-83",
       "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "oja": [
@@ -425,6 +431,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title4",
+      "art-33",
+      "Artículo 33. Excepción a la exigencia de licencia de ca"
     ]
   ],
   "ojrm": [

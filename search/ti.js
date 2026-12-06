@@ -15695,6 +15695,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-9",
       "Artículo 9. Registros para la protección animal."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesiones reguladas en el ámbito del depo"
     ]
   ],
   "tipificacion": [
@@ -16923,6 +16929,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-150",
+      "Artículo 150. Ejercicio de la potestad disciplinaria."
     ]
   ],
   "tipificar": [
@@ -17243,6 +17255,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-141",
       "Artículo 141. Socios, actividad cooperativizada y objet"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-113",
+      "Artículo 113. Ámbito subjetivo y principios aplicables."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-110",
+      "Artículo 110. Clases de infracciones y tipificación."
     ]
   ],
   "tir": [
@@ -17961,6 +17985,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-38",
       "Artículo 38. Suministro y venta de productos del tabaco"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de atención integral a personas "
     ]
   ],
   "tiendas": [
@@ -18521,6 +18551,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-57",
+      "Artículo 57. Tipos de instalaciones juveniles."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-63",
+      "Artículo 63. Tipos de actividades."
     ]
   ],
   "tiendan": [
@@ -19225,6 +19267,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-70",
+      "Artículo 70. Derecho a la formación."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la consejería competente en"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-18",
+      "Artículo 18. Programa de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-29",
+      "Artículo 29. Protección sanitaria."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-7",
+      "Artículo 7. Máxima proximidad."
     ]
   ],
   "ticu": [
@@ -22217,6 +22301,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-65",
       "Artículo 65. Sistema público de participación digital."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "tipifique": [
@@ -24781,6 +24871,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "timbres": [
@@ -26747,6 +26843,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-30",
       "Artículo 30. Barracas y atracciones de feria."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-59",
+      "Artículo 59. Funciones de las Escalas y Subescalas del "
     ]
   ],
   "tintas": [
@@ -28387,6 +28489,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "tipologicas": [
@@ -29081,6 +29189,54 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-51",
       "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title5",
+      "art-28",
+      "Artículo 28. Infracciones"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-94",
+      "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-96",
+      "Artículo 96. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-118",
+      "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-31",
+      "Artículo 31. Infracciones administrativas."
     ]
   ],
   "titularidades": [
@@ -29701,6 +29857,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-64",
       "Artículo 64. Medios de comunicación social, comunicacio"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title2",
+      "art-17",
+      "Artículo 17. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-34",
+      "Artículo 34. Potestad autoorganizatoria de la Xunta de "
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-137",
+      "Artículo 137. Titularidades y usos de las instalaciones"
     ]
   ],
   "tireostatico": [
@@ -30709,6 +30889,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-60",
       "Artículo 60. Acreditaciones profesionales."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "titeres": [
@@ -31199,6 +31391,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-29",
+      "Artículo 29. Del libro de registro de las batidas reali"
     ]
   ],
   "tietar": [
@@ -31351,6 +31549,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-153",
+      "Artículo 153. Faltas graves."
     ]
   ],
   "tipograficamente": [
@@ -32379,6 +32583,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "tirador": [
@@ -32809,6 +33025,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title5",
+      "art-28",
+      "Artículo 28. Infracciones"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-118",
+      "Artículo 118. Infracciones leves."
     ]
   ],
   "tirfaa": [
@@ -33869,6 +34097,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ]
+  ],
+  "titularice": [
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-4",
+      "Artículo 4. Del cazador y de las cuadrillas."
+    ]
+  ],
+  "titularizan": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-25",
+      "Artículo 25. De los cotos deportivos de caza."
     ]
   ]
 };

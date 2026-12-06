@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["ok"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-88",
+      "Artículo 88. Ámbito territorial."
     ]
   ]
 };

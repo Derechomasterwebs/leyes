@@ -1688,5 +1688,19 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "articulo-unico",
       "Artículo único."
     ]
+  ],
+  "pyrenaica": [
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
+    ]
   ]
 };

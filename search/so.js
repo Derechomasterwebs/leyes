@@ -33625,6 +33625,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "soporta": [
@@ -34085,6 +34091,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-27",
       "Artículo 27. Promoción de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-91",
+      "Artículo 91. De la inhabilitación para cazar."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-32",
+      "Artículo 32. Ventas con prima."
     ]
   ],
   "solicitada": [
@@ -35535,6 +35553,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-30",
       "Artículo 30. Evaluación externa de políticas públicas."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-100",
+      "Artículo 100. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title11",
+      "art-100",
+      "Artículo 100. Criterios para la graduación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-203",
+      "Artículo 203. Criterios para la graduación."
     ]
   ],
   "solvencia": [
@@ -38723,6 +38759,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-34",
       "Artículo 34. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-36",
+      "Artículo 36. Características del cargo de comisario y p"
     ]
   ],
   "solidez": [
@@ -46639,6 +46681,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-122",
       "Artículo 122. Delegados y delegadas sindicales."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-76",
+      "Artículo 76. Extinción y liquidación."
     ]
   ],
   "sola": [
@@ -49035,6 +49083,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-12",
       "Artículo 12. Plan de Acción Integral para Mujeres con D"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-96",
+      "Artículo 96. Adecuación de competencias sancionadoras."
     ]
   ],
   "sometan": [
@@ -54767,6 +54821,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-6",
+      "Artículo 6. Estrategia catalana para el empleo."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-54",
+      "Artículo 54. Procesos de deliberación participativa par"
     ]
   ],
   "sobreseimiento": [
@@ -64005,6 +64077,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-14",
       "Artículo 14. Procedimiento para la modificación del ámb"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-27",
+      "Artículo 27. Funciones de la Dirección del Servicio Púb"
     ]
   ],
   "societaria": [
@@ -69371,6 +69449,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-24",
       "Artículo 24. Contrato Programa de las organizaciones de"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Convenio regulador."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-7",
+      "Artículo 7. Medidas judiciales."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-17",
+      "Artículo 17. Cese del personal funcionario interino."
     ]
   ],
   "sobrevaloracion": [
@@ -71505,6 +71601,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-156",
+      "Artículo 156. Normas generales del procedimiento discip"
     ]
   ],
   "sobrepasar": [
@@ -74585,6 +74687,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-113",
       "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title4",
+      "art-14",
+      "Artículo 14. Pérdida de la condición de miembros del Pl"
     ]
   ],
   "solucionar": [
@@ -75169,6 +75277,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos y deberes de las personas destina"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-53",
+      "Artículo 53. Prerrogativas y derechos de la Administrac"
     ]
   ],
   "solicitarlos": [
@@ -77157,6 +77271,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-14",
+      "Artículo 14. Concepto."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-19",
+      "Artículo 19. Cuantía de las subvenciones para gastos el"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-23",
+      "Artículo 23. Presentación de documentación."
     ]
   ],
   "solicito": [
@@ -78367,6 +78499,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "articulo-sexto-puesta-en-servicio-de-maquinaria-minera-movil",
       "Artículo sexto. Puesta en servicio de maquinaria minera"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-55",
+      "Artículo 55. Encuestas y estudios de opinión."
     ]
   ],
   "solicitase": [
@@ -82217,6 +82355,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-50",
       "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "soja": [
@@ -82713,6 +82857,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "solidarios": [
@@ -87093,6 +87249,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-14",
       "Artículo 14. Tramitación de la información y consecuenc"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para ser designado administrador"
     ]
   ],
   "sostener": [
@@ -88209,6 +88371,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-87",
       "Artículo 87. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-124",
+      "Artículo 124. Actos nulos."
     ]
   ],
   "socializacion": [
@@ -88853,6 +89021,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios de prestación de la asistencia."
     ]
   ],
   "societario": [
@@ -89889,6 +90069,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-37",
       "Artículo 37. Modificación de la ley 6/2004, de 28 de di"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-92",
+      "Artículo 92. Obligaciones de buen gobierno."
     ]
   ],
   "socioambiental": [
@@ -93541,6 +93727,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-57",
+      "Artículo 57. Determinación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-14",
+      "Artículo 14. Fomento de la cooperación."
     ]
   ],
   "sobreexplotados": [
@@ -94473,6 +94677,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-115",
+      "Artículo 115. Ascendientes."
     ]
   ],
   "sobresalgan": [
@@ -95199,6 +95409,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-69",
       "Artículo 69. Plan de Promoción Turística."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "solemnidades": [
@@ -96347,6 +96569,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica y derecho aplicable."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
     ]
   ],
   "sordociegas": [
@@ -97099,6 +97333,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-16",
       "Artículo 16. La Junta de Coordinación Jurídica."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-20",
+      "Artículo 20. Anticipos de las subvenciones para gastos "
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-27",
+      "Artículo 27. Informe de fiscalización."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-31",
+      "Artículo 31. Subvenciones para gastos de funcionamiento"
     ]
   ],
   "sobrevenga": [
@@ -100181,6 +100433,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones específicas de las personas p"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-27",
+      "Artículo 27. Funciones de la Dirección del Servicio Púb"
     ]
   ],
   "sobresaliente": [
@@ -101709,6 +101967,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-39",
+      "Artículo 39. Servicios a la comunidad y programas socio"
     ]
   ],
   "sociocultural": [
@@ -102083,6 +102347,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-10",
       "Artículo 10. Cooperación en los sistemas de responsabil"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias del Instituto Aragonés de la "
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "socioeducativas": [
@@ -102289,6 +102565,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-16",
+      "Artículo 16. Actuaciones en el ámbito de la justicia ju"
     ]
   ],
   "socia": [
@@ -103951,6 +104233,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "sostenido": [
@@ -104927,6 +105215,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-55",
       "Artículo 55. Atención a colectivos específicos."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones de los Servicios Sociales de Ate"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title4",
+      "art-39",
+      "Artículo 39. Coordinación sociosanitaria."
     ]
   ],
   "sociosanitarias": [
@@ -105157,6 +105463,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-20",
       "Artículo 20. Apoyo a la familia y a las personas cuidad"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title4",
+      "art-21",
+      "Artículo 21. Acompañamiento a las personas enfermas ter"
     ]
   ],
   "soportando": [
@@ -106371,6 +106683,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-73",
       "Artículo 73. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-85",
+      "Artículo 85. Procedimiento sancionador."
     ]
   ],
   "solapes": [
@@ -106961,6 +107279,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-65",
       "Artículo 65. Competencias de las administraciones públi"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-18",
+      "Artículo 18. Simplificación y agilidad en las relacione"
     ]
   ],
   "sonoras": [
@@ -108319,6 +108643,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-16",
       "Artículo 16. Prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a un trato digno"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title3",
+      "art-11",
+      "Artículo 11. Capacitación profesional de adiestrador o "
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias comarcales."
     ]
   ],
   "solados": [
@@ -110807,6 +111149,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-23",
       "Artículo 23. Personal Inspector."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-58",
+      "Artículo 58. De las granjas cinegéticas."
     ]
   ],
   "so2": [
@@ -111181,6 +111529,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2015-4105",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y ámbito territorial."
     ]
   ],
   "sobordo": [
@@ -112139,6 +112493,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-26",
       "Artículo 26. Publicidad en materia de bebidas alcohólic"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-30-bis",
+      "Artículo 30 bis. Régimen económico y patrimonial."
     ]
   ],
   "sobreimpresion": [
@@ -112441,6 +112801,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
     ]
   ],
   "solipedos": [
@@ -112767,6 +113133,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbitos de intervención social."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "sofritos": [
@@ -112849,6 +113221,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-41",
+      "Artículo 41. Información en instalaciones deportivas."
     ]
   ],
   "sopas": [
@@ -113393,6 +113771,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-17",
       "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a un trato digno"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones de los Servicios Sociales de Ate"
     ]
   ],
   "sobrepeso": [
@@ -115371,6 +115767,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-28",
+      "Artículo 28. Exigencia de titulaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-17",
+      "Artículo 17. Concepto de técnicos del deporte."
     ]
   ],
   "someramente": [
@@ -115935,6 +116349,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-27",
       "Artículo 27. Medio ambiente y cambio climático."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-24",
+      "Artículo 24. Planes y programas de desarrollo rural."
     ]
   ],
   "soponizacion": [
@@ -116227,6 +116647,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-39",
       "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de control de la venta, suministro"
     ]
   ],
   "sobrecarga": [
@@ -116965,6 +117391,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
     ]
   ],
   "sobreimpresa": [
@@ -117683,6 +118115,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-38",
       "Artículo 38. Solapamiento de categorías."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title6",
+      "art-72",
+      "Artículo 72. Contenido del plan director de infraestruc"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-93",
+      "Artículo 93. Las reservas de la biosfera en Castilla y "
     ]
   ],
   "sobresale": [
@@ -119829,6 +120279,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-27",
+      "Artículo 27. Revocación o modificación unilateral en vi"
     ]
   ],
   "solitud": [
@@ -121391,6 +121847,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-12",
       "Artículo 12. Objeto."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title2",
+      "art-18",
+      "Artículo 18. Catálogo de Paisajes Sobresalientes de Cas"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title2",
+      "art-19",
+      "Artículo 19. Criterios para la conservación del paisaje"
     ]
   ],
   "sobresaliendo": [
@@ -121741,6 +122209,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos Generales."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title6",
+      "art-72",
+      "Artículo 72. Contenido del plan director de infraestruc"
     ]
   ],
   "sobrevivido": [
@@ -122667,6 +123141,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Responsables del perro de asistencia."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsables del perro de asistencia y del "
     ]
   ],
   "souvenirs": [
@@ -123009,6 +123507,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "solvencias": [
@@ -124115,6 +124619,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ]
+  ],
+  "sojoguti": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-88",
+      "Artículo 88. Ámbito territorial."
+    ]
+  ],
+  "sobradamente": [
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ]
+  ],
+  "sobreprescripcion": [
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-24",
+      "Artículo 24. Control de medicamentos, estupefacientes y"
     ]
   ]
 };

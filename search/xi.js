@@ -2153,6 +2153,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title9",
       "art-56",
       "Artículo 56. Tarjeta de aparcamiento para personas con "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-120",
+      "Artículo 120. Garantías de los procedimientos disciplin"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-139",
+      "Artículo 139. Concurrencia de responsabilidades discipl"
     ]
   ],
   "xiphias": [

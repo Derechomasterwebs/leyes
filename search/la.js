@@ -6069,6 +6069,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "laboratorios": [
@@ -7849,6 +7855,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-9677",
+      "title1",
+      "art-11",
+      "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-155",
+      "Artículo 155. Ámbito asociativo."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-180",
+      "Artículo 180. Revisión administrativa especial con fórm"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-184",
+      "Artículo 184. Procedimiento arbitral estatutario y de l"
     ]
   ],
   "laudos": [
@@ -8361,6 +8391,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title15",
       "art-159",
       "Artículo 159. Previsiones estatutarias o reglamentarias"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-181",
+      "Artículo 181. Cortes arbitrales."
     ]
   ],
   "lactancia": [
@@ -11205,6 +11241,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "lacustre": [
@@ -11847,6 +11889,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación del suelo."
     ]
   ],
   "lagunas": [
@@ -12383,6 +12431,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-64",
       "Artículo 64. Investigación y desarrollo en servicios so"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación del suelo."
     ]
   ],
   "laboratorio": [
@@ -15359,6 +15413,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "lamina": [
@@ -16119,6 +16179,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones de embalse, corrección y encau"
     ]
   ],
   "laminados": [
@@ -17741,6 +17807,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "lapso": [
@@ -18323,6 +18395,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-35",
       "Artículo 35. Ejecución forzosa en materia de seguridad "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-101",
+      "Artículo 101. De las multas coercitivas."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-58",
+      "Artículo 58. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-133",
+      "Artículo 133. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -26929,6 +27019,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "larrabetzu": [
@@ -27015,6 +27111,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-22",
+      "Artículo 22. Limitaciones a la promoción de bebidas alc"
     ]
   ],
   "lapices": [

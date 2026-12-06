@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "giro": [
@@ -3553,6 +3559,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos de la titularidad compartida."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-96",
+      "Artículo 96. Ordenación sucesoria del caserío."
     ]
   ],
   "giese": [
@@ -3901,6 +3913,36 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad e información de los servicios "
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-30",
+      "Artículo 30. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-37",
+      "Artículo 37. Normativa de instalaciones y equipamientos"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-42",
+      "Artículo 42. Registro de Instalaciones Deportivas de la"
     ]
   ],
   "gimnasia": [
@@ -3909,6 +3951,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-30",
       "Art. 30."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-136",
+      "Artículo 136. Conceptos básicos."
     ]
   ],
   "giratorios": [
@@ -4573,6 +4621,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "gimnasticos": [
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-136",
+      "Artículo 136. Conceptos básicos."
     ]
   ]
 };

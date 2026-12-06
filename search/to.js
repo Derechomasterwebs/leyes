@@ -619,6 +619,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-20",
       "Artículo 20. Defensa de funcionarios/as, autoridades y "
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "totalidad": [
@@ -3133,6 +3139,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-186",
       "Artículo 186. Sanciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "toxicas": [
@@ -9309,6 +9321,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-9",
       "Artículo 9. Ejercicio y disposición de acciones."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title5",
+      "art-34",
+      "Artículo 34. Toma de posesión y elecciones de segundo g"
     ]
   ],
   "tomo": [
@@ -16443,6 +16473,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-36",
       "Artículo 36. Nombramiento."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de los usuarios de las biblioteca"
     ]
   ],
   "tomadora": [
@@ -22147,6 +22183,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "toxico": [
@@ -24781,6 +24823,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-16",
+      "Artículo 16. Actuaciones en el ámbito de la justicia ju"
     ]
   ],
   "totalizacion": [
@@ -27951,6 +27999,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-9",
       "Artículo 9. Planeamiento insular."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
     ]
   ],
   "topograficamente": [
@@ -28551,6 +28611,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "tomarlos": [
@@ -28791,6 +28857,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "totalizaran": [
@@ -29583,6 +29655,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-54",
       "Artículo 54. Responsables."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
     ]
   ],
   "tomate": [
@@ -29755,6 +29833,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-41",
       "Artículo 41. Excepciones a las limitaciones de consumo "
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones en el ámbito judicial."
     ]
   ],
   "toledo": [
@@ -33479,6 +33569,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "torremendo": [
@@ -35843,6 +35939,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de atención integral a personas "
     ]
   ],
   "torica": [
@@ -36325,6 +36427,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "tocadiscos": [
@@ -36395,6 +36503,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del voluntariado."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-44",
+      "Artículo 44. Fines del Gobierno de Aragón en el ámbito "
     ]
   ],
   "tourist": [

@@ -7323,6 +7323,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-48",
+      "Artículo 48. La legítima."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-64",
+      "Artículo 64. Emisión de informes."
     ]
   ],
   "eqar": [
@@ -13937,6 +13949,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-60",
       "Artículo 60. Servicio en municipios sin Cuerpo creado."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title3",
+      "art-11",
+      "Artículo 11. Coordinación en los transportes urbanos."
     ]
   ],
   "equipararan": [
@@ -15849,6 +15867,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-119",
       "Artículo 119. Deducciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-148",
+      "Artículo 148. Equipamientos deportivos."
     ]
   ],
   "equivalent": [
@@ -18291,6 +18315,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-41",
+      "Artículo 41. Actuación de la Administración pública en "
     ]
   ],
   "equitativos": [
@@ -18473,6 +18503,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Fundamentos básicos del modelo de prevenció"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title4",
+      "art-46",
+      "Artículo 46. Financiación de la capitalidad."
     ]
   ],
   "equiparara": [
@@ -19131,6 +19167,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-15",
       "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-16",
+      "Artículo 16. Cualificación necesaria para el ejercicio "
     ]
   ],
   "equiparadas": [
@@ -21715,6 +21757,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias comunes de las administracione"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title7",
+      "art-53",
+      "Artículo 53. De la protección de las especies cinegétic"
     ]
   ],
   "equivalga": [
@@ -25315,6 +25363,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-372",
       "Artículo 372."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "equivocadamente": [

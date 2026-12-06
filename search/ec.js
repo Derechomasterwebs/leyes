@@ -3687,6 +3687,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-4617",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "economicas": [
@@ -9561,6 +9567,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-50",
+      "Artículo 50. Objetivos de la RANP."
     ]
   ],
   "ecologicos": [
@@ -10507,6 +10519,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-7",
+      "Artículo 7. Cooperativas y economatos."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "ecologicamente": [
@@ -13421,6 +13445,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-60",
       "Artículo 60. Reglamento de pesca profesional en el Mar "
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "ecu": [
@@ -17543,6 +17573,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-4",
       "Artículo 4. Unidades de medida en las distintas modalid"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades y funciones del sistema de form"
     ]
   ],
   "ecdc": [

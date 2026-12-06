@@ -3693,6 +3693,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-114",
+      "Artículo 114. Órganos competentes."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-98",
+      "Artículo 98. Periodicidad de las sesiones plenarias ord"
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de miembro del Ple"
     ]
   ],
   "pierdan": [
@@ -4151,6 +4169,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title10",
+      "art-135",
+      "Artículo 135. Servicios especiales."
     ]
   ],
   "piden": [
@@ -4237,6 +4261,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-19",
       "Artículo 19. Derechos y deberes de las personas destina"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-36",
+      "Artículo 36. Recursos humanos."
     ]
   ],
   "piscicolas": [
@@ -4851,6 +4881,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-26",
       "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-33",
+      "Artículo 33. La actividad cinegética y piscícola."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-43",
+      "Artículo 43. Frezaderos."
     ]
   ],
   "pisos": [
@@ -5465,6 +5507,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-7",
       "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-32",
+      "Artículo 32. Incorporación social."
     ]
   ],
   "pignoraticios": [
@@ -6533,6 +6587,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Impuesto sobre sucesiones y donaciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-68",
+      "Artículo 68. Nacimiento y extinción de la troncalidad."
     ]
   ],
   "pignoracion": [
@@ -9991,6 +10051,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y exclusión."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-69",
+      "Artículo 69. Responsabilidad por daños producidos por e"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-33",
+      "Artículo 33. La actividad cinegética y piscícola."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-107",
+      "Artículo 107. De la cría de las especies de la fauna si"
     ]
   ],
   "piedra": [
@@ -10567,6 +10645,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-8",
       "Artículo 8. Información económica, presupuestaria y est"
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title3",
+      "art-14",
+      "Artículo 14. El pleno."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición y elección."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title4",
+      "art-13",
+      "Artículo 13. Pleno."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title3",
+      "art-7",
+      "Artículo 7. El pleno."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-34",
+      "Artículo 34. El pleno."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-9",
+      "Artículo 9. El Pleno."
     ]
   ],
   "piscinas": [
@@ -11169,6 +11283,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "pivat": [
@@ -14523,6 +14649,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-111",
       "Artículo 111. La solicitud y su tramitación."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-153",
+      "Artículo 153. Medidas cautelares."
     ]
   ],
   "pidiera": [
@@ -15043,6 +15175,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-15",
       "Artículo 15. De las reuniones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-79",
+      "Artículo 79. Otorgamiento de la escritura de la comprav"
     ]
   ],
   "piso": [
@@ -15737,6 +15875,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "pipa": [
@@ -17061,6 +17205,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "pignorado": [
@@ -17973,6 +18123,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-37",
       "Artículo 37. Plazo para la resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-34",
+      "Artículo 34. Realización de inventario."
     ]
   ],
   "pidiesen": [
@@ -20727,6 +20883,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "piezometricos": [
@@ -21159,6 +21321,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
     [
       "BOE-A-2017-9487",
       "title2",
+      "art-16",
+      "Artículo 16. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
       "art-16",
       "Artículo 16. Normas para el ejercicio del derecho de ac"
     ]
@@ -22617,6 +22785,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Entrega de las participaciones en el Fondo."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-10",
+      "Artículo 10. Ámbito de aplicación personal."
     ]
   ],
   "piadosas": [

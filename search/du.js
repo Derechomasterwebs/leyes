@@ -1769,6 +1769,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-53",
       "Artículo 53. Criterios en la prestación de asistencia."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title2",
+      "art-20",
+      "Artículo 20. Participación sectorial y territorial."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-34",
+      "Artículo 34. Ordenación."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-36",
+      "Artículo 36. Formación profesional dual."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-37",
+      "Artículo 37. Colaboración en la formación en alternanci"
     ]
   ],
   "duelo": [
@@ -1873,6 +1915,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-20",
       "Artículo 20. Apoyo a la familia y a las personas cuidad"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title4",
+      "art-22",
+      "Artículo 22. Apoyo a la familia y a las personas cuidad"
     ]
   ],
   "dure": [
@@ -3847,6 +3901,54 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias distintas de las propias y de "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-17",
+      "Artículo 17. Organización y práctica de la actividad fí"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title6",
+      "art-72",
+      "Artículo 72. Contenido del plan director de infraestruc"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-44",
+      "Artículo 44. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title6",
+      "art-28",
+      "Artículo 28. Relaciones con organizaciones e institucio"
     ]
   ],
   "duplicidades": [
@@ -4707,6 +4809,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-65",
       "Artículo 65. Competencias de las administraciones públi"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-35",
+      "Artículo 35. Régimen jurídico del servicio público."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-7",
+      "Artículo 7. Relaciones administrativas."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-67-bis",
+      "Artículo 67 bis. Asesorías propias en el ámbito de la j"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title4",
+      "art-39",
+      "Artículo 39. Coordinación sociosanitaria."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias municipales."
     ]
   ],
   "duplo": [
@@ -6207,6 +6351,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-120",
       "Artículo 120. Los liquidadores."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-11",
+      "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición y elección."
     ]
   ],
   "duradero": [
@@ -14173,6 +14329,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-125",
       "Artículo 125. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-21",
+      "Artículo 21. De la suspensión de la actividad cinegétic"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
     ]
   ],
   "duplicaran": [
@@ -17337,6 +17505,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-25",
       "Artículo 25. Sesiones y debates."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-97",
+      "Artículo 97. Propuestas no decisorias."
     ]
   ],
   "dudosas": [
@@ -17847,6 +18021,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "dunas": [
@@ -18231,6 +18411,22 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "dupont": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "duponti": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ]
 };

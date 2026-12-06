@@ -99,6 +99,12 @@ window.BOE_SEARCH_SHARDS["xa"] = {
       "title4",
       "art-45",
       "Artículo 45. Xarxa Valenciana d’Albergs Juvenils."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title3",
+      "art-21",
+      "Artículo 21. Integrantes."
     ]
   ],
   "xantocromia": [

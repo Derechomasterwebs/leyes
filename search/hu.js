@@ -10415,6 +10415,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-8",
+      "Artículo 8. Del acceso y el tránsito por el medio natur"
     ]
   ],
   "humanistico": [
@@ -11373,6 +11391,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación del Estatuto del Servicio Cán"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title2",
+      "art-6",
+      "Artículo 6. Atribuciones del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones de los Consejeros."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-47",
+      "Artículo 47. Derechos individuales ejercidos colectivam"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-66",
+      "Artículo 66. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-152",
+      "Artículo 152. Faltas muy graves."
     ]
   ],
   "huespedes": [
@@ -11713,6 +11761,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-41",
       "Artículo 41. Excepciones a las limitaciones de consumo "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "humos": [
@@ -14537,6 +14597,54 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-21",
+      "Artículo 21. De la suspensión de la actividad cinegétic"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-60",
+      "Artículo 60. De la comercialización de las piezas de ca"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-111",
+      "Artículo 111. La tenencia de aves de presa y la cetrerí"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "humanidades": [
@@ -15841,6 +15949,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-30",
       "Artículo 30. Patrimonio lingüístico."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-3",
+      "Artículo 3. Sectores de interés concurrente."
     ]
   ],
   "humillen": [
@@ -16061,6 +16175,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Sector público autonómico."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-11",
+      "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title8",
+      "art-48",
+      "Artículo 48. El Pleno."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title8",
+      "art-54",
+      "Artículo 54. Convenios."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-25",
+      "Artículo 25. Las bibliotecas públicas del Estado en Ara"
     ]
   ],
   "humedales": [
@@ -16591,6 +16729,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-31",
+      "Artículo 31. Concentración parcelaria."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones de embalse, corrección y encau"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-94",
+      "Artículo 94. Áreas Ramsar en Castilla y León."
     ]
   ],
   "huerfanos": [
@@ -18221,6 +18377,48 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-21",
+      "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-24",
+      "Artículo 24. Planes y programas de desarrollo rural."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-37",
+      "Artículo 37. Vegetación de cauces y riberas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-83",
+      "Artículo 83. Concepto."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-85",
+      "Artículo 85. Zonas húmedas de interés especial."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-92",
+      "Artículo 92. Acuerdos de gestión."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-94",
+      "Artículo 94. Áreas Ramsar en Castilla y León."
     ]
   ],
   "huerfano": [
@@ -19141,6 +19339,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-55",
       "Artículo 55. Comunicación de información a la Comisión "
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "hubo": [
@@ -21957,6 +22161,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-50",
+      "Artículo 50. De los hurones para la caza del conejo."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-95",
+      "Artículo 95. Del procedimiento administrativo sancionad"
     ]
   ],
   "huron": [
@@ -22007,6 +22235,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "humedo": [
@@ -22499,6 +22733,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-85",
+      "Artículo 85. Zonas húmedas de interés especial."
     ]
   ],
   "humedal": [
@@ -23327,6 +23573,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Desarrollo de indicadores cuantitativos."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "hurtada": [

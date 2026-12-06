@@ -11107,6 +11107,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Organizaciones del tercer sector social de "
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "hidraulicos": [
@@ -13707,6 +13713,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Junta de Comunidades de "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-96",
+      "Artículo 96. Infracciones leves."
     ]
   ],
   "historia": [
@@ -26607,6 +26625,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-8",
+      "Artículo 8. Causas justificadas de desocupación de una "
     ]
   ],
   "hiciere": [
@@ -28003,6 +28027,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-17",
       "Artículo 17. Ayudas al alquiler para familias afectadas"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-22",
+      "Artículo 22. Colaboración con la Comunidad Autónoma en "
     ]
   ],
   "hipotecado": [
@@ -28752,6 +28782,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
     ],
     [
       "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -29677,6 +29713,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-25",
       "Artículo 25. Cumplimiento de las medidas de autoprotecc"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-109",
+      "Artículo 109. Reintroducción de especies extinguidas."
     ]
   ],
   "hitos": [
@@ -31687,6 +31729,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-28",
       "Artículo 28. Presentación de solicitudes e inicio de la"
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title5",
+      "art-39",
+      "Artículo 39. Tutela."
     ]
   ],
   "hipocarbonicos": [
@@ -32967,6 +33015,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsables del perro de asistencia y del "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión y pérdida de las condiciones de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "hidrologico": [
@@ -35619,6 +35709,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-25",
+      "Artículo 25. Planificación hidrológica."
     ]
   ],
   "hidrogeologicas": [
@@ -39411,6 +39507,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-107",
+      "Artículo 107. De la cría de las especies de la fauna si"
     ]
   ],
   "hibridaciones": [
@@ -44121,6 +44223,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "hidratacion": [
@@ -44162,6 +44270,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
     ],
     [
       "BOE-A-2018-10580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-10200",
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
@@ -45091,6 +45205,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-15",
       "Artículo 15. Autorizaciones y órgano sustantivo en mate"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-25",
+      "Artículo 25. Planificación hidrológica."
     ]
   ],
   "hidronivel": [
@@ -46547,6 +46667,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "hispanohablante": [
@@ -48091,6 +48217,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-10",
       "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
     ]
   ],
   "hipersexualizadas": [
@@ -48763,6 +48895,20 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ]
+  ],
+  "hilburuko": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-22",
+      "Artículo 22. Formas de testar."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-23",
+      "Artículo 23. Testamento en peligro de muerte o «hilburu"
     ]
   ]
 };

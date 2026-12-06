@@ -11669,6 +11669,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-20",
       "Artículo 20. Actas de control financiero."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title8",
+      "art-113",
+      "Artículo 113. Evaluación del desempeño."
     ]
   ],
   "dada": [
@@ -13187,6 +13193,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Convenio regulador."
     ]
   ],
   "danza": [
@@ -15987,6 +15999,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-13",
+      "Artículo 13. Objetivos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-2",
+      "Artículo 2. De la acción de cazar."
     ]
   ],
   "dacion": [
@@ -16493,6 +16517,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-88",
+      "Artículo 88. Órdenes del día."
     ]
   ],
   "danosa": [
@@ -16665,6 +16695,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades de la acción pública en materia"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-7",
+      "Artículo 7. Medidas judiciales."
     ]
   ],
   "dane": [
@@ -16859,6 +16895,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-43",
       "Artículo 43. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
     ]
   ],
   "danar": [
@@ -17479,6 +17521,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title1",
+      "art-1",
+      "Artículo 1. Nombramiento y cese."
     ]
   ],
   "danando": [
@@ -18783,6 +18837,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-183",
+      "Artículo 183. Procedimiento arbitral en vía de recurso."
     ]
   ],
   "danen": [
@@ -19039,6 +19099,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-16",
       "Artículo 16. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-128",
+      "Artículo 128. Restauración del medio natural dañado."
     ]
   ],
   "danado": [
@@ -19317,6 +19383,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-22",
       "Artículo 22. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-128",
+      "Artículo 128. Restauración del medio natural dañado."
     ]
   ],
   "damasquinados": [
@@ -20131,6 +20203,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-23",
+      "Artículo 23. Apertura de datos."
     ]
   ],
   "daten": [
@@ -21437,6 +21515,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "dancistico": [
@@ -21791,6 +21875,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-38",
       "Artículo 38. Imposición de la condecoración de la Medal"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
     ]
   ],
   "dactiloscopicos": [

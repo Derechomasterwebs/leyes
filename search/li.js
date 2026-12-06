@@ -5863,6 +5863,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatuto de la persona denunciante."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-55",
+      "Artículo 55. Extinción de la legítima viudal o del miem"
     ]
   ],
   "libremente": [
@@ -21753,6 +21759,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-28",
       "Artículo 28. Publicidad exterior e interior en materia "
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title2",
+      "art-19",
+      "Artículo 19. Criterios para la conservación del paisaje"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-26",
+      "Artículo 26. Planificación de infraestructuras."
     ]
   ],
   "liderazgo": [
@@ -23817,6 +23835,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-47-bis",
       "Artículo 47 Bis. Bases jurídicas para el tratamiento de"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "limitada": [
@@ -31419,6 +31443,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-74",
       "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-37",
+      "Artículo 37. Órganos jurisdiccionales de las federacion"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title7",
+      "art-78",
+      "Artículo 78. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-21",
+      "Articulo 21. Comité de Actividad Física y Deporte en Ed"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-141",
+      "Artículo 141. Composición."
     ]
   ],
   "limiten": [
@@ -36065,6 +36113,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-138",
       "Artículo 138. Libertad de objeto."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-125",
+      "Artículo 125. Actos anulables."
     ]
   ],
   "liquidar": [
@@ -42069,6 +42123,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-34",
+      "Artículo 34. Ordenación."
     ]
   ],
   "litoral": [
@@ -43381,6 +43441,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-24",
       "Artículo 24. Derechos de autor."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-29",
+      "Artículo 29. Vigencia y adecuación de los PORN."
     ]
   ],
   "licuados": [
@@ -47155,6 +47227,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Zonas de protección."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-24",
+      "Artículo 24. La reutilización de la información pública"
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title5",
+      "art-34",
+      "Artículo 34. Órganos de gobierno en funciones."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title5",
+      "art-24",
+      "Artículo 24. Órganos de gobierno en funciones."
     ]
   ],
   "licitacion": [
@@ -52093,6 +52183,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-64",
       "Artículo 64. Obligaciones de las fundaciones del sector"
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-47",
+      "Artículo 47. Evaluación del servicio y emisión de certi"
     ]
   ],
   "licitadores": [
@@ -53483,6 +53585,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Compatibilidad."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-70",
+      "Artículo 70. Planes rectores de uso y gestión."
     ]
   ],
   "litigiosas": [
@@ -53809,6 +53917,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-125",
+      "Artículo 125. Ámbito del arbitraje en materia de la act"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title14",
+      "art-158",
+      "Artículo 158. Arbitraje y mediación."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title14",
+      "art-159",
+      "Artículo 159. Sección arbitral y de mediación del Comit"
     ]
   ],
   "licitadoras": [
@@ -55275,6 +55401,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title8",
+      "art-84",
+      "Artículo 84. Ámbito objetivo de la política de prevenci"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-173",
+      "Artículo 173. Listado de sustancias, grupos farmacológi"
     ]
   ],
   "licitante": [
@@ -56949,6 +57087,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-8",
+      "Artículo 8. Adscripción a las Cámaras Oficiales de Come"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title2",
+      "art-10",
+      "Artículo 10. Adscripción a la Cámara."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-10",
+      "Artículo 10. Adscripción."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title4",
+      "art-18",
+      "Artículo 18. Adscripción a la Cámara."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title2",
+      "art-5",
+      "Artículo 5. Adscripción."
     ]
   ],
   "libranzas": [
@@ -64295,6 +64475,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de demarcaciones."
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-8",
+      "Artículo 8. Integración de Cámaras."
     ]
   ],
   "limitados": [
@@ -70883,6 +71069,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-7",
       "Artículo 7. Medidas excepcionales en materia de contrat"
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-36",
+      "Artículo 36. El presidente o presidenta."
     ]
   ],
   "librados": [
@@ -73087,6 +73279,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title8",
+      "art-90",
+      "Artículo 90. Política en materia de prevención y lucha "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Dirección General compet"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-18",
+      "Artículo 18. Programa de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
     ]
   ],
   "ligas": [
@@ -73539,6 +73767,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-16",
+      "Artículo 16. Cualificación necesaria para el ejercicio "
     ]
   ],
   "liga": [
@@ -73997,6 +74231,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Niveles de las actividades."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones comunes a las competiciones "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "licenciatura": [
@@ -74545,6 +74791,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-37",
       "Artículo 37. Escala de letrados de la Xunta de Galicia."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-15",
+      "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-17",
+      "Artículo 17. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-18",
+      "Artículo 18. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-14",
+      "Artículo 14. El director gerente."
     ]
   ],
   "liquidan": [
@@ -75035,6 +75311,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-42",
       "Artículo 42. Liquidación."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-138",
+      "Artículo 138. Deudas y obligaciones."
     ]
   ],
   "liquidable": [
@@ -77405,6 +77687,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Carta de los Derechos Fundamentales de la U"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-65",
+      "Artículo 65. El Programa Carné Joven."
     ]
   ],
   "lindan": [
@@ -79721,6 +80009,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación de la Ley 8/2008, de 10 de ju"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-12",
+      "Artículo 12. Información institucional y organizativa."
     ]
   ],
   "limito": [
@@ -81709,6 +82003,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
     ]
   ],
   "licuado": [
@@ -85771,6 +86071,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-58",
       "Artículo 58. Áreas y criterios de actuación aplicables "
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-32",
+      "Artículo 32. Incorporación social."
     ]
   ],
   "licenciatario": [
@@ -86619,6 +86925,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10. Estatutos de la fundación."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-30",
+      "Artículo 30. Ventas promocionales."
     ]
   ],
   "libranza": [
@@ -87065,6 +87377,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-56",
       "Artículo 56. Contenido de los planes de movilidad soste"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-17",
+      "Artículo 17. Concepto de actividad física y deporte en "
     ]
   ],
   "licitadas": [
@@ -87507,6 +87825,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-165",
       "Artículo 165. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-149",
+      "Artículo 149. Exigencia de responsabilidad disciplinari"
     ]
   ],
   "liberase": [
@@ -89427,6 +89751,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-11",
       "Artículo 11. Modalidades de constitución."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del testamento mancomunado."
     ]
   ],
   "liberaran": [
@@ -89765,6 +90095,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-18",
       "Artículo 18. Presupuestos de las universidades públicas"
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-8",
+      "Artículo 8. Integración de Cámaras."
     ]
   ],
   "lince": [
@@ -90607,6 +90943,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "lisas": [
@@ -90885,6 +91227,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9",
       "Artículo 9. Integración y calidad paisajísticas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ],
   "liso": [
@@ -92161,6 +92509,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-58",
       "Artículo 58. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-56",
+      "Artículo 56. Concepto y composición."
     ]
   ],
   "limitadamente": [
@@ -92685,6 +93045,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-148",
       "Artículo 148. Principios generales aplicables a los der"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-12",
+      "Artículo 12. Información institucional y organizativa."
     ]
   ],
   "librilla": [
@@ -92705,6 +93071,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "litosomas": [
@@ -92915,6 +93287,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-17",
+      "Artículo 17. De la integración de fincas en los cotos d"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-31",
+      "Artículo 31. De las zonas no cinegéticas."
     ]
   ],
   "lisimetricas": [

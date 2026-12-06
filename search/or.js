@@ -23349,6 +23349,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-14",
       "Artículo 14. Objetivos en el ámbito de la prevención de"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title5",
+      "art-61",
+      "Artículo 61. Formación para la iniciación deportiva."
     ]
   ],
   "ordenadora": [
@@ -28109,6 +28115,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-46",
+      "Artículo 46. Finalidades del registro."
     ]
   ],
   "ordenara": [
@@ -32403,6 +32415,54 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-14",
       "Artículo 14. Eventos con animales de compañía."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones comunes a las competiciones "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen de las competiciones deportivas po"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen de las actividades físico recreati"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-107",
+      "Artículo 107. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-109",
+      "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-113",
+      "Artículo 113. Derechos de las personas con licencia fed"
     ]
   ],
   "organizarse": [
@@ -32963,6 +33023,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-creacion-y-regimen-juridico-del-registro-de-g",
       "Artículo único. Creación y régimen jurídico del Registr"
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "organizan": [
@@ -33703,6 +33769,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-21",
       "Artículo 21. El Consejo de la Cataluña Exterior."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-29",
+      "Artículo 29. Las bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-19",
+      "Artículo 19. Servicios Sociales de Atención Especializa"
     ]
   ],
   "ordenando": [
@@ -34551,6 +34635,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-56",
       "Artículo 56. Planificación económica."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-83",
+      "Artículo 83. La saca foral."
     ]
   ],
   "ordenado": [
@@ -39049,6 +39139,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-55",
       "Artículo 55. Principios de la gestión económico-financi"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-24",
+      "Artículo 24. Planes y programas de desarrollo rural."
     ]
   ],
   "originado": [
@@ -46781,6 +46877,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Profesiones reguladas del deporte."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-33",
+      "Artículo 33. Las relaciones de puestos de trabajo."
     ]
   ],
   "organizaran": [
@@ -53729,6 +53837,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-32",
+      "Artículo 32. Prospección de necesidades de formación y "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-9",
+      "Artículo 9. Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-10",
+      "Artículo 10. Entrenador Deportivo."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-11",
+      "Artículo 11. Preparador Físico."
     ]
   ],
   "oralmente": [
@@ -63605,6 +63737,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ornamentacion": [
@@ -65153,6 +65291,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Prevención de las adicciones."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del Sistema Público de "
     ]
   ],
   "ortopedias": [
@@ -65631,6 +65775,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-43",
       "Artículo 43. Condiciones de otorgamiento."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-3",
+      "Artículo 3. Sectores de interés concurrente."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-7",
+      "Artículo 7. Compromisos del Ayuntamiento de Mérida deri"
     ]
   ],
   "ornamental": [
@@ -72809,6 +72965,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title5",
+      "art-64",
+      "Artículo 64. Distintivo de calidad sobre cualificación "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-93",
+      "Artículo 93. Sujetos responsables, procedimiento y obli"
     ]
   ],
   "organizadora": [
@@ -73429,6 +73597,72 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-39",
       "Artículo 39. Régimen de comunicación previa."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen de las competiciones deportivas po"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen de las actividades físico recreati"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos de los deportistas."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones de los deportistas."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-96",
+      "Artículo 96. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-98",
+      "Artículo 98. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-74",
+      "Artículo 74. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2015-4329",
+      "title1",
+      "art-3",
+      "Artículo 3. Igualdad de género y composición equilibrad"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas de protección comunes a todos los "
     ]
   ],
   "organizada": [
@@ -74419,6 +74653,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Estructura del Sistema Archivístico Valenci"
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito territorial."
     ]
   ],
   "orales": [
@@ -75243,6 +75483,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-38",
+      "Artículo 38. Estatuto general de las personas usuarias:"
     ]
   ],
   "originaron": [
@@ -75677,6 +75923,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-68",
       "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-100",
+      "Artículo 100. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-203",
+      "Artículo 203. Criterios para la graduación."
     ]
   ],
   "ordeno": [
@@ -77075,6 +77333,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-33",
       "Artículo 33. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-88",
+      "Artículo 88. Órdenes del día."
     ]
   ],
   "ordenare": [
@@ -79301,6 +79571,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-12",
       "Artículo 12. Ejercicio y disposición de acciones."
+    ],
+    [
+      "BOE-A-2015-9677",
+      "title1",
+      "art-12",
+      "Artículo 12. Sanciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-19",
+      "Artículo 19. Sucesión universal y particular."
     ]
   ],
   "orientativo": [
@@ -80011,6 +80293,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-149",
       "Artículo 149. Plan de Acción de Educación Ambiental par"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-52",
+      "Artículo 52. Instrumentos de participación ciudadana."
     ]
   ],
   "ornamentales": [
@@ -82679,6 +82967,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. Personal directivo dependiente de la Direc"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-12",
+      "Artículo 12. Información institucional y organizativa."
     ]
   ],
   "orquestas": [
@@ -83789,6 +84083,48 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-125",
       "Artículo 125. Servicios de atención posadoptiva."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-3",
+      "Artículo 3. Conflictos objeto de mediación social y fam"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-10",
+      "Artículo 10. Coste de la mediación."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-18",
+      "Artículo 18. Inicio de la mediación."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-19",
+      "Artículo 19. Designación de la persona mediadora."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title3",
+      "art-24",
+      "Artículo 24. Concepto."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title3",
+      "art-25",
+      "Artículo 25. Responsables de la mediación."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title3",
+      "art-26",
+      "Artículo 26. Persona mediadora para la búsqueda de oríg"
     ]
   ],
   "orlada": [
@@ -84565,6 +84901,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-47",
       "Artículo 47. Adecuación del ordenamiento urbanístico, t"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas de conflicto."
     ]
   ],
   "originador": [
@@ -87703,6 +88045,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-42",
       "Artículo 42. Recursos humanos."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title4",
+      "art-39",
+      "Artículo 39. Coordinación sociosanitaria."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-152",
+      "Artículo 152. Ámbito disciplinario."
     ]
   ],
   "ordenarlo": [
@@ -88357,6 +88711,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "originadoras": [
@@ -89555,6 +89921,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-19",
       "Artículo 19. Comisión interdepartamental de políticas d"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-16",
+      "Artículo 16. Servicios ocupacionales."
     ]
   ],
   "ortiz": [
@@ -90525,6 +90897,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "organizatoria": [
@@ -90771,6 +91149,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "ortotanasia": [
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ]
+  ],
+  "ortega": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "orse": [
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-26",
+      "Artículo 26. La realidad LGBTI en el ámbito de la respo"
     ]
   ]
 };

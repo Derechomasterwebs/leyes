@@ -4383,6 +4383,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Avocación."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-57",
+      "Artículo 57. Avocación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-87",
+      "Artículo 87. Funciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-93",
+      "Artículo 93. Facultades de control sobre las federacion"
     ]
   ],
   "avocado": [
@@ -4687,6 +4705,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-53",
       "Artículo 53. Medidas extraordinarias de supervisión y c"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-93",
+      "Artículo 93. Facultades de control sobre las federacion"
     ]
   ],
   "avalada": [
@@ -5501,6 +5525,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-53",
       "Artículo 53. Criterios en la prestación de asistencia."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios de prestación de la asistencia."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-44",
+      "Artículo 44. Concepto y objeto."
     ]
   ],
   "avanza": [
@@ -5997,6 +6033,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Segundo aval a empresas."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación y proclamación de candidatura"
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title4",
+      "art-18",
+      "Artículo 18. Presentación y proclamación de candidatos."
     ]
   ],
   "avalar": [
@@ -12739,6 +12787,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-53",
       "Artículo 53. Medidas extraordinarias de supervisión y c"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-10",
+      "Artículo 10. Límites a las obligaciones de transparenci"
     ]
   ],
   "avenidas": [
@@ -14871,6 +14925,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
     ]
   ],
   "avenencia": [
@@ -15789,6 +15849,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-131",
+      "Artículo 131. Actuaciones previas."
     ]
   ],
   "avalistas": [
@@ -19207,6 +19273,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-57",
+      "Artículo 57. Avocación."
     ]
   ],
   "avanzan": [
@@ -21081,6 +21153,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-46",
       "Artículo 46. Reservas Genéticas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-37",
+      "Artículo 37. Reconocimiento y calificación de modalidad"
     ]
   ],
   "avd": [
@@ -21171,6 +21249,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-49",
+      "Artículo 49. De la cetrería."
     ]
   ],
   "avena": [
@@ -21673,6 +21757,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
     ]
   ],
   "avalan": [
@@ -22047,6 +22137,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas de conectividad ecológica."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-30",
+      "Artículo 30. La actividad agropecuaria."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-44",
+      "Artículo 44. Líneas de transporte y distribución de ene"
     ]
   ],
   "aviar": [
@@ -22969,6 +23071,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ],
   "avioneta": [
@@ -23253,6 +23361,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-41",
       "Artículo 41. Remisión de la solicitud al órgano compete"
+    ]
+  ],
+  "aviste": [
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ]
 };

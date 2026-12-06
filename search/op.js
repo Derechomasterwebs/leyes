@@ -3525,6 +3525,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "optimizacion": [
@@ -12101,6 +12113,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos o servicios accesorios."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "operadores": [
@@ -22847,6 +22865,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-6",
       "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title5",
+      "art-27",
+      "Artículo 27. Derecho de sufragio pasivo."
     ]
   ],
   "opte": [
@@ -32117,6 +32141,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "optarse": [
@@ -34759,6 +34789,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-24",
       "Artículo 24. Calificación de entidad valenciana socialm"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-16",
+      "Artículo 16. Censo de entidades juveniles de Aragón."
     ]
   ],
   "optase": [
@@ -34923,6 +34959,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-22",
       "Artículo 22. Seguimiento ambiental de las actuaciones d"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-79",
+      "Artículo 79. Otorgamiento de la escritura de la comprav"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-54",
+      "Artículo 54. Órganos especiales de administración."
     ]
   ],
   "opticos": [
@@ -37777,6 +37825,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para realizar una venta en liqu"
     ]
   ],
   "optaran": [
@@ -40245,6 +40299,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios de organización y de funcionami"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-25",
+      "Artículo 25. Transporte de viajeros urbano y metropolit"
     ]
   ],
   "operadoras": [
@@ -45061,6 +45121,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-26",
       "Artículo 26. Actos de disposición o gravamen."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "opuestas": [
@@ -45159,6 +45225,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y funciones"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "opone": [
@@ -46151,6 +46223,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title10",
       "art-64",
       "Artículo 64. Medidas de promoción y protección."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de actuación."
     ]
   ],
   "opcionales": [
@@ -47057,6 +47135,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-49",
       "Artículo 49. Autorizaciones."
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-8",
+      "Artículo 8. Integración de Cámaras."
     ]
   ],
   "operantes": [
@@ -47593,6 +47677,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-9",
+      "Artículo 9. Sujeto pasivo."
     ]
   ],
   "opuestos": [
@@ -48061,6 +48151,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-28",
       "Artículo 28. La asistencia sanitaria de las personas de"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-29",
+      "Artículo 29. Protección sanitaria."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-144",
+      "Artículo 144. Contenido."
     ]
   ],
   "opiaceos": [
@@ -48117,6 +48219,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-53",
       "Artículo 53. Criterios en la prestación de asistencia."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title5",
+      "art-49",
+      "Artículo 49. Centros y servicios de tratamiento con opi"
     ]
   ],
   "optimiza": [
@@ -49549,6 +49657,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-29",
       "Artículo 29. Registro electrónico de proveedores de la "
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-23",
+      "Artículo 23. Apertura de datos."
     ]
   ],
   "operator": [
@@ -49689,6 +49803,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos y libertades."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-92",
+      "Artículo 92. Obligaciones de buen gobierno."
     ]
   ],
   "operatoria": [
@@ -49783,6 +49903,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-94",
       "Artículo 94. Competencia."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-109",
+      "Artículo 109. Resolución del pacto sucesorio."
     ]
   ],
   "opaq": [

@@ -13491,6 +13491,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title25",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-13",
+      "Artículo 13. Derecho de acceso a lugares y espacios pri"
     ]
   ],
   "urbanas": [
@@ -20969,6 +20975,22 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "urogallus": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "urogallo": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ]
 };

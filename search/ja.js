@@ -1271,6 +1271,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
     ]
   ],
   "jardin": [
@@ -2577,6 +2583,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación territorial."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "jable": [
@@ -3065,6 +3077,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
     ]
   ],
   "jarras": [
@@ -3303,6 +3321,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley 13/2013, de 23 de d"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-16",
+      "Artículo 16. De la clasificación de los cotos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "jamas": [

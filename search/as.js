@@ -7071,6 +7071,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones de los Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-28",
+      "Artículo 28. Los Concejales no adscritos."
+    ],
+    [
+      "BOE-A-2015-4617",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de valoración y justificación de"
     ]
   ],
   "asistencia": [
@@ -15611,6 +15623,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-54",
+      "Artículo 54. Modalidades de enseñanza y titulaciones."
     ]
   ],
   "asegurar": [
@@ -30021,6 +30039,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias municipales."
     ]
   ],
   "aspecto": [
@@ -65237,6 +65261,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-32",
       "Artículo 32. Prevención de la corrupción."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de los jóvenes LGBTI."
     ]
   ],
   "asesoria": [
@@ -66489,6 +66519,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-42",
       "Artículo 42. Movilidad."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-61",
+      "Artículo 61. Retribuciones del personal funcionario en "
     ]
   ],
   "asignen": [
@@ -72665,6 +72701,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-24",
       "Artículo 24. Asociaciones de federaciones deportivas ga"
+    ],
+    [
+      "BOE-A-2015-9677",
+      "title1",
+      "art-13",
+      "Artículo 13. Relaciones entre organizaciones interprofe"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-56",
+      "Artículo 56. Asociación a una federación deportiva de C"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-45",
+      "Artículo 45. Naturaleza jurídica."
     ]
   ],
   "asume": [
@@ -74573,6 +74627,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-85",
       "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title4",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "asimilada": [
@@ -81313,6 +81373,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-69",
+      "Artículo 69. Responsabilidad por daños producidos por e"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
     ]
   ],
   "asesor": [
@@ -84113,6 +84185,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-42",
       "Artículo 42. Habilitación a personal funcionario que pr"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-9",
+      "Artículo 9. Inmediación."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title2",
+      "art-30",
+      "Artículo 30. Quórum de asistencia y adopción de acuerdo"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-48",
+      "Artículo 48. Consejos de sector."
     ]
   ],
   "asegurables": [
@@ -88799,6 +88889,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. La consejería competente en materia de vivi"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title3",
+      "art-41",
+      "Artículo 41. Juventud y medio rural."
     ]
   ],
   "asilo": [
@@ -90405,6 +90501,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-67",
+      "Artículo 67. Extensión de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-118",
+      "Artículo 118. Reserva sobre bienes adquiridos de descen"
     ]
   ],
   "asegurarles": [
@@ -92995,6 +93103,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. La Oficina de Control Económico."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-3",
+      "Artículo 3. Facultades del IRIAF."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title6",
+      "art-56",
+      "Artículo 56. Personal de inspección."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "ascienda": [
@@ -93797,6 +93923,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-52",
       "Artículo 52. Derecho y porcentaje de reserva."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-32",
+      "Artículo 32. Programa de capacitación y actualización p"
     ]
   ],
   "aspirante": [
@@ -94989,6 +95121,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-97",
       "Artículo 97. Irrenunciabilidad y límites a la participa"
+    ],
+    [
+      "BOE-A-2015-4329",
+      "title1",
+      "art-3",
+      "Artículo 3. Igualdad de género y composición equilibrad"
     ]
   ],
   "asignarle": [
@@ -95221,6 +95359,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-115",
       "Artículo 115. Acceso a las notificaciones."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title10",
+      "art-136",
+      "Artículo 136. Servicio en otras Administraciones Públic"
     ]
   ],
   "asocios": [
@@ -95765,6 +95909,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-28",
       "Artículo 28. Estudios, investigaciones y estadísticas."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-34",
+      "Artículo 34. Ordenación."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias municipales."
     ]
   ],
   "asumiendolas": [
@@ -96183,6 +96339,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-109",
       "Artículo 109. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-121",
+      "Artículo 121. Ejecutividad de las sanciones."
     ]
   ],
   "asequible": [
@@ -99567,6 +99729,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-26",
       "Artículo 26. Control interno de la gestión económica."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-37",
+      "Artículo 37. Personal."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto de deportista."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-15",
+      "Artículo 15. Deportistas populares y de recreación y oc"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-56",
+      "Artículo 56. Concepto y objeto."
     ]
   ],
   "asegurandose": [
@@ -99863,6 +100049,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-25",
       "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-9",
+      "Artículo 9. Información sobre el patrimonio natural."
     ]
   ],
   "aseis": [
@@ -101645,6 +101837,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-29",
       "Artículo 29. Asistencia a órganos colegiados."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la información pública."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-181",
+      "Artículo 181. Cortes arbitrales."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Consejo de la Capitalidad."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisión Ejecutiva del Consejo de la Capit"
     ]
   ],
   "asignandoseles": [
@@ -101815,6 +102031,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligación de transparencia."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de transparencia."
     ]
   ],
   "asentimiento": [
@@ -102335,6 +102557,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-20",
+      "Artículo 20. Plan integral sobre educación y diversidad"
     ]
   ],
   "asesoras": [
@@ -102877,6 +103105,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-21",
       "Artículo 21. El Consejo de la Cataluña Exterior."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title2",
+      "art-9",
+      "Artículo 9. Del Consejo Asesor Regional de la Actividad"
     ]
   ],
   "asumirse": [
@@ -104019,6 +104253,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-33",
       "Artículo 33. Secretaría."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title3",
+      "art-25",
+      "Artículo 25. Responsables de la mediación."
     ]
   ],
   "asesoro": [
@@ -104689,6 +104929,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-66",
+      "Artículo 66. Los parientes tronqueros y su prelación."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-67",
+      "Artículo 67. Extensión de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-72",
+      "Artículo 72. Adquisición preferente de los bienes tronc"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title8",
+      "art-105",
+      "Artículo 105. Carrera profesional horizontal."
     ]
   ],
   "asemejarse": [
@@ -105237,6 +105501,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-32",
       "Artículo 32. Fomento de la economía social en el medio "
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-13",
+      "Artículo 13. Cuota líquida. Bonificaciones."
     ]
   ],
   "asesoren": [
@@ -105691,6 +105961,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-34",
       "Artículo 34. Adquisición de productos textiles."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-53",
+      "Artículo 53. Conmutación del usufructo viudal o del mie"
     ]
   ],
   "aserrio": [
@@ -107223,6 +107499,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-18",
       "Artículo 18. Unidades de transparencia."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la información pública."
     ]
   ],
   "ascenderan": [
@@ -110907,6 +111189,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-68",
       "Artículo 68. Retribuciones del personal eventual."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-34",
+      "Artículo 34. Contenido de las relaciones de puestos de "
     ]
   ],
   "asc": [
@@ -111089,6 +111377,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-21",
       "Artículo 21. Servicio integral de apoyo a familias y pe"
+    ],
+    [
+      "BOE-A-2015-4033",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "asilada": [
@@ -111615,6 +111909,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-18",
       "Artículo 18. Composición del Consejo de Comunidades Ast"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "asturianos": [
@@ -112471,6 +112771,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-22",
       "Artículo 22. Plan Integral de Emigración."
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title1",
+      "art-4",
+      "Artículo 4. Reserva de denominación."
     ]
   ],
   "asturiania": [
@@ -113273,6 +113579,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-69",
       "Artículo 69. Oficina de Buen Gobierno y Lucha contra la"
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title1",
+      "art-4",
+      "Artículo 4. Reserva de denominación."
     ]
   ],
   "asumiere": [
@@ -114583,6 +114895,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-35",
       "Artículo 35. Estructura orgánica de la Asesoría Jurídic"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-46",
+      "Artículo 46. Descripción."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-67-bis",
+      "Artículo 67 bis. Asesorías propias en el ámbito de la j"
     ]
   ],
   "asegurarle": [
@@ -115727,6 +116051,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-2",
+      "Artículo 2. De la acción de cazar."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-6",
+      "Artículo 6. De las especies cinegéticas."
     ]
   ],
   "associacio": [
@@ -117043,6 +117379,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-55",
+      "Artículo 55. Funciones de la Secretaría General."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-24",
+      "Artículo 24. Grandes infraestructuras."
     ]
   ],
   "asnos": [
@@ -117709,6 +118057,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title4",
+      "art-12",
+      "Artículo 12. El secretario general."
     ]
   ],
   "asepsia": [
@@ -118533,6 +118887,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-36",
       "Artículo 36. Conservación del firme de los caminos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "assagador": [
@@ -118977,6 +119337,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-36",
       "Artículo 36. Financiación pública."
+    ]
+  ],
+  "ascendiesen": [
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-27",
+      "Artículo 27. Informe de fiscalización."
     ]
   ]
 };

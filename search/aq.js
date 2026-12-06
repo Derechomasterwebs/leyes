@@ -152,5 +152,13 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "art-34",
       "Artículo 34. Horario de los establecimientos."
     ]
+  ],
+  "aquitania": [
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ]
   ]
 };

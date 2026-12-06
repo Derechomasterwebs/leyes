@@ -19765,6 +19765,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-19",
+      "Artículo 19. Técnicos sin dedicación profesional."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-131",
+      "Artículo 131. Objeto."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-134",
+      "Artículo 134. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-148",
+      "Artículo 148. Equipamientos deportivos."
     ]
   ],
   "autonomo": [
@@ -22423,6 +22459,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-19",
       "Artículo 19. Consejos provinciales y locales de servici"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-27",
+      "Artículo 27. Constitución de los grupos políticos munic"
     ]
   ],
   "autoempleo": [
@@ -23229,6 +23271,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-14",
       "Artículo 14. Fomento y difusión."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-16",
+      "Artículo 16. Servicios ocupacionales."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-23",
+      "Artículo 23. Misión y finalidades del Servicio Público "
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title5",
+      "art-51",
+      "Artículo 51. Emprendimiento."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title3",
+      "art-32",
+      "Artículo 32. Juventud, empleo y autoempleo."
     ]
   ],
   "autonomicos": [
@@ -25003,6 +25075,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "automatico": [
@@ -36305,6 +36383,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "aulas": [
@@ -38423,6 +38507,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-27",
       "Artículo 27. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-22",
+      "Artículo 22. Acciones de formación y divulgación."
     ]
   ],
   "automaticas": [
@@ -38911,6 +39001,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-50",
       "Artículo 50. Acceso y utilización de bienes y servicios"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-22",
+      "Artículo 22. Ventas automáticas."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-44",
+      "Artículo 44. Efectos de la inscripción."
     ]
   ],
   "auxiliar": [
@@ -40421,6 +40529,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Asamblea de ratificación."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-36",
+      "Artículo 36. Tenientes de Alcalde."
     ]
   ],
   "ausentarse": [
@@ -40879,6 +40993,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-52",
+      "Artículo 52. Permisos y reducciones de jornada por razo"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-53",
+      "Artículo 53. Otros permisos."
     ]
   ],
   "automatizados": [
@@ -41559,6 +41685,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title14",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-9",
+      "Artículo 9. Información sobre el patrimonio natural."
     ]
   ],
   "automaticamente": [
@@ -48287,6 +48419,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones de los intervinient"
     ]
   ],
   "autentico": [
@@ -48625,6 +48769,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "autentican": [
@@ -48695,6 +48845,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-41",
       "Artículo 41. Procedimiento de acceso."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "autenticara": [
@@ -50063,6 +50219,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-49",
       "Artículo 49. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-62",
+      "Artículo 62. Programas de formación para la participaci"
     ]
   ],
   "auditors": [
@@ -51743,6 +51905,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-27",
+      "Artículo 27. Revocación o modificación unilateral en vi"
     ]
   ],
   "auditados": [
@@ -54499,6 +54667,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Depósito y auditoría de las cuentas anuale"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-28",
+      "Artículo 28. Competencia."
     ]
   ],
   "automoviles": [
@@ -57405,6 +57579,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho al rechazo de intervenciones y a la"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-154",
+      "Artículo 154. Resoluciones."
     ]
   ],
   "autores": [
@@ -62109,6 +62301,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Acceso a los transportes públicos."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title4",
+      "art-15",
+      "Artículo 15. Del transporte a la demanda."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-19",
+      "Artículo 19. Del transporte a la demanda."
     ]
   ],
   "auditorios": [
@@ -62333,6 +62537,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-54",
       "Artículo 54. Uso preferente de alojamientos y espacios "
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-38",
+      "Artículo 38. Promoción cultural."
     ]
   ],
   "aumenten": [
@@ -62833,6 +63043,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-36",
       "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title6",
+      "art-28",
+      "Artículo 28. Relaciones con organizaciones e institucio"
     ]
   ],
   "autorizarla": [
@@ -64753,6 +64969,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificaciones de local."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title3",
+      "art-10",
+      "Artículo 10. Normas generales."
     ]
   ],
   "ausentado": [
@@ -65353,6 +65575,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title4",
+      "art-16-bis",
+      "Artículo 16 bis. Servicios discrecionales en autobús."
     ]
   ],
   "autotutela": [
@@ -67715,6 +67943,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-131",
+      "Artículo 131. Otras causas de cese de la comunicación f"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-122",
+      "Artículo 122. Comisión de servicios."
     ]
   ],
   "autorizare": [
@@ -68217,6 +68457,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-67",
+      "Artículo 67. Deberes. Código de conducta."
     ]
   ],
   "autoctona": [
@@ -68837,6 +69083,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-107",
+      "Artículo 107. De la cría de las especies de la fauna si"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-116",
+      "Artículo 116. Control de plagas ocasionadas por la faun"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-125",
+      "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-37",
+      "Artículo 37. Reconocimiento y calificación de modalidad"
     ]
   ],
   "autorizan": [
@@ -69685,6 +69955,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Costes de personal de la Universidad de Ovi"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title3",
+      "art-23",
+      "Artículo 23. Centros de formación."
     ]
   ],
   "auditada": [
@@ -71189,6 +71465,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-23",
+      "Artículo 23. Evaluación de la calidad."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-26",
+      "Artículo 26. La realidad LGBTI en el ámbito de la respo"
     ]
   ],
   "autosuficiencia": [
@@ -72053,6 +72341,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-44",
       "Artículo 44. Creación de los entes."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-54",
+      "Artículo 54. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-85",
+      "Artículo 85. Constitución de federaciones deportivas."
     ]
   ],
   "auditivas": [
@@ -74363,6 +74663,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-18",
+      "Artículo 18. Licencia comercial."
     ]
   ],
   "autoliquidar": [
@@ -76815,6 +77127,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-75",
       "Artículo 75. Cultura."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-12",
+      "Artículo 12. Asistencia y cooperación de los Cabildos i"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-62",
+      "Artículo 62. Régimen jurídico."
     ]
   ],
   "autoliquidada": [
@@ -77691,6 +78015,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-22",
       "Artículo 22. Responsabilidad de los patronos o patronas"
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title6",
+      "art-33",
+      "Artículo 33. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title7",
+      "art-37",
+      "Artículo 37. Reclamaciones y recursos."
     ]
   ],
   "autoproductores": [
@@ -78553,6 +78889,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-11",
       "Artículo 11. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title4",
+      "art-16",
+      "Artículo 16. Financiación de la capitalidad."
     ]
   ],
   "autenticos": [
@@ -82511,6 +82853,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-33",
+      "Artículo 33. Código deontológico."
     ]
   ],
   "autoctonos": [
@@ -82939,6 +83287,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-15",
+      "Artículo 15.–Deporte para personas mayores."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
     ]
   ],
   "automocion": [
@@ -83259,6 +83625,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "audicion": [
@@ -84421,6 +84793,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-35",
       "Artículo 35. Libros obligatorios."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "autoliquidado": [
@@ -85311,6 +85689,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Clasificación de los transportes por carret"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de seguridad."
     ]
   ],
   "auditables": [
@@ -86209,6 +86593,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
     ]
   ],
   "aumentados": [
@@ -86917,6 +87307,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-31",
       "Artículo 31. Suministro y venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-69",
+      "Artículo 69. Responsabilidad por daños producidos por e"
     ]
   ],
   "autopromocion": [
@@ -87633,6 +88035,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-10",
       "Artículo 10. Tipo de gravamen aplicable a los juegos me"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-8",
+      "Artículo 8. Reconocimiento de modalidades deportivas."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-15",
+      "Artículo 15.–Deporte para personas mayores."
     ]
   ],
   "auricular": [
@@ -88521,6 +88935,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de atención integral a personas "
     ]
   ],
   "autocuidado": [
@@ -90023,6 +90449,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-38",
       "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-22",
+      "Artículo 22. Usos constructivos en el medio natural."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-74",
+      "Artículo 74. Régimen general."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-75",
+      "Artículo 75. Actividades permitidas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-77",
+      "Artículo 77. Actividades autorizables."
     ]
   ],
   "autentificacion": [
@@ -90091,6 +90541,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-39",
       "Artículo 39. Portal de Internet."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title4",
+      "art-19",
+      "Artículo 19. Ejercicio del voto."
     ]
   ],
   "auditivos": [
@@ -91139,6 +91595,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-25",
       "Artículo 25. De la Secretaría General."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-20",
+      "Artículo 20. La Secretaría General."
     ]
   ],
   "automotrices": [
@@ -92411,6 +92873,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-36",
       "Artículo 36. Acuerdos en materia de autolimitación de l"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "autoexcluirse": [
@@ -93227,6 +93695,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-44",
       "Artículo 44. Discriminación retributiva."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-23",
+      "Artículo 23. Evaluación de la calidad."
     ]
   ],
   "auspiciados": [
@@ -93657,6 +94131,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-145",
       "Artículo 145. Fondo para la Transición Ecológica."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
     ]
   ],
   "audiodescritas": [
@@ -95427,6 +95907,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Clasificación y registro de los núcleos zo"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "autoadhesivas": [
@@ -95973,6 +96459,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-112",
       "Artículo 112. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuaciones de asistencia sanitaria ante e"
     ]
   ],
   "automatizarse": [
@@ -96295,6 +96787,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "autogestionado": [
@@ -96725,6 +97223,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-38",
       "Artículo 38. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-34",
+      "Artículo 34. Potestad autoorganizatoria de la Xunta de "
     ]
   ],
   "autocompensacion": [
@@ -97749,6 +98253,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ]
+  ],
+  "autoadjudicacion": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-35",
+      "Artículo 35. Autoadjudicación de bienes."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-142",
+      "Artículo 142. Autoadjudicación de bienes por el cónyuge"
+    ]
+  ],
+  "autoempleos": [
+    [
+      "BOE-A-2015-5330",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ]
+  ],
+  "autoperpetuacion": [
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-95",
+      "Artículo 95. Principios generales."
     ]
   ]
 };

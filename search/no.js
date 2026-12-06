@@ -13417,6 +13417,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-30",
       "Artículo 30. Estructura."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-89",
+      "Artículo 89. Árboles notables."
     ]
   ],
   "notorio": [
@@ -14019,6 +14031,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-152",
+      "Artículo 152. Faltas muy graves."
     ]
   ],
   "normalidad": [
@@ -14825,6 +14855,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-25",
       "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-36",
+      "Artículo 36. Protección civil."
     ]
   ],
   "notificado": [
@@ -30055,6 +30091,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-56",
       "Artículo 56. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "noche": [
@@ -38459,6 +38501,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-56",
       "Artículo 56. Composición del consejo de administración."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-141",
+      "Artículo 141. Composición."
     ]
   ],
   "nominativas": [
@@ -42603,6 +42651,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujetos obligados."
     ]
   ],
   "nota": [
@@ -46569,6 +46623,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ],
   "normalizados": [
@@ -49055,6 +49115,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-28",
       "Artículo 28. Condecoraciones y distinciones."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-120",
+      "Artículo 120. Remoción de los funcionarios que hayan ob"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-97",
+      "Artículo 97. Propuestas no decisorias."
     ]
   ],
   "notifican": [
@@ -54733,6 +54805,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14",
       "Artículo 14. Fomento y financiación."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-35",
+      "Artículo 35. Clases de infracciones."
     ]
   ],
   "notoria": [
@@ -55979,6 +56057,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Nombramiento."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-31",
+      "Artículo 31. Nombramiento del comisario."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-16",
+      "Artículo 16. Nombramiento de personal funcionario inter"
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title1",
+      "art-1",
+      "Artículo 1. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-79",
+      "Artículo 79. Directores conservadores."
     ]
   ],
   "nombradas": [
@@ -57465,6 +57567,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11 Cooperación."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-24",
+      "Artículo 24. Barómetro de la calidad."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-56",
+      "Artículo 56. Intervención administrativa."
     ]
   ],
   "nombro": [
@@ -57701,6 +57815,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-61",
       "Artículo 61. Creación y composición."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-17",
+      "Artículo 17. Cese del personal funcionario interino."
     ]
   ],
   "nombrada": [
@@ -59023,6 +59143,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-87",
       "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "normalizadoras": [
@@ -60119,6 +60251,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-40",
       "Artículo 40. Convocatorias de pruebas selectivas."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title2",
+      "art-14",
+      "Artículo 14. La servidumbre de paso."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-139",
+      "Artículo 139. Concurrencia de responsabilidades discipl"
     ]
   ],
   "nomenclator": [
@@ -61119,6 +61263,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-183",
+      "Artículo 183. Procedimiento arbitral en vía de recurso."
     ]
   ],
   "notificarla": [
@@ -61397,6 +61547,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-24",
+      "Artículo 24. De los cotos municipales de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-27",
+      "Artículo 27. De los cotos privados de caza."
     ]
   ],
   "nocivos": [
@@ -65159,6 +65321,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación del Estatuto del Servicio Cán"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-44",
+      "Artículo 44. Efectos de la inscripción."
     ]
   ],
   "notifico": [
@@ -65787,6 +65955,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-16",
       "Artículo 16. Aceptación y renuncia de los miembros del "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-76",
+      "Artículo 76. Llamamiento previo a la enajenación."
     ]
   ],
   "notificase": [
@@ -65879,6 +66053,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-27",
       "Artículo 27. Revisión de efectos del silencio administr"
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title6",
+      "art-31",
+      "Artículo 31. Aprobaciones."
     ]
   ],
   "notar": [
@@ -66251,6 +66431,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-59",
       "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "novedosos": [
@@ -67257,6 +67449,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-25",
+      "Artículo 25. Control de otras sustancias adictivas o no"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-44",
+      "Artículo 44. Competencias de inspección y sanción."
     ]
   ],
   "novedad": [
@@ -67645,6 +67855,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-14",
       "Artículo 14. Observatorio de la Accesibilidad en la Reg"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del Sistema Público de "
     ]
   ],
   "nociones": [
@@ -68341,6 +68557,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "novatorios": [
@@ -69155,6 +69377,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Protección expresa por la Comunidad Autónom"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-83",
+      "Artículo 83. Concepto."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-89",
+      "Artículo 89. Árboles notables."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-92",
+      "Artículo 92. Acuerdos de gestión."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "notificarselos": [
@@ -71427,6 +71673,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-17",
+      "Artículo 17. Concepto de actividad física y deporte en "
     ]
   ],
   "nominado": [
@@ -71857,6 +72109,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-42",
       "Artículo 42. Otras medidas de control de los gastos de "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-85",
+      "Artículo 85. De las circunstancias modificativas de la "
     ]
   ],
   "novillos": [
@@ -72223,6 +72481,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-54",
       "Artículo 54. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-85",
+      "Artículo 85. Constitución de federaciones deportivas."
     ]
   ],
   "notitia": [
@@ -72989,6 +73253,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias del Alcalde."
     ]
   ],
   "nodales": [

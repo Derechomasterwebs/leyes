@@ -13289,6 +13289,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-29",
       "Artículo 29. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-35",
+      "Artículo 35. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones graves."
     ]
   ],
   "salido": [
@@ -13705,6 +13717,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-23",
       "Artículo 23. Comunicación e información."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-23",
+      "Artículo 23. Testamento en peligro de muerte o «hilburu"
     ]
   ],
   "salvaguardar": [
@@ -20695,6 +20713,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-106",
+      "Artículo 106. La Red de centros de recuperación de anim"
     ]
   ],
   "sacrificio": [
@@ -25149,6 +25173,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
     ]
   ],
   "sanitaria": [
@@ -32541,6 +32571,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-16",
       "Artículo 16. Inspección y órganos competentes en materi"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-97",
+      "Artículo 97. De los delitos o faltas."
     ]
   ],
   "satisfaga": [
@@ -38887,6 +38923,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-49",
       "Artículo 49. Concurrencia con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-45",
+      "Artículo 45. Concurrencia con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "satisfactoria": [
@@ -39555,6 +39603,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-39",
       "Artículo 39. Derecho a la información."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-44",
+      "Artículo 44. De las autorizaciones excepcionales."
     ]
   ],
   "sancionaran": [
@@ -47967,6 +48027,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title14",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "satisfagan": [
@@ -49773,6 +49839,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title2",
+      "art-7",
+      "Artículo 7. De la propiedad de las piezas de caza."
     ]
   ],
   "sanatorios": [
@@ -52657,6 +52729,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
     ]
   ],
   "sano": [
@@ -55675,6 +55753,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación de la Ley 3/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-51",
+      "Artículo 51. Vacaciones."
     ]
   ],
   "sancione": [
@@ -56321,6 +56405,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-60",
       "Artículo 60. Extinción de los contratos de gestión de s"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-88",
+      "Artículo 88. Órganos de gobierno y representación."
     ]
   ],
   "salientes": [
@@ -56569,6 +56659,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-18",
       "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title5",
+      "art-35",
+      "Artículo 35. Funcionamiento de los órganos de gobierno "
     ]
   ],
   "salvaguardia": [
@@ -63143,6 +63239,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-83",
       "Artículo 83. Usos admitidos de la biomasa."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-76",
+      "Artículo 76. Llamamiento previo a la enajenación."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-83",
+      "Artículo 83. La saca foral."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-84",
+      "Artículo 84. Ejercicio de los derechos de adquisición p"
     ]
   ],
   "santander": [
@@ -63989,6 +64103,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-30",
       "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-37",
+      "Artículo 37. Extinción de incendios y salvamentos."
     ]
   ],
   "sacas": [
@@ -65381,6 +65501,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-28",
       "Artículo 28. Tarifa en los usos no domésticos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "salvaguardas": [
@@ -66709,6 +66835,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-13",
+      "Artículo 13. Fomento de la actividad físico-deportiva l"
     ]
   ],
   "salvaguarde": [
@@ -66917,6 +67049,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-69",
+      "Artículo 69. Responsabilidad por daños producidos por e"
     ]
   ],
   "salvando": [
@@ -67751,6 +67889,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Fórmulas de colaboración y cooperación."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-13",
+      "Artículo 13. Cuota líquida. Bonificaciones."
     ]
   ],
   "salvadas": [
@@ -70501,6 +70645,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4105",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y ámbito territorial."
     ]
   ],
   "satisfaciendose": [
@@ -71787,6 +71937,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-31",
+      "Artículo 31. Concentración parcelaria."
     ]
   ],
   "sarrollo": [
@@ -73355,6 +73511,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-49",
+      "Artículo 49. De la cetrería."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
     ]
   ],
   "salarlo": [
@@ -79107,6 +79275,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "sadaba": [
@@ -80861,6 +81035,44 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "santacoloma": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-88",
+      "Artículo 88. Ámbito territorial."
+    ]
+  ],
+  "saldrian": [
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
+    ]
+  ],
+  "sarrios": [
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ]
+  ],
+  "sarrio": [
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
     ]
   ]
 };

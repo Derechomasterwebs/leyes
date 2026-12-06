@@ -7567,6 +7567,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
     ]
   ],
   "becas": [
@@ -12881,6 +12887,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-26",
       "Artículo 26. Publicidad en materia de bebidas alcohólic"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-22",
+      "Artículo 22. Limitaciones a la promoción de bebidas alc"
     ]
   ],
   "belico": [
@@ -13759,6 +13777,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-3",
+      "Artículo 3. Sectores de interés concurrente."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-46",
+      "Artículo 46. La tecnificación deportiva."
     ]
   ],
   "benefician": [
@@ -14287,6 +14317,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones graves."
     ]
   ],
   "beneficiados": [
@@ -15087,6 +15123,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-21",
       "Artículo 21. Entidades socialmente responsables de la C"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-92",
+      "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades de venta ambulante."
     ]
   ],
   "beca": [
@@ -16995,6 +17043,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-58",
       "Artículo 58. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-110",
+      "Artículo 110. Principios de aplicación al catálogo de i"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-49",
+      "Artículo 49. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-166",
+      "Artículo 166. Normas básicas de los procedimientos sanc"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-203",
+      "Artículo 203. Criterios para la graduación."
     ]
   ],
   "beneficiosas": [
@@ -17599,6 +17677,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-50",
+      "Artículo 50. Objetivos de la RANP."
     ]
   ],
   "becario": [
@@ -19565,6 +19655,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-7",
       "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "beneficiarlos": [
@@ -20005,6 +20107,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-16",
       "Artículo 16. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-11",
+      "Artículo 11. Protocolo de atención integral a personas "
     ]
   ],
   "beps": [
@@ -20491,6 +20599,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "benitachell": [
@@ -20549,6 +20663,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title12",
       "art-232",
       "Artículo 232. Tasa T-7. Aparcamiento."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "benalup": [

@@ -2097,6 +2097,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-71",
       "Artículo 71. Obras de dragado."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones de embalse, corrección y encau"
     ]
   ],
   "dramaticas": [
@@ -3521,6 +3527,72 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-9",
       "Artículo 9. Educación para la salud."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuaciones de asistencia sanitaria ante e"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-44",
+      "Artículo 44. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title5",
+      "art-46",
+      "Artículo 46. Plan sobre Drogas para Asturias: naturalez"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title5",
+      "art-47",
+      "Artículo 47. Elaboración y aprobación del Plan sobre Dr"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title5",
+      "art-48",
+      "Artículo 48. Centros y servicios de atención socio-sani"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title6",
+      "art-50",
+      "Artículo 50. Consejo Asesor en materia de drogodependen"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title6",
+      "art-52",
+      "Artículo 52. Observatorio sobre Drogas y adicción a las"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-21",
+      "Articulo 21. Comité de Actividad Física y Deporte en Ed"
     ]
   ],
   "drogodependientes": [
@@ -3805,6 +3877,54 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-54",
       "Artículo 54. Estrategias regionales de salud y programa"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-7",
+      "Artículo 7. Garantía de los derechos."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-8",
+      "Artículo 8. Deberes de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de control de la venta, suministro"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-32",
+      "Artículo 32. Incorporación social."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title5",
+      "art-48",
+      "Artículo 48. Centros y servicios de atención socio-sani"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title7",
+      "art-55",
+      "Artículo 55. Compromisos presupuestarios."
     ]
   ],
   "droga": [
@@ -4333,6 +4453,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-32",
+      "Artículo 32. Incorporación social."
     ]
   ],
   "drogadiccion": [
@@ -4389,6 +4521,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-85",
       "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito familiar."
     ]
   ],
   "dragonera": [
@@ -4571,6 +4709,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-21",
       "Artículo 21. De la asistencia a la población drogodepen"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuaciones de asistencia sanitaria ante e"
     ]
   ],
   "dramaturgia": [

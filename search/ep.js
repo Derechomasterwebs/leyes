@@ -1317,6 +1317,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-18",
       "Artículo 18. Horario."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividades deportivas ordinarias."
     ]
   ],
   "epidemiologica": [
@@ -4757,6 +4787,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-34",
       "Artículo 34. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-48",
+      "Artículo 48. Condiciones y normas de las zonas de adies"
     ]
   ],
   "epidemiologicas": [
@@ -6005,6 +6053,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title8",
       "art-34",
       "Artículo 34. Distribución competencial."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title5",
+      "art-38",
+      "Artículo 38. De los planes anuales de aprovechamientos "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title7",
+      "art-55",
+      "Artículo 55. De las enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "episiotomia": [
@@ -7153,6 +7225,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title9",
       "art-61",
       "Artículo 61. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-58",
+      "Artículo 58. De las granjas cinegéticas."
     ]
   ],
   "epizootico": [
@@ -8342,6 +8420,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
     ],
     [
       "BOE-A-2017-9487",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2015-6129",
       "title1",
       "art-3",
       "Artículo 3. Clasificación de perros de asistencia."

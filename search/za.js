@@ -939,6 +939,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujetos obligados."
     ]
   ],
   "zanjas": [
@@ -1303,6 +1309,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2015-4105",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y ámbito territorial."
     ]
   ],
   "zafra": [

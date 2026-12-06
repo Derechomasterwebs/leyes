@@ -9563,6 +9563,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-32",
+      "Artículo 32. Incorporación social."
     ]
   ],
   "ocupacional": [
@@ -15397,6 +15403,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Financiación y selección."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "ocupe": [
@@ -16895,6 +16907,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-128",
       "Artículo 128. Clasificación en cuanto al régimen de uso"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades de venta ambulante."
     ]
   ],
   "ochenta": [
@@ -24613,6 +24631,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-15",
       "Artículo 15. Ocupaciones ilegales de viviendas."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto de personal directivo profesional"
     ]
   ],
   "oculten": [
@@ -26777,6 +26801,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-34",
       "Artículo 34. Límites de gastos electorales."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-19",
+      "Artículo 19. Cuantía de las subvenciones para gastos el"
     ]
   ],
   "occitana": [
@@ -27309,6 +27339,114 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Uso del gallego en las comunicaciones."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-5",
+      "Artículo 5. Instrumentos estratégicos."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-8",
+      "Artículo 8. Estrategias, planes e instrumentos de plani"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-10",
+      "Artículo 10. Sistema de información común."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-13",
+      "Artículo 13. Objetivos."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-15",
+      "Artículo 15. Concertación territorial."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-16",
+      "Artículo 16. Servicios ocupacionales."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-23",
+      "Artículo 23. Misión y finalidades del Servicio Público "
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-33",
+      "Artículo 33. Consejo de participación."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-39",
+      "Artículo 39. Modelo de evaluación."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-41",
+      "Artículo 41. Transparencia en materia de información de"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-27",
+      "Artículo 27. Servicios básicos del sistema."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones en el ámbito laboral."
+    ],
+    [
+      "BOE-A-2015-4282",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "occitano": [
@@ -29537,6 +29675,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-23",
       "Artículo 23. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión Intersectorial del Ejercicio Físi"
     ]
   ],
   "octiesdecies": [
@@ -30443,6 +30593,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Trámite de admisión."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-27",
+      "Artículo 27. Informe de fiscalización."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-30",
+      "Artículo 30. Concepto y clasificación."
     ]
   ],
   "ocasionan": [
@@ -31195,6 +31363,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title11",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title7",
+      "art-78",
+      "Artículo 78. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias municipales."
     ]
   ],
   "ocuparen": [
@@ -32455,6 +32635,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-116",
+      "Artículo 116. Control de plagas ocasionadas por la faun"
     ]
   ],
   "ocasionada": [
@@ -33593,6 +33779,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-22",
       "Artículo 22. Criterios de graduación de los incumplimie"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title7",
+      "art-67",
+      "Artículo 67. Infracciones muy graves."
     ]
   ],
   "ocultado": [
@@ -35629,6 +35821,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-108",
+      "Artículo 108. Revocación del pacto sucesorio."
     ]
   ],
   "octanaje": [
@@ -36335,6 +36533,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-85",
+      "Artículo 85. De las circunstancias modificativas de la "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "ocasionara": [
@@ -36385,6 +36595,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-174",
       "Artículo 174. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-129",
+      "Artículo 129. Indemnización por daños y perjuicios."
     ]
   ],
   "ocurriere": [
@@ -37153,6 +37369,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-33",
       "Artículo 33. Resolución."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-38",
+      "Artículo 38. Estatuto general de las personas usuarias:"
     ]
   ],
   "ocurriera": [

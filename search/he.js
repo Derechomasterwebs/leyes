@@ -3963,6 +3963,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "herramientas": [
@@ -7839,6 +7845,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-39",
       "Artículo 39. Documentación."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-25",
+      "Artículo 25. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-35",
+      "Artículo 35. Documentación."
     ]
   ],
   "hechas": [
@@ -11031,6 +11061,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-11",
       "Artículo 11. Transporte de los animales de compañía."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-105",
+      "Artículo 105. Situaciones de riesgo grave para la fauna"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-125",
+      "Artículo 125. Infracciones leves."
     ]
   ],
   "herbicidas": [
@@ -11119,6 +11161,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-26",
       "Artículo 26. Símbolos de las entidades locales."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "hermanos": [
@@ -12179,6 +12227,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley del Principado de As"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
     ]
   ],
   "hemofilia": [
@@ -12333,6 +12393,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de cierre de heredades y servidumb"
     ]
   ],
   "hermano": [
@@ -12629,6 +12695,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-118",
+      "Artículo 118. Reserva sobre bienes adquiridos de descen"
     ]
   ],
   "heligoland": [
@@ -14133,6 +14205,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-21",
+      "Artículo 21. Gastos de la sucesión y beneficio de separ"
     ]
   ],
   "hereditaria": [
@@ -14561,6 +14639,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-52",
       "Artículo 52. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-4",
+      "Artículo 4. Del cazador y de las cuadrillas."
     ]
   ],
   "hereditario": [
@@ -15139,6 +15223,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-41",
+      "Artículo 41. Plazo del ejercicio del poder testatorio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-49",
+      "Artículo 49. Cuantía de la legítima de los descendiente"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-113",
+      "Artículo 113. Sucesores por derecho propio o por derech"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-115",
+      "Artículo 115. Ascendientes."
     ]
   ],
   "heredera": [
@@ -15847,6 +15961,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-113",
       "Artículo 113. Menores con características especiales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-21",
+      "Artículo 21. Gastos de la sucesión y beneficio de separ"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-38",
+      "Artículo 38. Derecho de alimentos pendiente el ejercici"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
     ]
   ],
   "hermanas": [
@@ -16251,6 +16383,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-7",
+      "Artículo 7. Medidas judiciales."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-9",
+      "Artículo 9. Guarda y custodia de los hijos e hijas."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen de comunicación y estancia."
     ]
   ],
   "heterogenea": [
@@ -18109,6 +18265,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "heladas": [
@@ -19555,6 +19717,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-106",
+      "Artículo 106. La Red de centros de recuperación de anim"
     ]
   ],
   "helio": [
@@ -20895,6 +21063,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title2",
+      "art-12",
+      "Artículo 12. El caserío."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de cierre de heredades y servidumb"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-97",
+      "Artículo 97. El caserío."
     ]
   ],
   "heredaran": [
@@ -20987,6 +21173,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-113",
+      "Artículo 113. Sucesores por derecho propio o por derech"
     ]
   ],
   "heredare": [
@@ -20995,6 +21187,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title25",
       "art-811",
       "Artículo 811."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-118",
+      "Artículo 118. Reserva sobre bienes adquiridos de descen"
     ]
   ],
   "herede": [
@@ -21071,6 +21269,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-21",
+      "Artículo 21. Gastos de la sucesión y beneficio de separ"
     ]
   ],
   "heredado": [
@@ -21475,6 +21679,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-49",
       "Artículo 49. Ámbito de aplicación de las normas del pre"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title2",
+      "art-16",
+      "Artículo 16. Cofradías, hermandades o mutualidades."
     ]
   ],
   "hermandad": [
@@ -21561,6 +21771,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-24",
+      "Artículo 24. El testamento mancomunado."
     ]
   ],
   "hemeroteca": [
@@ -23817,6 +24033,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "heredan": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-113",
+      "Artículo 113. Sucesores por derecho propio o por derech"
     ]
   ]
 };

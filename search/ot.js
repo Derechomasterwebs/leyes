@@ -10745,6 +10745,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-52",
       "Artículo 52. Modificación de la Ley 1/2007, de 12 de fe"
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-8",
+      "Artículo 8. Causas justificadas de desocupación de una "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión y pérdida de las condiciones de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "otorgaron": [
@@ -10861,6 +10879,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-19",
       "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
     ]
   ],
   "otorgante": [
@@ -11577,6 +11601,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho a otorgar instrucciones previas."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-11",
+      "Artículo 11. Constancia de la vecindad civil."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del testamento mancomunado."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-27",
+      "Artículo 27. Revocación o modificación unilateral en vi"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-107",
+      "Artículo 107. Pacto de comunidad."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de seguridad."
     ]
   ],
   "otorgandole": [
@@ -12553,6 +12607,48 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-18",
       "Artículo 18. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-7",
+      "Artículo 7. Lenguas cooficiales y Derecho civil vasco."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-26",
+      "Artículo 26. Revocación o modificación conjunta."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-28",
+      "Artículo 28. Revocación o modificación a la muerte del "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-100",
+      "Artículo 100. El pacto sucesorio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-101",
+      "Artículo 101. Pacto sucesorio y testamento."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-103",
+      "Artículo 103. Pacto de designación de sucesor."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-109",
+      "Artículo 109. Resolución del pacto sucesorio."
     ]
   ],
   "otorgaran": [
@@ -15523,6 +15619,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas de prevención en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-179",
+      "Artículo 179. Procedimiento de instancia."
     ]
   ],
   "otorgaren": [
@@ -16223,6 +16325,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-30",
       "Artículo 30. Autonomía del paciente menor de edad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-135",
+      "Artículo 135. Actos de disposición de bienes."
     ]
   ],
   "otorgarsele": [
@@ -16255,6 +16363,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-58",
       "Artículo 58. La dirección general."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title5",
+      "art-12",
+      "Artículo 12. Atribución del uso de la vivienda y del aj"
     ]
   ],
   "otorgarlas": [
@@ -16951,6 +17065,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "otorrinolaringologicos": [
@@ -16975,6 +17095,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ]
+  ],
+  "otis": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ]
 };

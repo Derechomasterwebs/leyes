@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2015-4033 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2015-4033"] = {
+  "idBoe": "BOE-A-2015-4033",
+  "titulo": "Ley 4/2015, de 9 de marzo, de los órganos de gestión de las figuras de calidad de productos agrícolas, alimenticios y agroalimentarios no vínicos.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20150309",
+  "fechaPublicacion": "20150415",
+  "fechaVigencia": "20150320",
+  "fechaActualizacionBoe": "20251219T183749Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-cn/l/2015/03/09/4",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-4033/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Naturaleza y régimen jurídico de los órganos de gestión.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-4033/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Fines y funciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-4033/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Reconocimiento de los órganos de gestión.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-4033/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Financiación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-4033/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Revocación del reconocimiento de los órganos de gestión.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-4033/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

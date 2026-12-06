@@ -14201,6 +14201,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-35",
+      "Artículo 35. Prácticas obligatorias y en alternancia."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-15",
+      "Artículo 15. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-5",
+      "Artículo 5. Limitaciones indemnizables."
     ]
   ],
   "evidencia": [
@@ -18775,6 +18793,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-125",
+      "Artículo 125. Infracciones leves."
     ]
   ],
   "evaluen": [
@@ -19089,6 +19119,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-31",
       "Artículo 31. Bases de las convocatorias."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "evaluarse": [
@@ -19421,6 +19457,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-76",
       "Artículo 76. Vigencia y efectos del Plan Estratégico de"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-109",
+      "Artículo 109. Reintroducción de especies extinguidas."
     ]
   ],
   "evacuar": [
@@ -20161,6 +20203,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-18",
       "Artículo 18. Instrumentos de ordenación del territorio "
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-43",
+      "Artículo 43. Informe sobre planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-178",
+      "Artículo 178. Funciones."
     ]
   ],
   "evaluadas": [
@@ -20763,6 +20817,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-37",
       "Artículo 37. Escala de letrados de la Xunta de Galicia."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-43",
+      "Artículo 43. Evaluación y acreditación de competencias "
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title6",
+      "art-72",
+      "Artículo 72. Contenido del plan director de infraestruc"
     ]
   ],
   "evaluables": [
@@ -21257,6 +21323,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-35",
+      "Artículo 35. Prácticas obligatorias y en alternancia."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-36",
+      "Artículo 36. Formación profesional dual."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-62",
+      "Artículo 62. Garantía de compatibilidad y clasificación"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-63",
+      "Artículo 63. Procedimiento de evaluación."
     ]
   ],
   "evacuados": [
@@ -21673,6 +21763,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title14",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title7",
+      "art-111",
+      "Artículo 111. Informes."
     ]
   ],
   "evacuara": [
@@ -21849,6 +21945,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-42",
       "Artículo 42. Criterios para la aprobación del plan."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-152",
+      "Artículo 152. Tramitación de los expedientes."
     ]
   ],
   "evidente": [
@@ -22655,6 +22757,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-46",
       "Artículo 46. Suministro y venta."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-38",
+      "Artículo 38. Estatuto general de las personas usuarias:"
     ]
   ],
   "evaporada": [
@@ -27227,6 +27335,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-12",
+      "Artículo 12. Deportistas del ámbito federado."
     ]
   ],
   "evasivas": [
@@ -28139,6 +28253,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-36",
       "Artículo 36. Recuperación del tejido socio-económico."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-81",
+      "Artículo 81. Sanciones."
     ]
   ],
   "evacuen": [
@@ -29301,6 +29421,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title25",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales."
     ]
   ],
   "evitan": [
@@ -29821,6 +29947,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-54",
+      "Artículo 54. Procesos de deliberación participativa par"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-77",
+      "Artículo 77. Actividades autorizables."
     ]
   ],
   "evacue": [
@@ -30925,6 +31063,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas de acción positiva en beneficio de"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de atención integral a personas "
     ]
   ],
   "evitaran": [
@@ -31819,6 +31963,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-43",
+      "Artículo 43. Informe sobre planeamiento urbanístico."
     ]
   ],
   "evaluativa": [
@@ -32341,6 +32491,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12. El Plan territorial sectorial de vivienda."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "evitarlas": [
@@ -32547,6 +32703,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-142",
       "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-153",
+      "Artículo 153. Faltas graves."
     ]
   ],
   "evalua": [
@@ -33309,6 +33471,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "evacuo": [
@@ -34595,6 +34763,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Vinculación de los créditos de gastos del p"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-50",
+      "Artículo 50. Objetivos de la RANP."
     ]
   ],
   "evitase": [
@@ -35449,6 +35623,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-21",
       "Artículo 21. Evisceración de piezas de caza silvestre."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-62",
+      "Artículo 62. Especies cinegéticas muertas."
     ]
   ],
   "evisceraran": [

@@ -32701,6 +32701,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-39",
       "Artículo 39. Procedimiento para la obtención de la auto"
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-7",
+      "Artículo 7. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title2",
+      "art-5",
+      "Artículo 5. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-120",
+      "Artículo 120. Efectos de la inscripción en el Registro "
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-179",
+      "Artículo 179. Procedimiento de instancia."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-183",
+      "Artículo 183. Procedimiento arbitral en vía de recurso."
     ]
   ],
   "habilita": [
@@ -36609,6 +36639,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-57",
       "Artículo 57. Modalidades de vigilancia, inspección y co"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title10",
+      "art-136",
+      "Artículo 136. Servicio en otras Administraciones Públic"
     ]
   ],
   "habituales": [
@@ -39833,6 +39869,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Deberes."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-47",
+      "Artículo 47. Actas de inspección."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-73",
+      "Artículo 73. Actas de inspección."
     ]
   ],
   "habidas": [
@@ -40285,6 +40333,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-78",
       "Artículo 78. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title5",
+      "art-29",
+      "Artículo 29. Presentación y proclamación de candidatos."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title4",
+      "art-18",
+      "Artículo 18. Presentación y proclamación de candidatos."
     ]
   ],
   "haberle": [
@@ -42533,6 +42593,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-32",
       "Artículo 32. Prestaciones y ayudas familiares por nacim"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-139",
+      "Artículo 139. Concurrencia de responsabilidades discipl"
     ]
   ],
   "hallados": [
@@ -51233,6 +51299,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Control permanente del potencial vitícola: "
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-152",
+      "Artículo 152. Faltas muy graves."
     ]
   ],
   "habersela": [
@@ -54521,6 +54593,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "hayanse": [
@@ -56015,6 +56093,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-120",
       "Artículo 120. Contenido de las cuentas anuales de las e"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-19",
+      "Artículo 19. Cuantía de las subvenciones para gastos el"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-119",
+      "Artículo 119. Reserva de bienes raíces donados para un "
     ]
   ],
   "habria": [
@@ -57573,6 +57663,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Información económica, presupuestaria y est"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-19",
+      "Artículo 19. Información financiera, presupuestaria y e"
     ]
   ],
   "hallada": [
@@ -58577,6 +58673,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-146",
       "Artículo 146. Objeto y disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title10",
+      "art-134",
+      "Artículo 134. Servicio activo."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title10",
+      "art-136",
+      "Artículo 136. Servicio en otras Administraciones Públic"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title5",
+      "art-30",
+      "Artículo 30. Voto por correo."
     ]
   ],
   "habitan": [
@@ -58939,6 +59053,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title7",
+      "art-53",
+      "Artículo 53. De la protección de las especies cinegétic"
     ]
   ],
   "habilitando": [
@@ -59253,6 +59373,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-10",
       "Artículo 10. Cooperación en los sistemas de responsabil"
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title8",
+      "art-46",
+      "Artículo 46. Funciones y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title8",
+      "art-45",
+      "Artículo 45. Contratación y régimen patrimonial."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title7",
+      "art-32",
+      "Artículo 32. Contratación y régimen patrimonial."
     ]
   ],
   "habilitaran": [
@@ -61431,6 +61575,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-28",
       "Artículo 28. Disolución."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title10",
+      "art-136",
+      "Artículo 136. Servicio en otras Administraciones Públic"
     ]
   ],
   "habilitarlos": [
@@ -62457,6 +62607,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "habite": [
@@ -62809,6 +62965,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-14",
+      "Artículo 14. Fomento de la cooperación."
     ]
   ],
   "hacerla": [
@@ -63651,6 +63813,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "hablantes": [
@@ -64261,6 +64435,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title3",
+      "art-39",
+      "Artículo 39. Juventud y consumo."
     ]
   ],
   "haberlas": [
@@ -65139,6 +65319,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-8",
+      "Artículo 8. Causas justificadas de desocupación de una "
     ]
   ],
   "habitacional": [
@@ -66851,6 +67037,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-35",
       "Artículo 35. Promoción en materia de tabaco."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-29",
+      "Artículo 29. Las bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-57",
+      "Artículo 57. Actividades asociadas a la locomoción."
     ]
   ],
   "hacerle": [
@@ -66973,6 +67171,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10. Prestaciones a favor de las Casas de Canta"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-25",
+      "Artículo 25. Acceso a la información."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-120",
+      "Artículo 120. Legitimación para la impugnación de actos"
     ]
   ],
   "hallazgo": [
@@ -67593,6 +67803,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Traslado de restos y pruebas genéticas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
     ]
   ],
   "hablen": [
@@ -67821,6 +68037,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "hallaba": [
@@ -70079,6 +70301,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title4",
+      "art-16",
+      "Artículo 16. Financiación de la capitalidad."
     ]
   ],
   "haria": [

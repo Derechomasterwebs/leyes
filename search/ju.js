@@ -24445,6 +24445,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-15",
       "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-158",
+      "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-159",
+      "Artículo 159. Infracciones leves."
     ]
   ],
   "jugada": [
@@ -27967,6 +27979,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación e identificación de perros de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsables del perro de asistencia y del "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión y pérdida de las condiciones de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
     ]
   ],
   "justifique": [
@@ -38897,6 +38951,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-21",
+      "Artículo 21. Denegación de la licencia comercial."
     ]
   ],
   "jueces": [
@@ -45465,6 +45525,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title10",
+      "art-127",
+      "Artículo 127. Composición."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-177",
+      "Artículo 177. Composición."
     ]
   ],
   "jurisdiccionalmente": [
@@ -48501,6 +48573,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-43",
       "Artículo 43. Financiación incondicionada y excepciones."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones."
     ]
   ],
   "jurada": [
@@ -54557,6 +54635,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-66",
       "Artículo 66. Planes de ordenación de los recursos natur"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-15",
+      "Artículo 15. Límites."
     ]
   ],
   "justificadores": [
@@ -56295,6 +56379,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-22",
       "Artículo 22. Titular y conductor."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-74",
+      "Artículo 74. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title7",
+      "art-76",
+      "Artículo 76. Medidas cautelares."
     ]
   ],
   "juezas": [
@@ -57411,6 +57507,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-2",
+      "Artículo 2. La jurisprudencia."
     ]
   ],
   "juicios": [
@@ -58861,6 +58963,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-6128",
+      "title6",
+      "art-19",
+      "Artículo 19. Responsabilidad social empresarial y volun"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación e identificación de perros de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsables del perro de asistencia y del "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro de perros y unidades de vinculació"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "jurista": [
@@ -60855,6 +60993,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatuto de la persona denunciante."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-22",
+      "Artículo 22. Plan Director de Transportes de la Región "
     ]
   ],
   "jurados": [
@@ -61403,6 +61547,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-35-bis",
       "Artículo 35 bis. Declaración de reconocimiento y repara"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-53",
+      "Artículo 53. Instrumentos de consulta popular."
     ]
   ],
   "juan": [
@@ -62303,6 +62453,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-157",
       "Artículo 157. Restablecimiento de la legalidad ante act"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones del Ayuntamiento donde se pre"
     ]
   ],
   "justificasen": [
@@ -63507,6 +63663,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-160",
       "Artículo 160. Impugnación de actos con extralimitación "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-112",
+      "Artículo 112. Infracciones graves."
     ]
   ],
   "justificaren": [
@@ -65387,6 +65549,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "jurasico": [
@@ -65507,6 +65675,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-32",
       "Artículo 32. Medidas de actuación desarrolladas con las"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-50",
+      "Artículo 50. Objetivos de la RANP."
     ]
   ],
   "juegas": [
@@ -65955,6 +66129,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "juratoria": [

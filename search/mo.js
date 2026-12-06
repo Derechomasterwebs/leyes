@@ -5875,6 +5875,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-34",
+      "Artículo 34. Potestad autoorganizatoria de la Xunta de "
     ]
   ],
   "movimientos": [
@@ -18633,6 +18639,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-94",
       "Artículo 94. Sujetos responsables por llamadas al númer"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-5",
+      "Artículo 5. El principio de solidaridad y la función so"
     ]
   ],
   "modifica": [
@@ -22615,6 +22627,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-50",
       "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-9",
+      "Artículo 9. Información sobre el patrimonio natural."
     ]
   ],
   "modulos": [
@@ -39677,6 +39695,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Representación y defensa de autoridades y "
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Convenio regulador."
     ]
   ],
   "montante": [
@@ -45163,6 +45187,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones del Pleno de los Consejos Territ"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-26",
+      "Artículo 26. La Asamblea General."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-38",
+      "Artículo 38. Junta de Portavoces."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-154",
+      "Artículo 154. Ámbito electoral."
     ]
   ],
   "monumental": [
@@ -50453,6 +50495,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-37",
       "Artículo 37. Derechos y obligaciones de las personas ti"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-53",
+      "Artículo 53. Prerrogativas y derechos de la Administrac"
     ]
   ],
   "movilizarse": [
@@ -53159,6 +53207,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-11",
       "Artículo 11. Patrimonio computable de la unidad familia"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-135",
+      "Artículo 135. Actos de disposición de bienes."
     ]
   ],
   "motivados": [
@@ -54741,6 +54801,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-17",
       "Artículo 17. Denuncias."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-37",
+      "Artículo 37. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-54",
+      "Artículo 54. Procesos de deliberación participativa par"
     ]
   ],
   "movilizarlo": [
@@ -59001,6 +59073,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Facultades y funciones de los miembros del"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-43",
+      "Artículo 43. Informe sobre planeamiento urbanístico."
     ]
   ],
   "monte": [
@@ -64123,6 +64201,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-22",
       "Artículo 22. Instrumentos de evaluación y seguimiento."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "moldes": [
@@ -66361,6 +66445,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-40",
       "Artículo 40. Incumplimiento de las condiciones y de las"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-34",
+      "Artículo 34. Ordenación."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-39",
+      "Artículo 39. Naturaleza y organización."
     ]
   ],
   "mostrado": [
@@ -66935,6 +67037,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-32",
       "Artículo 32. Protección de los jóvenes LGBTI."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-9",
+      "Artículo 9. Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-15",
+      "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de los jóvenes LGBTI."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-19",
+      "Artículo 19. Técnicos sin dedicación profesional."
     ]
   ],
   "monitor": [
@@ -67393,6 +67519,54 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-14",
       "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesiones reguladas en el ámbito del depo"
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-9",
+      "Artículo 9. Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-15",
+      "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-22",
+      "Artículo 22. Reconocimiento de las competencias profesi"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-54",
+      "Artículo 54. Modalidades de enseñanza y titulaciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-41",
+      "Artículo 41. Información en instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-19",
+      "Artículo 19. Técnicos sin dedicación profesional."
     ]
   ],
   "monitoras": [
@@ -68555,6 +68729,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificaciones."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-126",
+      "Artículo 126. Redistribución de efectivos."
     ]
   ],
   "motivaciones": [
@@ -68851,6 +69031,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Definición y ámbito."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-54",
+      "Artículo 54. Procesos de deliberación participativa par"
     ]
   ],
   "mojones": [
@@ -69637,6 +69823,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-19",
       "Artículo 19. Prevención en el medio laboral."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de atención integral a personas "
     ]
   ],
   "motivaba": [
@@ -72247,6 +72439,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
     ]
   ],
   "moratorias": [
@@ -75517,6 +75715,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-43",
       "Artículo 43. Criterios específicos de intervención en l"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-78",
+      "Artículo 78. Patronatos de los espacios naturales prote"
     ]
   ],
   "modularse": [
@@ -77185,6 +77395,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-79",
+      "Artículo 79. Otorgamiento de la escritura de la comprav"
     ]
   ],
   "modificaran": [
@@ -78331,6 +78547,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-89",
+      "Artículo 89. Responsabilidad subsidiaria de los titular"
     ]
   ],
   "molestias": [
@@ -80697,6 +80919,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-15",
       "Artículo 15. Infracciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-57",
+      "Artículo 57. Actividades asociadas a la locomoción."
     ]
   ],
   "modificarlo": [
@@ -82335,6 +82563,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-40",
       "Artículo 40. Especialidades en materia de evaluación am"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "modernicen": [
@@ -83997,6 +84231,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes con respecto a la asistencia sanit"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a un trato digno"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes con respecto a las decisiones clín"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title7",
+      "art-71",
+      "Artículo 71. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
     ]
   ],
   "modifico": [
@@ -84305,6 +84563,54 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-114",
       "Artículo 114. Circunstancias modificativas o extintivas"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-111",
+      "Artículo 111. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-121",
+      "Artículo 121. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-85",
+      "Artículo 85. De las circunstancias modificativas de la "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-91",
+      "Artículo 91. De la inhabilitación para cazar."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-40",
+      "Artículo 40. Circunstancias modificativas de la respons"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-115",
+      "Artículo 115. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-163",
+      "Artículo 163. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-166",
+      "Artículo 166. Normas básicas de los procedimientos sanc"
     ]
   ],
   "moluscos": [
@@ -85839,6 +86145,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "monitoreo": [
@@ -89859,6 +90171,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-105",
+      "Artículo 105. Designación sucesoria con transmisión pos"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-106",
+      "Artículo 106. Disposición de los derechos del instituid"
     ]
   ],
   "moderada": [
@@ -90167,6 +90491,60 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades y funciones del sistema de form"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title3",
+      "art-21",
+      "Artículo 21. Integrantes."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-28",
+      "Artículo 28. Finalidades y funciones de la información "
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-33",
+      "Artículo 33. Planificación."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-34",
+      "Artículo 34. Ordenación."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-36",
+      "Artículo 36. Formación profesional dual."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-42",
+      "Artículo 42. Títulos de formación profesional y certifi"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-29",
+      "Artículo 29. Protección sanitaria."
     ]
   ],
   "monitorizada": [
@@ -91207,6 +91585,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a recibir cuidados paliativos."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los pacientes a recibir cuidado"
     ]
   ],
   "molturan": [
@@ -91321,6 +91705,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-63",
+      "Artículo 63. Tipos de actividades."
     ]
   ],
   "modelado": [
@@ -91416,6 +91806,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4104",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -91753,6 +92149,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-73",
       "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "molestarlos": [
@@ -92847,6 +93255,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-74",
       "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-42",
+      "Artículo 42. Rejillas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "modelaciones": [
@@ -93215,6 +93635,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "moratilla": [
@@ -97125,6 +97551,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-61",
       "Artículo 61. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-45",
+      "Artículo 45. Modificación de puntos de alta siniestrali"
     ]
   ],
   "mobile": [
@@ -98563,6 +98995,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "movilizan": [
@@ -99118,6 +99556,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2017-9487",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
@@ -100137,6 +100587,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-51",
       "Artículo 51. Perros de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
     ]
   ],
   "montea": [
@@ -100289,6 +100745,22 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Fundamentos básicos del modelo de prevenció"
+    ]
+  ],
+  "mostrarlo": [
+    [
+      "BOE-A-2015-6879",
+      "title5",
+      "art-66",
+      "Artículo 66. Difusión y régimen de utilización del dist"
+    ]
+  ],
+  "momentaneamente": [
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ]
 };

@@ -3217,6 +3217,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "velar": [
@@ -13765,6 +13771,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-31",
       "Artículo 31. Régimen de control de los expedientes de g"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-38",
+      "Artículo 38. Aplicación de la normativa de instalacione"
     ]
   ],
   "verificacion": [
@@ -20949,6 +20961,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorización para la puesta en funcionamien"
+    ],
+    [
+      "BOE-A-2015-4285",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la puesta en funcionamien"
     ]
   ],
   "veracidad": [
@@ -23645,6 +23663,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimientos de adjudicación."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-31",
+      "Artículo 31. Concentración parcelaria."
     ]
   ],
   "vehiculen": [
@@ -23789,6 +23813,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-43",
       "Artículo 43. Prescripción."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-80",
+      "Artículo 80. Libertad de enajenación de bienes troncale"
     ]
   ],
   "vecindad": [
@@ -25017,6 +25047,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Calificación de Gran Instalación de Ocio."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-49",
+      "Artículo 49. Derechos del contratista."
     ]
   ],
   "veinticinco": [
@@ -27243,6 +27279,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-60",
       "Artículo 60. Extinción de los contratos de gestión de s"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-130",
+      "Artículo 130. Movilidad por causa de violencia de géner"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title10",
+      "art-142",
+      "Artículo 142. Excedencia voluntaria por razón de violen"
     ]
   ],
   "versar": [
@@ -27839,6 +27887,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-44",
       "Artículo 44. Inspección ambiental."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-23",
+      "Artículo 23. Documentación de los acuerdos alcanzados."
     ]
   ],
   "vendra": [
@@ -34581,6 +34635,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-22",
       "Artículo 22. Plazo de resolución."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
     ]
   ],
   "veintiuno": [
@@ -38075,6 +38135,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-86",
       "Artículo 86. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-22",
+      "Artículo 22. Ventas automáticas."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-27",
+      "Artículo 27. Venta de artículos fuera de temporada (out"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-28",
+      "Artículo 28. Ventas de bienes de segunda mano."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-25",
+      "Artículo 25. Control de otras sustancias adictivas o no"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones graves."
     ]
   ],
   "veintisiete": [
@@ -38935,6 +39025,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-11",
+      "Artículo 11. Composición."
     ]
   ],
   "veintiseis": [
@@ -51153,6 +51249,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-146",
+      "Artículo 146. Otras reglas particulares para el caso de"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title5",
+      "art-57",
+      "Artículo 57. Determinación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-62",
+      "Artículo 62. Garantía de compatibilidad y clasificación"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-32",
+      "Artículo 32. Competencias en materia de servicios socia"
     ]
   ],
   "versen": [
@@ -51959,6 +52079,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-22",
       "Artículo 22. Organización."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "vendedores": [
@@ -59519,6 +59645,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-27",
       "Artículo 27. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title5",
+      "art-52",
+      "Artículo 52. Innovación y formación permanente."
     ]
   ],
   "verificarse": [
@@ -60759,6 +60891,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-40",
       "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-27",
+      "Artículo 27. Venta de artículos fuera de temporada (out"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-30",
+      "Artículo 30. Ventas promocionales."
     ]
   ],
   "verbal": [
@@ -65123,6 +65267,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-25",
       "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-20",
+      "Artículo 20. Plan integral sobre educación y diversidad"
     ]
   ],
   "venda": [
@@ -68401,6 +68551,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-39",
       "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de control de la venta, suministro"
     ]
   ],
   "verano": [
@@ -68697,6 +68853,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-34",
+      "Artículo 34. Órganos de gobierno de las federaciones de"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-35",
+      "Artículo 35. Órganos de representación de las federacio"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-88",
+      "Artículo 88. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-95",
+      "Artículo 95. Concepto."
     ]
   ],
   "versan": [
@@ -71507,6 +71687,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "veintiocho": [
@@ -73493,6 +73679,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido de los informes o dictámenes."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-22",
+      "Artículo 22. Designación y cese del personal directivo "
     ]
   ],
   "versado": [
@@ -74325,6 +74517,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-40",
       "Artículo 40. Protección de la infancia y de la adolesce"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-153",
+      "Artículo 153. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
     ]
   ],
   "veintiun": [
@@ -75017,6 +75221,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. El Plan de transporte público de Galicia."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-90",
+      "Artículo 90. Acceso al empleo público de Extremadura de"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-21",
+      "Articulo 21. Comité de Actividad Física y Deporte en Ed"
     ]
   ],
   "venza": [
@@ -76591,6 +76813,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-72",
       "Artículo 72. Obligación del ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejos de participación ciudadana."
     ]
   ],
   "ventanilla": [
@@ -78233,6 +78461,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos para el restablecimiento de la pr"
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title7",
+      "art-32",
+      "Artículo 32. Funciones."
     ]
   ],
   "velando": [
@@ -79745,6 +79979,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Alcance de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de los municipios."
     ]
   ],
   "veraces": [
@@ -79975,6 +80215,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-54",
       "Artículo 54. Derecho a la información epidemiológica."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-91",
+      "Artículo 91. Uso de palabra."
     ]
   ],
   "vendida": [
@@ -80493,6 +80739,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la cuota."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-138",
+      "Artículo 138. Deudas y obligaciones."
     ]
   ],
   "venderse": [
@@ -83139,6 +83391,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "vendido": [
@@ -83633,6 +83903,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos de productores y establecimiento"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-123",
+      "Artículo 123. Reversión de los bienes donados."
     ]
   ],
   "veleros": [
@@ -84263,6 +84539,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-10",
       "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-57",
+      "Artículo 57. Tipos de instalaciones juveniles."
     ]
   ],
   "verazmente": [
@@ -85577,6 +85865,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "verticalmente": [
@@ -89155,6 +89449,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas de actuación de los poderes públicos"
     ]
   ],
   "verificadas": [
@@ -89829,6 +90129,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-134",
       "Artículo 134. Paneles informativos e iluminación de tún"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-34",
+      "Artículo 34. Ordenación."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "venideras": [
@@ -92125,6 +92437,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-85",
       "Artículo 85. Políticas de prevención, control y sanción"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title6",
+      "art-54",
+      "Artículo 54. Investigación y formación."
     ]
   ],
   "vertidas": [
@@ -92853,6 +93171,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-23",
       "Artículo 23. Elección de los Síndicos."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-11",
+      "Artículo 11. Información general."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-12",
+      "Artículo 12. Información particular."
     ]
   ],
   "verifica": [
@@ -93231,6 +93561,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-28",
       "Artículo 28. De las competencias de la Administración l"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-38",
+      "Artículo 38. Ventas de saldo."
     ]
   ],
   "vertices": [
@@ -95591,6 +95927,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-25",
       "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-20",
+      "Artículo 20. Plan integral sobre educación y diversidad"
     ]
   ],
   "velocipedos": [
@@ -95757,6 +96099,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title14",
       "art-84",
       "Artículo 84. Infracciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-11",
+      "Articulo 11. Deportistas."
     ]
   ],
   "velez": [
@@ -100337,6 +100685,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-71",
       "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-10",
+      "Artículo 10. De la clasificación de los terrenos no cin"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-12",
+      "Artículo 12. De la señalización de los terrenos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-21",
+      "Artículo 21. De la suspensión de la actividad cinegétic"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-30",
+      "Artículo 30. De los vedados de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-31",
+      "Artículo 31. De las zonas no cinegéticas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-69",
+      "Artículo 69. Responsabilidad por daños producidos por e"
     ]
   ],
   "venganza": [
@@ -100567,6 +100951,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-111",
       "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "venturimetricos": [
@@ -100703,6 +101099,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
     ]
   ],
   "vein": [
@@ -101049,6 +101451,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "vehiculadas": [
@@ -102217,6 +102625,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos económicos y régimen presupuestar"
     ]
   ],
   "vertebradoras": [
@@ -102327,6 +102741,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-21",
+      "Artículo 21. De la suspensión de la actividad cinegétic"
     ]
   ],
   "venciminto": [
@@ -102463,6 +102883,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-26",
+      "Artículo 26. De la constitución de determinados terreno"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
     ]
   ],
   "veci": [
@@ -102707,6 +103145,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-17",
       "Artículo 17. Reservas regionales de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-13",
+      "Artículo 13. De las reservas de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-14",
+      "Artículo 14. De la creación, modificación y extinción d"
     ]
   ],
   "versare": [
@@ -103205,6 +103655,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "vehementemente": [

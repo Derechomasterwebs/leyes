@@ -30213,6 +30213,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-53",
       "Artículo 53. Criterios en la prestación de asistencia."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-47",
+      "Artículo 47. Minimización y eliminación de infraestruct"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-48",
+      "Artículo 48. Usos turísticos y no consuntivos."
     ]
   ],
   "terrorismo": [
@@ -47305,6 +47323,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-28",
+      "Artículo 28. Promoción de una cultura inclusiva."
     ]
   ],
   "tenido": [
@@ -54233,6 +54257,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title18",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title5",
+      "art-26",
+      "Artículo 26. Proceso electoral."
     ]
   ],
   "temas": [
@@ -56453,6 +56483,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Régimen específico de las terrazas."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-72",
+      "Artículo 72. Adquisición preferente de los bienes tronc"
     ]
   ],
   "testigo": [
@@ -65097,6 +65133,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-83",
       "Artículo 83. Fase de ejecución."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-67",
+      "Artículo 67. Extensión de la troncalidad."
     ]
   ],
   "tercios": [
@@ -68765,6 +68807,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
     ]
   ],
   "tenerse": [
@@ -69777,6 +69825,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-32",
       "Artículo 32. Convocatoria."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title6",
+      "art-13",
+      "Artículo 13. Medidas previas, provisionales o coetáneas"
     ]
   ],
   "telematicas": [
@@ -70517,6 +70571,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-40",
       "Artículo 40. Recogida y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-6",
+      "Artículo 6. Concepto."
     ]
   ],
   "telematicamente": [
@@ -72745,6 +72805,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-81",
       "Artículo 81. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-9",
+      "Artículo 9. Sujeto pasivo."
     ]
   ],
   "terminados": [
@@ -77205,6 +77271,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-56",
       "Artículo 56. Relaciones con las Administraciones públic"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-136",
+      "Artículo 136. Conceptos básicos."
     ]
   ],
   "tecnicamente": [
@@ -78867,6 +78939,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-45",
       "Artículo 45. Requisitos previos a la venta de viviendas"
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title3",
+      "art-29",
+      "Artículo 29. Informe valorativo."
     ]
   ],
   "tenedores": [
@@ -79547,6 +79625,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-17",
       "Artículo 17. Licencia municipal y obligación de inscrip"
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-9",
+      "Artículo 9. Sujeto pasivo."
     ]
   ],
   "telecomunicacion": [
@@ -80693,6 +80777,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios que rigen el ejercicio de la aut"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas de conflicto."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-10",
+      "Artículo 10. Ámbito de aplicación personal."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del Sistema Público de "
     ]
   ],
   "telegraficos": [
@@ -83723,6 +83825,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición del Pleno del Consejo."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title3",
+      "art-18",
+      "Artículo 18. Participación en el Pleno."
     ]
   ],
   "termica": [
@@ -87003,6 +87117,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-71",
       "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-7",
+      "Artículo 7. El sistema integrado de atención a la ciuda"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento para la presentación de las "
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-12",
+      "Artículo 12. Información institucional y organizativa."
     ]
   ],
   "teleasistencia": [
@@ -87329,6 +87461,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-42",
       "Artículo 42. Prestaciones garantizadas."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "teatros": [
@@ -87817,6 +87955,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-38",
+      "Artículo 38. Promoción cultural."
     ]
   ],
   "tervicies": [
@@ -89463,6 +89613,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas para el ejercicio del derecho de ac"
     ]
   ],
   "terminal": [
@@ -90989,6 +91145,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-46",
       "Artículo 46. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-99",
+      "Artículo 99. Convocatorias."
     ]
   ],
   "termalismo": [
@@ -94731,6 +94893,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción, impulso, divulgación y fomento d"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del testamento mancomunado."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-69",
+      "Artículo 69. Efectos de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-101",
+      "Artículo 101. Pacto sucesorio y testamento."
     ]
   ],
   "terminara": [
@@ -95249,6 +95429,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-28",
       "Artículo 28. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title2",
+      "art-22",
+      "Artículo 22. Terminación del procedimiento de mediación"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-120",
+      "Artículo 120. Garantías de los procedimientos disciplin"
     ]
   ],
   "tenerlos": [
@@ -95581,6 +95773,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-45",
       "Artículo 45. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen de comunicación y estancia."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title3",
+      "art-25",
+      "Artículo 25. Oficina de defensa de las personas usuaria"
     ]
   ],
   "ternas": [
@@ -96903,6 +97107,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. La Junta de Portavoces."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-36",
+      "Artículo 36. Tenientes de Alcalde."
     ]
   ],
   "telepresencia": [
@@ -97787,6 +97997,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-80",
       "Artículo 80. Desarrollo rural."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-50",
+      "Artículo 50. Teletrabajo."
     ]
   ],
   "terrorista": [
@@ -99179,6 +99395,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. El Alcalde."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-32",
+      "Artículo 32. Delegaciones del Alcalde."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-33",
+      "Artículo 33. Orden de sustitución y precedencias."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-36",
+      "Artículo 36. Tenientes de Alcalde."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-101",
+      "Artículo 101. Comparecencias."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title7",
+      "art-112",
+      "Artículo 112. Forma de los actos."
     ]
   ],
   "teruel": [
@@ -99331,6 +99577,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Sector público autonómico."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-11",
+      "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title8",
+      "art-48",
+      "Artículo 48. El Pleno."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title8",
+      "art-54",
+      "Artículo 54. Convenios."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-25",
+      "Artículo 25. Las bibliotecas públicas del Estado en Ara"
     ]
   ],
   "tendente": [
@@ -100179,6 +100449,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title3",
+      "art-15",
+      "Artículo 15. Deber de confidencialidad"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-41",
+      "Artículo 41. Actuación de la Administración pública en "
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias municipales."
     ]
   ],
   "terrenales": [
@@ -100475,6 +100769,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Planes Supramunicipales de Movilidad Soste"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-24",
+      "Artículo 24. La reutilización de la información pública"
     ]
   ],
   "temprana": [
@@ -103075,6 +103375,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-6",
       "Artículo 6. Operaciones estadísticas."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-48",
+      "Artículo 48. Fichero de Participación Ciudadana."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de asesoramiento y comisiones de t"
     ]
   ],
   "tenian": [
@@ -103635,6 +103947,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-59",
+      "Artículo 59. Valor de las donaciones computables y cola"
     ]
   ],
   "tenderse": [
@@ -103771,6 +104089,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-31",
       "Artículo 31. Aportación de documentación."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-97",
+      "Artículo 97. Órganos de selección."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-51",
+      "Artículo 51. Coherencia y coordinación de los instrumen"
     ]
   ],
   "tercerista": [
@@ -104231,6 +104561,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-14",
       "Artículo 14. Providencia de apremio y suspensión del pr"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-87",
+      "Artículo 87. Prelación de estos derechos sobre otros de"
     ]
   ],
   "tercerias": [
@@ -107727,6 +108063,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-29",
       "Artículo 29. Terrazas."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones leves."
     ]
   ],
   "terraplenes": [
@@ -108777,6 +109119,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-63",
+      "Artículo 63. Procedimiento de evaluación."
     ]
   ],
   "tensionado": [
@@ -112665,6 +113013,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho a otorgar instrucciones previas."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-22",
+      "Artículo 22. Formas de testar."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-24",
+      "Artículo 24. El testamento mancomunado."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-89",
+      "Artículo 89. Libertad de testar en el valle de Ayala."
     ]
   ],
   "telegramas": [
@@ -115629,6 +115995,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos de los asturianos en el exterior"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-41",
+      "Artículo 41. Modalidades."
     ]
   ],
   "termofilo": [
@@ -122463,6 +122835,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-62",
       "Artículo 62. Definición y tipología de instalaciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title5",
+      "art-37",
+      "Artículo 37. Del plan técnico de caza."
     ]
   ],
   "telescopicas": [
@@ -124207,6 +124585,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4282",
+      "title1",
+      "art-2",
+      "Artículo 2. Colegiación."
+    ],
+    [
+      "BOE-A-2015-4282",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con las Administraciones Pública"
     ]
   ],
   "terremoto": [
@@ -124859,6 +125255,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Grandes instalaciones de ocio."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "televisivos": [
@@ -126927,6 +127329,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-30",
       "Artículo 30. Territorialización del gasto."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-70",
+      "Artículo 70. Derecho a la formación."
     ]
   ],
   "terraza": [
@@ -127223,6 +127631,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-561-36",
       "Artículo 561-36. Derechos de los usufructuarios."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-24",
+      "Artículo 24. El testamento mancomunado."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del testamento mancomunado."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-29",
+      "Artículo 29. Fallecimiento de uno de los testadores."
     ]
   ],
   "testamentarias": [
@@ -127459,6 +127885,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del testamento mancomunado."
     ]
   ],
   "terrenas": [
@@ -128045,6 +128477,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de los Estatutos sociales."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-120",
+      "Artículo 120. Legitimación para la impugnación de actos"
     ]
   ],
   "teratogenia": [
@@ -128727,6 +129165,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Uso del gallego en las comunicaciones."
+    ],
+    [
+      "BOE-A-2015-4282",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "tensores": [
@@ -128935,6 +129379,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-60",
       "Artículo 60. Tratamiento fiscal de las parejas estables"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-122",
+      "Artículo 122. Facultades del reservista."
     ]
   ],
   "testo": [
@@ -130511,6 +130961,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-53",
       "Artículo 53. El concurso."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-11",
+      "Artículo 11. Preparador Físico."
     ]
   ],
   "tentaderos": [
@@ -131667,6 +132123,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-69",
       "Artículo 69. Instrumentos de gestión de los parques nat"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-70",
+      "Artículo 70. Planes rectores de uso y gestión."
     ]
   ],
   "tepes": [
@@ -132439,6 +132901,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-7",
+      "Artículo 7. Plan de desarrollo de las políticas de empl"
     ]
   ],
   "tenientas": [
@@ -133749,6 +134217,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2015-4282",
+      "title1",
+      "art-2",
+      "Artículo 2. Colegiación."
     ]
   ],
   "temporeras": [
@@ -134021,6 +134501,118 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ]
+  ],
+  "testatorio": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-17",
+      "Artículo 17. Sucesión y delación."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-32",
+      "Artículo 32. Capacidad jurídica y ejercicio del poder t"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-33",
+      "Artículo 33. Límites del poder testatorio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-35",
+      "Artículo 35. Autoadjudicación de bienes."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-38",
+      "Artículo 38. Derecho de alimentos pendiente el ejercici"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-41",
+      "Artículo 41. Plazo del ejercicio del poder testatorio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-42",
+      "Artículo 42. Ejercicio sucesivo del poder testatorio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-43",
+      "Artículo 43. Ejercicio del poder testatorio y cautelas "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-44",
+      "Artículo 44. Irrevocabilidad de las disposiciones del c"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-45",
+      "Artículo 45. Extinción del poder testatorio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-60",
+      "Artículo 60. Fijación del valor de los bienes en el cas"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-91",
+      "Artículo 91. La constitución del usufructo poderoso."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-141",
+      "Artículo 141. Disolución por muerte de uno de los cónyu"
+    ]
+  ],
+  "tenerle": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-79",
+      "Artículo 79. Otorgamiento de la escritura de la comprav"
+    ]
+  ],
+  "tetrao": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "tetrax": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "terminologico": [
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-29",
+      "Artículo 29. Vigencia y adecuación de los PORN."
     ]
   ]
 };

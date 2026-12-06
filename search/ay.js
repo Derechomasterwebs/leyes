@@ -6051,6 +6051,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-19",
       "Artículo 19. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios generales."
     ]
   ],
   "ayude": [
@@ -6311,6 +6317,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-44",
       "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "ayudara": [
@@ -6883,6 +6901,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title7",
       "art-168",
       "Artículo 168. Medidas de apoyo a las funciones de crian"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones."
     ]
   ],
   "ayudarla": [
@@ -6919,6 +6943,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-88",
+      "Artículo 88. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-89",
+      "Artículo 89. Libertad de testar en el valle de Ayala."
     ]
   ],
   "ayudaron": [
@@ -6991,6 +7027,20 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-8",
       "Artículo 8. Sobre el perfeccionamiento y excelencia mus"
+    ]
+  ],
+  "ayalesa": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-89",
+      "Artículo 89. Libertad de testar en el valle de Ayala."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-91",
+      "Artículo 91. La constitución del usufructo poderoso."
     ]
   ]
 };

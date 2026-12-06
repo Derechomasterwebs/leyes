@@ -6029,6 +6029,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "ona": [
@@ -6235,6 +6241,22 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ]
+  ],
+  "ondazilegis": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-98",
+      "Artículo 98. Los ondazilegis."
+    ]
+  ],
+  "on2": [
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-25",
+      "Artículo 25. Control de otras sustancias adictivas o no"
     ]
   ]
 };

@@ -5133,6 +5133,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-64",
       "Artículo 64. Materialización del acceso a la informació"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-33",
+      "Artículo 33. Formalización del acceso."
     ]
   ],
   "erroneas": [
@@ -5632,6 +5638,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
     ],
     [
       "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -6675,6 +6687,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-34",
       "Artículo 34. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-30",
+      "Artículo 30. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
     ]
   ],
   "erige": [
@@ -9281,6 +9305,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
     ]
   ],
   "errenteria": [
@@ -9297,6 +9327,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "erigida": [

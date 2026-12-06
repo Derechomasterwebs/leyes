@@ -16789,6 +16789,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-14",
       "Artículo 14. Distribución."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-88",
+      "Artículo 88. Ámbito territorial."
     ]
   ],
   "tutelados": [
@@ -17469,6 +17475,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-44",
+      "Artículo 44. Competencias de inspección y sanción."
     ]
   ],
   "turistico": [
@@ -21549,6 +21567,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-12",
       "Artículo 12. Obligaciones al nombramiento y durante el "
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-17",
+      "Artículo 17. Beneficiarias de las subvenciones para gas"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-32",
+      "Artículo 32. Beneficiarias de las subvenciones para gas"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title3",
+      "art-42",
+      "Artículo 42. Requisitos para ser beneficiarias de las s"
     ]
   ],
   "tutelando": [
@@ -23315,6 +23351,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-26",
       "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title4",
+      "art-37",
+      "Artículo 37. Colaboración en la formación en alternanci"
     ]
   ],
   "turbinado": [
@@ -23813,6 +23855,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-55",
       "Artículo 55. Comunicación de información a la Comisión "
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "turnados": [
@@ -24263,6 +24311,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-46",
       "Artículo 46. Aplicación del derecho privado a los contr"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-42",
+      "Artículo 42. Disolución."
     ]
   ],
   "tutelante": [
@@ -24793,6 +24847,318 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-21",
       "Artículo 21. Intervención administrativa en los órganos"
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title5",
+      "art-27",
+      "Artículo 27. Suspensión y disolución."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title2",
+      "art-4",
+      "Artículo 4. Delegaciones territoriales."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-11",
+      "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-13",
+      "Artículo 13. Atribuciones."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-16",
+      "Artículo 16. El Presidente."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-20",
+      "Artículo 20. La Secretaría General."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-23",
+      "Artículo 23. Aprobación y modificación del Reglamento d"
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title5",
+      "art-29",
+      "Artículo 29. Publicidad de los censos electorales."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title5",
+      "art-31",
+      "Artículo 31. Juntas Electorales."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación y proclamación de candidatura"
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title5",
+      "art-34",
+      "Artículo 34. Órganos de gobierno en funciones."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-37",
+      "Artículo 37. Presupuestos."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-38",
+      "Artículo 38. Elaboración de los presupuestos."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-39",
+      "Artículo 39. Aprobación de los presupuestos."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-40",
+      "Artículo 40. Liquidación de los presupuestos."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title7",
+      "art-42",
+      "Artículo 42. Recursos."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title7",
+      "art-43",
+      "Artículo 43. Tutela."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title7",
+      "art-44",
+      "Artículo 44. Suspensión y extinción."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title8",
+      "art-46",
+      "Artículo 46. Funciones y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title8",
+      "art-48",
+      "Artículo 48. El Pleno."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title8",
+      "art-54",
+      "Artículo 54. Convenios."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title2",
+      "art-14",
+      "Artículo 14. Atribuciones."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title2",
+      "art-16",
+      "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title3",
+      "art-35",
+      "Artículo 35. Derecho a sufragio activo."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title4",
+      "art-38",
+      "Artículo 38. Presupuestos y transparencia."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title5",
+      "art-42",
+      "Artículo 42. Deber de información."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title5",
+      "art-43",
+      "Artículo 43. Suspensión y disolución."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title2",
+      "art-6",
+      "Artículo 6. Delegación de competencias y encomienda de "
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title2",
+      "art-7",
+      "Artículo 7. Memoria anual."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-9",
+      "Artículo 9. El Pleno."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-10",
+      "Artículo 10. El Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-13",
+      "Artículo 13. El secretario general."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-15",
+      "Artículo 15. Personal al servicio de la Cámara."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-16",
+      "Artículo 16. Reglamento de Régimen Interior y Código de"
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title4",
+      "art-20",
+      "Artículo 20. Censo electoral."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title5",
+      "art-25",
+      "Artículo 25. Presupuestos y fiscalización."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title5",
+      "art-26",
+      "Artículo 26. Contabilidad."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title5",
+      "art-27",
+      "Artículo 27. Operaciones especiales."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title6",
+      "art-30",
+      "Artículo 30. Tutela."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title6",
+      "art-31",
+      "Artículo 31. Aprobaciones."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title6",
+      "art-32",
+      "Artículo 32. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title6",
+      "art-33",
+      "Artículo 33. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "tutelantes": [
@@ -24965,6 +25331,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-60",
       "Artículo 60. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-42",
+      "Artículo 42. Rejillas."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "tutorial": [
@@ -26759,6 +27137,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de protección y apoyo a los deport"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-59",
+      "Artículo 59. La promoción y protección del deporte de l"
     ]
   ],
   "turones": [
@@ -28149,6 +28539,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "turista": [
@@ -28253,6 +28649,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-93",
       "Artículo 93. Gestión en el consumo del agua."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-42",
+      "Artículo 42. Promoción del turismo."
     ]
   ],
   "turia": [
@@ -30171,6 +30573,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-87",
       "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "tumultuosas": [

@@ -409,6 +409,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title8",
+      "art-84",
+      "Artículo 84. Ámbito objetivo de la política de prevenci"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title9",
+      "art-83",
+      "Artículo 83. Lista de sustancias y métodos prohibidos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-173",
+      "Artículo 173. Listado de sustancias, grupos farmacológi"
     ]
   ],
   "artificiales": [
@@ -8001,6 +8037,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-22",
       "Artículo 22. Protección de los bienes materiales vincul"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "arqueo": [
@@ -13615,6 +13657,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-26",
       "Artículo 26. Estructura básica del Sistema Público de S"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-152",
+      "Artículo 152. Ámbito disciplinario."
     ]
   ],
   "articule": [
@@ -15693,6 +15741,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-15",
       "Artículo 15. Uso educativo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-31",
+      "Artículo 31. Concentración parcelaria."
     ]
   ],
   "area": [
@@ -18581,6 +18635,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Catálogo gallego de entidades de la economí"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title3",
+      "art-32",
+      "Artículo 32. Incorporación social."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-19",
+      "Artículo 19. Ejecución de los programas de actividad fí"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-33",
+      "Artículo 33. Colaboración con la Comunidad Autónoma y l"
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title4",
+      "art-47",
+      "Artículo 47. Garantía de suficiencia financiera."
     ]
   ],
   "arbitral": [
@@ -26517,6 +26595,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-27",
       "Artículo 27. Árbitros y jueces en la actividad deportiv"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones de los deportistas."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-107",
+      "Artículo 107. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-120",
+      "Artículo 120. Garantías de los procedimientos disciplin"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-123",
+      "Artículo 123. Iniciación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-20",
+      "Artículo 20. Jueces."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-166",
+      "Artículo 166. Normas básicas de los procedimientos sanc"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-181",
+      "Artículo 181. Cortes arbitrales."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-183",
+      "Artículo 183. Procedimiento arbitral en vía de recurso."
     ]
   ],
   "articularse": [
@@ -26969,6 +27101,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-13",
+      "Artículo 13. Plan Estratégico de Servicios Sociales."
     ]
   ],
   "aras": [
@@ -41625,6 +41769,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-25",
       "Artículo 25. Modificación de la Ley 11/2006, de 22 de d"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-91",
+      "Artículo 91. Uso de palabra."
     ]
   ],
   "armamento": [
@@ -45825,6 +45975,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2015-8275",
+      "title4",
+      "art-9",
+      "Artículo 9. Guarda y custodia de los hijos e hijas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title1",
+      "art-2",
+      "Artículo 2. Ejercicio físico y deporte."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-43",
+      "Artículo 43. Ámbitos del deporte."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-58",
+      "Artículo 58. El deporte tradicional de la pelota."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-144",
+      "Artículo 144. Contenido."
     ]
   ],
   "arte": [
@@ -47911,6 +48091,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-46",
       "Artículo 46. Cotos de caza."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title2",
+      "art-13",
+      "Artículo 13. El arrendamiento rústico."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-19",
+      "Artículo 19. De las cesiones y arriendo de los derechos"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-25",
+      "Artículo 25. De los cotos deportivos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-27",
+      "Artículo 27. De los cotos privados de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ],
   "arrendador": [
@@ -51317,6 +51527,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto de activos no productivos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title1",
+      "art-5",
+      "Artículo 5. De la titularidad de los derechos cinegétic"
     ]
   ],
   "arquitectonicas": [
@@ -52893,6 +53109,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-96",
       "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-86",
+      "Artículo 86. Ejercicio de los derechos de adquisición p"
     ]
   ],
   "argumento": [
@@ -57813,6 +58035,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title4",
+      "art-43",
+      "Artículo 43. Informe sobre planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2015-4104",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "arco": [
@@ -57911,6 +58145,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
     ]
   ],
   "arbitren": [
@@ -60593,6 +60833,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-82",
+      "Artículo 82. Ayudas para las zonas de influencia socioe"
     ]
   ],
   "artesanas": [
@@ -64831,6 +65083,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-56",
       "Artículo 56. Asignaciones derivadas de la aplicación de"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-15",
+      "Artículo 15. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-70",
+      "Artículo 70. Personal inspector."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "aragonesas": [
@@ -67721,6 +67997,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-61",
       "Artículo 61. Formación."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consejo de la Capitalidad."
     ]
   ],
   "armonico": [
@@ -68209,6 +68491,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-18",
+      "Artículo 18. Programa de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones del Consejo de Capitalidad."
     ]
   ],
   "arroje": [
@@ -76189,6 +76483,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-18",
       "Artículo 18. Definición y ámbito."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-54",
+      "Artículo 54. Procesos de deliberación participativa par"
     ]
   ],
   "articulo134": [
@@ -77049,6 +77349,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-26",
       "Artículo 26. Competencia."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-89",
+      "Artículo 89. Árboles notables."
     ]
   ],
   "arrendadora": [
@@ -80157,6 +80469,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Garantía del principio de autonomía municip"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title3",
+      "art-12",
+      "Artículo 12. Coordinación en los transportes interurban"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios generales."
     ]
   ],
   "archivandose": [
@@ -81745,6 +82075,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicaciones promovidas por el departamen"
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "armonicos": [
@@ -81959,6 +82295,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-74",
       "Artículo 74. Principios de la actividad planificadora."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "articuladas": [
@@ -82123,6 +82465,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones de los Subdirectores."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones de los Servicios Sociales de Ate"
     ]
   ],
   "arqueologica": [
@@ -84931,6 +85279,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title2",
+      "art-8",
+      "Artículo 8. Patrimonio del IRIAF."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "arrendando": [
@@ -89691,6 +90051,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
     ]
   ],
   "arrancado": [
@@ -90821,6 +91187,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-24",
       "Artículo 24. Artesanos alimentarios."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividad comercial minorista."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades de venta ambulante."
     ]
   ],
   "arreglistas": [
@@ -92131,6 +92509,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
     ]
   ],
   "articulo102": [
@@ -93071,6 +93455,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas drogodependientes."
     ]
   ],
   "archivisticas": [
@@ -93879,6 +94275,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-65",
       "Artículo 65. Registro de Transparencia."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-98",
+      "Artículo 98. Especies silvestres en régimen de protecci"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-100",
+      "Artículo 100. Especies de atención preferente."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-117",
+      "Artículo 117. Hábitats en peligro de desaparición."
     ]
   ],
   "armoniosa": [
@@ -93996,6 +94410,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     ],
     [
       "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5015",
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento y apoyo institucional."
@@ -95173,6 +95593,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-54",
       "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-34",
+      "Artículo 34. Actividades extractivas."
     ]
   ],
   "arriar": [
@@ -96615,6 +97041,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-32",
+      "Artículo 32. La gestión forestal."
     ]
   ],
   "arboreo": [
@@ -99445,6 +99877,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "araviana": [
@@ -100603,6 +101041,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones."
     ]
   ],
   "articulo26": [
@@ -100639,6 +101083,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-111",
+      "Artículo 111. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-121",
+      "Artículo 121. Causas modificativas y extintivas de la r"
     ]
   ],
   "artificios": [
@@ -100935,6 +101391,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-40",
       "Artículo 40. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "arrendare": [
@@ -102607,6 +103069,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-114",
       "Artículo 114. Circunstancias modificativas o extintivas"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-111",
+      "Artículo 111. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-115",
+      "Artículo 115. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-163",
+      "Artículo 163. Circunstancias modificativas."
     ]
   ],
   "aramidica": [
@@ -104241,6 +104721,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title1",
+      "art-10",
+      "Artículo 10. Ámbito de aplicación personal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-47",
+      "Artículo 47. Los legitimarios."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-62",
+      "Artículo 62. La troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-63",
+      "Artículo 63. Bienes troncales y parentesco troncal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-68",
+      "Artículo 68. Nacimiento y extinción de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-127",
+      "Artículo 127. Régimen económico matrimonial en ausencia"
     ]
   ],
   "arratia": [
@@ -104895,6 +105417,14 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "artziniega": [
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-88",
+      "Artículo 88. Ámbito territorial."
     ]
   ]
 };

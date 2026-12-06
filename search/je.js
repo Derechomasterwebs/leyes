@@ -6945,6 +6945,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-91",
       "Artículo 91. Configuración y facultades del personal in"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-46",
+      "Artículo 46. Derechos individuales."
     ]
   ],
   "jefa": [
@@ -8293,6 +8299,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-56",
       "Artículo 56. Permuta de puestos."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de Unidades administrativas rese"
     ]
   ],
   "jerez": [

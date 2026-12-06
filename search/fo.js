@@ -28151,6 +28151,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-24",
       "Artículo 24. Prohibición de publicidad directa, indirec"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "formados": [
@@ -29035,6 +29041,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-18",
       "Artículo 18. Grupos de jóvenes."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-11",
+      "Artículo 11. Observatorio de Empresa y Empleo."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-32",
+      "Artículo 32. Consejos territoriales."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-20",
+      "Artículo 20. Naturaleza y objeto."
     ]
   ],
   "foro": [
@@ -51475,6 +51499,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-19",
       "Artículo 19. Participación social y política."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de los consumidores y usuarios de "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-13",
+      "Artículo 13. Fomento de la actividad físico-deportiva l"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas de protección comunes a todos los "
     ]
   ],
   "formalizados": [
@@ -61877,6 +61925,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-30",
       "Artículo 30. Resolución."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-21",
+      "Artículo 21. Control por la Junta Electoral de Galicia."
     ]
   ],
   "fotografias": [
@@ -69389,6 +69443,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-9",
+      "Artículo 9. Información sobre el patrimonio natural."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-48",
+      "Artículo 48. Usos turísticos y no consuntivos."
     ]
   ],
   "formulase": [
@@ -71663,6 +71729,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-33",
+      "Artículo 33. Límites del poder testatorio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-51",
+      "Artículo 51. Apartamiento y preterición de legitimarios"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-56",
+      "Artículo 56. Intangibilidad de la legítima."
     ]
   ],
   "formalizando": [
@@ -71773,6 +71857,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-108",
       "Artículo 108. Pago y formalización."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-78",
+      "Artículo 78. Valoración del bien raíz."
     ]
   ],
   "formentera": [
@@ -75849,6 +75939,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-32",
       "Artículo 32. Protección de los jóvenes LGBTI."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de los jóvenes LGBTI."
     ]
   ],
   "fotogrametria": [
@@ -76773,6 +76887,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Mecanismos de control previo: plantación de"
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-11",
+      "Artículo 11. Disposiciones comunes de procedimiento."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-124",
+      "Artículo 124. Comisión de servicios forzosa."
     ]
   ],
   "fotovoltaicas": [
@@ -78497,6 +78623,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title5",
+      "art-74",
+      "Artículo 74. Medidas preventivas."
     ]
   ],
   "forjado": [
@@ -78669,6 +78801,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-3",
       "Artículo 3. Procedimiento para la declaración de áreas "
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title4",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "formulare": [
@@ -79081,6 +79219,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-46",
       "Artículo 46. Aplicación del derecho privado a los contr"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-82",
+      "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "foso": [
@@ -81787,6 +81943,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-23",
       "Artículo 23. Prevención en el ámbito del medio ambiente"
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de actuación."
     ]
   ],
   "foco": [
@@ -82711,6 +82873,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-146",
       "Artículo 146. Cumplimiento de la sanción."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-92",
+      "Artículo 92. Obligaciones de buen gobierno."
     ]
   ],
   "foliado": [
@@ -83053,6 +83221,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones en el ámbito educativo."
     ]
   ],
   "fotovoltaicos": [
@@ -84263,6 +84437,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-205",
       "Artículo 205."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-15",
+      "Artículo 15. Quejas."
     ]
   ],
   "fondee": [
@@ -86459,6 +86639,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-40",
       "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "formuladores": [
@@ -87307,6 +87493,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Asambleas generales ordinarias."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title5",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "foliacion": [
@@ -90589,6 +90781,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title3",
+      "art-21",
+      "Artículo 21. Integrantes."
     ]
   ],
   "forums": [

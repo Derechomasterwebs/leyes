@@ -209,6 +209,12 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title2",
       "art-25",
       "Artículo 25. Centros de fabricantes o outlets."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-27",
+      "Artículo 27. Venta de artículos fuera de temporada (out"
     ]
   ],
   "outlets": [
@@ -223,6 +229,12 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title2",
       "art-25",
       "Artículo 25. Centros de fabricantes o outlets."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-27",
+      "Artículo 27. Venta de artículos fuera de temporada (out"
     ]
   ],
   "oulet": [

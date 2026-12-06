@@ -4615,6 +4615,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-30",
       "Artículo 30. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones de los usuarios de las biblio"
     ]
   ],
   "guardadoras": [
@@ -6233,6 +6245,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-10",
       "Artículo 10. Menores trans."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión y pérdida de las condiciones de "
     ]
   ],
   "guardador": [
@@ -6481,6 +6499,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-48",
       "Artículo 48. Modificación de la Ley 1/2006, de 28 de fe"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsables del perro de asistencia y del "
     ]
   ],
   "guardadora": [
@@ -7199,6 +7223,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-9",
       "Artículo 9. Registro de Control de Conflictos de Intere"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title8",
+      "art-110",
+      "Artículo 110. Sistemas selectivos para la promoción int"
     ]
   ],
   "guardar": [
@@ -13141,6 +13171,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-9",
       "Artículo 9. Conservación. Plan de ayudas, incentivos y "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-14",
+      "Artículo 14. De la creación, modificación y extinción d"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-15",
+      "Artículo 15. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title10",
+      "art-75",
+      "Artículo 75. De la guardería en materia de caza."
     ]
   ],
   "gubernamental": [
@@ -15961,6 +16009,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
     ]
   ],
   "guardas": [
@@ -16425,6 +16479,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-135",
       "Artículo 135. Registro de Tutelas y Guardas de Andalucí"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title7",
+      "art-55",
+      "Artículo 55. De las enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title10",
+      "art-75",
+      "Artículo 75. De la guardería en materia de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title10",
+      "art-76",
+      "Artículo 76. De las dotaciones de vigilancia de los cot"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title10",
+      "art-77",
+      "Artículo 77. De los guardas de caza de los cotos."
     ]
   ],
   "guinovart": [
@@ -17993,6 +18071,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-37",
       "Artículo 37. Deberes."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title3",
+      "art-44",
+      "Artículo 44. Fines del Gobierno de Aragón en el ámbito "
     ]
   ],
   "guepardo": [
@@ -18951,6 +19035,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-28",
       "Artículo 28. Principios de actuación y funcionamiento."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-27",
+      "Artículo 27. Investigación."
     ]
   ],
   "guardados": [
@@ -21132,6 +21222,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
   "guiarlos": [
     [
       "BOE-A-2017-9487",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2015-6129",
       "title1",
       "art-3",
       "Artículo 3. Clasificación de perros de asistencia."

@@ -595,6 +595,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-109",
       "Artículo 109. Cesión global de activo y pasivo."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title5",
+      "art-65",
+      "Artículo 65. Incrementos retributivos."
     ]
   ],
   "globales": [
@@ -2761,6 +2767,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title4",
+      "art-23",
+      "Artículo 23. Código de Buenas Prácticas y Memoria."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title2",
+      "art-7",
+      "Artículo 7. Memoria anual."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title3",
+      "art-7",
+      "Artículo 7. Seguimiento de actividades."
     ]
   ],
   "glp": [

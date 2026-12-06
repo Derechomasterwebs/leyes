@@ -9611,6 +9611,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-19",
       "Artículo 19. Sanciones."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title7",
+      "art-67",
+      "Artículo 67. Infracciones muy graves."
     ]
   ],
   "fraudes": [
@@ -13093,6 +13099,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-4548",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "frio": [
@@ -19763,6 +19805,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
     ]
   ],
   "fraccionados": [
@@ -22297,6 +22345,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-21",
       "Artículo 21. Prevención en el ámbito de los medios de c"
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title4",
+      "art-15",
+      "Artículo 15. Del transporte a la demanda."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title5",
+      "art-19",
+      "Artículo 19. Del transporte a la demanda."
     ]
   ],
   "frustrar": [
@@ -24359,6 +24419,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-65",
+      "Artículo 65. El Programa Carné Joven."
     ]
   ],
   "fracaso": [
@@ -24517,6 +24583,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito familiar."
     ]
   ],
   "framework": [
@@ -25729,6 +25801,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-69",
+      "Artículo 69. Responsabilidad por daños producidos por e"
     ]
   ],
   "fructificaciones": [
@@ -28415,6 +28493,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-49",
       "Artículo 49. Reserva natural."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title2",
+      "art-17",
+      "Artículo 17. Integración de la conservación del paisaje"
     ]
   ],
   "franquicias": [
@@ -28579,6 +28663,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-118",
       "Artículo 118. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-22",
+      "Artículo 22. Naturaleza."
     ]
   ],
   "fruncirse": [
@@ -28915,6 +29005,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-22",
       "Artículo 22. Infraestructuras y barreras a la circulaci"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-14",
+      "Artículo 14. Concepto."
     ]
   ],
   "fregeneda": [
@@ -31089,6 +31185,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-43",
       "Artículo 43. Concepto y definición de espacio natural p"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-72",
+      "Artículo 72. Zonificación de los espacios naturales pro"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-87",
+      "Artículo 87. Zonas naturales de esparcimiento."
     ]
   ],
   "fragmentarios": [
@@ -31353,6 +31461,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-109",
       "Artículo 109. Frases obligatorias."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "fricciones": [
@@ -31717,6 +31831,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "frigorifica": [
@@ -33003,6 +33123,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fraganti": [
@@ -33897,6 +34035,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "frustrada": [
@@ -34093,6 +34237,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-43",
+      "Artículo 43. Frezaderos."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "freza": [
@@ -34119,6 +34275,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-43",
+      "Artículo 43. Frezaderos."
     ]
   ],
   "frondosidades": [

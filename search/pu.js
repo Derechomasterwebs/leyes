@@ -21341,6 +21341,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-67",
       "Artículo 67. Principios generales."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title7",
+      "art-53",
+      "Artículo 53. De la protección de las especies cinegétic"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-64",
+      "Artículo 64. Repoblación y suelta de piezas de caza."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-107",
+      "Artículo 107. De la cría de las especies de la fauna si"
     ]
   ],
   "puro": [
@@ -22659,6 +22683,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-17",
       "Artículo 17. Estatuto personal."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "publicara": [
@@ -24737,6 +24767,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-97",
       "Artículo 97. Decretos de traspasos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-118",
+      "Artículo 118. Tipos de asientos."
     ]
   ],
   "publicacion": [
@@ -26427,6 +26463,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-23",
       "Artículo 23. Autorización para las instalaciones portát"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title5",
+      "art-27",
+      "Artículo 27. Disposición general"
     ]
   ],
   "publicado": [
@@ -29981,6 +30023,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-88",
       "Artículo 88. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividad publicitaria de las rebajas."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-37",
+      "Artículo 37. Personas responsables."
     ]
   ],
   "pura": [
@@ -32647,6 +32701,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-24",
       "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones de los deportistas."
     ]
   ],
   "publicandose": [
@@ -34219,6 +34279,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-49",
       "Artículo 49. Naturaleza y competencias."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-78",
+      "Artículo 78. Valoración del bien raíz."
     ]
   ],
   "publicarlos": [
@@ -34269,6 +34335,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-13",
       "Artículo 13. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title4",
+      "art-46",
+      "Artículo 46. Publicidad por las entidades subvencionada"
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "publicados": [
@@ -39609,6 +39687,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunicaciones comerciales y publicidad."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre contratos."
     ]
   ],
   "puja": [
@@ -41441,6 +41525,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-153",
+      "Artículo 153. Medidas cautelares."
     ]
   ],
   "publicandolos": [
@@ -41847,6 +41937,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-14",
       "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-15",
+      "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-18",
+      "Artículo 18. Cualificación necesaria para el ejercicio "
     ]
   ],
   "puentes": [
@@ -42401,6 +42503,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-22",
       "Artículo 22. Duración, horario y calendario."
+    ],
+    [
+      "BOE-A-2015-4029",
+      "title3",
+      "art-23",
+      "Artículo 23. Promoción de infraestructuras."
     ]
   ],
   "publicitarios": [
@@ -49507,6 +49615,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-27",
+      "Artículo 27. Venta de artículos fuera de temporada (out"
     ]
   ],
   "puerta": [
@@ -50121,6 +50235,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-114",
+      "Artículo 114. Sanciones."
     ]
   ],
   "publicitadas": [
@@ -51411,6 +51531,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-25",
+      "Artículo 25. Control de otras sustancias adictivas o no"
     ]
   ],
   "publicitar": [
@@ -52699,6 +52825,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones."
     ]
   ],
   "puntuaciones": [
@@ -53361,6 +53493,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-17",
       "Artículo 17. Entidades locales beneficiarias."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title9",
+      "art-116",
+      "Artículo 116. Convocatoria."
     ]
   ],
   "pusiese": [
@@ -53407,6 +53545,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del título III de la Ley 34/19"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title14",
+      "art-161",
+      "Artículo 161. Promoción del arbitraje y la mediación."
     ]
   ],
   "puente": [
@@ -55107,6 +55251,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-15",
       "Artículo 15. Atención sanitaria de menores trans."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de atención integral a personas "
     ]
   ],
   "purines": [
@@ -55447,6 +55597,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-64",
       "Artículo 64. Evaluación de los servicios prestados."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro de Actividades Comerciales de Ara"
     ]
   ],
   "pulverizacion": [
@@ -56463,6 +56619,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a un trato digno."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a un trato digno"
     ]
   ],
   "purifica": [

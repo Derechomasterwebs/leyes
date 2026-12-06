@@ -589,6 +589,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-67",
       "Artículo 67. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "iran": [
@@ -3581,6 +3587,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-18",
       "Artículo 18. Titularidad y ejercicio de las competencia"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones públicas delegadas."
     ]
   ],
   "irretroactividad": [
@@ -3775,6 +3787,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title11",
+      "art-150",
+      "Artículo 150. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-109",
+      "Artículo 109. Disposiciones disciplinarias de las feder"
     ]
   ],
   "irregulares": [
@@ -4311,6 +4335,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-16",
       "Artículo 16. Conclusión de las actuaciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-141",
+      "Artículo 141. Composición."
     ]
   ],
   "irregularidades": [
@@ -5413,6 +5443,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de las modalidades de mecenazgo."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-44",
+      "Artículo 44. Irrevocabilidad de las disposiciones del c"
     ]
   ],
   "irrevocabilidad": [
@@ -5529,6 +5565,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-622-16",
       "Artículo 622-36. Pacto de irrevocabilidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-44",
+      "Artículo 44. Irrevocabilidad de las disposiciones del c"
     ]
   ],
   "irregularidad": [
@@ -7513,6 +7555,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-52",
       "Artículo 52. Inspección de las fundaciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-152",
+      "Artículo 152. Tramitación de los expedientes."
     ]
   ],
   "irrelevante": [
@@ -8287,6 +8335,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-112",
       "Artículo 112. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "irreversible": [
@@ -8949,6 +9009,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Presentación."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los pacientes a recibir cuidado"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title8",
+      "art-105",
+      "Artículo 105. Carrera profesional horizontal."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-54",
+      "Artículo 54. Régimen económico."
     ]
   ],
   "irrogarian": [
@@ -9345,6 +9429,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-85",
+      "Artículo 85. De las circunstancias modificativas de la "
     ]
   ],
   "irrenunciables": [
@@ -10717,6 +10807,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-55",
+      "Artículo 55. Intervención del servicio."
     ]
   ],
   "irun": [
@@ -11397,6 +11493,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-96",
+      "Artículo 96. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "irredimible": [
@@ -12529,6 +12637,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-38",
+      "Artículo 38. Estatuto general de las personas usuarias:"
     ]
   ],
   "irracionales": [
@@ -12637,6 +12751,72 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-53",
       "Artículo 53. El Comité Regional Vitivinícola."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Instituto Regional de Investig"
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-3",
+      "Artículo 3. Facultades del IRIAF."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-5",
+      "Artículo 5. Extinción y Liquidación."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-6",
+      "Artículo 6. Control de eficacia."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title2",
+      "art-8",
+      "Artículo 8. Patrimonio del IRIAF."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title3",
+      "art-9",
+      "Artículo 9. Órganos de dirección del IRIAF."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title3",
+      "art-10",
+      "Artículo 10. El personal del IRIAF."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title3",
+      "art-11",
+      "Artículo 11. Contratos laborales de personal investigad"
     ]
   ],
   "irib": [
@@ -12677,6 +12857,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-36",
+      "Artículo 36. Infracciones leves."
     ]
   ],
   "irec": [
@@ -12721,6 +12907,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-12",
       "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ]
+  ],
+  "irrumpan": [
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-70",
+      "Artículo 70. Responsabilidad en accidentes de tráfico o"
     ]
   ]
 };

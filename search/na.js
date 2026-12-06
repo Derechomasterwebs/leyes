@@ -2699,6 +2699,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nacional": [
@@ -4715,6 +4721,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title11",
+      "art-91",
+      "Artículo 91. Planes de inspección deportiva."
     ]
   ],
   "navegaciones": [
@@ -9205,6 +9217,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-16",
       "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-43",
+      "Artículo 43. Organización y funcionamiento."
     ]
   ],
   "naviero": [
@@ -12493,6 +12511,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Creación de cámaras."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-9",
+      "Artículo 9. Fusión, integración y disolución."
     ]
   ],
   "nacida": [
@@ -12819,6 +12843,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-16",
       "Artículo 16. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-11",
+      "Artículo 11. Protocolo de atención integral a personas "
     ]
   ],
   "naufragados": [
@@ -17543,6 +17573,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-27",
       "Artículo 27. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nacido": [
@@ -20129,6 +20165,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley de Cantabria 2/2008"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-87",
+      "Artículo 87. Convocatorias."
     ]
   ],
   "nauticos": [
@@ -20611,6 +20653,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-73",
       "Artículo 73. Promoción y divulgación de los valores amb"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-18",
+      "Artículo 18. Programa de actividad física y deporte en "
     ]
   ],
   "naciones": [
@@ -22591,6 +22639,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-34",
       "Artículo 34. Los municipios."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4953",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "navarro": [
@@ -23651,6 +23711,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-41",
       "Artículo 41. Medidas específicas destinadas a la integr"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas de protección a los deportistas en"
     ]
   ],
   "nacientes": [
@@ -25049,6 +25115,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-68",
+      "Artículo 68. Nacimiento y extinción de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-132",
+      "Artículo 132. La consolidación de la comunicación foral"
     ]
   ],
   "navegado": [
@@ -26743,6 +26821,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-16",
       "Artículo 16. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-11",
+      "Artículo 11. Protocolo de atención integral a personas "
     ]
   ],
   "nacionalizado": [
@@ -29267,6 +29351,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Artes prohibidas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "naranja": [
@@ -29371,6 +29461,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "narrajera": [
@@ -30351,6 +30447,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-57",
+      "Artículo 57. Actividades asociadas a la locomoción."
     ]
   ],
   "naturalizado": [
@@ -30679,6 +30781,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-67",
+      "Artículo 67. Talleres de taxidermia."
     ]
   ],
   "naturalezas": [
@@ -32873,6 +32981,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-80",
       "Artículo 80. Comisos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "naturalesoalaexistencia": [
@@ -33475,6 +33589,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "nadar": [
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-57",
+      "Artículo 57. Actividades asociadas a la locomoción."
     ]
   ]
 };

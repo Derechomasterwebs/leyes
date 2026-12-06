@@ -9463,6 +9463,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito familiar."
     ]
   ],
   "anteriormente": [
@@ -14629,6 +14635,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-117",
+      "Artículo 117. Finalidad."
     ]
   ],
   "anulacion": [
@@ -18013,6 +18025,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-27",
       "Artículo 27. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-20",
+      "Artículo 20. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-22",
+      "Artículo 22. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title2",
+      "art-17",
+      "Artículo 17. Integración de la conservación del paisaje"
     ]
   ],
   "animo": [
@@ -23125,6 +23155,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18. Bienes Catalogados Inmateriales."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-12",
+      "Artículo 12. Encargado del Registro."
     ]
   ],
   "anomalias": [
@@ -26735,6 +26771,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-48",
       "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2015-6875",
+      "title5",
+      "art-36",
+      "Artículo 36. Clases de sanciones."
     ]
   ],
   "anuncio": [
@@ -27867,6 +27909,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-22",
       "Artículo 22. Información de los contratos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title4",
+      "art-34",
+      "Artículo 34. De la anulación o suspensión de licencias."
     ]
   ],
   "anulados": [
@@ -28391,6 +28439,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-34",
       "Artículo 34. Obligación de facturación con base en cons"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-69",
+      "Artículo 69. Efectos de la troncalidad."
     ]
   ],
   "aneca": [
@@ -33175,6 +33229,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-14",
       "Artículo 14. Participación y representación en órganos "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-83",
+      "Artículo 83. La saca foral."
     ]
   ],
   "anticipos": [
@@ -37305,6 +37365,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-19",
       "Artículo 19. Responsabilidad personal."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-40",
+      "Artículo 40. Responsabilidad patrimonial derivada de la"
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title7",
+      "art-34",
+      "Artículo 34. Suspensión y disolución de la actividad de"
     ]
   ],
   "anualidades": [
@@ -48755,6 +48827,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho a otorgar instrucciones previas."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "analogo": [
@@ -49863,6 +49941,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Cauces de intervención en la actuación del"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "anticipado": [
@@ -56967,6 +57051,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-14",
       "Artículo 14. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2015-6878",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-125",
+      "Artículo 125. Actos anulables."
     ]
   ],
   "anormalmente": [
@@ -57913,6 +58009,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Hojas de reclamaciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-76",
+      "Artículo 76. Llamamiento previo a la enajenación."
     ]
   ],
   "anadido": [
@@ -59895,6 +59997,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-18",
+      "Artículo 18. Limitaciones y prohibiciones del derecho d"
     ]
   ],
   "anadirse": [
@@ -60897,6 +61005,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-46",
       "Artículo 46. Régimen y publicidad de los precios."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-38",
+      "Artículo 38. Ventas de saldo."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-154",
+      "Artículo 154. Resoluciones."
     ]
   ],
   "anunciado": [
@@ -61379,6 +61499,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-17",
       "Artículo 17. Venta de entradas y localidades."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title4",
+      "art-37",
+      "Artículo 37. Personas responsables."
     ]
   ],
   "antecedente": [
@@ -61891,6 +62017,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Concesión de la autorización."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title11",
+      "art-90",
+      "Artículo 90. Actuación de la Inspección Deportiva."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-25",
+      "Artículo 25. Acceso a la información."
     ]
   ],
   "anonimato": [
@@ -63459,6 +63597,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Patrimonio computable de la unidad familia"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-28",
+      "Artículo 28. Ventas de bienes de segunda mano."
     ]
   ],
   "anuarios": [
@@ -65623,6 +65767,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "articulo-quinto-nombramiento-de-directores-facultativos-en-a",
       "Artículo quinto. Nombramiento de directores facultativo"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-102",
+      "Artículo 102. Ruegos y preguntas."
     ]
   ],
   "anadidos": [
@@ -68685,6 +68835,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-36",
       "Artículo 36. Contabilidad."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-94",
+      "Artículo 94. Principios."
     ]
   ],
   "angulo": [
@@ -71045,6 +71201,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas en materia de conservación y reprod"
     ]
   ],
   "andalucia": [
@@ -72827,6 +72989,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title3",
+      "art-36",
+      "Artículo 36. Ventas en liquidación."
     ]
   ],
   "anuncie": [
@@ -73011,6 +73179,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos y supuestos de creación de Cáma"
+    ],
+    [
+      "BOE-A-2015-5798",
+      "title2",
+      "art-8",
+      "Artículo 8. Integración de Cámaras."
     ]
   ],
   "antedichas": [
@@ -73821,6 +73995,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-18",
+      "Artículo 18. De la constitución, reducción y ampliación"
     ]
   ],
   "animacion": [
@@ -74651,6 +74831,54 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-28",
       "Artículo 28. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title2",
+      "art-9",
+      "Artículo 9. Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title3",
+      "art-15",
+      "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias comarcales."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title3",
+      "art-18",
+      "Artículo 18. Programa de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title4",
+      "art-28",
+      "Artículo 28. Exigencia de titulaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-18",
+      "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-19",
+      "Artículo 19. Técnicos sin dedicación profesional."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal docente."
     ]
   ],
   "anule": [
@@ -75013,6 +75241,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Pérdida de la condición de consejero."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-83",
+      "Artículo 83. La saca foral."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title4",
+      "art-17",
+      "Artículo 17. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-139",
+      "Artículo 139. Concurrencia de responsabilidades discipl"
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title3",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title4",
+      "art-14",
+      "Artículo 14. Pérdida de la condición de miembros del Pl"
     ]
   ],
   "anular": [
@@ -75801,6 +76059,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Materias excluidas de la iniciativa legisla"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title11",
+      "art-98",
+      "Artículo 98. Efectos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-201",
+      "Artículo 201. Efectos."
     ]
   ],
   "ancianidad": [
@@ -77031,6 +77301,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Cauces de intervención en la actuación del"
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title6",
+      "art-28",
+      "Artículo 28. Fiscalización."
     ]
   ],
   "anticipen": [
@@ -78401,6 +78677,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2015-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title9",
+      "art-84",
+      "Artículo 84. Controles antidopaje."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-114",
+      "Artículo 114. Obligaciones de las personas con licencia"
     ]
   ],
   "anillos": [
@@ -79779,6 +80073,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-78",
+      "Artículo 78. Medidas de protección para los deportistas"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-105",
+      "Artículo 105. Cobertura de riesgos para personas física"
     ]
   ],
   "anatomica": [
@@ -82017,6 +82323,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14. Atribuciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-69",
+      "Artículo 69. Efectos de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-139",
+      "Artículo 139. Concurrencia de responsabilidades discipl"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title8",
+      "art-134",
+      "Artículo 134. Obligatoriedad."
     ]
   ],
   "andamios": [
@@ -84851,6 +85175,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-36",
       "Artículo 36. Taxis adaptados."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-148",
+      "Artículo 148. Equipamientos deportivos."
     ]
   ],
   "anteceden": [
@@ -84925,6 +85255,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-54",
       "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-152",
+      "Artículo 152. Tramitación de los expedientes."
     ]
   ],
   "antepuestos": [
@@ -85583,6 +85919,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-11",
       "Artículo 11. Período electoral."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-28",
+      "Artículo 28. Ventas de bienes de segunda mano."
     ]
   ],
   "anunciadores": [
@@ -86287,6 +86629,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-29",
       "Artículo 29. Terrazas."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de control de la venta, suministro"
     ]
   ],
   "antivertido": [
@@ -87135,6 +87483,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-52",
+      "Artículo 52. Del anillamiento científico."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-81",
+      "Artículo 81. De las infracciones leves."
     ]
   ],
   "anadidas": [
@@ -89533,6 +89893,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-78",
       "Artículo 78. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title5",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "anunciandola": [
@@ -93813,6 +94179,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-83",
+      "Artículo 83. La saca foral."
     ]
   ],
   "anada": [
@@ -94269,6 +94641,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-34",
       "Artículo 34. Criterios con relación a las actuaciones d"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones."
     ]
   ],
   "ana": [
@@ -94435,6 +94813,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-6",
       "Artículo 6. Objeto de las campañas."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a la publicidad de bebidas al"
     ]
   ],
   "anuncian": [
@@ -94805,6 +95189,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-41",
+      "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
     ]
   ],
   "anticiclicos": [
@@ -95723,6 +96113,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Escuelas de animación juvenil."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias del Instituto Aragonés de la "
     ]
   ],
   "antartico": [
@@ -98933,6 +99329,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-25",
       "Artículo 25. Régimen de protección y conservación."
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "anomalos": [
@@ -99033,6 +99435,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-98",
+      "Artículo 98. Periodicidad de las sesiones plenarias ord"
     ]
   ],
   "anillamiento": [
@@ -99089,6 +99497,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-73",
       "Artículo 73. Leves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-52",
+      "Artículo 52. Del anillamiento científico."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-114",
+      "Artículo 114. Anillamiento y marcaje científico."
     ]
   ],
   "anualizada": [
@@ -101241,6 +101661,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de reconocimiento."
+    ],
+    [
+      "BOE-A-2015-4787",
+      "title3",
+      "art-11",
+      "Artículo 11. Coordinación en los transportes urbanos."
     ]
   ],
   "anonimizados": [
@@ -106687,6 +107113,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-47",
       "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "antzuola": [
@@ -107079,6 +107511,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-38",
       "Artículo 38. Medidas específicas para el ámbito deporti"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title5",
+      "art-41",
+      "Artículo 41. Información en instalaciones deportivas."
     ]
   ],
   "antepasados": [

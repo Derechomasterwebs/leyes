@@ -14021,6 +14021,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-16",
       "Artículo 16. Aprobación de los dictámenes y publicidad."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-27",
+      "Artículo 27. Informe de fiscalización."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title6",
+      "art-40",
+      "Artículo 40. Liquidación de los presupuestos."
     ]
   ],
   "racionalizacion": [
@@ -20065,6 +20077,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-41",
       "Artículo 41. Formas de extinción."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title10",
+      "art-128",
+      "Artículo 128. Funcionamiento interno."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-124",
+      "Artículo 124. Actos nulos."
     ]
   ],
   "ratificar": [
@@ -20751,6 +20775,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-138",
       "Artículo 138. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-5293",
+      "title4",
+      "art-13",
+      "Artículo 13. Atribuciones."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-26",
+      "Artículo 26. La Asamblea General."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title10",
+      "art-134",
+      "Artículo 134. Reparos de fiscalización."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-85",
+      "Artículo 85. Constitución de federaciones deportivas."
     ]
   ],
   "rastrojeras": [
@@ -25949,6 +25997,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-47",
       "Artículo 47. Clausura y precinto."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title4",
+      "art-16",
+      "Artículo 16. Reglamento de régimen interior y código de"
     ]
   ],
   "ratifican": [
@@ -27257,6 +27311,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-45",
       "Artículo 45. Supuestos de adopción de medidas provision"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title13",
+      "art-153",
+      "Artículo 153. Medidas cautelares."
     ]
   ],
   "ratificase": [
@@ -28489,6 +28549,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-9",
       "Artículo 9. Causas de modificación de los contratos."
+    ],
+    [
+      "BOE-A-2015-9677",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento de las organizaciones interp"
+    ],
+    [
+      "BOE-A-2015-4329",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title3",
+      "art-23",
+      "Artículo 23. Los gestores de instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title5",
+      "art-60",
+      "Artículo 60. Escuela Riojana del Deporte."
     ]
   ],
   "razonadamente": [
@@ -29133,6 +29217,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Autoprovisión dentro del sector público y c"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-168",
+      "Artículo 168. Ejecución de las sanciones."
     ]
   ],
   "ratio": [
@@ -30595,6 +30685,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos de concertación y criterios "
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-27",
+      "Artículo 27. Mapa de Servicios Sociales de Extremadura."
     ]
   ],
   "rangos": [
@@ -31679,6 +31775,60 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-18",
       "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-63",
+      "Artículo 63. Bienes troncales y parentesco troncal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-66",
+      "Artículo 66. Los parientes tronqueros y su prelación."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-67",
+      "Artículo 67. Extensión de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-68",
+      "Artículo 68. Nacimiento y extinción de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-77",
+      "Artículo 77. Comparecencia para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-78",
+      "Artículo 78. Valoración del bien raíz."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-80",
+      "Artículo 80. Libertad de enajenación de bienes troncale"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-83",
+      "Artículo 83. La saca foral."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-144",
+      "Artículo 144. Adjudicación de los bienes comunicados."
     ]
   ],
   "racionalizar": [
@@ -32293,6 +32443,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-39",
+      "Artículo 39. Modelo de evaluación."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-5",
+      "Artículo 5. De las administraciones públicas, autonómic"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-91",
+      "Artículo 91. Racionalización de servicios."
     ]
   ],
   "ramos": [
@@ -33769,6 +33937,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "razonamiento": [
@@ -34205,6 +34379,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-9",
       "Artículo 9. Ejercicio y disposición de acciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title4",
+      "art-42",
+      "Artículo 42. Disolución."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-125",
+      "Artículo 125. Actos anulables."
     ]
   ],
   "radiactivas": [
@@ -35529,6 +35715,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-110",
       "Artículo 110. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-95",
+      "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title10",
+      "art-86",
+      "Artículo 86. Medidas de prevención, control y represión"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
     ]
   ],
   "rapido": [
@@ -38359,6 +38569,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-23",
       "Artículo 23. Prevención en el ámbito del medio ambiente"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title6",
+      "art-72",
+      "Artículo 72. Contenido del plan director de infraestruc"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title7",
+      "art-55",
+      "Artículo 55. De las enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title7",
+      "art-56",
+      "Artículo 56. De los censos y estadísticas."
     ]
   ],
   "radica": [
@@ -43931,6 +44159,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-99",
       "Artículo 99. Reparos y reclamaciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-179",
+      "Artículo 179. Procedimiento de instancia."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-183",
+      "Artículo 183. Procedimiento arbitral en vía de recurso."
     ]
   ],
   "ratificarse": [
@@ -44759,6 +44999,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-61",
+      "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-62",
+      "Artículo 62. La troncalidad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-63",
+      "Artículo 63. Bienes troncales y parentesco troncal."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-64",
+      "Artículo 64. Los bienes raíces."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-66",
+      "Artículo 66. Los parientes tronqueros y su prelación."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-119",
+      "Artículo 119. Reserva de bienes raíces donados para un "
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-144",
+      "Artículo 144. Adjudicación de los bienes comunicados."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-146",
+      "Artículo 146. Otras reglas particulares para el caso de"
     ]
   ],
   "radiactivos": [
@@ -49035,6 +49323,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-16",
       "Artículo 16. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "radioactivas": [
@@ -49213,6 +49507,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-94",
+      "Artículo 94. Áreas Ramsar en Castilla y León."
     ]
   ],
   "racista": [
@@ -49323,6 +49623,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-65",
       "Artículo 65. Faltas muy graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Administración autonómic"
     ]
   ],
   "radicalizacion": [
@@ -55079,6 +55385,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos para el restablecimiento de la pr"
+    ],
+    [
+      "BOE-A-2015-4330",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "ratificandola": [
@@ -56329,6 +56641,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-104",
       "Artículo 104. Principios de actuación de los centros."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "radon": [
@@ -56995,6 +57313,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-22",
       "Artículo 22. De las colecciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas en materia de conservación y reprod"
     ]
   ],
   "rareza": [
@@ -59581,6 +59905,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de perro de "
     ]
   ],
   "radiooperador": [
@@ -59705,6 +60035,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los y las deportistas a lo"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-23",
+      "Artículo 23. Deportistas de alto nivel y de alto rendim"
     ]
   ],
   "raquetas": [
@@ -60429,6 +60765,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Garantías procedimentales."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title6",
+      "art-97",
+      "Artículo 97. Propuestas no decisorias."
     ]
   ],
   "raro": [
@@ -61865,6 +62207,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-39",
       "Artículo 39. Elusión fiscal mediante sociedades."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-74",
+      "Artículo 74. Limitación del derecho en función de la cl"
     ]
   ],
   "rampante": [
@@ -64443,6 +64791,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "raciocinio": [
@@ -64815,6 +65169,68 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-28",
       "Artículo 28. Otros órganos."
+    ]
+  ],
+  "ranp": [
+    [
+      "BOE-A-2015-4103",
+      "title1",
+      "art-13",
+      "Artículo 13. Educación y voluntariado ambiental."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-48",
+      "Artículo 48. Usos turísticos y no consuntivos."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-49",
+      "Artículo 49. La Red de Áreas Naturales Protegidas (RANP"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-50",
+      "Artículo 50. Objetivos de la RANP."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-52",
+      "Artículo 52. Administración y gestión de la RANP."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-53",
+      "Artículo 53. Prioridad en subvenciones y bonificaciones"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-54",
+      "Artículo 54. Señalización de la RANP."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-55",
+      "Artículo 55. Imagen corporativa."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-125",
+      "Artículo 125. Infracciones leves."
     ]
   ]
 };

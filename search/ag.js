@@ -3157,6 +3157,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-122",
       "Artículo 122. Otros órganos especializados de disciplin"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-120",
+      "Artículo 120. Garantías de los procedimientos disciplin"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-32",
+      "Artículo 32. Delegaciones del Alcalde."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-123",
+      "Artículo 123. Sistema de recursos administrativos."
     ]
   ],
   "agrupar": [
@@ -3795,6 +3813,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos o servicios accesorios."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-102",
+      "Artículo 102. Planes de manejo."
     ]
   ],
   "agente": [
@@ -6821,6 +6845,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-44",
       "Artículo 44. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-121",
+      "Artículo 121. Causas modificativas y extintivas de la r"
     ]
   ],
   "agencias": [
@@ -10665,6 +10695,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Organización."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-32",
+      "Artículo 32. Agrupación de puestos de trabajo. Áreas fu"
     ]
   ],
   "agroalimentaria": [
@@ -11959,6 +11995,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-30",
+      "Artículo 30. La actividad agropecuaria."
     ]
   ],
   "agregados": [
@@ -12657,6 +12699,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-19",
       "Artículo 19. Coordinación de servicios y medidas de apo"
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title5",
+      "art-53",
+      "Artículo 53. Evaluación del sistema."
     ]
   ],
   "agroalimentario": [
@@ -17523,6 +17571,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title6",
+      "art-95",
+      "Artículo 95. Concepto."
     ]
   ],
   "agilidad": [
@@ -19321,6 +19375,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title3",
+      "art-24",
+      "Artículo 24. Centros de formación profesional integrada"
     ]
   ],
   "agoten": [
@@ -19767,6 +19827,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-126",
       "Artículo 126. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title8",
+      "art-123",
+      "Artículo 123. Sistema de recursos administrativos."
     ]
   ],
   "agrupaciones": [
@@ -23437,6 +23503,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-27",
       "Artículo 27. Medidas de acción positiva en la edificaci"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title11",
+      "art-195",
+      "Artículo 195. Procedimiento sancionador."
     ]
   ],
   "agrupadas": [
@@ -24333,6 +24405,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. El derecho a la participación ciudadana."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-136",
+      "Artículo 136. Conceptos básicos."
     ]
   ],
   "agregada": [
@@ -26309,6 +26387,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-25",
       "Artículo 25. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-11",
+      "Artículo 11. Urgencia social."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-31",
+      "Artículo 31. Prestaciones Garantizadas en los Servicios"
     ]
   ],
   "agrupados": [
@@ -27543,6 +27633,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-61",
       "Artículo 61. Derecho a formular sugerencias y quejas."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-18",
+      "Artículo 18. Simplificación y agilidad en las relacione"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title3",
+      "art-16",
+      "Artículo 16. Nombramiento de personal funcionario inter"
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title7",
+      "art-96",
+      "Artículo 96. Selección del personal funcionario interin"
     ]
   ],
   "agregadas": [
@@ -28489,6 +28597,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-7",
+      "Artículo 7. Compromisos del Ayuntamiento de Mérida deri"
     ]
   ],
   "agrupa": [
@@ -28821,6 +28935,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2015-8777",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2015-5016",
+      "title4",
+      "art-37",
+      "Artículo 37. Cuerpos y escalas de funcionarios."
     ]
   ],
   "agenda": [
@@ -31029,6 +31155,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-5",
       "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-30",
+      "Artículo 30. La actividad agropecuaria."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-53",
+      "Artículo 53. Prioridad en subvenciones y bonificaciones"
     ]
   ],
   "agraria": [
@@ -32157,6 +32301,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-29",
       "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-42",
+      "Artículo 42. Número y funciones."
     ]
   ],
   "agrupan": [
@@ -32633,6 +32783,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Consolidación y ampliación de la informació"
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales permanentes."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title2",
+      "art-16",
+      "Artículo 16. Establecimiento comercial no permanente."
     ]
   ],
   "agricultores": [
@@ -34875,6 +35037,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-22",
       "Artículo 22. Plazo de resolución."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4847",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas drogodependientes."
     ]
   ],
   "agotaren": [
@@ -35323,6 +35503,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-20",
       "Artículo 20. Promoción y empleo por cuenta ajena de las"
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "agresion": [
@@ -36649,6 +36835,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Traslado de los restos y pruebas genéticas"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
     ]
   ],
   "agregarla": [
@@ -37387,6 +37579,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-38",
       "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title5",
+      "art-65",
+      "Artículo 65. Constitución."
     ]
   ],
   "agregar": [
@@ -38961,6 +39159,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-47",
       "Artículo 47. Adecuación del ordenamiento urbanístico, t"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title2",
+      "art-15",
+      "Artículo 15. Concertación territorial."
     ]
   ],
   "agil": [
@@ -42341,6 +42545,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-9-2010-de-23-de-diciem",
       "Artículo único. Modificación de la Ley 9/2010, de 23 de"
+    ],
+    [
+      "BOE-A-2015-9141",
+      "title3",
+      "art-35",
+      "Artículo 35. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-7739",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title2",
+      "art-30-ter",
+      "Artículo 30 ter. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-137",
+      "Artículo 137. Órganos y plazos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-180",
+      "Artículo 180. Revisión administrativa especial con fórm"
     ]
   ],
   "agruparan": [
@@ -42621,6 +42855,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-28",
       "Artículo 28. Atracción de talento."
+    ],
+    [
+      "BOE-A-2015-4328",
+      "title2",
+      "art-3",
+      "Artículo 3. Sectores de interés concurrente."
     ]
   ],
   "agraven": [
@@ -42767,6 +43007,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-91",
+      "Artículo 91. De la inhabilitación para cazar."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-109",
+      "Artículo 109. Disposiciones disciplinarias de las feder"
     ]
   ],
   "agravado": [
@@ -43607,6 +43859,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-16",
       "Artículo 16. Minoraciones de renta del 100 % por altera"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-40",
+      "Artículo 40. Vaciado de embalses, canales y obras de de"
     ]
   ],
   "agricultora": [
@@ -45405,6 +45663,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-121",
+      "Artículo 121. Causas modificativas y extintivas de la r"
     ]
   ],
   "agregue": [
@@ -48455,6 +48719,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-22",
       "Artículo 22. Plazo de resolución."
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title6",
+      "art-51",
+      "Artículo 51. Delegación de funciones públicas."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title6",
+      "art-32",
+      "Artículo 32. Suspensión y disolución de los órganos de "
     ]
   ],
   "agotasen": [
@@ -49285,6 +49567,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Información institucional, organizativa y d"
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title2",
+      "art-13",
+      "Artículo 13. Transparencia política."
     ]
   ],
   "agregando": [
@@ -50447,6 +50735,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-73",
       "Artículo 73. Sanciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-111",
+      "Artículo 111. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-95",
+      "Artículo 95. Del procedimiento administrativo sancionad"
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-38",
+      "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title3",
+      "art-40",
+      "Artículo 40. Circunstancias modificativas de la respons"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title12",
+      "art-115",
+      "Artículo 115. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-163",
+      "Artículo 163. Circunstancias modificativas."
     ]
   ],
   "agonistas": [
@@ -50945,6 +51269,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Sistema de conciliación presupuestaria y ba"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-19",
+      "Artículo 19. Cuantía de las subvenciones para gastos el"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-59",
+      "Artículo 59. Valor de las donaciones computables y cola"
     ]
   ],
   "agropecuarias": [
@@ -51343,6 +51679,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 4/2015, de 26 de mar"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title4",
+      "art-53",
+      "Artículo 53. Prioridad en subvenciones y bonificaciones"
     ]
   ],
   "agotando": [
@@ -51563,6 +51905,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-15",
       "Artículo 15. Vigencia."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones comunes a las competiciones "
     ]
   ],
   "agotase": [
@@ -51889,6 +52237,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-61",
+      "Artículo 61. Del transporte de especies cinegéticas viv"
     ]
   ],
   "agroambientales": [
@@ -52147,6 +52501,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "agujas": [
@@ -53139,6 +53499,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "agresividad": [
@@ -54129,6 +54495,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Escalas de los cuerpos especiales."
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title3",
+      "art-30",
+      "Artículo 30. La actividad agropecuaria."
     ]
   ],
   "agresivas": [
@@ -54653,6 +55025,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-138",
       "Artículo 138. Convivencia en los centros."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-96",
+      "Artículo 96. Infracciones leves."
     ]
   ],
   "aglutinarse": [
@@ -57075,6 +57453,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-81",
       "Artículo 81. Modificación de la cubierta vegetal y dive"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title5",
+      "art-120",
+      "Artículo 120. Planes de manejo de hábitats."
     ]
   ],
   "agravando": [
@@ -58559,6 +58943,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho del paciente a recibir cuidados pa"
+    ],
+    [
+      "BOE-A-2015-10200",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los pacientes a recibir cuidado"
     ]
   ],
   "aglo": [

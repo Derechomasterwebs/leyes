@@ -28865,6 +28865,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Evaluación ambiental estratégica de instrum"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-17",
+      "Artículo 17. De la integración de fincas en los cotos d"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-45",
+      "Artículo 45. De la seguridad en las cacerías."
     ]
   ],
   "cine": [
@@ -31135,6 +31147,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-21",
       "Artículo 21. Derechos y deberes electorales."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-19",
+      "Artículo 19. Cuantía de las subvenciones para gastos el"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-23",
+      "Artículo 23. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2015-9677",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "circunscripcion": [
@@ -41437,6 +41467,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-15",
       "Artículo 15. Uso educativo."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-41",
+      "Artículo 41. Requisitos generales de los eventos y acti"
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title9",
+      "art-144",
+      "Artículo 144. Contenido."
     ]
   ],
   "cigarrillos": [
@@ -45007,6 +45049,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
     ]
   ],
   "ciclomotores": [
@@ -46885,6 +46933,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-28",
       "Artículo 28. Publicidad exterior e interior en materia "
+    ],
+    [
+      "BOE-A-2015-5328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
     ]
   ],
   "cif": [
@@ -47599,6 +47653,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-5332",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title4",
+      "art-63",
+      "Artículo 63. Tipos de actividades."
     ]
   ],
   "circuito": [
@@ -48701,6 +48767,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 16/2010, de 17 de d"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title3",
+      "art-82",
+      "Artículo 82. Constancia en la escritura de enajenación "
     ]
   ],
   "cincos": [
@@ -50047,6 +50119,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito de protección."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantía de la autonomía municipal."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias municipales."
     ]
   ],
   "cinematografia": [
@@ -50879,6 +50963,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-79",
       "Artículo 79. Registro Electrónico de Apoderamientos."
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-17",
+      "Artículo 17. Centro de Servicios Sociales de Atención S"
+    ],
+    [
+      "BOE-A-2015-5017",
+      "title3",
+      "art-25",
+      "Artículo 25. Zonas Básicas de Servicios Sociales."
     ]
   ],
   "ciclista": [
@@ -51613,6 +51709,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-42",
       "Artículo 42. Procedimiento para la revisión de la carga"
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-105",
+      "Artículo 105. Ámbito subjetivo y objetivo."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title9",
+      "art-113",
+      "Artículo 113. Ámbito subjetivo y principios aplicables."
     ]
   ],
   "circulen": [
@@ -55071,6 +55179,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-48",
       "Artículo 48. Sistema de Información sobre servicios soc"
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title2",
+      "art-17",
+      "Artículo 17. Cita previa."
     ]
   ],
   "cite": [
@@ -57133,6 +57247,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias municipales. Principios gener"
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title3",
+      "art-41",
+      "Artículo 41. Régimen jurídico de las subvenciones."
     ]
   ],
   "circulados": [
@@ -58124,6 +58250,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
     ],
     [
       "BOE-A-2017-7176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2015-8777",
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
@@ -59125,6 +59257,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-5331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2015-5014",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4105",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y ámbito territorial."
     ]
   ],
   "cierres": [
@@ -61399,6 +61549,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-40",
       "Artículo 40. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2015-4749",
+      "title7",
+      "art-73",
+      "Artículo 73. Clasificación de las competiciones."
     ]
   ],
   "circunstanciales": [
@@ -64127,6 +64283,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title4",
+      "art-38",
+      "Artículo 38. Eventos deportivos."
     ]
   ],
   "cinturones": [
@@ -64747,6 +64909,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-4789",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "cifraran": [
@@ -69303,6 +69471,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-12",
       "Artículo 12. Circunscripción del referéndum municipal."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title3",
+      "art-18",
+      "Artículo 18. Participación en el Pleno."
     ]
   ],
   "cinematografo": [
@@ -70075,6 +70249,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-110",
       "Artículo 110. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
     ]
   ],
   "cibernetica": [

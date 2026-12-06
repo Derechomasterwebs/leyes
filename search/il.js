@@ -1479,6 +1479,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-43",
+      "Artículo 43. De las prohibiciones y limitaciones en ben"
     ]
   ],
   "ilegal": [
@@ -4827,6 +4833,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-15",
       "Artículo 15. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2015-6129",
+      "title4",
+      "art-15",
+      "Artículo 15. Normas para el ejercicio del derecho de ac"
     ]
   ],
   "ilegalidades": [
@@ -5233,6 +5245,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-15",
       "Artículo 15. Ocupaciones ilegales de viviendas."
+    ],
+    [
+      "BOE-A-2015-9206",
+      "title1",
+      "art-8",
+      "Artículo 8. Causas justificadas de desocupación de una "
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-100",
+      "Artículo 100. De las indemnizaciones por razón de la ca"
+    ],
+    [
+      "BOE-A-2015-4103",
+      "title6",
+      "art-134",
+      "Artículo 134. Decomisos."
     ]
   ],
   "ilicitos": [
@@ -6053,6 +6083,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-13",
       "Artículo 13. Tratamiento de los miembros de la Orden."
+    ],
+    [
+      "BOE-A-2015-4620",
+      "title4",
+      "art-34",
+      "Artículo 34. Tratamientos protocolarios."
     ]
   ],
   "illes": [
@@ -7997,6 +8033,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-60",
       "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-4030",
+      "title6",
+      "art-33",
+      "Artículo 33. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-2015-1954",
+      "title7",
+      "art-37",
+      "Artículo 37. Reclamaciones y recursos."
     ]
   ],
   "ilicitud": [
@@ -9021,6 +9069,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title7",
+      "art-78",
+      "Artículo 78. Composición del Pleno."
     ]
   ],
   "ilustrativa": [
@@ -9601,6 +9655,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
     ]
   ],
   "ilmo": [
@@ -9741,6 +9801,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2015-10235",
+      "title2",
+      "art-30",
+      "Artículo 30. Suspensión del pago de las subvenciones pa"
     ]
   ],
   "ilegalizado": [
@@ -10075,6 +10141,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-47",
       "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-42",
+      "Artículo 42. De las armas, municiones, calibres y dispo"
     ]
   ],
   "ilevadas": [

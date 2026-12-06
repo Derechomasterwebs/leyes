@@ -6489,6 +6489,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-19",
       "Artículo 19. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2015-8274",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "garantizan": [
@@ -26943,6 +26949,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-14",
       "Artículo 14. Oferta vinculante."
+    ],
+    [
+      "BOE-A-2015-5676",
+      "title4",
+      "art-41",
+      "Artículo 41. Intervención del gestor del servicio en el"
     ]
   ],
   "garantes": [
@@ -27333,6 +27345,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ganadores": [
@@ -33619,6 +33637,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-41",
       "Artículo 41. Medidas de promoción para facilitar la imp"
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2015-10202",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "gallegas": [
@@ -36333,6 +36363,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-65",
       "Artículo 65. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-127",
+      "Artículo 127. Régimen económico matrimonial en ausencia"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-133",
+      "Artículo 133. Bienes ganados y bienes procedentes de un"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-138",
+      "Artículo 138. Deudas y obligaciones."
     ]
   ],
   "gastronomia": [
@@ -37009,6 +37057,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-29",
       "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-133",
+      "Artículo 133. Bienes ganados y bienes procedentes de un"
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-134",
+      "Artículo 134. Cargas del matrimonio."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-138",
+      "Artículo 138. Deudas y obligaciones."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-145",
+      "Artículo 145. Disolución por muerte de uno de los cónyu"
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-46",
+      "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title6",
+      "art-47",
+      "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title9",
+      "art-69",
+      "Artículo 69. Responsabilidad por daños producidos por e"
     ]
   ],
   "garantizarlo": [
@@ -38671,6 +38761,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-42",
       "Artículo 42. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title2",
+      "art-21",
+      "Artículo 21. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2015-5015",
+      "title3",
+      "art-38",
+      "Artículo 38. Evaluación de impacto sobre orientación se"
     ]
   ],
   "garantizaba": [
@@ -40995,6 +41127,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-105",
       "Artículo 105. Clasificación."
+    ],
+    [
+      "BOE-A-2015-5330",
+      "title3",
+      "art-41",
+      "Artículo 41. Juventud y medio rural."
     ]
   ],
   "gastar": [
@@ -41911,6 +42049,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-35",
       "Artículo 35. Gestión del cobro de cuotas."
+    ],
+    [
+      "BOE-A-2015-8273",
+      "title4",
+      "art-145",
+      "Artículo 145. Disolución por muerte de uno de los cónyu"
     ]
   ],
   "gatos": [
@@ -44427,6 +44571,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-74",
       "Artículo 74. Requisitos."
+    ],
+    [
+      "BOE-A-2015-4028",
+      "title10",
+      "art-180",
+      "Artículo 180. Revisión administrativa especial con fórm"
     ]
   ],
   "gastrostomia": [
@@ -45017,6 +45167,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-134",
       "Artículo 134. Tarifas."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title8",
+      "art-66",
+      "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-5291",
+      "title11",
+      "art-83",
+      "Artículo 83. De las infracciones muy graves."
     ]
   ],
   "galego": [
@@ -46999,6 +47161,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-48",
       "Artículo 48. Órganos de gobierno y gestión de la RIS3 d"
+    ]
+  ],
+  "ganga": [
+    [
+      "BOE-A-2015-5291",
+      "title3",
+      "art-28",
+      "Artículo 28. De los cotos intensivos de caza menor."
     ]
   ]
 };
