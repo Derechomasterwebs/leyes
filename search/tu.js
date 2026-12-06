@@ -17295,6 +17295,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-49",
       "Artículo 49. Protección de las personas trans e interse"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-26",
+      "Artículo 26. Servicios sociales."
     ]
   ],
   "turistico": [
@@ -24389,6 +24395,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-60",
+      "Artículo 60. Definiciones."
     ]
   ],
   "tutorial": [
@@ -28327,6 +28339,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title3",
+      "art-10",
+      "Artículo 10. Complemento de turnicidad."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-40",
+      "Artículo 40. Paga adicional o equivalente del personal "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-42",
+      "Artículo 42. Otras medidas de control de los gastos de "
     ]
   ],
   "turnandolos": [
@@ -29183,6 +29219,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-44",
       "Artículo 44. Concepto."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "tucion": [

@@ -105,6 +105,54 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title2",
       "art-10",
       "Artículo 10. Personas beneficiarias y devengo."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-9",
+      "Artículo 9. Comprobación de los requisitos."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-11",
+      "Artículo 11. Tramitación de solicitudes de la prestació"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-12",
+      "Artículo 12. Verificación extraordinaria."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-13",
+      "Artículo 13. Renovación de la prestación canaria de ins"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-14",
+      "Artículo 14. Actualización de las cuantías de la ayuda "
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-15",
+      "Artículo 15. De la cobertura presupuestaria."
     ]
   ],
   "pco2l": [
@@ -629,6 +677,18 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title3",
+      "art-7",
+      "Artículo 7. Realización de pruebas diagnósticas PCR en "
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title5",
+      "art-10",
+      "Artículo 10. Cribados con PCR en grupos específicos."
     ]
   ],
   "pcm": [

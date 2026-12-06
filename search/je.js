@@ -6909,6 +6909,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-40",
       "Artículo 40. Investigación de conductas individuales."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "jefa": [
@@ -8125,6 +8131,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-81",
       "Artículo 81. Los jefes y las jefas de servicio."
+    ],
+    [
+      "BOE-A-2020-12901",
+      "title1",
+      "art-5",
+      "Artículo 5. Complemento de puesto directivo de Jefatura"
     ]
   ],
   "jerez": [

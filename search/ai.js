@@ -3259,6 +3259,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-25",
       "Artículo 25. Compatibilidad de las subvenciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-9",
+      "Artículo 9. Compatibilidad de las subvenciones."
     ]
   ],
   "aislada": [
@@ -6087,6 +6093,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones relativas a los análisis quími"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "ain": [
@@ -6349,6 +6361,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-12",
       "Artículo 12. Aislamiento y cuarentena."
+    ],
+    [
+      "BOE-A-2020-12361",
+      "title1",
+      "art-6",
+      "Artículo 6. Dispositivos de apoyo para el traslado de r"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "aireacion": [
@@ -6597,6 +6621,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-4",
       "Artículo 4. Aparatos sometidos a inventario."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "aireado": [

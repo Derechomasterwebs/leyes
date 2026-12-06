@@ -1017,6 +1017,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-23",
       "Artículo 23. Aceptación."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-99",
+      "Artículo 99. Reglas generales para las adquisiciones a "
     ]
   ],
   "oneroso": [
@@ -4511,6 +4517,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-77",
       "Artículo 77. Comercio de proximidad."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-27",
+      "Artículo 27. Infraestructuras científico-tecnológicas."
     ]
   ],
   "ondas": [

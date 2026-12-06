@@ -1671,6 +1671,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-35",
+      "Artículo 35. Confinamiento por la autoridad sanitaria."
     ]
   ],
   "uc1083": [

@@ -20521,6 +20521,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-32",
+      "Artículo 32. Actividades en materia de residuos e insta"
     ]
   ],
   "nutren": [
@@ -23461,6 +23467,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-13",
       "Artículo 13. Participación y representación en órganos "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title4",
+      "art-43",
+      "Artículo 43. Informe estadístico."
     ]
   ],
   "nube": [
@@ -25275,6 +25299,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-65",
       "Artículo 65. Actas de inspección."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
     ]
   ],
   "numerado": [
@@ -25707,6 +25737,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-76",
+      "Artículo 76. Promoción de servicios sanitarios hacia el"
     ]
   ],
   "numeraciones": [
@@ -27123,6 +27159,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-28",
       "Artículo 28. Consejería competente en materia de cienci"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-12",
+      "Artículo 12. Consejería competente en investigación, de"
     ]
   ],
   "nuria": [
@@ -27131,6 +27173,20 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "nupciales": [
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ]
 };

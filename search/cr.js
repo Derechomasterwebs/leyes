@@ -12955,6 +12955,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "criticos": [
@@ -24045,6 +24051,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-48",
       "Artículo 48. Derecho de información."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "crimen": [
@@ -30861,6 +30873,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-49",
       "Artículo 49. Contabilidad, auditoría y presupuestos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-8",
+      "Artículo 8. Subproductos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones del sujeto productor u otro s"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los sujetos gestores de re"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-37",
+      "Artículo 37. Instrumentos para el tratamiento de los fo"
     ]
   ],
   "creciente": [
@@ -33131,6 +33173,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-17",
       "Artículo 17. Potestad de investigación."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-50",
+      "Artículo 50. De los avales."
     ]
   ],
   "criptografica": [
@@ -33629,6 +33677,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-38",
       "Artículo 38. Procedimiento ordinario de reclamaciones."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title4",
+      "art-21",
+      "Artículo 21. Contenido básico del Plan Regional de Inve"
     ]
   ],
   "cruzado": [
@@ -33781,6 +33835,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-26",
       "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria de personas trans menor"
     ]
   ],
   "crucetas": [
@@ -34865,6 +34925,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-25",
       "Artículo 25. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-28",
+      "Artículo 28. De los gastos del personal incluido en el "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -35361,6 +35433,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libros de texto y material esco"
     ]
   ],
   "creativa": [
@@ -35549,6 +35627,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-21",
       "Artículo 21. Declaración de interés estratégico regiona"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "criticamente": [
@@ -36955,6 +37039,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-41",
       "Artículo 41. Fomento del desarrollo personal y pleno."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "criminalizacion": [
@@ -37509,6 +37605,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-15",
       "Artículo 15. Realización de cribados."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title5",
+      "art-10",
+      "Artículo 10. Cribados con PCR en grupos específicos."
     ]
   ],
   "cruda": [
@@ -39579,6 +39681,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-25",
       "Artículo 25. Plan Riojano de Impulso de la Economía Soc"
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-8",
+      "Artículo 8. Actuación de Prospección y asesoramiento."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de actuación."
     ]
   ],
   "creador": [
@@ -41521,6 +41635,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Transparencia, rendición de cuentas y evalu"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-94",
+      "Artículo 94. Financiación y control."
     ]
   ],
   "cromatografico": [
@@ -42669,6 +42789,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-163",
       "Artículo 163. Cuota."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "crematorio": [
@@ -45767,6 +45899,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "crpm": [
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-40",
+      "Artículo 40. Participación en redes europeas de coopera"
     ]
   ]
 };

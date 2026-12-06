@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title2",
       "art-6",
       "Artículo 6. Otorgamiento, pago y compatibilidad."
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-13",
+      "Artículo 13. Cuantía y compatibilidad."
     ]
   ]
 };

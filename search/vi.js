@@ -15753,6 +15753,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-32",
       "Artículo 32. Documentos Informativos Territoriales."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-39",
+      "Artículo 39. Elementos fundamentales."
     ]
   ],
   "violencia": [
@@ -26173,6 +26185,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title12",
       "art-55",
       "Artículo 55. Protocolo de atención a la diversidad sexu"
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-3",
+      "Artículo 3. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2021-758",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas relativas a la convocatoria y celeb"
+    ],
+    [
+      "BOE-A-2021-758",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas en relación con el Consejo Rector."
     ]
   ],
   "viabilidad": [
@@ -28585,6 +28615,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-54",
       "Artículo 54. Planes rectores de uso y gestión."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas en el ámbito familiar."
     ]
   ],
   "viceversa": [
@@ -29403,6 +29439,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificaciones de crédito entre la Adminis"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-73",
+      "Artículo 73. Lengua gallega en el exterior."
     ]
   ],
   "vinculos": [
@@ -43655,6 +43697,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-81",
       "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-20",
+      "Artículo 20. Inspecciones y otros actos de comprobación"
     ]
   ],
   "vinieran": [
@@ -45129,6 +45177,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2021-758",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas relativas a la convocatoria y celeb"
+    ],
+    [
+      "BOE-A-2021-758",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas en relación con el Consejo Rector."
     ]
   ],
   "viajeros": [
@@ -53891,6 +53951,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17. Personal directivo vinculado a programas y"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales."
     ]
   ],
   "viniendo": [
@@ -55153,6 +55219,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-11",
+      "Artículo 11. Aprobación definitiva de las áreas de prom"
     ]
   ],
   "vital": [
@@ -69417,6 +69489,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de tramitación."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-5",
+      "Artículo 5. Pérdida de ingresos subvencionable."
     ]
   ],
   "vistos": [
@@ -70173,6 +70257,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas excepcionales en materia de revisió"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "videomagneticos": [
@@ -70693,6 +70789,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición."
     ]
   ],
   "videocasetes": [
@@ -70937,6 +71039,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-57",
       "Artículo 57. Red de establecimientos turísticos del lit"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-43",
+      "Artículo 43. Competencia y procedimiento para la desafe"
     ]
   ],
   "vicies": [
@@ -72939,6 +73047,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-24",
       "Artículo 24. Alcance."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-12901",
+      "title1",
+      "art-6",
+      "Artículo 6. Personal con puestos de trabajo de Educador"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas beneficiarias"
     ]
   ],
   "viajen": [
@@ -76663,6 +76789,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-73",
       "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-48",
+      "Artículo 48. De la deuda pública."
     ]
   ],
   "vinieren": [
@@ -77749,6 +77881,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Vinculación de los créditos de gastos del p"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-7",
+      "Artículo 7. Carácter limitativo de los créditos."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title6",
+      "art-12",
+      "Artículo 12. Medidas extraordinarias de carácter presup"
     ]
   ],
   "vinculandose": [
@@ -78623,6 +78767,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-104",
       "Artículo 104. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-89",
+      "Artículo 89. Concurrencia de sanciones y relaciones con"
     ]
   ],
   "viese": [
@@ -80349,6 +80499,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-20",
       "Artículo 20. Niveles de alerta."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de precaución."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-7",
+      "Artículo 7. Distancia de seguridad interpersonal, uso o"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-17",
+      "Artículo 17. Niveles de alerta."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "visibilidad": [
@@ -82341,6 +82521,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-31",
+      "Artículo 31. Definiciones relativas a las áreas en polí"
     ]
   ],
   "vision": [
@@ -83689,6 +83875,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-32",
       "Artículo 32. Vicesecretarías generales."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-38",
+      "Artículo 38. Designación de responsables."
     ]
   ],
   "vitales": [
@@ -84345,6 +84537,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-76",
       "Artículo 76. Actuaciones en el ámbito de los servicios "
+    ],
+    [
+      "BOE-A-2021-4319",
+      "title1",
+      "articulo-unico-condiciones-de-acceso-a-los-establecimientos-",
+      "Artículo único. Condiciones de acceso a los establecimi"
     ]
   ],
   "videos": [
@@ -87151,6 +87349,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-34",
       "Artículo 34. Funciones del Vicepresidente o de la Vicep"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones de las personas que ocupen p"
     ]
   ],
   "vicerrectoras": [
@@ -89021,6 +89225,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-25",
       "Artículo 25. Horarios de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de semana."
     ]
   ],
   "viere": [
@@ -91817,6 +92027,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Negocios jurídicos excluidos."
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ley Foral del Impuesto sobre Sociedades."
     ]
   ],
   "vierta": [
@@ -92443,6 +92659,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen tarifario del Consorcio de Transpo"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "virgen": [
@@ -93425,6 +93647,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-19",
       "Artículo 19. Material vegetal para plantaciones de vid."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "vid": [
@@ -94859,6 +95087,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-16",
+      "Artículo 16. Universidades."
     ]
   ],
   "vih": [
@@ -95117,6 +95363,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-15",
+      "Artículo 15. Registro."
     ]
   ],
   "viceconsulados": [
@@ -96255,6 +96507,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-50",
       "Artículo 50. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-72",
+      "Artículo 72. Cultura gallega en el exterior."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "viesen": [
@@ -99527,6 +99797,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-51",
       "Artículo 51. Ámbito del informe preceptivo."
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ley Foral del Impuesto sobre Sociedades."
     ]
   ],
   "visibilizar": [
@@ -104519,6 +104795,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-13",
       "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-37",
+      "Artículo 37. Tribunal de Justicia de la Unión Europea."
     ]
   ],
   "vieren": [
@@ -104673,6 +104955,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-24",
       "Artículo 24. Módulos económicos de los centros educativ"
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de la Ley Foral del Impuest"
     ]
   ],
   "vilagarcia": [
@@ -104865,6 +105153,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "vilafranca": [
@@ -112293,6 +112587,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-29",
       "Artículo 29. Personal laboral."
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de la Ley Foral del Impuest"
     ]
   ],
   "virtualizacion": [
@@ -112799,6 +113099,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistema de asignación fija."
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistema de asignación variable."
     ]
   ],
   "vinateros": [
@@ -112877,6 +113189,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-29",
       "Artículo 29. Gestión de los fondos europeos mediante pr"
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ley Foral del Impuesto sobre Sociedades."
     ]
   ],
   "vinculandoles": [
@@ -115151,6 +115469,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Actuaciones."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title3",
+      "art-16",
+      "Artículo 16. Exoneración del pago de la renta de vivien"
     ]
   ],
   "viceconsejeras": [
@@ -115395,6 +115719,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
     ]
   ],
   "vicelehendakari": [
@@ -115823,6 +116153,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Valor social de la infancia."
+    ]
+  ],
+  "viendo": [
+    [
+      "BOE-A-2020-16420",
+      "title5",
+      "art-11",
+      "Artículo 11. Medidas para la mejora de la gestión de ay"
     ]
   ]
 };

@@ -8131,6 +8131,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-128",
       "Artículo 128. Planes de optimización."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-52",
+      "Artículo 52. Adscripciones compartidas."
     ]
   ],
   "administrativas": [
@@ -28777,6 +28783,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Destino del patrimonio de las cámaras agrar"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-49",
+      "Artículo 49. La adscripción de bienes y derechos patrim"
     ]
   ],
   "adscriba": [
@@ -29379,6 +29391,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-141",
       "Artículo 141. Creación y extinción de fundaciones del s"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title7",
+      "art-40",
+      "Artículo 40. Régimen patrimonial y de contratación."
     ]
   ],
   "adscritos": [
@@ -44493,6 +44511,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Dotaciones iniciales y financiación de los "
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-21",
+      "Artículo 21. Atención a personas trans."
     ]
   ],
   "admisible": [
@@ -63857,6 +63881,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "adoptantes": [
@@ -67683,6 +67713,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-80",
       "Artículo 80. Prestación de servicios en polígonos indus"
+    ],
+    [
+      "BOE-A-2021-3493",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del plazo para que las cantidades"
     ]
   ],
   "adeuden": [
@@ -71619,6 +71655,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de préstamo y banco de libros. Fina"
     ]
   ],
   "adjudicacion": [
@@ -78435,6 +78477,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-115",
       "Artículo 115. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title1",
+      "art-9",
+      "Artículo 9. El patrimonio de las Cortes de Castilla-La "
     ]
   ],
   "adjudicador": [
@@ -79771,6 +79819,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-7",
       "Artículo 7. Actividad de comercialización y distribució"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-8",
+      "Artículo 8. Estatutos de la entidad gestora."
     ]
   ],
   "adjudicados": [
@@ -81443,6 +81497,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-27",
       "Artículo 27. Tramitación anticipada de expedientes de g"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de gestión."
     ]
   ],
   "adscribe": [
@@ -82755,6 +82815,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-22",
       "Artículo 22. Estructura organizativa y funcional."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-54",
+      "Artículo 54. Incorporación por supresión del organismo."
     ]
   ],
   "aduaneras": [
@@ -84147,6 +84213,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-123",
       "Artículo 123. Autorización de uso derivada de contratos"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-91",
+      "Artículo 91. Adquisiciones sometidas a legislación espe"
     ]
   ],
   "aduana": [
@@ -86589,6 +86661,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-133",
       "Artículo 133. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-87",
+      "Artículo 87. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-95",
+      "Artículo 95. Adjudicación."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-124",
+      "Artículo 124. Adjudicación."
     ]
   ],
   "aduanero": [
@@ -92245,6 +92335,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de plazas en los procedimient"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title3",
+      "art-16",
+      "Artículo 16. Exoneración del pago de la renta de vivien"
     ]
   ],
   "adjudicatario": [
@@ -94327,6 +94423,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-91",
       "Artículo 91. Concepto y forma."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-42",
+      "Artículo 42. La desafectación: efectos y forma."
     ]
   ],
   "advirtiendole": [
@@ -96415,6 +96517,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes de la entidad titular de las vivie"
+    ],
+    [
+      "BOE-A-2021-432",
+      "title1",
+      "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
+      "Artículo único. Régimen excepcional del Fondo Canario d"
     ]
   ],
   "adaptara": [
@@ -98131,6 +98239,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-45",
       "Artículo 45. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos específicos de las personas trans"
     ]
   ],
   "administran": [
@@ -98349,6 +98463,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-100",
       "Artículo 100. Funciones."
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "administren": [
@@ -100517,6 +100637,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-77",
       "Artículo 77. Los departamentos."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-48",
+      "Artículo 48. La adscripción de bienes y derechos demani"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-49",
+      "Artículo 49. La adscripción de bienes y derechos patrim"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-15",
+      "Artículo 15. Agentes del sistema de I+D+i de Castilla-L"
     ]
   ],
   "admitirse": [
@@ -102135,6 +102273,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-12",
       "Artículo 12. Funciones de la comisión de seguimiento."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-19",
+      "Artículo 19. Asamblea general."
     ]
   ],
   "admisibles": [
@@ -107243,6 +107387,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-115",
       "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "adaptan": [
@@ -108673,6 +108823,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-57",
       "Artículo 57. Procedimiento iniciado mediante convocator"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title3",
+      "art-16",
+      "Artículo 16. Exoneración del pago de la renta de vivien"
     ]
   ],
   "adjudiquen": [
@@ -109101,6 +109257,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-39",
       "Artículo 39. Contratos basados en un acuerdo marco."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title7",
+      "art-38",
+      "Artículo 38. Objeto y funciones."
     ]
   ],
   "adjudicar": [
@@ -111989,6 +112151,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Evaluación normativa y adaptación de la no"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-15",
+      "Artículo 15. Revisión de la Estrategia gallega de acció"
     ]
   ],
   "adjudique": [
@@ -120719,6 +120887,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-25",
       "Artículo 25. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "adjudicando": [
@@ -122505,6 +122679,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Composición y funcionamiento de la comisió"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-5",
+      "Artículo 5. Representación del sector público autonómic"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidades gestoras y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title4",
+      "art-8",
+      "Artículo 8. Financiación."
     ]
   ],
   "adyacentes": [
@@ -131113,6 +131305,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-4",
       "Artículo 4. Fondo de premios."
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "adolescentes": [
@@ -134669,6 +134867,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-217",
       "Artículo 217. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-11",
+      "Artículo 11. Aprobación definitiva de las áreas de prom"
     ]
   ],
   "admitiere": [
@@ -141561,6 +141765,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-2",
+      "Artículo 2. Cierre y limitaciones de determinados estab"
     ]
   ],
   "admitan": [
@@ -145071,6 +145281,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-115",
       "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "adaptables": [
@@ -146851,6 +147067,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas relacionadas con la aplicación del"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-53",
+      "Artículo 53. Responsables de las infracciones."
     ]
   ],
   "aducir": [
@@ -148445,6 +148667,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-165",
       "Artículo 165. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-16",
+      "Artículo 16. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-27",
+      "Artículo 27. Presupuesto."
     ]
   ],
   "aditivo": [
@@ -152641,6 +152875,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-22",
       "Artículo 22. Retribuciones del personal al servicio del"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-28",
+      "Artículo 28. De los gastos del personal incluido en el "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen retributivo del personal al servic"
     ]
   ],
   "adaptandolas": [
@@ -159615,6 +159861,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones del personal funcionario al "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-7",
+      "Artículo 7. Carácter limitativo de los créditos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios de la Ge"
     ]
   ],
   "adoquin": [
@@ -161671,6 +161929,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-87",
       "Artículo 87. Forma."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-39",
+      "Artículo 39. Forma de la afectación."
     ]
   ],
   "adscribieron": [
@@ -163153,6 +163417,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-29",
       "Artículo 29. Informes de los órganos competentes en mat"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-12",
+      "Artículo 12. Protección de la salud humana y del medio "
     ]
   ],
   "administrarlo": [
@@ -167441,6 +167711,14 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "adehesadas": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ]
 };

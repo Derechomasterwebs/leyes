@@ -648,5 +648,13 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "art-32",
       "Artículo 32. Medidas de impulso y fomento dirigidas al "
     ]
+  ],
+  "oe3": [
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-41",
+      "Artículo 41. Financiación."
+    ]
   ]
 };

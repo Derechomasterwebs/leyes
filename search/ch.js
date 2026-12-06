@@ -469,6 +469,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-87",
       "Artículo 87. Medios de pago e ingreso."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 Bis. Bono-Libro/Cheque-Libro."
     ]
   ],
   "cheques": [
@@ -5005,6 +5011,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ]
+  ],
+  "charteres": [
+    [
+      "BOE-A-2020-9592",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una deducción de carácte"
     ]
   ]
 };

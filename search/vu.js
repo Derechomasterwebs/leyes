@@ -1689,6 +1689,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-22",
       "Artículo 22. Formas de inicio."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
     ]
   ],
   "vulnerado": [
@@ -7457,6 +7469,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de obligaciones de servicio pú"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-74",
+      "Artículo 74. Turismo foráneo."
     ]
   ],
   "vulnerabilidad": [
@@ -8603,6 +8621,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-46",
       "Artículo 46. Sanciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-54",
+      "Artículo 54. Sanciones."
     ]
   ],
   "vulneradas": [
@@ -8659,6 +8683,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Cooperación en materia de paisaje."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-70",
+      "Artículo 70. Relación con el planeamiento urbanístico."
     ]
   ],
   "vulcanologica": [
@@ -10271,6 +10301,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-43",
       "Artículo 43. Medidas y actuaciones en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2020-12361",
+      "title1",
+      "art-2",
+      "Artículo 2. Priorización de la prevención y protección "
     ]
   ],
   "vui": [
@@ -11905,6 +11941,14 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-17",
       "Artículo 17. Atención sanitaria en el ámbito de la salu"
+    ]
+  ],
+  "vulcanologia": [
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -565,6 +565,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-26",
       "Artículo 26. Miembros de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-12",
+      "Artículo 12. Confidencialidad y protección de datos per"
     ]
   ],
   "lecho": [
@@ -14289,6 +14295,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-26",
       "Artículo 26. Medición directa de la carga contaminante."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title3",
+      "art-6",
+      "Artículo 6. Suspensión de la tramitación de procedimien"
     ]
   ],
   "lenguaje": [
@@ -15667,6 +15679,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "lectiva": [
@@ -16053,6 +16071,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-51",
       "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-10783",
+      "title2",
+      "art-2",
+      "Artículo 2. Condiciones laborales básicas del profesora"
     ]
   ],
   "legitimada": [
@@ -20537,6 +20561,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades y prerrogativas."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "legitimacion": [
@@ -28497,6 +28533,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-150",
       "Artículo 150. Instrucciones."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title7",
+      "art-138",
+      "Artículo 138. Especialidades de las empresas públicas í"
     ]
   ],
   "lenguas": [
@@ -30837,6 +30879,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Competencias."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas generales de la acción exterior gall"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan de Simplificación Normativa anejo al P"
     ]
   ],
   "legitimos": [
@@ -32451,6 +32505,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones de caza, pesca y montes."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-49",
+      "Artículo 49. Modelos de memorandos de entendimiento."
     ]
   ],
   "leve": [
@@ -34843,6 +34903,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-34",
+      "Artículo 34. Confinamiento por ministerio de la ley."
     ]
   ],
   "levantarse": [
@@ -45119,6 +45185,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "lesionan": [
@@ -45993,6 +46065,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-98",
       "Artículo 98. Inspección."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-19",
+      "Artículo 19. Modulación de los niveles de alerta por la"
     ]
   ],
   "legalizada": [
@@ -48211,6 +48289,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-51",
       "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-10783",
+      "title2",
+      "art-2",
+      "Artículo 2. Condiciones laborales básicas del profesora"
     ]
   ],
   "lechos": [
@@ -51041,6 +51131,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-64",
       "Artículo 64. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title7",
+      "art-43",
+      "Artículo 43. Régimen presupuestario y contable y contro"
     ]
   ],
   "legitiman": [
@@ -51453,6 +51555,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas de prevención y atención, apoyo y "
     ]
   ],
   "legatario": [
@@ -52509,6 +52635,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Componente variable de la tarifa en los us"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
     ]
   ],
   "leyenda": [
@@ -52993,6 +53125,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-17",
       "Artículo 17. Desechos de origen animal y residuos sanit"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-29",
+      "Artículo 29. Traslado de residuos dentro de la Comunida"
     ]
   ],
   "letonia": [
@@ -56001,6 +56145,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-21",
       "Artículo 21. Zona de servicios generales."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title2",
+      "art-23",
+      "Artículo 23. Requisitos específicos de las personas ben"
     ]
   ],
   "levan": [
@@ -59615,6 +59765,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "levedad": [
@@ -64057,6 +64213,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title13",
       "art-62",
       "Artículo 62. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas en el ámbito del deporte."
     ]
   ],
   "lentejuela": [
@@ -64171,6 +64333,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-232",
       "Artículo 232. Infracciones."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-13",
+      "Artículo 13. Prerrogativas administrativas."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-33",
+      "Artículo 33. Objeto y ejercicio de la potestad."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-34",
+      "Artículo 34. Infracciones."
     ]
   ],
   "lecce": [
@@ -64303,6 +64483,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ]
+  ],
+  "leonado": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ]
 };

@@ -4685,6 +4685,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-38",
       "Artículo 38. Marco de la gobernanza de las tecnologías "
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-24",
+      "Artículo 24. Centros, servicios y establecimientos sani"
     ]
   ],
   "ubiquen": [

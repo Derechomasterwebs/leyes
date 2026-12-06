@@ -11347,6 +11347,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10. Prevención y protección integral contra cu"
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
     ]
   ],
   "negarse": [
@@ -16003,6 +16009,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-11",
       "Artículo 11. Subrogación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-46",
+      "Artículo 46. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-48",
+      "Artículo 48. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-58",
+      "Artículo 58. Negociación, programación y gestión de los"
     ]
   ],
   "negociadoras": [
@@ -16401,6 +16425,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-51",
       "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-41",
+      "Artículo 41. Participación a instancia gallega en deleg"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-42",
+      "Artículo 42. Participación gallega por invitación estat"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "negociacion": [
@@ -24105,6 +24147,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-84",
       "Artículo 84. Proceso negociador."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-48",
+      "Artículo 48. Acuerdo internacional no normativo por ini"
     ]
   ],
   "necesitaran": [
@@ -24689,6 +24737,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-126",
       "Artículo 126. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title7",
+      "art-137",
+      "Artículo 137. Acuerdos sociales sometidos a autorizació"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-7",
+      "Artículo 7. Incoación del procedimiento."
     ]
   ],
   "negociadores": [
@@ -25563,6 +25623,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-50",
       "Artículo 50. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-45",
+      "Artículo 45. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-47",
+      "Artículo 47. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-49",
+      "Artículo 49. Modelos de memorandos de entendimiento."
     ]
   ],
   "negligentes": [
@@ -35127,6 +35205,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-40",
       "Artículo 40. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección de la infancia y adolescencia."
     ]
   ],
   "negado": [
@@ -35463,6 +35547,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-103",
       "Artículo 103. Cuotas."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-78",
+      "Artículo 78. Alcance de la responsabilidad en materia d"
     ]
   ],
   "negociantes": [
@@ -35549,6 +35639,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-40",
       "Artículo 40. Obligaciones de los gestores de los residu"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los sujetos gestores de re"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades sujetas a comunicación."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-76",
+      "Artículo 76. Inspección."
     ]
   ],
   "negados": [
@@ -35665,6 +35773,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-52",
       "Artículo 52. Cooperación internacional para el desarrol"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-39",
+      "Artículo 39. Cooperación internacional para el desarrol"
     ]
   ],
   "negociada": [
@@ -35963,6 +36077,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-38",
       "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "nervio": [
@@ -37265,6 +37385,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de un proyecto y efectos adver"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-48",
+      "Artículo 48. De la deuda pública."
     ]
   ],
   "necesitase": [
@@ -38649,6 +38775,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-27",
       "Artículo 27. Parámetros de cálculo de la compensación."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "network": [
@@ -40763,6 +40895,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title12",
       "art-101",
       "Artículo 101. Tramitación prioritaria."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "necrologicas": [
@@ -41343,6 +41481,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-91",
       "Artículo 91. Gastos."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title7",
+      "art-44",
+      "Artículo 44. Personal."
     ]
   ],
   "neurologo": [
@@ -42159,6 +42303,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-20",
       "Artículo 20. Principios de la capacidad jurídica y capa"
+    ]
+  ],
+  "nexos": [
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-108",
+      "Artículo 108. Funciones de las delegaciones exteriores "
+    ]
+  ],
+  "networfc": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ]
+  ],
+  "negacionistas": [
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-14",
+      "Artículo 14. Planes y contenidos educativos."
     ]
   ]
 };

@@ -745,6 +745,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-11",
       "Artículo 11. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "clasificacion": [
@@ -19833,6 +19839,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Cooperación transfronteriza e interregiona"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición y funciones de los centros de in"
     ]
   ],
   "clave": [
@@ -20935,6 +20947,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-115",
       "Artículo 115. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-126",
+      "Artículo 126. Adscripción."
     ]
   ],
   "claras": [
@@ -21327,6 +21345,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-15",
       "Artículo 15. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "clasificaciones": [
@@ -25445,6 +25469,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Limitaciones del derecho de acceso."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-65",
+      "Artículo 65. Reparación de suelos contaminados."
     ]
   ],
   "claro": [
@@ -34047,6 +34077,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-104",
       "Artículo 104. El grado personal."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-48",
+      "Artículo 48. De la deuda pública."
     ]
   ],
   "clasifique": [
@@ -35885,6 +35921,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-16",
       "Artículo 16. Fortalecimiento de la economía de funciona"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "clasica": [
@@ -36573,6 +36615,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-15",
+      "Artículo 15. Agentes del sistema de I+D+i de Castilla-L"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro de los agentes del sistema de I+D"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-26",
+      "Artículo 26. Programas de fomento de la I+D+i."
     ]
   ],
   "clinometrico": [
@@ -36633,6 +36693,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "clavaban": [
@@ -37955,6 +38021,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "clemente": [
@@ -37969,6 +38041,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "cloruros": [
@@ -38583,6 +38661,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-15",
       "Artículo 15. Protección de datos de carácter personal y"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-1",
+      "Artículo 1. Subvenciones para compensar las pérdidas po"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-12",
+      "Artículo 12. Subvenciones para dar apoyo a la financiac"
     ]
   ],
   "clasificarlos": [

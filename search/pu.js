@@ -26241,6 +26241,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-24",
       "Artículo 24. Especialidades en materia de bases regulad"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones del sujeto productor u otro s"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-37",
+      "Artículo 37. Instrumentos para el tratamiento de los fo"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-55",
+      "Artículo 55. Órganos competentes."
     ]
   ],
   "publicado": [
@@ -36593,6 +36611,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-47",
       "Artículo 47. Estrategia del Retorno y Conexión con el T"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-78",
+      "Artículo 78. La política pública autonómica de cooperac"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-82",
+      "Artículo 82. Criterios de la política pública autonómic"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-84",
+      "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
     ]
   ],
   "pueblo": [
@@ -38927,6 +38981,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de carácter específico a adoptar p"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-51",
+      "Artículo 51. Procedimiento para la realización de acuer"
     ]
   ],
   "publicarlo": [
@@ -40859,6 +40919,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-118",
       "Artículo 118. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas provisionales durante la instrucci"
     ]
   ],
   "publicandolos": [
@@ -41223,6 +41289,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "puentes": [
@@ -49305,6 +49377,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-115",
       "Artículo 115. Sanciones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "publicitadas": [
@@ -51763,6 +51847,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-48",
       "Artículo 48. Censo de entidades juveniles."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-44",
+      "Artículo 44. Coordinación con el ministerio competente "
     ]
   ],
   "puntuaciones": [
@@ -52251,6 +52341,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-19",
       "Artículo 19. Selección y priorización de solicitudes."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title3",
+      "art-8",
+      "Artículo 8. Complemento de puesto de trabajo."
     ]
   ],
   "pulverulentos": [
@@ -53079,6 +53175,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "pusieren": [
@@ -53477,6 +53579,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-29",
+      "Artículo 29. Extinción y liquidación."
     ]
   ],
   "puntualizar": [
@@ -54075,6 +54183,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-26",
       "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria de personas trans menor"
     ]
   ],
   "purines": [
@@ -56157,6 +56271,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "punzon": [

@@ -26721,6 +26721,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "mencion": [
@@ -32231,6 +32237,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones del Capitán Marítimo."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-47",
+      "Artículo 47. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-48",
+      "Artículo 48. Acuerdo internacional no normativo por ini"
     ]
   ],
   "memorandos": [
@@ -32305,6 +32335,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-17",
       "Artículo 17. Transferencias internacionales de datos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-49",
+      "Artículo 49. Modelos de memorandos de entendimiento."
     ]
   ],
   "mensualmente": [
@@ -41719,6 +41755,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-39",
       "Artículo 39. Línea telefónica de información y emergenc"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "mensajes": [
@@ -57399,6 +57441,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "medicion": [
@@ -65289,6 +65337,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
     ]
   ],
   "meteorologia": [
@@ -75947,6 +76001,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-94",
       "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-82",
+      "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-83",
+      "Artículo 83. Infracciones leves."
     ]
   ],
   "mediando": [
@@ -76435,6 +76501,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-51",
       "Artículo 51. Empleo caso de discapacidad sobrevenida."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen especial de atribución temporal de"
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y personas responsable"
     ]
   ],
   "mencionar": [
@@ -83759,6 +83837,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
     ]
   ],
   "mentales": [
@@ -84639,6 +84723,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-67",
       "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-29",
+      "Artículo 29. Traslado de residuos dentro de la Comunida"
     ]
   ],
   "medicinales": [
@@ -86079,6 +86169,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-110",
       "Artículo 110. Equipo de Intervención en medidas judicia"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "menguadas": [
@@ -91067,6 +91175,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-85",
       "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-59",
+      "Artículo 59. Ocupación de edificios y otros inmuebles p"
     ]
   ],
   "merman": [
@@ -91705,6 +91819,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-49",
       "Artículo 49. Fondo de Cooperación Local de Cataluña. Ar"
+    ],
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-2",
+      "Artículo 2. Entes locales beneficiarios."
+    ],
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-3",
+      "Artículo 3. Participación en el Fondo extraordinario ad"
+    ],
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de distribución del Fondo extraor"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimiento para la declaración de áreas "
     ]
   ],
   "menosprecien": [
@@ -94705,6 +94843,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-49",
       "Artículo 49. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "mejoraran": [
@@ -95189,6 +95333,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimiento para la declaración de áreas "
     ]
   ],
   "metas": [
@@ -95997,6 +96159,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-52",
       "Artículo 52. Derecho al desarrollo de la competencia di"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de fomento en los medios de comuni"
     ]
   ],
   "medallistas": [
@@ -103325,6 +103493,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-107",
+      "Artículo 107. Delegaciones y oficinas exteriores autonó"
     ]
   ],
   "menoscabara": [
@@ -103437,6 +103611,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-21",
       "Artículo 21. Zona de servicios generales."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-45",
+      "Artículo 45. Reducción del desperdicio alimentario."
     ]
   ],
   "mejorado": [
@@ -104853,6 +105033,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-45",
       "Artículo 45. Sector forestal."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "mezclaran": [
@@ -106371,6 +106557,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos específicos del Plan de Estadísti"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title3",
+      "art-20",
+      "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-39",
+      "Artículo 39. Elementos fundamentales."
     ]
   ],
   "mecu": [
@@ -110257,6 +110461,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-159",
       "Artículo 159. Bancos de conservación de la naturaleza."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "merluza": [
@@ -111195,6 +111405,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-129",
       "Artículo 129. Cooperativas de transportes."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las entidades gestoras de las "
     ]
   ],
   "mezcladas": [
@@ -112217,6 +112433,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "mejorandolas": [
@@ -112487,6 +112721,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-63",
       "Artículo 63. Definición de parque."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "membrana": [
@@ -115693,6 +115933,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-4-8",
       "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "merecedora": [
@@ -118079,6 +118325,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Administración General de la Comunidad Autó"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
     ]
   ],
   "membresia": [
@@ -118451,6 +118703,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Plazos de presentación e ingreso en periodo"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "meritoria": [
@@ -121823,6 +122081,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "mecerreyes": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ]
 };

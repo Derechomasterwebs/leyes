@@ -17221,6 +17221,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-73",
       "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-12",
+      "Artículo 12. Protección de la salud humana y del medio "
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-27",
+      "Artículo 27. Revisión de efectos del silencio administr"
     ]
   ],
   "danando": [
@@ -18107,6 +18119,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-52",
+      "Artículo 52. Objetivos de la política de suelos."
     ]
   ],
   "dandoseles": [
@@ -18635,6 +18653,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-6",
       "Artículo 6. Miembros de número."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "danada": [
@@ -20393,6 +20417,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-22",
       "Artículo 22. Destino de animales extraviados, abandonad"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "datado": [

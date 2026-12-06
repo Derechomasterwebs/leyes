@@ -29857,6 +29857,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-59",
       "Artículo 59. Programas de educación y formación."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de delimitación de las áreas"
     ]
   ],
   "partidas": [
@@ -36443,6 +36449,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-153",
       "Artículo 153. Comisión Bilateral de Cooperación Aragón-"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-112",
+      "Artículo 112. Identificación de las empresas y profesio"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del sistema de I+D+i de Castill"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-36",
+      "Artículo 36. Difusión en acceso abierto."
     ]
   ],
   "parlamento": [
@@ -48969,6 +48993,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-27",
       "Artículo 27. Edificios en construcción."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-9",
+      "Artículo 9. Gastos generales y de servicios individuale"
     ]
   ],
   "parientes": [
@@ -51549,6 +51585,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-22",
       "Artículo 22. Precio o contraprestación."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de la renta inicial del alqui"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-10",
+      "Artículo 10. Arrendamiento de viviendas nuevas o rehabi"
     ]
   ],
   "padres": [
@@ -59625,6 +59673,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-47",
+      "Artículo 47. Plan de infraestructuras de servicios soci"
     ]
   ],
   "pagas": [
@@ -62951,6 +63005,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
     ]
   ],
   "pagandose": [
@@ -63363,6 +63423,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-24",
       "Artículo 24. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-9",
+      "Artículo 9. Gastos generales y de servicios individuale"
     ]
   ],
   "paliativos": [
@@ -71143,6 +71209,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-23",
       "Artículo 23. Suelo de núcleo rural."
+    ],
+    [
+      "BOE-A-2020-13914",
+      "title1",
+      "art-1",
+      "Artículo 1. Ejercicio 2020."
     ]
   ],
   "participando": [
@@ -72221,6 +72293,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-115",
       "Artículo 115. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-25",
+      "Artículo 25. Recursos económicos."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía."
     ]
   ],
   "patrocinio": [
@@ -83837,6 +83927,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "pasillos": [
@@ -92001,6 +92109,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-95",
       "Artículo 95. Personal eventual."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title2",
+      "art-8",
+      "Artículo 8. Enfoque de género."
     ]
   ],
   "paisajistico": [
@@ -98463,6 +98577,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "pasado": [
@@ -101241,6 +101361,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-29",
       "Artículo 29. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para obtener la condición de ben"
     ]
   ],
   "pagares": [
@@ -105729,6 +105855,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-9",
       "Artículo 9. Marco legal específico de la Protección Tem"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title4",
+      "art-42",
+      "Artículo 42. Deber de denuncia e intervención."
     ]
   ],
   "participativos": [
@@ -107413,6 +107545,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-51",
       "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-10783",
+      "title2",
+      "art-2",
+      "Artículo 2. Condiciones laborales básicas del profesora"
     ]
   ],
   "paralimpico": [
@@ -108483,6 +108621,108 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Finalidad y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-4319",
+      "title1",
+      "articulo-unico-condiciones-de-acceso-a-los-establecimientos-",
+      "Artículo único. Condiciones de acceso a los establecimi"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de precaución."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación personal de confinamiento."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-7",
+      "Artículo 7. Distancia de seguridad interpersonal, uso o"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-15",
+      "Artículo 15. Autorización o ratificación judicial."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-18",
+      "Artículo 18. Aplicación de los niveles de alerta."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-19",
+      "Artículo 19. Modulación de los niveles de alerta por la"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-24",
+      "Artículo 24. Centros, servicios y establecimientos sani"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-36",
+      "Artículo 36. Efectos del confinamiento por ministerio d"
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-9",
+      "Artículo 9. Actuación de Fomento de la contratación."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title6",
+      "art-12",
+      "Artículo 12. Medidas extraordinarias de carácter presup"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ],
   "parir": [
@@ -116773,6 +117013,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "pair": [
@@ -117351,6 +117597,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-42",
       "Artículo 42. Consorcios del sector público de la Comuni"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-12",
+      "Artículo 12. Consejería competente en investigación, de"
     ]
   ],
   "paternofiliales": [
@@ -117631,6 +117883,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-49",
       "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-55",
+      "Artículo 55. Desplazamiento al exterior de equipos de p"
     ]
   ],
   "paterno": [
@@ -118247,6 +118505,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-32",
       "Artículo 32. Concursos y juegos de conocimiento, estrat"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title3",
+      "art-21",
+      "Artículo 21. Objeto, contenido, carácter y ámbito de ap"
     ]
   ],
   "paternidad": [
@@ -119477,6 +119753,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-10",
       "Artículo 10. Provisión de recursos humanos en las unida"
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
     ]
   ],
   "pareceres": [
@@ -119545,6 +119827,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-95",
       "Artículo 95. Iniciativa."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-113",
+      "Artículo 113. Registro de personas foráneas con interes"
     ]
   ],
   "parar": [
@@ -124599,6 +124887,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-28",
       "Artículo 28. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas en el ámbito familiar."
     ]
   ],
   "padezcan": [
@@ -125421,6 +125715,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-43",
       "Artículo 43. Medidas y actuaciones en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "particularidad": [
@@ -131253,6 +131553,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-25",
       "Artículo 25. Objetivos de la Red de Áreas Marinas Prote"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-67",
+      "Artículo 67. Colaboración hacia el exterior."
     ]
   ],
   "paneuropeos": [
@@ -133491,6 +133797,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-42",
       "Artículo 42. Órganos consultivos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "paralimpicos": [
@@ -134563,6 +134875,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "papa": [
@@ -134941,6 +135259,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Otras entidades del Tercer Sector."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "padecidas": [
@@ -137245,6 +137569,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Tarifa."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración."
     ]
   ],
   "padecida": [
@@ -137585,6 +137915,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Itinerarios."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "palomillas": [
@@ -137675,6 +138011,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-24",
       "Artículo 24. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos de la acción exterior gallega."
     ]
   ],
   "paste": [
@@ -141501,6 +141843,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-30",
       "Artículo 30. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-76",
+      "Artículo 76. Inspección."
     ]
   ],
   "pactaren": [
@@ -146101,6 +146449,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-71",
       "Artículo 71. Base imponible."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del sistema de I+D+i de Castill"
     ]
   ],
   "patines": [
@@ -147431,6 +147785,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-30",
       "Artículo 30. Compostaje doméstico y comunitario."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "palos": [
@@ -149359,6 +149719,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-75",
       "Artículo 75. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
     ]
   ],
   "pacificamente": [
@@ -149893,6 +150271,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-23",
       "Artículo 23. Efectos de la inscripción y anotación prev"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ],
   "parcelaciones": [
@@ -158579,6 +158963,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ],
   "patentados": [
@@ -158629,6 +159019,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-61",
       "Artículo 61. Protección jurídica de los resultados de l"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-31",
+      "Artículo 31. Protección jurídica de los resultados de l"
     ]
   ],
   "pasve": [
@@ -162607,6 +163003,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-81",
+      "Artículo 81. Objetivos de la política pública autonómic"
     ]
   ],
   "partos": [
@@ -164453,6 +164855,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-68",
+      "Artículo 68. Estrategia de especialización inteligente."
     ]
   ],
   "pai": [
@@ -166791,6 +167199,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-30",
       "Artículo 30. Prevención de generación de residuos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "pasamanos": [
@@ -169731,6 +170145,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Zonas de degustación en el comercio al por"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "panaria": [
@@ -170903,6 +171323,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-80",
       "Artículo 80. Planes de empleo y desarrollo local."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del sistema de I+D+i de Castill"
     ]
   ],
   "parrillas": [
@@ -171029,6 +171455,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "paramedico": [
@@ -171843,6 +172275,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "papiol": [
@@ -172399,6 +172837,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
     ]
   ],
   "padeciera": [
@@ -173313,6 +173757,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Publicidad de las oficinas de farmacia, de"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "paralizarse": [
@@ -173911,6 +174361,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-23",
       "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-44",
+      "Artículo 44. Bolsas de plástico y productos de plástico"
     ]
   ],
   "pasajeras": [
@@ -174879,6 +175335,22 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "patronat": [
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ]
+  ],
+  "padeciere": [
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria de personas trans menor"
     ]
   ]
 };

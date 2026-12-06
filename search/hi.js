@@ -2703,6 +2703,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-56",
       "Artículo 56. Características y garantías esenciales de "
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-62",
+      "Artículo 62. Procedimiento para las autorizaciones admi"
     ]
   ],
   "hibrida": [
@@ -3029,6 +3035,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios y objetivos de la Política cloud"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-62",
+      "Artículo 62. Procedimiento para las autorizaciones admi"
     ]
   ],
   "higher": [
@@ -10975,6 +10987,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-14",
       "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-113",
+      "Artículo 113. Registro de personas foráneas con interes"
     ]
   ],
   "hidraulicos": [
@@ -21923,6 +21953,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-26",
       "Artículo 26. Responsabilidad de las patronas y los patr"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-53",
+      "Artículo 53. Responsables de las infracciones."
     ]
   ],
   "hipotecaria": [
@@ -24563,6 +24599,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-75",
       "Artículo 75. Personal especializado."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-43",
+      "Artículo 43. Cooperación en la ejecución de tratados."
     ]
   ],
   "hipotecados": [
@@ -28395,6 +28443,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title2",
+      "art-18",
+      "Artículo 18. De la planificación autonómica."
     ]
   ],
   "hicieren": [
@@ -32385,6 +32439,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-46",
       "Artículo 46. Fomento de la acuicultura."
+    ],
+    [
+      "BOE-A-2020-12361",
+      "title1",
+      "art-2",
+      "Artículo 2. Priorización de la prevención y protección "
     ]
   ],
   "hidrologico": [
@@ -37633,6 +37693,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "higienizados": [
@@ -37853,6 +37919,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Hibridación de instalaciones renovables."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-67",
+      "Artículo 67. Admisión a trámite de solicitudes de autor"
     ]
   ],
   "hibridas": [
@@ -40667,6 +40739,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-27",
       "Artículo 27. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas básicas de la política de residuos d"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-16",
+      "Artículo 16. Participación de Galicia en la Estrategia "
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "hito": [
@@ -41515,6 +41605,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-24",
       "Artículo 24. Criterios generales."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
     ]
   ],
   "hileras": [
@@ -43455,6 +43563,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-115",
       "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito educativo."
     ]
   ],
   "higienizarse": [
@@ -45801,6 +45921,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-20",
       "Artículo 20. Concepto y alcance."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ],
   "hinchables": [
@@ -46357,6 +46483,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Finalidad y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ],
   "hidroalcoholicas": [
@@ -47665,6 +47803,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title2",
+      "art-24",
+      "Artículo 24. Recursos económicos."
     ]
   ],
   "hidroalcoholico": [
@@ -47751,6 +47895,20 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "hipermercados": [
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ]
 };

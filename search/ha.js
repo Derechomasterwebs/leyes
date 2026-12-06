@@ -24753,6 +24753,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-30",
       "Artículo 30. Actas."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title8",
+      "art-23",
+      "Artículo 23. Suspensión temporal de la amortización de "
     ]
   ],
   "habilitadas": [
@@ -45207,6 +45213,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-22",
       "Artículo 22. Características básicas de las viviendas."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
     ]
   ],
   "haciendas": [
@@ -58731,6 +58743,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-38",
       "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales."
     ]
   ],
   "habilitaran": [
@@ -64407,6 +64425,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Personas beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos y condiciones."
     ]
   ],
   "habitacional": [
@@ -65497,6 +65521,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-43",
       "Artículo 43. Personas físicas o jurídicas obligadas a a"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de la renta inicial del alqui"
     ]
   ],
   "habitando": [
@@ -66891,6 +66933,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-48",
       "Artículo 48. Fondo de Cooperación Local de Cataluña. Mu"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "hallaba": [
@@ -67573,6 +67621,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-56",
       "Artículo 56. Medidas para el acceso a la vivienda y res"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
     ]
   ],
   "hacerlos": [
@@ -69665,6 +69719,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-81",
+      "Artículo 81. Objetivos de la política pública autonómic"
     ]
   ],
   "habitable": [
@@ -70507,6 +70567,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-33",
       "Artículo 33. Cuantía de las ayudas y pago de las ayudas"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ],
   "halladas": [
@@ -71183,6 +71249,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Protocolo de exhumación y convenios."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-53",
+      "Artículo 53. Registro de Funcionarios Habilitados de Ar"
     ]
   ],
   "habtantes": [
@@ -71695,6 +71767,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-66",
       "Artículo 66. Gestión de la accesibilidad universal y de"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-40",
+      "Artículo 40. De la difusión y comunicación."
     ]
   ],
   "hangares": [
@@ -71941,6 +72019,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-85-bis",
       "Artículo 85 bis. Empresa municipal de vivienda."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "habitaba": [
@@ -72253,6 +72337,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ]
+  ],
+  "halcon": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ]
 };

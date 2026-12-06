@@ -24391,6 +24391,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-49",
       "Artículo 49. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title9",
+      "art-25",
+      "Artículo 25. Cuotas fijas de la tasa fiscal sobre los j"
     ]
   ],
   "jugada": [
@@ -27859,6 +27871,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "justifique": [
@@ -32243,6 +32261,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-47",
       "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-14",
+      "Artículo 14. Racionalización de la intervención adminis"
     ]
   ],
   "juntas": [
@@ -34217,6 +34241,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-53",
       "Artículo 53. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-13",
+      "Artículo 13. Jerarquía de residuos."
     ]
   ],
   "jueza": [
@@ -36119,6 +36149,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-25",
       "Artículo 25. Resultados de los procesos del Servicio de"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-81",
+      "Artículo 81. Objetivos de la política pública autonómic"
     ]
   ],
   "justificando": [
@@ -57003,6 +57045,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Motivo del recurso de casación y resolucion"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "juicios": [
@@ -59881,6 +59929,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-15",
       "Artículo 15. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-26",
+      "Artículo 26. Servicios sociales."
     ]
   ],
   "juzguen": [
@@ -61185,6 +61239,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "juzgada": [
@@ -66127,6 +66187,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-23",
       "Artículo 23. Información y publicidad."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-6",
+      "Artículo 6. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-14",
+      "Artículo 14. Solicitud. Alta en la plataforma e inicio "
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
     ]
   ],
   "junoniae": [
@@ -66143,6 +66221,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "junteros": [
@@ -66293,6 +66377,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-87",
       "Artículo 87. Promoción de la actividad física en el med"
+    ]
+  ],
+  "justificas": [
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-108",
+      "Artículo 108. Adjudicación directa."
     ]
   ]
 };

@@ -127,6 +127,12 @@ window.BOE_SEARCH_SHARDS["l3"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2020-13914",
+      "title1",
+      "art-1",
+      "Artículo 1. Ejercicio 2020."
     ]
   ],
   "l352": [

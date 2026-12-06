@@ -16367,6 +16367,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-52",
       "Artículo 52. Pago."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-9448",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas relativas a los Tributos sobre el J"
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-4",
+      "Artículo 4. Establecimientos de salones recreativos, ci"
     ]
   ],
   "bisuteria": [
@@ -20469,6 +20487,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-32",
       "Artículo 32. Economía circular."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "biodegradable": [
@@ -20603,6 +20627,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "biocarburante": [
@@ -21031,6 +21061,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas de prevención y atención, apoyo y "
     ]
   ],
   "bilateralmente": [
@@ -21687,6 +21741,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas básicas de la política de residuos d"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades sujetas a comunicación."
     ]
   ],
   "bisfenol": [
@@ -22647,6 +22719,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "biomedica": [
@@ -23297,6 +23375,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "bilingue": [
@@ -28967,6 +29057,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-11",
       "Artículo 11. Políticas de movilidad y transporte."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "biosimilar": [
@@ -30493,6 +30589,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "bison": [
@@ -30705,6 +30807,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-75",
       "Artículo 75. Ordenanzas municipales complementarias de "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "bigote": [
@@ -32593,6 +32701,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title13",
       "art-62",
       "Artículo 62. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas en el ámbito del deporte."
     ]
   ],
   "bipolaridad": [
@@ -32711,6 +32825,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-21",
       "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-51",
+      "Artículo 51. Sistemas de identificación y firma en la s"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento, forma y plazo de "
     ]
   ],
   "binarismo": [
@@ -32719,6 +32845,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "biologicamente": [
@@ -32863,6 +32995,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "bide": [
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ]
 };

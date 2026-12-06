@@ -17367,6 +17367,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. El Sistema de Indicadores Público de Navar"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "agilidad": [
@@ -19551,6 +19557,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de disposición normativa de caráct"
+    ],
+    [
+      "BOE-A-2021-758",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas relativas a la convocatoria y celeb"
     ]
   ],
   "agrupaciones": [
@@ -23997,6 +24009,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-17",
       "Artículo 17. Entidades locales beneficiarias."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title2",
+      "art-22",
+      "Artículo 22. Programas locales de prevención y gestión "
     ]
   ],
   "agregada": [
@@ -28009,6 +28027,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-49",
       "Artículo 49. Régimen jurídico de los convenios para la "
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "agrupa": [
@@ -31641,6 +31677,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-8",
       "Artículo 8. Terminología."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agrupan": [
@@ -34161,6 +34203,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title12",
       "art-55",
       "Artículo 55. Protocolo de atención a la diversidad sexu"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-102",
+      "Artículo 102. Cooperativas, empresas y asociaciones emp"
     ]
   ],
   "agotaren": [
@@ -36541,6 +36589,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-25",
+      "Artículo 25. Centros docentes."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y personas responsable"
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
     ]
   ],
   "agregar": [
@@ -38909,6 +38993,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-14",
       "Artículo 14. Ordenación de los recursos humanos en los "
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y funciones de los museos."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title3",
+      "art-10",
+      "Artículo 10. Instrumentos de colaboración."
     ]
   ],
   "agotamiento": [
@@ -41345,6 +41441,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-44",
       "Artículo 44. Constitución, transformación y extinción d"
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-18",
+      "Artículo 18. Resolución de las subvenciones."
     ]
   ],
   "agruparan": [
@@ -44915,6 +45017,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
     ]
   ],
   "agilizarlos": [
@@ -45817,6 +45931,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-24",
       "Artículo 24. Incorporación al centro de desarrollo infa"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos privados concurrentes en la acción "
     ]
   ],
   "agilice": [
@@ -48007,6 +48127,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición."
     ]
   ],
   "agregando": [
@@ -48311,6 +48437,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-35",
+      "Artículo 35. Confinamiento por la autoridad sanitaria."
     ]
   ],
   "age": [
@@ -51959,6 +52091,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-35",
+      "Artículo 35. Confinamiento por la autoridad sanitaria."
     ]
   ],
   "agroclimatologicas": [
@@ -52239,6 +52377,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-7",
+      "Artículo 7. Distancia de seguridad interpersonal, uso o"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-18",
+      "Artículo 18. Aplicación de los niveles de alerta."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "agroseguro": [
@@ -56109,6 +56271,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-543",
       "Artículo 543. Tarifas."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "agostadas": [
@@ -57221,6 +57389,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-30",
       "Artículo 30. Atención social en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
     ]
   ],
   "aguino": [
@@ -57305,6 +57479,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-23",
       "Artículo 23. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos privados concurrentes en la acción "
     ]
   ],
   "agroalimentacion": [

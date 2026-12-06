@@ -7047,6 +7047,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Constitución."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-41",
+      "Artículo 41. Retribuciones del personal al servicio de "
     ]
   ],
   "asistencia": [
@@ -29853,6 +29859,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-19",
       "Artículo 19. Componente variable de la tarifa en los us"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title5",
+      "art-79",
+      "Artículo 79. Los edificios administrativos compartidos."
     ]
   ],
   "aspecto": [
@@ -75741,6 +75753,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-45",
       "Artículo 45. Estatutos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "asamblearios": [
@@ -84105,6 +84123,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-28",
       "Artículo 28. Asentamientos de carácter rural a efectos "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-18",
+      "Artículo 18. De los gastos plurianuales de carácter fin"
     ]
   ],
   "asimiladas": [
@@ -85979,6 +86003,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Criterios de distribución de la dotación mí"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-9",
+      "Artículo 9. Del Fondo de Contingencia."
     ]
   ],
   "astillado": [
@@ -87191,6 +87221,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-15",
       "Artículo 15. Universidad."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-53",
+      "Artículo 53. Gallegas y gallegos del exterior."
     ]
   ],
   "asta": [
@@ -88127,6 +88175,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-47",
       "Artículo 47. Estrategia del Retorno y Conexión con el T"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-65",
+      "Artículo 65. Atracción de inmigrantes de países priorit"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-111",
+      "Artículo 111. Constitución de nuevas redes de gallegos "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-112",
+      "Artículo 112. Identificación de las empresas y profesio"
     ]
   ],
   "asilo": [
@@ -91543,6 +91609,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Número y atribuciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-41",
+      "Artículo 41. Separación en origen de las fracciones de "
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title3",
+      "art-8",
+      "Artículo 8. Comprobación material de la inversión."
     ]
   ],
   "asistieren": [
@@ -94137,6 +94215,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Referencia temporal."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ],
   "asignarle": [
@@ -100991,6 +101075,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-51",
       "Artículo 51. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-27",
+      "Artículo 27. Personas mayores, con diversidad funcional"
     ]
   ],
   "asesoras": [
@@ -104945,6 +105035,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento oficial de las comunidades b"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-112",
+      "Artículo 112. Identificación de las empresas y profesio"
     ]
   ],
   "ascensor": [
@@ -105235,6 +105331,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-83",
       "Artículo 83. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación del precio de referencia."
     ]
   ],
   "asalariada": [
@@ -106611,6 +106713,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-11",
       "Artículo 11. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-16",
+      "Artículo 16. Participación de Galicia en la Estrategia "
     ]
   ],
   "asistiesen": [
@@ -107433,6 +107541,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Presupuesto consolidado de la Administració"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title2",
+      "art-4",
+      "Artículo 4. Dotación."
     ]
   ],
   "asimilar": [
@@ -110823,6 +110943,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-30",
       "Artículo 30. Anotaciones de los asientos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
     ]
   ],
   "asincronas": [
@@ -111893,6 +112019,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Parques científico-tecnológicos."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "asesorias": [
@@ -112773,6 +112905,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-14",
       "Artículo 14. Variables a utilizar en el cálculo de los "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
     ]
   ],
   "aserraderos": [
@@ -113077,6 +113215,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-72",
       "Artículo 72. Concesión directa de subvenciones a entida"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "asociacio": [
@@ -115105,6 +115249,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-15",
       "Artículo 15. Realización de cribados."
+    ],
+    [
+      "BOE-A-2020-12361",
+      "title1",
+      "art-2",
+      "Artículo 2. Priorización de la prevención y protección "
     ]
   ],
   "asimilarle": [
@@ -116057,6 +116207,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-73",
+      "Artículo 73. Lengua gallega en el exterior."
     ]
   ],
   "asturianistas": [
@@ -116089,6 +116245,22 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ]
+  ],
+  "asge": [
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-110",
+      "Artículo 110. Asiento de gallegos y gallegas en el exte"
+    ]
+  ],
+  "asepge": [
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-112",
+      "Artículo 112. Identificación de las empresas y profesio"
     ]
   ]
 };

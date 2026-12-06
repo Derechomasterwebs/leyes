@@ -16851,6 +16851,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-44",
       "Artículo 44. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-37",
+      "Artículo 37. Tipicidad."
     ]
   ],
   "tipificar": [
@@ -17159,6 +17165,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-8",
       "Artículo 8. Sanciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-34",
+      "Artículo 34. Ámbito de aplicación."
     ]
   ],
   "tir": [
@@ -18359,6 +18371,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-39",
       "Artículo 39. Tiendas y espacios de apuestas."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "tiendan": [
@@ -21345,6 +21363,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-25",
       "Artículo 25. Negocios jurídicos de adquisición."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-83",
+      "Artículo 83. Reconocimiento de la potestad y principio "
     ]
   ],
   "tic": [
@@ -21863,6 +21887,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Vinculación de los créditos de gastos del p"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-40",
+      "Artículo 40. De la difusión y comunicación."
     ]
   ],
   "tipifique": [
@@ -27489,6 +27519,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
     ]
   ],
   "tipologicamente": [
@@ -28583,6 +28619,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-28",
       "Artículo 28. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-49",
+      "Artículo 49. Definición."
     ]
   ],
   "titularidades": [
@@ -29529,6 +29571,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-132",
       "Artículo 132. Contratos."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-73",
+      "Artículo 73. Explotación de bienes y derechos patrimoni"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-91",
+      "Artículo 91. Adquisiciones sometidas a legislación espe"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-102",
+      "Artículo 102. Negocios jurídicos de enajenación."
     ]
   ],
   "tipifi": [
@@ -33165,6 +33225,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "titularidade": [
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-18",
+      "Artículo 18. De las redes."
+    ]
+  ],
+  "tintorerias": [
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ]
 };

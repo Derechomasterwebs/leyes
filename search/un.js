@@ -2369,6 +2369,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-112",
       "Artículo 112. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-47",
+      "Artículo 47. Plan de infraestructuras de servicios soci"
     ]
   ],
   "uniformes": [
@@ -16303,6 +16309,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-107",
       "Artículo 107. Plan insular de cooperación."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-12",
+      "Artículo 12. Convenio."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-13",
+      "Artículo 13. Prórroga del Convenio."
     ]
   ],
   "uniendose": [
@@ -19441,6 +19459,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-37",
       "Artículo 37. Reuniones del Patronato."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-19",
+      "Artículo 19. Asamblea general."
     ]
   ],
   "unidas": [
@@ -22725,6 +22749,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones profesionales de los miembros de "
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividad inspectora y de control."
     ]
   ],
   "unitario": [
@@ -24031,6 +24073,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-64",
       "Artículo 64. Geoparques."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-33",
+      "Artículo 33. Grupos de trabajo del Consejo de la Unión "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-73",
+      "Artículo 73. Lengua gallega en el exterior."
     ]
   ],
   "univocamente": [
@@ -29839,6 +29893,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Artículo 19. Uniformidad."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos específicos de las personas trans"
     ]
   ],
   "univoca": [
@@ -30359,6 +30419,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-31",
       "Artículo 31. Naturaleza, plazo, duración del escrutinio"
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-7",
+      "Artículo 7. Impuesto sobre los grandes establecimientos"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento, forma y plazo de "
     ]
   ],
   "unifamiliares": [
@@ -30877,6 +30949,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-83",
       "Artículo 83. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "unir": [
@@ -36045,6 +36129,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-12",
       "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
     ]
   ],
   "unira": [
@@ -37369,6 +37459,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-81",
       "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2021-3493",
+      "title1",
+      "art-5",
+      "Artículo 5. Incentivo fiscal para fomentar la rebaja de"
     ]
   ],
   "unificadas": [
@@ -38871,6 +38967,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-78",
       "Artículo 78. Procedimiento de creación y disolución."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-12",
+      "Artículo 12. Convenio."
     ]
   ],
   "unificadora": [
@@ -39565,6 +39667,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-19",
       "Artículo 19. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-65",
+      "Artículo 65. Documentación precisa para la solicitud de"
     ]
   ],
   "universo": [
@@ -41163,6 +41271,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-14",
       "Artículo 14. Efectos de la unipersonalidad sobrevenida."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title7",
+      "art-132",
+      "Artículo 132. Enajenación."
     ]
   ],
   "universitarlo": [

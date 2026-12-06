@@ -24635,6 +24635,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-35",
+      "Artículo 35. Incentivación de la explotación de los res"
     ]
   ],
   "eficientes": [
@@ -27081,6 +27087,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-78",
       "Artículo 78. Pérdida de la adscripción a los puestos de"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title4",
+      "art-19",
+      "Artículo 19. Seguimiento y coordinación de los proyecto"
     ]
   ],
   "efluente": [

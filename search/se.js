@@ -33303,6 +33303,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "sexies": [
@@ -59537,6 +59543,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-51",
       "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "semestral": [
@@ -67757,6 +67769,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-26",
       "Artículo 26. Distribución de espacios de propaganda ele"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "secretos": [
@@ -109927,6 +109945,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-26",
       "Artículo 26. Medición directa de la carga contaminante."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-69",
+      "Artículo 69. Procedimiento de adjudicación en régimen d"
     ]
   ],
   "secuencia": [
@@ -116787,6 +116811,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-156-4",
       "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-14",
+      "Artículo 14. El Inventario General de la Junta de Comun"
     ]
   ],
   "sexiesdecies": [
@@ -122843,6 +122873,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos de gravamen del canon de aducción y "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-107",
+      "Artículo 107. Delegaciones y oficinas exteriores autonó"
     ]
   ],
   "servida": [
@@ -125057,6 +125093,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-34",
       "Artículo 34. Constitución."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-106",
+      "Artículo 106. Preparación de la venta."
     ]
   ],
   "segregaciones": [
@@ -129907,6 +129949,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-124",
       "Artículo 124. Obligaciones posadoptivas de las personas"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "sendas": [
@@ -131169,6 +131217,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "sequia": [
@@ -132435,6 +132489,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-105",
       "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2020-13914",
+      "title2",
+      "art-3",
+      "Artículo 3. Aplazamiento y fraccionamiento."
     ]
   ],
   "seglares": [
@@ -133829,6 +133889,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-25",
       "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "sentadas": [
@@ -133879,6 +133951,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title11",
       "art-60",
       "Artículo 60. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "separando": [
@@ -136437,6 +136515,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Proyectos de repotenciación que no requiere"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-65",
+      "Artículo 65. Documentación precisa para la solicitud de"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-66",
+      "Artículo 66. Documentación precisa para la solicitud de"
     ]
   ],
   "separatas": [
@@ -137499,6 +137589,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-63",
       "Artículo 63. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de la Ley Foral del Impuest"
     ]
   ],
   "sellarse": [
@@ -138745,6 +138841,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-85",
       "Artículo 85. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "separarlos": [
@@ -140755,6 +140857,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-16",
+      "Artículo 16. Universidades."
     ]
   ],
   "seriado": [
@@ -142209,6 +142329,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title2",
+      "art-7",
+      "Artículo 7. La senda social del sistema regional de I+D"
     ]
   ],
   "sepi": [
@@ -151563,6 +151689,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "serrania": [
@@ -152857,6 +152989,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "serologico": [
@@ -156741,6 +156879,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-56",
       "Artículo 56. Ubicación en las Salas y dependencias judi"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "serrado": [
@@ -157175,6 +157319,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-71",
       "Artículo 71. Competencias de las corporaciones locales "
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-19",
+      "Artículo 19. Asamblea general."
     ]
   ],
   "setiembre": [
@@ -158879,6 +159041,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Técnicas y procedimientos de trabajo."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-69-bis",
+      "Artículo 69 bis. Modificación no sustancial de instalac"
     ]
   ],
   "senalizadores": [
@@ -160267,6 +160435,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-69",
       "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "sembraran": [
@@ -162115,6 +162289,22 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-36",
       "Artículo 36. Régimen."
+    ]
+  ],
+  "servei": [
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ]
+  ],
+  "secadora": [
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-35",
+      "Artículo 35. Activación de la demanda."
     ]
   ]
 };

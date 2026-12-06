@@ -18671,6 +18671,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-92",
       "Artículo 92. Medidas provisionales durante el procedimi"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-26",
+      "Artículo 26. Servicios sociales."
+    ],
+    [
+      "BOE-A-2020-12361",
+      "title1",
+      "art-6",
+      "Artículo 6. Dispositivos de apoyo para el traslado de r"
     ]
   ],
   "urda": [
@@ -19375,6 +19387,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-30",
       "Artículo 30. Zonificación del litoral."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title3",
+      "art-17",
+      "Artículo 17. Implantación en suelo rústico."
     ]
   ],
   "urgel": [

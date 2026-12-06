@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-06T11:05:57.383478+00:00",
-  "totalNormas": 4130,
+  "actualizado": "2026-12-06T11:34:58.817013+00:00",
+  "totalNormas": 4180,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -543804,6 +543804,5687 @@ window.BOE_CATALOGO = {
       "alias": [
         "9/2021",
         "25/2020"
+      ]
+    },
+    "BOE-A-2021-4319": {
+      "idBoe": "BOE-A-2021-4319",
+      "titulo": "Decreto-ley 17/2020, de 29 de octubre, de medidas extraordinarias en materia turística para afrontar los efectos de la crisis sanitaria y económica producida por la pandemia ocasionada por la COVID-19.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201029",
+      "fechaPublicacion": "20210319",
+      "fechaActualizacionBoe": "20251220T143921Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/dl/2020/10/29/17",
+      "indiceScript": "leyes/BOE-A-2021-4319/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-condiciones-de-acceso-a-los-establecimientos-",
+          "titulo": "Artículo único. Condiciones de acceso a los establecimientos turísticos de alojamiento de Canarias durante la pandemia COVID-19.",
+          "nota": "Ref. BOE-A-2021-4319 (vigencia 2020-11-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2020"
+      ]
+    },
+    "BOE-A-2021-5652": {
+      "idBoe": "BOE-A-2021-5652",
+      "titulo": "Ley Foral 3/2021, de 26 de marzo, para la regulación de las jornadas, horarios y retribuciones de la Policía Foral de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20210326",
+      "fechaPublicacion": "20210410",
+      "fechaActualizacionBoe": "20251220T143918Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210401",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2021/03/26/3",
+      "indiceScript": "leyes/BOE-A-2021-5652/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Jornadas y horarios de trabajo.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Llamamiento.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines de semana.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Control.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen retributivo.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El complemento específico.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Complemento de puesto de trabajo.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Complemento de jefatura.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Complemento de turnicidad.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Complemento de prolongación de jornada.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cambios de turno.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actualización de los porcentajes.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Compensación por superación de pruebas físicas.",
+          "nota": "Ref. BOE-A-2021-5652 (vigencia 2021-04-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2021"
+      ]
+    },
+    "BOE-A-2021-5137": {
+      "idBoe": "BOE-A-2021-5137",
+      "titulo": "Ley 6/2021, de 17 de febrero, de residuos y suelos contaminados de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20210217",
+      "fechaPublicacion": "20210401",
+      "fechaActualizacionBoe": "20251220T143917Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210317",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2021/02/17/6",
+      "indiceScript": "leyes/BOE-A-2021-5137/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 94,
+      "totalBloques": 9,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 94,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos.",
+          "nota": "Se modifican los apartados 1.c) y 2.f) por el art. 12.1 y 2 de la Ley 18/2021, de 27 de diciembre. Ref. BOE-A-2022-3415",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Líneas básicas de la política de residuos de la Administración general de la Comunidad Autónoma de Galicia.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ámbito de aplicación.",
+          "nota": "Se modifica el apartado 1.f) por el art. 12.3 de la Ley 18/2021, de 27 de diciembre. Ref. BOE-A-2022-3415",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Definiciones.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Fin de la condición de residuo.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Subproductos.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias de las entidades locales.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias de la Administración general de la Comunidad Autónoma de Galicia.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Coordinación, colaboración y cooperación interadministrativas.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Protección de la salud humana y del medio ambiente.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Jerarquía de residuos.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Principio de prevención y medidas de prevención.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Acceso a la información y participación en materia de residuos.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Costes de la gestión de los residuos.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Información, formación y concienciación ciudadanas.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De la planificación autonómica.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Efectos de la planificación autonómica.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Duración de planes y programas autonómicos.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Revisión y evaluación de planes y programas autonómicos .",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Programas locales de prevención y gestión de residuos.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Participación de las entidades locales en las políticas de prevención y gestión de residuos.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Recursos económicos.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. La Sociedad Gallega del Medio Ambiente.",
+          "nota": "Ref. BOE-A-2021-5137 (vigencia 2021-03-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2021"
+      ]
+    },
+    "BOE-A-2021-5138": {
+      "idBoe": "BOE-A-2021-5138",
+      "titulo": "Ley 7/2021, de 17 de febrero, de museos y otros centros museísticos de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20210217",
+      "fechaPublicacion": "20210401",
+      "fechaActualizacionBoe": "20251220T143917Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210317",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2021/02/17/7",
+      "indiceScript": "leyes/BOE-A-2021-5138/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 57,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 57,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definición y funciones de los museos.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definición y funciones de las colecciones museográficas.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definición y funciones de los centros de interpretación del patrimonio cultural.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deberes generales de los centros museísticos.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Definición del Sistema gallego de centros museísticos.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Estructura organizativa del Sistema gallego de centros museísticos.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Órgano administrativo de dirección y coordinación.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Consejo de Centros Museísticos de Galicia.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Centros del Sistema gallego de centros museísticos.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Efectos de la integración en el Sistema gallego de centros museísticos.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Creación y calificación de museos y colecciones museográficas.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Creación y calificación de centros de interpretación del patrimonio cultural.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Efectos de la creación y calificación.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Disolución de los centros museísticos.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Registro General de Centros Museísticos de Galicia.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De las redes.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Tipos de redes.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Autonomía para la fijación de la estructura orgánica y funcional.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Organización de los museos.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Dotación y selección de personal de los centros museísticos.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Régimen de visitas.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Condiciones de acceso.",
+          "nota": "Ref. BOE-A-2021-5138 (vigencia 2021-03-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2021"
+      ]
+    },
+    "BOE-A-2021-5211": {
+      "idBoe": "BOE-A-2021-5211",
+      "titulo": "Ley 10/2021, de 9 de marzo, reguladora de la acción exterior y de la cooperación para el desarrollo de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20210309",
+      "fechaPublicacion": "20210402",
+      "fechaActualizacionBoe": "20251220T143917Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210404",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2021/03/09/10",
+      "indiceScript": "leyes/BOE-A-2021-5211/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 113,
+      "totalBloques": 11,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 113,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios rectores.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos estratégicos.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Representación del sector público autonómico.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reglas generales de la acción exterior gallega.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sujetos de la acción exterior gallega.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sujetos privados concurrentes en la acción exterior gallega.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estrategia gallega de acción exterior.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inicio de la programación.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tramitación de la Estrategia gallega de acción exterior.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Examen por el Parlamento de Galicia.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Aprobación de la Estrategia gallega de acción exterior.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Desarrollo y ejecución de la Estrategia gallega de acción exterior.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Revisión de la Estrategia gallega de acción exterior.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Participación de Galicia en la Estrategia española de acción exterior.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ejecución de la Estrategia gallega de acción exterior.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Programas específicos de acción exterior.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Programas de acción exterior de las administraciones locales, universidades públicas y corporaciones de derecho público gallegas.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Programa de acción exterior de las ciudades gallegas.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Transparencia de los viajes y actuaciones con proyección exterior.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ámbito de la Eurorregión.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Comunidad de Trabajo Galicia-Norte de Portugal.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Agrupación Europea de Cooperación Territorial Galicia-Norte de Portugal.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Planificación estratégica y programación de actuaciones autonómicas de relevancia para la Eurorregión.",
+          "nota": "Ref. BOE-A-2021-5211 (vigencia 2021-04-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2021"
+      ]
+    },
+    "BOE-A-2021-4242": {
+      "idBoe": "BOE-A-2021-4242",
+      "titulo": "Decreto-ley 1/2021, de 12 de enero, por el que se modifica la Ley 10/1994, de 11 de julio, de la Policía de la Generalidad-Mossos d'Esquadra, y se establecen medidas correctoras para equilibrar la presencia de mujeres y hombres.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20210112",
+      "fechaPublicacion": "20210318",
+      "fechaActualizacionBoe": "20251220T143912Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2021/01/12/1",
+      "indiceScript": "leyes/BOE-A-2021-4242/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-adicion-de-una-nueva-disposicion-transitoria-",
+          "titulo": "Artículo único. Adición de una nueva disposición transitoria a la Ley 10/1994, de 11 de julio, de la Policía de la Generalidad-Mossos d'Esquadra.",
+          "nota": "«Disposición transitoria séptima.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1/2021",
+        "10/1994"
+      ]
+    },
+    "BOE-A-2021-4244": {
+      "idBoe": "BOE-A-2021-4244",
+      "titulo": "Decreto-ley 3/2021, de 12 de enero, de modificación de la Ley 15/2020, de 22 de diciembre, de las áreas de promoción económica urbana.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20210112",
+      "fechaPublicacion": "20210318",
+      "fechaActualizacionBoe": "20251220T143912Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210115",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2021/01/12/3",
+      "indiceScript": "leyes/BOE-A-2021-4244/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Una vez aprobado inicialmente el proyecto, el ayuntamiento, en el plazo de siete días, debe someter el proyecto a información pública, como mínimo en el sitio web del ayuntamiento, durante el período de un mes, con notificación individual y fehaciente a cada una de las personas titulares del derecho de posesión de los locales de la zona delimitada en el proyecto presentado. El acuerdo de aprobación inicial debe prever el inicio de los trámites para la aprobación o, en su caso, la modificación de las ordenanzas fiscales pertinentes para poder hacer efectiva la recaudación de las cuotas para la financiación del área de promoción económica urbana.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "3/2021",
+        "15/2020"
+      ]
+    },
+    "BOE-A-2021-4245": {
+      "idBoe": "BOE-A-2021-4245",
+      "titulo": "Decreto-ley 4/2021, de 19 de enero, por el que se modifican determinados aspectos del régimen jurídico de las entidades deportivas de Cataluña, como consecuencia de la pandemia generada por la COVID-19.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20210119",
+      "fechaPublicacion": "20210318",
+      "fechaActualizacionBoe": "20251220T143912Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210121",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2021/01/19/4",
+      "indiceScript": "leyes/BOE-A-2021-4245/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del artículo 31 bis del Decreto Legislativo 1/2000, de 31 de julio, por el que se aprueba el texto único de la Ley del deporte.",
+          "nota": "a) Modificar los estatutos y los reglamentos de la entidad.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del apartado 2 del artículo 10 del Decreto 58/2010, de 4 de mayo, de las entidades deportivas de Cataluña.",
+          "nota": "«2. Los estatutos pueden prever el voto por correo y el voto por medios electrónicos. Los estatutos de cada club deportivo también pueden incluir cualesquiera otras disposiciones y condiciones lícitas que los promotores o promotoras consideren convenientes, siempre que no se opongan al ordenamiento jurídico ni contradigan los principios que configuran el club.»",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "4/2021"
+      ]
+    },
+    "BOE-A-2021-4247": {
+      "idBoe": "BOE-A-2021-4247",
+      "titulo": "Ley 1/2021, de 11 de febrero, de simplificación administrativa.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20210211",
+      "fechaPublicacion": "20210318",
+      "fechaActualizacionBoe": "20251220T143912Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210223",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2021/02/11/1",
+      "indiceScript": "leyes/BOE-A-2021-4247/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 70,
+      "totalBloques": 6,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 70,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Conceptos.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Deber general de promoción de la simplificación administrativa.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Criterios para la simplificación de procedimientos, agilización de trámites y reducción de cargas.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plan de Simplificación Normativa anejo al Plan de Gobierno.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comisión de simplificación administrativa.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Remisión de iniciativas de simplificación administrativa.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Informe de evaluación y seguimiento.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Catálogo y premios a las buenas prácticas.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Instrumentos de colaboración.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Gestión coordinada de procedimientos.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Unidades transitorias de apoyo a la gestión coordinada o masiva.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen especial de atribución temporal de funciones.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Racionalización de la intervención administrativa.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Aplicación de la declaración responsable y comunicación.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Comunicación.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Efectos.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Actividad de comprobación e inspección.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Concepto de entidad colaboradora de certificación.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Acreditación y registro de entidades colaboradoras de certificación.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Requisitos de acreditación.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funciones.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Obligaciones.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Responsabilidad.",
+          "nota": "Ref. BOE-A-2021-4247 (vigencia 2021-02-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2021"
+      ]
+    },
+    "BOE-A-2021-3493": {
+      "idBoe": "BOE-A-2021-3493",
+      "titulo": "Decreto-ley Foral 1/2021, de 13 de enero, por el que se aprueban medidas tributarias para responder al impacto generado por la crisis sanitaria del coronavirus (COVID-19).",
+      "rango": "Decreto-ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20210113",
+      "fechaPublicacion": "20210306",
+      "fechaActualizacionBoe": "20251220T143910Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210118",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/dlf/2021/01/13/1",
+      "indiceScript": "leyes/BOE-A-2021-3493/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aplazamiento excepcional de deudas tributarias.",
+          "nota": "Ref. BOE-A-2021-3493 (vigencia 2021-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Pagos fraccionados a cuenta del Impuesto sobre la Renta de las Personas Físicas.",
+          "nota": "Ref. BOE-A-2021-3493 (vigencia 2021-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Deducibilidad de pérdidas por deterioro de los créditos derivadas de las posibles insolvencias de deudores en los períodos impositivos que se inicien en 2020 y 2021.",
+          "nota": "Ref. BOE-A-2021-3493 (vigencia 2021-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reducción del plazo para que las cantidades adeudadas por los arrendatarios tengan la consideración de saldo de dudoso cobro.",
+          "nota": "Ref. BOE-A-2021-3493 (vigencia 2021-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Incentivo fiscal para fomentar la rebaja de la renta arrendaticia.",
+          "nota": "Ref. BOE-A-2021-3493 (vigencia 2021-01-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2021"
+      ]
+    },
+    "BOE-A-2021-2767": {
+      "idBoe": "BOE-A-2021-2767",
+      "titulo": "Ley 3/2020, de 3 de diciembre, por la que se establece el régimen jurídico de alerta sanitaria para el control de la pandemia COVID-19 en Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201203",
+      "fechaPublicacion": "20210223",
+      "fechaActualizacionBoe": "20251220T143909Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201204",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2020/12/03/3",
+      "indiceScript": "leyes/BOE-A-2021-2767/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 36,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 36,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito temporal.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principio de precaución.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Deber de colaboración.",
+          "nota": "Se numera el texto actual como apartado 1 y se añade un apartado 2 por el art. único.1 del Decreto-ley 4/2021, de 8 de julio. Ref. BOA-d-2021-90265",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligación personal de confinamiento.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Distancia de seguridad interpersonal, uso obligatorio de mascarillas y otras medidas.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas higiénico-sanitarias generales en establecimientos y actividades.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Reuniones sociales.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de eventos multitudinarios.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios e instrumentos de aplicación.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Realización de pruebas diagnósticas.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Inspección y control.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Autorización o ratificación judicial.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Coste de adopción de las medidas.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Niveles de alerta.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Aplicación de los niveles de alerta.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modulación de los niveles de alerta por la autoridad sanitaria.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Régimen de aforos.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen de reuniones sociales.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medidas higiénico-sanitarias en establecimientos y actividades específicos.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Centros de trabajo.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Centros, servicios y establecimientos sanitarios.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Centros docentes.",
+          "nota": "Ref. BOE-A-2021-2767 (vigencia 2020-12-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2020"
+      ]
+    },
+    "BOE-A-2021-2848": {
+      "idBoe": "BOE-A-2021-2848",
+      "titulo": "Ley 8/2020, de 16 de octubre, por la que se crea la reserva estratégica de productos sanitarios en Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201016",
+      "fechaPublicacion": "20210224",
+      "fechaActualizacionBoe": "20251220T143909Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201115",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2020/10/16/8",
+      "indiceScript": "leyes/BOE-A-2021-2848/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reserva estratégica de material sanitario.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Existencias mínimas.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones generales de los centros, servicios y establecimientos sanitarios, sociosanitarios y sociales.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Inspección.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Corporación de Reservas Estratégicas de Material Sanitario.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Patrimonio y recursos.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Acuerdos de Colaboración.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Infracciones graves.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Infracciones leves.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sanciones.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Órganos competentes para sancionar.",
+          "nota": "Ref. BOE-A-2021-2848 (vigencia 2020-11-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2020"
+      ]
+    },
+    "BOE-A-2021-2849": {
+      "idBoe": "BOE-A-2021-2849",
+      "titulo": "Ley 9/2020, de 6 de noviembre, de Patrimonio de la Junta de Comunidades de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201106",
+      "fechaPublicacion": "20210224",
+      "fechaActualizacionBoe": "20251220T143909Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210219",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2020/11/06/9",
+      "indiceScript": "leyes/BOE-A-2021-2849/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 138,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 138,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. El Patrimonio de la Junta de Comunidades de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Los bienes y derechos de dominio público o demaniales.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Los bienes y derechos de dominio privado o patrimoniales.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios de gestión y administración.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Facultades patrimoniales y de representación en general.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El patrimonio de las Cortes de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligación de protección y defensa y deber de colaboración.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Limitaciones en cuanto a la disponibilidad de bienes y derechos.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Remisión de información con incidencia patrimonial por parte de los registros y archivos públicos.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Prerrogativas administrativas.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. El Inventario General de la Junta de Comunidades de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Dirección, gestión y control del Inventario General.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Órganos competentes para la gestión de los inventarios.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Naturaleza jurídica del Inventario General.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Acceso a la información contenida en el Inventario General.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Reflejo contable.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Obligatoriedad de la inscripción en general.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cuestiones relacionadas con el régimen registral de los bienes inmuebles.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Objeto y órganos competentes.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Inicio e instrucción del procedimiento.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Terminación del procedimiento.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Premio por denuncia.",
+          "nota": "Ref. BOE-A-2021-2849 (vigencia 2021-02-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2020"
+      ]
+    },
+    "BOE-A-2021-1860": {
+      "idBoe": "BOE-A-2021-1860",
+      "titulo": "Ley 4/2020, de 30 de diciembre, de Presupuestos de la Generalitat para el ejercicio 2021.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201230",
+      "fechaPublicacion": "20210209",
+      "fechaActualizacionBoe": "20251220T143904Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2020/12/30/4",
+      "indiceScript": "leyes/BOE-A-2021-1860/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 55,
+      "totalBloques": 7,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 55,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Contenido.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Créditos iniciales.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Financiación de los créditos iniciales.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Beneficios fiscales.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Créditos en función de objetivos y programas.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios de gestión.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Carácter limitativo de los créditos.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Gestión integrada y su contabilización.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Del Fondo de Contingencia.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Gestión económica en los centros docentes públicos no universitarios.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Módulos económicos de distribución de fondos públicos para el sostenimiento de centros concertados.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Indemnizaciones del profesorado afectado por la modificación de conciertos.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Control financiero de los centros docentes públicos no universitarios.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Del presupuesto de las universidades públicas dependientes de la Generalitat.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. De la liquidación de los presupuestos de las universidades públicas dependientes de la Generalitat.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Rendición de cuentas y control financiero en el ámbito de las universidades públicas dependientes de la Generalitat.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De la clasificación de los créditos comprendidos en los capítulos IV y VII en líneas de transferencias o de subvención.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De los gastos plurianuales de carácter financiero.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Del incumplimiento de obligaciones frente a otras administraciones públicas.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. De las regularizaciones derivadas de reintegros vinculados a la gestión delegada de las prestaciones por incapacidad temporal.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. De las ampliaciones de crédito.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Competencias del Consell para autorizar modificaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Competencias de la Conselleria de Hacienda y Modelo Económico para autorizar modificaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2021-1860 (vigencia 2021-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Competencias de las consellerias para autorizar modificaciones presupuestarias.",
+          "nota": "Se añade el apartado 1.c) por la disposición final 1.1 del Decreto-ley 6/2021, de 1 de abril. Ref. DOGV-r-2021-90145#df",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2020"
+      ]
+    },
+    "BOE-A-2021-1625": {
+      "idBoe": "BOE-A-2021-1625",
+      "titulo": "Decreto Foral Legislativo 1/2021, de 13 de enero, de Armonización Tributaria, por el que se modifica la Ley Foral 19/1992, de 30 de diciembre, del Impuesto sobre el Valor Añadido.",
+      "rango": "Decreto Foral Legislativo",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20210113",
+      "fechaPublicacion": "20210204",
+      "fechaActualizacionBoe": "20251220T143902Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/dflg/2021/01/13/1",
+      "indiceScript": "leyes/BOE-A-2021-1625/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-foral-del-impuesto-sob",
+          "titulo": "Artículo único. Modificación de la Ley Foral del Impuesto sobre el Valor Añadido.",
+          "nota": "«1.º Las sustancias o productos, cualquiera que sea su origen que, por sus características, aplicaciones, componentes, preparación y estado de conservación, sean susceptibles de ser habitual e idóneamente utilizados para la nutrición humana o animal, de acuerdo con lo establecido en el Código Alimentario y las disposiciones dictadas para su desarrollo.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1/2021",
+        "19/1992"
+      ]
+    },
+    "BOE-A-2021-1476": {
+      "idBoe": "BOE-A-2021-1476",
+      "titulo": "Decreto-ley 48/2020, de 1 de diciembre, de medidas de carácter organizativo en el ámbito sanitario, social y de salud pública para hacer frente a la crisis sanitaria provocada por la COVID-19 y de modificación del Decreto-ley 30/2020, de 4 de agosto, y del Decreto-ley 41/2020, de 10 de noviembre.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201201",
+      "fechaPublicacion": "20210202",
+      "fechaActualizacionBoe": "20251220T143859Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201203",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2020/12/01/48",
+      "indiceScript": "leyes/BOE-A-2021-1476/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Habilitación de enfermeras y enfermeros adscritos al ICAM para acceder a las historias clínicas en procesos de incapacidad temporal en trámite.",
+          "nota": "Se deroga por la disposición derogatoria 1.i) de la Ley 2/2021, de 29 de diciembre. Ref. BOE-A-2022-953",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Comunicación de datos identificativos y de contacto del personal de los servicios sociales de carácter residencial al Departamento de Salud.",
+          "nota": "Téngase en cuenta que se prorroga la vigencia de estas medidas, hasta el 31 de diciembre de 2022, según establece la disposición final 2.4 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Registro de vacunación de Cataluña.",
+          "nota": "Ref. BOE-A-2021-1476 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del artículo 17 del Decreto-ley 30/2020, de 4 de agosto, por el que se establece el régimen sancionador específico por el incumplimiento de las medidas de prevención y contención sanitarias para hacer frente a la crisis sanitaria provocada por la COVID-19.",
+          "nota": "«Artículo 17. Medidas cautelares.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación del artículo 8 del Decreto-ley 41/2020, de 10 de noviembre, de medidas extraordinarias de carácter social en centros educativos y en el ámbito de la educación en el ocio y de las actividades extraescolares para hacer frente a las consecuencias de la COVID-19.",
+          "nota": "«Artículo 8. Tratamiento de datos.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "48/2020",
+        "30/2020",
+        "41/2020"
+      ]
+    },
+    "BOE-A-2021-1477": {
+      "idBoe": "BOE-A-2021-1477",
+      "titulo": "Decreto-ley 49/2020, de 1 de diciembre, de medida urgente complementaria en materia de empleo y fomento de la actividad económica para hacer frente a las consecuencias de la mayor afectación en el mercado de trabajo de la COVID-19 en determinados territorios de Cataluña, y de modificación del Decreto-ley 21/2020, de 2 de junio, de medidas urgentes de carácter económico, cultural y social para hacer frente a las consecuencias de la COVID-19.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201201",
+      "fechaPublicacion": "20210202",
+      "fechaActualizacionBoe": "20251220T143859Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201203",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2020/12/01/49",
+      "indiceScript": "leyes/BOE-A-2021-1477/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actuaciones subvencionables.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Entidades beneficiarias.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos para obtener la condición de entidad beneficiaria.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actuación de Aprendizaje y capacitación.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actuación de Planes de empleo.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actuación de Acogida y acompañamiento a la inserción laboral.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actuación de Prospección y asesoramiento.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actuación de Fomento de la contratación.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actuación de Asistencia técnica.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Actuación de Coordinación del proyecto.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Personas y entidades destinatarias.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Cuantía y compatibilidad.",
+          "nota": "Se modifica el apartado 2.a) por el art. 2 del Decreto-ley 51/2020, de 15 de diciembre. Ref. BOE-A-2021-1479",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Gastos subvencionables.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. 3 del Decreto-ley 51/2020, de 15 de diciembre. Ref. BOE-A-2021-1479",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Convocatoria extraordinaria.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Procedimiento de concesión.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos del proyecto para obtener la subvención.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Resolución de las subvenciones.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Plazo de ejecución.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Aplicación presupuestaria y financiación.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Obligaciones de las entidades beneficiarias.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Pago.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Justificación y verificación.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Revocación.",
+          "nota": "Ref. BOE-A-2021-1477 (vigencia 2020-12-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "49/2020",
+        "21/2020"
+      ]
+    },
+    "BOE-A-2021-1353": {
+      "idBoe": "BOE-A-2021-1353",
+      "titulo": "Ley 2/2020, de 2 de diciembre, de la Información Geográfica y del Institut Cartogràfic Valencià.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201202",
+      "fechaPublicacion": "20210130",
+      "fechaActualizacionBoe": "20251220T143858Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201208",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2020/12/02/2",
+      "indiceScript": "leyes/BOE-A-2021-1353/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 46,
+      "totalBloques": 4,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 46,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza jurídica y competencia.",
+          "nota": "Se modifica por el art. 241 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Se modifica el apartado 1 por el art. 242 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos directivos.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consejo de Dirección.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La Dirección del Institut Cartogràfic Valencià.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plan plurianual de gestión.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Programa anual de actuación.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Recursos económicos.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen presupuestario y económico-financiero.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estructura administrativa.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Bienes y derechos.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Personal.",
+          "nota": "Se añade el apartado 4 por el art. 243 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Contratación.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen de actos administrativos.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Transparencia y reutilización de datos.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios de actuación.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Coordinación.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Objeto, contenido, carácter y ámbito de aplicación territorial.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Redacción, aprobación y vigencia.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Elementos integrantes del Sistema cartográfico valenciano.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Naturaleza y fines.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Composición.",
+          "nota": "Ref. BOE-A-2021-1353 (vigencia 2020-12-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2020"
+      ]
+    },
+    "BOE-A-2021-1355": {
+      "idBoe": "BOE-A-2021-1355",
+      "titulo": "Ley Foral 21/2020, de 29 de diciembre, de modificación de diversos impuestos y otras medidas tributarias y de modificación del Texto Refundido de la Ley Foral de Ordenación del Territorio y Urbanismo.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201229",
+      "fechaPublicacion": "20210130",
+      "fechaActualizacionBoe": "20251220T143858Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2020/12/29/21",
+      "indiceScript": "leyes/BOE-A-2021-1355/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Texto Refundido de la Ley Foral del Impuesto sobre la Renta de las Personas Físicas.",
+          "nota": "h) Operaciones sobre bienes y servicios realizados con personas o entidades vinculadas en el sentido del artículo 28 de la Ley Foral 26/2016, en las que la entidad no residente o establecimiento añade un valor económico escaso o nulo.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ley Foral del Impuesto sobre Sociedades.",
+          "nota": "h) Operaciones sobre bienes y servicios realizados con personas o entidades vinculadas en el sentido del artículo 28, en las que la entidad no residente o establecimiento añade un valor económico escaso o nulo.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ley Foral General Tributaria.",
+          "nota": "h) La tenencia de los sistemas o programas informáticos o electrónicos que no se ajusten a lo establecido en el artículo 27.5.i), cuando los mismos no estén debidamente certificados teniendo que estarlo por disposición reglamentaria o cuando se hayan alterado o modificado los dispositivos certificados.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ley Foral reguladora del régimen tributario de las fundaciones y de las actividades de patrocinio.",
+          "nota": "«1. Se entenderá por cuota líquida la resultante de minorar la cuota íntegra en el importe de las deducciones y bonificaciones establecidas en el Impuesto sobre Sociedades. No obstante, no darán derecho a deducción los gastos e inversiones imputables a las actividades exentas.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ley Foral reguladora del Régimen Fiscal de las Cooperativas de Navarra.",
+          "nota": "«a) Impuesto sobre Actividades Económicas o Licencia Fiscal correspondiente a cooperativas protegidas cuyo importe neto de la cifra de negocios sea igual o superior a 1.000.000 de euros.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ley Foral por la que se aprueban las tarifas y la instrucción del Impuesto sobre Actividades económicas o licencia fiscal.",
+          "nota": "«Agrupación 15. Producción, transporte, distribución y comercialización de energía eléctrica, gas, vapor y agua caliente.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Impuesto sobre los grandes establecimientos comerciales.",
+          "nota": "«Este concepto se computará reducido en la proporción que resulte de la relación entre 2.000 metros y la superficie útil para venta y exposición de productos. Por último, se multiplicará por 0,9».",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "21/2020"
+      ]
+    },
+    "BOE-A-2021-908": {
+      "idBoe": "BOE-A-2021-908",
+      "titulo": "Ley 4/2020, de 14 de diciembre, de declaración del Parque Natural de \"Sabinares del Arlanza-La Yecla\" (Burgos).",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201214",
+      "fechaPublicacion": "20210122",
+      "fechaActualizacionBoe": "20251220T143856Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210110",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2020/12/14/4",
+      "indiceScript": "leyes/BOE-A-2021-908/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-908 (vigencia 2021-01-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2021-908 (vigencia 2021-01-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Descripción del Espacio Natural Protegido y ámbito territorial.",
+          "nota": "Ref. BOE-A-2021-908 (vigencia 2021-01-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de protección, uso y gestión.",
+          "nota": "Ref. BOE-A-2021-908 (vigencia 2021-01-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2020"
+      ]
+    },
+    "BOE-A-2021-758": {
+      "idBoe": "BOE-A-2021-758",
+      "titulo": "Decreto-ley 47/2020, de 24 de noviembre, de medidas extraordinarias de carácter económico en el sector de las instalaciones juveniles, de medidas en el sector de las cooperativas y de modificación del Decreto-ley 39/2020, de 3 de noviembre, de medidas extraordinarias de carácter social para hacer frente a las consecuencias de la COVID-19, y del Decreto-ley 42/2020, de 10 de noviembre, de medidas urgentes de apoyo a entidades del tercer sector social.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201124",
+      "fechaPublicacion": "20210119",
+      "fechaActualizacionBoe": "20251220T143854Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201125",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2020/11/24/47",
+      "indiceScript": "leyes/BOE-A-2021-758/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se derogan por la disposición derogotoria.7 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se derogan por la disposición derogotoria.7 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan por la disposición derogotoria.7 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se derogan por la disposición derogotoria.7 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan por la disposición derogotoria.7 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan por la disposición derogotoria.7 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan por la disposición derogotoria.7 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan por la disposición derogotoria.7 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas relativas a la convocatoria y celebración de las asambleas generales.",
+          "nota": "Téngase en cuenta que de manera excepcional se prorrogan las medidas establecidas en este artículo hasta el 31 de diciembre del 2022, siempre que continúen en vigor las medidas de emergencia sanitaria que limiten la movilidad de las personas o exijan mantener una distancia física interpersonal que dificulte o impida concentrar un número elevado de personas en el mismo lugar, según establece el art. 1 del Decreto-ley 7/2021, de 9 de febrero. Ref. BOE-A-2021-4313",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas en relación con el Consejo Rector.",
+          "nota": "Téngase en cuenta que de manera excepcional se prorrogan las medidas establecidas en este artículo hasta el 31 de diciembre del 2022, siempre que continúen en vigor las medidas de emergencia sanitaria que limiten la movilidad de las personas o exijan mantener una distancia física interpersonal que dificulte o impida concentrar un número elevado de personas en el mismo lugar, según establece el art. 1 del Decreto-ley 7/2021, de 9 de febrero. Ref. BOE-A-2021-4313",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medida excepcional con respecto a las causas de disolución.",
+          "nota": "Véase en cuanto a la medida excepcional sobre las causas de disolución, el art. 3 del Decreto-ley 7/2021, de 9 de febrero. Ref. BOE-A-2021-4313, con la siguiente redacción:",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medida de prolongación de la vigencia de los nombramientos de los cargos de los órganos de las cooperativas.",
+          "nota": "Véase en cuanto a la medida de prolongación de la vigencia de los cargos de los órganos de las cooperativas, el art. 4 del Decreto-ley 7/2021, de 9 de febrero. Ref. BOE-A-2021-4313, con la siguiente redacción:",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se establece una ayuda extraordinaria, en forma de prestación económica de pago único, por un importe fijo de 750 euros destinado a las personas profesionales y técnicas de las artes escénicas, artes visuales, música, y de otras actividades culturales suspendidas en razón de la crisis sanitaria en Cataluña, que tiene como finalidad favorecer la sostenibilidad económica del sector cultural y paliar la situación de necesidad material y de vulnerabilidad de estas personas y sus unidades familiares en Cataluña, que han sufrido una reducción drástica e involuntaria de sus ingresos económicos como consecuencia de la crisis sanitaria de la COVID-19 y, en especial, de las nuevas medidas adoptadas por la Resolución SLT/2700/2020, de 29 de octubre, por la que se prorrogan y se modifican las medidas en materia de salud pública para la contención del brote epidémico de la pandemia de la COVID-19 en el territorio de Cataluña.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "«Artículo 9. Personas beneficiarias y requisitos.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "«Artículo 11. Procedimiento de tramitación.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "«Artículo 12. Aplicación presupuestaria y financiación.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "«ANEXO 6",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "«En el caso de los servicios que no tienen los precios establecidos en la Cartera de servicios sociales, el importe se podrá modificar mediante la Resolución de convocatoria pública de provisión de servicios, y empezará a ser aplicable a partir de la formalización de nuevas provisiones, de acuerdo con lo que establece el Decreto 69/2020, de 14 de julio, de acreditación, concierto social y gestión delegada en la Red de Servicios Sociales de Atención Pública.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "«2.3 No pueden solicitar la ayuda las entidades que describe el artículo 2.1 que prestan servicios al sistema público de servicios sociales de Cataluña mediante contratos, convenios o conciertos, ni las que lo hacen mediante subvenciones cuando han sido objeto de algún tipo de compensación o que pueden tener derecho a esta.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "«4.1 Esta ayuda se otorga en un pago único y el criterio de otorgamiento de las ayudas será la presentación dentro del plazo de la solicitud, que es de siete días naturales desde el día siguiente al de la publicación en el DOGC de la Resolución de la convocatoria de esta ayuda, siempre que se cumplan los requisitos para ser beneficiario y de acuerdo con la disponibilidad de crédito. Si se agota la dotación presupuestaria, esta se ampliará de acuerdo con el artículo 6.4.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "«5.4 La presentación de las declaraciones responsables faculta a la Administración para verificar en cualquier momento la veracidad de los datos declarados. La inexactitud o falsedad de las declaraciones responsables puede determinar la exclusión de la persona solicitante de la convocatoria, y ser causa de revocación, sin perjuicio de las responsabilidades penales, civiles o administrativas de cualquier tipo en que haya podido incurrir.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "«6.2 El importe de la ayuda, que es un importe fijo de pago único, es de 5.000 euros para las entidades que describe el artículo 2.1 y de 20.000 euros para las entidades que describe el artículo 2.2.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "«7.2 La Subdirección General de Economía Social, Tercer Sector y las Cooperativas es el órgano instructor de esta convocatoria, con la colaboración de la Dirección General de Relaciones Laborales, Trabajo Autónomo y Seguridad y Salud Laboral, y del Servicio Público de Empleo de Cataluña, y la persona titular de la Dirección General de Economía Social, el Tercer Sector y las Cooperativas es quien debe resolver la convocatoria, de conformidad con lo que prevé el artículo 4.1.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "47/2020",
+        "39/2020",
+        "42/2020"
+      ]
+    },
+    "BOE-A-2021-464": {
+      "idBoe": "BOE-A-2021-464",
+      "titulo": "Ley 17/2020, de 22 de diciembre, de modificación de la Ley 5/2008, del derecho de las mujeres a erradicar la violencia machista.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201222",
+      "fechaPublicacion": "20210113",
+      "fechaActualizacionBoe": "20251220T143852Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2020/12/22/17",
+      "indiceScript": "leyes/BOE-A-2021-464/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del artículo 2 de la Ley 5/2008.",
+          "nota": "«2. Las referencias a las mujeres incluidas en la presente ley se entiende que incluyen a las niñas y las adolescentes, y, por lo tanto, también a las mujeres, niñas y adolescentes transgénero.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del artículo 3 de la Ley 5/2008.",
+          "nota": "b) Sensibilización: el conjunto de acciones educativas, pedagógicas y comunicativas encaminadas a generar cambios y modificaciones en el imaginario social que permitan avanzar hacia la erradicación de la violencia machista.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del artículo 4 de la Ley 5/2008.",
+          "nota": "«Artículo 4. Formas de violencia machista.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del artículo 5 de la Ley 5/2008.",
+          "nota": "«Artículo 5. Ámbitos de la violencia machista.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación del artículo 6 de la Ley 5/2008.",
+          "nota": "«Artículo 6. Finalidades.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación del artículo 7 de la Ley 5/2008.",
+          "nota": "«Artículo 7. Principios orientadores en las intervenciones de los poderes públicos.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Adición de un apartado al artículo 8 de la Ley 5/2008.",
+          "nota": "«5. La adecuación del abordaje de la violencia machista requiere un análisis cuantitativo y cualitativo previo. La obligación en la obtención de datos estadísticos oficiales para la elaboración y evaluación de las políticas públicas sobre violencia machista debe llevarse a cabo dentro del marco de la legislación catalana en materia de estadística, especialmente en cuanto a la regulación del secreto estadístico, en los términos establecidos por la normativa catalana de estadística, la normativa en materia de protección de datos de carácter personal y demás normativa de aplicación, sin perjuicio de las funciones del Observatorio de la Igualdad de Género y del Centro de Estudios, Investigación y Capacitación sobre Violencia Machista.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Adición de un artículo, el 8 bis, a la Ley 5/2008.",
+          "nota": "«Artículo 8 bis. Investigación en violencia machista digital.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Adición de un artículo, el 8 ter, a la Ley 5/2008.",
+          "nota": "«Artículo 8 ter. Investigación y debate público sobre la violencia machista en la vida política.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Adición de un apartado al artículo 9 de la Ley 5/2008.",
+          "nota": "«6. Las administraciones de Cataluña competentes en materia de educación, comunicación, participación y derechos de la ciudadanía, el Consejo del Audiovisual de Cataluña y las demás administraciones de Cataluña deben incorporar recursos formativos y pedagógicos en ciudadanía digital, con el fin de proporcionar conocimientos técnicos, así como una educación en valores, que fomenten un uso responsable, constructivo, respetuoso y crítico de las tecnologías de la información y la comunicación para asegurar un tratamiento de las mujeres conforme a los principios y valores de la presente ley.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Adición de un apartado al artículo 12 de la Ley 5/2008.",
+          "nota": "«3. Para combatir la violencia machista es esencial incorporar la coeducación y la educación afectivo-sexual haciendo un abordaje explícito, transversal, riguroso y sistemático de la perspectiva de género desde la educación infantil hasta, como mínimo, la finalización de la educación obligatoria.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Adición de un apartado al artículo 15 de la Ley 5/2008.",
+          "nota": "«3. Debe garantizarse la formación con perspectiva de género del profesorado desde el inicio de su proceso formativo y debe hacerse extensiva a todos los miembros de la comunidad educativa.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación del artículo 17 de la Ley 5/2008.",
+          "nota": "«Artículo 17. Ámbito de la enseñanza universitaria.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación del artículo 19 de la Ley 5/2008.",
+          "nota": "«Artículo 19. Formación de profesionales.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación del artículo 29 de la Ley 5/2008.",
+          "nota": "«Artículo 29. Subvenciones a empresas.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Adición de un capítulo al título II de la Ley 5/2008.",
+          "nota": "Se declara su inconstitucionalidad y nulidad por Sentencia del TC 44/2024, de 12 de marzo de 2024. Ref. BOE-A-2024-8187",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Adición de cuatro apartados al artículo 31 de la Ley 5/2008.",
+          "nota": "«4. El abordaje de la violencia machista debe procurar eliminar los factores psicológicos, jurídicos, sociales, económicos y comunitarios que obstaculizan la formulación de la denuncia de violencia machista.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación del artículo 33 de la Ley 5/2008.",
+          "nota": "«f) El informe del Instituto Catalán de las Mujeres. Además, el Instituto Catalán de las Mujeres también debe hacer público de modo oficial, cada 31 de diciembre y 30 de junio, el número de mujeres que son víctimas de violencia machista y que deberían acceder al servicio de recuperación y reparación. Estos datos deben ser los acumulados desde la misma fecha del año anterior y son los que deben utilizarse para calcular el mínimo importe de la partida presupuestaria a que se refiere el apartado 2 bis de la disposición adicional primera.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modificación del artículo 46 de la Ley 5/2008.",
+          "nota": "«Artículo 46. Renta garantizada de ciudadanía, ayudas económicas y demás prestaciones.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificación del artículo 55 de la Ley 5/2008.",
+          "nota": "«1. El servicio de atención telefónica especializada es un servicio universal gratuito de orientación y asesoramiento inmediato que proporciona atención e información integrales sobre los recursos públicos y privados al alcance de todas las personas a las que es de aplicación la presente ley.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modificación del artículo 68 de la Ley 5/2008.",
+          "nota": "«Artículo 68. Mundo rural.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Modificación del artículo 69 de la Ley 5/2008.",
+          "nota": "«Artículo 69. Vejez.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificación del artículo 70 de la Ley 5/2008.",
+          "nota": "«Artículo 70. Mujeres transgénero y diversidad de género.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Adición de un artículo, el 76 bis, a la Ley 5/2008.",
+          "nota": "5. Las administraciones públicas de Cataluña deben elaborar un modelo de atención que tenga como finalidad establecer el marco de su actuación para garantizar que no se lleva a cabo la victimización secundaria de las mujeres. El modelo de atención debe desplegarse mediante un protocolo, que es el documento que recoge los aspectos técnicos y organizativos necesarios para su implantación. La reparación por los actos de violencia institucional comprende la anulación del acto, siempre que sea posible y no revictimice a la mujer, y la revisión de la práctica que dio lugar a la violencia institucional.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Adición de un artículo, el 76 ter, a la Ley 5/2008.",
+          "nota": "«Artículo 76 ter. Responsabilidad de las administraciones y de las instituciones políticas derivada de la violencia contra las mujeres en política.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "17/2020",
+        "5/2008"
+      ]
+    },
+    "BOE-A-2021-466": {
+      "idBoe": "BOE-A-2021-466",
+      "titulo": "Decreto-ley 43/2020, de 17 de noviembre, por el cual se habilita el Consejo Catalán del Deporte para el otorgamiento de ayudas extraordinarias y de emergencia para hacer frente a la suspensión de la apertura al público de las instalaciones y de los equipamientos deportivos en Cataluña, se crea el Fondo extraordinario adicional 2020 para los entes locales, y se modifica el Decreto-ley 41/2020, de 10 de noviembre, de medidas extraordinarias de carácter social en centros educativos y en el ámbito de la educación en el ocio y de las actividades extraescolares para hacer frente a la crisis sanitaria, económica y social generada por la COVID-19.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201117",
+      "fechaPublicacion": "20210113",
+      "fechaActualizacionBoe": "20251220T143852Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2020/11/17/43",
+      "indiceScript": "leyes/BOE-A-2021-466/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación del Fondo extraordinario adicional 2020 para los entes locales.",
+          "nota": "Ref. BOE-A-2021-466 (vigencia 2020-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Entes locales beneficiarios.",
+          "nota": "Ref. BOE-A-2021-466 (vigencia 2020-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Participación en el Fondo extraordinario adicional 2020 para los entes locales.",
+          "nota": "Ref. BOE-A-2021-466 (vigencia 2020-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Criterios de distribución del Fondo extraordinario adicional 2020 para los entes locales.",
+          "nota": "Ref. BOE-A-2021-466 (vigencia 2020-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Entrega de las participaciones en el Fondo.",
+          "nota": "Ref. BOE-A-2021-466 (vigencia 2020-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Habilitación en el Consejo Catalán del Deporte.",
+          "nota": "Ref. BOE-A-2021-466 (vigencia 2020-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Personas beneficiarias.",
+          "nota": "Ref. BOE-A-2021-466 (vigencia 2020-11-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "43/2020",
+        "41/2020"
+      ]
+    },
+    "BOE-A-2021-527": {
+      "idBoe": "BOE-A-2021-527",
+      "titulo": "Ley Foral 18/2020, de 16 de diciembre, sobre medidas a favor del arraigo empresarial y contra la deslocalización empresarial.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201216",
+      "fechaPublicacion": "20210114",
+      "fechaActualizacionBoe": "20251220T143851Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2020/12/16/18",
+      "indiceScript": "leyes/BOE-A-2021-527/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-527 (vigencia 2020-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2021-527 (vigencia 2020-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito objetivo de aplicación.",
+          "nota": "Ref. BOE-A-2021-527 (vigencia 2020-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Deslocalización empresarial.",
+          "nota": "Ref. BOE-A-2021-527 (vigencia 2020-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Compromiso empresarial.",
+          "nota": "Ref. BOE-A-2021-527 (vigencia 2020-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Declaración de la deslocalización empresarial.",
+          "nota": "Ref. BOE-A-2021-527 (vigencia 2020-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reintegro de la ayuda recibida.",
+          "nota": "Ref. BOE-A-2021-527 (vigencia 2020-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Conocimiento sobre el fenómeno de la deslocalización empresarial.",
+          "nota": "Ref. BOE-A-2021-527 (vigencia 2020-12-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2020"
+      ]
+    },
+    "BOE-A-2021-432": {
+      "idBoe": "BOE-A-2021-432",
+      "titulo": "Ley 5/2020, de 11 de diciembre, de régimen excepcional del Fondo Canario de Financiación Municipal para 2020 y de fomento de la participación ciudadana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201211",
+      "fechaPublicacion": "20210112",
+      "fechaActualizacionBoe": "20251220T143850Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201221",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2020/12/11/5",
+      "indiceScript": "leyes/BOE-A-2021-432/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
+          "titulo": "Artículo único. Régimen excepcional del Fondo Canario de Financiación Municipal de 2020.",
+          "nota": "Ref. BOE-A-2021-432 (vigencia 2020-12-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2020"
+      ]
+    },
+    "BOE-A-2021-462": {
+      "idBoe": "BOE-A-2021-462",
+      "titulo": "Ley 15/2020, de 22 de diciembre, de las áreas de promoción económica urbana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201222",
+      "fechaPublicacion": "20210113",
+      "fechaActualizacionBoe": "20251220T143850Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20210113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2020/12/22/15",
+      "indiceScript": "leyes/BOE-A-2021-462/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 41,
+      "totalBloques": 2,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 41,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Áreas de promoción económica urbana.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Entidades gestoras y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones de las entidades gestoras de las áreas de promoción económica urbana.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Iniciativa.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Proyecto de delimitación de un área de promoción económica urbana.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Determinación de la participación en el área de promoción económica urbana.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Estatutos de la entidad gestora.",
+          "nota": "Se modifica la letra g) por el art. 86.1 de la Ley 3/2023, de 16 de marzo. Ref. BOE-A-2023-10344",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Plan de actuación.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Procedimiento de delimitación de las áreas de promoción económica urbana.",
+          "nota": "Se modifica la letra b) del apartado 1 por el art. 86.2 de la Ley 3/2023, de 16 de marzo. Ref. BOE-A-2023-10344",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Aprobación definitiva de las áreas de promoción económica urbana y constitución de las entidades gestoras.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Convenio.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Prórroga del Convenio.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Procedimiento para la modificación del ámbito de las áreas de promoción económica urbana, de los estatutos de las entidades gestoras y de los planes de actuación; para la modificación o la prórroga de los Convenios, y para la extinción de las áreas.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Registro.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Procedimiento de inscripción.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Publicación.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Órganos.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Asamblea general.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funciones de la asamblea general.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen de acuerdos de la asamblea general.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. La presidencia.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. La secretaría.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. La gerencia.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Recursos económicos.",
+          "nota": "Ref. BOE-A-2021-462 (vigencia 2021-01-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2020"
+      ]
+    },
+    "BOE-A-2020-16969": {
+      "idBoe": "BOE-A-2020-16969",
+      "titulo": "Decreto-ley 38/2020, de 3 de noviembre, por el cual se adoptan medidas en el ámbito cultural para paliar los efectos de la crisis generada por la pandemia de la COVID-19.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201103",
+      "fechaPublicacion": "20201225",
+      "fechaActualizacionBoe": "20251220T114254Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201105",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2020/11/03/38",
+      "indiceScript": "leyes/BOE-A-2020-16969/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Subvenciones para compensar las pérdidas por cancelación de espectáculos y actividades culturales con motivo de la COVID-19.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Personas beneficiarias.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos y condiciones.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cuantía.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Pérdida de ingresos subvencionable.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Documentación que hay que presentar con la solicitud.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento de concesión.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Propuesta de concesión.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Resolución.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Pago.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Justificación.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Subvenciones para dar apoyo a la financiación de los gastos de funcionamiento de empresas y entidades culturales durante la situación de crisis sanitaria ocasionada por la COVID-19.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Personas beneficiarias.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos, condiciones e incompatibilidades.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Gastos subvencionables.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cuantía.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Documentación que hay que presentar con la solicitud.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimiento de concesión.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Propuesta de concesión y resolución.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Pago.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Justificación.",
+          "nota": "Ref. BOE-A-2020-16969 (vigencia 2020-11-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "38/2020"
+      ]
+    },
+    "BOE-A-2020-15838": {
+      "idBoe": "BOE-A-2020-15838",
+      "titulo": "Decreto-ley 36/2020, de 3 de noviembre, de medidas urgentes en el ámbito del impuesto sobre las estancias en establecimientos turísticos y del impuesto sobre la renta de las personas físicas.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201103",
+      "fechaPublicacion": "20201209",
+      "fechaActualizacionBoe": "20251220T114252Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201106",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2020/11/03/36",
+      "indiceScript": "leyes/BOE-A-2020-15838/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 2,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Tarifas y recargo.",
+          "nota": "«2. El recargo a que se refiere el artículo 34 bis que el Ayuntamiento de Barcelona apruebe antes del 1 de junio del 2021, en su caso, tendrá efectos a partir de esta fecha.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Deducción por obligación de presentar la declaración del impuesto sobre la renta de las personas físicas en razón de tener más de un pagador.",
+          "nota": "Se deroga por la disposición derogatoria.21 del Decreto Legislativo 1/2024, de 12 de marzo. Ref. BOE-A-2024-6951#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "36/2020"
+      ]
+    },
+    "BOE-A-2020-16420": {
+      "idBoe": "BOE-A-2020-16420",
+      "titulo": "Ley 4/2020, de 26 de noviembre, de medidas extraordinarias de carácter económico, financieras, fiscal y administrativas para afrontar la crisis provocada por el COVID-19.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201126",
+      "fechaPublicacion": "20201218",
+      "fechaActualizacionBoe": "20251220T114250Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201204",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2020/11/26/4",
+      "indiceScript": "leyes/BOE-A-2020-16420/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas para el sostenimiento del empleo y apoyo social.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tramitación de emergencia.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Garantías.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Suspensión de la tramitación de procedimientos de contratación.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tramitación por procedimiento de urgencia.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comprobación material de la inversión.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Normas especiales de autorización de gastos en materia de ayudas y subvenciones.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Habilitación al Gobierno para la autorización de pagos anticipados de carácter extrapresupuestarios.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medidas para la mejora de la gestión de ayudas y subvenciones derivadas de la crisis sanitaria ocasionada por el COVID-19.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas extraordinarias de carácter presupuestario.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Endeudamiento a corto plazo.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Medidas específicas en materia de endeudamiento y avales para empresa pública Gestión de Servicios para la Salud y Seguridad en Canarias, SA.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Inversión y justificación de fondos europeos.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medidas en materia de suspensión de plazos administrativos.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Tramitación de procedimientos con motivo de la crisis sanitaria.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Medidas en materia de prevención de riesgos laborales.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Medidas en materia de telecomunicaciones, tecnologías de la información y de las comunicaciones e informática.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medidas extraordinarias de movilidad de los empleados públicos.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Medidas extraordinarias en materia de gestión de las bolsas de trabajo de personal funcionario y laboral de administración general.",
+          "nota": "Redactado conforme a la corrección de errores publicada en el BOC núm. 30, de 12 de febrero de 2021. Ref. BOC-j-2021-90059",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Reincorporación del personal de administración general con dispensa por realización de funciones sindicales.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Suspensión temporal de la amortización de anticipos reintegrables al personal al servicio del sector público con presupuesto limitativo y al personal docente no universitario.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Prestación del servicio en la modalidad no presencial mediante la fórmula del teletrabajo.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Cuotas fijas de la tasa fiscal sobre los juegos de suerte, envite o azar correspondiente a máquinas o aparatos automáticos.",
+          "nota": "Ref. BOE-A-2020-16420 (vigencia 2020-12-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2020"
+      ]
+    },
+    "BOE-A-2020-15880": {
+      "idBoe": "BOE-A-2020-15880",
+      "titulo": "Ley 8/2020, de 11 de noviembre, de Garantía de Derechos de las Personas Lesbianas, Gais, Trans, Transgénero, Bisexuales e Intersexuales y No Discriminación por Razón de Orientación Sexual e Identidad de Género.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201111",
+      "fechaPublicacion": "20201210",
+      "fechaActualizacionBoe": "20251220T114249Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201209",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2020/11/11/8",
+      "indiceScript": "leyes/BOE-A-2020-15880/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 50,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 50,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Conceptos.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El derecho a la igualdad de trato y no discriminación por razón de la pertenencia al colectivo LGTBI.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios orientadores de la actuación de los poderes públicos.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medidas de acción positiva.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reconocimiento y apoyo institucional.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órgano coordinador de las políticas LGTBI.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Consejo LGTBI.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas de investigación y formación.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medidas en el ámbito familiar.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas de prevención de la violencia en el ámbito familiar.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actuaciones en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Planes y contenidos educativos.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medidas contra el acoso escolar.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Universidades.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derechos específicos de las personas trans menores en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Principio general.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Asistencia sanitaria a través del Sistema Sanitario Público de Cantabria.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Líneas de actuación en materia sanitaria.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Atención a personas trans.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Atención sanitaria de personas trans menores.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Atención a personas intersexuales.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Medidas de prevención y atención, apoyo y protección de las víctimas.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Protección de la infancia y adolescencia.",
+          "nota": "Ref. BOE-A-2020-15880 (vigencia 2020-12-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2020"
+      ]
+    },
+    "BOE-A-2020-14545": {
+      "idBoe": "BOE-A-2020-14545",
+      "titulo": "Ley 3/2020, de 27 de octubre, de medidas urgentes de carácter social dirigidas a las personas en situación de vulnerabilidad como consecuencia de la crisis sanitaria ocasionada por el COVID-19 y de modificación de la Ley 16/2019, de 2 de mayo, de servicios sociales de Canarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201027",
+      "fechaPublicacion": "20201120",
+      "fechaActualizacionBoe": "20251220T114245Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201104",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2020/10/27/3",
+      "indiceScript": "leyes/BOE-A-2020-14545/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Incompatibilidad.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personas beneficiarias.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de las personas beneficiarias.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones de las personas solicitantes y beneficiarias.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Importe del ingreso canario de emergencia (ICE).",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Duración.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Inicio del procedimiento, forma y plazo de presentación de solicitudes.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comprobación de los requisitos.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Resolución, notificación y pago.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tramitación de solicitudes de la prestación canaria de inserción (PCI) durante el estado de alarma.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Verificación extraordinaria.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Renovación de la prestación canaria de inserción (PCI).",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Actualización de las cuantías de la ayuda económica básica de la prestación canaria de inserción (PCI).",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. De la cobertura presupuestaria.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Exoneración del pago de la renta de viviendas protegidas.",
+          "nota": "Ref. BOE-A-2020-14545 (vigencia 2020-11-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "3/2020",
+        "16/2019"
+      ]
+    },
+    "BOE-A-2020-14051": {
+      "idBoe": "BOE-A-2020-14051",
+      "titulo": "Ley 3/2020, de 29 de octubre, del sistema de préstamo de los libros de texto de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201029",
+      "fechaPublicacion": "20201112",
+      "fechaActualizacionBoe": "20251220T114243Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201105",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2020/10/29/3",
+      "indiceScript": "leyes/BOE-A-2020-14051/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2020-14051 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sistema de préstamo y banco de libros. Finalidad y principios inspiradores.",
+          "nota": "Ref. BOE-A-2020-14051 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de libros de texto y material escolar.",
+          "nota": "Ref. BOE-A-2020-14051 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Elección y vigencia de los libros de texto.",
+          "nota": "Ref. BOE-A-2020-14051 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen de propiedad y uso.",
+          "nota": "Ref. BOE-A-2020-14051 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5-bis",
+          "titulo": "Artículo 5 Bis. Bono-Libro/Cheque-Libro.",
+          "nota": "Ref. BOE-A-2020-14051 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5-ter",
+          "titulo": "Artículo 5 Ter. Órgano de instrucción y evaluación de solicitudes.",
+          "nota": "Ref. BOE-A-2020-14051 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Voluntariedad del sistema de préstamo.",
+          "nota": "Ref. BOE-A-2020-14051 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Seguimiento del sistema de préstamo.",
+          "nota": "Ref. BOE-A-2020-14051 (vigencia 2020-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Financiación.",
+          "nota": "Ref. BOE-A-2020-14051 (vigencia 2020-11-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2020"
+      ]
+    },
+    "BOE-A-2020-12883": {
+      "idBoe": "BOE-A-2020-12883",
+      "titulo": "Ley 13/2020, de 13 de octubre, de restablecimiento del complemento de productividad variable del personal estatutario del Instituto Catalán de la Salud y del personal del sistema sanitario integral de utilización pública de Cataluña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201013",
+      "fechaPublicacion": "20201024",
+      "fechaActualizacionBoe": "20251220T114242Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201016",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2020/10/13/13",
+      "indiceScript": "leyes/BOE-A-2020-12883/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-12883 (vigencia 2020-10-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Destinatarios y momento de la percepción.",
+          "nota": "Redactado conforme a la corrección de errores pubicada en el DOGC núm. 8269, de 12 de noviembre de 2020. Ref. BOE-A-2020-14694",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2020"
+      ]
+    },
+    "BOE-A-2020-12884": {
+      "idBoe": "BOE-A-2020-12884",
+      "titulo": "Decreto-ley 31/2020, de 8 de septiembre, por el que se modifica el Decreto Legislativo 1/2000, de 31 de julio, por el que se aprueba el Texto único de la Ley del deporte, y se establecen medidas de funcionamiento de los órganos de gobierno de las entidades deportivas de Cataluña.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200908",
+      "fechaPublicacion": "20201024",
+      "fechaActualizacionBoe": "20251220T114242Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200910",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2020/09/08/31",
+      "indiceScript": "leyes/BOE-A-2020-12884/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "a) Modificar los estatutos y reglamentos de la entidad.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "31/2020",
+        "1/2000"
+      ]
+    },
+    "BOE-A-2020-12899": {
+      "idBoe": "BOE-A-2020-12899",
+      "titulo": "Ley 7/2020, de 2 de octubre, de modificación de la Ley 3/2017, de 5 de abril, de Espectáculos Públicos y Actividades Recreativas de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20201002",
+      "fechaPublicacion": "20201026",
+      "fechaActualizacionBoe": "20251220T114242Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201002",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2020/10/02/7",
+      "indiceScript": "leyes/BOE-A-2020-12899/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del anexo de la Ley 3/2017 de 5 de abril, de espectáculos Públicos y Actividades Recreativas de Cantabria «Catálogo de espectáculos públicos, establecimientos públicos y actividades recreativas».",
+          "nota": "«A-2) Espectáculos teatrales, musicales y artísticos:",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del artículo apartado segundo del artículo 40 de la Ley 3/2017 de 5 de abril, de espectáculos públicos y actividades recreativas de Cantabria.",
+          "nota": "«2. Se establecen las siguientes limitaciones de acceso y permanencia en los establecimientos públicos e instalaciones portátiles o desmontables, donde se celebren espectáculos públicos y actividades recreativas, respecto de los menores de dieciocho años:",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del Decreto 91/2018, de 31 de octubre, por el que se establece el régimen de los horarios de los establecimientos públicos, instalaciones portátiles o desmontables destinados a espectáculos públicos y actividades recreativas.",
+          "nota": "«2. El horario general será el que se recoge en la siguiente tabla:",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "7/2020",
+        "3/2017"
+      ]
+    },
+    "BOE-A-2020-12361": {
+      "idBoe": "BOE-A-2020-12361",
+      "titulo": "Decreto-ley 29/2020, de 28 de julio, por el que se adoptan medidas presupuestarias en relación con el desarrollo de las actuaciones de atención social, ordenación y refuerzo de determinados servicios sociales de carácter residencial y de atención diurna contempladas en el Plan de contingencia para residencias, para hacer frente a los brotes de la pandemia generada por la COVID-19; por el que se mantiene la vigencia de preceptos en materia de infancia y adolescencia del Decreto-ley 11/2020, de 7 de abril, por el que se adoptan medidas económicas, sociales y administrativas para paliar los efectos de la pandemia generada por la COVID-19 y otras complementarias, y por el que se modifica el Decreto-ley 21/2020, de 2 de junio, de medidas urgentes de carácter económico, cultural y social, bajo el título de medidas de carácter social.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200728",
+      "fechaPublicacion": "20201016",
+      "fechaActualizacionBoe": "20251220T114241Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200730",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2020/07/28/29",
+      "indiceScript": "leyes/BOE-A-2020-12361/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 2,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Sistema de pago de los centros residenciales.",
+          "nota": "Se deroga por la disposición derogatoria.2 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Priorización de la prevención y protección de la población vulnerable frente a la COVID-19.",
+          "nota": "Ref. BOE-A-2020-12361 (vigencia 2020-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Incremento mensual para hacer frente a los costes adicionales generados en los servicios sociales de carácter residencial de la red de atención pública.",
+          "nota": "Se deroga por la disposición derogatoria.2 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Incremento mensual para hacer frente a los costes adicionales generados en los servicios sociales de hogar residencias para personas con discapacidades y hogar con apoyo u hogar residencias para personas con problemática social derivada de enfermedad mental de la red de atención pública.",
+          "nota": "Se deroga por la disposición derogatoria.2 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reserva de plazas libres de ocupación.",
+          "nota": "Se deroga por la disposición derogatoria.2 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Dispositivos de apoyo para el traslado de residentes.",
+          "nota": "Ref. BOE-A-2020-12361 (vigencia 2020-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incremento mensual para hacer frente a los costes adicionales generados en los servicios sociales de centros de día de personas mayores de la red de atención pública.",
+          "nota": "Se deroga por la disposición derogatoria.2 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incremento mensual para hacer frente a los costes adicionales en los servicios sociales de centro de día de terapia ocupacional y centro de atención especializada para personas con discapacidades de la red de atención pública.",
+          "nota": "Se deroga por la disposición derogatoria.2 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Incremento mensual para hacer frente a los costes adicionales a los servicios sociales de centro de día ocupacional de inserción (SOI) para personas con discapacidades de la red de atención pública.",
+          "nota": "Se deroga por la disposición derogatoria.2 del Decreto-ley 5/2022, de 17 de mayo. Ref. BOE-A-2022-10453",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Adecuación de espacios para actividades de atención diurna.",
+          "nota": "Ref. BOE-A-2020-12361 (vigencia 2020-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "«Artículo 3. Cuantía de la prestación.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "«Artículo 6.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "«8.2 Las personas susceptibles de ser beneficiarias de la prestación regulada en este Decreto-ley deben cumplimentar y presentar el formulario de solicitud normalizado. El plazo para presentar las solicitudes permanecerá abierto hasta el agotamiento de la dotación designada al efecto y, en todo caso, si la dotación designada no se ha agotado antes, hasta el 31 de agosto de 2020.»",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "29/2020",
+        "11/2020",
+        "21/2020"
+      ]
+    },
+    "BOE-A-2020-12900": {
+      "idBoe": "BOE-A-2020-12900",
+      "titulo": "Decreto-ley Foral 9/2020, de 16 de septiembre, por el que se establece el régimen sancionador por el incumplimiento de las medidas de prevención y contención sanitarias para afrontar la situación de crisis sanitaria ocasionada por COVID-19, en la Comunidad Foral de Navarra.",
+      "rango": "Decreto-ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200916",
+      "fechaPublicacion": "20201026",
+      "fechaActualizacionBoe": "20251220T114236Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200918",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/dlf/2020/09/16/9",
+      "indiceScript": "leyes/BOE-A-2020-12900/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y personas responsables.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actividad inspectora y de control.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Infracciones.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Infracciones leves.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Infracciones graves.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sanciones.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sanciones accesorias.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reducción de la sanción.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones inspectoras.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas provisionales.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Competencia sancionadora.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Prescripción.",
+          "nota": "Ref. BOE-A-2020-12900 (vigencia 2020-09-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2020"
+      ]
+    },
+    "BOE-A-2020-12901": {
+      "idBoe": "BOE-A-2020-12901",
+      "titulo": "Decreto-ley Foral 10/2020, de 16 de septiembre, por el que se aprueban medidas en materia de personal al servicio de la Administración de la Comunidad Foral de Navarra y sus organismos autónomos.",
+      "rango": "Decreto-ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200916",
+      "fechaPublicacion": "20201026",
+      "fechaActualizacionBoe": "20251220T114236Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200922",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/dlf/2020/09/16/10",
+      "indiceScript": "leyes/BOE-A-2020-12901/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Puesto de trabajo de Auxiliar Administrativo. Encuadramiento en el nivel/grupo C.",
+          "nota": "Ref. BOE-A-2020-12901 (vigencia 2020-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Personal Cuidador adscrito al Departamento de Educación. Reconversión como Especialista de Apoyo Educativo y encuadramiento en el nivel/grupo C.",
+          "nota": "Se modifica por la disposición adicional 16 de la Ley Foral 20/2020, de 29 de diciembre. Ref. BOE-A-2021-1354",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personal con puestos de trabajo de Servicios Generales y de Peón Auxiliar de Bombero. Incremento del complemento de puesto de trabajo.",
+          "nota": "Redactado conforme a la corrección de errores publicada en el BON núm. 217, de 24 de septiembre de 2020. Ref. BON-n-2020-90387",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Personal con puesto de trabajo de Celador. Asignación del complemento de destino.",
+          "nota": "Ref. BOE-A-2020-12901 (vigencia 2020-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Complemento de puesto directivo de Jefaturas de Sección, Negociado y unidades asimiladas.",
+          "nota": "Ref. BOE-A-2020-12901 (vigencia 2020-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Personal con puestos de trabajo de Educador Social, Trabajador Social y Psicomotricista. Incremento del complemento de puesto de trabajo.",
+          "nota": "Ref. BOE-A-2020-12901 (vigencia 2020-09-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2020"
+      ]
+    },
+    "BOE-A-2020-9592": {
+      "idBoe": "BOE-A-2020-9592",
+      "titulo": "Decreto-ley 9/2020, de 3 de julio, de medidas urgentes en los ámbitos de seguridad ferroviaria, de puertos de titularidad de la Generalitat y del taxi.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200703",
+      "fechaPublicacion": "20200813",
+      "fechaActualizacionBoe": "20251220T114234Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200708",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/dl/2020/07/03/9",
+      "indiceScript": "leyes/BOE-A-2020-9592/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Establecimiento de una deducción de carácter temporal para las tasas por uso y ocupación de espacios en los puertos de la Generalitat.",
+          "nota": "Se modifica el apartado 2 por la disposición final 2 del Decreto-ley 2/2022, de 22 de abril. Ref. DOGV-r-2022-90124",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Establecimiento de deducción en las tarifas G-2 «Buques» y G-3 «Pasajeros y mercancías».",
+          "nota": "Ref. BOE-A-2020-9592 (vigencia 2020-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Moratoria de la emisión de liquidaciones de tasas portuarias.",
+          "nota": "Ref. BOE-A-2020-9592 (vigencia 2020-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Beneficiarios.",
+          "nota": "Ref. BOE-A-2020-9592 (vigencia 2020-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Compatibilidad de las medidas.",
+          "nota": "Ref. BOE-A-2020-9592 (vigencia 2020-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 13/2017, de 8 de noviembre, de la Generalitat, del taxi de la Comunitat Valenciana.",
+          "nota": "«Disposición transitoria primera. De las personas físicas titulares de varias autorizaciones de taxi.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la Ley 7/2018, de 26 de marzo, de la Generalitat, de seguridad ferroviaria.",
+          "nota": "«Artículo 14. El Consejo Rector.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2020"
+      ]
+    },
+    "BOE-A-2020-9593": {
+      "idBoe": "BOE-A-2020-9593",
+      "titulo": "Decreto-ley 10/2020, de 24 de julio, de modificación de la Ley 17/2017, de 13 de diciembre, de coordinación de policías locales de la Comunitat Valenciana.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200724",
+      "fechaPublicacion": "20200813",
+      "fechaActualizacionBoe": "20251220T114234Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200726",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/dl/2020/07/24/10",
+      "indiceScript": "leyes/BOE-A-2020-9593/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del artículo 41 de la Ley 17/2017, de 13 de diciembre, de coordinación de policías locales de la Comunitat Valenciana.",
+          "nota": "«Artículo 41. Personal funcionario de carrera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la disposición transitoria séptima de la Ley 17/2017, de 13 de diciembre, de coordinación de policías locales de la Comunitat Valenciana.",
+          "nota": "«Disposición transitoria séptima. Medidas correctoras de la desigualdad de género en los cuerpos de policía local.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la disposición transitoria decimocuarta de la Ley 17/2017, de 13 de diciembre, de coordinación de policías locales de la Comunitat Valenciana.",
+          "nota": "«Disposición transitoria decimocuarta. Bolsas de empleo temporal existentes y bolsas autonómicas.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "10/2020",
+        "17/2017"
+      ]
+    },
+    "BOE-A-2020-9594": {
+      "idBoe": "BOE-A-2020-9594",
+      "titulo": "Decreto-ley 11/2020, de 24 de julio, de régimen sancionador específico contra los incumplimientos de las disposiciones reguladoras de les medidas de prevención ante la Covid-19.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200724",
+      "fechaPublicacion": "20200813",
+      "fechaActualizacionBoe": "20251220T114234Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200726",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/dl/2020/07/24/11",
+      "indiceScript": "leyes/BOE-A-2020-9594/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 3,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actividad inspectora y de control.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actas.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Infracciones.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Infracciones leves.",
+          "nota": "Se añaden los apartados 6 y 7 por el art. único.1 del Decreto-ley 16/2021, de 3 de diciembre de 2021. Ref. DOGV-r-2021-90419",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Infracciones graves.",
+          "nota": "Se añaden los apartado 10 y 11 por el art. único.2 del Decreto-ley 16/2021, de 3 de diciembre de 2021. Ref. DOGV-r-2021-90419",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Infracciones muy graves.",
+          "nota": "Se modifica el apartado 3 por el art. único.3 del Decreto-ley 11/2021, de 9 de julio. Ref. DOGV-r-2021-90274",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prescripción y caducidad.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sanciones.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Responsables.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Procedimiento.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Competencia para sancionar.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Prescripción de sanciones.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medidas provisionales durante la instrucción del procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2020-9594 (vigencia 2020-07-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2020"
+      ]
+    },
+    "BOE-A-2020-9448": {
+      "idBoe": "BOE-A-2020-9448",
+      "titulo": "Ley 1/2020, de 9 de julio, por la que se establecen medidas excepcionales para el ejercicio 2020 en determinados tributos gestionados por la Comunidad Autónoma de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200709",
+      "fechaPublicacion": "20200810",
+      "fechaActualizacionBoe": "20251220T114233Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200718",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2020/07/09/1",
+      "indiceScript": "leyes/BOE-A-2020-9448/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Medidas relativas a los Tributos sobre el Juego en el ejercicio 2020.",
+          "nota": "Ref. BOE-A-2020-9448 (vigencia 2020-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Medidas relativas al Impuesto Medioambiental sobre las grandes áreas de venta en el ejercicio 2020.",
+          "nota": "Ref. BOE-A-2020-9448 (vigencia 2020-07-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2020"
+      ]
+    },
+    "BOE-A-2020-13914": {
+      "idBoe": "BOE-A-2020-13914",
+      "titulo": "Decreto-ley 33/2020, de 30 de septiembre, de medidas urgentes en el ámbito del impuesto sobre las emisiones de dióxido de carbono de los vehículos de tracción mecánica y del impuesto sobre las estancias en establecimientos turísticos, y en el ámbito presupuestario y administrativo.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200930",
+      "fechaPublicacion": "20201110",
+      "fechaActualizacionBoe": "20251220T114232Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20201001",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2020/09/30/33",
+      "indiceScript": "leyes/BOE-A-2020-13914/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ejercicio 2020.",
+          "nota": "Ref. BOE-A-2020-13914 (vigencia 2020-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 16/2017, de 1 de agosto, del cambio climático, con respecto al impuesto sobre las emisiones de dióxido de carbono de los vehículos de tracción mecánica.",
+          "nota": "c) Su estado de mantenimiento es correcto desde un punto de vista histórico, se mantiene en su estado original y no se han modificado de forma sustancial las características técnicas de sus componentes principales.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aplazamiento y fraccionamiento.",
+          "nota": "Ref. BOE-A-2020-13914 (vigencia 2020-10-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "33/2020"
+      ]
+    },
+    "BOE-A-2020-12769": {
+      "idBoe": "BOE-A-2020-12769",
+      "titulo": "Ley 4/2020, de 10 de julio, de Fomento y Coordinación del Sistema de Investigación, Desarrollo e Innovación de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200710",
+      "fechaPublicacion": "20201023",
+      "fechaActualizacionBoe": "20251220T114229Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200809",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2020/07/10/4",
+      "indiceScript": "leyes/BOE-A-2020-12769/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y fines.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos generales.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios informadores.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La ciencia, la tecnología y la innovación al servicio de los ciudadanos.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La senda social del sistema regional de I+D+i.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Enfoque de género.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cooperación al desarrollo.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Composición del sistema de I+D+i de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Órganos competentes.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Consejería competente en investigación, desarrollo e innovación.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Comisión Regional de Ciencia y Tecnología.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Consejo Asesor de la Ciencia, la Tecnología y la Innovación de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Agentes del sistema de I+D+i de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Registro de los agentes del sistema de I+D+i de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Evaluación del sistema de I+D+i de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Concepto.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Objetivos.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Aprobación, vigencia y prórroga del Plan Regional de Investigación Científica, Desarrollo Tecnológico e Innovación.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Contenido básico del Plan Regional de Investigación Científica, Desarrollo Tecnológico e Innovación.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Financiación y gestión.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Marco regulador.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Recursos humanos del sistema de I+D+i de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Fomento de la I+D+i.",
+          "nota": "Ref. BOE-A-2020-12769 (vigencia 2020-08-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2020"
+      ]
+    },
+    "BOE-A-2020-12770": {
+      "idBoe": "BOE-A-2020-12770",
+      "titulo": "Ley 5/2020, de 24 de julio, de Medidas Urgentes para la Declaración de Proyectos Prioritarios en Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200724",
+      "fechaPublicacion": "20201023",
+      "fechaActualizacionBoe": "20251220T114229Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200801",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2020/07/24/5",
+      "indiceScript": "leyes/BOE-A-2020-12770/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Unidad de Acompañamiento Empresarial.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definición.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos.",
+          "nota": "Se modifica por el art. 20 de la Ley 1/2024, de 15 de marzo. Ref. BOE-A-2024-10149",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solicitudes de declaración de proyecto prioritario.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incoación del procedimiento.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Evaluación de los proyectos de inversión.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Valoración de los proyectos.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Declaración de proyecto prioritario.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tramitación administrativa preferente.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Reducción de los plazos administrativos.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Declaración de Utilidad Pública o interés social.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Complementariedad con otras ayudas.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Valoración de los proyectos prioritarios.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Financiación preferente.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Implantación en suelo rústico.",
+          "nota": "Se modifica por el art. 2 de la Ley 1/2021, de 12 de febrero. Ref. BOE-A-2021-6468",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Planes y proyectos de singular interés.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Seguimiento y coordinación de los proyectos prioritarios.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Cooperación interadministrativa con las entidades locales.",
+          "nota": "Ref. BOE-A-2020-12770 (vigencia 2020-08-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2020"
+      ]
+    },
+    "BOE-A-2020-11363": {
+      "idBoe": "BOE-A-2020-11363",
+      "titulo": "Ley 11/2020, de 18 de septiembre, de medidas urgentes en materia de contención de rentas en los contratos de arrendamiento de vivienda y de modificación de la Ley 18/2007, de la Ley 24/2015 y de la Ley 4/2016, relativas a la protección del derecho a la vivienda.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200918",
+      "fechaPublicacion": "20200929",
+      "fechaActualizacionBoe": "20251220T114227Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200922",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2020/09/18/11",
+      "indiceScript": "leyes/BOE-A-2020-11363/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 3,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de este artículo, con los efectos previstos en el fundamento jurídico 8, por Sentencia del TC 37/2022, de 10 de marzo. Ref. BOE-A-2022-5807",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Requisitos para la declaración de áreas con mercado de vivienda tenso.",
+          "nota": "Ref. BOE-A-2020-11363 (vigencia 2020-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Procedimiento para la declaración de áreas con mercado de vivienda tenso.",
+          "nota": "Ref. BOE-A-2020-11363 (vigencia 2020-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido de la declaración de áreas con mercado de vivienda tenso y período de vigencia.",
+          "nota": "Ref. BOE-A-2020-11363 (vigencia 2020-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Índice de referencia de precios de alquiler de viviendas.",
+          "nota": "Ref. BOE-A-2020-11363 (vigencia 2020-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Determinación de la renta inicial del alquiler.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de este artículo, con los efectos previstos en el fundamento jurídico 8, por Sentencia del TC 37/2022, de 10 de marzo. Ref. BOE-A-2022-5807",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Determinación del precio de referencia.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de este artículo, con los efectos previstos en el fundamento jurídico 8, por Sentencia del TC 37/2022, de 10 de marzo. Ref. BOE-A-2022-5807",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actualización de la renta.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de este artículo, con los efectos previstos en el fundamento jurídico 8, por Sentencia del TC 37/2022, de 10 de marzo. Ref. BOE-A-2022-5807",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Gastos generales y de servicios individuales.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de este artículo, con los efectos previstos en el fundamento jurídico 8, por Sentencia del TC 37/2022, de 10 de marzo. Ref. BOE-A-2022-5807 y del apartado 3, en la redacción dada por el Decreto-ley 50/2020, de 9 de diciembre, por Sentencia 118/2022, de 29 de septiembre. Ref. BOE-A-2022-17974",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Arrendamiento de viviendas nuevas o rehabilitadas.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de este artículo, con los efectos previstos en el fundamento jurídico 8, por Sentencia del TC 37/2022, de 10 de marzo. Ref. BOE-A-2022-5807",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obras de mejora.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de este artículo, con los efectos previstos en el fundamento jurídico 8, por Sentencia del TC 37/2022, de 10 de marzo. Ref. BOE-A-2022-5807",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Reembolso de cantidades percibidas en exceso.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de este artículo, con los efectos previstos en el fundamento jurídico 8, por Sentencia del TC 37/2022, de 10 de marzo. Ref. BOE-A-2022-5807",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Deber de informar sobre el régimen de contención de rentas en las ofertas de arrendamiento de viviendas en áreas con mercado de vivienda tenso.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de este artículo, con los efectos previstos en el fundamento jurídico 8, por Sentencia del TC 37/2022, de 10 de marzo. Ref. BOE-A-2022-5807",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen de control y régimen sancionador de aplicación.",
+          "nota": "Se declara la inconstitucionalidad y nulidad por Sentencia del TC 57/2022, de 7 de abril. Ref. BOE-A-2022-7781",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación del artículo 124 de la Ley 18/2007.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de este artículo, con los efectos previstos en el fundamento jurídico 8, por Sentencia del TC 37/2022, de 10 de marzo. Ref. BOE-A-2022-5807",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación del artículo 125 de la Ley 18/2007.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad del apartado 2, con los efectos previstos en el fundamento jurídico 8, por Sentencia del TC 37/2022, de 10 de marzo. Ref. BOE-A-2022-5807",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación del artículo 5 de la Ley 24/2015.",
+          "nota": "Se declara la inconstitucionalidad y nulidad por Sentencia del TC 57/2022, de 7 de abril. Ref. BOE-A-2022-7781",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación del artículo 16 de la Ley 4/2016.",
+          "nota": "Se declara la inconstitucionalidad y nulidad por Sentencia del TC 57/2022, de 7 de abril. Ref. BOE-A-2022-7781",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derogación de la disposición final sexta de la Ley 4/2016.",
+          "nota": "Redactado conforme a la corrección de erratas publicada en DOGC núm. 8510, de 27 de septiembre de 2021. Ref. BOE-A-2021-16061",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "11/2020",
+        "18/2007",
+        "24/2015",
+        "4/2016"
+      ]
+    },
+    "BOE-A-2020-11364": {
+      "idBoe": "BOE-A-2020-11364",
+      "titulo": "Decreto-ley Foral 8/2020, de 17 de agosto, por el que se aprueban en la Comunidad Foral de Navarra medidas extraordinarias para responder ante la situación de especial riesgo derivada del incremento de casos positivos por COVID-19.",
+      "rango": "Decreto-ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200817",
+      "fechaPublicacion": "20200929",
+      "fechaActualizacionBoe": "20251220T114227Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200818",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/dlf/2020/08/17/8",
+      "indiceScript": "leyes/BOE-A-2020-11364/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-11364 (vigencia 2020-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Cierre y limitaciones de determinados establecimientos dedicados al ocio nocturno.",
+          "nota": "Ref. BOE-A-2020-11364 (vigencia 2020-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Limitación del horario de cierre de los establecimientos con actividad de bar, cafetería, restaurantes y terrazas.",
+          "nota": "Ref. BOE-A-2020-11364 (vigencia 2020-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Establecimientos de salones recreativos, cibercentros, salas de bingo, salones de juego, y salones deportivos.",
+          "nota": "Ref. BOE-A-2020-11364 (vigencia 2020-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Limitación de la actividad de sociedades gastronómicas y peñas.",
+          "nota": "Ref. BOE-A-2020-11364 (vigencia 2020-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consumo de alcohol no autorizado en vía pública.",
+          "nota": "Ref. BOE-A-2020-11364 (vigencia 2020-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Realización de pruebas diagnósticas PCR en centros sociosanitarios de carácter residencial.",
+          "nota": "Ref. BOE-A-2020-11364 (vigencia 2020-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Visitas y salidas de las personas residentes en los centros sociosanitarios de carácter residencial.",
+          "nota": "Ref. BOE-A-2020-11364 (vigencia 2020-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Autorización de eventos multitudinarios.",
+          "nota": "Ref. BOE-A-2020-11364 (vigencia 2020-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cribados con PCR en grupos específicos.",
+          "nota": "Ref. BOE-A-2020-11364 (vigencia 2020-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consumo de tabaco y asimilados.",
+          "nota": "Ref. BOE-A-2020-11364 (vigencia 2020-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Horas extraordinarias.",
+          "nota": "Véase, sobre el personal al que le resulta de aplicación este precepto, la disposición adicional 3 de la Ley Foral 14/2020, de 1 de septiembre. Ref. BOE-A-2020-10783",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2020"
+      ]
+    },
+    "BOE-A-2020-10783": {
+      "idBoe": "BOE-A-2020-10783",
+      "titulo": "Ley Foral 14/2020, de 1 de septiembre, por la que se aprueban medidas extraordinarias para hacer frente a la crisis sanitaria del coronavirus (COVID-19), una vez superada la fase 3 del Plan para la transición hacia una nueva normalidad.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200901",
+      "fechaPublicacion": "20200917",
+      "fechaActualizacionBoe": "20251220T114226Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200907",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2020/09/01/14",
+      "indiceScript": "leyes/BOE-A-2020-10783/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-10783 (vigencia 2020-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Condiciones laborales básicas del profesorado de la enseñanza pública y concertada de Navarra.",
+          "nota": "Ref. BOE-A-2020-10783 (vigencia 2020-09-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2020"
+      ]
+    },
+    "BOE-A-2020-9903": {
+      "idBoe": "BOE-A-2020-9903",
+      "titulo": "Ley 5/2020, de 15 de julio, Reguladora del Fondo de Cooperación Municipal de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200715",
+      "fechaPublicacion": "20200821",
+      "fechaActualizacionBoe": "20251220T114225Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200725",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2020/07/15/5",
+      "indiceScript": "leyes/BOE-A-2020-9903/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2020-9903 (vigencia 2020-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza.",
+          "nota": "Ref. BOE-A-2020-9903 (vigencia 2020-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Destinatarios.",
+          "nota": "Ref. BOE-A-2020-9903 (vigencia 2020-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Dotación.",
+          "nota": "Ref. BOE-A-2020-9903 (vigencia 2020-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Distribución.",
+          "nota": "Ref. BOE-A-2020-9903 (vigencia 2020-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sistema de asignación fija.",
+          "nota": "Ref. BOE-A-2020-9903 (vigencia 2020-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sistema de asignación variable.",
+          "nota": "Ref. BOE-A-2020-9903 (vigencia 2020-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Gestión.",
+          "nota": "Ref. BOE-A-2020-9903 (vigencia 2020-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cláusula de Garantía.",
+          "nota": "Ref. BOE-A-2020-9903 (vigencia 2020-07-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2020"
+      ]
+    },
+    "BOE-A-2020-9744": {
+      "idBoe": "BOE-A-2020-9744",
+      "titulo": "Decreto-ley 14/2020, de 22 de julio, de medidas para la activación de la demanda en la Comunidad Autónoma de Extremadura tras la crisis sanitaria.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200722",
+      "fechaPublicacion": "20200815",
+      "fechaActualizacionBoe": "20251220T114224Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200728",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/dl/2020/07/22/14",
+      "indiceScript": "leyes/BOE-A-2020-9744/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 42,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 42,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen comunitario de ayudas.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en el DOE núm. 144, de 27 de julio de 2020. Ref. BOE-A-2020-14209",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personas beneficiarias.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos para obtener la condición de beneficiario.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Gastos subvencionables e intensidad de la ayuda.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Activación de la demanda.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entidad colaboradora.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de concesión y financiación.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Compatibilidad de las subvenciones.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones de las personas beneficiarias.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Confidencialidad y protección de datos personales.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Información y publicidad.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Solicitud. Alta en la plataforma e inicio del procedimiento.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ordenación, instrucción y resolución de concesión.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Pago de la subvención.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Justificación de la subvención. Documentación.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obligaciones de la entidad colaboradora.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Deber de colaboración.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Inspecciones y otros actos de comprobación.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Pérdida del derecho al cobro y reintegro de la subvención.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Procedimiento de reintegro.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Requisitos específicos de las personas beneficiarias.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cuantía de la ayuda.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Activación de la demanda.",
+          "nota": "Ref. BOE-A-2020-9744 (vigencia 2020-07-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2020"
       ]
     }
   }

@@ -33301,6 +33301,150 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-50",
       "Artículo 50. Universidades públicas de Galicia."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-46",
+      "Artículo 46. Participación social."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos privados concurrentes en la acción "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-27",
+      "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-46",
+      "Artículo 46. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-48",
+      "Artículo 48. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-50",
+      "Artículo 50. Acuerdos de sujetos públicos no integrante"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-53",
+      "Artículo 53. Gallegas y gallegos del exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-55",
+      "Artículo 55. Desplazamiento al exterior de equipos de p"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-61",
+      "Artículo 61. Comercio en el mercado interior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-67",
+      "Artículo 67. Colaboración hacia el exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-72",
+      "Artículo 72. Cultura gallega en el exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-73",
+      "Artículo 73. Lengua gallega en el exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-75",
+      "Artículo 75. Proyección de la imagen internacional de G"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-77",
+      "Artículo 77. Defensa de los intereses del sector del ma"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-107",
+      "Artículo 107. Delegaciones y oficinas exteriores autonó"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-108",
+      "Artículo 108. Funciones de las delegaciones exteriores "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-109",
+      "Artículo 109. Establecimiento de oficinas autonómicas t"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-110",
+      "Artículo 110. Asiento de gallegos y gallegas en el exte"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-111",
+      "Artículo 111. Constitución de nuevas redes de gallegos "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-112",
+      "Artículo 112. Identificación de las empresas y profesio"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-113",
+      "Artículo 113. Registro de personas foráneas con interes"
     ]
   ],
   "gallegas": [
@@ -34059,6 +34203,150 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-59",
       "Artículo 59. Sostenibilidad económica y social del sect"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-15",
+      "Artículo 15. Acceso a la información y participación en"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title3",
+      "art-22",
+      "Artículo 22. Dotación y selección de personal de los ce"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos de la acción exterior gallega."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos privados concurrentes en la acción "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-16",
+      "Artículo 16. Participación de Galicia en la Estrategia "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title4",
+      "art-19",
+      "Artículo 19. Programas de acción exterior de las admini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title4",
+      "art-20",
+      "Artículo 20. Programa de acción exterior de las ciudade"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-28",
+      "Artículo 28. Observatorio de la Lusofonía Valentín Paz "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-36",
+      "Artículo 36. Comité Económico y Social Europeo."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-49",
+      "Artículo 49. Modelos de memorandos de entendimiento."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-50",
+      "Artículo 50. Acuerdos de sujetos públicos no integrante"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-53",
+      "Artículo 53. Gallegas y gallegos del exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-54",
+      "Artículo 54. Acción exterior en materia de retorno."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-56",
+      "Artículo 56. Formación del personal empleado público en"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-59",
+      "Artículo 59. Cooperación medioambiental exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-62",
+      "Artículo 62. Comercio exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-63",
+      "Artículo 63. Captación de inversiones productivas."
     ]
   ],
   "galleguidad": [
@@ -34079,6 +34367,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-108",
+      "Artículo 108. Funciones de las delegaciones exteriores "
     ]
   ],
   "gabinetes": [
@@ -38005,6 +38311,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "garantizaba": [
@@ -39817,6 +40135,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "gateway": [
@@ -40699,6 +41023,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "gav": [
@@ -42949,6 +43279,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "garantizandosele": [
@@ -44137,6 +44473,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-146",
       "Artículo 146. Cuotas."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "gasificar": [
@@ -44271,6 +44613,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-122",
       "Artículo 122. Modificación de la Orden 12/2023, de 17 d"
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y personas responsable"
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-5",
+      "Artículo 5. Limitación de la actividad de sociedades ga"
     ]
   ],
   "gastadores": [
@@ -45721,6 +46075,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-94",
       "Artículo 94. Naturaleza y protección de los bienes arqu"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-27",
+      "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
     ]
   ],
   "garantizasen": [
@@ -45761,6 +46133,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-64",
       "Artículo 64. Promoción de sistemas de valorización inte"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-11",
+      "Artículo 11. Tramitación de la Estrategia gallega de ac"
     ]
   ],
   "gallegoasturiano": [
@@ -45903,6 +46281,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "galaica": [
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
     ]
   ]
 };

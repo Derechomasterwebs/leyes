@@ -427,6 +427,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title7",
       "art-81",
       "Artículo 81. Delegación de tareas de control de figuras"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-60",
+      "Artículo 60. Entidades acreditadas, aprobación y ejecuc"
     ]
   ],
   "iet": [

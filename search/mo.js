@@ -5869,6 +5869,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-17",
       "Artículo 17. Atribuciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias de las entidades locales."
     ]
   ],
   "movimientos": [
@@ -33421,6 +33427,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-33",
       "Artículo 33. Adopción excepcional de medidas cautelares"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-14",
+      "Artículo 14. Racionalización de la intervención adminis"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-11",
+      "Artículo 11. Tramitación de solicitudes de la prestació"
     ]
   ],
   "monotono": [
@@ -39269,6 +39287,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Calendario y horario."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title5",
+      "art-11",
+      "Artículo 11. Medidas para la mejora de la gestión de ay"
     ]
   ],
   "montante": [
@@ -41903,6 +41927,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-11",
       "Artículo 11. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-114",
+      "Artículo 114. Extinción y reversión."
     ]
   ],
   "motivarlo": [
@@ -49749,6 +49779,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-164",
       "Artículo 164. Modificación de la Ley 10/1994 (Policía d"
+    ],
+    [
+      "BOE-A-2021-4242",
+      "title1",
+      "articulo-unico-adicion-de-una-nueva-disposicion-transitoria-",
+      "Artículo único. Adición de una nueva disposición transi"
     ]
   ],
   "modificarlos": [
@@ -50459,6 +50495,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Gestión de personas."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-81",
+      "Artículo 81. Objetivos de la política pública autonómic"
     ]
   ],
   "modifiquen": [
@@ -51807,6 +51849,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-3",
+      "Artículo 3. Ley Foral General Tributaria."
     ]
   ],
   "mobiliarios": [
@@ -56083,6 +56131,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-59",
       "Artículo 59. Los deberes de las niñas, niños y adolesce"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-13",
+      "Artículo 13. Información y publicidad."
     ]
   ],
   "montadas": [
@@ -63565,6 +63619,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-62",
       "Artículo 62. Cuantía de las licencias deportivas federa"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "motocicletas": [
@@ -65933,6 +65993,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-26",
+      "Artículo 26. Personas jóvenes."
     ]
   ],
   "monitor": [
@@ -66693,6 +66759,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "modernos": [
@@ -66785,6 +66857,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "modulara": [
@@ -67749,6 +67827,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-92",
       "Artículo 92. Protección de las vías de circulación."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-43",
+      "Artículo 43. Delimitación, alteración y mejora geométri"
     ]
   ],
   "morado": [
@@ -68293,6 +68377,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-19",
+      "Artículo 19. Modulación de los niveles de alerta por la"
     ]
   ],
   "motivaba": [
@@ -68795,6 +68885,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-52",
       "Artículo 52. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title8",
+      "art-23",
+      "Artículo 23. Suspensión temporal de la amortización de "
+    ],
+    [
+      "BOE-A-2020-9592",
+      "title1",
+      "art-3",
+      "Artículo 3. Moratoria de la emisión de liquidaciones de"
     ]
   ],
   "modulo": [
@@ -70825,6 +70927,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-46",
       "Artículo 46. Fomento de la acuicultura."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "moratorias": [
@@ -72463,6 +72571,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-45",
       "Artículo 45. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento, forma y plazo de "
     ]
   ],
   "morbilidad": [
@@ -75601,6 +75715,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-41",
       "Artículo 41. Responsabilidad, régimen económico y separ"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "modificaran": [
@@ -79857,6 +79977,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-49",
       "Artículo 49. Catálogo Colectivo del Patrimonio Bibliogr"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y funciones de los museos."
     ]
   ],
   "modulares": [
@@ -80791,6 +80917,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-43",
       "Artículo 43. Actuación administrativa automatizada."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "motivaria": [
@@ -80999,6 +81131,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Responsabilidad conjunta, por omisión o por"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-28",
+      "Artículo 28. Aplicación general de la fase 2 del proces"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-31",
+      "Artículo 31. Aplicación general de la fase 1 del proces"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-33",
+      "Artículo 33. Modulaciones en materia de transportes."
     ]
   ],
   "moralidad": [
@@ -85005,6 +85173,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22. Medidas aplicables en los distintos nivele"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-19",
+      "Artículo 19. Modulación de los niveles de alerta por la"
     ]
   ],
   "movilizada": [
@@ -86363,6 +86537,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-45",
       "Artículo 45. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento, forma y plazo de "
     ]
   ],
   "monomarental": [
@@ -86712,6 +86892,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
@@ -89133,6 +89319,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "monumentales": [
@@ -89557,6 +89749,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-20",
       "Artículo 20. Adquisiciones hereditarias."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-99",
+      "Artículo 99. Reglas generales para las adquisiciones a "
     ]
   ],
   "modelizando": [
@@ -97475,6 +97673,14 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "monos": [
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ]
 };

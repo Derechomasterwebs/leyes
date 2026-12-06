@@ -21219,6 +21219,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "documental": [
@@ -24137,6 +24143,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-122-3",
       "Artículo 122 quinto. Tarifa."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-2",
+      "Artículo 2. Jornadas y horarios de trabajo."
     ]
   ],
   "domingo": [
@@ -24409,6 +24421,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de semana."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "domiciliario": [
@@ -24951,6 +24975,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-49",
       "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
     ]
   ],
   "dotados": [
@@ -31883,6 +31943,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-42",
       "Artículo 42. Órganos consultivos."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title5",
+      "art-13",
+      "Artículo 13. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-23",
+      "Artículo 23. Competencias del Consell para autorizar mo"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-18",
+      "Artículo 18. Órganos."
     ]
   ],
   "documentar": [
@@ -34779,6 +34857,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "domiciliada": [
@@ -40261,6 +40351,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-34",
+      "Artículo 34. De la conservación, restauración y otras i"
     ]
   ],
   "documentada": [
@@ -41049,6 +41145,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-37",
       "Artículo 37. Presentación de contabilidad electoral."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-35",
+      "Artículo 35. Baja de bienes en la colección."
     ]
   ],
   "dolosa": [
@@ -41851,6 +41953,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-39",
       "Artículo 39. Educación universitaria."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-15",
+      "Artículo 15. Ordenación, instrucción y resolución de co"
     ]
   ],
   "documentarios": [
@@ -49745,6 +49853,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-36",
+      "Artículo 36. De la oferta de empleo público u otro inst"
     ]
   ],
   "doctoras": [
@@ -56587,6 +56701,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Importe de los créditos fiscales."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
     ]
   ],
   "dote": [
@@ -59909,6 +60029,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-30",
       "Artículo 30. Sistema de Información de Atención Tempran"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-9",
+      "Artículo 9. Estrategia gallega de acción exterior."
     ]
   ],
   "dops": [
@@ -60979,6 +61105,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-25",
       "Artículo 25. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "doras": [
@@ -62833,6 +62965,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de suelo urbanizable directam"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "domiciliaciones": [
@@ -67203,6 +67341,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de tramitación."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos y condiciones."
     ]
   ],
   "documentalistas": [
@@ -67537,6 +67681,14 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "doing": [
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-63",
+      "Artículo 63. Captación de inversiones productivas."
     ]
   ]
 };

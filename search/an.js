@@ -20581,6 +20581,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Anticipos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "animales": [
@@ -28995,6 +29001,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-54",
       "Artículo 54. El alojamiento en habitaciones de vivienda"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "anexos": [
@@ -48353,6 +48365,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-84",
       "Artículo 84. Cartera de servicios juveniles del Gobiern"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-94",
+      "Artículo 94. Financiación y control."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-34",
+      "Artículo 34. Confinamiento por ministerio de la ley."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-35",
+      "Artículo 35. Confinamiento por la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "analogo": [
@@ -49449,6 +49485,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-73",
       "Artículo 73. Prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-81",
+      "Artículo 81. Objetivos de la política pública autonómic"
     ]
   ],
   "anticipado": [
@@ -57373,6 +57415,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Delimitación y cartografía."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-23",
+      "Artículo 23. Inicio e instrucción del procedimiento."
     ]
   ],
   "anadido": [
@@ -61623,6 +61671,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-89",
       "Artículo 89. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del sistema de I+D+i de Castill"
     ]
   ],
   "anualizado": [
@@ -64227,6 +64281,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Políticas públicas de promoción."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-21",
+      "Artículo 21. Pérdida del derecho al cobro y reintegro d"
     ]
   ],
   "anomalo": [
@@ -64753,6 +64813,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-24",
       "Artículo 24. Tramitación de los expedientes de modifica"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title4",
+      "art-19",
+      "Artículo 19. Seguimiento y coordinación de los proyecto"
     ]
   ],
   "anadidos": [
@@ -65791,6 +65857,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-16",
       "Artículo 16. Sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-2",
+      "Artículo 2. Jornadas y horarios de trabajo."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "anatomia": [
@@ -67695,6 +67773,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-42",
       "Artículo 42. Procedimiento para la revisión de la carga"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-58",
+      "Artículo 58. Investigaciones analíticas de la calidad d"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-27",
+      "Artículo 27. Presupuesto."
     ]
   ],
   "angulo": [
@@ -71729,6 +71819,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
     ]
   ],
   "anuncie": [
@@ -72687,6 +72783,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "animacion": [
@@ -73349,6 +73457,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "anule": [
@@ -74433,6 +74547,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-33",
       "Artículo 33. Resolución."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "ancianidad": [
@@ -74959,6 +75085,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-66",
       "Artículo 66. Conectividad."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "analizando": [
@@ -75639,6 +75771,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-141",
       "Artículo 141. Creación y extinción de fundaciones del s"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
     ]
   ],
   "anticipen": [
@@ -78619,6 +78757,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Urgencia."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-63",
+      "Artículo 63. Régimen económico de las autorizaciones y "
     ]
   ],
   "ancianos": [
@@ -80475,6 +80619,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-42",
       "Artículo 42. Licencia de caza."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-25",
+      "Artículo 25. Premio por denuncia."
     ]
   ],
   "andamios": [
@@ -81265,6 +81415,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-48",
       "Artículo 48. Bajas por adjudicación de obras municipale"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-24",
+      "Artículo 24. Competencias de la Conselleria de Hacienda"
     ]
   ],
   "analiticos": [
@@ -84969,6 +85125,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-51",
       "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas básicas de la política de residuos d"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "analicen": [
@@ -85205,6 +85379,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. De la Comisión de Juegos de Castilla-La Ma"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-13",
+      "Artículo 13. Comisión Regional de Ciencia y Tecnología."
     ]
   ],
   "anticompetitivas": [
@@ -85565,6 +85745,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-46",
+      "Artículo 46. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-48",
+      "Artículo 48. Acuerdo internacional no normativo por ini"
     ]
   ],
   "analiticas": [
@@ -86203,6 +86395,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-129",
       "Artículo 129. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-56",
+      "Artículo 56. Instrumentos para la evaluación de la cali"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-58",
+      "Artículo 58. Investigaciones analíticas de la calidad d"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-60",
+      "Artículo 60. Entidades acreditadas, aprobación y ejecuc"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "anestesia": [
@@ -94481,6 +94703,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-25",
       "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen retributivo del personal laboral a"
     ]
   ],
   "antidroga": [
@@ -96365,6 +96593,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-30",
       "Artículo 30. De la dirección del Sistema de Archivo del"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anticipe": [
@@ -96403,6 +96637,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-116",
       "Artículo 116. Ocupación y expropiación de los terrenos "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-47",
+      "Artículo 47. Plan de infraestructuras de servicios soci"
     ]
   ],
   "anonimo": [
@@ -97921,6 +98161,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-45",
       "Artículo 45. Bienestar en el transporte."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "antiniebla": [
@@ -99565,6 +99811,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. De los sistemas de archivo públicos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-59",
+      "Artículo 59. Valoraciones de riesgos."
     ]
   ],
   "antiterrorista": [
@@ -100771,6 +101023,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "antigenica": [
@@ -102881,6 +103139,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas contra la discriminación en el tra"
     ]
   ],
   "androcentrismo": [
@@ -104551,6 +104815,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "andrade": [
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-28",
+      "Artículo 28. Observatorio de la Lusofonía Valentín Paz "
+    ]
+  ],
+  "anticiparan": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-45",
+      "Artículo 45. Del libramiento de las líneas de transfere"
+    ]
+  ],
+  "animen": [
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ]
 };

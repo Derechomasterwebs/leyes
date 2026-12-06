@@ -871,6 +871,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las entidades gestoras de las "
     ]
   ],
   "ilicitas": [
@@ -4513,6 +4519,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-28",
       "Artículo 28. Avocación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-37",
+      "Artículo 37. Tribunal de Justicia de la Unión Europea."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-34",
+      "Artículo 34. Infracciones."
     ]
   ],
   "ilimitada": [
@@ -9361,6 +9379,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-46",
       "Artículo 46. Derecho al honor, a la intimidad personal "
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-31",
+      "Artículo 31. Terminación del procedimiento y ejecución."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-32",
+      "Artículo 32. Indemnización de daños y perjuicios."
     ]
   ],
   "ilmo": [

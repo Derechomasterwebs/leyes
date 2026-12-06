@@ -17457,6 +17457,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-5",
       "Artículo 5. Actuaciones de repotenciación que no requie"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-46",
+      "Artículo 46. Las mutaciones demaniales subjetivas."
     ]
   ],
   "afiliados": [
@@ -21189,6 +21195,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias ejercidas por los ayuntamiento"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-40",
+      "Artículo 40. Afectaciones concurrentes y especiales."
     ]
   ],
   "afectarlo": [
@@ -23227,6 +23239,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
     ]
   ],
   "afirmada": [
@@ -26335,6 +26359,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-3",
       "Artículo 3. Deber de responsabilidad."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
     ]
   ],
   "afecciones": [
@@ -27443,6 +27479,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-103",
       "Artículo 103. Trabajo asalariado y trabajo societario."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-11",
+      "Artículo 11. Aprobación definitiva de las áreas de prom"
     ]
   ],
   "afirme": [
@@ -27663,6 +27705,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas para el cumplimiento de las obliga"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-94",
+      "Artículo 94. Órganos competentes."
     ]
   ],
   "afirmativas": [
@@ -27713,6 +27761,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-96",
       "Artículo 96. Apoyo a la identidad de género y a la dive"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "afianzamiento": [
@@ -29133,6 +29187,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito del servicio público de comunicación"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-39",
+      "Artículo 39. Fundamentos de la acción exterior gallega "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-113",
+      "Artículo 113. Registro de personas foráneas con interes"
     ]
   ],
   "afectivo": [
@@ -30029,6 +30095,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-50",
       "Artículo 50. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "afectivas": [
@@ -33107,6 +33179,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Otras entidades del Tercer Sector."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-13",
+      "Artículo 13. Personas beneficiarias."
     ]
   ],
   "afeitado": [

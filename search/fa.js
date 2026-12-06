@@ -36933,6 +36933,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Disposición común: principio de la «cadena "
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-38",
+      "Artículo 38. Principios inspiradores."
     ]
   ],
   "falsa": [
@@ -44879,6 +44885,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-98",
       "Artículo 98. Funciones de la Junta de Contratación Públ"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-18",
+      "Artículo 18. Órganos."
     ]
   ],
   "facilitarles": [
@@ -48045,6 +48057,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Comunicación de incidencias en el suministr"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-14",
+      "Artículo 14. Solicitud. Alta en la plataforma e inicio "
     ]
   ],
   "favoritismo": [
@@ -57571,6 +57589,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-21",
       "Artículo 21. Identificación y señalización de las ofici"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "fachada": [
@@ -70199,6 +70229,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Efectos de la demanda de transporte."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title3",
+      "art-8",
+      "Artículo 8. Comprobación material de la inversión."
     ]
   ],
   "facilitan": [
@@ -70645,6 +70681,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-15",
       "Artículo 15. Las bibliotecas de los centros públicos de"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-4",
+      "Artículo 4. Definición y funciones de las colecciones m"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "favorecen": [
@@ -72354,6 +72402,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
     ],
     [
       "BOE-A-2022-10044",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2021-2767",
       "title1",
       "art-5",
       "Artículo 5. Deber de colaboración."
@@ -77267,6 +77321,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-13",
       "Artículo 13. Atención libre de restricciones."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-87",
+      "Artículo 87. Procedimiento de adjudicación."
     ]
   ],
   "falso": [
@@ -78599,6 +78659,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-12",
       "Artículo 12. Exención del pago del canon del agua y del"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title6",
+      "art-53",
+      "Artículo 53. Canon de saneamiento."
     ]
   ],
   "facturados": [
@@ -81007,6 +81073,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-97",
       "Artículo 97. Plan individualizado de protección."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-117",
+      "Artículo 117. Adjudicación."
     ]
   ],
   "fabrique": [
@@ -81309,6 +81381,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-158",
       "Artículo 158. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title5",
+      "art-46",
+      "Artículo 46. Concepto y obligaciones."
     ]
   ],
   "farmaceutico": [
@@ -87295,6 +87373,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen especial de atribución temporal de"
     ]
   ],
   "facto": [
@@ -89939,6 +90023,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-145",
       "Artículo 145. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-26",
+      "Artículo 26. Liquidación y exacción de las cuotas."
     ]
   ],
   "falleciese": [
@@ -94117,6 +94207,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas de conectividad ecológica."
+    ]
+  ],
+  "facultandole": [
+    [
+      "BOE-A-2020-12770",
+      "title4",
+      "art-20",
+      "Artículo 20. Cooperación interadministrativa con las en"
     ]
   ]
 };

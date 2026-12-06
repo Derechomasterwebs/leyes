@@ -68,5 +68,19 @@ window.BOE_SEARCH_SHARDS["fd"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "fd14030301": [
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-36",
+      "Artículo 36. Financiación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-41",
+      "Artículo 41. Financiación."
+    ]
   ]
 };

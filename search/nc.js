@@ -545,6 +545,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title2",
       "art-8",
       "Artículo 8. Participación de las diputaciones provincia"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "nca": [
@@ -833,6 +839,20 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ]
+  ],
+  "ncov": [
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ]
 };

@@ -16833,6 +16833,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-9",
       "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title6",
+      "art-12",
+      "Artículo 12. Medidas extraordinarias de carácter presup"
     ]
   ],
   "amarillo": [
@@ -17731,6 +17737,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-51",
       "Artículo 51. Modificación."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "ampliarse": [
@@ -19711,6 +19723,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-18",
       "Artículo 18. Libertad de amortización."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-50",
+      "Artículo 50. De los avales."
     ]
   ],
   "ampliado": [
@@ -21441,6 +21459,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title6",
+      "art-12",
+      "Artículo 12. Medidas extraordinarias de carácter presup"
     ]
   ],
   "amortizaciones": [
@@ -25625,6 +25649,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-51",
+      "Artículo 51. Asunción por la Generalitat de la carga de"
     ]
   ],
   "amortizados": [
@@ -27189,6 +27219,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-32",
+      "Artículo 32. Consejo de la Unión Europea."
     ]
   ],
   "amortizado": [
@@ -28635,6 +28671,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-19",
       "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-63",
+      "Artículo 63. Procedimiento para la autorización de expl"
     ]
   ],
   "amenazados": [
@@ -29449,6 +29491,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-46",
       "Artículo 46. Señalización de la Red."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-28",
+      "Artículo 28. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-43",
+      "Artículo 43. Delimitación, alteración y mejora geométri"
     ]
   ],
   "amarres": [
@@ -30957,6 +31011,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Mapas de localización de restos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amparen": [
@@ -35949,6 +36009,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen retributivo del personal laboral a"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-25",
+      "Artículo 25. Fomento de la I+D+i."
     ]
   ],
   "amenace": [
@@ -36523,6 +36595,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-46",
+      "Artículo 46. Participación social."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-9",
+      "Artículo 9. Reuniones sociales."
     ]
   ],
   "amiotrofica": [
@@ -40585,6 +40669,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Entornos amigables y forma de comunicación."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "ambiguedades": [
@@ -42027,6 +42117,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-9",
       "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-45",
+      "Artículo 45. Reducción del desperdicio alimentario."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ],
   "amplificacion": [
@@ -42811,6 +42913,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-38",
       "Artículo 38. Tipo de gravamen aplicable a las escritura"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación del precio de referencia."
     ]
   ],
   "amonico": [
@@ -46979,6 +47087,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-64",
       "Artículo 64. Condiciones básicas de accesibilidad y no "
+    ]
+  ],
+  "aminorarla": [
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-89",
+      "Artículo 89. Concurrencia de sanciones y relaciones con"
     ]
   ]
 };

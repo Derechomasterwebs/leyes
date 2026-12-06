@@ -3777,6 +3777,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-4",
       "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "nauticas": [
@@ -4631,6 +4637,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-9592",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una deducción de carácte"
     ]
   ],
   "navegaciones": [
@@ -12669,6 +12681,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-27",
       "Artículo 27. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "naufragados": [
@@ -13501,6 +13519,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-28",
       "Artículo 28. Contenido."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-39",
+      "Artículo 39. Elementos fundamentales."
     ]
   ],
   "navegabilidad": [
@@ -24725,6 +24749,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la Universidad Interconti"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-26",
+      "Artículo 26. Liquidación y exacción de las cuotas."
     ]
   ],
   "navegado": [
@@ -25505,6 +25535,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-222",
       "Artículo 222. Cuotas."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-30",
+      "Artículo 30. Régimen normativo."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-31",
+      "Artículo 31. Definiciones relativas a las áreas en polí"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-34",
+      "Artículo 34. Superficie construida ponderada de las áre"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuotas."
     ]
   ],
   "nacidos": [
@@ -26305,6 +26359,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Derecho a recibir el programa de cribado ne"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "nacionalizado": [
@@ -27315,6 +27375,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-20",
       "Artículo 20. Principios de la capacidad jurídica y capa"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-36",
+      "Artículo 36. De la oferta de empleo público u otro inst"
     ]
   ],
   "narraran": [
@@ -29337,6 +29403,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-87",
       "Artículo 87. Condiciones de accesibilidad en el transpo"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-31",
+      "Artículo 31. Definiciones relativas a las áreas en polí"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-33",
+      "Artículo 33. Proyecto de delimitación de las áreas de p"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-34",
+      "Artículo 34. Superficie construida ponderada de las áre"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-35",
+      "Artículo 35. Iniciativa y aprobación del proyecto."
     ]
   ],
   "nazantini": [
@@ -30823,6 +30913,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "naufragada": [
@@ -31335,6 +31431,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "naoh": [
@@ -32707,6 +32809,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-24",
       "Artículo 24. Gestión y mantenimiento."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nacieron": [
@@ -32731,6 +32839,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "naya": [
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "navigatsionnaya": [
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

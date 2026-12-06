@@ -44661,6 +44661,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-12",
       "Artículo 12. Participación y asesoramiento."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-103",
+      "Artículo 103. Organizaciones sindicales."
     ]
   ],
   "trabajadoras": [
@@ -47115,6 +47121,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-40",
       "Artículo 40. Regularización de los elementos del impues"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-11",
+      "Artículo 11. Centros del Sistema gallego de centros mus"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-34",
+      "Artículo 34. De la conservación, restauración y otras i"
     ]
   ],
   "tratamiento": [
@@ -64553,6 +64577,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-65",
       "Artículo 65. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2021-4319",
+      "title1",
+      "articulo-unico-condiciones-de-acceso-a-los-establecimientos-",
+      "Artículo único. Condiciones de acceso a los establecimi"
     ]
   ],
   "transmitir": [
@@ -68591,6 +68621,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-72",
       "Artículo 72. Otros órganos de inspección."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "trimestre": [
@@ -72145,6 +72181,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-43",
       "Artículo 43. Sanciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
     ]
   ],
   "trabajasen": [
@@ -75773,6 +75815,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-151",
       "Artículo 151. Procedimiento de tramitación de los conve"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "transmisiones": [
@@ -84441,6 +84489,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-11",
+      "Artículo 11. Coordinación, colaboración y cooperación i"
     ]
   ],
   "transcripcion": [
@@ -98223,6 +98277,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-47",
       "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-37",
+      "Artículo 37. Tribunal de Justicia de la Unión Europea."
     ]
   ],
   "transfieran": [
@@ -98633,6 +98693,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "transitorias": [
@@ -101189,6 +101255,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-21",
+      "Artículo 21. Atención a personas trans."
     ]
   ],
   "transversalidad": [
@@ -102061,6 +102133,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-17",
       "Artículo 17. Plan de Infancia y Adolescencia de Andaluc"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios orientadores de la actuación de "
     ]
   ],
   "tramiten": [
@@ -104487,6 +104565,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-129",
       "Artículo 129. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "tributarios": [
@@ -110349,6 +110433,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones del personal funcionario al "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-28",
+      "Artículo 28. De los gastos del personal incluido en el "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios de la Ge"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones del personal al servicio de "
     ]
   ],
   "transferido": [
@@ -112965,6 +113067,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Mecanismos de cooperación interadministrat"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-59",
+      "Artículo 59. Cooperación medioambiental exterior."
     ]
   ],
   "transposicion": [
@@ -114525,6 +114633,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-37",
       "Artículo 37. Normas generales."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-46",
+      "Artículo 46. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-48",
+      "Artículo 48. Acuerdo internacional no normativo por ini"
     ]
   ],
   "traspasando": [
@@ -117299,6 +117419,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Gobernanza del enfoque institucional."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-41",
+      "Artículo 41. Participación a instancia gallega en deleg"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-42",
+      "Artículo 42. Participación gallega por invitación estat"
     ]
   ],
   "trayectorias": [
@@ -121081,6 +121213,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones del personal en régimen admi"
+    ],
+    [
+      "BOE-A-2021-3493",
+      "title1",
+      "art-1",
+      "Artículo 1. Aplazamiento excepcional de deudas tributar"
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-3",
+      "Artículo 3. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2021-432",
+      "title1",
+      "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
+      "Artículo único. Régimen excepcional del Fondo Canario d"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-14",
+      "Artículo 14. Actualización de las cuantías de la ayuda "
     ]
   ],
   "trasmitida": [
@@ -121595,6 +121751,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-84",
       "Artículo 84. Memoria del análisis de impacto normativo."
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-22",
+      "Artículo 22. Pago."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-18",
+      "Artículo 18. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-20",
+      "Artículo 20. Pago."
     ]
   ],
   "trazado": [
@@ -122919,6 +123099,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Transacción y arbitraje."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-11",
+      "Artículo 11. Limitaciones en cuanto a la disponibilidad"
     ]
   ],
   "traspasa": [
@@ -126277,6 +126463,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-36",
       "Artículo 36. Justificación del cumplimiento de la final"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-76",
+      "Artículo 76. Inspección."
     ]
   ],
   "transformados": [
@@ -127083,6 +127275,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-79",
       "Artículo 79. Desembarco."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "transportaron": [
@@ -127683,6 +127881,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-40",
       "Artículo 40. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "transformado": [
@@ -134139,6 +134343,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-31",
+      "Artículo 31. Traslados transfronterizos en la Unión Eur"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-59",
+      "Artículo 59. Cooperación medioambiental exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-61",
+      "Artículo 61. Comercio en el mercado interior."
     ]
   ],
   "transfronterizo": [
@@ -138555,6 +138777,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y funciones de los museos."
     ]
   ],
   "tramitadas": [
@@ -139205,6 +139433,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Procedimiento abreviado especial."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title5",
+      "art-11",
+      "Artículo 11. Medidas para la mejora de la gestión de ay"
     ]
   ],
   "transitos": [
@@ -140355,6 +140589,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de tramitación y concesión."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-65",
+      "Artículo 65. Documentación precisa para la solicitud de"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-66",
+      "Artículo 66. Documentación precisa para la solicitud de"
     ]
   ],
   "trabajando": [
@@ -141141,6 +141387,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tramitarlas": [
@@ -141535,6 +141787,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-75",
       "Artículo 75. Personal especializado."
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-2",
+      "Artículo 2. Comunicación de datos identificativos y de "
     ]
   ],
   "traducida": [
@@ -143511,6 +143769,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-108",
+      "Artículo 108. Funciones de las delegaciones exteriores "
     ]
   ],
   "transcribirse": [
@@ -144513,6 +144777,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-7",
       "Artículo 7. Conocimientos necesarios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
     ]
   ],
   "trienios": [
@@ -145957,6 +146227,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. Tratamiento de la documentación de la Comi"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-67",
+      "Artículo 67. Admisión a trámite de solicitudes de autor"
     ]
   ],
   "trienio": [
@@ -147449,6 +147725,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-41",
       "Artículo 41. Contratación de personal investigador de c"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios de la Ge"
     ]
   ],
   "trataran": [
@@ -148003,6 +148285,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-12",
+      "Artículo 12. Confidencialidad y protección de datos per"
     ]
   ],
   "traigan": [
@@ -148635,6 +148923,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-29",
       "Artículo 29. Publicidad y publicación en el «Boletín Of"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-18",
+      "Artículo 18. De los gastos plurianuales de carácter fin"
     ]
   ],
   "tranquilidad": [
@@ -152625,6 +152919,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-10",
       "Artículo 10. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title3",
+      "art-10",
+      "Artículo 10. Graduación de las sanciones."
     ]
   ],
   "transforman": [
@@ -154241,6 +154541,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-145",
       "Artículo 145. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-60",
+      "Artículo 60. Exigencia de las autorizaciones y concesio"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-61",
+      "Artículo 61. Autorizaciones: otorgamiento, transmisibil"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-62",
+      "Artículo 62. Concesiones: otorgamiento, formalización, "
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-65",
+      "Artículo 65. Contenido mínimo del acto de otorgamiento."
     ]
   ],
   "traspasen": [
@@ -154369,6 +154693,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-29",
       "Artículo 29. Recursos económicos."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title7",
+      "art-41",
+      "Artículo 41. Recursos económicos."
     ]
   ],
   "transcurrieran": [
@@ -161917,6 +162247,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-33",
       "Artículo 33. Competiciones aficionadas."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-29",
+      "Artículo 29. Extinción y liquidación."
     ]
   ],
   "tranvias": [
@@ -165403,6 +165739,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Instrumentos de la cooperación para la tra"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-60",
+      "Artículo 60. Definiciones."
     ]
   ],
   "transpone": [
@@ -166107,6 +166449,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-173",
       "Artículo 173. Descalificación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
     ]
   ],
   "trazados": [
@@ -169355,6 +169703,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-79",
       "Artículo 79. Desembarco."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-39",
+      "Artículo 39. Elementos fundamentales."
     ]
   ],
   "traumatologia": [
@@ -170627,6 +170981,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-25",
       "Artículo 25. Funciones de la Defensoría de la Infancia "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-32",
+      "Artículo 32. Consejo de la Unión Europea."
     ]
   ],
   "trascendental": [
@@ -173153,6 +173513,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-17",
       "Artículo 17. Apoyo a la edición y promoción de la indus"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
     ]
   ],
   "trasmita": [
@@ -174429,6 +174795,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-12",
       "Artículo 12. Efectos del silencio administrativo en pro"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-27",
+      "Artículo 27. Revisión de efectos del silencio administr"
     ]
   ],
   "trasmallo": [
@@ -179811,6 +180183,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-44",
       "Artículo 44. Negocios jurídicos de transmisión."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-102",
+      "Artículo 102. Negocios jurídicos de enajenación."
     ]
   ],
   "transparencias": [
@@ -181169,6 +181547,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "tranviaria": [
@@ -181647,6 +182031,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-31",
       "Artículo 31. El régimen del personal."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
     ]
   ],
   "trasiego": [
@@ -183483,6 +183873,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "transexuales": [
@@ -183881,6 +184277,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-53",
       "Artículo 53. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-27",
+      "Artículo 27. Personas mayores, con diversidad funcional"
     ]
   ],
   "tri": [
@@ -184907,6 +185309,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-77",
       "Artículo 77. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title5",
+      "art-15",
+      "Artículo 15. Graduación de las sanciones."
     ]
   ],
   "trla": [
@@ -186599,6 +187007,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-18",
       "Artículo 18. Legalización de libros."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-72",
+      "Artículo 72. Derecho de adquisición preferente."
     ]
   ],
   "trasladaron": [
@@ -187995,6 +188409,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-36",
       "Artículo 36. Funciones públicas."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "transmitiria": [
@@ -189357,6 +189777,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-43",
       "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "trc": [
@@ -189867,6 +190293,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-23",
       "Artículo 23. Régimen de contratación de obras, servicio"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-65",
+      "Artículo 65. Reparación de suelos contaminados."
     ]
   ],
   "tribuna": [
@@ -189907,6 +190339,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Planes camerales autonómicos."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento para la modificación del ámb"
     ]
   ],
   "transgenicas": [
@@ -190439,6 +190877,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "transcribiendose": [
@@ -191023,6 +191467,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-53",
       "Artículo 53. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "trioza": [
@@ -194333,6 +194783,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-21",
+      "Artículo 21. Atención a personas trans."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria de personas trans menor"
     ]
   ],
   "translinoleicos": [
@@ -195295,6 +195757,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title13",
       "art-62",
       "Artículo 62. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas en el ámbito del deporte."
     ]
   ],
   "transita": [
@@ -196275,6 +196743,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "traspasandole": [
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
+    ]
+  ],
+  "transversalizando": [
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-82",
+      "Artículo 82. Criterios de la política pública autonómic"
+    ]
+  ],
+  "trlhl": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-46",
+      "Artículo 46. De las líneas que garantizan la prestación"
     ]
   ]
 };

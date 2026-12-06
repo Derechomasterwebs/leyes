@@ -16519,6 +16519,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-76",
       "Artículo 76. Actuaciones en el ámbito de los servicios "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
     ]
   ],
   "micromodulos": [
@@ -38055,6 +38061,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-65",
       "Artículo 65. Colaboración con las instituciones estatut"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ],
   "mic": [
@@ -42711,6 +42723,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "miento": [
@@ -53131,6 +53149,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-14",
+      "Artículo 14. Consejo Asesor de la Ciencia, la Tecnologí"
     ]
   ],
   "milimetro": [
@@ -53693,6 +53717,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-52",
       "Artículo 52. Cooperación internacional para el desarrol"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-81",
+      "Artículo 81. Objetivos de la política pública autonómic"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-84",
+      "Artículo 84. Modalidades de la Cooperación Gallega."
     ]
   ],
   "mitos": [
@@ -55157,6 +55193,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-23",
       "Artículo 23. Apoyo económico de nuevas iniciativas de e"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-84",
+      "Artículo 84. Modalidades de la Cooperación Gallega."
     ]
   ],
   "midan": [
@@ -56297,6 +56339,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-25",
       "Artículo 25. Compatibilidad de las subvenciones."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "mibgas": [
@@ -57699,6 +57747,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "minuciosidad": [
@@ -58471,6 +58525,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-118",
       "Artículo 118. Cuotas de la tasa por controles sanitario"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "microbios": [
@@ -59961,6 +60021,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-41",
       "Artículo 41. Preparación para la reutilización, recicla"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las entidades gestoras de las "
     ]
   ],
   "migrado": [
@@ -61445,6 +61511,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-52",
+      "Artículo 52. Objetivos de la política de suelos."
     ]
   ],
   "minimizarlos": [
@@ -62857,6 +62929,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "microfinancieras": [
@@ -63731,6 +63809,22 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ]
+  ],
+  "mirara": [
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-5",
+      "Artículo 5. Representación del sector público autonómic"
+    ]
+  ],
+  "misteri": [
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ]
 };

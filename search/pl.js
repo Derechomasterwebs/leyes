@@ -20573,6 +20573,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-30",
       "Artículo 30. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-15",
+      "Artículo 15. Revisión de la Estrategia gallega de acció"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-12",
+      "Artículo 12. Realización de pruebas diagnósticas."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-7",
+      "Artículo 7. Incoación del procedimiento."
     ]
   ],
   "planteara": [
@@ -20983,6 +21001,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-156",
       "Artículo 156. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-87",
+      "Artículo 87. Consejo de la Xunta de Galicia y consejera"
     ]
   ],
   "planteados": [
@@ -21471,6 +21495,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-33",
       "Artículo 33. Resolución."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-94",
+      "Artículo 94. Financiación y control."
     ]
   ],
   "plantearse": [
@@ -22307,6 +22337,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-47",
       "Artículo 47. Objeto y contestación de consultas y solic"
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones subvencionables."
     ]
   ],
   "planteamiento": [
@@ -26881,6 +26917,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Cese."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-24",
+      "Artículo 24. Terminación del procedimiento."
     ]
   ],
   "plenaria": [
@@ -36621,6 +36663,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-16",
       "Artículo 16. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-44",
+      "Artículo 44. Bolsas de plástico y productos de plástico"
     ]
   ],
   "plaguicidas": [
@@ -40681,6 +40741,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-17",
       "Artículo 17. Trámites expropiatorios en actuaciones de "
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title8",
+      "art-72",
+      "Artículo 72. Ayudas económicas."
     ]
   ],
   "planchas": [
@@ -43775,6 +43841,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-106",
       "Artículo 106. Bienes y derechos litigiosos."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-109",
+      "Artículo 109. Enajenación de inmuebles litigiosos."
     ]
   ],
   "plano": [
@@ -45051,6 +45123,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-60",
       "Artículo 60. Formación profesional."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-43",
+      "Artículo 43. Delimitación, alteración y mejora geométri"
     ]
   ],
   "plenario": [
@@ -45605,6 +45683,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-30",
       "Artículo 30. Declaración de lugar de la memoria democrá"
+    ],
+    [
+      "BOE-A-2021-432",
+      "title1",
+      "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
+      "Artículo único. Régimen excepcional del Fondo Canario d"
     ]
   ],
   "plural": [
@@ -46297,6 +46381,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-48",
       "Artículo 48. Derecho de información."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-83",
+      "Artículo 83. Planificación de la Cooperación Gallega."
     ]
   ],
   "plenarias": [
@@ -49107,6 +49197,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-37",
       "Artículo 37. Declaración inicial de aprovechamientos de"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "planificaciones": [
@@ -49471,6 +49567,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title2",
+      "art-20",
+      "Artículo 20. Duración de planes y programas autonómicos"
     ]
   ],
   "pluriactividad": [
@@ -51943,6 +52045,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-50",
       "Artículo 50. Medio ambiente, ordenación del territorio,"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-81",
+      "Artículo 81. Objetivos de la política pública autonómic"
     ]
   ],
   "plurilingues": [
@@ -52281,6 +52389,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-106",
       "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-60",
+      "Artículo 60. Participación activa."
     ]
   ],
   "planas": [
@@ -55085,6 +55199,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Los programas comarcales de desarrollo rur"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ],
   "planificado": [
@@ -55937,6 +56057,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-23",
       "Artículo 23. Extensión de las ayudas por la equidad edu"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "pluridisciplinares": [
@@ -57003,6 +57141,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-47",
       "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas generales de la acción exterior gall"
     ]
   ],
   "pluvio": [
@@ -57099,6 +57243,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-30",
       "Artículo 30. Acreditación y registro."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de acreditación."
     ]
   ],
   "plurilingue": [
@@ -57809,6 +57959,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho de anticipo y justificación de la "
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "platerias": [
@@ -58543,6 +58699,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Tasa por la expedición de productos de car"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "plazamiento": [

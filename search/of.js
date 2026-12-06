@@ -15911,6 +15911,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-74",
       "Artículo 74. Prohibiciones y obligaciones de aplicación"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-45",
+      "Artículo 45. Reducción del desperdicio alimentario."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-36",
+      "Artículo 36. De la oferta de empleo público u otro inst"
     ]
   ],
   "ofrecido": [
@@ -23949,6 +23961,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-22",
       "Artículo 22. Precio o contraprestación."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-36",
+      "Artículo 36. De la oferta de empleo público u otro inst"
     ]
   ],
   "ofendida": [
@@ -27499,6 +27517,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-64",
       "Artículo 64. Procedimiento."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title8",
+      "art-20",
+      "Artículo 20. Medidas extraordinarias de movilidad de lo"
     ]
   ],
   "ofrecerles": [
@@ -28001,6 +28025,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de fomento en los medios de comuni"
     ]
   ],
   "off": [
@@ -28185,6 +28215,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-121",
       "Artículo 121. Reglas generales de los contratos de expl"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-107",
+      "Artículo 107. Adjudicación con concurrencia: subasta o "
     ]
   ],
   "ofrecieran": [
@@ -28447,6 +28483,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-56",
       "Artículo 56. Instrumentos específicos de financiación p"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-7",
+      "Artículo 7. Distancia de seguridad interpersonal, uso o"
     ]
   ],
   "ofesauto": [
@@ -29009,6 +29051,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-58-bis",
       "Artículo 58 bis. Matrimonio celebrado en forma religios"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "ofenderlas": [
@@ -29163,6 +29217,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-23",
       "Artículo 23. Graduación de las medidas correctoras."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title4",
+      "art-41",
+      "Artículo 41. Derecho a una protección integral, real y "
     ]
   ],
   "oftalmologo": [

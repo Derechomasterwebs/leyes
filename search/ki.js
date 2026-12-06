@@ -3479,6 +3479,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-33",
       "Artículo 33. Objetivos de mitigación de emisiones difus"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "kiev": [

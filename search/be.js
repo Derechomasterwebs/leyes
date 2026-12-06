@@ -5729,6 +5729,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-156",
       "Artículo 156. Efectos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-63",
+      "Artículo 63. Captación de inversiones productivas."
     ]
   ],
   "beneficioso": [
@@ -12665,6 +12671,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-7",
+      "Artículo 7. Distancia de seguridad interpersonal, uso o"
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
     ]
   ],
   "belico": [
@@ -14307,6 +14325,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-43",
+      "Artículo 43. Delimitación, alteración y mejora geométri"
     ]
   ],
   "beneficiadas": [
@@ -16575,6 +16599,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title13",
       "art-62",
       "Artículo 62. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-85",
+      "Artículo 85. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title5",
+      "art-16",
+      "Artículo 16. Sanciones."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title3",
+      "art-10",
+      "Artículo 10. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -17265,6 +17307,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-13",
       "Artículo 13. Becarios."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de préstamo y banco de libros. Fina"
     ]
   ],
   "bev": [
@@ -17645,6 +17693,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "benito": [
@@ -19307,6 +19361,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-7",
       "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bebes": [
@@ -19447,6 +19507,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "beps": [

@@ -14291,6 +14291,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ],
   "aeepp": [
@@ -16879,6 +16885,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-19",
       "Artículo 19. Acreditación del cumplimiento del requisit"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-14",
+      "Artículo 14. Solicitud. Alta en la plataforma e inicio "
     ]
   ],
   "aeronauticos": [
@@ -19323,6 +19335,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
     ]
   ],
   "aee": [

@@ -23289,6 +23289,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-25",
       "Artículo 25. Funciones de la Defensoría de la Infancia "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-74",
+      "Artículo 74. Turismo foráneo."
     ]
   ],
   "ordenadora": [
@@ -27959,6 +27965,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del sistema de I+D+i de Castill"
     ]
   ],
   "ordenara": [
@@ -33439,6 +33463,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-37",
       "Artículo 37. Del deber de colaboración."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
     ]
   ],
   "ordenando": [
@@ -38695,6 +38725,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios, derechos, deberes y objetivos g"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-78",
+      "Artículo 78. La política pública autonómica de cooperac"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-83",
+      "Artículo 83. Planificación de la Cooperación Gallega."
     ]
   ],
   "originado": [
@@ -41853,6 +41895,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-15",
       "Artículo 15. Avocación."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-7",
+      "Artículo 7. Distancia de seguridad interpersonal, uso o"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
     ]
   ],
   "ordenarle": [
@@ -53219,6 +53279,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "oralmente": [
@@ -64439,6 +64505,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-35",
       "Artículo 35. Obligación de responder."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-24",
+      "Artículo 24. Competencias de la Conselleria de Hacienda"
     ]
   ],
   "ortopedias": [
@@ -67691,6 +67763,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "originadas": [
@@ -71897,6 +71975,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-5",
+      "Artículo 5. Pérdida de ingresos subvencionable."
     ]
   ],
   "organizadora": [
@@ -72415,6 +72505,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y personas responsable"
     ]
   ],
   "organizada": [
@@ -74187,6 +74289,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-32",
       "Artículo 32. Documentos de la memoria histórica y democ"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y funciones de los museos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-4",
+      "Artículo 4. Definición y funciones de las colecciones m"
     ]
   ],
   "originaron": [
@@ -74597,6 +74711,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-32",
       "Artículo 32. Suspensión y continuidad de actuaciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-29",
+      "Artículo 29. Depósitos forzosos."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title8",
+      "art-20",
+      "Artículo 20. Medidas extraordinarias de movilidad de lo"
     ]
   ],
   "ordeno": [
@@ -75447,6 +75573,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Retrasos en los plazos de ejecución por fal"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios de la Ge"
     ]
   ],
   "ordenen": [
@@ -75935,6 +76067,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. De la colaboración en la defensa judicial "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "ordenare": [
@@ -79595,6 +79733,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-63",
       "Artículo 63. Principios de funcionamiento e interacción"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-52",
+      "Artículo 52. Objetivos de la política de suelos."
     ]
   ],
   "ortogonal": [
@@ -79693,6 +79837,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "orga": [
@@ -81373,6 +81523,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación."
     ]
   ],
   "orientativos": [
@@ -82833,6 +82995,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-62",
       "Artículo 62. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ortofotos": [
@@ -82929,6 +83097,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "orientando": [
@@ -83149,6 +83329,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-43",
       "Artículo 43. Concepto y definición de espacio natural p"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
     ]
   ],
   "originador": [
@@ -83497,6 +83683,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-29",
       "Artículo 29. Campañas de prevención de enfermedades de "
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ],
   "originaren": [
@@ -86485,6 +86677,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas sociales y sanitarias."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
     ]
   ],
   "oria": [
@@ -86767,6 +86971,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "originadoras": [
@@ -88673,6 +88883,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "orfanatos": [

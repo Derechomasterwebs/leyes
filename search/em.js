@@ -26459,6 +26459,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para ser personas o empresas ben"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas contra la discriminación en el tra"
     ]
   ],
   "empresarios": [
@@ -28113,6 +28119,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización de los recursos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-34",
+      "Artículo 34. De la conservación, restauración y otras i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-51",
+      "Artículo 51. Procedimiento para la realización de acuer"
     ]
   ],
   "embutida": [
@@ -28615,6 +28633,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-59",
       "Artículo 59. Gestión de la Red Natura 2000."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación de los proyectos de inversión."
     ]
   ],
   "empleen": [
@@ -32717,6 +32741,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-94",
       "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "emplean": [
@@ -46691,6 +46721,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Retorno."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-108",
+      "Artículo 108. Funciones de las delegaciones exteriores "
     ]
   ],
   "emitan": [
@@ -50891,6 +50933,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-76",
       "Artículo 76. Emprendimiento."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "embalaje": [
@@ -59359,6 +59407,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-18",
       "Artículo 18. Información previa a la venta."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de concesión y financiación."
     ]
   ],
   "emanaron": [
@@ -63227,6 +63281,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-120",
       "Artículo 120. Recursos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
     ]
   ],
   "emitiendose": [
@@ -64477,6 +64537,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-152",
       "Artículo 152. Actuaciones previas: informe preliminar."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-64",
+      "Artículo 64. Colaboración con la red de oficinas comerc"
     ]
   ],
   "empresaria": [
@@ -65399,6 +65465,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-18",
       "Artículo 18. Justificación mediante cuenta justificativ"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
     ]
   ],
   "empezada": [
@@ -69245,6 +69317,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-19",
       "Artículo 19. Uniformidad."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-13",
+      "Artículo 13. Información y publicidad."
     ]
   ],
   "emprestito": [
@@ -74961,6 +75039,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Uso y aprendizaje de las lenguas oficiales."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "empoderamiento": [
@@ -75821,6 +75911,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Criterios de actuación de las entidades del"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
     ]
   ],
   "empadronadas": [
@@ -77355,6 +77457,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-47",
       "Artículo 47. Estrategia del Retorno y Conexión con el T"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-45",
+      "Artículo 45. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-46",
+      "Artículo 46. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-47",
+      "Artículo 47. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-48",
+      "Artículo 48. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-53",
+      "Artículo 53. Gallegas y gallegos del exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-104",
+      "Artículo 104. Comunidades gallegas en el exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-108",
+      "Artículo 108. Funciones de las delegaciones exteriores "
     ]
   ],
   "ema": [
@@ -80509,6 +80653,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza de las prestaciones y ámbito de "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "emigraron": [
@@ -81223,6 +81373,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-92",
+      "Artículo 92. Personal voluntario en el ámbito de la coo"
     ]
   ],
   "emboladas": [
@@ -82779,6 +82935,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-78",
+      "Artículo 78. La política pública autonómica de cooperac"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-91",
+      "Artículo 91. Personal cooperante."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-92",
+      "Artículo 92. Personal voluntario en el ámbito de la coo"
     ]
   ],
   "emporda": [
@@ -83863,6 +84037,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-46",
       "Artículo 46. Programas de capacitación y sensibilizació"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-55",
+      "Artículo 55. Órganos competentes."
     ]
   ],
   "emulsionar": [
@@ -83937,6 +84117,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-47",
       "Artículo 47. Gobierno abierto."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "emitirla": [
@@ -85991,6 +86177,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "empreses": [
@@ -86005,6 +86197,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-41",
       "Artículo 41. Garantías de la Generalidad."
+    ]
+  ],
+  "emprendedurismo": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ]
 };

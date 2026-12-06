@@ -3425,6 +3425,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-14",
       "Artículo 14. Comité Asesor de la Actividad Física y el "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "drogodependientes": [

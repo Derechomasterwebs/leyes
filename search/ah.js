@@ -2164,5 +2164,13 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "art-22",
       "Artículo 22. Impulso de la circularidad en los procesos"
     ]
+  ],
+  "ahedo": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
   ]
 };

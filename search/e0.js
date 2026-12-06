@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["e0"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuerpo de Abogados de la Generalitat."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-43",
+      "Artículo 43. De las retribuciones del personal laboral "
     ]
   ]
 };

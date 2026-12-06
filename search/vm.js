@@ -84,5 +84,25 @@ window.BOE_SEARCH_SHARDS["vm"] = {
       "art-8-bis",
       "Artículo 8 bis. Bicicletas y vehículos de movilidad per"
     ]
+  ],
+  "vmv": [
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-7",
+      "Artículo 7. Distancia de seguridad interpersonal, uso o"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-27",
+      "Artículo 27. Servicios de transporte público regular de"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
+    ]
   ]
 };

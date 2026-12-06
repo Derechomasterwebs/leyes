@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["m2"] = {
       "art-11",
       "Artículo 11. Incentivos en edificabilidad."
     ]
+  ],
+  "m2k": [
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
+    ]
   ]
 };

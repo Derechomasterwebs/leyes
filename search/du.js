@@ -1685,6 +1685,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-60",
       "Artículo 60. Formación profesional."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "duelo": [
@@ -3667,6 +3673,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-121",
       "Artículo 121. Creación y extinción."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios de actuación."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-38",
+      "Artículo 38. Principios inspiradores."
     ]
   ],
   "duplicidades": [
@@ -4461,6 +4485,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-121",
       "Artículo 121. Creación y extinción."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-12",
+      "Artículo 12. Consejería competente en investigación, de"
     ]
   ],
   "duplo": [
@@ -4781,6 +4811,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-82",
       "Artículo 82. Sanciones."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-35",
+      "Artículo 35. Sanciones."
     ]
   ],
   "dudas": [
@@ -8613,6 +8649,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-43",
+      "Artículo 43. Cooperación en la ejecución de tratados."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-59",
+      "Artículo 59. Cooperación medioambiental exterior."
     ]
   ],
   "duren": [
@@ -12043,6 +12091,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-25",
       "Artículo 25. Pesca de coral."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title3",
+      "art-20",
+      "Artículo 20. Coordinación."
     ]
   ],
   "duplicada": [
@@ -13187,6 +13241,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "duenos": [
@@ -14343,6 +14409,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-12",
       "Artículo 12. Adquisición, custodia y conservación de me"
+    ],
+    [
+      "BOE-A-2021-3493",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del plazo para que las cantidades"
     ]
   ],
   "durar": [
@@ -16811,6 +16883,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-23",
       "Artículo 23. Características básicas de los centros de "
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "dudara": [

@@ -1191,6 +1191,24 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-34",
       "Artículo 34. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de fomento en los medios de comuni"
     ]
   ],
   "lgtbifobica": [
@@ -1235,6 +1253,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección de la dignidad de las personas "
     ]
   ],
   "lgp": [
@@ -1813,6 +1837,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title5",
       "art-56",
       "Artículo 56. Protección integral, real y efectiva."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-16",
+      "Artículo 16. Universidades."
     ]
   ],
   "lgbtifobia": [

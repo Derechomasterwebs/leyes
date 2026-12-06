@@ -7481,6 +7481,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-33",
       "Artículo 33. Deber de intervención."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas contra el acoso escolar."
     ]
   ],
   "psicofisica": [
@@ -11133,6 +11139,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-4",
+      "Artículo 4. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de actuación en materia sanitaria."
     ]
   ],
   "psicopedagogia": [
@@ -14095,6 +14113,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "psicomotricista": [
+    [
+      "BOE-A-2020-12901",
+      "title1",
+      "art-6",
+      "Artículo 6. Personal con puestos de trabajo de Educador"
     ]
   ]
 };

@@ -11991,6 +11991,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-24",
       "Artículo 24. Otras infraestructuras del medio rural."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-108",
+      "Artículo 108. Adjudicación directa."
     ]
   ],
   "ruinas": [
@@ -15291,6 +15297,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-4",
       "Artículo 4. Dotaciones iniciales y financiación de los "
+    ]
+  ],
+  "rupicolas": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ]
 };

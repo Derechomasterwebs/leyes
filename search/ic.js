@@ -1377,6 +1377,60 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas en relación con la diversidad."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-2",
+      "Artículo 2. Incompatibilidad."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de las personas solicitantes y"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-6",
+      "Artículo 6. Importe del ingreso canario de emergencia ("
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-9",
+      "Artículo 9. Comprobación de los requisitos."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-10",
+      "Artículo 10. Resolución, notificación y pago."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-11",
+      "Artículo 11. Tramitación de solicitudes de la prestació"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-15",
+      "Artículo 15. De la cobertura presupuestaria."
     ]
   ],
   "ices": [

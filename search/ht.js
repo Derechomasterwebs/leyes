@@ -757,6 +757,24 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento, forma y plazo de "
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-7",
+      "Artículo 7. Incoación del procedimiento."
     ]
   ],
   "http": [

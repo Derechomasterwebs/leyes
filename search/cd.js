@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-7",
+      "Artículo 7. Distancia de seguridad interpersonal, uso o"
     ]
   ],
   "cdr3": [
@@ -337,6 +343,12 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-35",
+      "Artículo 35. Comité Europeo de las Regiones."
     ]
   ],
   "cdr2": [

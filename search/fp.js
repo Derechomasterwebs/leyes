@@ -128,5 +128,13 @@ window.BOE_SEARCH_SHARDS["fp"] = {
       "art-10",
       "Artículo 10. Variables que determinan la distribución d"
     ]
+  ],
+  "fpao": [
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-20",
+      "Artículo 20. Aplicación presupuestaria y financiación."
+    ]
   ]
 };

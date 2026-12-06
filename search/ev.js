@@ -8183,6 +8183,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-63",
       "Artículo 63. Publicidad."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "evaluara": [
@@ -15837,6 +15855,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title2",
+      "art-22",
+      "Artículo 22. Programas locales de prevención y gestión "
     ]
   ],
   "evaluaciones": [
@@ -18267,6 +18291,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del sistema de I+D+i de Castill"
     ]
   ],
   "evita": [
@@ -19169,6 +19199,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-19",
       "Artículo 19. Autorización y modificación de instalacion"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ],
   "evacuar": [
@@ -20451,6 +20487,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Ponderación del precio."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-11",
+      "Artículo 11. Tramitación de la Estrategia gallega de ac"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del sistema de I+D+i de Castill"
     ]
   ],
   "evaluables": [
@@ -21265,6 +21313,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-24",
       "Artículo 24. Expediente y memoria."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "evacuara": [
@@ -22211,6 +22265,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-6",
       "Artículo 6. Infracciones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "evaporada": [
@@ -24715,6 +24781,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas de conectividad ecológica."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-37",
+      "Artículo 37. De la contratación de personal temporal co"
     ]
   ],
   "evaluarle": [
@@ -27581,6 +27653,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-67",
       "Artículo 67. Principios generales."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-91",
+      "Artículo 91. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "evacuen": [
@@ -28515,6 +28593,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-12",
       "Artículo 12. Cartera de servicios del Sistema Público d"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del sistema de I+D+i de Castill"
     ]
   ],
   "evaluarlos": [
@@ -28719,6 +28803,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y personas responsable"
     ]
   ],
   "evitan": [
@@ -29197,6 +29287,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-16",
       "Artículo 16. Planificación de actuaciones, recursos y e"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-17",
+      "Artículo 17. Niveles de alerta."
     ]
   ],
   "evacue": [
@@ -29917,6 +30013,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-12",
       "Artículo 12. Del Cuerpo Superior de Letrados de la Junt"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-11",
+      "Artículo 11. Tramitación de la Estrategia gallega de ac"
     ]
   ],
   "evaluadoras": [
@@ -32069,6 +32171,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-17",
       "Artículo 17. Entidades locales beneficiarias."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro de los agentes del sistema de I+D"
     ]
   ],
   "evisceracion": [

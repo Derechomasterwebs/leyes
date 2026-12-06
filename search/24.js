@@ -58,5 +58,21 @@ window.BOE_SEARCH_SHARDS["24"] = {
       "art-50",
       "Artículo 50. Financiación de las ayudas."
     ]
+  ],
+  "241h": [
+    [
+      "BOE-A-2020-16420",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para el sostenimiento del empleo y "
+    ]
+  ],
+  "241k": [
+    [
+      "BOE-A-2020-16420",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para el sostenimiento del empleo y "
+    ]
   ]
 };

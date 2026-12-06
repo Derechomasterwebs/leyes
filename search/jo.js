@@ -4457,6 +4457,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "jocs": [
@@ -4491,6 +4497,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-15",
       "Artículo 15. Jóvenes emprendedores."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "jomada": [

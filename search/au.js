@@ -22309,6 +22309,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Coordinación."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-16",
+      "Artículo 16. Órganos competentes para la gestión de los"
     ]
   ],
   "autoempleo": [
@@ -34243,6 +34249,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Ampliación excepcional del plazo de present"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title9",
+      "art-25",
+      "Artículo 25. Cuotas fijas de la tasa fiscal sobre los j"
     ]
   ],
   "audiovisual": [
@@ -35819,6 +35831,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-21",
       "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento, forma y plazo de "
     ]
   ],
   "aulas": [
@@ -37823,6 +37841,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-36",
       "Artículo 36. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libros de texto y material esco"
     ]
   ],
   "automaticas": [
@@ -42151,6 +42175,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-71",
       "Artículo 71. Acceso a los documentos."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-53",
+      "Artículo 53. Registro de Funcionarios Habilitados de Ar"
     ]
   ],
   "audioconferencias": [
@@ -43885,6 +43915,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-44",
       "Artículo 44. Dato único y compartido."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-52",
+      "Artículo 52. Utilización de registros distribuidos."
     ]
   ],
   "auditadas": [
@@ -47423,6 +47465,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "autentico": [
@@ -51253,6 +51301,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones y compromisos de las personas "
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-18",
+      "Artículo 18. Obligaciones de la entidad colaboradora."
     ]
   ],
   "aumentar": [
@@ -61175,6 +61229,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "aumenten": [
@@ -61639,6 +61711,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
     ]
   ],
   "autorizarla": [
@@ -64105,6 +64183,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-39",
       "Artículo 39. Actuaciones de comprobación."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "autotutela": [
@@ -69167,6 +69257,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "autoliquidaran": [
@@ -70881,6 +70977,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-15",
       "Artículo 15. Justificación de las ayudas."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "autorizando": [
@@ -73051,6 +73153,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-23",
       "Artículo 23. Pagos fraccionados a cuenta del Impuesto s"
+    ],
+    [
+      "BOE-A-2021-3493",
+      "title1",
+      "art-2",
+      "Artículo 2. Pagos fraccionados a cuenta del Impuesto so"
     ]
   ],
   "aumentarse": [
@@ -73311,6 +73419,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-26",
       "Artículo 26. Financiación de las actividades objeto de "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-93",
+      "Artículo 93. Recursos económicos."
     ]
   ],
   "automaticidad": [
@@ -80561,6 +80675,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-54",
       "Artículo 54. Códigos deontológicos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-99",
+      "Artículo 99. Organizaciones no gubernamentales para el "
     ]
   ],
   "autoctonos": [
@@ -81365,6 +81485,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-31",
       "Artículo 31. Recursos humanos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "autosuficiente": [
@@ -81385,6 +81511,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-86",
       "Artículo 86. Áreas de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libros de texto y material esco"
     ]
   ],
   "auditarse": [
@@ -81773,6 +81905,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-43",
       "Artículo 43. Actuación administrativa automatizada."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-12",
+      "Artículo 12. Confidencialidad y protección de datos per"
     ]
   ],
   "autolesion": [
@@ -86031,6 +86169,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-42",
       "Artículo 42. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-4",
+      "Artículo 4. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-18",
+      "Artículo 18. Principio general."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-21",
+      "Artículo 21. Atención a personas trans."
     ]
   ],
   "autocuidado": [
@@ -90171,6 +90333,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-41",
+      "Artículo 41. Imágenes, reproducciones y copias."
     ]
   ],
   "autosostenida": [
@@ -93371,6 +93539,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Racionalización de la intervención adminis"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-14",
+      "Artículo 14. Racionalización de la intervención adminis"
     ]
   ],
   "autoconsumidora": [
@@ -93499,6 +93673,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios orientadores de la actuación de "
     ]
   ],
   "autogestionado": [
@@ -93599,6 +93779,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "autodesarrollo": [
@@ -93961,6 +94153,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Menores trans e intersexuales."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "autoapoyo": [
@@ -94769,6 +94967,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ]
+  ],
+  "aumentacion": [
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

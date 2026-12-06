@@ -1575,6 +1575,36 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidad colaboradora."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-12",
+      "Artículo 12. Confidencialidad y protección de datos per"
     ]
   ],
   "pygmaeus": [

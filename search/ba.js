@@ -8289,6 +8289,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "balizadas": [
@@ -15695,6 +15707,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-234",
       "Artículo 234. T-9. Servicios diversos."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "basica": [
@@ -23015,6 +23033,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-11",
       "Artículo 11. Entornos excluidos del derecho de acceso."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "bancaria": [
@@ -24971,6 +24995,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-tercero-determinacion-de-la-base-imponible-y-del-im",
       "Artículo tercero. Determinación de la base imponible y "
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de reuniones sociales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "barcelona": [
@@ -31799,6 +31841,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-48",
       "Artículo 48. Planificación y programación de la actuaci"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-41",
+      "Artículo 41. Imágenes, reproducciones y copias."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-17",
+      "Artículo 17. Niveles de alerta."
     ]
   ],
   "bastantes": [
@@ -37165,6 +37219,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-15",
       "Artículo 15. Requisitos de titulación de acceso a los c"
+    ],
+    [
+      "BOE-A-2020-12901",
+      "title1",
+      "art-2",
+      "Artículo 2. Personal Cuidador adscrito al Departamento "
     ]
   ],
   "bachillerato": [
@@ -39645,6 +39705,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-67",
       "Artículo 67. La prevención comunitaria."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title5",
+      "art-10",
+      "Artículo 10. Cribados con PCR en grupos específicos."
     ]
   ],
   "barrio": [
@@ -39869,6 +39941,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-17",
+      "Artículo 17. Niveles de alerta."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "balear": [
@@ -42261,6 +42345,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-6",
       "Artículo 6. Infracciones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de reuniones sociales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
     ]
   ],
   "bajos": [
@@ -44441,6 +44549,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-248",
       "Artículo 248. Menciones obligatorias del conocimiento d"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "bateria": [
@@ -45139,6 +45253,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-23",
       "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-44",
+      "Artículo 44. Bolsas de plástico y productos de plástico"
     ]
   ],
   "balas": [
@@ -45949,6 +46069,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-55",
       "Artículo 55. Derecho a un entorno seguro."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
     ]
   ],
   "basar": [
@@ -46547,6 +46673,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-25",
       "Artículo 25. Establecimientos de hostelería."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-2",
+      "Artículo 2. Cierre y limitaciones de determinados estab"
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitación del horario de cierre de los est"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "ballenera": [
@@ -47599,6 +47761,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2020-9592",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una deducción de carácte"
     ]
   ],
   "bajamar": [
@@ -52225,6 +52393,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-15",
       "Artículo 15. Fabricación de equipos de protección indiv"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ],
   "bacilos": [
@@ -52973,6 +53147,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitación del horario de cierre de los est"
     ]
   ],
   "banderines": [
@@ -55445,6 +55625,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-49",
       "Artículo 49. Fondo de Cooperación Local de Cataluña. Ar"
+    ],
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-2",
+      "Artículo 2. Entes locales beneficiarios."
+    ],
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-3",
+      "Artículo 3. Participación en el Fondo extraordinario ad"
     ]
   ],
   "banalizada": [
@@ -55473,6 +55665,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-9",
+      "Artículo 9. Reuniones sociales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "balcon": [
@@ -55939,6 +56149,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "bajen": [
@@ -56315,6 +56531,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-22",
       "Artículo 22. Casinos de juego."
+    ]
+  ],
+  "barbadillo": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "barruecos": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "bajeras": [
+    [
+      "BOE-A-2020-12900",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y personas responsable"
     ]
   ]
 };

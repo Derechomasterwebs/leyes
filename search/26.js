@@ -52,5 +52,21 @@ window.BOE_SEARCH_SHARDS["26"] = {
       "art-5",
       "Artículo 5. Financiación del Plan."
     ]
+  ],
+  "261c": [
+    [
+      "BOE-A-2020-14545",
+      "title3",
+      "art-16",
+      "Artículo 16. Exoneración del pago de la renta de vivien"
+    ]
+  ],
+  "262a": [
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-41",
+      "Artículo 41. Financiación."
+    ]
   ]
 };

@@ -11621,6 +11621,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-94",
       "Artículo 94. Promoción industrial."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y funciones de los museos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-4",
+      "Artículo 4. Definición y funciones de las colecciones m"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición y funciones de los centros de in"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-70",
+      "Artículo 70. Internacionalización del Sistema universit"
     ]
   ],
   "buscaran": [
@@ -12403,6 +12427,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8",
       "Artículo 8. Administración del Parque."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "burlon": [
@@ -14765,6 +14813,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-56",
       "Artículo 56. Instrumentos específicos de financiación p"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-63",
+      "Artículo 63. Captación de inversiones productivas."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "buk": [
@@ -15391,6 +15451,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title12",
       "art-227",
       "Artículo 227. Tasa T-2. Pasaje."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "buggy": [
@@ -15421,6 +15493,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "butaca": [
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
+    ]
+  ],
+  "buitre": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "buho": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ]
 };

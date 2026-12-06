@@ -8871,6 +8871,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-51",
       "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-12901",
+      "title1",
+      "art-6",
+      "Artículo 6. Personal con puestos de trabajo de Educador"
     ]
   ],
   "equivalentes": [

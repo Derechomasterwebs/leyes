@@ -88,5 +88,45 @@ window.BOE_SEARCH_SHARDS["t1"] = {
       "art-60",
       "Artículo 60. Modificación del Texto Refundido de la Ley"
     ]
+  ],
+  "t1134": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-46",
+      "Artículo 46. De las líneas que garantizan la prestación"
+    ]
+  ],
+  "t1132": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-46",
+      "Artículo 46. De las líneas que garantizan la prestación"
+    ]
+  ],
+  "t1133": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-46",
+      "Artículo 46. De las líneas que garantizan la prestación"
+    ]
+  ],
+  "t1131": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-46",
+      "Artículo 46. De las líneas que garantizan la prestación"
+    ]
+  ],
+  "t1136": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-47",
+      "Artículo 47. Plan de infraestructuras de servicios soci"
+    ]
   ]
 };

@@ -6597,6 +6597,24 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-6",
       "Artículo 6. De la renovación urbana."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-23",
+      "Artículo 23. Inicio e instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-27",
+      "Artículo 27. Iniciación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-30",
+      "Artículo 30. Iniciación e instrucción del procedimiento"
     ]
   ],
   "ultrarrapido": [

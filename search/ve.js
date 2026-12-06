@@ -3115,6 +3115,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "velar": [
@@ -18397,6 +18415,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-29",
       "Artículo 29. Utilización de la huella de carbono en la "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-94",
+      "Artículo 94. Financiación y control."
     ]
   ],
   "verificadores": [
@@ -38581,6 +38605,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-60",
       "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de la Ley Foral del Impuest"
     ]
   ],
   "veintiseis": [
@@ -49379,6 +49409,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Ampliación excepcional de las fechas de ven"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-52",
+      "Artículo 52. De las operaciones de crédito del sector p"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title6",
+      "art-13",
+      "Artículo 13. Endeudamiento a corto plazo."
     ]
   ],
   "veran": [
@@ -49837,6 +49879,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-21",
       "Artículo 21. Efectos de la falta de remisión de informa"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title3",
+      "art-6",
+      "Artículo 6. Suspensión de la tramitación de procedimien"
+    ],
+    [
+      "BOE-A-2020-9592",
+      "title1",
+      "art-3",
+      "Artículo 3. Moratoria de la emisión de liquidaciones de"
     ]
   ],
   "venido": [
@@ -52485,6 +52539,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-133",
       "Artículo 133. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-87",
+      "Artículo 87. Procedimiento de adjudicación."
     ]
   ],
   "venga": [
@@ -58671,6 +58731,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-55",
       "Artículo 55. Extinción y pérdida de la pertenencia al s"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title8",
+      "art-20",
+      "Artículo 20. Medidas extraordinarias de movilidad de lo"
     ]
   ],
   "velarse": [
@@ -59665,6 +59731,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de gestión."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-16",
+      "Artículo 16. Pago de la subvención."
     ]
   ],
   "ventajosas": [
@@ -64525,6 +64603,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Negocios patrimoniales de enajenación "
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title5",
+      "art-46",
+      "Artículo 46. Concepto y obligaciones."
     ]
   ],
   "vendidos": [
@@ -65415,6 +65499,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-26",
       "Artículo 26. Refugios de animales."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "veterinario": [
@@ -69585,6 +69675,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-16",
+      "Artículo 16. Costes de la gestión de los residuos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficios fiscales."
     ]
   ],
   "veintinueve": [
@@ -72299,6 +72413,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-60",
       "Artículo 60. Preguntas, mociones e interpelaciones."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "versado": [
@@ -76817,6 +76937,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Participación de las diputaciones provincia"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-26",
+      "Artículo 26. Programas de fomento de la I+D+i."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitudes de declaración de proyecto prio"
     ]
   ],
   "velando": [
@@ -81265,6 +81397,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-49",
       "Artículo 49. Protección de las personas trans e interse"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
     ]
   ],
   "veda": [
@@ -84175,6 +84313,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-9-bis",
       "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-58",
+      "Artículo 58. Investigaciones analíticas de la calidad d"
     ]
   ],
   "ventanas": [
@@ -84477,6 +84621,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "verdes": [
@@ -85975,6 +86131,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley 7/2019, de 29 de nov"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-13",
+      "Artículo 13. Jerarquía de residuos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-32",
+      "Artículo 32. Actividades en materia de residuos e insta"
     ]
   ],
   "veterinaria": [
@@ -86897,6 +87077,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-16",
       "Artículo 16. Dispositivos obligatorios de alumbrado y s"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vegetativo": [
@@ -90337,6 +90523,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-30",
       "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title2",
+      "art-6",
+      "Artículo 6. Comisión de simplificación administrativa."
     ]
   ],
   "vertidas": [
@@ -91481,6 +91673,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-5",
       "Artículo 5. Delimitación de los distintos tipos de área"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-60",
+      "Artículo 60. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-36",
+      "Artículo 36. Elementos integrantes."
     ]
   ],
   "veinteava": [
@@ -92345,6 +92561,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-14",
       "Artículo 14. Implantación de estructuras de red fog com"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vease": [
@@ -93611,6 +93833,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-51",
       "Artículo 51. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-27",
+      "Artículo 27. Personas mayores, con diversidad funcional"
     ]
   ],
   "velocipedos": [
@@ -94347,6 +94587,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-42",
       "Artículo 42. Regla general."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "vector": [
@@ -94933,6 +95179,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-43",
       "Artículo 43. Depósitos de medicamentos de centros sanit"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "vertebrado": [
@@ -96561,6 +96813,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-63",
       "Artículo 63. Tasa por expedición de documentación, info"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "ventiladas": [
@@ -97279,6 +97543,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title2",
+      "art-23",
+      "Artículo 23. Requisitos específicos de las personas ben"
     ]
   ],
   "vendiere": [
@@ -98733,6 +99003,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "vehiculadas": [
@@ -100597,6 +100873,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "venado": [
@@ -100689,6 +100971,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "vetadas": [
@@ -100705,6 +100999,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-37",
       "Artículo 37. Universidades."
+    ]
+  ],
+  "versus": [
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ]
 };

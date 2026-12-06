@@ -8977,6 +8977,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-15",
       "Artículo 15. Universidad."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-5",
+      "Artículo 5. Iniciativa."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-35",
+      "Artículo 35. Iniciativa y aprobación del proyecto."
     ]
   ],
   "quality": [
@@ -9341,6 +9353,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-30",
       "Artículo 30. Formación del personal sanitario."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "quinientos": [
@@ -9877,6 +9895,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-59",
       "Artículo 59. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para el sostenimiento del empleo y "
     ]
   ],
   "quorum": [
@@ -18623,6 +18647,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-145",
       "Artículo 145. Reparos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
     ]
   ],
   "quebrados": [
@@ -20623,6 +20653,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "quimicos": [
@@ -25323,6 +25359,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-6",
       "Artículo 6. Infracciones."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
     ]
   ],
   "quebrantado": [
@@ -29631,6 +29673,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-30",
       "Artículo 30. Formación del personal sanitario."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-21",
+      "Artículo 21. Atención a personas trans."
     ]
   ],
   "queriendo": [
@@ -33649,6 +33697,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-7",
+      "Artículo 7. Distancia de seguridad interpersonal, uso o"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "quart": [
@@ -35143,6 +35209,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "quote": [
@@ -35919,6 +35991,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-107",
       "Artículo 107. De la guarda voluntaria."
+    ]
+  ],
+  "quintanilla": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ]
 };

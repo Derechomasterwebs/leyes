@@ -65,6 +65,12 @@ window.BOE_SEARCH_SHARDS["fs"] = {
       "title5",
       "art-104",
       "Artículo 104. Financiación."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "fss": [

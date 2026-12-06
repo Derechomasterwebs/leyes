@@ -24905,6 +24905,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-147",
       "Artículo 147. Propuesta de adopción nacional."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-60",
+      "Artículo 60. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-65",
+      "Artículo 65. Documentación precisa para la solicitud de"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-66",
+      "Artículo 66. Documentación precisa para la solicitud de"
     ]
   ],
   "ciclica": [
@@ -33881,6 +33899,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Promoción del desarrollo del sector audiov"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-13",
+      "Artículo 13. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "circo": [
@@ -34063,6 +34093,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-13",
+      "Artículo 13. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "cibir": [
@@ -38779,6 +38821,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "cinematograficas": [
@@ -40735,6 +40783,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-21",
       "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "cigarrillos": [
@@ -44239,6 +44293,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "ciclomotores": [
@@ -46057,6 +46123,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "cif": [
@@ -47457,6 +47541,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-17",
       "Artículo 17. Sistema de autocontrol."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "circunstanciada": [
@@ -48737,6 +48827,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-56",
       "Artículo 56. Concepto del Presupuesto."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-1",
+      "Artículo 1. Contenido."
     ]
   ],
   "circulo": [
@@ -52463,6 +52559,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "cisterna": [
@@ -53077,6 +53179,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "circularan": [
@@ -53925,6 +54033,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-24",
       "Artículo 24. Reglamentación."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "cite": [
@@ -56811,6 +56931,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-61",
       "Artículo 61. Descatalogación de espacios de la Red Natu"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección de la dignidad de las personas "
     ]
   ],
   "cin": [
@@ -57645,6 +57771,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "circundado": [
@@ -62653,6 +62785,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-38",
       "Artículo 38. Taxis adaptados."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title2",
+      "art-23",
+      "Artículo 23. Requisitos específicos de las personas ben"
     ]
   ],
   "circulara": [
@@ -65149,6 +65287,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-12",
+      "Artículo 12. Convenio."
     ]
   ],
   "cijara": [
@@ -68463,6 +68607,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-38",
       "Artículo 38. Conservación de los márgenes y paredes de "
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "cilindricos": [
@@ -70201,6 +70351,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "ciruelos": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "cibercentros": [
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-4",
+      "Artículo 4. Establecimientos de salones recreativos, ci"
     ]
   ]
 };

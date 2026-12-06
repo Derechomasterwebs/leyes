@@ -11661,6 +11661,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
     ]
   ],
   "frecuentes": [
@@ -16563,6 +16569,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-35",
+      "Artículo 35. Activación de la demanda."
     ]
   ],
   "franco": [
@@ -17895,6 +17907,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-73",
       "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-72",
+      "Artículo 72. Cultura gallega en el exterior."
     ]
   ],
   "fronterizo": [
@@ -18741,6 +18759,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-51",
       "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-40",
+      "Artículo 40. Participación en redes europeas de coopera"
     ]
   ],
   "fraudulenta": [
@@ -21299,6 +21323,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ampliación excepcional de las fechas de ven"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
     ]
   ],
   "franjas": [
@@ -21973,6 +22003,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-20",
       "Artículo 20. Especialidades."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
     ]
   ],
   "frustrar": [
@@ -23359,6 +23395,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-59",
       "Artículo 59. La imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-22",
+      "Artículo 22. Pago."
     ]
   ],
   "fraccionamientos": [
@@ -28099,6 +28141,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los sujetos gestores de re"
     ]
   ],
   "fruncirse": [
@@ -32767,6 +32815,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-14",
       "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "fruticultor": [
@@ -33405,6 +33465,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-23",
       "Artículo 23. Características básicas de los centros de "
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "fracasados": [
@@ -33429,6 +33495,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-9",
       "Artículo 9. Uso de los símbolos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-111",
+      "Artículo 111. Constitución de nuevas redes de gallegos "
     ]
   ],
   "fraternal": [

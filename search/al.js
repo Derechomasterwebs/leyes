@@ -23105,6 +23105,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-132",
       "Artículo 132. Preparación para la vida independiente."
+    ],
+    [
+      "BOE-A-2020-10783",
+      "title2",
+      "art-2",
+      "Artículo 2. Condiciones laborales básicas del profesora"
     ]
   ],
   "altas": [
@@ -34379,6 +34385,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-29",
       "Artículo 29. Proceso y criterios de acceso a las plazas"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "alterara": [
@@ -34993,6 +35005,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación administrativa acorde a la id"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-47",
+      "Artículo 47. Concepto y objeto."
     ]
   ],
   "alegar": [
@@ -38541,6 +38559,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-41",
       "Artículo 41. Registros de entradas y salidas."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title3",
+      "art-5",
+      "Artículo 5. Obligaciones generales de los centros, serv"
     ]
   ],
   "almacenaran": [
@@ -42735,6 +42759,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-96",
       "Artículo 96. Contenido y efectos del plan inicial de ac"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de actuación."
     ]
   ],
   "alijen": [
@@ -50431,6 +50461,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-36",
       "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los sujetos gestores de re"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-58",
+      "Artículo 58. Investigaciones analíticas de la calidad d"
     ]
   ],
   "alentara": [
@@ -50765,6 +50813,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-56",
       "Artículo 56. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title3",
+      "art-10",
+      "Artículo 10. Instrumentos de colaboración."
     ]
   ],
   "alineados": [
@@ -57491,6 +57545,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "alimentario": [
@@ -58719,6 +58779,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Vinculación de los créditos de gastos del p"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title3",
+      "art-16",
+      "Artículo 16. Exoneración del pago de la renta de vivien"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para la declaración de áreas con"
     ]
   ],
   "alcanzasen": [
@@ -59783,6 +59861,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title1",
+      "art-3",
+      "Artículo 3. Los bienes y derechos de dominio público o "
     ]
   ],
   "alojados": [
@@ -60445,6 +60529,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "alcanza": [
@@ -67251,6 +67347,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "aliviar": [
@@ -69793,6 +69895,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "alcanzable": [
@@ -76363,6 +76477,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-108",
       "Artículo 108. Asambleas de alcaldes."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen sancionador."
     ]
   ],
   "alterados": [
@@ -76731,6 +76851,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-67",
       "Artículo 67. Principios generales."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-61",
+      "Artículo 61. Declaración de suelos contaminados."
     ]
   ],
   "alcaldias": [
@@ -79905,6 +80031,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-72",
       "Artículo 72. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-32",
+      "Artículo 32. Funciones de las entidades gestoras de las"
     ]
   ],
   "alzar": [
@@ -80753,6 +80885,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-2",
+      "Artículo 2. Comunicación de datos identificativos y de "
     ]
   ],
   "alquilen": [
@@ -82371,6 +82509,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-57",
       "Artículo 57. Sistema voluntario de créditos de carbono "
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title2",
+      "art-3",
+      "Artículo 3. Reserva estratégica de material sanitario."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title4",
+      "art-7",
+      "Artículo 7. Corporación de Reservas Estratégicas de Mat"
     ]
   ],
   "alivio": [
@@ -83805,6 +83955,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-17",
       "Artículo 17. Apoyo a la sostenibilidad de las organizac"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-82",
+      "Artículo 82. Criterios de la política pública autonómic"
     ]
   ],
   "alveo": [
@@ -85387,6 +85543,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-56",
       "Artículo 56. Usos autorizables."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación personal de confinamiento."
     ]
   ],
   "aludidas": [
@@ -85979,6 +86141,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-118",
       "Artículo 118. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas provisionales durante la instrucci"
     ]
   ],
   "alzo": [
@@ -86827,6 +86995,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
     ]
   ],
   "aljibes": [
@@ -89357,6 +89531,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "alienables": [
@@ -89463,6 +89643,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-56",
       "Artículo 56. Inclusión social."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
     ]
   ],
   "allanase": [
@@ -92889,6 +93075,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-58",
       "Artículo 58. Potestades del personal inspector."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "alteradores": [
@@ -93285,6 +93477,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-46",
       "Artículo 46. Derecho al honor, a la intimidad personal "
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "alzarse": [
@@ -93869,6 +94073,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-66",
       "Artículo 66. Evaluación de la gestión de las unidades o"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas generales de la acción exterior gall"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
     ]
   ],
   "alternandola": [
@@ -95659,6 +95881,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-60",
+      "Artículo 60. Definiciones."
     ]
   ],
   "alimentado": [
@@ -96095,6 +96323,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-52",
       "Artículo 52. Derecho al desarrollo de la competencia di"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de fomento en los medios de comuni"
     ]
   ],
   "alternando": [
@@ -99713,6 +99947,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Plan director de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
     ]
   ],
   "albufeira": [
@@ -101171,6 +101411,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-27",
       "Artículo 27. Gobierno de los datos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-54",
+      "Artículo 54. Actividades potencialmente contaminantes d"
     ]
   ],
   "aluden": [
@@ -101887,6 +102133,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, concepto y principios de actuación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-81",
+      "Artículo 81. Objetivos de la política pública autonómic"
     ]
   ],
   "alzadamente": [
@@ -109963,6 +110215,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-53",
       "Artículo 53. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-101",
+      "Artículo 101. Bienes y derechos susceptibles de enajena"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-106",
+      "Artículo 106. Preparación de la venta."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-111",
+      "Artículo 111. La solicitud y su tramitación."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-116",
+      "Artículo 116. Competencia."
     ]
   ],
   "alertar": [
@@ -112257,6 +112533,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-17",
       "Artículo 17. Descripción del sistema."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "alelado": [
@@ -112719,6 +113001,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-92",
+      "Artículo 92. Personal voluntario en el ámbito de la coo"
     ]
   ],
   "altruistas": [
@@ -114249,6 +114537,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-15",
+      "Artículo 15. Gastos subvencionables."
     ]
   ],
   "almohadas": [
@@ -116215,6 +116509,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-32",
       "Artículo 32. Economía circular."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
     ]
   ],
   "aluviales": [
@@ -119687,6 +119987,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "alertasactual": [
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
+    ]
+  ],
+  "alimoche": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "alicantinas": [
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ]
 };

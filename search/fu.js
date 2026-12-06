@@ -24271,6 +24271,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-19",
       "Artículo 19. Investigación y gestión del conocimiento."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-94",
+      "Artículo 94. Financiación y control."
     ]
   ],
   "fundamento": [
@@ -29871,6 +29877,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-96",
       "Artículo 96. Contenido y efectos del plan inicial de ac"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-61",
+      "Artículo 61. Declaración de suelos contaminados."
     ]
   ],
   "futura": [
@@ -34633,6 +34645,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-56",
       "Artículo 56. Patronatos de parques naturales."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "fumando": [
@@ -35503,6 +35521,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-6",
       "Artículo 6. Infracciones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title5",
+      "art-11",
+      "Artículo 11. Consumo de tabaco y asimilados."
     ]
   ],
   "funiculares": [
@@ -46515,6 +46557,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-46",
       "Artículo 46. Principios de colaboración, auxilio y mutu"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-83",
+      "Artículo 83. Planificación de la Cooperación Gallega."
     ]
   ],
   "funerales": [
@@ -46547,6 +46595,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios funerarios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-9",
+      "Artículo 9. Reuniones sociales."
     ]
   ],
   "fundadores": [
@@ -52035,6 +52089,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Transmisión o cesión de la titularidad."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-27",
+      "Artículo 27. Revisión de efectos del silencio administr"
     ]
   ],
   "funcionado": [
@@ -53351,6 +53411,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-113",
       "Artículo 113. Mejora de empleo."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-15",
+      "Artículo 15. Personal."
     ]
   ],
   "fundamentaron": [
@@ -53963,6 +54029,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-33",
       "Artículo 33. Cuantía de las ayudas y pago de las ayudas"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-14",
+      "Artículo 14. El Inventario General de la Junta de Comun"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-15",
+      "Artículo 15. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ],
   "fusiones": [
@@ -54861,6 +54945,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-40",
       "Artículo 40. Otras iniciativas educativas sobre memoria"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-40",
+      "Artículo 40. Paga adicional o equivalente del personal "
     ]
   ],
   "fundo": [
@@ -55093,6 +55189,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-17",
       "Artículo 17. Inversión de la carga de la prueba."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "funebres": [
@@ -58031,6 +58133,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-33",
       "Artículo 33. Cuantía de las ayudas y pago de las ayudas"
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libros de texto y material esco"
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ],
   "fumadoras": [
@@ -58215,6 +58335,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-43",
       "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "fuerteventura": [
@@ -62405,6 +62531,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "fundamentarla": [

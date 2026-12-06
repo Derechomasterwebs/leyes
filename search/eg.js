@@ -414,5 +414,135 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-74",
       "Artículo 74. Estatutos."
     ]
+  ],
+  "egaex": [
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-5",
+      "Artículo 5. Representación del sector público autonómic"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-9",
+      "Artículo 9. Estrategia gallega de acción exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-11",
+      "Artículo 11. Tramitación de la Estrategia gallega de ac"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-12",
+      "Artículo 12. Examen por el Parlamento de Galicia."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-14",
+      "Artículo 14. Desarrollo y ejecución de la Estrategia ga"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title4",
+      "art-17",
+      "Artículo 17. Ejecución de la Estrategia gallega de acci"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title4",
+      "art-21",
+      "Artículo 21. Transparencia de los viajes y actuaciones "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-41",
+      "Artículo 41. Participación a instancia gallega en deleg"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-42",
+      "Artículo 42. Participación gallega por invitación estat"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-45",
+      "Artículo 45. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-46",
+      "Artículo 46. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-47",
+      "Artículo 47. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-48",
+      "Artículo 48. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-49",
+      "Artículo 49. Modelos de memorandos de entendimiento."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-51",
+      "Artículo 51. Procedimiento para la realización de acuer"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-56",
+      "Artículo 56. Formación del personal empleado público en"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-107",
+      "Artículo 107. Delegaciones y oficinas exteriores autonó"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-109",
+      "Artículo 109. Establecimiento de oficinas autonómicas t"
+    ]
+  ],
+  "egap": [
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-56",
+      "Artículo 56. Formación del personal empleado público en"
+    ]
   ]
 };

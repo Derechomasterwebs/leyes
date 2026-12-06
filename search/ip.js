@@ -481,6 +481,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-3",
       "Artículo 3. Dotación anual y tratamiento presupuestario"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-14",
+      "Artículo 14. Actualización de las cuantías de la ayuda "
     ]
   ],
   "iprem": [
@@ -1287,6 +1293,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-8",
       "Artículo 8. Categorías de familia monoparental."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "ipeem": [

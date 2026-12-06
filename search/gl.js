@@ -577,6 +577,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-9",
       "Artículo 9. Líneas específicas del Fondo de Cooperación"
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
     ]
   ],
   "globales": [
@@ -3959,6 +3965,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2021-527",
+      "title2",
+      "art-8",
+      "Artículo 8. Conocimiento sobre el fenómeno de la desloc"
     ]
   ],
   "glonass": [
@@ -3973,6 +3985,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-7",
       "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "glosarios": [

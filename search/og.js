@@ -132,5 +132,13 @@ window.BOE_SEARCH_SHARDS["og"] = {
       "art-65",
       "Artículo 65. Cuota tributaria."
     ]
+  ],
+  "ogc": [
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

@@ -12755,6 +12755,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-15",
       "Artículo 15. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-57",
+      "Artículo 57. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-48",
+      "Artículo 48. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title3",
+      "art-14",
+      "Artículo 14. Prescripción de sanciones."
     ]
   ],
   "votado": [
@@ -16657,6 +16675,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de Lurralde."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-26",
+      "Artículo 26. Definición de colección museística."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-109",
+      "Artículo 109. Establecimiento de oficinas autonómicas t"
     ]
   ],
   "volcanicas": [
@@ -17471,6 +17501,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-159",
       "Artículo 159. Actuaciones."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title3",
+      "art-6",
+      "Artículo 6. Voluntariedad del sistema de préstamo."
     ]
   ],
   "volado": [
@@ -18293,6 +18329,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title14",
       "art-149",
       "Artículo 149. Prescripción."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-86",
+      "Artículo 86. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-87",
+      "Artículo 87. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-57",
+      "Artículo 57. Prescripción de infracciones y sanciones."
     ]
   ],
   "voluntarios": [
@@ -21065,6 +21119,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-80",
       "Artículo 80. Consultas populares."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de delimitación de las áreas"
     ]
   ],
   "volantes": [
@@ -23753,6 +23813,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-40",
       "Artículo 40. Mesas de Contratación en los procedimiento"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-14",
+      "Artículo 14. Consejo Asesor de la Ciencia, la Tecnologí"
     ]
   ],
   "voluminosos": [

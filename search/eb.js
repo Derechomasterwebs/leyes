@@ -888,5 +888,13 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "art-10",
       "Artículo 10. Formación y sensibilización."
     ]
+  ],
+  "ebn": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ]
   ]
 };

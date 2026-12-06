@@ -6063,6 +6063,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "laboratorios": [
@@ -14899,6 +14905,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-37",
       "Artículo 37. Cerramientos laterales de los caminos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "laicos": [
@@ -18041,6 +18065,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-18",
       "Artículo 18. Responsabilidad por la omisión en el deber"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-91",
+      "Artículo 91. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "laboratoriales": [
@@ -18347,6 +18377,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lazo": [
@@ -23973,6 +24009,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "lapidas": [
@@ -25445,6 +25487,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-23",
       "Artículo 23. Características básicas de los centros de "
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-35",
+      "Artículo 35. Activación de la demanda."
     ]
   ],
   "lavadora": [
@@ -25453,6 +25501,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-35",
+      "Artículo 35. Activación de la demanda."
     ]
   ],
   "labora": [
@@ -25485,6 +25539,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-34",
       "Artículo 34. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-8",
+      "Artículo 8. Gestión integrada y su contabilización."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "lasentidades": [
@@ -25589,6 +25661,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Exigencias básicas de habitabilidad."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "lacion": [
@@ -26551,6 +26629,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-171",
       "Artículo 171. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "lagares": [
@@ -26849,6 +26933,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos ampliables."
+    ]
+  ],
+  "ladera": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ]
 };

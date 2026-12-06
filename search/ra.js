@@ -595,6 +595,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-37",
       "Artículo 37. Deberes."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-34",
+      "Artículo 34. Confinamiento por ministerio de la ley."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-35",
+      "Artículo 35. Confinamiento por la autoridad sanitaria."
     ]
   ],
   "razon": [
@@ -19879,6 +19891,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-142",
       "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-11",
+      "Artículo 11. Aprobación definitiva de las áreas de prom"
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas provisionales."
     ]
   ],
   "ratificar": [
@@ -25709,6 +25733,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Miembros de número."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ratifican": [
@@ -26975,6 +27005,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-36",
       "Artículo 36. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas provisionales."
     ]
   ],
   "ratificase": [
@@ -30199,6 +30235,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-78",
       "Artículo 78. Profesionales de las políticas y del ámbit"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "rangos": [
@@ -31259,6 +31301,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-49",
       "Artículo 49. Fondo de Cooperación Local de Cataluña. Ar"
+    ],
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-3",
+      "Artículo 3. Participación en el Fondo extraordinario ad"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen comunitario de ayudas."
     ]
   ],
   "racionalizar": [
@@ -31813,6 +31867,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-82",
       "Artículo 82. Las delegaciones territoriales del Gobiern"
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
     ]
   ],
   "ramos": [
@@ -43083,6 +43143,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-36",
+      "Artículo 36. De la oferta de empleo público u otro inst"
     ]
   ],
   "race": [
@@ -43801,6 +43867,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-20",
       "Artículo 20. Expulsión."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-43",
+      "Artículo 43. Cooperación en la ejecución de tratados."
     ]
   ],
   "rato": [
@@ -47429,6 +47501,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-83",
       "Artículo 83. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "radios": [
@@ -50879,6 +50963,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ],
+    [
+      "BOE-A-2021-4319",
+      "title1",
+      "articulo-unico-condiciones-de-acceso-a-los-establecimientos-",
+      "Artículo único. Condiciones de acceso a los establecimi"
     ]
   ],
   "rabera": [
@@ -63117,6 +63207,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-39",
       "Artículo 39. Creación de impuestos ambientales."
+    ],
+    [
+      "BOE-A-2020-15838",
+      "title1",
+      "art-1",
+      "Artículo 1. Tarifas y recargo."
     ]
   ],
   "radiotaxi": [
@@ -63557,6 +63653,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ]
+  ],
+  "raster": [
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

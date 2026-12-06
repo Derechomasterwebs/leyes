@@ -3025,6 +3025,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. De la potestad de la Junta de Extremadura a"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-4",
+      "Artículo 4. Definición y funciones de las colecciones m"
     ]
   ],
   "gozar": [
@@ -8287,6 +8293,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-18",
       "Artículo 18. Régimen jurídico de la Agencia para la Cal"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-14",
+      "Artículo 14. Bienes y derechos."
     ]
   ],
   "gocen": [
@@ -10007,6 +10025,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-9",
       "Artículo 9. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "goya": [
@@ -13587,6 +13611,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-28",
       "Artículo 28. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-21",
+      "Artículo 21. Atención a personas trans."
     ]
   ],
   "gorda": [
@@ -13973,6 +14003,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-27",
       "Artículo 27. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "goldenberg": [
@@ -14153,6 +14189,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-8",
       "Artículo 8. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
     ]
   ],
   "gogora": [
@@ -14393,6 +14435,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento, forma y plazo de "
     ]
   ],
   "gow": [

@@ -249,6 +249,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "iberico": [
@@ -723,6 +729,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-21",
       "Artículo 21. Información sobre cuentas abiertas."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-14",
+      "Artículo 14. Solicitud. Alta en la plataforma e inicio "
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-16",
+      "Artículo 16. Pago de la subvención."
     ]
   ],
   "ibiza": [
@@ -1967,6 +1985,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title8",
       "art-192",
       "Artículo 192. Portugal e Iberoamérica."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-45",
+      "Artículo 45. Fomento de la actividad científica y cultu"
     ]
   ],
   "iberoamericana": [

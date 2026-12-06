@@ -553,6 +553,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-35",
+      "Artículo 35. Sanciones."
     ]
   ],
   "iran": [
@@ -4227,6 +4239,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-34",
       "Artículo 34. Nombramientos y contrataciones de personal"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-38",
+      "Artículo 38. Responsabilidad en la gestión de la contra"
     ]
   ],
   "irregularidades": [
@@ -7635,6 +7653,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-115",
       "Artículo 115. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-63",
+      "Artículo 63. Régimen económico de las autorizaciones y "
     ]
   ],
   "irroguen": [
@@ -9027,6 +9051,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-101",
       "Artículo 101. Graduación y especificación de infraccion"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-85",
+      "Artículo 85. Gradación de las sanciones."
     ]
   ],
   "irrenunciables": [

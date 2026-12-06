@@ -817,6 +817,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-17",
       "Artículo 17. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-33",
+      "Artículo 33. Cartografía oficial."
     ]
   ],
   "horizonte": [
@@ -1677,6 +1683,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Los planes de desarrollo local (PDL)."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title3",
+      "art-11",
+      "Artículo 11. Gestión coordinada de procedimientos."
     ]
   ],
   "homologaciones": [
@@ -8227,6 +8239,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuerpos y escalas."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-17",
+      "Artículo 17. De la clasificación de los créditos compre"
     ]
   ],
   "homogeneidad": [
@@ -22077,6 +22095,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido de la medida."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "hostales": [
@@ -23217,6 +23253,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento y apoyo institucional."
     ]
   ],
   "hogares": [
@@ -32329,6 +32371,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen de protección preventiva."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "homicidio": [
@@ -34387,6 +34435,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-20",
       "Artículo 20. Especialidades."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "honorifica": [
@@ -37623,6 +37683,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-22-quater",
       "Artículo 22 quater. Deducción para familias con enferme"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "horariamente": [
@@ -38965,6 +39031,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-36",
       "Artículo 36. Conservación del firme de los caminos."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "homopolar": [
@@ -40129,6 +40201,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-42",
       "Artículo 42. Exigencia y determinación de responsabilid"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito educativo."
     ]
   ],
   "hormonal": [
@@ -40287,6 +40365,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-56",
       "Artículo 56. Medidas respecto a personas trans e inters"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-21",
+      "Artículo 21. Atención a personas trans."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria de personas trans menor"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "horticola": [
@@ -41215,6 +41311,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "homogeneizados": [
@@ -41289,6 +41391,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-52",
       "Artículo 52. Compensaciones económicas a favor de ayunt"
+    ],
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Entrega de las participaciones en el Fondo."
     ]
   ],
   "homogeneizado": [
@@ -42055,6 +42163,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-35",
+      "Artículo 35. Activación de la demanda."
     ]
   ],
   "hongo": [
@@ -44765,6 +44879,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-30",
       "Artículo 30. Formación del personal sanitario."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-21",
+      "Artículo 21. Atención a personas trans."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-27",
+      "Artículo 27. Personas mayores, con diversidad funcional"
     ]
   ],
   "honorificamente": [
@@ -45493,6 +45619,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-27",
       "Artículo 27. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "honra": [
@@ -45815,6 +45947,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title13",
       "art-62",
       "Artículo 62. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas en el ámbito del deporte."
     ]
   ],
   "horreos": [
@@ -45929,6 +46067,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "homogeneizando": [
@@ -45959,6 +46103,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "hortiguela": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ]
 };

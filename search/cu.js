@@ -27241,6 +27241,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-58",
+      "Artículo 58. Investigaciones analíticas de la calidad d"
     ]
   ],
   "cultura": [
@@ -29707,6 +29713,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-15",
       "Artículo 15. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "cubierto": [
@@ -37493,6 +37505,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-15",
       "Artículo 15. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para obtener la condición de ben"
     ]
   ],
   "cuarta": [
@@ -46405,6 +46423,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-19",
       "Artículo 19. Escolarización combinada."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "cuentan": [
@@ -53175,6 +53205,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-28",
       "Artículo 28. Obligaciones del heredero legal que curse "
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title4",
+      "art-8",
+      "Artículo 8. Financiación."
     ]
   ],
   "cumplimentaran": [
@@ -55811,6 +55853,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
     ]
   ],
   "cumplimentados": [
@@ -56619,6 +56667,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-84",
       "Artículo 84. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales."
     ]
   ],
   "curriculo": [
@@ -63169,6 +63223,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-42",
       "Artículo 42. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2021-1355",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de la Ley Foral del Impuest"
     ]
   ],
   "cubrira": [
@@ -66471,6 +66531,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-26",
       "Artículo 26. Miembros de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-42",
+      "Artículo 42. La desafectación: efectos y forma."
     ]
   ],
   "culpa": [
@@ -81395,6 +81461,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-63",
       "Artículo 63. Asamblea General."
+    ],
+    [
+      "BOE-A-2021-432",
+      "title1",
+      "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
+      "Artículo único. Régimen excepcional del Fondo Canario d"
     ]
   ],
   "cumplimentarse": [
@@ -82071,6 +82143,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Deber de información y de colaboración."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "cuartas": [
@@ -82721,6 +82799,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-90",
       "Artículo 90. Dotaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-19",
+      "Artículo 19. Asamblea general."
     ]
   ],
   "curador": [
@@ -88221,6 +88305,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. De la colaboración en la defensa judicial "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-41",
+      "Artículo 41. Participación a instancia gallega en deleg"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-91",
+      "Artículo 91. Adquisiciones sometidas a legislación espe"
     ]
   ],
   "cuantitativas": [
@@ -93627,6 +93723,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión económica en los centros docentes "
     ]
   ],
   "curve": [
@@ -97607,6 +97709,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-105",
       "Artículo 105. Criterios para la intervención en el patr"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-12",
+      "Artículo 12. Verificación extraordinaria."
     ]
   ],
   "cursen": [
@@ -98763,6 +98871,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2020-12901",
+      "title1",
+      "art-2",
+      "Artículo 2. Personal Cuidador adscrito al Departamento "
     ]
   ],
   "culto": [
@@ -99479,6 +99593,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "cumplidamente": [
@@ -100799,6 +100925,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-44",
       "Artículo 44. Licencia para la recogida de algas y argaz"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-76",
+      "Artículo 76. Inspección."
     ]
   ],
   "cubre": [
@@ -101353,6 +101485,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión económica en los centros docentes "
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "custodiaran": [
@@ -101565,6 +101709,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title7",
+      "art-129",
+      "Artículo 129. Adquisición."
     ]
   ],
   "curacion": [
@@ -106117,6 +106267,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title6",
+      "art-53",
+      "Artículo 53. Canon de saneamiento."
     ]
   ],
   "cubico": [
@@ -107247,6 +107403,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. Precio o contraprestación."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación personal de confinamiento."
     ]
   ],
   "cubrirla": [
@@ -108591,6 +108753,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-40",
       "Artículo 40. Plan de Memoria Histórica y Democrática de"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-87",
+      "Artículo 87. Consejo de la Xunta de Galicia y consejera"
     ]
   ],
   "cuadriciclos": [
@@ -109263,6 +109431,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-33",
       "Artículo 33. Archivo del Gobierno de las Illes Balears."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-14",
+      "Artículo 14. Creación y calificación de centros de inte"
     ]
   ],
   "cuestionada": [
@@ -112811,6 +112985,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-52",
       "Artículo 52. Compensaciones económicas a favor de ayunt"
+    ],
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Entrega de las participaciones en el Fondo."
     ]
   ],
   "cunicultura": [
@@ -113163,6 +113343,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-148",
       "Artículo 148. Solicitudes de adopción internacional."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-16",
+      "Artículo 16. Disolución de los centros museísticos."
     ]
   ],
   "cualificar": [
@@ -113437,6 +113623,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-26",
       "Artículo 26. Definición y naturaleza del Registro de Pr"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-110",
+      "Artículo 110. Asiento de gallegos y gallegas en el exte"
     ]
   ],
   "cursarla": [
@@ -114773,6 +114965,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-30",
       "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "cuantificara": [
@@ -114973,6 +115171,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-28",
       "Artículo 28. Cuenta satélite de producción doméstica."
+    ],
+    [
+      "BOE-A-2021-527",
+      "title2",
+      "art-7",
+      "Artículo 7. Reintegro de la ayuda recibida."
     ]
   ],
   "cuidarla": [
@@ -116739,6 +116943,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-52",
       "Artículo 52. Coordinación de funciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
     ]
   ],
   "cuatrienio": [
@@ -118404,6 +118614,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2021-8881",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-4319",
+      "title1",
+      "articulo-unico-condiciones-de-acceso-a-los-establecimientos-",
+      "Artículo único. Condiciones de acceso a los establecimi"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación personal de confinamiento."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-9594",
       "title2",
       "art-5",
       "Artículo 5. Infracciones leves."
@@ -121515,6 +121755,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-21",
       "Artículo 21. Secretaría General."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-23",
+      "Artículo 23. La secretaría."
     ]
   ],
   "cumplirian": [
@@ -121969,6 +122215,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "cubeta": [
@@ -127219,6 +127471,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-22",
       "Artículo 22. Servicio de Diversidad de Género."
+    ]
+  ],
+  "cucharas": [
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ]
+  ],
+  "cumpleanos": [
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-9",
+      "Artículo 9. Reuniones sociales."
+    ]
+  ],
+  "cubrezapatos": [
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ]
 };

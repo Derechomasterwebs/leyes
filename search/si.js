@@ -17181,6 +17181,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-72",
       "Artículo 72. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-63",
+      "Artículo 63. Captación de inversiones productivas."
     ]
   ],
   "significar": [
@@ -33359,6 +33365,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-17",
       "Artículo 17. Apoyo a la sostenibilidad de las organizac"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-12",
+      "Artículo 12. Consejería competente en investigación, de"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitudes de declaración de proyecto prio"
     ]
   ],
   "simultaneidad": [
@@ -44959,6 +44977,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-16",
       "Artículo 16. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2021-432",
+      "title1",
+      "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
+      "Artículo único. Régimen excepcional del Fondo Canario d"
     ]
   ],
   "similares": [
@@ -55167,6 +55191,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-124",
       "Artículo 124. Disposiciones específicas en relación con"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "sindic": [
@@ -58261,6 +58291,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "siquiera": [
@@ -61535,6 +61571,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "significativo": [
@@ -62811,6 +62853,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-31",
       "Artículo 31. Instrumentos de documentación y conocimien"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "significativamente": [
@@ -67279,6 +67327,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-87",
+      "Artículo 87. Procedimiento de adjudicación."
     ]
   ],
   "siga": [
@@ -68945,6 +68999,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title3",
+      "art-10",
+      "Artículo 10. Instrumentos de colaboración."
     ]
   ],
   "signifiquen": [
@@ -69297,6 +69357,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-114",
       "Artículo 114. La supervisión de la contratación pública"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-62",
+      "Artículo 62. Comercio exterior."
     ]
   ],
   "sistematizada": [
@@ -70519,6 +70585,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Entornos excluidos del derecho de acceso."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
     ]
   ],
   "silla": [
@@ -76415,6 +76505,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-99",
       "Artículo 99. Determinaciones sobre régimen urbanístico "
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-46",
+      "Artículo 46. Red sísmica."
     ]
   ],
   "sismicidad": [
@@ -76429,6 +76531,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "sismica": [
@@ -76497,6 +76605,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title3",
+      "art-21",
+      "Artículo 21. Objeto, contenido, carácter y ámbito de ap"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-23",
+      "Artículo 23. Elementos integrantes del Sistema cartográ"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-46",
+      "Artículo 46. Red sísmica."
     ]
   ],
   "sismorresistente": [
@@ -77221,6 +77353,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Delegaciones fundaciones extranjeras."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-38",
+      "Artículo 38. Responsabilidad en la gestión de la contra"
     ]
   ],
   "significa": [
@@ -78083,6 +78221,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-4319",
+      "title1",
+      "articulo-unico-condiciones-de-acceso-a-los-establecimientos-",
+      "Artículo único. Condiciones de acceso a los establecimi"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
     ]
   ],
   "sistemica": [
@@ -80063,6 +80213,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-62",
+      "Artículo 62. Procedimiento para las autorizaciones admi"
     ]
   ],
   "simulada": [
@@ -87147,6 +87309,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-107",
       "Artículo 107. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "sinoptico": [
@@ -88783,6 +88951,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
     ]
   ],
   "sistematicidad": [
@@ -89385,6 +89559,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-13",
       "Artículo 13. Órganos competentes para resolver los proc"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "silicatos": [
@@ -94097,6 +94277,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-104",
       "Artículo 104. Exenciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones."
     ]
   ],
   "simboliza": [
@@ -94957,6 +95143,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-20",
       "Artículo 20. Red autonómica de sinergia audiovisual."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-68",
+      "Artículo 68. Estrategia de especialización inteligente."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sinac": [
@@ -95491,6 +95689,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-14",
       "Artículo 14. Evaluación inicial del emplazamiento."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sintactica": [
@@ -96005,6 +96209,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sifones": [
@@ -96339,6 +96549,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de continuidad respecto de la habil"
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "silvo": [
@@ -97755,6 +97971,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. El Sistema de Indicadores Público de Navar"
+    ]
+  ],
+  "sinclinales": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ]
 };

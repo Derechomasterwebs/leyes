@@ -10869,6 +10869,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15. Competencias de las agencias administrativ"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo de Dirección."
     ]
   ],
   "elaboraran": [
@@ -37843,6 +37849,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Instrumentos de planificación estratégica p"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title7",
+      "art-135",
+      "Artículo 135. Constitución."
     ]
   ],
   "eluda": [
@@ -38149,6 +38161,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-14",
       "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "elabora": [
@@ -38673,6 +38697,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Operaciones estadísticas."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-28",
+      "Artículo 28. Elaboración y aprobación del presupuesto."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-8",
+      "Artículo 8. Propuesta de concesión."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-19",
+      "Artículo 19. Propuesta de concesión y resolución."
     ]
   ],
   "elevada": [
@@ -40763,6 +40805,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-77",
       "Artículo 77. Lengua de las disposiciones y comunicacion"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "eligen": [
@@ -50725,6 +50773,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-23",
       "Artículo 23. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-89",
+      "Artículo 89. Consejo Gallego de Cooperación para el Des"
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
     ]
   ],
   "elevados": [
@@ -51525,6 +51585,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20. Publicación y remisión."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-88",
+      "Artículo 88. Órgano de dirección de la Administración a"
     ]
   ],
   "elevando": [
@@ -55053,6 +55119,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-21",
       "Artículo 21. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
     ]
   ],
   "eliminen": [
@@ -58769,6 +58841,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-87",
       "Artículo 87. Régimen jurídico de la transferencia de co"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
     ]
   ],
   "electrificado": [
@@ -59201,6 +59279,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-30",
       "Artículo 30. Retirada de simbología contraria a la memo"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "eliminado": [
@@ -60569,6 +60653,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Reglas especiales para los supuestos de co"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-33",
+      "Artículo 33. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-35",
+      "Artículo 35. Activación de la demanda."
     ]
   ],
   "elevan": [
@@ -62745,6 +62847,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-22",
       "Artículo 22. Aplazamiento excepcional de deudas tributa"
+    ],
+    [
+      "BOE-A-2021-3493",
+      "title1",
+      "art-1",
+      "Artículo 1. Aplazamiento excepcional de deudas tributar"
     ]
   ],
   "elaboradoras": [
@@ -63469,6 +63577,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "eligiendolo": [
@@ -67245,6 +67359,22 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones con la Administración de la Comu"
+    ]
+  ],
+  "ellis": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ]
+  ],
+  "electrodomestico": [
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-35",
+      "Artículo 35. Activación de la demanda."
     ]
   ]
 };

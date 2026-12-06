@@ -332,5 +332,13 @@ window.BOE_SEARCH_SHARDS["mp"] = {
       "art-34",
       "Artículo 34. Supresión del ingreso por anticipado en el"
     ]
+  ],
+  "mpp": [
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-3",
+      "Artículo 3. Participación en el Fondo extraordinario ad"
+    ]
   ]
 };

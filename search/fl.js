@@ -10639,6 +10639,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-19",
       "Artículo 19. Flexibilización del calendario de cierre d"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-28",
+      "Artículo 28. Aplicación general de la fase 2 del proces"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-31",
+      "Artículo 31. Aplicación general de la fase 1 del proces"
     ]
   ],
   "flexibles": [
@@ -11169,6 +11181,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title2",
+      "art-7",
+      "Artículo 7. La senda social del sistema regional de I+D"
     ]
   ],
   "fluye": [
@@ -13643,6 +13661,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-25",
       "Artículo 25. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-16",
+      "Artículo 16. Participación de Galicia en la Estrategia "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-113",
+      "Artículo 113. Registro de personas foráneas con interes"
     ]
   ],
   "flexibilizada": [
@@ -15651,6 +15681,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-13",
       "Artículo 13. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "floristerias": [

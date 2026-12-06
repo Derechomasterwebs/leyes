@@ -1635,6 +1635,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-29",
       "Artículo 29. Informes de los órganos competentes en mat"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-12",
+      "Artículo 12. Protección de la salud humana y del medio "
     ]
   ],
   "olvido": [
@@ -2143,6 +2149,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-6",
       "Artículo 6. Pluralidad y universalidad culturales."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "olivenza": [

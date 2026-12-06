@@ -6227,6 +6227,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-60",
       "Artículo 60. Plan Director de Red Natura 2000 de Euskad"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "ayudara": [
@@ -6539,6 +6545,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-21",
       "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento, forma y plazo de "
     ]
   ],
   "ayudantia": [

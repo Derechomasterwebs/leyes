@@ -11849,6 +11849,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento de evaluación ambiental estra"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-10",
+      "Artículo 10. Inicio de la programación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-11",
+      "Artículo 11. Tramitación de la Estrategia gallega de ac"
     ]
   ],
   "bonificara": [
@@ -17435,6 +17447,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title2",
+      "art-23",
+      "Artículo 23. Requisitos específicos de las personas ben"
     ]
   ],
   "bombilla": [
@@ -21841,6 +21859,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-9",
+      "Artículo 9. Reuniones sociales."
     ]
   ],
   "boda": [
@@ -22799,6 +22823,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-25",
       "Artículo 25. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2020-12901",
+      "title1",
+      "art-3",
+      "Artículo 3. Personal con puestos de trabajo de Servicio"
     ]
   ],
   "bompus": [
@@ -22849,6 +22879,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-27",
       "Artículo 27. Limitaciones al consumo de bebidas alcohól"
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-6",
+      "Artículo 6. Consumo de alcohol no autorizado en vía púb"
     ]
   ],
   "bornemisza": [

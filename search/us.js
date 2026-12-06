@@ -5515,6 +5515,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de los Municipios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "usados": [
@@ -12185,6 +12197,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-114",
       "Artículo 114. Contenido del acuerdo de autorización de "
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "usual": [
@@ -12529,6 +12547,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-45",
       "Artículo 45. Aplazamiento de pago."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-103",
+      "Artículo 103. Pago del precio por parte de los adquiren"
     ]
   ],
   "usura": [
@@ -13637,6 +13661,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-84",
       "Artículo 84. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-29",
+      "Artículo 29. Objeto y órganos competentes."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-30",
+      "Artículo 30. Iniciación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-31",
+      "Artículo 31. Terminación del procedimiento y ejecución."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-32",
+      "Artículo 32. Indemnización de daños y perjuicios."
     ]
   ],
   "usarlas": [
@@ -14595,6 +14643,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-26",
+      "Artículo 26. Objeto y órganos competentes."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-29",
+      "Artículo 29. Objeto y órganos competentes."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-30",
+      "Artículo 30. Iniciación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-31",
+      "Artículo 31. Terminación del procedimiento y ejecución."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-34",
+      "Artículo 34. Infracciones."
     ]
   ],
   "usurpados": [
@@ -14621,6 +14699,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-84",
       "Artículo 84. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-31",
+      "Artículo 31. Terminación del procedimiento y ejecución."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-32",
+      "Artículo 32. Indemnización de daños y perjuicios."
     ]
   ],
   "usucapion": [
@@ -14821,6 +14911,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-87",
       "Artículo 87. Forma."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-39",
+      "Artículo 39. Forma de la afectación."
     ]
   ],
   "usuj": [

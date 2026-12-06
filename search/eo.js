@@ -397,6 +397,30 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title5",
       "art-59",
       "Artículo 59. Sostenibilidad económica y social del sect"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-60",
+      "Artículo 60. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-62",
+      "Artículo 62. Procedimiento para las autorizaciones admi"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-68",
+      "Artículo 68. Tramitación de infraestructuras de evacuac"
     ]
   ],
   "eolicidad": [
@@ -877,6 +901,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de un proyecto y efectos adver"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-61",
+      "Artículo 61. Régimen general de las autorizaciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-67",
+      "Artículo 67. Admisión a trámite de solicitudes de autor"
     ]
   ],
   "eolicas": [
@@ -1011,6 +1047,24 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title6",
       "art-68",
       "Artículo 68. Contribuyentes."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-62",
+      "Artículo 62. Procedimiento para las autorizaciones admi"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-65",
+      "Artículo 65. Documentación precisa para la solicitud de"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-67",
+      "Artículo 67. Admisión a trámite de solicitudes de autor"
     ]
   ],
   "eod": [
@@ -1465,6 +1519,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title6",
       "art-71",
       "Artículo 71. Base imponible."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "eot": [

@@ -38645,6 +38645,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Profesión de entrenador o entrenadora."
+    ],
+    [
+      "BOE-A-2021-4319",
+      "title1",
+      "articulo-unico-condiciones-de-acceso-a-los-establecimientos-",
+      "Artículo único. Condiciones de acceso a los establecimi"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
     ]
   ],
   "terminales": [
@@ -41021,6 +41033,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-29",
       "Artículo 29. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación personal de confinamiento."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "telematico": [
@@ -44261,6 +44285,84 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-32",
       "Artículo 32. Documentos Informativos Territoriales."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición y funciones de los centros de in"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación y calificación de museos y colecc"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-14",
+      "Artículo 14. Creación y calificación de centros de inte"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-17",
+      "Artículo 17. Registro General de Centros Museísticos de"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-19",
+      "Artículo 19. Tipos de redes."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-28",
+      "Artículo 28. Recepción de fondos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-39",
+      "Artículo 39. De la investigación."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-40",
+      "Artículo 40. De la difusión y comunicación."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-47",
+      "Artículo 47. Promoción de iniciativas privadas en centr"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title2",
+      "art-26",
+      "Artículo 26. Financiación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title3",
+      "art-31",
+      "Artículo 31. Financiación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-36",
+      "Artículo 36. Financiación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-41",
+      "Artículo 41. Financiación."
     ]
   ],
   "tercio": [
@@ -46939,6 +47041,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-40",
       "Artículo 40. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica y competencia."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-15",
+      "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-38",
+      "Artículo 38. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-39",
+      "Artículo 39. Elementos fundamentales."
     ]
   ],
   "tenido": [
@@ -57267,6 +57399,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-124",
       "Artículo 124. Derechos y deberes de las personas o fami"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-89",
+      "Artículo 89. Concurrencia de sanciones y relaciones con"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-45",
+      "Artículo 45. Clases de sanciones."
     ]
   ],
   "tecnologicos": [
@@ -60347,6 +60491,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-13",
+      "Artículo 13. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "telefericos": [
@@ -66415,6 +66571,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2020-12899",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del anexo de la Ley 3/2017 de "
     ]
   ],
   "tecnificacion": [
@@ -70603,6 +70765,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-20",
       "Artículo 20. Procedimiento de inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-40",
+      "Artículo 40. Interoperabilidad."
+    ],
+    [
+      "BOE-A-2021-758",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas relativas a la convocatoria y celeb"
     ]
   ],
   "tendencia": [
@@ -71019,6 +71193,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-20",
       "Artículo 20. Niveles de alerta."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-17",
+      "Artículo 17. Niveles de alerta."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-34",
+      "Artículo 34. Confinamiento por ministerio de la ley."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-35",
+      "Artículo 35. Confinamiento por la autoridad sanitaria."
     ]
   ],
   "tendranla": [
@@ -78629,6 +78821,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Inmuebles desocupados con carácter permanen"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "telecomunicacion": [
@@ -82059,6 +82257,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-34",
       "Artículo 34. Adquisición de productos textiles."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas básicas de la política de residuos d"
     ]
   ],
   "tema": [
@@ -82721,6 +82931,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-70",
       "Artículo 70. Colaboración."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title2",
+      "art-8",
+      "Artículo 8. Enfoque de género."
     ]
   ],
   "termica": [
@@ -86647,6 +86863,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "tervicies": [
@@ -90369,6 +90603,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Transformación de fundación del sector públ"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-5",
+      "Artículo 5. Pérdida de ingresos subvencionable."
     ]
   ],
   "templo": [
@@ -92181,6 +92427,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-61",
       "Artículo 61. Exposición."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y funciones de los museos."
     ]
   ],
   "temporero": [
@@ -93911,6 +94163,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-50",
       "Artículo 50. Ejercicio Económico."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-24",
+      "Artículo 24. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-28",
+      "Artículo 28. Terminación del procedimiento."
     ]
   ],
   "tenerlos": [
@@ -94469,6 +94733,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-79",
+      "Artículo 79. Ámbito de aplicación."
     ]
   ],
   "terna": [
@@ -96317,6 +96587,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-25",
       "Artículo 25. Apoyo en materia de integración laboral."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2021-432",
+      "title1",
+      "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
+      "Artículo único. Régimen excepcional del Fondo Canario d"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title8",
+      "art-24",
+      "Artículo 24. Prestación del servicio en la modalidad no"
     ]
   ],
   "terrorista": [
@@ -98589,6 +98877,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-21",
+      "Artículo 21. Pérdida del derecho al cobro y reintegro d"
     ]
   ],
   "terrenales": [
@@ -99885,6 +100179,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-36",
       "Artículo 36. Deberes relativos a la producción de infor"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "testificales": [
@@ -100399,6 +100699,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-22",
       "Artículo 22. Investigación y difusión."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-45",
+      "Artículo 45. Fomento de la actividad científica y cultu"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "tensiones": [
@@ -101913,6 +102225,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-72",
+      "Artículo 72. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
     ]
   ],
   "tenderse": [
@@ -102037,6 +102361,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-31",
+      "Artículo 31. Aportación de documentación."
     ]
   ],
   "tercerista": [
@@ -104337,6 +104673,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-16",
       "Artículo 16. Servicios esenciales digitales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "temeraria": [
@@ -105855,6 +106197,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitación del horario de cierre de los est"
     ]
   ],
   "terraplenes": [
@@ -113383,6 +113755,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-37",
       "Artículo 37. Deberes."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "teleformacion": [
@@ -113761,6 +114139,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-24",
       "Artículo 24. Cadena de valor textil."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title2",
+      "art-23",
+      "Artículo 23. Requisitos específicos de las personas ben"
     ]
   ],
   "tejas": [
@@ -117635,6 +118031,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-4",
+      "Artículo 4. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de actuación en materia sanitaria."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "tecnologos": [
@@ -117673,6 +118093,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-46",
       "Artículo 46. Puesta en valor y transferencia del conoci"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title5",
+      "art-24",
+      "Artículo 24. Recursos humanos del sistema de I+D+i de C"
     ]
   ],
   "telemedidas": [
@@ -120189,6 +120615,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de Referencia Geodésico."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "telemetria": [
@@ -121741,6 +122173,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "terremoto": [
@@ -127483,6 +127921,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-21",
+      "Artículo 21. Pérdida del derecho al cobro y reintegro d"
     ]
   ],
   "testifiquen": [
@@ -127889,6 +128333,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-74-quinquies",
       "Artículo 74 quinquies. Residencia para teletrabajo de c"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
     ]
   ],
   "temporizacion": [
@@ -129209,6 +129659,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "tengo": [
@@ -129891,6 +130347,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-23",
       "Artículo 23. Áreas con mercado de vivienda tenso."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para la declaración de áreas con"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimiento para la declaración de áreas "
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la declaración de áreas con me"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-5",
+      "Artículo 5. Índice de referencia de precios de alquiler"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de la renta inicial del alqui"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-13",
+      "Artículo 13. Deber de informar sobre el régimen de cont"
     ]
   ],
   "teleintervencion": [
@@ -130885,6 +131383,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "termcat": [

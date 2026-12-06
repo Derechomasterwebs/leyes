@@ -6215,6 +6215,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-12",
       "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de la renta inicial del alqui"
     ]
   ],
   "erasmus": [
@@ -6537,6 +6543,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-41",
       "Artículo 41. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas en el ámbito del deporte."
     ]
   ],
   "erige": [
@@ -8353,6 +8365,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-25",
       "Artículo 25. Incompatibilidades o exclusiones."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para el sostenimiento del empleo y "
     ]
   ],
   "eras": [
@@ -9393,6 +9411,20 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "ere": [
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-14",
+      "Artículo 14. Requisitos, condiciones e incompatibilidad"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-17",
+      "Artículo 17. Documentación que hay que presentar con la"
     ]
   ]
 };

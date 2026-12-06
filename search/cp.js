@@ -426,5 +426,21 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-84",
       "Artículo 84. Centros de procesamiento de datos."
     ]
+  ],
+  "cplp": [
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "cplre": [
+    [
+      "BOE-A-2021-5211",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos de la acción exterior gallega."
+    ]
   ]
 };

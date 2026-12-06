@@ -13279,6 +13279,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-23",
       "Artículo 23. Red de Geodesia Activa de Aragón (ARAGEA)."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ett": [
@@ -15383,6 +15389,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title9",
       "art-162",
       "Artículo 162. Prioridad en subvenciones y bonificacione"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y funciones de los museos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-4",
+      "Artículo 4. Definición y funciones de las colecciones m"
     ]
   ],
   "etnografia": [
@@ -15561,6 +15579,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-28",
       "Artículo 28. En relación con la interculturalidad."
+    ]
+  ],
+  "etimologico": [
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ]
 };

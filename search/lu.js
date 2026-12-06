@@ -6209,6 +6209,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-29",
       "Artículo 29. El suelo como función natural."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-78",
+      "Artículo 78. La política pública autonómica de cooperac"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para el sostenimiento del empleo y "
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title6",
+      "art-15",
+      "Artículo 15. Inversión y justificación de fondos europe"
     ]
   ],
   "lugano": [
@@ -6963,6 +6981,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title3",
+      "art-7",
+      "Artículo 7. El complemento específico."
     ]
   ],
   "lubricantes": [
@@ -11539,6 +11563,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title6",
+      "art-54",
+      "Artículo 54. Tasas propias y otros ingresos de derecho "
     ]
   ],
   "luminosa": [
@@ -12573,6 +12603,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-35",
       "Artículo 35. Principio de coeducación, planes y conteni"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "luminicas": [
@@ -12767,6 +12809,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-69",
       "Artículo 69. Medidas específicas de salvaguarda."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-27",
+      "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-28",
+      "Artículo 28. Observatorio de la Lusofonía Valentín Paz "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-70",
+      "Artículo 70. Internacionalización del Sistema universit"
     ]
   ],
   "lugeon": [
@@ -12893,6 +12959,58 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-3",
       "Artículo 3. Gestión de los ingresos públicos de la Admi"
+    ]
+  ],
+  "lustros": [
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-9",
+      "Artículo 9. Estrategia gallega de acción exterior."
+    ]
+  ],
+  "lusofona": [
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-16",
+      "Artículo 16. Participación de Galicia en la Estrategia "
+    ]
+  ],
+  "luso": [
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ]
+  ],
+  "lusofonos": [
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-27",
+      "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
+    ]
+  ],
+  "lusofono": [
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-73",
+      "Artículo 73. Lengua gallega en el exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
     ]
   ]
 };

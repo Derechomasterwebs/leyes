@@ -10793,6 +10793,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Listas de aspirantes a la contratación tem"
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-3",
+      "Artículo 3. Llamamiento."
     ]
   ],
   "llegue": [
@@ -14191,6 +14197,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-15",
       "Artículo 15. Aprobación previa y expediente de tramitac"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title7",
+      "art-38",
+      "Artículo 38. Objeto y funciones."
     ]
   ],
   "llegasen": [
@@ -18043,6 +18055,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-65",
       "Artículo 65. Colaboración con las instituciones estatut"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ],
   "llevarlo": [
@@ -22109,6 +22127,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-29",
+      "Artículo 29. Transcurso y suspensión del plazo para la "
     ]
   ],
   "llamaran": [
@@ -22959,6 +22983,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-25",
       "Artículo 25. Permuta de cosa futura."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-87",
+      "Artículo 87. Procedimiento de adjudicación."
     ]
   ],
   "llevarlos": [
@@ -27627,6 +27657,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-27",
       "Artículo 27. Tramitación anticipada de expedientes de g"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
     ]
   ],
   "llevaba": [

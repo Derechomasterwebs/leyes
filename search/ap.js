@@ -1629,6 +1629,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-13",
       "Artículo 13. Orden de inicio."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "apoyado": [
@@ -35221,6 +35227,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-55",
       "Artículo 55. Envejecimiento saludable."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-61",
+      "Artículo 61. Comercio en el mercado interior."
     ]
   ],
   "aparezca": [
@@ -40463,6 +40475,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-29",
       "Artículo 29. Apuestas."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales."
     ]
   ],
   "apreciara": [
@@ -47957,6 +47981,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-33",
       "Artículo 33. Resolución."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-14",
+      "Artículo 14. Desarrollo y ejecución de la Estrategia ga"
     ]
   ],
   "aprendizajes": [
@@ -48661,6 +48691,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-27",
       "Artículo 27. Educación y formación."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libros de texto y material esco"
     ]
   ],
   "aplicando": [
@@ -50021,6 +50057,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-42",
       "Artículo 42. Exigencia y determinación de responsabilid"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-89",
+      "Artículo 89. Concurrencia de sanciones y relaciones con"
     ]
   ],
   "aprecien": [
@@ -57589,6 +57631,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-68",
       "Artículo 68. Especies Silvestres en Régimen de Protecci"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-21",
+      "Artículo 21. Justificación."
     ]
   ],
   "aplicativa": [
@@ -60623,6 +60677,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-20",
       "Artículo 20. Otras obligaciones específicas."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-9",
+      "Artículo 9. Estrategia gallega de acción exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-76",
+      "Artículo 76. Promoción de servicios sanitarios hacia el"
     ]
   ],
   "aprobatorio": [
@@ -70809,6 +70875,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-30",
       "Artículo 30. Personal de la Agencia."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-78",
+      "Artículo 78. La política pública autonómica de cooperac"
     ]
   ],
   "aportandose": [
@@ -75199,6 +75271,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Ampliación excepcional de las fechas de ven"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-103",
+      "Artículo 103. Pago del precio por parte de los adquiren"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-15",
+      "Artículo 15. De la liquidación de los presupuestos de l"
+    ],
+    [
+      "BOE-A-2021-758",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas relativas a la convocatoria y celeb"
     ]
   ],
   "apreciar": [
@@ -78953,6 +79043,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Ampliación excepcional de las fechas de ven"
+    ],
+    [
+      "BOE-A-2021-3493",
+      "title1",
+      "art-1",
+      "Artículo 1. Aplazamiento excepcional de deudas tributar"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-103",
+      "Artículo 103. Pago del precio por parte de los adquiren"
     ]
   ],
   "apreciaran": [
@@ -82597,6 +82699,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-23",
       "Artículo 23. Aceptación."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-99",
+      "Artículo 99. Reglas generales para las adquisiciones a "
     ]
   ],
   "apartara": [
@@ -84403,6 +84511,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-23",
       "Artículo 23. Publicación de candidaturas, subsanación d"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-99",
+      "Artículo 99. Reglas generales para las adquisiciones a "
     ]
   ],
   "aprovisionamiento": [
@@ -85059,6 +85173,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-63",
       "Artículo 63. Medidas de promoción de la eficiencia."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-77",
+      "Artículo 77. Defensa de los intereses del sector del ma"
     ]
   ],
   "aperitivos": [
@@ -89437,6 +89557,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-61",
       "Artículo 61. Documentación de las actuaciones inspector"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-86",
+      "Artículo 86. Tasaciones periciales."
     ]
   ],
   "aparentemente": [
@@ -89715,6 +89841,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "apatrida": [
@@ -90121,6 +90253,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-41",
       "Artículo 41. Cultura y estrategia para una educación in"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-47",
+      "Artículo 47. Plan de infraestructuras de servicios soci"
     ]
   ],
   "apartarse": [
@@ -90357,6 +90495,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title9",
       "art-118",
       "Artículo 118. Determinación de la participación en cada"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-13",
+      "Artículo 13. Jerarquía de residuos."
     ]
   ],
   "aparatado": [
@@ -93905,6 +94049,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-114",
       "Artículo 114. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios de la Ge"
     ]
   ],
   "apartandose": [
@@ -97617,6 +97767,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas en el ámbito familiar."
     ]
   ],
   "aportarlo": [
@@ -99185,6 +99341,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
     ]
   ],
   "aproxime": [
@@ -99397,6 +99559,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-22",
       "Artículo 22. Criterios de graduación de los incumplimie"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-21",
+      "Artículo 21. Pérdida del derecho al cobro y reintegro d"
     ]
   ],
   "apoyando": [
@@ -100787,6 +100955,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-13",
       "Artículo 13. Consejo Asesor de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title5",
+      "art-13",
+      "Artículo 13. Infracciones graves."
     ]
   ],
   "aplazarse": [
@@ -101813,6 +101987,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2021-3493",
+      "title1",
+      "art-1",
+      "Artículo 1. Aplazamiento excepcional de deudas tributar"
     ]
   ],
   "aplicabilidad": [
@@ -102187,6 +102367,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del sistema de I+D+i de Castill"
     ]
   ],
   "aprender": [
@@ -103033,6 +103219,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-126",
       "Artículo 126. Tarifas."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-27",
+      "Artículo 27. Iniciación e instrucción del procedimiento"
     ]
   ],
   "aprovechadas": [
@@ -105599,6 +105791,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-17",
       "Artículo 17. Justificación mediante cuenta justificativ"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-18",
+      "Artículo 18. Actividad de comprobación e inspección."
     ]
   ],
   "apremiado": [
@@ -111261,6 +111459,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-8",
       "Artículo 8. Presidencia de la Autoridad Vasca de Protec"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-11",
+      "Artículo 11. Aprobación definitiva de las áreas de prom"
     ]
   ],
   "apropiacion": [
@@ -111545,6 +111749,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
     ]
   ],
   "aprovecharan": [
@@ -113525,6 +113735,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title9",
       "art-174",
       "Artículo 174. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-28",
+      "Artículo 28. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-44",
+      "Artículo 44. Mutaciones demaniales."
     ]
   ],
   "aparecidos": [
@@ -119291,6 +119513,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "apliacion": [
@@ -119661,6 +119889,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-54",
       "Artículo 54. Valorización en antiguas canteras sin plan"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades sujetas a comunicación."
     ]
   ],
   "aparcar": [
@@ -120213,6 +120447,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-11",
       "Artículo 11. Sistema de Concejo."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de actuación."
     ]
   ],
   "apostar": [
@@ -120561,6 +120801,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title4",
+      "art-22",
+      "Artículo 22. Financiación y gestión."
     ]
   ],
   "apartadero": [
@@ -121939,6 +122191,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-13-ter",
       "Artículo 13 ter. Deducciones en la cuota del impuesto s"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title2",
+      "art-8",
+      "Artículo 8. Informe de evaluación y seguimiento."
     ]
   ],
   "apilaran": [
@@ -123263,6 +123521,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-40",
       "Artículo 40. Incumplimiento de las condiciones y de las"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-21",
+      "Artículo 21. Pérdida del derecho al cobro y reintegro d"
     ]
   ],
   "apoyandolos": [
@@ -124817,6 +125081,26 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-44",
       "Artículo 44. Graduación de las sanciones."
+    ]
+  ],
+  "apeu": [
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-2",
+      "Artículo 2. Áreas de promoción económica urbana."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-7",
+      "Artículo 7. Determinación de la participación en el áre"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-8",
+      "Artículo 8. Estatutos de la entidad gestora."
     ]
   ]
 };

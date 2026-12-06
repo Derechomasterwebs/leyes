@@ -32163,6 +32163,60 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-16",
+      "Artículo 16. Participación de Galicia en la Estrategia "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-22",
+      "Artículo 22. Ámbito de la Eurorregión."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-27",
+      "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-28",
+      "Artículo 28. Observatorio de la Lusofonía Valentín Paz "
     ]
   ],
   "porcinos": [
@@ -33127,6 +33181,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-33",
       "Artículo 33. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title7",
+      "art-38",
+      "Artículo 38. Objeto y funciones."
     ]
   ],
   "porciones": [
@@ -50461,6 +50521,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-47",
       "Artículo 47. El principio de coordinación en la actuaci"
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title3",
+      "art-10",
+      "Artículo 10. Graduación de las sanciones."
     ]
   ],
   "portados": [
@@ -59115,6 +59181,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-54",
       "Artículo 54. Atención farmacéutica."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ],
   "poblaciones": [
@@ -62937,6 +63009,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-64",
       "Artículo 64. Recursos de alzada y de reposición."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-20",
+      "Artículo 20. Obligatoriedad de la inscripción en genera"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-108",
+      "Artículo 108. Adjudicación directa."
     ]
   ],
   "ponderara": [
@@ -79515,6 +79599,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-12",
       "Artículo 12. Actividades prioritarias de mecenazgo."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para la declaración de áreas con"
     ]
   ],
   "positivamente": [
@@ -81117,6 +81207,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-41",
       "Artículo 41. Catálogo de Servicios."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-54",
+      "Artículo 54. Información sobre los procedimientos y ser"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimiento para la declaración de áreas "
     ]
   ],
   "ponerla": [
@@ -82141,6 +82243,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-20",
       "Artículo 20. Actualización de las ponencias de valoraci"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-9",
+      "Artículo 9. Valoración de los proyectos."
     ]
   ],
   "posponer": [
@@ -84829,6 +84937,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-27",
       "Artículo 27. Espectáculos con animales."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-117",
+      "Artículo 117. Adjudicación."
+    ],
+    [
+      "BOE-A-2020-12899",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Decreto 91/2018, de 31 de "
     ]
   ],
   "portes": [
@@ -87091,6 +87211,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-77",
       "Artículo 77. El portugués como segunda lengua extranjer"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-27",
+      "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
     ]
   ],
   "polivalente": [
@@ -98253,6 +98385,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-35",
       "Artículo 35. Obligación de responder."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-39",
+      "Artículo 39. Fundamentos de la acción exterior gallega "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-67",
+      "Artículo 67. Colaboración hacia el exterior."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "potencien": [
@@ -102631,6 +102787,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-21",
       "Artículo 21. Autorizaciones, licencias y registros."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-34",
+      "Artículo 34. Superficie construida ponderada de las áre"
     ]
   ],
   "porosas": [
@@ -103577,6 +103739,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-11",
       "Artículo 11. Derechos y obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-63",
+      "Artículo 63. Sujetos responsables de la descontaminació"
     ]
   ],
   "poseedora": [
@@ -103867,6 +104035,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-46",
       "Artículo 46. Del acceso a los documentos de titularidad"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-63",
+      "Artículo 63. Sujetos responsables de la descontaminació"
     ]
   ],
   "poderse": [
@@ -104477,6 +104651,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-31",
       "Artículo 31. Impulso y tramitación."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-27",
+      "Artículo 27. Infraestructuras científico-tecnológicas."
     ]
   ],
   "pormenorizada": [
@@ -108271,6 +108451,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Proyectos de repotenciación que no requiere"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-60",
+      "Artículo 60. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-65",
+      "Artículo 65. Documentación precisa para la solicitud de"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-66",
+      "Artículo 66. Documentación precisa para la solicitud de"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-67",
+      "Artículo 67. Admisión a trámite de solicitudes de autor"
     ]
   ],
   "politecnica": [
@@ -108679,6 +108883,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-44",
+      "Artículo 44. Bolsas de plástico y productos de plástico"
     ]
   ],
   "polimeros": [
@@ -108765,6 +108975,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-23",
       "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "polimericos": [
@@ -108823,6 +109039,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "polietileno": [
@@ -109307,6 +109529,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-66",
+      "Artículo 66. Polo de excelencia hacia el exterior."
     ]
   ],
   "posautorizacion": [
@@ -110183,6 +110411,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-10",
       "Artículo 10. Cooperación transfronteriza e interregiona"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-25",
+      "Artículo 25. Planificación estratégica y programación d"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-59",
+      "Artículo 59. Cooperación medioambiental exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-71",
+      "Artículo 71. Impulso del voluntariado social gallego."
     ]
   ],
   "postobligatorios": [
@@ -114993,6 +115251,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-39",
+      "Artículo 39. Forma de la afectación."
     ]
   ],
   "pollen": [
@@ -115189,6 +115453,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-30",
       "Artículo 30. Finalidad."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-12",
+      "Artículo 12. Confidencialidad y protección de datos per"
     ]
   ],
   "portarlas": [
@@ -116479,6 +116749,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidad de Acompañamiento Empresarial."
     ]
   ],
   "portainjerto": [
@@ -117557,6 +117833,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-27",
+      "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-59",
+      "Artículo 59. Cooperación medioambiental exterior."
     ]
   ],
   "polilla": [
@@ -119483,6 +119789,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
     ]
   ],
   "portantes": [
@@ -120309,6 +120621,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Fuero territorial de la Junta de Extremadur"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-39",
+      "Artículo 39. Forma de la afectación."
     ]
   ],
   "portadora": [
@@ -121939,6 +122257,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-48",
       "Artículo 48. Infraestructuras de conexión intercuencas."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 Bis. Bono-Libro/Cheque-Libro."
     ]
   ],
   "podologo": [
@@ -122251,6 +122575,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-17",
       "Artículo 17. Indemnización por sacrificio."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-35",
+      "Artículo 35. Confinamiento por la autoridad sanitaria."
     ]
   ],
   "poste": [
@@ -122631,6 +122961,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-21",
       "Artículo 21. Contenido del Plan director."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "poseerlas": [
@@ -125091,6 +125427,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-60",
+      "Artículo 60. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-67",
+      "Artículo 67. Admisión a trámite de solicitudes de autor"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ],
   "polea": [
@@ -127999,6 +128353,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-40",
       "Artículo 40. Reducción en los plazos de resolución."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-27",
+      "Artículo 27. Revisión de efectos del silencio administr"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-28",
+      "Artículo 28. Revisión de plazos de resolución."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-29",
+      "Artículo 29. Transcurso y suspensión del plazo para la "
     ]
   ],
   "postas": [
@@ -129287,6 +129659,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "portugueses": [
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-27",
+      "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-82",
+      "Artículo 82. Criterios de la política pública autonómic"
+    ]
+  ],
+  "positioning": [
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "postergadas": [
+    [
+      "BOE-A-2020-9592",
+      "title1",
+      "art-3",
+      "Artículo 3. Moratoria de la emisión de liquidaciones de"
     ]
   ]
 };

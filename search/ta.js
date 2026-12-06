@@ -7031,6 +7031,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-41",
       "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-15",
+      "Artículo 15. Revisión de la Estrategia gallega de acció"
     ]
   ],
   "tareas": [
@@ -10659,6 +10665,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-150",
       "Artículo 150. Selección de familias adoptantes y prepar"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-13",
+      "Artículo 13. Prórroga del Convenio."
     ]
   ],
   "tablon": [
@@ -11941,6 +11953,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Buen uso de las instalaciones docentes, med"
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-2",
+      "Artículo 2. Jornadas y horarios de trabajo."
     ]
   ],
   "tasacion": [
@@ -17459,6 +17477,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-17",
       "Artículo 17. Tratamientos tasados de datos personales e"
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de préstamo y banco de libros. Fina"
     ]
   ],
   "tasadora": [
@@ -17835,6 +17859,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-17",
       "Artículo 17. Tasaciones."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-86",
+      "Artículo 86. Tasaciones periciales."
     ]
   ],
   "tarifa": [
@@ -34421,6 +34451,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-94",
+      "Artículo 94. Financiación y control."
     ]
   ],
   "tantalio": [
@@ -38783,6 +38819,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-30",
       "Artículo 30. Programa de fomento del emprendimiento ent"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title5",
+      "art-24",
+      "Artículo 24. Recursos humanos del sistema de I+D+i de C"
     ]
   ],
   "tacticas": [
@@ -40687,6 +40729,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-25",
       "Artículo 25. Horario general de las actividades permane"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-5",
+      "Artículo 5. Pérdida de ingresos subvencionable."
     ]
   ],
   "taquillaje": [
@@ -41169,6 +41223,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title17",
       "art-12-4",
       "Artículo 12. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "tararan": [
@@ -42189,6 +42249,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-23",
       "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-44",
+      "Artículo 44. Bolsas de plástico y productos de plástico"
     ]
   ],
   "tank": [
@@ -42499,6 +42565,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-54",
       "Artículo 54. Jornadas y horarios."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-2",
+      "Artículo 2. Jornadas y horarios de trabajo."
     ]
   ],
   "tafetan": [

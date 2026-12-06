@@ -1707,6 +1707,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title5",
+      "art-46",
+      "Artículo 46. Concepto y obligaciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title4",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las entidades gestoras de las "
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-37",
+      "Artículo 37. Impulso y dinamización de los polígonos de"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición."
     ]
   ],
   "lograr": [
@@ -3013,6 +3049,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "localizada": [
@@ -3327,6 +3369,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-23",
       "Artículo 23. Centros para el alojamiento temporal de an"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "localizacion": [
@@ -6655,6 +6703,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro de los canales cortos de comercial"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-78",
+      "Artículo 78. La política pública autonómica de cooperac"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-13",
+      "Artículo 13. Información y publicidad."
     ]
   ],
   "lotes": [
@@ -8257,6 +8317,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-39",
       "Artículo 39. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas beneficiarias"
     ]
   ],
   "localizara": [
@@ -11621,6 +11687,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-31",
+      "Artículo 31. Definiciones relativas a las áreas en polí"
     ]
   ],
   "localizarse": [
@@ -13231,6 +13303,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Localización de fosas e identificación de "
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-2",
+      "Artículo 2. Jornadas y horarios de trabajo."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-3",
+      "Artículo 3. Llamamiento."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen retributivo."
     ]
   ],
   "logra": [
@@ -13975,6 +14065,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-23",
       "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades sujetas a comunicación."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title5",
+      "art-46",
+      "Artículo 46. Concepto y obligaciones."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-32",
+      "Artículo 32. Funciones de las entidades gestoras de las"
     ]
   ],
   "logren": [
@@ -16119,6 +16227,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento para el desarrollo de activid"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyecto de delimitación de un área de prom"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-16",
+      "Artículo 16. Procedimiento de inscripción."
     ]
   ],
   "lograre": [
@@ -16447,6 +16567,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-33",
       "Artículo 33. Estrategia de detección y atención a la vi"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-17",
+      "Artículo 17. De la clasificación de los créditos compre"
     ]
   ],
   "longitudinal": [
@@ -17565,6 +17691,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-15",
       "Artículo 15. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "longitud": [
@@ -18959,6 +19091,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-30",
       "Artículo 30. Declaración de lugar de la memoria democrá"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-23",
+      "Artículo 23. Inicio e instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-27",
+      "Artículo 27. Iniciación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ],
   "losas": [
@@ -19495,6 +19645,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-65",
       "Artículo 65. Plan para la reutilización de los lodos pr"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-32",
+      "Artículo 32. Actividades en materia de residuos e insta"
     ]
   ],
   "logran": [
@@ -19751,6 +19907,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-12",
       "Artículo 12. Denuncia y personación ante los órganos ju"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-32",
+      "Artículo 32. Actividades en materia de residuos e insta"
     ]
   ],
   "lo3": [
@@ -22101,6 +22263,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "locomotores": [
@@ -24727,6 +24895,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-16",
       "Artículo 16. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-12",
+      "Artículo 12. Confidencialidad y protección de datos per"
     ]
   ],
   "locode": [
@@ -25385,6 +25559,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-20",
       "Artículo 20. Comisión para la Igualdad de Género."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "lobulo": [

@@ -6071,6 +6071,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-5",
       "Artículo 5. Responsables."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y personas responsable"
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsables."
     ]
   ],
   "guardador": [
@@ -9937,6 +9949,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-136",
       "Artículo 136. Derechos de las personas menores resident"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-39",
+      "Artículo 39. Fundamentos de la acción exterior gallega "
+    ],
+    [
+      "BOE-A-2021-527",
+      "title1",
+      "art-4",
+      "Artículo 4. Deslocalización empresarial."
     ]
   ],
   "guie": [
@@ -12853,6 +12877,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "gubernamental": [
@@ -18049,6 +18079,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-7",
       "Artículo 7. Finalidad y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ],
   "guecho": [
@@ -19215,6 +19251,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y valores."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-88",
+      "Artículo 88. Órgano de dirección de la Administración a"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "guardada": [
@@ -20279,6 +20333,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-9",
       "Artículo 9. Actuaciones de protección social."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-84",
+      "Artículo 84. Modalidades de la Cooperación Gallega."
     ]
   ],
   "guaguas": [

@@ -5650,5 +5650,13 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "art-21",
       "Artículo 21. Organización territorial."
     ]
+  ],
+  "isabial": [
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ]
   ]
 };

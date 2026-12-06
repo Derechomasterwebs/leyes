@@ -4189,6 +4189,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-35",
       "Artículo 35. Declaraciones de inicio y de modificación "
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-86",
+      "Artículo 86. Tasaciones periciales."
     ]
   ],
   "omitan": [
@@ -5267,6 +5273,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title14",
       "articulo-noventa-y-uno-procedimiento-y-competencias",
       "Artículo noventa y uno. Procedimiento y competencias."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "omitente": [

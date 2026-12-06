@@ -1017,6 +1017,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title12",
       "art-55",
       "Artículo 55. Protocolo de atención a la diversidad sexu"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas en el ámbito del deporte."
     ]
   ],
   "odontologo": [

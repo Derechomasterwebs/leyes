@@ -562,5 +562,27 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
+  ],
+  "ccdr": [
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
+    ]
+  ],
+  "ccayes": [
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
+    ]
   ]
 };

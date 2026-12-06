@@ -129,6 +129,36 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title2",
+      "art-23",
+      "Artículo 23. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title3",
+      "art-28",
+      "Artículo 28. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-33",
+      "Artículo 33. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
     ]
   ],
   "ia2023": [
@@ -597,6 +627,14 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "iag": [
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

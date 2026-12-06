@@ -13531,6 +13531,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-20",
       "Artículo 20. Movilidad."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-44",
+      "Artículo 44. Mutaciones demaniales."
     ]
   ],
   "articule": [
@@ -13731,6 +13737,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-14",
       "Artículo 14. Participación."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title3",
+      "art-17",
+      "Artículo 17. Implantación en suelo rústico."
     ]
   ],
   "arbolada": [
@@ -18311,6 +18323,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-27",
       "Artículo 27. Colaboración y coordinación con las Entida"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas en el ámbito del deporte."
     ]
   ],
   "arbitral": [
@@ -26609,6 +26627,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Órganos consultivos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-56",
+      "Artículo 56. Formación del personal empleado público en"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title3",
+      "art-10",
+      "Artículo 10. Instrumentos de colaboración."
     ]
   ],
   "aras": [
@@ -29649,6 +29679,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-16",
       "Artículo 16. Formalización."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-89",
+      "Artículo 89. Formalización de determinados negocios jur"
     ]
   ],
   "arriben": [
@@ -30349,6 +30385,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-18",
       "Artículo 18. Objeto y datos del Registro."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición."
     ]
   ],
   "arquitectonico": [
@@ -32401,6 +32449,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-49",
       "Artículo 49. Fondo de Cooperación Local de Cataluña. Ar"
+    ],
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-2",
+      "Artículo 2. Entes locales beneficiarios."
+    ],
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-3",
+      "Artículo 3. Participación en el Fondo extraordinario ad"
+    ],
+    [
+      "BOE-A-2021-466",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de distribución del Fondo extraor"
     ]
   ],
   "aranes": [
@@ -32511,6 +32577,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Elaboración, aprobación y revisión de los p"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
     ]
   ],
   "araneses": [
@@ -36311,6 +36383,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-118",
       "Artículo 118. Reglas generales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-47",
+      "Artículo 47. Plan de infraestructuras de servicios soci"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica y competencia."
     ]
   ],
   "aranceles": [
@@ -36781,6 +36865,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-156",
       "Artículo 156. Efectos."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title7",
+      "art-133",
+      "Artículo 133. Reordenación interna del patrimonio empre"
     ]
   ],
   "arbitrarse": [
@@ -37319,6 +37409,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-50",
       "Artículo 50. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
     ]
   ],
   "armonizadas": [
@@ -44943,6 +45039,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-150",
       "Artículo 150. Selección de familias adoptantes y prepar"
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones subvencionables."
     ]
   ],
   "arte": [
@@ -48743,6 +48845,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title5",
+      "art-24",
+      "Artículo 24. Recursos humanos del sistema de I+D+i de C"
     ]
   ],
   "arrendamientos": [
@@ -49875,6 +49983,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-34",
       "Artículo 34. Formas de depósito de las fianzas."
+    ],
+    [
+      "BOE-A-2021-3493",
+      "title1",
+      "art-5",
+      "Artículo 5. Incentivo fiscal para fomentar la rebaja de"
     ]
   ],
   "arrendados": [
@@ -51879,6 +51993,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-23",
       "Artículo 23. Obligación de fianza."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de la renta inicial del alqui"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación del precio de referencia."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-9",
+      "Artículo 9. Gastos generales y de servicios individuale"
     ]
   ],
   "argumento": [
@@ -56727,6 +56865,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-20",
       "Artículo 20. Clasificación de los terrenos."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "arco": [
@@ -56819,6 +56963,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "arbitren": [
@@ -62163,6 +62313,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-15",
       "Artículo 15. Federación Aragonesa de Municipios, Comarc"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title2",
+      "art-8",
+      "Artículo 8. Informe de evaluación y seguimiento."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-30",
+      "Artículo 30. Plataforma de emisión de informes sectoria"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-24",
+      "Artículo 24. Centros, servicios y establecimientos sani"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-26",
+      "Artículo 26. Servicios sociales."
     ]
   ],
   "aragon": [
@@ -64301,6 +64475,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-158",
       "Artículo 158. Transferencia y reutilización de sistemas"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-35",
+      "Artículo 35. Disposiciones generales."
     ]
   ],
   "articu": [
@@ -65049,6 +65229,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-20",
       "Artículo 20. Especialidades."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title10",
+      "art-107",
+      "Artículo 107. Delegaciones y oficinas exteriores autonó"
     ]
   ],
   "articulen": [
@@ -65339,6 +65525,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-92",
       "Artículo 92. Implantación de energías renovables."
+    ],
+    [
+      "BOE-A-2021-758",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas relativas a la convocatoria y celeb"
     ]
   ],
   "armonico": [
@@ -72593,6 +72785,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-48",
       "Artículo 48. Enajenación, arrendamiento, segregación y "
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-12",
+      "Artículo 12. Reembolso de cantidades percibidas en exce"
     ]
   ],
   "artificiosos": [
@@ -73829,6 +74027,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-41",
       "Artículo 41. Cambio de usuario."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de la renta inicial del alqui"
     ]
   ],
   "arrendaticia": [
@@ -74137,6 +74341,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-21",
       "Artículo 21. Comunicación con órganos judiciales para l"
+    ],
+    [
+      "BOE-A-2021-3493",
+      "title1",
+      "art-5",
+      "Artículo 5. Incentivo fiscal para fomentar la rebaja de"
     ]
   ],
   "arbol": [
@@ -74897,6 +75107,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-41",
       "Artículo 41. Cambio de usuario."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de la renta inicial del alqui"
     ]
   ],
   "arrojan": [
@@ -76721,6 +76937,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Calidad estadística."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-49",
+      "Artículo 49. Modelos de memorandos de entendimiento."
     ]
   ],
   "arquitectonica": [
@@ -79109,6 +79331,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-23",
       "Artículo 23. Atención frente al racismo y la xenofobia."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "articuladas": [
@@ -79255,6 +79483,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-40",
       "Artículo 40. Plan de Memoria Histórica y Democrática de"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "arqueologica": [
@@ -81931,6 +82165,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-21",
       "Artículo 21. Requisitos generales de las inversiones."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-88",
+      "Artículo 88. Capacidad para contratar con la Administra"
     ]
   ],
   "arrendando": [
@@ -85155,6 +85395,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-84",
+      "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-94",
+      "Artículo 94. Financiación y control."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
     ]
   ],
   "armazon": [
@@ -90093,6 +90351,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-21",
       "Artículo 21. Sistema de Archivos de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
     ]
   ],
   "archivisticos": [
@@ -92241,6 +92505,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "arrago": [
@@ -92643,6 +92931,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "arenoso": [
@@ -93141,6 +93435,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-169",
       "Artículo 169. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "arboreo": [
@@ -93555,6 +93855,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-12",
       "Artículo 12. Sujeción de las actividades a la obtención"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "armadura": [
@@ -99685,6 +99991,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores del Decreto-ley."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arrancamiento": [
@@ -101045,6 +101357,22 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "arfe": [
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-40",
+      "Artículo 40. Participación en redes europeas de coopera"
+    ]
+  ],
+  "arauzo": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ]
 };

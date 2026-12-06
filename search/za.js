@@ -477,6 +477,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title5",
       "art-16",
       "Artículo 16. Modificación de la Ley 17/2001, de 29 de o"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "zanjas": [

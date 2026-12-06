@@ -28921,6 +28921,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-40",
       "Artículo 40. Órganos delegados."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-96",
+      "Artículo 96. Agentes de cooperación para el desarrollo."
     ]
   ],
   "foro": [
@@ -49399,6 +49405,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Cese."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-112",
+      "Artículo 112. El acuerdo de cesión."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-47",
+      "Artículo 47. Plan de infraestructuras de servicios soci"
     ]
   ],
   "formularan": [
@@ -51217,6 +51235,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales."
     ]
   ],
   "formalizados": [
@@ -65935,6 +65959,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-35",
       "Artículo 35. De la actuación inspectora."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-75",
+      "Artículo 75. Servicios de vigilancia e inspección de la"
     ]
   ],
   "forzoso": [
@@ -71111,6 +71141,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-29",
+      "Artículo 29. Depósitos forzosos."
     ]
   ],
   "formalizando": [
@@ -75213,6 +75249,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-29",
       "Artículo 29. Protección de las personas jóvenes trans."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-26",
+      "Artículo 26. Personas jóvenes."
     ]
   ],
   "fotogrametria": [
@@ -75227,6 +75269,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-32",
       "Artículo 32. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "formadora": [
@@ -76101,6 +76149,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-84",
+      "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen especial de atribución temporal de"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica y competencia."
     ]
   ],
   "fotovoltaicas": [
@@ -77251,6 +77317,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-36",
       "Artículo 36. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-37",
+      "Artículo 37. De la contratación de personal temporal co"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title6",
+      "art-13",
+      "Artículo 13. Endeudamiento a corto plazo."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de la renta inicial del alqui"
     ]
   ],
   "forestalmente": [
@@ -77755,6 +77839,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "formularla": [
@@ -77889,6 +77979,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-48",
       "Artículo 48. Funciones del Consejo Valenciano de Transp"
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimiento para la declaración de áreas "
     ]
   ],
   "formulare": [
@@ -80845,6 +80941,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title10",
       "art-71",
       "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-58",
+      "Artículo 58. Investigaciones analíticas de la calidad d"
     ]
   ],
   "foco": [
@@ -81413,6 +81515,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-45",
       "Artículo 45. Comisiones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "formarles": [
@@ -82197,6 +82311,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-72",
       "Artículo 72. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-60",
+      "Artículo 60. Definiciones."
     ]
   ],
   "focal": [
@@ -82491,6 +82611,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-84",
+      "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de préstamo y banco de libros. Fina"
     ]
   ],
   "forestadas": [
@@ -82569,6 +82713,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-25",
       "Artículo 25. Información sobre estudios, estadísticas y"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fotos": [
@@ -85411,6 +85561,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-32",
       "Artículo 32. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "forrajeros": [
@@ -86335,6 +86491,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Declaración de zonas de protección."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-113",
+      "Artículo 113. Registro de personas foráneas con interes"
     ]
   ],
   "formalizandose": [
@@ -88431,6 +88593,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-27",
       "Artículo 27. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-70",
+      "Artículo 70. Internacionalización del Sistema universit"
     ]
   ],
   "fosilizados": [
@@ -88739,6 +88907,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-31",
       "Artículo 31. Sector empresarial."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-40",
+      "Artículo 40. Edificios públicos."
     ]
   ],
   "forestas": [
@@ -89227,6 +89401,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-126",
       "Artículo 126. Colaboración institucional."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "forums": [
@@ -89403,6 +89583,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-89",
       "Artículo 89. Revisión del parcelario y estado de las pa"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "forzando": [
@@ -89593,6 +89779,40 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ]
+  ],
+  "foranea": [
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-45",
+      "Artículo 45. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-47",
+      "Artículo 47. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-110",
+      "Artículo 110. Asiento de gallegos y gallegas en el exte"
+    ]
+  ],
+  "foraneo": [
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-63",
+      "Artículo 63. Captación de inversiones productivas."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-74",
+      "Artículo 74. Turismo foráneo."
     ]
   ]
 };

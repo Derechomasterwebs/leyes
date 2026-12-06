@@ -14675,6 +14675,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-21",
       "Artículo 21. Establecimiento de niveles de alerta."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-7",
+      "Artículo 7. Distancia de seguridad interpersonal, uso o"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-27",
+      "Artículo 27. Servicios de transporte público regular de"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-28",
+      "Artículo 28. Aplicación general de la fase 2 del proces"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-31",
+      "Artículo 31. Aplicación general de la fase 1 del proces"
+    ],
+    [
+      "BOE-A-2020-10783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "notificado": [
@@ -25579,6 +25621,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-74",
       "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-99",
+      "Artículo 99. Reglas generales para las adquisiciones a "
     ]
   ],
   "notaria": [
@@ -29773,6 +29821,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-2",
+      "Artículo 2. Cierre y limitaciones de determinados estab"
     ]
   ],
   "noche": [
@@ -30255,6 +30333,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de semana."
     ]
   ],
   "normalmente": [
@@ -47539,6 +47623,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-97",
       "Artículo 97. Estatutos de las federaciones deportivas d"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nominados": [
@@ -51107,6 +51197,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Vías y tramos sujetos a canon."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-22",
+      "Artículo 22. Ámbito de la Eurorregión."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-27",
+      "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
     ]
   ],
   "noches": [
@@ -51187,6 +51313,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-2",
+      "Artículo 2. Jornadas y horarios de trabajo."
     ]
   ],
   "notas": [
@@ -52457,6 +52589,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-42",
       "Artículo 42. Empresas fabricantes, distribuidoras, oper"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-46",
+      "Artículo 46. De las líneas que garantizan la prestación"
     ]
   ],
   "noniesdecies": [
@@ -55077,6 +55215,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Cese."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-39",
+      "Artículo 39. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-44",
+      "Artículo 44. Mutaciones demaniales."
     ]
   ],
   "nombrarse": [
@@ -59085,6 +59235,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-17",
       "Artículo 17. Gestión de los fondos procedentes del Meca"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios de la Ge"
     ]
   ],
   "notificandolo": [
@@ -59785,6 +59941,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-10",
       "Artículo 10. Fuentes de los criterios de distribución."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-23",
+      "Artículo 23. Elementos integrantes del Sistema cartográ"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ],
   "notificando": [
@@ -63135,6 +63309,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-122",
+      "Artículo 122. Competencia."
     ]
   ],
   "notoriedad": [
@@ -64349,6 +64529,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Personas beneficiarias y devengo."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title8",
+      "art-23",
+      "Artículo 23. Suspensión temporal de la amortización de "
     ]
   ],
   "notifico": [
@@ -65057,6 +65249,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-145",
       "Artículo 145. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-27",
+      "Artículo 27. Revisión de efectos del silencio administr"
     ]
   ],
   "notar": [
@@ -65405,6 +65603,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title2",
+      "art-2",
+      "Artículo 2. Jornadas y horarios de trabajo."
     ]
   ],
   "novedosos": [
@@ -66339,6 +66543,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14",
       "Artículo 14. Conservación del hábitat cinegético y de s"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-17",
+      "Artículo 17. Información, formación y concienciación ci"
     ]
   ],
   "novedad": [
@@ -68029,6 +68239,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-16",
       "Artículo 16. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "notificare": [
@@ -69751,6 +69967,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-26",
       "Artículo 26. Carácter social de los cotos de caza."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title5",
+      "art-24",
+      "Artículo 24. Recursos humanos del sistema de I+D+i de C"
     ]
   ],
   "novarse": [
@@ -70747,6 +70969,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-75",
       "Artículo 75. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-40",
+      "Artículo 40. Paga adicional o equivalente del personal "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-42",
+      "Artículo 42. Otras medidas de control de los gastos de "
     ]
   ],
   "novillos": [

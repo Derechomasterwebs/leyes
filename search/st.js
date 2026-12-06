@@ -463,6 +463,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title3",
       "art-23",
       "Artículo 23. Venta de excedentes."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ],
   "statu": [

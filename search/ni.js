@@ -7237,6 +7237,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-14",
       "Artículo 14. Cláusula de garantía."
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title3",
+      "art-5",
+      "Artículo 5. Distribución."
     ]
   ],
   "niquel": [
@@ -8731,6 +8737,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-8",
       "Artículo 8. Documentación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-6",
+      "Artículo 6. Activación de la demanda."
     ]
   ],
   "nietos": [
@@ -12029,6 +12041,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-47",
       "Artículo 47. Servicio de admisión."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación personal de confinamiento."
     ]
   ],
   "niepi": [
@@ -14823,6 +14841,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación requerida."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "nido": [

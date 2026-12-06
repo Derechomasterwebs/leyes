@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2020-12901 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2020-12901"] = {
+  "idBoe": "BOE-A-2020-12901",
+  "titulo": "Decreto-ley Foral 10/2020, de 16 de septiembre, por el que se aprueban medidas en materia de personal al servicio de la Administración de la Comunidad Foral de Navarra y sus organismos autónomos.",
+  "rango": "Decreto-ley Foral",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20200916",
+  "fechaPublicacion": "20201026",
+  "fechaVigencia": "20200922",
+  "fechaActualizacionBoe": "20251220T114236Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-nc/dlf/2020/09/16/10",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Puesto de trabajo de Auxiliar Administrativo. Encuadramiento en el nivel/grupo C.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-12901/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Personal Cuidador adscrito al Departamento de Educación. Reconversión como Especialista de Apoyo Educativo y encuadramiento en el nivel/grupo C.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-12901/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Personal con puestos de trabajo de Servicios Generales y de Peón Auxiliar de Bombero. Incremento del complemento de puesto de trabajo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-12901/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Personal con puesto de trabajo de Celador. Asignación del complemento de destino.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-12901/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Complemento de puesto directivo de Jefaturas de Sección, Negociado y unidades asimiladas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-12901/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Personal con puestos de trabajo de Educador Social, Trabajador Social y Psicomotricista. Incremento del complemento de puesto de trabajo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-12901/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

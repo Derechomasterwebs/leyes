@@ -419,6 +419,18 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title3",
       "art-24",
       "Artículo 24. Gestión y mantenimiento."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-36",
+      "Artículo 36. Elementos integrantes."
     ]
   ],
   "gni": [
@@ -427,6 +439,20 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title2",
       "art-19",
       "Artículo 19. Selección y priorización de solicitudes."
+    ]
+  ],
+  "gnp": [
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-24",
+      "Artículo 24. Agrupación Europea de Cooperación Territor"
     ]
   ]
 };

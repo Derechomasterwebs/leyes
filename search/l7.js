@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["l7"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2020-13914",
+      "title1",
+      "art-1",
+      "Artículo 1. Ejercicio 2020."
     ]
   ]
 };

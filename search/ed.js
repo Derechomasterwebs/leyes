@@ -13385,6 +13385,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-16",
       "Artículo 16. Enajenación de bienes."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-108",
+      "Artículo 108. Adjudicación directa."
     ]
   ],
   "editores": [
@@ -15923,6 +15929,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
     ]
   ],
   "edictal": [
@@ -18295,6 +18307,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-43",
       "Artículo 43. Condiciones urbanísticas aplicables."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-108",
+      "Artículo 108. Adjudicación directa."
     ]
   ],
   "editando": [
@@ -19221,6 +19239,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-88",
       "Artículo 88. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libros de texto y material esco"
     ]
   ],
   "edafologicas": [
@@ -19647,6 +19671,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-81",
       "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2020-12901",
+      "title1",
+      "art-6",
+      "Artículo 6. Personal con puestos de trabajo de Educador"
     ]
   ],
   "educadores": [

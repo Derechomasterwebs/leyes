@@ -907,6 +907,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-10",
       "Artículo 10. Superficie construida ponderada."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-34",
+      "Artículo 34. Superficie construida ponderada de las áre"
     ]
   ],
   "sc1": [
@@ -915,6 +921,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-10",
       "Artículo 10. Superficie construida ponderada."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-34",
+      "Artículo 34. Superficie construida ponderada de las áre"
     ]
   ],
   "sc6": [
@@ -939,6 +951,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-10",
       "Artículo 10. Superficie construida ponderada."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-34",
+      "Artículo 34. Superficie construida ponderada de las áre"
     ]
   ],
   "sc4": [
@@ -947,6 +965,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-10",
       "Artículo 10. Superficie construida ponderada."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-34",
+      "Artículo 34. Superficie construida ponderada de las áre"
     ]
   ],
   "sc5": [
@@ -1005,6 +1029,28 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-19",
       "Artículo 19. Concepto."
+    ]
+  ],
+  "scpt": [
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-34",
+      "Artículo 34. Superficie construida ponderada de las áre"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuotas."
+    ]
+  ],
+  "scpn": [
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-34",
+      "Artículo 34. Superficie construida ponderada de las áre"
     ]
   ]
 };

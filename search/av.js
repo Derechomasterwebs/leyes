@@ -4639,6 +4639,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-15",
       "Artículo 15. Avocación."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-94",
+      "Artículo 94. Órganos competentes."
     ]
   ],
   "avalada": [
@@ -5895,6 +5901,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-42",
       "Artículo 42. Depósitos de medicamentos de centros penit"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-61",
+      "Artículo 61. Comercio en el mercado interior."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-50",
+      "Artículo 50. De los avales."
     ]
   ],
   "avalar": [
@@ -6107,6 +6131,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-21",
       "Artículo 21. Requisitos de las candidaturas y personas "
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title6",
+      "art-14",
+      "Artículo 14. Medidas específicas en materia de endeudam"
     ]
   ],
   "avanzadas": [
@@ -6589,6 +6619,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title2",
+      "art-26",
+      "Artículo 26. Financiación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title3",
+      "art-31",
+      "Artículo 31. Financiación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-36",
+      "Artículo 36. Financiación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-41",
+      "Artículo 41. Financiación."
     ]
   ],
   "avalista": [
@@ -10851,6 +10905,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-6",
       "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-40",
+      "Artículo 40. Clasificación de los polígonos de activida"
     ]
   ],
   "avanzar": [
@@ -14299,6 +14359,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-72",
       "Artículo 72. Fomento de la conectividad rural."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-69",
+      "Artículo 69. Objetivos europeos de calidad."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidad colaboradora."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-12",
+      "Artículo 12. Confidencialidad y protección de datos per"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-16",
+      "Artículo 16. Pago de la subvención."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de reintegro."
     ]
   ],
   "avisar": [
@@ -19335,6 +19431,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-57",
       "Artículo 57. Acceso a la escuela infantil de 0 a 3 años"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title3",
+      "art-6",
+      "Artículo 6. Suspensión de la tramitación de procedimien"
     ]
   ],
   "avituallarse": [
@@ -22219,6 +22321,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-4",
+      "Artículo 4. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "avalador": [
@@ -22465,6 +22585,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-19",
       "Artículo 19. Evaluación por parte de la Agència Valenci"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "avsf": [
@@ -22611,6 +22737,38 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Vinculación de los créditos de gastos del p"
+    ]
+  ],
+  "avante": [
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidad colaboradora."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-12",
+      "Artículo 12. Confidencialidad y protección de datos per"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-16",
+      "Artículo 16. Pago de la subvención."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de reintegro."
     ]
   ]
 };

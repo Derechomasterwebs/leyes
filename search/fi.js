@@ -41227,6 +41227,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-18",
+      "Artículo 18. Resolución de las subvenciones."
     ]
   ],
   "firmeza": [
@@ -54909,6 +54915,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-98",
       "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
     ]
   ],
   "fijen": [
@@ -56221,6 +56251,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-43",
       "Artículo 43. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-2",
+      "Artículo 2. Cierre y limitaciones de determinados estab"
     ]
   ],
   "finalizara": [
@@ -58363,6 +58399,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-21",
       "Artículo 21. Gastos afectados a ingresos finalistas y a"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-2",
+      "Artículo 2. Áreas de promoción económica urbana."
     ]
   ],
   "finalizadas": [
@@ -60657,6 +60699,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-138",
       "Artículo 138. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-45",
+      "Artículo 45. Prescripción de las infracciones."
     ]
   ],
   "firmas": [
@@ -63623,6 +63671,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-18",
       "Artículo 18. Delegación de firma."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "ficheros": [
@@ -66047,6 +66101,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-30",
       "Artículo 30. Actas."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-35",
+      "Artículo 35. Líneas límite de los términos municipales."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-43",
+      "Artículo 43. Delimitación, alteración y mejora geométri"
     ]
   ],
   "financieramente": [
@@ -68973,6 +69045,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-115",
       "Artículo 115. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-2",
+      "Artículo 2. Áreas de promoción económica urbana."
     ]
   ],
   "financie": [
@@ -69389,6 +69473,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-27",
       "Artículo 27. Tramitación anticipada de expedientes de g"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-32",
+      "Artículo 32. Titularidad y carácter patrimonial de los "
     ]
   ],
   "firmara": [
@@ -70087,6 +70177,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-31",
       "Artículo 31. Memorial «La Barranca»."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-17",
+      "Artículo 17. Información, formación y concienciación ci"
     ]
   ],
   "fiscalizador": [
@@ -83613,6 +83709,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-63",
       "Artículo 63. Publicidad."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de delimitación de las áreas"
     ]
   ],
   "financien": [
@@ -96013,6 +96121,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-57",
       "Artículo 57. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-24",
+      "Artículo 24. La gerencia."
     ]
   ],
   "fiscalice": [
@@ -99289,6 +99403,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-48",
       "Artículo 48. Fondo de Cooperación Local de Cataluña. Mu"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
     ]
   ],
   "finalizando": [
@@ -100855,6 +100975,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-64",
       "Artículo 64. Procedimiento de comunicación de los resul"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-36",
+      "Artículo 36. Difusión en acceso abierto."
     ]
   ],
   "filmacion": [
@@ -101719,6 +101845,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-19",
       "Artículo 19. Limitación del aumento del gasto."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas beneficiarias"
     ]
   ],
   "fibra": [
@@ -101967,6 +102099,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-31",
       "Artículo 31. Disposiciones normativas y planificación s"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "fina": [
@@ -103725,6 +103863,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-57",
       "Artículo 57. Encargos de ejecución a medios propios."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión económica en los centros docentes "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-24",
+      "Artículo 24. Competencias de la Conselleria de Hacienda"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-26",
+      "Artículo 26. De las modificaciones presupuestarias en e"
     ]
   ],
   "fisionables": [
@@ -110911,6 +111067,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-25",
       "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "fiiapp": [
@@ -114965,6 +115127,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-38",
       "Artículo 38. Control de las infraestructuras."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-14",
+      "Artículo 14. Del presupuesto de las universidades públi"
     ]
   ],
   "fiambreras": [
@@ -115195,6 +115363,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-50",
+      "Artículo 50. De los avales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-52",
+      "Artículo 52. De las operaciones de crédito del sector p"
     ]
   ],
   "filoparental": [
@@ -115387,6 +115573,228 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-25",
       "Artículo 25. Información sobre estudios, estadísticas y"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica y competencia."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos directivos."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-7",
+      "Artículo 7. La Dirección del Institut Cartogràfic Valen"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan plurianual de gestión."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos económicos."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen presupuestario y económico-financi"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura administrativa."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-14",
+      "Artículo 14. Bienes y derechos."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-15",
+      "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-16",
+      "Artículo 16. Contratación."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen de actos administrativos."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-18",
+      "Artículo 18. Transparencia y reutilización de datos."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title3",
+      "art-20",
+      "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title3",
+      "art-22",
+      "Artículo 22. Redacción, aprobación y vigencia."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-23",
+      "Artículo 23. Elementos integrantes del Sistema cartográ"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-24",
+      "Artículo 24. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-25",
+      "Artículo 25. Composición."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-28",
+      "Artículo 28. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-32",
+      "Artículo 32. Creación y finalidad."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-33",
+      "Artículo 33. Cartografía oficial."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-34",
+      "Artículo 34. Uso de la información geográfica."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-35",
+      "Artículo 35. Líneas límite de los términos municipales."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-36",
+      "Artículo 36. Elementos integrantes."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las señales geodésicas."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-41",
+      "Artículo 41. Definición."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-42",
+      "Artículo 42. Elaboración."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-43",
+      "Artículo 43. Delimitación, alteración y mejora geométri"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-44",
+      "Artículo 44. La Cartoteca digital."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-46",
+      "Artículo 46. Red sísmica."
     ]
   ],
   "field": [
@@ -115545,6 +115953,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ]
+  ],
+  "fininval": [
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ]
 };

@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-24",
       "Artículo 24. Zonas de apuestas en recintos deportivos o"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-50",
+      "Artículo 50. De los avales."
     ]
   ],
   "ferroviarias": [
@@ -4355,6 +4361,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-11",
       "Artículo 11. El Sistema de Indicadores Público de Navar"
+    ],
+    [
+      "BOE-A-2021-527",
+      "title2",
+      "art-8",
+      "Artículo 8. Conocimiento sobre el fenómeno de la desloc"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales."
     ]
   ],
   "fermentacion": [
@@ -18911,6 +18929,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-149",
       "Artículo 149. Órganos competentes."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de eventos multitudinarios."
     ]
   ],
   "feder": [
@@ -19123,6 +19147,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-13",
+      "Artículo 13. Información y publicidad."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title2",
+      "art-26",
+      "Artículo 26. Financiación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title3",
+      "art-31",
+      "Artículo 31. Financiación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-36",
+      "Artículo 36. Financiación."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-41",
+      "Artículo 41. Financiación."
     ]
   ],
   "fermentadas": [
@@ -21943,6 +22015,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "federativo": [
@@ -23623,6 +23701,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-184",
       "Artículo 184. Denuncias de los agentes de la autoridad."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-51",
+      "Artículo 51. Procedimiento para la realización de acuer"
     ]
   ],
   "festivo": [
@@ -24021,6 +24105,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen retributivo."
     ]
   ],
   "ferreas": [
@@ -24519,6 +24609,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "fertilizante": [
@@ -24797,6 +24893,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-12",
       "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "fechado": [
@@ -29355,6 +29457,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-5",
       "Artículo 5. Personas beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
     ]
   ],
   "fechando": [
@@ -29853,6 +29961,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-40",
+      "Artículo 40. Paga adicional o equivalente del personal "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-42",
+      "Artículo 42. Otras medidas de control de los gastos de "
     ]
   ],
   "fedes": [
@@ -31841,6 +31961,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-45",
       "Artículo 45. Objetivos de reducción de plásticos y enva"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "federarse": [
@@ -32077,6 +32203,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-87",
       "Artículo 87. Administrador de infraestructuras de trans"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-51",
+      "Artículo 51. Asunción por la Generalitat de la carga de"
     ]
   ],
   "fertilicen": [
@@ -32515,6 +32653,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-48",
       "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos de la acción exterior gallega."
     ]
   ],
   "fevasa": [
@@ -32921,6 +33065,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-10",
       "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "fertilizar": [
@@ -33175,6 +33325,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-69",
       "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "fempex": [
@@ -33437,6 +33593,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-21-quater",
       "Artículo 21 quater. Sistema público de gestión de la bi"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-98",
+      "Artículo 98. Entidades locales."
     ]
   ],
   "feminas": [
@@ -33543,6 +33705,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "fecal": [
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ]
 };

@@ -94,5 +94,21 @@ window.BOE_SEARCH_SHARDS["33"] = {
       "art-113",
       "Artículo 113. Financiación de instituciones del Municip"
     ]
+  ],
+  "331d": [
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-20",
+      "Artículo 20. Aplicación presupuestaria y financiación."
+    ]
+  ],
+  "333a": [
+    [
+      "BOE-A-2020-9744",
+      "title4",
+      "art-36",
+      "Artículo 36. Financiación."
+    ]
   ]
 };

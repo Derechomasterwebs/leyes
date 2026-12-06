@@ -8351,6 +8351,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Dotación anual y tratamiento presupuestario"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-25",
+      "Artículo 25. Planificación estratégica y programación d"
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-10",
+      "Artículo 10. Actuación de Asistencia técnica."
     ]
   ],
   "eco": [
@@ -8659,6 +8671,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-20",
       "Artículo 20. Compromisos de gasto de ejercicios anterio"
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-23",
+      "Artículo 23. Justificación y verificación."
     ]
   ],
   "ecologicas": [
@@ -9453,6 +9471,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title2",
+      "art-24",
+      "Artículo 24. Recursos económicos."
     ]
   ],
   "ecologicos": [
@@ -12367,6 +12391,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-41",
       "Artículo 41. Manifestaciones de la responsabilidad."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-17",
+      "Artículo 17. Información, formación y concienciación ci"
     ]
   ],
   "eci": [
@@ -15207,6 +15237,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Empresas turísticas."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-92",
+      "Artículo 92. Personal voluntario en el ámbito de la coo"
     ]
   ],
   "ecirpfm": [

@@ -9659,6 +9659,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-138",
       "Artículo 138. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-87",
+      "Artículo 87. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-57",
+      "Artículo 57. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title5",
+      "art-48",
+      "Artículo 48. Prescripción de las sanciones."
     ]
   ],
   "ejercitar": [
@@ -14189,6 +14207,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-84",
       "Artículo 84. Ejecutividad de la sanción."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-62",
+      "Artículo 62. Efectos de la declaración."
     ]
   ],
   "ejes": [
@@ -25919,6 +25943,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencia."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-35",
+      "Artículo 35. Disposiciones generales."
     ]
   ],
   "ejecutarse": [
@@ -44347,6 +44377,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-36",
       "Artículo 36. Justificación del cumplimiento de la final"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-20",
+      "Artículo 20. Acreditación y registro de entidades colab"
     ]
   ],
   "ejerciente": [
@@ -45143,6 +45179,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la vida y a la integridad física"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-91",
+      "Artículo 91. Adquisiciones sometidas a legislación espe"
     ]
   ],
   "ejercitasen": [

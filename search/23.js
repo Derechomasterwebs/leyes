@@ -321,6 +321,12 @@ window.BOE_SEARCH_SHARDS["23"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-15",
+      "Artículo 15. De la cobertura presupuestaria."
     ]
   ],
   "234g0800": [
@@ -335,6 +341,12 @@ window.BOE_SEARCH_SHARDS["23"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title2",
+      "art-15",
+      "Artículo 15. De la cobertura presupuestaria."
     ]
   ]
 };

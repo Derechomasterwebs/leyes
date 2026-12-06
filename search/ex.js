@@ -61183,6 +61183,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-43",
       "Artículo 43. Sanciones."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para la declaración de áreas con"
     ]
   ],
   "externo": [
@@ -70187,6 +70193,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-130",
       "Artículo 130. Atención educativa."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "explotaciones": [
@@ -82693,6 +82705,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-34",
       "Artículo 34. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-26",
+      "Artículo 26. Servicios sociales."
+    ],
+    [
+      "BOE-A-2021-527",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "extremos": [
@@ -102641,6 +102665,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-65",
       "Artículo 65. Humedales de importancia internacional."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "excluida": [
@@ -109295,6 +109325,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-24",
       "Artículo 24. Masa salarial del personal laboral del sec"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen retributivo del personal laboral a"
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "existe": [
@@ -111323,6 +111365,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes en materia de protección civil."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones."
     ]
   ],
   "excedencia": [
@@ -116107,6 +116155,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-42",
       "Artículo 42. Exoneración de estar al corriente en las o"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-12",
+      "Artículo 12. Convenio."
     ]
   ],
   "excedencias": [
@@ -117969,6 +118023,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas de promoción de acceso a la tierra"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-62",
+      "Artículo 62. Comercio exterior."
     ]
   ],
   "existiendo": [
@@ -122915,6 +122975,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-27",
       "Artículo 27. Composición de la Comisión de Valoración, "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-15",
+      "Artículo 15. Revisión de la Estrategia gallega de acció"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-94",
+      "Artículo 94. Financiación y control."
     ]
   ],
   "expondra": [
@@ -135179,6 +135251,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-creacion-de-aukerak-agencia-vasca-de-reinserc",
       "Artículo único. Creación de Aukerak, Agencia Vasca de R"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-14",
+      "Artículo 14. Solicitud. Alta en la plataforma e inicio "
     ]
   ],
   "excepcionado": [
@@ -138389,6 +138467,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-150",
       "Artículo 150. Instrucciones."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title7",
+      "art-138",
+      "Artículo 138. Especialidades de las empresas públicas í"
     ]
   ],
   "extingue": [
@@ -147875,6 +147959,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-41",
       "Artículo 41. Composición."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title6",
+      "art-12",
+      "Artículo 12. Medidas extraordinarias de carácter presup"
     ]
   ],
   "exencion": [
@@ -153081,6 +153177,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title10",
       "art-111",
       "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "expropiaciones": [
@@ -154453,6 +154555,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-46",
       "Artículo 46. Reversión de bienes expropiados."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-91",
+      "Artículo 91. Adquisiciones sometidas a legislación espe"
     ]
   ],
   "expuestas": [
@@ -158823,6 +158931,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-36",
       "Artículo 36. Facultades del Patronato."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-11",
+      "Artículo 11. Limitaciones en cuanto a la disponibilidad"
     ]
   ],
   "expedirse": [
@@ -166055,6 +166169,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-38",
       "Artículo 38. Criterios de graduación de posibles incump"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-8",
+      "Artículo 8. Gestión integrada y su contabilización."
     ]
   ],
   "exonerado": [
@@ -168481,6 +168601,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Programas Anuales de Estadística."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-69",
+      "Artículo 69. Procedimiento de adjudicación en régimen d"
     ]
   ],
   "extrafinancieros": [
@@ -169435,6 +169561,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2021-432",
+      "title1",
+      "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
+      "Artículo único. Régimen excepcional del Fondo Canario d"
     ]
   ],
   "excluyentes": [
@@ -173667,6 +173799,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-19",
       "Artículo 19. Naturaleza y forma de la colaboración."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación del precio de referencia."
     ]
   ],
   "eximan": [
@@ -175359,6 +175497,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-67",
       "Artículo 67. Obligación de información."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-58",
+      "Artículo 58. Investigaciones analíticas de la calidad d"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "explotar": [
@@ -183587,6 +183737,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-56",
       "Artículo 56. Avales."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title6",
+      "art-14",
+      "Artículo 14. Medidas específicas en materia de endeudam"
     ]
   ],
   "excediese": [
@@ -185689,6 +185845,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-36",
       "Artículo 36. Facultades del Patronato."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-34",
+      "Artículo 34. Uso de la información geográfica."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title2",
+      "art-6",
+      "Artículo 6. La ciencia, la tecnología y la innovación a"
     ]
   ],
   "extendiendose": [
@@ -187185,6 +187353,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-41",
       "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-31",
+      "Artículo 31. Protección jurídica de los resultados de l"
     ]
   ],
   "extraordinariamente": [
@@ -191451,6 +191625,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-67",
       "Artículo 67. Consulta a las Administraciones Públicas a"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title5",
+      "art-48",
+      "Artículo 48. Autorización de los sistemas colectivos."
     ]
   ],
   "extraidos": [
@@ -192113,6 +192293,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "excluiran": [
@@ -193551,6 +193737,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-17",
       "Artículo 17. Accesibilidad en el transporte de personas"
+    ],
+    [
+      "BOE-A-2020-9592",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una deducción de carácte"
     ]
   ],
   "exploraciones": [
@@ -198331,6 +198523,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-16",
       "Artículo 16. Personal investigador y de apoyo a la inve"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-114",
+      "Artículo 114. Extinción y reversión."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para la declaración de áreas con"
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistema de asignación fija."
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistema de asignación variable."
     ]
   ],
   "excluirse": [
@@ -200525,6 +200741,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos privados concurrentes en la acción "
     ]
   ],
   "explotada": [
@@ -204663,6 +204885,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
     ]
   ],
   "expulsadas": [
@@ -206515,6 +206743,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-17",
       "Artículo 17. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title3",
+      "art-17",
+      "Artículo 17. Implantación en suelo rústico."
     ]
   ],
   "exconyuge": [
@@ -208037,6 +208277,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-142",
       "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-17",
+      "Artículo 17. Niveles de alerta."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-34",
+      "Artículo 34. Confinamiento por ministerio de la ley."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-35",
+      "Artículo 35. Confinamiento por la autoridad sanitaria."
     ]
   ],
   "expulsada": [
@@ -216111,6 +216369,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-52",
       "Artículo 52. Cambio de titularidad."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-36",
+      "Artículo 36. Difusión en acceso abierto."
     ]
   ],
   "extraprocesal": [
@@ -223541,6 +223811,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-47",
       "Artículo 47. Derecho de la persona menor a ser oída y e"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title4",
+      "art-19",
+      "Artículo 19. Seguimiento y coordinación de los proyecto"
     ]
   ],
   "expropiatorias": [
@@ -224565,6 +224841,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-15",
       "Artículo 15. Apoyo a la internacionalización de entidad"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "extinguiendose": [
@@ -232689,6 +232971,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-77",
       "Artículo 77. Información sobre activos financieros, pas"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title4",
+      "art-10",
+      "Artículo 10. Habilitación al Gobierno para la autorizac"
     ]
   ],
   "extrana": [
@@ -234670,6 +234958,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
     ],
     [
       "BOE-A-2021-8881",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-28",
+      "Artículo 28. Recepción de fondos."
+    ],
+    [
+      "BOE-A-2020-9594",
       "title2",
       "art-5",
       "Artículo 5. Infracciones leves."
@@ -237345,6 +237645,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-71",
       "Artículo 71. Iniciación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-45",
+      "Artículo 45. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-46",
+      "Artículo 46. Acuerdo internacional administrativo por i"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-47",
+      "Artículo 47. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-48",
+      "Artículo 48. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-51",
+      "Artículo 51. Procedimiento para la realización de acuer"
     ]
   ],
   "expidiera": [
@@ -239011,6 +239341,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-42",
       "Artículo 42. Exoneración de estar al corriente en las o"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title3",
+      "art-16",
+      "Artículo 16. Exoneración del pago de la renta de vivien"
     ]
   ],
   "excesivo": [
@@ -242597,6 +242933,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-128",
       "Artículo 128. Directrices de coordinación."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-84",
+      "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
     ]
   ],
   "extremadamente": [
@@ -243721,6 +244069,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de tramitación."
+    ],
+    [
+      "BOE-A-2021-758",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas relativas a la convocatoria y celeb"
     ]
   ],
   "excederse": [
@@ -245587,6 +245941,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-32",
+      "Artículo 32. Facultad expropiatoria."
     ]
   ],
   "explote": [
@@ -247001,6 +247361,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-44",
+      "Artículo 44. Bolsas de plástico y productos de plástico"
     ]
   ],
   "expendeduria": [
@@ -249683,6 +250049,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-15",
       "Artículo 15. Mapa de fosas o de localización de restos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "excavados": [
@@ -249715,6 +250087,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-25",
       "Artículo 25. Supuestos de exención de los procedimiento"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades sujetas a comunicación."
     ]
   ],
   "eximidos": [
@@ -250217,6 +250607,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-527",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
     ]
   ],
   "extensivos": [
@@ -252361,6 +252757,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-42",
       "Artículo 42. Concertación de plazas en centros de servi"
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title3",
+      "art-8",
+      "Artículo 8. Visitas y salidas de las personas residente"
     ]
   ],
   "extraacademicas": [
@@ -253205,6 +253607,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-70",
       "Artículo 70. Gestión de residuos de construcción y demo"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-55",
+      "Artículo 55. Obligaciones de información."
     ]
   ],
   "excusar": [
@@ -253625,6 +254033,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Saber."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "extrapolacion": [
@@ -254123,6 +254537,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-13",
       "Artículo 13. El Registro de Solicitantes de Vivienda Pr"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "extra": [
@@ -256483,6 +256903,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-32",
       "Artículo 32. Principio de uso exclusivo."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de la renta inicial del alqui"
     ]
   ],
   "extracontractual": [
@@ -260513,6 +260939,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-56",
+      "Artículo 56. Instrumentos para la evaluación de la cali"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-60",
+      "Artículo 60. Entidades acreditadas, aprobación y ejecuc"
     ]
   ],
   "excelente": [
@@ -260611,6 +261049,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-25",
       "Artículo 25. Clasificación de los polígonos industriale"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-40",
+      "Artículo 40. Clasificación de los polígonos de activida"
     ]
   ],
   "excedieren": [
@@ -260999,6 +261443,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-24",
       "Artículo 24. Especialidades en materia de bases regulad"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "excombatientes": [
@@ -263071,6 +263521,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-42",
       "Artículo 42. Visitas de familiares y otras personas."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-99",
+      "Artículo 99. Reglas generales para las adquisiciones a "
     ]
   ],
   "expendan": [
@@ -264345,6 +264801,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones del personal estatutario del"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios de la Ge"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones del personal al servicio de "
     ]
   ],
   "extensa": [
@@ -265005,6 +265473,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Cumplimiento de obligaciones tributari"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title4",
+      "art-10",
+      "Artículo 10. Habilitación al Gobierno para la autorizac"
     ]
   ],
   "extuteladas": [
@@ -267597,6 +268071,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
     ]
   ],
   "exoticas": [
@@ -270853,6 +271333,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-52",
       "Artículo 52. Venta directa."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-108",
+      "Artículo 108. Adjudicación directa."
     ]
   ],
   "expolio": [
@@ -271343,6 +271829,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-154",
       "Artículo 154. Grupos cooperativos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title3",
+      "art-16",
+      "Artículo 16. Exoneración del pago de la renta de vivien"
     ]
   ],
   "expresandole": [
@@ -271445,6 +271943,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-26",
       "Artículo 26. Refugios de animales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-26",
+      "Artículo 26. Servicios sociales."
     ]
   ],
   "exhaustacion": [
@@ -272009,6 +272513,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho al alivio del sufrimiento."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de actuación."
     ]
   ],
   "expiraran": [
@@ -272641,6 +273151,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-26",
+      "Artículo 26. Servicios sociales."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title3",
+      "art-8",
+      "Artículo 8. Visitas y salidas de las personas residente"
     ]
   ],
   "extremadas": [
@@ -272821,6 +273343,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-13",
       "Artículo 13. Aportación de documentos."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-31",
+      "Artículo 31. Aportación de documentación."
     ]
   ],
   "excepciona": [
@@ -276181,6 +276715,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-92",
+      "Artículo 92. Personal voluntario en el ámbito de la coo"
     ]
   ],
   "explicables": [
@@ -276275,6 +276815,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-49",
       "Artículo 49. Entidades acreditadas en investigación y r"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-58",
+      "Artículo 58. Investigaciones analíticas de la calidad d"
     ]
   ],
   "extracelulares": [
@@ -276977,6 +277523,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-21",
       "Artículo 21. Actividades relacionadas con el destino o "
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-113",
+      "Artículo 113. Aplicación efectiva del bien al fin y su "
     ]
   ],
   "expusieran": [
@@ -278699,6 +279251,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-81",
+      "Artículo 81. Objetivos de la política pública autonómic"
     ]
   ],
   "executiva": [
@@ -279781,6 +280339,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Integración del personal laboral de «EXTEN"
+    ]
+  ],
+  "exonerarlos": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ]
+  ],
+  "exonerarles": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ]
+  ],
+  "experienciacion": [
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones subvencionables."
     ]
   ]
 };

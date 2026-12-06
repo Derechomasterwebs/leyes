@@ -7289,6 +7289,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios, derechos, deberes y objetivos g"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title1",
+      "art-9",
+      "Artículo 9. El patrimonio de las Cortes de Castilla-La "
     ]
   ],
   "ostentaria": [
@@ -10073,6 +10079,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-10",
       "Artículo 10. Regulación aplicable a los concursos de tr"
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title6",
+      "art-12",
+      "Artículo 12. Horas extraordinarias."
     ]
   ],
   "oseas": [
@@ -10363,6 +10375,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-11",
       "Artículo 11. Ámbito de la delegación."
+    ]
+  ],
+  "osic": [
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-14",
+      "Artículo 14. Requisitos, condiciones e incompatibilidad"
     ]
   ]
 };

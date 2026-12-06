@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-53",
       "Artículo 53. Colaboración de otras entidades."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "rol": [
@@ -2823,6 +2829,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-95",
       "Artículo 95. Medidas en materia de igualdad."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title5",
+      "art-23",
+      "Artículo 23. Marco regulador."
     ]
   ],
   "rodeado": [
@@ -4735,6 +4747,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-31",
       "Artículo 31. Botiquín farmacéutico excepcional de carác"
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title3",
+      "art-10",
+      "Artículo 10. Complemento de turnicidad."
     ]
   ],
   "rotatorio": [
@@ -5805,6 +5823,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-12",
       "Artículo 12. Adquisición, custodia y conservación de me"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-69-bis",
+      "Artículo 69 bis. Modificación no sustancial de instalac"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "rodaje": [
@@ -8753,6 +8783,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "romper": [
@@ -8881,6 +8917,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Equidad."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title2",
+      "art-18",
+      "Artículo 18. De la planificación autonómica."
     ]
   ],
   "rodea": [
@@ -10171,6 +10213,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitaciones y prohibiciones de fondeo."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "rotlo": [

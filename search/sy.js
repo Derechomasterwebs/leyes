@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "title3",
       "art-24",
       "Artículo 24. Gestión y mantenimiento."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "symbols": [

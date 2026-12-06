@@ -1101,6 +1101,36 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-12",
+      "Artículo 12. Subvenciones para dar apoyo a la financiac"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-17",
+      "Artículo 17. Documentación que hay que presentar con la"
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title5",
+      "art-10",
+      "Artículo 10. Cribados con PCR en grupos específicos."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen comunitario de ayudas."
     ]
   ],
   "brazos": [
@@ -2143,6 +2173,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-68",
       "Artículo 68. Brecha digital."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-51",
+      "Artículo 51. Sistemas de identificación y firma en la s"
     ]
   ],
   "breve": [
@@ -3345,6 +3387,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-25",
       "Artículo 25. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-32",
+      "Artículo 32. Consejo de la Unión Europea."
     ]
   ],
   "brevedad": [
@@ -4687,6 +4735,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title3",
+      "art-9",
+      "Artículo 9. Complemento de jefatura."
     ]
   ],
   "brigadas": [
@@ -8515,6 +8569,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-21",
       "Artículo 21. Establecimiento de niveles de alerta."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación personal de confinamiento."
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "bromo": [
@@ -9883,6 +9949,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-135",
       "Artículo 135. Base imponible."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
     ]
   ],
   "braquiterapia": [

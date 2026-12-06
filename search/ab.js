@@ -7721,6 +7721,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4319",
+      "title1",
+      "articulo-unico-condiciones-de-acceso-a-los-establecimientos-",
+      "Artículo único. Condiciones de acceso a los establecimi"
     ]
   ],
   "abandono": [
@@ -10001,6 +10007,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Menores trans e intersexuales."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección de la infancia y adolescencia."
     ]
   ],
   "abono": [
@@ -20297,6 +20309,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-25",
       "Artículo 25. Abono y justificación de la aportación eco"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title3",
+      "art-16",
+      "Artículo 16. Exoneración del pago de la renta de vivien"
     ]
   ],
   "abandonar": [
@@ -23317,6 +23335,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-99",
       "Artículo 99. Funciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-84",
+      "Artículo 84. Modalidades de la Cooperación Gallega."
     ]
   ],
   "abstenerse": [
@@ -28073,6 +28097,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-66",
       "Artículo 66. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones del personal al servicio de "
     ]
   ],
   "absorbente": [
@@ -30107,6 +30137,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-36",
       "Artículo 36. Justificación del cumplimiento de la final"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-8",
+      "Artículo 8. Estatutos de la entidad gestora."
     ]
   ],
   "abiotica": [
@@ -30801,6 +30837,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-65",
       "Artículo 65. Consumo."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-102",
+      "Artículo 102. Cooperativas, empresas y asociaciones emp"
     ]
   ],
   "absolutos": [
@@ -45017,6 +45059,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-42",
       "Artículo 42. Impugnación de los acuerdos del órgano de "
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-37",
+      "Artículo 37. Tribunal de Justicia de la Unión Europea."
     ]
   ],
   "absueltos": [
@@ -45663,6 +45711,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-44",
       "Artículo 44. Centros municipales de apoyo a la mujer."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-37",
+      "Artículo 37. Tribunal de Justicia de la Unión Europea."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
     ]
   ],
   "absteniendose": [
@@ -46067,6 +46127,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-151",
       "Artículo 151. Relación con la jurisdicción civil y pena"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title6",
+      "art-33",
+      "Artículo 33. Deber de colaboración y comunicación de re"
     ]
   ],
   "abstracta": [
@@ -46499,6 +46565,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-108",
       "Artículo 108. Cuotas."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago."
     ]
   ],
   "abonandose": [
@@ -47607,6 +47679,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-33",
       "Artículo 33. Deber de intervención."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title6",
+      "art-53",
+      "Artículo 53. Canon de saneamiento."
     ]
   ],
   "abreviados": [
@@ -50701,6 +50779,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-23",
       "Artículo 23. Caminos rurales públicos."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title7",
+      "art-43",
+      "Artículo 43. Régimen presupuestario y contable y contro"
     ]
   ],
   "abogadas": [
@@ -54693,6 +54777,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-26",
       "Artículo 26. Fomento del sistema tarifario único."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-52",
+      "Artículo 52. Objetivos de la política de suelos."
     ]
   ],
   "abandonaron": [
@@ -55407,6 +55497,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-70",
       "Artículo 70. Colaboración."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-29",
+      "Artículo 29. Participación de la Comunidad Autónoma de "
     ]
   ],
   "abastecer": [
@@ -55777,6 +55873,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-79",
       "Artículo 79. Labores de difusión."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "abarcan": [
@@ -56383,6 +56491,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-20",
       "Artículo 20. Adquisiciones hereditarias."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-100",
+      "Artículo 100. Normas específicas para las adquisiciones"
     ]
   ],
   "abogacias": [
@@ -58631,6 +58745,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Personal."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-43",
+      "Artículo 43. De las retribuciones del personal laboral "
     ]
   ],
   "abocadas": [
@@ -60917,6 +61037,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-100",
       "Artículo 100. Fusión de organismos públicos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios de la Ge"
     ]
   ],
   "absorbiendo": [
@@ -61093,6 +61219,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title31",
       "art-1547",
       "Artículo 1547."
+    ],
+    [
+      "BOE-A-2020-10783",
+      "title2",
+      "art-2",
+      "Artículo 2. Condiciones laborales básicas del profesora"
     ]
   ],
   "abonarlas": [

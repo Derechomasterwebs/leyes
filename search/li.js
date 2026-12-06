@@ -5821,6 +5821,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-13",
       "Artículo 13. Gobernanza del enfoque institucional."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "libremente": [
@@ -17771,6 +17777,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-32",
       "Artículo 32. Suspensión y continuidad de actuaciones."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title7",
+      "art-17",
+      "Artículo 17. Tramitación de procedimientos con motivo d"
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title3",
+      "art-8",
+      "Artículo 8. Visitas y salidas de las personas residente"
     ]
   ],
   "libertades": [
@@ -19167,6 +19185,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificaciones de crédito entre la Adminis"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-45",
+      "Artículo 45. Del libramiento de las líneas de transfere"
+    ],
+    [
+      "BOE-A-2021-432",
+      "title1",
+      "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
+      "Artículo único. Régimen excepcional del Fondo Canario d"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title3",
+      "art-5",
+      "Artículo 5. Garantías."
     ]
   ],
   "listado": [
@@ -21603,6 +21645,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-27",
       "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ],
   "liderazgo": [
@@ -22301,6 +22349,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
     ]
   ],
   "ligados": [
@@ -28471,6 +28525,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-23",
       "Artículo 23. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2021-432",
+      "title1",
+      "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
+      "Artículo único. Régimen excepcional del Fondo Canario d"
     ]
   ],
   "limitrofes": [
@@ -33437,6 +33503,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-14",
       "Artículo 14. Variables a utilizar en el cálculo de los "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title7",
+      "art-55",
+      "Artículo 55. De la información de la Conselleria de Hac"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-26",
+      "Artículo 26. Liquidación y exacción de las cuotas."
     ]
   ],
   "limitativo": [
@@ -35735,6 +35813,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-44",
       "Artículo 44. Obligaciones de las personas solicitantes."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-12",
+      "Artículo 12. Confidencialidad y protección de datos per"
     ]
   ],
   "liquidar": [
@@ -39995,6 +40079,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-78",
       "Artículo 78. Lengua de los expedientes."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-53",
+      "Artículo 53. Gallegas y gallegos del exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-75",
+      "Artículo 75. Proyección de la imagen internacional de G"
     ]
   ],
   "libres": [
@@ -51403,6 +51499,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-31",
       "Artículo 31. Asesoramiento y supervisión."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title7",
+      "art-43",
+      "Artículo 43. Régimen presupuestario y contable y contro"
     ]
   ],
   "licitadores": [
@@ -52721,6 +52823,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-53",
       "Artículo 53. Derecho a la cultura."
+    ],
+    [
+      "BOE-A-2021-5652",
+      "title3",
+      "art-7",
+      "Artículo 7. El complemento específico."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
     ]
   ],
   "litigiosas": [
@@ -54315,6 +54429,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de colaboración."
     ]
   ],
   "licitante": [
@@ -56041,6 +56161,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Medios de comunicación social y otras acci"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
     ]
   ],
   "litro": [
@@ -62261,6 +62387,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-19",
       "Artículo 19. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-73",
+      "Artículo 73. Lengua gallega en el exterior."
     ]
   ],
   "licitos": [
@@ -64611,6 +64743,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-22",
       "Artículo 22. Retribuciones del personal al servicio del"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-19",
+      "Artículo 19. Modulación de los niveles de alerta por la"
     ]
   ],
   "liquidatorios": [
@@ -67475,6 +67613,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-11",
       "Artículo 11. Competencias del Parlamento de Andalucía."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "liquidas": [
@@ -69641,6 +69785,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-55",
       "Artículo 55. Gestión de la tesorería de los organismos "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-45",
+      "Artículo 45. Del libramiento de las líneas de transfere"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title3",
+      "art-4",
+      "Artículo 4. Tramitación de emergencia."
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title3",
+      "art-5",
+      "Artículo 5. Garantías."
     ]
   ],
   "librados": [
@@ -70731,6 +70899,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Zonas de protección."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-31",
+      "Artículo 31. Definiciones relativas a las áreas en polí"
     ]
   ],
   "limpias": [
@@ -70997,6 +71171,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades sujetas a comunicación."
     ]
   ],
   "limpio": [
@@ -71713,6 +71893,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-38",
+      "Artículo 38. Régimen jurídico de los puntos limpios."
     ]
   ],
   "ligas": [
@@ -75105,6 +75297,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-22",
       "Artículo 22. Aplazamiento excepcional de deudas tributa"
+    ],
+    [
+      "BOE-A-2021-3493",
+      "title1",
+      "art-1",
+      "Artículo 1. Aplazamiento excepcional de deudas tributar"
     ]
   ],
   "litigiosos": [
@@ -75311,6 +75509,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-55",
       "Artículo 55. Inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-109",
+      "Artículo 109. Enajenación de inmuebles litigiosos."
     ]
   ],
   "librador": [
@@ -75765,6 +75969,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-17",
+      "Artículo 17. Información, formación y concienciación ci"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-37",
+      "Artículo 37. Puntos limpios de recogida separada de res"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-38",
+      "Artículo 38. Régimen jurídico de los puntos limpios."
     ]
   ],
   "lisboa": [
@@ -76571,6 +76793,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-47",
       "Artículo 47. Especificación de los presupuestos."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-24",
+      "Artículo 24. Terminación del procedimiento."
     ]
   ],
   "liberalizadoras": [
@@ -77629,6 +77857,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-120",
       "Artículo 120. Exención de fiscalización."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión económica en los centros docentes "
     ]
   ],
   "limitante": [
@@ -79271,6 +79505,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Base imponible."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-15",
+      "Artículo 15. De la liquidación de los presupuestos de l"
     ]
   ],
   "liar": [
@@ -82191,6 +82431,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Instrucciones de gestión."
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidades beneficiarias."
     ]
   ],
   "listo": [
@@ -84455,6 +84701,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-20",
       "Artículo 20. Comercio del libro y apoyo a las librerías"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "librerias": [
@@ -86523,6 +86775,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-71",
       "Artículo 71. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "libraran": [
@@ -87287,6 +87545,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-31",
       "Artículo 31. Definición del uso no sexista del lenguaje"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ],
   "litigaran": [
@@ -87989,6 +88253,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación personal de confinamiento."
     ]
   ],
   "licitatorio": [
@@ -94091,6 +94361,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
     ]
   ],
   "litigasen": [
@@ -95243,6 +95519,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "librarium": [
+    [
+      "BOE-A-2020-14051",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libros de texto y material esco"
     ]
   ]
 };

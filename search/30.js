@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["30"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "300m2": [
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-7",
+      "Artículo 7. Determinación de la participación en el áre"
+    ]
   ]
 };

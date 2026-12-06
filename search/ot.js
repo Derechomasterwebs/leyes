@@ -10649,6 +10649,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-37",
       "Artículo 37. Órganos competentes."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-63",
+      "Artículo 63. Procedimiento para la autorización de expl"
     ]
   ],
   "otorgaron": [
@@ -15295,6 +15301,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-115",
       "Artículo 115. Declaración de idoneidad para la adopción"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de fomento en los medios de comuni"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-39",
+      "Artículo 39. Cooperación internacional para el desarrol"
     ]
   ],
   "otorgaren": [
@@ -16677,6 +16695,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-30",
       "Artículo 30. Atención integral a personas transexuales "
+    ]
+  ],
+  "otorgacion": [
+    [
+      "BOE-A-2020-12770",
+      "title4",
+      "art-20",
+      "Artículo 20. Cooperación interadministrativa con las en"
     ]
   ]
 };

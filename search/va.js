@@ -12287,6 +12287,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-81",
       "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-12",
+      "Artículo 12. Realización de pruebas diagnósticas."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-14",
+      "Artículo 14. Solicitud. Alta en la plataforma e inicio "
     ]
   ],
   "vayan": [
@@ -15349,6 +15361,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios de valoración de la solicitud de "
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-60",
+      "Artículo 60. Entidades acreditadas, aprobación y ejecuc"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de trabajo."
     ]
   ],
   "validaciones": [
@@ -30841,6 +30865,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-26",
       "Artículo 26. De la Comisión de Valoración, Selección y "
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de delimitación de las áreas"
     ]
   ],
   "valorado": [
@@ -36277,6 +36307,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos."
     ]
   ],
   "variaran": [
@@ -40497,6 +40533,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-52",
       "Artículo 52. Coordinación de funciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-36",
+      "Artículo 36. Elementos integrantes."
     ]
   ],
   "valenciana": [
@@ -42771,6 +42837,48 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-78",
       "Artículo 78. Actuaciones de promoción."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title3",
+      "art-20",
+      "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-42",
+      "Artículo 42. Elaboración."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-43",
+      "Artículo 43. Delimitación, alteración y mejora geométri"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-45",
+      "Artículo 45. Nomenclátor geográfico valenciano."
     ]
   ],
   "valencianidad": [
@@ -43645,6 +43753,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-78",
       "Artículo 78. Actuaciones de promoción."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-14",
+      "Artículo 14. Del presupuesto de las universidades públi"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-46",
+      "Artículo 46. De las líneas que garantizan la prestación"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "valencianes": [
@@ -45267,6 +45411,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-92",
       "Artículo 92. Atención inmediata."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title6",
+      "art-54",
+      "Artículo 54. Tasas propias y otros ingresos de derecho "
     ]
   ],
   "vacacional": [
@@ -46857,6 +47007,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-16",
       "Artículo 16. Renovación de los títulos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-26",
+      "Artículo 26. De las modificaciones presupuestarias en e"
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title3",
+      "art-5",
+      "Artículo 5. Distribución."
     ]
   ],
   "variara": [
@@ -47377,6 +47539,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-73",
       "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las entidades gestoras de las "
     ]
   ],
   "variado": [
@@ -50261,6 +50429,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistema de asignación fija."
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistema de asignación variable."
     ]
   ],
   "vallado": [
@@ -50617,6 +50797,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-60",
+      "Artículo 60. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-65",
+      "Artículo 65. Documentación precisa para la solicitud de"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title6",
+      "art-66",
+      "Artículo 66. Documentación precisa para la solicitud de"
     ]
   ],
   "valorizar": [
@@ -52077,6 +52275,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-36",
       "Artículo 36. Fin de la condición de residuo."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-7",
+      "Artículo 7. Fin de la condición de residuo."
     ]
   ],
   "valorizables": [
@@ -53777,6 +53981,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-49",
       "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "variados": [
@@ -54015,6 +54225,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-63",
       "Artículo 63. Alquiler, adquisición y otras formas de te"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-14",
+      "Artículo 14. Solicitud. Alta en la plataforma e inicio "
     ]
   ],
   "vatios": [
@@ -54133,6 +54349,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "valorable": [
@@ -54453,6 +54675,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "vales": [
@@ -55189,6 +55417,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-19",
       "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-92",
+      "Artículo 92. Personal voluntario en el ámbito de la coo"
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "varsovia": [
@@ -58517,6 +58757,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-44",
+      "Artículo 44. Bolsas de plástico y productos de plástico"
     ]
   ],
   "valedero": [
@@ -60393,6 +60639,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-27",
       "Artículo 27. Eventos públicos."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-44",
+      "Artículo 44. Bolsas de plástico y productos de plástico"
     ]
   ],
   "vaso": [
@@ -62655,6 +62907,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Participación de las diputaciones provincia"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "vacas": [
@@ -63723,6 +63987,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-108",
       "Artículo 108. Cuotas."
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "valiosas": [
@@ -63853,6 +64123,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "vacunales": [
@@ -63867,6 +64143,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "vacunados": [
@@ -64211,6 +64493,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "valdetorres": [
@@ -65653,6 +65941,246 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-65",
       "Artículo 65. Colaboración con las instituciones estatut"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-50",
+      "Artículo 50. De los avales."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-52",
+      "Artículo 52. De las operaciones de crédito del sector p"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica y competencia."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos directivos."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-7",
+      "Artículo 7. La Dirección del Institut Cartogràfic Valen"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan plurianual de gestión."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos económicos."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen presupuestario y económico-financi"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura administrativa."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-14",
+      "Artículo 14. Bienes y derechos."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-15",
+      "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-16",
+      "Artículo 16. Contratación."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen de actos administrativos."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-18",
+      "Artículo 18. Transparencia y reutilización de datos."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title3",
+      "art-20",
+      "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title3",
+      "art-22",
+      "Artículo 22. Redacción, aprobación y vigencia."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-23",
+      "Artículo 23. Elementos integrantes del Sistema cartográ"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-24",
+      "Artículo 24. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-25",
+      "Artículo 25. Composición."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-28",
+      "Artículo 28. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-32",
+      "Artículo 32. Creación y finalidad."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-33",
+      "Artículo 33. Cartografía oficial."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-34",
+      "Artículo 34. Uso de la información geográfica."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-35",
+      "Artículo 35. Líneas límite de los términos municipales."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-36",
+      "Artículo 36. Elementos integrantes."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las señales geodésicas."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-41",
+      "Artículo 41. Definición."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-42",
+      "Artículo 42. Elaboración."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-43",
+      "Artículo 43. Delimitación, alteración y mejora geométri"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-44",
+      "Artículo 44. La Cartoteca digital."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-46",
+      "Artículo 46. Red sísmica."
     ]
   ],
   "valorizaran": [
@@ -67023,6 +67551,28 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "valentin": [
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-28",
+      "Artículo 28. Observatorio de la Lusofonía Valentín Paz "
+    ]
+  ],
+  "vapeo": [
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-29",
+      "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ]
 };

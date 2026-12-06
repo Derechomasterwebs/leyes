@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "title9",
       "art-60",
       "Artículo 60. Solicitudes."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-30",
+      "Artículo 30. Modulaciones en materia de transportes."
     ]
   ],
   "msps": [

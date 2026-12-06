@@ -3703,6 +3703,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title3",
       "art-27",
       "Artículo 27. Espectáculos con animales."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos de la integración en el Sistema ga"
     ]
   ],
   "ites": [

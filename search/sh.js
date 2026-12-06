@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-36",
+      "Artículo 36. Registro y procedimiento de inscripción."
     ]
   ],
   "shore": [

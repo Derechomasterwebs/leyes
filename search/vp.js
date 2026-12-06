@@ -133,6 +133,12 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "title2",
       "art-54",
       "Artículo 54. Pago de las viviendas de promoción pública"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title3",
+      "art-16",
+      "Artículo 16. Exoneración del pago de la renta de vivien"
     ]
   ],
   "vpa": [

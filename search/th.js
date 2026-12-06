@@ -214,5 +214,13 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
     ]
+  ],
+  "thurifera": [
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
   ]
 };

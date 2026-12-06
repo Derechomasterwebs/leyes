@@ -9535,6 +9535,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-116",
       "Artículo 116. Circunstancias modificativas de responsab"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-35",
+      "Artículo 35. Sanciones."
     ]
   ],
   "atender": [
@@ -16169,6 +16175,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la declaración de áreas con me"
     ]
   ],
   "atribuir": [
@@ -17657,6 +17669,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-130",
       "Artículo 130. Cooperativas mixtas."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title3",
+      "art-13",
+      "Artículo 13. Comisión Regional de Ciencia y Tecnología."
     ]
   ],
   "atribuira": [
@@ -27205,6 +27223,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-8",
       "Artículo 8. Fórmulas de colaboración y cooperación."
+    ],
+    [
+      "BOE-A-2020-9903",
+      "title3",
+      "art-5",
+      "Artículo 5. Distribución."
     ]
   ],
   "atribuibles": [
@@ -31065,6 +31089,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-25",
       "Artículo 25. Compromisos de gasto de carácter plurianua"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title6",
+      "art-13",
+      "Artículo 13. Endeudamiento a corto plazo."
     ]
   ],
   "atribuyendola": [
@@ -32255,6 +32285,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "atomica": [
@@ -37205,6 +37241,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Entornos excluidos del derecho de acceso."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-63",
+      "Artículo 63. Captación de inversiones productivas."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-65",
+      "Artículo 65. Atracción de inmigrantes de países priorit"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-67",
+      "Artículo 67. Colaboración hacia el exterior."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-70",
+      "Artículo 70. Internacionalización del Sistema universit"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title5",
+      "art-24",
+      "Artículo 24. Recursos humanos del sistema de I+D+i de C"
     ]
   ],
   "atlas": [
@@ -39775,6 +39847,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-9",
       "Artículo 9. Tramitación anticipada de expedientes de ga"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-77",
+      "Artículo 77. Potestad sancionadora."
     ]
   ],
   "atraviesen": [
@@ -39981,6 +40059,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-36",
+      "Artículo 36. Efectos del confinamiento por ministerio d"
     ]
   ],
   "atlantic": [
@@ -42841,6 +42925,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-45",
       "Artículo 45. Medidas para mejorar el saldo migratorio."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-76",
+      "Artículo 76. Promoción de servicios sanitarios hacia el"
     ]
   ],
   "atenuacion": [
@@ -43461,6 +43557,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title5",
+      "art-24",
+      "Artículo 24. Recursos humanos del sistema de I+D+i de C"
     ]
   ],
   "atributos": [
@@ -43733,6 +43835,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-21",
       "Artículo 21. Contenido del Plan director."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-51",
+      "Artículo 51. Sistemas de identificación y firma en la s"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-53",
+      "Artículo 53. Registro de Funcionarios Habilitados de Ar"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-40",
+      "Artículo 40. Clasificación de los polígonos de activida"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "atendiendose": [
@@ -47723,6 +47849,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-25",
       "Artículo 25. Negocios jurídicos de adquisición."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-83",
+      "Artículo 83. Reconocimiento de la potestad y principio "
     ]
   ],
   "atentados": [
@@ -49367,6 +49499,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-132",
       "Artículo 132. Contratos."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title4",
+      "art-73",
+      "Artículo 73. Explotación de bienes y derechos patrimoni"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-102",
+      "Artículo 102. Negocios jurídicos de enajenación."
     ]
   ],
   "atado": [
@@ -50093,6 +50237,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición del patronato."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-37",
+      "Artículo 37. Tribunal de Justicia de la Unión Europea."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-43",
+      "Artículo 43. Cooperación en la ejecución de tratados."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title7",
+      "art-44",
+      "Artículo 44. Coordinación con el ministerio competente "
     ]
   ],
   "atiene": [
@@ -51489,6 +51651,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-55",
+      "Artículo 55. Desplazamiento al exterior de equipos de p"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-56",
+      "Artículo 56. Formación del personal empleado público en"
     ]
   ],
   "atpl": [
@@ -52025,6 +52199,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-15",
+      "Artículo 15. Dirección, gestión y control del Inventari"
     ]
   ],
   "atraves": [
@@ -52817,6 +52997,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-75",
       "Artículo 75. Funciones de los centros de regeneración u"
+    ],
+    [
+      "BOE-A-2020-12770",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ateneistas": [
@@ -52997,6 +53183,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-136",
       "Artículo 136. Control de legalidad de los convenios col"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-12",
+      "Artículo 12. Protección de la salud humana y del medio "
     ]
   ],
   "atropellos": [

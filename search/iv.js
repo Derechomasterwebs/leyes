@@ -1482,5 +1482,21 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "art-6",
       "Artículo 6. Fórmula de reparto del Fondo de Financiació"
     ]
+  ],
+  "ivass": [
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
+    ]
+  ],
+  "ivace": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ]
   ]
 };

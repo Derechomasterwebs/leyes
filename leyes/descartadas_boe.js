@@ -3459,5 +3459,29 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2021-4372": {
     "fechaAct": "20251220T143922Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2021-4243": {
+    "fechaAct": "20251220T143912Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2021-1664": {
+    "fechaAct": "20251220T143903Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2021-1480": {
+    "fechaAct": "20251220T143900Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2020-16972": {
+    "fechaAct": "20251220T114254Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2020-9589": {
+    "fechaAct": "20251220T114233Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2020-10492": {
+    "fechaAct": "20251220T114225Z",
+    "motivo": "sin fecha informada"
   }
 };

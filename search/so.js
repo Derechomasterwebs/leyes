@@ -19173,6 +19173,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-84",
+      "Artículo 84. Modalidades de la Cooperación Gallega."
     ]
   ],
   "solidos": [
@@ -33493,6 +33499,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-36",
+      "Artículo 36. Elementos integrantes."
     ]
   ],
   "soporta": [
@@ -38495,6 +38507,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-24",
       "Artículo 24. Resoluciones de formalización del acogimie"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
     ]
   ],
   "solidez": [
@@ -40229,6 +40247,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-53",
       "Artículo 53. Límite del endeudamiento."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title5",
+      "art-48",
+      "Artículo 48. De la deuda pública."
     ]
   ],
   "solicitaran": [
@@ -46345,6 +46369,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Extinción y liquidación."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title4",
+      "art-45",
+      "Artículo 45. Reducción del desperdicio alimentario."
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de préstamo y banco de libros. Fina"
     ]
   ],
   "sola": [
@@ -62537,6 +62573,90 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Gestión del sistema de atención sociosanita"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-26",
+      "Artículo 26. Servicios sociales."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title2",
+      "art-3",
+      "Artículo 3. Reserva estratégica de material sanitario."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title3",
+      "art-4",
+      "Artículo 4. Existencias mínimas."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title3",
+      "art-5",
+      "Artículo 5. Obligaciones generales de los centros, serv"
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title3",
+      "art-6",
+      "Artículo 6. Inspección."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title4",
+      "art-7",
+      "Artículo 7. Corporación de Reservas Estratégicas de Mat"
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title4",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title4",
+      "art-9",
+      "Artículo 9. Patrimonio y recursos."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title3",
+      "art-7",
+      "Artículo 7. Realización de pruebas diagnósticas PCR en "
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title3",
+      "art-8",
+      "Artículo 8. Visitas y salidas de las personas residente"
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title5",
+      "art-10",
+      "Artículo 10. Cribados con PCR en grupos específicos."
     ]
   ],
   "sonido": [
@@ -63387,6 +63507,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-24",
       "Artículo 24. Tramitación de los expedientes de modifica"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento para la modificación del ámb"
     ]
   ],
   "societaria": [
@@ -66191,6 +66317,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección de la infancia y adolescencia."
     ]
   ],
   "solida": [
@@ -68675,6 +68807,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-30",
       "Artículo 30. Acreditación y registro."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sobrevaloracion": [
@@ -73329,6 +73467,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-22",
       "Artículo 22. Aplazamiento excepcional de deudas tributa"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title11",
+      "art-113",
+      "Artículo 113. Registro de personas foráneas con interes"
     ]
   ],
   "societarios": [
@@ -74311,6 +74455,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-23",
       "Artículo 23. Alcance de la compensación en contratos de"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "solicitarlos": [
@@ -86925,6 +87075,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-26",
       "Artículo 26. Modificación y revisión."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-87",
+      "Artículo 87. Procedimiento de adjudicación."
     ]
   ],
   "socializacion": [
@@ -90647,6 +90803,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-37",
       "Artículo 37. Graduación."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de la renta inicial del alqui"
     ]
   ],
   "sospechosa": [
@@ -91289,6 +91451,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-12",
       "Artículo 12. Aislamiento y cuarentena."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación personal de confinamiento."
     ]
   ],
   "socioeconomicos": [
@@ -92005,6 +92173,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-71",
       "Artículo 71. Especies autóctonas extinguidas."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-9",
+      "Artículo 9. Estrategia gallega de acción exterior."
     ]
   ],
   "sobreexplotados": [
@@ -92467,6 +92653,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-51",
       "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-10783",
+      "title2",
+      "art-2",
+      "Artículo 2. Condiciones laborales básicas del profesora"
     ]
   ],
   "sonorama": [
@@ -94691,6 +94889,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-30",
       "Artículo 30. Formación del personal sanitario."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title2",
+      "art-18",
+      "Artículo 18. De la planificación autonómica."
     ]
   ],
   "sordociegas": [
@@ -96413,6 +96617,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-49",
       "Artículo 49. Tipología de entidades que se pueden inscr"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión económica en los centros docentes "
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-12",
+      "Artículo 12. Reembolso de cantidades percibidas en exce"
     ]
   ],
   "solapa": [
@@ -98321,6 +98537,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-40",
       "Artículo 40. Responsabilidad y control."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-29",
+      "Artículo 29. Transcurso y suspensión del plazo para la "
     ]
   ],
   "sobresaliente": [
@@ -99599,6 +99821,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-26",
       "Artículo 26. Asistencia jurídica."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "solucionarlas": [
@@ -100061,6 +100289,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-12361",
+      "title1",
+      "art-10",
+      "Artículo 10. Adecuación de espacios para actividades de"
+    ],
+    [
+      "BOE-A-2020-9594",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas provisionales durante la instrucci"
     ]
   ],
   "socioeducativas": [
@@ -102117,6 +102357,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-12",
       "Artículo 12. Información a las familias."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para la declaración de áreas con"
     ]
   ],
   "sociosanitaria": [
@@ -102737,6 +102983,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuación de Acogida y acompañamiento a la "
     ]
   ],
   "sociosanitarias": [
@@ -110669,6 +110921,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Estrategia pública integral de prevención d"
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title5",
+      "art-17",
+      "Artículo 17. Órganos competentes para sancionar."
     ]
   ],
   "sobrepeso": [
@@ -111345,6 +111603,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-18",
       "Artículo 18. Expedientes personales, certificaciones y "
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-11",
+      "Artículo 11. Centros del Sistema gallego de centros mus"
     ]
   ],
   "sobreocupacion": [
@@ -111947,6 +112211,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-132",
       "Artículo 132. Compensación económica."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-22",
+      "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "solucionando": [
@@ -118375,6 +118651,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción del Espacio Natural Protegido y"
     ]
   ],
   "sobrestimar": [
@@ -120779,6 +121061,14 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-47",
       "Artículo 47. Violencia en el ámbito familiar."
+    ]
+  ],
+  "solid": [
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ]
 };

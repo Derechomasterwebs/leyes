@@ -1379,6 +1379,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "rios": [
@@ -6045,6 +6051,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-47",
+      "Artículo 47. Plan de infraestructuras de servicios soci"
     ]
   ],
   "rigen": [
@@ -10383,6 +10395,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-68",
       "Artículo 68. Colaboraciones específicas en materia de t"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title3",
+      "art-9",
+      "Artículo 9. Estrategia gallega de acción exterior."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-53",
+      "Artículo 53. Registro de Funcionarios Habilitados de Ar"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-14",
+      "Artículo 14. Del presupuesto de las universidades públi"
     ]
   ],
   "rite": [
@@ -15323,6 +15359,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-30",
       "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-69",
+      "Artículo 69. Objetivos europeos de calidad."
     ]
   ],
   "rinv": [
@@ -21361,6 +21403,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
   ],
   "riran": [

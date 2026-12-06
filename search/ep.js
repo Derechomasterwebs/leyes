@@ -4927,6 +4927,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-55",
       "Artículo 55. Envejecimiento saludable."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-34",
+      "Artículo 34. Confinamiento por ministerio de la ley."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-35",
+      "Artículo 35. Confinamiento por la autoridad sanitaria."
     ]
   ],
   "epidemiologicos": [
@@ -5313,6 +5325,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-20",
       "Artículo 20. Niveles de alerta."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-35",
+      "Artículo 35. Confinamiento por la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title3",
+      "art-36",
+      "Artículo 36. Efectos del confinamiento por ministerio d"
     ]
   ],
   "epizootias": [
@@ -5855,6 +5879,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "episiotomia": [
@@ -7333,6 +7363,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-55",
       "Artículo 55. Intervención administrativa en protección "
+    ],
+    [
+      "BOE-A-2020-10783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "epep102": [
@@ -7641,6 +7677,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-15",
       "Artículo 15. Realización de cribados."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title5",
+      "art-10",
+      "Artículo 10. Cribados con PCR en grupos específicos."
     ]
   ],
   "epizootiologicamente": [
@@ -7791,6 +7833,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-11",
       "Artículo 11. De la igualdad de género."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables e intensidad de la a"
     ]
   ],
   "epidemicos": [
@@ -7865,6 +7913,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-12",
       "Artículo 12. Aislamiento y cuarentena."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación personal de confinamiento."
+    ],
+    [
+      "BOE-A-2021-1476",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de vacunación de Cataluña."
     ]
   ],
   "epidemica": [
@@ -8265,6 +8325,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-71",
       "Artículo 71. La Red de Vigilancia de la Salud Pública."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title2",
+      "art-3",
+      "Artículo 3. Reserva estratégica de material sanitario."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title4",
+      "art-7",
+      "Artículo 7. Corporación de Reservas Estratégicas de Mat"
     ]
   ],
   "epgasa": [

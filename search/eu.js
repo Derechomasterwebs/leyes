@@ -4843,6 +4843,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eutanasia": [
@@ -6979,6 +6991,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-10",
       "Artículo 10. Colaboración y cooperación interadministra"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-22",
+      "Artículo 22. Ámbito de la Eurorregión."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-25",
+      "Artículo 25. Planificación estratégica y programación d"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-70",
+      "Artículo 70. Internacionalización del Sistema universit"
     ]
   ],
   "eurorregionales": [
@@ -10811,6 +10841,52 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos de las soluciones cloud."
+    ]
+  ],
+  "eurociudades": [
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ]
+  ],
+  "europeismo": [
+    [
+      "BOE-A-2021-5211",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ]
+  ],
+  "eurociudad": [
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación territorial y transfronteriza "
+    ]
+  ],
+  "euref": [
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "eurasiatica": [
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

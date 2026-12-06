@@ -10153,6 +10153,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Definición."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "muestreo": [
@@ -12983,6 +12989,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-130",
       "Artículo 130. Modificación de la medida de acogimiento "
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-39",
+      "Artículo 39. Elementos fundamentales."
     ]
   ],
   "multidisciplinares": [
@@ -15089,6 +15101,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-12899",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del anexo de la Ley 3/2017 de "
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title2",
+      "art-2",
+      "Artículo 2. Cierre y limitaciones de determinados estab"
     ]
   ],
   "mutuo": [
@@ -27563,6 +27593,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Órganos competentes."
+    ],
+    [
+      "BOE-A-2020-12900",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones inspectoras."
     ]
   ],
   "mutua": [
@@ -32779,6 +32815,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-33",
       "Artículo 33. Rescate de las concesiones."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía."
     ]
   ],
   "multiplo": [
@@ -36997,6 +37039,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-69",
       "Artículo 69. Creación cultural y artística."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title2",
+      "art-11",
+      "Artículo 11. Módulos económicos de distribución de fond"
     ]
   ],
   "municipalizacion": [
@@ -38545,6 +38593,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-7",
+      "Artículo 7. Definición del Sistema gallego de centros m"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-46",
+      "Artículo 46. Participación social."
     ]
   ],
   "mueble": [
@@ -39255,6 +39315,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-99",
       "Artículo 99. Funciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-5",
+      "Artículo 5. Pérdida de ingresos subvencionable."
     ]
   ],
   "mutualista": [
@@ -45635,6 +45707,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-22",
       "Artículo 22. Plan Museológico."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación y calificación de museos y colecc"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-14",
+      "Artículo 14. Creación y calificación de centros de inte"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-19",
+      "Artículo 19. Tipos de redes."
     ]
   ],
   "museologicos": [
@@ -45777,6 +45867,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-24",
       "Artículo 24. El personal de las Instituciones Museístic"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title3",
+      "art-22",
+      "Artículo 22. Dotación y selección de personal de los ce"
     ]
   ],
   "museal": [
@@ -46167,6 +46263,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Museo del Flamenco de Andalucía."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-9",
+      "Artículo 9. Órgano administrativo de dirección y coordi"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo de Centros Museísticos de Galicia."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-26",
+      "Artículo 26. Definición de colección museística."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-34",
+      "Artículo 34. De la conservación, restauración y otras i"
     ]
   ],
   "museisticos": [
@@ -46445,6 +46565,276 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-67",
       "Artículo 67. Derechos culturales en el medio rural."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes generales de los centros museístico"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-7",
+      "Artículo 7. Definición del Sistema gallego de centros m"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-8",
+      "Artículo 8. Estructura organizativa del Sistema gallego"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-9",
+      "Artículo 9. Órgano administrativo de dirección y coordi"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo de Centros Museísticos de Galicia."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-11",
+      "Artículo 11. Centros del Sistema gallego de centros mus"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos de la integración en el Sistema ga"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación y calificación de museos y colecc"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-14",
+      "Artículo 14. Creación y calificación de centros de inte"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-15",
+      "Artículo 15. Efectos de la creación y calificación."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-16",
+      "Artículo 16. Disolución de los centros museísticos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-17",
+      "Artículo 17. Registro General de Centros Museísticos de"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-18",
+      "Artículo 18. De las redes."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-19",
+      "Artículo 19. Tipos de redes."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title3",
+      "art-20",
+      "Artículo 20. Autonomía para la fijación de la estructur"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title3",
+      "art-22",
+      "Artículo 22. Dotación y selección de personal de los ce"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title3",
+      "art-23",
+      "Artículo 23. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen de visitas."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title3",
+      "art-25",
+      "Artículo 25. Condiciones de acceso."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-26",
+      "Artículo 26. Definición de colección museística."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-28",
+      "Artículo 28. Recepción de fondos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-29",
+      "Artículo 29. Depósitos forzosos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-30",
+      "Artículo 30. Donaciones y legados."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-31",
+      "Artículo 31. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-33",
+      "Artículo 33. Salida de fondos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-34",
+      "Artículo 34. De la conservación, restauración y otras i"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-36",
+      "Artículo 36. Gestión documental."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-37",
+      "Artículo 37. Instrumentos para el tratamiento de los fo"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-39",
+      "Artículo 39. De la investigación."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-40",
+      "Artículo 40. De la difusión y comunicación."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-41",
+      "Artículo 41. Imágenes, reproducciones y copias."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-42",
+      "Artículo 42. Subvenciones y ayudas públicas."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-43",
+      "Artículo 43. Cooperación y colaboración."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-44",
+      "Artículo 44. Patrocinio."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-45",
+      "Artículo 45. Fomento de la actividad científica y cultu"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-46",
+      "Artículo 46. Participación social."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-47",
+      "Artículo 47. Promoción de iniciativas privadas en centr"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-49",
+      "Artículo 49. Definición."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-53",
+      "Artículo 53. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-55",
+      "Artículo 55. Órganos competentes."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-56",
+      "Artículo 56. Procedimiento."
     ]
   ],
   "museistico": [
@@ -46567,6 +46957,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-38",
       "Artículo 38. Otros deberes específicos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y funciones de los museos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-9",
+      "Artículo 9. Órgano administrativo de dirección y coordi"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo de Centros Museísticos de Galicia."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-15",
+      "Artículo 15. Efectos de la creación y calificación."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-27",
+      "Artículo 27. Asignación."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-28",
+      "Artículo 28. Recepción de fondos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-29",
+      "Artículo 29. Depósitos forzosos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-34",
+      "Artículo 34. De la conservación, restauración y otras i"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "museograficos": [
@@ -46933,6 +47377,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-29",
       "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-80",
+      "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-85",
+      "Artículo 85. Prioridades de la Cooperación Gallega."
     ]
   ],
   "multiplicaran": [
@@ -51731,6 +52187,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del programa de cribado neonatal "
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-44",
+      "Artículo 44. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-45",
+      "Artículo 45. El procedimiento y competencia para la mut"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-46",
+      "Artículo 46. Las mutaciones demaniales subjetivas."
     ]
   ],
   "mutilado": [
@@ -53915,6 +54389,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-94",
       "Artículo 94. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-44",
+      "Artículo 44. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title3",
+      "art-46",
+      "Artículo 46. Las mutaciones demaniales subjetivas."
     ]
   ],
   "musicas": [
@@ -54519,6 +55005,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-17",
       "Artículo 17. Estrategia ante el Reto Demográfico y Terr"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-82",
+      "Artículo 82. Criterios de la política pública autonómic"
     ]
   ],
   "multiprofesional": [
@@ -54611,6 +55103,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-24",
       "Artículo 24. Resoluciones de formalización del acogimie"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-23",
+      "Artículo 23. Atención a personas intersexuales."
     ]
   ],
   "muestreado": [
@@ -55311,6 +55809,78 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-4",
+      "Artículo 4. Definición y funciones de las colecciones m"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-8",
+      "Artículo 8. Estructura organizativa del Sistema gallego"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-9",
+      "Artículo 9. Órgano administrativo de dirección y coordi"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-11",
+      "Artículo 11. Centros del Sistema gallego de centros mus"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación y calificación de museos y colecc"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-17",
+      "Artículo 17. Registro General de Centros Museísticos de"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-18",
+      "Artículo 18. De las redes."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title3",
+      "art-20",
+      "Artículo 20. Autonomía para la fijación de la estructur"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-32",
+      "Artículo 32. Facultad expropiatoria."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-34",
+      "Artículo 34. De la conservación, restauración y otras i"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title4",
+      "art-37",
+      "Artículo 37. Instrumentos para el tratamiento de los fo"
     ]
   ],
   "muera": [
@@ -56237,6 +56807,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-44",
       "Artículo 44. Infracciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title1",
+      "art-4",
+      "Artículo 4. Definición y funciones de las colecciones m"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación y calificación de museos y colecc"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-15",
+      "Artículo 15. Efectos de la creación y calificación."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title2",
+      "art-16",
+      "Artículo 16. Disolución de los centros museísticos."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "mutualizar": [
@@ -56627,6 +57227,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title4",
+      "art-9",
+      "Artículo 9. Autorización de eventos multitudinarios."
     ]
   ],
   "multisocio": [
@@ -58543,6 +59155,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de colaboración, fomen"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title5",
+      "art-45",
+      "Artículo 45. Fomento de la actividad científica y cultu"
     ]
   ],
   "munidad": [
@@ -58761,6 +59379,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-73",
       "Artículo 73. Actividades de ocio."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de eventos multitudinarios."
     ]
   ],
   "mutildantza": [
@@ -58777,6 +59401,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-25",
       "Artículo 25. Las entidades locales y las organizaciones"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-98",
+      "Artículo 98. Entidades locales."
     ]
   ],
   "musulman": [
@@ -58885,6 +59515,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de eventos multitudinarios."
     ]
   ],
   "multiagente": [

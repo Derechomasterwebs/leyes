@@ -95,6 +95,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title8",
       "art-64",
       "Artículo 64. Normas sobre procedimiento administrativo "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "spp": [
@@ -499,6 +505,14 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido de la medida."
+    ]
+  ],
+  "sputnikovaya": [
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

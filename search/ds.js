@@ -62,5 +62,13 @@ window.BOE_SEARCH_SHARDS["ds"] = {
       "art-60",
       "Artículo 60. Planificación de medidas de circularidad e"
     ]
+  ],
+  "dsidj": [
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento, forma y plazo de "
+    ]
   ]
 };

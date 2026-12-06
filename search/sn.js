@@ -465,6 +465,18 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title1",
       "art-2",
       "Artículo 2. Mantenimiento de los conciertos sociales y "
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-28",
+      "Artículo 28. Aplicación general de la fase 2 del proces"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-31",
+      "Artículo 31. Aplicación general de la fase 1 del proces"
     ]
   ],
   "snoll": [

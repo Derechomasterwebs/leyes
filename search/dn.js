@@ -739,6 +739,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title2",
       "art-9",
       "Artículo 9. Identificación, representación y firma de l"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-6",
+      "Artículo 6. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-17",
+      "Artículo 17. Justificación de la subvención. Documentac"
     ]
   ],
   "dnsh": [

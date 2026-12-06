@@ -2579,6 +2579,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-34",
       "Artículo 34. Elaboración y contenido."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2020-11364",
+      "title5",
+      "art-10",
+      "Artículo 10. Cribados con PCR en grupos específicos."
     ]
   ],
   "bloqueada": [
@@ -3731,6 +3743,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-26",
       "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria de personas trans menor"
     ]
   ],
   "bloque": [

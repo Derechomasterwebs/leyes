@@ -1917,6 +1917,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido de la medida."
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "ginecologica": [
@@ -3721,6 +3727,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-22-bis",
       "Artículo 22 bis. Deducción para fomentar el ejercicio f"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "gimnasia": [

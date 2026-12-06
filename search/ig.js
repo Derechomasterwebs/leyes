@@ -4555,6 +4555,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title11",
       "art-53",
       "Artículo 53. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de fomento en los medios de comuni"
     ]
   ],
   "iglesia": [
@@ -5259,6 +5265,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-13",
       "Artículo 13. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-108",
+      "Artículo 108. Adjudicación directa."
     ]
   ],
   "ignorancia": [

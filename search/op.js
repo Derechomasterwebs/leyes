@@ -18721,6 +18721,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-9",
       "Artículo 9. Nuevos traspasos de funciones y servicios d"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-57",
+      "Artículo 57. Plataforma de Gobernanza de Datos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen retributivo del personal laboral a"
+    ],
+    [
+      "BOE-A-2020-16420",
+      "title3",
+      "art-4",
+      "Artículo 4. Tramitación de emergencia."
     ]
   ],
   "optara": [
@@ -27977,6 +27995,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-18",
       "Artículo 18. Ampliaciones de crédito: supuestos general"
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección de la dignidad de las personas "
     ]
   ],
   "operaran": [
@@ -31901,6 +31925,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2021-908",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "optarse": [
@@ -42273,6 +42303,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12. Paradas e itinerarios."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-55",
+      "Artículo 55. Planificación y organización de los proced"
     ]
   ],
   "oponible": [
@@ -44485,6 +44521,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-53",
       "Artículo 53. Principios registrales."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-16",
+      "Artículo 16. Pago de la subvención."
     ]
   ],
   "opuestas": [
@@ -45539,6 +45581,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2021-462",
+      "title2",
+      "art-41",
+      "Artículo 41. Atributos de servicio e infraestructura pa"
     ]
   ],
   "opcionales": [
@@ -48023,6 +48071,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "optimistas": [

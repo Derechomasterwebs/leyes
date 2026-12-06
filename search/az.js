@@ -3523,6 +3523,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-2",
       "Artículo 2. Plazos de presentación e ingreso en periodo"
+    ],
+    [
+      "BOE-A-2020-15838",
+      "title1",
+      "art-1",
+      "Artículo 1. Tarifas y recargo."
     ]
   ],
   "azucarar": [
@@ -3717,6 +3723,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11363",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación del precio de referencia."
     ]
   ],
   "azafatas": [

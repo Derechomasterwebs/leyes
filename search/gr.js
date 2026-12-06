@@ -12009,6 +12009,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-116",
       "Artículo 116. Seguimiento del acogimiento."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title9",
+      "art-89",
+      "Artículo 89. Consejo Gallego de Cooperación para el Des"
     ]
   ],
   "grafica": [
@@ -20919,6 +20925,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-101",
       "Artículo 101. Graduación y especificación de infraccion"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-89",
+      "Artículo 89. Concurrencia de sanciones y relaciones con"
     ]
   ],
   "graduaran": [
@@ -21587,6 +21599,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-8",
       "Artículo 8. Sanciones."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title5",
+      "art-16",
+      "Artículo 16. Sanciones."
     ]
   ],
   "grandes": [
@@ -24633,6 +24651,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title5",
+      "art-25",
+      "Artículo 25. Planificación estratégica y programación d"
     ]
   ],
   "granel": [
@@ -26499,6 +26523,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title6",
+      "art-54",
+      "Artículo 54. Tasas propias y otros ingresos de derecho "
     ]
   ],
   "gratuitas": [
@@ -35763,6 +35793,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-24",
       "Artículo 24. Tramitación de los expedientes de modifica"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento, forma y plazo de "
     ]
   ],
   "graduara": [
@@ -39393,6 +39429,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-51",
       "Artículo 51. Normas de aplicación directa para las inst"
+    ],
+    [
+      "BOE-A-2021-462",
+      "title1",
+      "art-8",
+      "Artículo 8. Estatutos de la entidad gestora."
     ]
   ],
   "graficas": [
@@ -44033,6 +44075,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-85",
+      "Artículo 85. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-54",
+      "Artículo 54. Sanciones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen sancionador."
     ]
   ],
   "grifos": [
@@ -45099,6 +45159,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-15",
       "Artículo 15. Intervención por servicios sociales especi"
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuación de Acogida y acompañamiento a la "
     ]
   ],
   "grafes": [
@@ -45843,6 +45909,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-22",
       "Artículo 22. De las asociaciones profesionales."
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-15",
+      "Artículo 15. Gastos subvencionables."
     ]
   ],
   "gruista": [
@@ -45973,6 +46045,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Titularidad."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-11",
+      "Artículo 11. Limitaciones en cuanto a la disponibilidad"
     ]
   ],
   "graban": [
@@ -46115,6 +46193,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-21",
       "Artículo 21. Zona de servicios generales."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "grafologos": [
@@ -46307,6 +46397,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-9-5",
       "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title5",
+      "art-40",
+      "Artículo 40. Activación de la demanda."
     ]
   ],
   "granallado": [
@@ -50295,6 +50391,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gregori": [

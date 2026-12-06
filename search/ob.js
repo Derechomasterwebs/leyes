@@ -17889,6 +17889,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-39",
       "Artículo 39. Negativa a colaborar."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "obstaculizar": [
@@ -28943,6 +28949,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Operaciones estadísticas."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-14",
+      "Artículo 14. Solicitud. Alta en la plataforma e inicio "
     ]
   ],
   "obran": [
@@ -29167,6 +29179,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title5",
+      "art-56",
+      "Artículo 56. Espacio personal de relación electrónica c"
     ]
   ],
   "obstaculos": [
@@ -30308,6 +30326,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
     ],
     [
       "BOE-A-2021-8881",
+      "title3",
+      "art-10",
+      "Artículo 10. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-9594",
       "title3",
       "art-10",
       "Artículo 10. Graduación de las sanciones."
@@ -43217,6 +43241,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-13",
       "Artículo 13. Requisitos formales de la delegación de co"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-75",
+      "Artículo 75. Servicios de vigilancia e inspección de la"
+    ],
+    [
+      "BOE-A-2021-5138",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "obsta": [
@@ -51497,6 +51533,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-63",
       "Artículo 63. Autorizaciones."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title4",
+      "art-35",
+      "Artículo 35. Disposiciones generales."
     ]
   ],
   "obtuviese": [
@@ -54545,6 +54587,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title14",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-15880",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios orientadores de la actuación de "
     ]
   ],
   "observen": [
@@ -55255,6 +55303,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-11",
       "Artículo 11. Obligaciones y prohibiciones para las pers"
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title6",
+      "art-39",
+      "Artículo 39. Fundamentos de la acción exterior gallega "
     ]
   ],
   "obre": [
@@ -59709,6 +59763,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-47",
       "Artículo 47. Constitución, transformación y extinción d"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title7",
+      "art-62",
+      "Artículo 62. Efectos de la declaración."
     ]
   ],
   "obstaculizada": [
@@ -60565,6 +60625,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-25",
       "Artículo 25. Régimen de protección y conservación."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title9",
+      "art-91",
+      "Artículo 91. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "observaren": [
@@ -61555,6 +61621,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-50",
       "Artículo 50. Formatos de los documentos electrónicos."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-99",
+      "Artículo 99. Reglas generales para las adquisiciones a "
+    ],
+    [
+      "BOE-A-2020-14051",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de préstamo y banco de libros. Fina"
     ]
   ],
   "obliterados": [
@@ -62281,6 +62359,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-25",
       "Artículo 25. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias de las entidades locales."
     ]
   ],
   "obstaculicen": [
@@ -64555,6 +64639,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-13",
       "Artículo 13. Inscripción."
+    ],
+    [
+      "BOE-A-2021-5211",
+      "title8",
+      "art-62",
+      "Artículo 62. Comercio exterior."
     ]
   ],
   "obstaculizado": [
@@ -64799,6 +64889,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-54",
       "Artículo 54. Promoción de la innovación."
+    ],
+    [
+      "BOE-A-2021-4247",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la simplificación de procedi"
     ]
   ],
   "obesidad": [
@@ -66435,6 +66531,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento para la Declaración de Zona "
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-24",
+      "Artículo 24. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-28",
+      "Artículo 28. Naturaleza y fines."
     ]
   ],
   "obtienen": [
@@ -67813,6 +67921,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación administrativa acorde a la id"
+    ],
+    [
+      "BOE-A-2020-14545",
+      "title1",
+      "art-9",
+      "Artículo 9. Comprobación de los requisitos."
     ]
   ],
   "objetivadas": [
@@ -71281,6 +71395,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Sensibilización, divulgación y participació"
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title2",
+      "art-7",
+      "Artículo 7. La senda social del sistema regional de I+D"
     ]
   ],
   "obteniendose": [
@@ -71949,6 +72069,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-28",
+      "Artículo 28. De los gastos del personal incluido en el "
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones del personal al servicio de "
     ]
   ],
   "observandose": [
@@ -73611,6 +73743,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-33",
       "Artículo 33. Miembros observadores."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "obligatario": [
@@ -73841,6 +73979,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-57",
       "Artículo 57. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-117",
+      "Artículo 117. Adjudicación."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-118",
+      "Artículo 118. Cesión gratuita de bienes muebles."
     ]
   ],
   "obvio": [
@@ -74973,6 +75123,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-46",
       "Artículo 46. Características de la delegación."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-12769",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "obstaculizadas": [
@@ -76165,6 +76327,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-239",
       "Artículo 239. Ejecución."
+    ],
+    [
+      "BOE-A-2020-9744",
+      "title1",
+      "art-21",
+      "Artículo 21. Pérdida del derecho al cobro y reintegro d"
     ]
   ],
   "obviando": [
@@ -76271,6 +76439,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ]
+  ],
+  "obstinada": [
+    [
+      "BOE-A-2020-15880",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria de personas trans menor"
     ]
   ]
 };

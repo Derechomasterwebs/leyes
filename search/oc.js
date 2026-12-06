@@ -15277,6 +15277,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-25",
       "Artículo 25. Declaración de carga contaminante."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo de Dirección."
     ]
   ],
   "ocupe": [
@@ -18441,6 +18447,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Duración del mandato de las personas miembr"
+    ],
+    [
+      "BOE-A-2021-5137",
+      "title2",
+      "art-18",
+      "Artículo 18. De la planificación autonómica."
     ]
   ],
   "ocurra": [
@@ -26919,6 +26931,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-156",
       "Artículo 156. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuación de Acogida y acompañamiento a la "
+    ],
+    [
+      "BOE-A-2021-1477",
+      "title1",
+      "art-17",
+      "Artículo 17. Requisitos del proyecto para obtener la su"
     ]
   ],
   "occitano": [
@@ -27487,6 +27523,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-35",
       "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-31",
+      "Artículo 31. Terminación del procedimiento y ejecución."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title2",
+      "art-33",
+      "Artículo 33. Objeto y ejercicio de la potestad."
+    ],
+    [
+      "BOE-A-2021-2849",
+      "title6",
+      "art-108",
+      "Artículo 108. Adjudicación directa."
     ]
   ],
   "ocde": [
@@ -32721,6 +32775,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-6",
       "Artículo 6. Infracciones."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title1",
+      "art-7",
+      "Artículo 7. Distancia de seguridad interpersonal, uso o"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-1",
+      "Artículo 1. Subvenciones para compensar las pérdidas po"
+    ],
+    [
+      "BOE-A-2020-16969",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos y condiciones."
     ]
   ],
   "ocultando": [
@@ -33845,6 +33929,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-74",
       "Artículo 74. Prohibiciones y obligaciones de aplicación"
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title4",
+      "art-46",
+      "Artículo 46. Red sísmica."
     ]
   ],
   "ocean": [
@@ -35537,6 +35633,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-2848",
+      "title5",
+      "art-15",
+      "Artículo 15. Graduación de las sanciones."
     ]
   ],
   "ocasionara": [
@@ -36223,6 +36325,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-4",
       "Artículo 4. Cómputo de las plazas a incluir en la ofert"
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2021-2767",
+      "title2",
+      "art-32",
+      "Artículo 32. Modulaciones generales."
     ]
   ],
   "ocvv": [
@@ -38119,6 +38233,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocasionaran": [
@@ -39965,6 +40085,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-133",
       "Artículo 133. Carrera horizontal del personal funcionar"
+    ],
+    [
+      "BOE-A-2021-1860",
+      "title1",
+      "art-2",
+      "Artículo 2. Créditos iniciales."
     ]
   ],
   "ocasionaria": [
@@ -40057,6 +40183,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-40",
       "Artículo 40. Actuaciones en el ámbito de la actividad e"
+    ]
+  ],
+  "ocupadora": [
+    [
+      "BOE-A-2021-1860",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen retributivo del personal laboral a"
     ]
   ]
 };
