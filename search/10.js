@@ -78,5 +78,13 @@ window.BOE_SEARCH_SHARDS["10"] = {
       "art-124",
       "Artículo 124. Determinaciones."
     ]
+  ],
+  "10muestras": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
   ]
 };

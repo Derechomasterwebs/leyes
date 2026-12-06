@@ -3659,6 +3659,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-125",
       "Artículo 125. Omisión de fiscalización previa."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-72",
+      "Artículo 72. Sanciones por infracciones simples."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-115",
+      "Artículo 115. Notificación defectuosa."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-151",
+      "Artículo 151. Premio."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-77",
+      "Artículo 77. Procedimiento para el ejercicio del derech"
     ]
   ],
   "omitida": [
@@ -4385,6 +4409,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-87",
       "Artículo 87. Especialidades del proyecto de actuación."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-61",
+      "Artículo 61. Medidas provisionales previas a la apertur"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-62",
+      "Artículo 62. Medidas provisionales durante el procedimi"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas provisionales previas a la apertur"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas preventivas durante el procedimien"
     ]
   ],
   "omfn": [
@@ -4927,6 +4975,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-100",
       "Artículo 100. Devolución del expediente al instructor."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-16",
+      "Artículo 16. Plazos."
     ]
   ],
   "omnivoros": [
@@ -5021,6 +5075,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-188",
       "Artículo 188. Procedimiento."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-19",
+      "Artículo 19. Información sobre el precio de venta."
     ]
   ],
   "omitieren": [

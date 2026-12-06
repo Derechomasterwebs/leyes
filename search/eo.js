@@ -319,6 +319,48 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-6",
       "Artículo 6. Autorización excepcional de instalación de "
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-45",
+      "Artículo 45. Órganos competentes."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos de la declaración de especial inte"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-31",
+      "Artículo 31. Actuación de la Administración general de "
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-32",
+      "Artículo 32. Creación, naturaleza, objeto y ámbito de a"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-35",
+      "Artículo 35. Hecho imponible."
     ]
   ],
   "eolicidad": [
@@ -691,6 +733,48 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title5",
       "art-42",
       "Artículo 42. Registro Eólico de Galicia."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-24",
+      "Artículo 24. Compatibilidad de derechos mineros y con u"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-36",
+      "Artículo 36. Áreas industriales."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-17",
+      "Artículo 17. Declaración de especial interés público, s"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-33",
+      "Artículo 33. Afectación de los ingresos generados por e"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-35",
+      "Artículo 35. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligados tributarios."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-41",
+      "Artículo 41. Presentación de declaraciones y autoliquid"
     ]
   ],
   "eolicas": [
@@ -807,6 +891,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios de planificación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-47",
+      "Artículo 47. Régimen específico de las intervenciones e"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20",
+      "Artículo 20. Redes de fajas de gestión de biomasa."
     ]
   ],
   "eod": [
@@ -1201,6 +1297,36 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title6",
       "art-45",
       "Artículo 45. Concurrencia de utilidades o interés públi"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos de la declaración de especial inte"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-35",
+      "Artículo 35. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-36",
+      "Artículo 36. Periodo impositivo y devengo."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligados tributarios."
     ]
   ],
   "eot": [
@@ -1231,6 +1357,14 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "eor": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-51",
+      "Artículo 51. Tasa por la gestión técnico-facultativa de"
     ]
   ]
 };

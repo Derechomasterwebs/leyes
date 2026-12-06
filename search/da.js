@@ -187,6 +187,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-83-bis",
+      "Artículo 83 bis. Clases, competencia y ordenación."
     ]
   ],
   "dara": [
@@ -7093,6 +7099,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-8",
       "Artículo 8. Cuantía de las ayudas y peritación de los d"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-40",
+      "Artículo 40. Modelos de intervenciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos constitutivos de la tasa."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento y medidas cautelares."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-46",
+      "Artículo 46. Fondo de Recuperación del Territorio Afect"
     ]
   ],
   "dato": [
@@ -11441,6 +11471,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title8",
+      "art-36",
+      "Artículo 36. Personas obligadas a presentar declaración"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-17",
+      "Artículo 17. Tramitación ambiental."
     ]
   ],
   "dada": [
@@ -12783,6 +12825,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-13",
       "Artículo 13. Tramitación de obras de competencia de las"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-74",
+      "Artículo 74. Prestación de servicios regulares permanen"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-162",
+      "Artículo 162. Enajenación onerosa."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "danoso": [
@@ -13747,6 +13807,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-15",
       "Artículo 15. De las actividades de los teatros, salas, "
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza de los bienes."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1988-3612",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "darsele": [
@@ -13877,6 +13955,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-57",
       "Artículo 57. Admisibilidad de variantes."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-104",
+      "Artículo 104. Archivo de actuaciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-105",
+      "Artículo 105. Acuerdo de iniciación de procedimiento."
     ]
   ],
   "dandoles": [
@@ -15447,6 +15537,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-62",
+      "Artículo 62. Permutas de fincas agroforestales de espec"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-32",
+      "Artículo 32. Especies amenazadas."
     ]
   ],
   "dacion": [
@@ -15881,6 +15983,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-32",
+      "Artículo 32. Ingresos de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-64",
+      "Artículo 64. Situaciones excepcionales en el régimen de"
     ]
   ],
   "danosa": [
@@ -16035,6 +16149,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del servicio público en materia"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-81",
+      "Artículo 81. Causas."
     ]
   ],
   "dane": [
@@ -16199,6 +16319,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación de las subvenciones concedida"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos y obligaciones del público."
     ]
   ],
   "danar": [
@@ -16639,6 +16765,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-77",
       "Artículo 77. Graves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
     ]
   ],
   "danando": [
@@ -18017,6 +18161,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-75",
       "Artículo 75. Muy graves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "danada": [
@@ -18297,6 +18453,48 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-78",
       "Artículo 78. Restauración de zonas forestales incendiad"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-89",
+      "Artículo 89. Metodología y criterios que se deben segui"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-228",
+      "Artículo 228. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-230",
+      "Artículo 230. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-231",
+      "Artículo 231. Responsabilidades."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-234",
+      "Artículo 234. Reducciones en la cuantía de la multa."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-239",
+      "Artículo 239. Ejecución."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-241",
+      "Artículo 241. Concurrencia de sanciones."
     ]
   ],
   "damasquinados": [
@@ -18541,6 +18739,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-11",
       "Artículo 11. Efectos."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dades": [
@@ -18755,6 +18959,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-78",
       "Artículo 78. Restauración de zonas forestales incendiad"
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "data": [
@@ -19217,6 +19427,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-9",
       "Artículo 9. Características de las modalidades."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title4",
+      "art-7",
+      "Artículo 7. Excepciones a la exigencia del consentimien"
     ]
   ],
   "davis": [
@@ -19863,6 +20079,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-14",
       "Artículo 14. La Red de Información Ambiental de Andaluc"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-150",
+      "Artículo 150. Denuncia."
     ]
   ],
   "dadiva": [
@@ -20461,6 +20683,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-2",
+      "Artículo 2. Reclasificación de suelos urbanos sin urban"
     ]
   ],
   "damping": [

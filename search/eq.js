@@ -5935,6 +5935,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-56",
       "Artículo 56. Antiguos vertederos de residuos."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-21",
+      "Artículo 21. Suspensión cautelar motivada por la formul"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-82",
+      "Artículo 82. Telecomunicaciones."
     ]
   ],
   "equidad": [
@@ -7209,6 +7221,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-135",
       "Artículo 135. Forma de expresión del voto."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-103",
+      "Artículo 103. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Negocios patrimoniales de enajenación "
     ]
   ],
   "eqar": [
@@ -8733,6 +8757,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-12",
+      "Artículo 12. Personal laboral temporal que desempeñe pu"
     ]
   ],
   "equivalentes": [
@@ -9997,6 +10027,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-70",
       "Artículo 70. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-57",
+      "Artículo 57. Pago del precio del arrendamiento y garant"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-29",
+      "Artículo 29. Constitución de la fianza."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-91",
+      "Artículo 91. Imposición de las sanciones."
     ]
   ],
   "equipajes": [
@@ -10761,6 +10809,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-42",
+      "Artículo 42. Derechos de las personas usuarias."
     ]
   ],
   "equipamiento": [
@@ -12421,6 +12475,84 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-61",
+      "Artículo 61. Régimen económico."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y principios rectores."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title2",
+      "art-26",
+      "Artículo 26. Ordenación y equipamientos comerciales."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-54",
+      "Artículo 54. Órgano representativo de las organizacione"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y criterios orientadores."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y objetivos fundamentales en materia "
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-29",
+      "Artículo 29. Objeto, ámbito y funciones de los planes t"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-35",
+      "Artículo 35. Objeto, ámbito y funciones de los planes s"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-87",
+      "Artículo 87. Formación profesional."
     ]
   ],
   "equilibrio": [
@@ -14781,6 +14913,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-18",
       "Artículo 18. Deberes y limitaciones en suelo urbano urb"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-30",
+      "Artículo 30. Renta familiar estandarizada."
     ]
   ],
   "equiparada": [
@@ -16547,6 +16691,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-105-bis",
       "Artículo 105 bis. Actos sujetos a declaración responsab"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-44",
+      "Artículo 44. Clasificación del personal laboral."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-26",
+      "Artículo 26. Definición y naturaleza del Registro de Pr"
     ]
   ],
   "equiparado": [
@@ -17463,6 +17619,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "equitativos": [
@@ -18887,6 +19049,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-6",
       "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-25",
+      "Artículo 25. Capacidad."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-42",
+      "Artículo 42. Derechos de las personas usuarias."
     ]
   ],
   "equipan": [
@@ -19227,6 +19401,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-132-ter",
       "Artículo 132 ter. Medios materiales de las Mesas y oper"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-41",
+      "Artículo 41. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-37",
+      "Artículo 37. Cohetes y otras formas de fuego."
     ]
   ],
   "equipar": [
@@ -19271,6 +19457,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-128",
       "Artículo 128. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios técnicos."
     ]
   ],
   "equivaler": [
@@ -19837,6 +20029,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-20",
+      "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos y obligaciones del público."
     ]
   ],
   "equivoca": [
@@ -20225,6 +20429,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-101",
       "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "equilibrios": [
@@ -21179,6 +21389,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-43",
       "Artículo 43. La Red de calidad del aire de Galicia."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title4",
+      "art-32",
+      "Artículo 32. Excepciones."
     ]
   ],
   "equiparse": [
@@ -21387,6 +21603,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-38-ter",
       "Artículo 38 ter. Adopción de medidas preventivas en mat"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos."
     ]
   ],
   "equidos": [
@@ -21767,6 +21989,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "equidistribucion": [
@@ -22387,6 +22627,96 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes especiales de desarrollo de viviend"
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de suelo urbanizable directam"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title4",
+      "art-92",
+      "Artículo 92. Ordenación provisional en ámbitos sujetos "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title7",
+      "art-191",
+      "Artículo 191. Ejecución del planeamiento."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-99",
+      "Artículo 99. Concepto y cálculo."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-104",
+      "Artículo 104. Objeto."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-105",
+      "Artículo 105. Contenido del instrumento de equidistribu"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-106",
+      "Artículo 106. Procedimiento de aprobación del instrumen"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-107",
+      "Artículo 107. Efectos de la aprobación del instrumento "
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-109",
+      "Artículo 109. Extinción o transformación de derechos y "
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-113",
+      "Artículo 113. Cumplimiento de las previsiones de gestió"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-119",
+      "Artículo 119. Exclusión de la expropiación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-121",
+      "Artículo 121. Formas de gestión del sistema."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos previos para la ordenación de l"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos de la delimitación espacial de un "
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-19",
+      "Artículo 19. Las formas de gestión."
     ]
   ],
   "equitativamente": [
@@ -22995,6 +23325,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "equinas": [
@@ -23329,6 +23665,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-98",
       "Artículo 98. Modificación de la tasa por la gestión téc"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "equidae": [
@@ -23717,6 +24059,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-61",
       "Artículo 61. Dispensas."
+    ]
+  ],
+  "equis": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ]
+  ],
+  "equimetal": [
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-56",
+      "Artículo 56. Tipo de gravamen."
+    ]
+  ],
+  "equitox": [
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-56",
+      "Artículo 56. Tipo de gravamen."
     ]
   ]
 };

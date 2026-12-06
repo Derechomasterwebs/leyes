@@ -283,6 +283,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-48",
+      "Artículo 48. Otorgamiento de autorizaciones."
     ]
   ],
   "fcfinvigencia": [

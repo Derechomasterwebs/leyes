@@ -4423,6 +4423,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-186",
       "Artículo 186. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-118",
+      "Artículo 118. Tasación conjunta: tramitación, aprobació"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-54",
+      "Artículo 54. Procedimiento de aprobación del Plan galle"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento de aprobación de los planes "
     ]
   ],
   "oiran": [
@@ -4799,6 +4817,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos de análisis."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "oimbra": [

@@ -5773,6 +5773,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-12",
       "Artículo 12. Ámbito de aplicación de la evaluación ambi"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-12",
+      "Artículo 12. Hecho imponible."
     ]
   ],
   "aeroportuarias": [
@@ -14439,6 +14445,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-38",
       "Artículo 38. Procedimiento de autorización de modificac"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Redes primarias de fajas de gestión de"
     ]
   ],
   "aerogeneradores": [
@@ -14627,6 +14639,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-40",
       "Artículo 40. Implantación de proyectos eólicos en suelo"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-17",
+      "Artículo 17. Declaración de especial interés público, s"
     ]
   ],
   "aeroespacial": [
@@ -20521,6 +20539,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "aeromecanico": [
@@ -21195,6 +21219,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-4",
       "Artículo 4. Entidades que perciben transferencias de fi"
+    ]
+  ],
+  "aeip": [
+    [
+      "BOE-A-2008-14097",
+      "title3",
+      "art-12",
+      "Artículo 12. Planes de acción del paisaje."
     ]
   ]
 };

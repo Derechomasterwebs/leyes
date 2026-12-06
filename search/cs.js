@@ -505,6 +505,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-94",
+      "Artículo 94. Gestión de incidentes de seguridad."
     ]
   ],
   "csv": [

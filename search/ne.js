@@ -11293,6 +11293,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-254",
       "Artículo 254. Infracciones de las entidades privadas co"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-15",
+      "Artículo 15. Plan de prevención y defensa contra los in"
     ]
   ],
   "negarse": [
@@ -12643,6 +12649,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title19",
       "art-264",
       "Artículo 264. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-28",
+      "Artículo 28. Tasa por la expedición de productos de car"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-50",
+      "Artículo 50. Tasa de expedición de material de informac"
     ]
   ],
   "negociaciones": [
@@ -14259,6 +14277,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-58",
       "Artículo 58. Complemento específico."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-96",
+      "Artículo 96. Autorización para la realización de activi"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-94",
+      "Artículo 94. Competencia."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-58",
+      "Artículo 58. Propuesta de contratación."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title1",
+      "art-5",
+      "Artículo 5. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-59",
+      "Artículo 59. Licencias. Validez y clases."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
     ]
   ],
   "negociados": [
@@ -16173,6 +16233,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de la participación institucional"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-151",
+      "Artículo 151. Constitución y composición de las mesas d"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-154",
+      "Artículo 154. Pactos y acuerdos."
     ]
   ],
   "negociacion": [
@@ -19861,6 +19933,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-121",
+      "Artículo 121. Permiso por nacimiento para la madre biol"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-124",
+      "Artículo 124. Permiso del progenitor diferente de la ma"
     ]
   ],
   "negocios": [
@@ -21835,6 +21919,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-39",
       "Artículo 39. Grupos multinacionales con múltiples entid"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-16",
+      "Artículo 16. Integración del personal laboral fijo de l"
     ]
   ],
   "negociables": [
@@ -23797,6 +23887,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-39",
       "Artículo 39. Grupos multinacionales con múltiples entid"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-14",
+      "Artículo 14. Personal del cuerpo de bomberos y de la po"
     ]
   ],
   "negociador": [
@@ -24353,6 +24449,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-172",
       "Artículo 172. De las operaciones financieras activas a "
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-22",
+      "Artículo 22. Situación de los fondos de las entidades p"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-59",
+      "Artículo 59. Licencias. Validez y clases."
     ]
   ],
   "negociadores": [
@@ -24767,6 +24881,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-51",
       "Artículo 51. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-69",
+      "Artículo 69. Actuación inspectora."
     ]
   ],
   "necesitados": [
@@ -24991,6 +25111,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-85",
       "Artículo 85. De las relaciones de cooperación con otras"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title1",
+      "art-7",
+      "Artículo 7. Colectivos de protección especial."
     ]
   ],
   "negociara": [
@@ -25145,6 +25277,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-75",
       "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de la Comunidad Autónoma."
     ]
   ],
   "neutral": [
@@ -30119,6 +30257,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-126",
+      "Artículo 126. Actas de inspección."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-34",
+      "Artículo 34. Devolución."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title1",
+      "art-5",
+      "Artículo 5. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
     ]
   ],
   "negada": [
@@ -30339,6 +30501,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-21",
       "Artículo 21. Finalidades del sistema integrado de forma"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-52",
+      "Artículo 52. Áreas de rehabilitación integral supramuni"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title7",
+      "art-57",
+      "Artículo 57. Sistema voluntario de créditos de carbono "
     ]
   ],
   "negativas": [
@@ -31533,6 +31707,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-82",
       "Artículo 82. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-149",
+      "Artículo 149. Principios generales de la negociación co"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-150",
+      "Artículo 150. Mesas de negociación del personal funcion"
     ]
   ],
   "necesitan": [
@@ -32201,6 +32387,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-34",
       "Artículo 34. Presentación y proclamación de candidatos."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-39",
+      "Artículo 39. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-88",
+      "Artículo 88. Ayudas para la adquisición y alquiler de v"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-108",
+      "Artículo 108. Actuaciones para la inclusión digital."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
     ]
   ],
   "negar": [
@@ -32641,6 +32851,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-68",
+      "Artículo 68. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-81",
+      "Artículo 81. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -32951,6 +33179,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios de ordenación del personal."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-15",
+      "Artículo 15. Valores representativos de la participació"
     ]
   ],
   "neutralizacion": [
@@ -33079,6 +33313,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-66",
+      "Artículo 66. Medidas administrativas para la corrección"
     ]
   ],
   "nes": [
@@ -34367,6 +34607,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-132-2",
       "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-151",
+      "Artículo 151. Premio."
     ]
   ],
   "negrita": [
@@ -34431,6 +34677,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-48",
       "Artículo 48. Régimen de comunicación previa."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "negociantes": [
@@ -34977,6 +35229,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-54",
       "Artículo 54. Informes y actas de inspección."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title8",
+      "art-131",
+      "Artículo 131. De la obligación de someterse a los contr"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-26",
+      "Artículo 26. Actas."
     ]
   ],
   "neutros": [
@@ -36097,6 +36361,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Atención a la necesidad de recursos adicion"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-71",
+      "Artículo 71. Autorizaciones especiales."
     ]
   ],
   "negarsele": [
@@ -36321,6 +36591,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-22",
       "Artículo 22. Infraestructuras y barreras a la circulaci"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de las empresas en materia de"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-22",
+      "Artículo 22. Actuaciones administrativas en materia de "
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "negandoles": [
@@ -36329,6 +36623,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones en materia de defensa de los "
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-81",
+      "Artículo 81. Infracciones leves."
     ]
   ],
   "negocia": [
@@ -36411,6 +36711,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos para la homologación."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-186",
+      "Artículo 186. Faltas graves."
     ]
   ],
   "nevado": [
@@ -36833,6 +37139,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-64",
       "Artículo 64. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-45",
+      "Artículo 45. Tasas por realización de actividades sujet"
     ]
   ],
   "necesitare": [
@@ -37391,6 +37703,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de los patronos."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-231",
+      "Artículo 231. Responsabilidades."
     ]
   ],
   "neea": [
@@ -37671,6 +37989,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-49",
       "Artículo 49. Régimen jurídico de los convenios para la "
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-59",
+      "Artículo 59. Proyectos tractores para la economía galle"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-60",
+      "Artículo 60. Comisión para la planificación e impulso d"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-61",
+      "Artículo 61. Comité Técnico de Fondos de Recuperación."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-62",
+      "Artículo 62. Grupos técnicos sectoriales."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-63",
+      "Artículo 63. Mecanismos de participación de la sociedad"
     ]
   ],
   "nep": [
@@ -37955,6 +38303,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "neutralicen": [
@@ -38779,6 +39133,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
     ]
   ],
   "neae": [
@@ -39065,6 +39425,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-72",
       "Artículo 72. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-10",
+      "Artículo 10. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-12",
+      "Artículo 12. Conservación de la historia clínica."
     ]
   ],
   "nectarina": [
@@ -39375,6 +39747,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "nefelometrica": [
@@ -40243,6 +40621,52 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ]
+  ],
+  "neveros": [
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
+    ]
+  ],
+  "neoliticos": [
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-94",
+      "Artículo 94. Naturaleza y protección de los bienes arqu"
+    ]
+  ],
+  "nefelometria": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "negacionismo": [
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-20",
+      "Artículo 20. Publicidad."
+    ]
+  ],
+  "neurodegenerativas": [
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-83",
+      "Artículo 83. Servicios para las personas mayores en el "
     ]
   ]
 };

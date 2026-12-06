@@ -225,6 +225,12 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "title1",
       "art-8",
       "Artículo 8. Tasas."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasas del régimen de autorización ambienta"
     ]
   ],
   "aarhus": [

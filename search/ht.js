@@ -927,6 +927,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title9",
       "art-206",
       "Artículo 206. Régimen económico."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title4",
+      "art-53",
+      "Artículo 53. Portal web institucional de la Xunta de Ga"
     ]
   ],
   "htm": [

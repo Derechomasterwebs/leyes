@@ -463,6 +463,54 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-254",
       "Artículo 254. Infracciones de las entidades privadas co"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-124",
+      "Artículo 124. Realización del embargo."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos constitutivos de la tasa."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-158",
+      "Artículo 158. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-60",
+      "Artículo 60. Actuación de la Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-68",
+      "Artículo 68. Procedimiento de adopción de medidas defin"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-69",
+      "Artículo 69. Medidas provisionales."
     ]
   ],
   "iran": [
@@ -3401,6 +3449,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title11",
       "art-272",
       "Artículo 272. La Administración ante las actuaciones il"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-153",
+      "Artículo 153. Órgano competente."
     ]
   ],
   "irretroactividad": [
@@ -3559,6 +3613,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-71",
       "Artículo 71. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-184",
+      "Artículo 184. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-87",
+      "Artículo 87. Procedimiento."
     ]
   ],
   "irregulares": [
@@ -5077,6 +5143,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-48",
+      "Artículo 48. Aportaciones privadas al Fondo de Recupera"
     ]
   ],
   "irrevocabilidad": [
@@ -6017,6 +6089,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-16",
       "Artículo 16. Irregularidades en la circulación en régim"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-46",
+      "Artículo 46. Revocación y caducidad."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-62",
+      "Artículo 62. Tomas de muestras."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-69",
+      "Artículo 69. Medidas provisionales."
     ]
   ],
   "irrevocable": [
@@ -6571,6 +6661,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title12",
       "art-49",
       "Artículo 49. Ejercicio de las opciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-79",
+      "Artículo 79. Concepto."
     ]
   ],
   "irse": [
@@ -6931,6 +7027,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-131",
+      "Artículo 131. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios básicos de actuación."
     ]
   ],
   "irrelevante": [
@@ -7149,6 +7263,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-9",
       "Artículo 9. Bases reguladoras de la concesión de las su"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-45",
+      "Artículo 45. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-46",
+      "Artículo 46. Concesiones demaniales."
     ]
   ],
   "irroguen": [
@@ -7483,6 +7609,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-6",
       "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-231",
+      "Artículo 231. Responsabilidades."
     ]
   ],
   "irrecurribles": [
@@ -8073,6 +8205,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-113",
       "Artículo 113. Hábitats en peligro de desaparición."
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-77",
+      "Artículo 77. Carrera horizontal del personal funcionari"
     ]
   ],
   "irrogarian": [
@@ -8137,6 +8281,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-17",
       "Artículo 17. Irrenunciabilidad de la competencia."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-66",
+      "Artículo 66. Irrenunciabilidad de los derechos."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-13",
+      "Artículo 13. Irrenunciabilidad de derechos."
     ]
   ],
   "irreducibles": [
@@ -8343,6 +8499,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-62",
       "Artículo 62. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-89",
+      "Artículo 89. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-52",
+      "Artículo 52. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-77",
+      "Artículo 77. Criterios para la graduación de las sancio"
     ]
   ],
   "irrenunciables": [
@@ -8483,6 +8657,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-17",
       "Artículo 17. Irrenunciabilidad de la competencia."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-43",
+      "Artículo 43. Movilidad."
     ]
   ],
   "irrelevantes": [
@@ -8815,6 +8995,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-544-2",
       "Artículo 544-2. Efectos."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-84",
+      "Artículo 84. Efectos de la venta en subasta pública."
     ]
   ],
   "irpf": [
@@ -9183,6 +9369,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-16",
       "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "irrogase": [
@@ -9373,6 +9565,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-59",
       "Artículo 59. Medidas cautelares y suspensión."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-44",
+      "Artículo 44. Infracciones."
     ]
   ],
   "irrecuperable": [
@@ -10125,6 +10323,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-62",
+      "Artículo 62. Responsabilidad por los daños que causan l"
     ]
   ],
   "irredimible": [
@@ -10467,6 +10671,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-153",
+      "Artículo 153. Condiciones de permanencia en el recinto."
     ]
   ],
   "irresponsable": [
@@ -10499,6 +10709,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title14",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-20",
+      "Artículo 20. Publicidad."
     ]
   ],
   "irrepartibles": [
@@ -10537,6 +10753,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones."
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de pérdida de la condición de cooper"
     ]
   ],
   "irreemplazable": [
@@ -10983,6 +11205,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-120",
       "Artículo 120. Criterios para la intervención en el patr"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-42",
+      "Artículo 42. Actuaciones autorizables según los niveles"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-105",
+      "Artículo 105. Criterios para la intervención en el patr"
     ]
   ],
   "irreformable": [

@@ -1477,6 +1477,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-63",
       "Artículo 63. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías de bienes inmuebles declarados "
     ]
   ],
   "jardineria": [
@@ -1953,6 +1959,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-139",
       "Artículo 139. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-34",
+      "Artículo 34. Comunicaciones y autorizaciones de quemas "
     ]
   ],
   "jaen": [
@@ -2873,6 +2891,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "jarras": [
@@ -3087,6 +3111,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
     ]
   ],
   "jamas": [
@@ -3353,6 +3383,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-81",
+      "Artículo 81. Señalización de los Caminos de Santiago."
     ]
   ],
   "jacobea": [

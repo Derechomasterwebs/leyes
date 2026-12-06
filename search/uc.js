@@ -703,6 +703,42 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title7",
       "art-25",
       "Artículo 25. Subvenciones en materia de conciliación de"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title2",
+      "art-3",
+      "Artículo 3. Personas afectadas por el conflicto en Ucra"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title2",
+      "art-4",
+      "Artículo 4. Especialidades en la tramitación de arrenda"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title2",
+      "art-5",
+      "Artículo 5. Especialidades en la tramitación de subvenc"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación de las actuaciones."
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title4",
+      "art-11",
+      "Artículo 11. Ámbito de aplicación."
     ]
   ],
   "ucranianas": [

@@ -4963,6 +4963,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title9",
       "art-60",
       "Artículo 60. Ejecución forzosa de las medidas corrector"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-131",
+      "Artículo 131. Facultades de la inspección de los tribut"
     ]
   ],
   "ninos": [
@@ -11673,6 +11679,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-12",
       "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "nieguen": [
@@ -12849,6 +12861,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-56",
+      "Artículo 56. Tipo de gravamen."
     ]
   ],
   "niif": [
@@ -13245,6 +13269,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-78",
       "Artículo 78. Muy graves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "nitrico": [
@@ -13409,6 +13445,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-78",
       "Artículo 78. Muy graves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
     ]
   ],
   "nieblas": [

@@ -12579,6 +12579,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-31",
       "Artículo 31. Régimen del suelo urbano."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title4",
+      "art-20",
+      "Artículo 20. Obligaciones y beneficios de la integració"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-24",
+      "Artículo 24. El personal de las Instituciones Museístic"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-4",
+      "Artículo 4. Excepciones."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-36",
+      "Artículo 36. Contenido de los planes sectoriales."
     ]
   ],
   "afinidad": [
@@ -15845,6 +15869,60 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-117",
       "Artículo 117. Procedimiento de autorización de activida"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-143",
+      "Artículo 143. Suspensión de la ejecución del acto impug"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-53",
+      "Artículo 53. Concurrencia de utilidad o interés público"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-219",
+      "Artículo 219. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-31",
+      "Artículo 31. Concertación en la vía pública."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title4",
+      "art-31",
+      "Artículo 31. Limitaciones de acceso, circulación y perm"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-61",
+      "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-80",
+      "Artículo 80. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos, concesiones mineras y proyectos "
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-46",
+      "Artículo 46. Fondo de Recuperación del Territorio Afect"
     ]
   ],
   "afiliado": [
@@ -16535,6 +16613,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-148",
       "Artículo 148. Uniones, federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title5",
+      "art-45",
+      "Artículo 45. De la condición de los municipios mineros."
     ]
   ],
   "afirmativo": [
@@ -17163,6 +17247,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-30",
+      "Artículo 30. Adscripción y mutación demanial."
     ]
   ],
   "afiliados": [
@@ -17897,6 +17987,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-133",
       "Artículo 133. Rentas exentas."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-61",
+      "Artículo 61. Régimen económico."
     ]
   ],
   "afectarles": [
@@ -18121,6 +18217,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-90",
+      "Artículo 90. Trámites previos a la investigación de la "
     ]
   ],
   "afronta": [
@@ -19015,6 +19117,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-88",
       "Artículo 88. Ejecución de la actuación."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-106",
+      "Artículo 106. Redacción del proyecto de polígono agrofo"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title1",
+      "art-6",
+      "Artículo 6. Elementos funcionales de las carreteras."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-32",
+      "Artículo 32. Disposiciones específicas en el ámbito del"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-48",
+      "Artículo 48. Aportaciones privadas al Fondo de Recupera"
     ]
   ],
   "afectaran": [
@@ -19899,6 +20025,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-86",
       "Artículo 86. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-38",
+      "Artículo 38. Entornos de protección subsidiarios."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title2",
+      "art-11",
+      "Artículo 11. Protocolos de coordinación."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-53",
+      "Artículo 53. Tipo de gravamen."
     ]
   ],
   "afectiva": [
@@ -20505,6 +20649,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-40",
       "Artículo 40. Información a los ciudadanos y usuarios."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-9",
+      "Artículo 9. Afectación secundaria y competencia."
     ]
   ],
   "afectarlo": [
@@ -20813,6 +20963,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-36",
       "Artículo 36. Del fomento de las Artes Escénicas no prof"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aforamiento": [
@@ -22429,6 +22585,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-24",
       "Artículo 24. Recargo municipal sobre el impuesto galleg"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen tarifario del Consorcio de Transpo"
     ]
   ],
   "afirmada": [
@@ -24541,6 +24703,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-109",
       "Artículo 109. Objetivos."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-154",
+      "Artículo 154. Declaraciones de alto riesgo de los acont"
     ]
   ],
   "aficionadas": [
@@ -24573,6 +24741,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-69",
       "Artículo 69. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-32",
+      "Artículo 32. Clases de deportistas."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-157",
+      "Artículo 157. Infracciones de las personas organizadora"
     ]
   ],
   "aficionados": [
@@ -24785,6 +24965,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones de los organizadores y controlado"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-157",
+      "Artículo 157. Infracciones de las personas organizadora"
     ]
   ],
   "aficion": [
@@ -24963,6 +25149,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-53",
       "Artículo 53. Régimen general y especialidades."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-48",
+      "Artículo 48. Afiliación a las federaciones deportivas g"
     ]
   ],
   "afrontarse": [
@@ -25285,6 +25477,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-52",
+      "Artículo 52. Cuota del canon."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-53",
+      "Artículo 53. Tipo de gravamen."
     ]
   ],
   "afecciones": [
@@ -26577,6 +26781,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-38-ter",
       "Artículo 38 ter. Adopción de medidas preventivas en mat"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-74",
+      "Artículo 74. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-10",
+      "Artículo 10. Acreditación profesional."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-80",
+      "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-12",
+      "Artículo 12. Incumplimiento de las normas de convivenci"
     ]
   ],
   "afirmativas": [
@@ -26615,6 +26843,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Tutela y apoyo institucional."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-42",
+      "Artículo 42. Definición."
     ]
   ],
   "afianzamiento": [
@@ -26809,6 +27043,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-5",
       "Artículo 5. Participación en la vida social de Castilla"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-40",
+      "Artículo 40. Modelos de intervenciones."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-70",
+      "Artículo 70. Afianzamiento de los vínculos con la pobla"
     ]
   ],
   "afirma": [
@@ -27533,6 +27779,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-115",
       "Artículo 115. Clasificación de las infracciones en mate"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-63",
+      "Artículo 63. Permutas sin modificación de lindes."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title8",
+      "art-167",
+      "Artículo 167. Convenios urbanísticos para la ejecución "
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "afianzar": [
@@ -27793,6 +28057,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-174",
       "Artículo 174. Objeto."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
     ]
   ],
   "afinidades": [
@@ -29115,6 +29385,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-13",
       "Artículo 13. Condiciones particulares de aplicación en "
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-septimo-mayoria-necesaria-para-la-aprobacion-de-med",
+      "Artículo séptimo. Mayoría necesaria para la aprobación "
     ]
   ],
   "afirmacion": [
@@ -29225,6 +29501,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-22",
       "Artículo 22. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas de protección de la salud infantil"
     ]
   ],
   "afectaria": [
@@ -29981,6 +30263,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-52",
       "Artículo 52. Adecuación de los pasos a nivel a las clas"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes de los propietarios de suelo urban"
     ]
   ],
   "aflictivo": [
@@ -30145,6 +30433,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-101",
+      "Artículo 101. Responsabilidad social territorial."
     ]
   ],
   "afianzaren": [
@@ -30189,6 +30483,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-19",
       "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-141",
+      "Artículo 141. Formalización e inscripción."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-163",
+      "Artículo 163. Excepciones a la enajenación: exclusiones"
     ]
   ],
   "aflorantes": [

@@ -5695,6 +5695,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-10",
       "Artículo 10. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-21",
+      "Artículo 21. Finalidad de la Carpeta ciudadana de la Xu"
     ]
   ],
   "utiles": [
@@ -8661,6 +8667,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-72",
       "Artículo 72. Actuaciones integradas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "utilizan": [
@@ -11459,6 +11471,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-231",
+      "Artículo 231. Responsabilidades."
     ]
   ],
   "utilizada": [
@@ -15851,6 +15869,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-8",
       "Artículo 8. Del patrimonio escénico."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-64",
+      "Artículo 64. Habilitación a la Ley de presupuestos gene"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuaciones de la Administración y partici"
     ]
   ],
   "utensilios": [
@@ -16267,6 +16297,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones administrativas respecto de o"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title2",
+      "art-5",
+      "Artículo 5. Bienes y derechos exentos."
     ]
   ],
   "utilizo": [
@@ -16353,6 +16389,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-43",
+      "Artículo 43. El arbitraje."
     ]
   ],
   "utilizarlos": [
@@ -16775,6 +16817,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-74",
+      "Artículo 74. Deberes y código de conducta."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-38",
+      "Artículo 38. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen patrimonial."
     ]
   ],
   "utiliza": [
@@ -17975,6 +18035,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-36",
       "Artículo 36. Deberes específicos."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-25",
+      "Artículo 25. Facultades inspectoras."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-80",
+      "Artículo 80. Faltas graves."
     ]
   ],
   "utilidades": [
@@ -18223,6 +18295,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-45",
       "Artículo 45. Concurrencia de utilidades o interés públi"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-216",
+      "Artículo 216. Procedimientos administrativos: comunicac"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-4",
+      "Artículo 4. El Consejo de la Xunta."
     ]
   ],
   "utilizable": [
@@ -18441,6 +18525,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-134",
       "Artículo 134. Proyectos de Urbanización."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title3",
+      "art-52",
+      "Artículo 52. Efectos."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title3",
+      "art-60",
+      "Artículo 60. Requisitos de eficacia y efectos."
     ]
   ],
   "utilizaciones": [
@@ -18839,6 +18935,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-49",
+      "Artículo 49. Procedimiento para el otorgamiento de auto"
     ]
   ],
   "uti": [

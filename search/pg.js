@@ -57,6 +57,12 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-61",
+      "Artículo 61. Tasas del régimen de gestión de residuos d"
     ]
   ],
   "pgn": [
@@ -89,6 +95,14 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "title4",
       "art-76",
       "Artículo 76. Planificación de la defensa contra incendi"
+    ]
+  ],
+  "pgom": [
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-16",
+      "Artículo 16. Planeamiento municipal de prevención y def"
     ]
   ]
 };

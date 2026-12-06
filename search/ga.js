@@ -6453,6 +6453,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "garantizan": [
@@ -21277,6 +21283,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-63",
       "Artículo 63. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Glosario."
     ]
   ],
   "ganaderia": [
@@ -26745,6 +26757,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-29",
       "Artículo 29. Del público en la recepción escénica."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-23",
+      "Artículo 23. Información previa de las empresas prestad"
     ]
   ],
   "garantes": [
@@ -28571,6 +28589,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-55",
       "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-35",
+      "Artículo 35. Usos y actividades en suelo rústico."
     ]
   ],
   "galvanicos": [
@@ -28623,6 +28647,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-24",
+      "Artículo 24. Compatibilidad de derechos mineros y con u"
     ]
   ],
   "gabinete": [
@@ -32803,6 +32833,150 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficina de Cambio Climático de Galicia."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos asesores e consultivos."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title10",
+      "art-208",
+      "Artículo 208. Movilidad interadministrativa."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-34",
+      "Artículo 34. Deportistas gallegos de alto nivel."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title1",
+      "art-9",
+      "Artículo 9. Los ayuntamientos."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title6",
+      "art-84",
+      "Artículo 84. Consideración de la iniciativa gallega de "
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title1",
+      "art-9",
+      "Artículo 9. Acceso de la comunidad gallega en el exteri"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-67",
+      "Artículo 67. Configuración digital de los procedimiento"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-96",
+      "Artículo 96. Gestión de los recursos tecnológicos del s"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title5",
+      "art-45-quater",
+      "Artículo 45 quater. Efectos de la condición de municipi"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-51",
+      "Artículo 51. Divulgación en materia de consumo."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-20",
+      "Artículo 20. Tecores de carácter autonómico."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-46-bis",
+      "Artículo 46 bis. La red de vigilancia de los espacios f"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-35",
+      "Artículo 35. Relación entre instrumentos de planificaci"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title5",
+      "art-78",
+      "Artículo 78. Documentos y finalidades."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición de la Comisión de Coordinación"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Acuerdos de colaboración para la prest"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos, concesiones mineras y proyectos "
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-22",
+      "Artículo 22. Finalidades y responsabilidad corporativa "
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-61",
+      "Artículo 61. Criterios generales de actuación en el ámb"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-81",
+      "Artículo 81. Movilidad."
     ]
   ],
   "gallegas": [
@@ -32991,6 +33165,504 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-20",
       "Artículo 20. Planes de acción local por el clima."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-4",
+      "Artículo 4. Patrimonio cultural de Galicia en el exteri"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title6",
+      "art-69",
+      "Artículo 69. Medidas específicas de salvaguarda."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos prioritarios de prevención."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-14",
+      "Artículo 14. La prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-15",
+      "Artículo 15. La prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title6",
+      "art-45",
+      "Artículo 45. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-70",
+      "Artículo 70. Historia social única electrónica."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-80-bis",
+      "Artículo 80 bis. Colaboración entre administraciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal funcionario de las entidades local"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal funcionario de administración y se"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title2",
+      "art-19",
+      "Artículo 19. Los órganos competentes en materia de pers"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-152",
+      "Artículo 152. Mesas generales de negociación de los emp"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title2",
+      "art-8",
+      "Artículo 8. Los municipios."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title2",
+      "art-9",
+      "Artículo 9. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-11",
+      "Artículo 11. Protección y asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividad deportiva en el medio natural."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-19",
+      "Artículo 19. Competiciones oficiales de ámbito autonómi"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-20",
+      "Artículo 20. Organización de competiciones oficiales de"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-25",
+      "Artículo 25. Deporte universitario."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-28",
+      "Artículo 28. Expedición y contenido de las licencias."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-34",
+      "Artículo 34. Deportistas gallegos de alto nivel."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-41",
+      "Artículo 41. Tipología de las entidades deportivas."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-42",
+      "Artículo 42. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-48",
+      "Artículo 48. Afiliación a las federaciones deportivas g"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-51",
+      "Artículo 51. Concepto."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-52",
+      "Artículo 52. Relación con las federaciones deportivas e"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-53",
+      "Artículo 53. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-54",
+      "Artículo 54. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-55",
+      "Artículo 55. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-55-bis",
+      "Artículo 55 bis. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-57",
+      "Artículo 57. Facultades de la Administración deportiva "
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-58",
+      "Artículo 58. Órganos de gobierno, de representación y d"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-60",
+      "Artículo 60. Asociaciones de federaciones deportivas ga"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-61",
+      "Artículo 61. Régimen económico."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-63",
+      "Artículo 63. Extinción."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-65",
+      "Artículo 65. Selecciones deportivas gallegas."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-66",
+      "Artículo 66. Finalidad."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-67",
+      "Artículo 67. Efectos de la inscripción en el Registro d"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección del nombre, de los símbolos y l"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title5",
+      "art-71",
+      "Artículo 71. Investigación."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title5",
+      "art-74",
+      "Artículo 74. Formación de personal técnico-deportivo."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title5",
+      "art-75",
+      "Artículo 75. Escuela Gallega del Deporte."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title6",
+      "art-79",
+      "Artículo 79. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-87",
+      "Artículo 87. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-92",
+      "Artículo 92. Designación, constitución y funcionamiento"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-93",
+      "Artículo 93. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición y estructura del Consejo de Ges"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Técnica de Precios y Valores."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos e instrumentos económicos de fin"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title6",
+      "art-78",
+      "Artículo 78. Iniciativa gallega de ayuntamientos empren"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title1",
+      "art-9",
+      "Artículo 9. Acceso de la comunidad gallega en el exteri"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-37",
+      "Artículo 37. Cooperación para la atención a la ciudadan"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-41",
+      "Artículo 41. Acreditación de la representación asociada"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-67",
+      "Artículo 67. Configuración digital de los procedimiento"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-68",
+      "Artículo 68. Diseño de los procedimientos y servicios d"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-77",
+      "Artículo 77. Objeto y alcance del Registro del Personal"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-113",
+      "Artículo 113. Capacitación digital en otras administrac"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title8",
+      "art-126",
+      "Artículo 126. Comisión de Cooperación Interadministrati"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title8",
+      "art-127",
+      "Artículo 127. Intercambio de datos, informaciones y doc"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-31",
+      "Artículo 31. Especies pescables."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-5",
+      "Artículo 5. Desarrollo de indicadores cuantitativos."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-14",
+      "Artículo 14. Colaboración con el sector privado."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-29",
+      "Artículo 29. Apoyo al acceso y a la permanencia en la v"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-40",
+      "Artículo 40. Especial consideración de las familias mon"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-67",
+      "Artículo 67. Mejora del saldo migratorio y de las tasas"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-71",
+      "Artículo 71. Igualdad de condiciones en el acceso a pro"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-72",
+      "Artículo 72. Apoyo en el proceso de retorno."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-81",
+      "Artículo 81. Movilidad."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-109",
+      "Artículo 109. Refuerzo de las relaciones intergeneracio"
     ]
   ],
   "galleguidad": [
@@ -32999,6 +33671,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-41",
+      "Artículo 41. Acreditación de la representación asociada"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gabinetes": [
@@ -33223,6 +33907,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-14",
+      "Artículo 14. Políticas activas de la Xunta de Galicia e"
     ]
   ],
   "garantista": [
@@ -34641,6 +35331,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9",
       "Artículo 9. Normas comunes para la aplicación de los ti"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-124",
+      "Artículo 124. Realización del embargo."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title7",
+      "art-34",
+      "Artículo 34. Responsabilidad patrimonial."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-161",
+      "Artículo 161. Administración y gestión."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-63",
+      "Artículo 63. Personas beneficiarias."
     ]
   ],
   "gastronomia": [
@@ -36581,6 +37295,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-58",
+      "Artículo 58. Aplicación y efectos."
     ]
   ],
   "gais": [
@@ -38121,6 +38841,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "gasoducto": [
@@ -38449,6 +39175,54 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-81",
       "Artículo 81. Aprobación y efectos de los instrumentos d"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-45",
+      "Artículo 45. Sistema de notificaciones electrónicas de "
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-47",
+      "Artículo 47. Notificación a las personas interesadas qu"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title4",
+      "art-53",
+      "Artículo 53. Portal web institucional de la Xunta de Ga"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title4",
+      "art-55",
+      "Artículo 55. Organización de la estructura de los porta"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title4",
+      "art-58",
+      "Artículo 58. Dominio en los portales web."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title4",
+      "art-59",
+      "Artículo 59. Dominio de correo."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title8",
+      "art-119",
+      "Artículo 119. Obligatoriedad en el uso de los sistemas."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-35-quinquies",
+      "Artículo 35 quinquies. Régimen de funcionamiento."
     ]
   ],
   "gateway": [
@@ -38603,6 +39377,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21",
+      "Artículo 21. Redes secundarias de fajas de gestión de b"
     ]
   ],
   "gancho": [
@@ -38827,6 +39607,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "garantizandoles": [
@@ -39013,6 +39799,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios técnicos."
     ]
   ],
   "garantir": [
@@ -40023,6 +40815,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-28",
       "Artículo 28. Control de poblaciones de animales en zona"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title7",
+      "art-70",
+      "Artículo 70. La distribución y dispensación de medicame"
     ]
   ],
   "gala": [
@@ -40067,6 +40865,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-9",
+      "Artículo 9. Uniformidad."
     ]
   ],
   "garros": [
@@ -41667,6 +42471,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-19",
       "Artículo 19. Requisitos del Fondo de Educación y Promoc"
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos del Fondo de Educación y Promoc"
     ]
   ],
   "garrocha": [
@@ -41817,6 +42627,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "ganen": [
@@ -41831,6 +42647,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-71",
       "Artículo 71. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-92",
+      "Artículo 92. Reducción y eficacia de las sanciones."
     ]
   ],
   "gajias": [
@@ -42177,6 +42999,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-55",
       "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-42",
+      "Artículo 42. Definición."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
     ]
   ],
   "gaj": [
@@ -42293,6 +43127,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "gasteropodos": [
@@ -42955,6 +43795,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-49",
+      "Artículo 49. Condiciones."
     ]
   ],
   "gaseta": [
@@ -43397,6 +44243,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "garfios": [
@@ -43791,6 +44643,56 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas extraordinarias en relación con la "
+    ]
+  ],
+  "gamoas": [
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
+    ]
+  ],
+  "galaico": [
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-94",
+      "Artículo 94. Naturaleza y protección de los bienes arqu"
+    ]
+  ],
+  "garantizasen": [
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-113",
+      "Artículo 113. Cumplimiento de las previsiones de gestió"
+    ]
+  ],
+  "galega": [
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-62",
+      "Artículo 62. Valorización integral de residuos biometan"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-63",
+      "Artículo 63. Planes de biometanización de los residuos "
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-64",
+      "Artículo 64. Promoción de sistemas de valorización inte"
     ]
   ]
 };

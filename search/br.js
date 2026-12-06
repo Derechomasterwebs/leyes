@@ -1819,6 +1819,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-26",
       "Artículo 26. Actuaciones y consideraciones para la impl"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de actuación."
     ]
   ],
   "breve": [
@@ -4407,6 +4413,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-48",
+      "Artículo 48. Extinción, remate, vigilancia, investigaci"
     ]
   ],
   "brutos": [
@@ -5267,6 +5285,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-26",
       "Artículo 26. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-234",
+      "Artículo 234. Reducciones en la cuantía de la multa."
     ]
   ],
   "bruta": [
@@ -6195,6 +6219,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-113",
       "Artículo 113. Otras disposiciones."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-67",
+      "Artículo 67. Configuración digital de los procedimiento"
     ]
   ],
   "breves": [
@@ -6561,6 +6591,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-15",
       "Artículo 15. Alianza Gallega por el Clima."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-48",
+      "Artículo 48. Extinción, remate, vigilancia, investigaci"
     ]
   ],
   "brinden": [
@@ -6607,6 +6643,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-45",
       "Artículo 45. Protección efectiva de las víctimas en rie"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-50",
+      "Artículo 50. Atención de las necesidades puntuales de c"
     ]
   ],
   "brindara": [
@@ -7287,6 +7329,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title1",
+      "art-7",
+      "Artículo 7. Colectivos de protección especial."
     ]
   ],
   "brea": [
@@ -7321,6 +7369,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1. Derechos de los Brigadistas Internacionales"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-10",
+      "Artículo 10. Escalas y especialidades de los cuerpos de"
     ]
   ],
   "brezales": [
@@ -8119,6 +8173,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-19",
       "Artículo 19. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "brucella": [
@@ -9075,6 +9135,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-121",
       "Artículo 121. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-94",
+      "Artículo 94. Naturaleza y protección de los bienes arqu"
     ]
   ],
   "bravura": [
@@ -9373,6 +9439,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-31",
       "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-56",
+      "Artículo 56. Tasas por servicios de los Consejos Regula"
     ]
   ],
   "brinzales": [
@@ -9639,6 +9711,22 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-6",
       "Artículo 6. Las prestaciones en materia de salud públic"
+    ]
+  ],
+  "brettanomyces": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "bruxellensis": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ]
 };

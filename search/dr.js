@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-90",
       "Artículo 90. Obras de dragado."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-102",
+      "Artículo 102. Definición."
     ]
   ],
   "drogas": [
@@ -2007,6 +2013,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-172",
       "Artículo 172. Recepción de las obras."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-35",
+      "Artículo 35. Usos y actividades en suelo rústico."
     ]
   ],
   "dramaticas": [
@@ -2057,6 +2069,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "dramatico": [
@@ -2371,6 +2389,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-33",
       "Artículo 33. De los centros o espacios de investigación"
+    ],
+    [
+      "BOE-A-1988-3612",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "drenajes": [
@@ -3197,6 +3221,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-37",
       "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición y funciones."
     ]
   ],
   "drogodependientes": [
@@ -3585,6 +3615,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-63",
+      "Artículo 63. Seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-59",
+      "Artículo 59. Consumo de drogas, estupefacientes y susta"
     ]
   ],
   "drv": [
@@ -3895,6 +3949,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-25",
       "Artículo 25. De la ordenación."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-20",
+      "Artículo 20. Publicidad."
     ]
   ],
   "drogadiccion": [
@@ -4241,6 +4301,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-3",
       "Artículo 3. Prohibición de podas drásticas e indiscrimi"
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title2",
+      "art-5",
+      "Artículo 5. Poda del arbolado urbano."
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title4",
+      "art-7",
+      "Artículo 7. Arbolado de especial protección."
     ]
   ],
   "drb4": [

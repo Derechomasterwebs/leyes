@@ -2268,5 +2268,13 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "art-9",
       "Artículo 9. Preparación de la muestra."
     ]
+  ],
+  "iiles": [
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y ámbito de aplicación."
+    ]
   ]
 };

@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-66",
+      "Artículo 66. Precio de venta o renta."
     ]
   ],
   "iprem": [
@@ -1155,6 +1161,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de emergencia en materia de viv"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-17",
+      "Artículo 17. Seguros de vida y rentas temporales o vita"
     ]
   ],
   "ipeem": [
@@ -1629,6 +1641,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-8",
       "Artículo 8. Tasas."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasas del régimen de autorización ambienta"
     ]
   ],
   "ip05": [

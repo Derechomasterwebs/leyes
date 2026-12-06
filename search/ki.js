@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-27",
       "Artículo 27. Grado de llenado."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "kilogramos": [
@@ -2469,6 +2475,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title10",
       "art-19",
       "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "kioto": [
@@ -3339,6 +3351,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-3",
       "Artículo 3. Cálculo de la compensación económica para c"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-39",
+      "Artículo 39. Tipo de gravamen y cuota tributaria."
     ]
   ],
   "kilotoneladas": [
@@ -3399,6 +3429,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-40",
+      "Artículo 40. Régimen económico."
     ]
   ],
   "kilowatios": [
@@ -3571,6 +3607,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-10",
       "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "kilocaloria": [

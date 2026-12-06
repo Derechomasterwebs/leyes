@@ -13295,6 +13295,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-49",
       "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-25",
+      "Artículo 25. Bibliotecas y centros de documentación de "
     ]
   ],
   "bibliografico": [
@@ -14143,6 +14149,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-24",
       "Artículo 24. Documentos de la memoria democrática."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definición."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-105",
+      "Artículo 105. Criterios para la intervención en el patr"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-106",
+      "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-110",
+      "Artículo 110. Patrimonio bibliográfico de Galicia."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-80",
+      "Artículo 80. Condiciones del contrato de venta en subas"
     ]
   ],
   "bibliograficos": [
@@ -14567,6 +14603,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-30",
       "Artículo 30. Protección de datos personales en las soli"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-43",
+      "Artículo 43. Sistemas de firma electrónica admitidos."
     ]
   ],
   "biometricas": [
@@ -15491,6 +15533,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del Reglamento de Juego del Bi"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-47",
+      "Artículo 47. Tasas derivadas de la actividad del juego."
     ]
   ],
   "bisuteria": [
@@ -15639,6 +15687,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-14",
       "Artículo 14. Criterios generales para la ordenación pai"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del informe de evaluación de los "
     ]
   ],
   "biomedicina": [
@@ -15931,6 +15991,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-75",
       "Artículo 75. Administración digital."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-84",
+      "Artículo 84. Obligación de la Administración tributaria"
     ]
   ],
   "biotecnologia": [
@@ -16171,6 +16237,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales exigibles a los fabric"
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "biologico": [
@@ -17615,6 +17687,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-73",
       "Artículo 73. Bienes integrantes del Patrimonio Bibliogr"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-110",
+      "Artículo 110. Patrimonio bibliográfico de Galicia."
     ]
   ],
   "bibliotecarios": [
@@ -19137,6 +19215,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos de la declaración de especial inte"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-63",
+      "Artículo 63. Planes de biometanización de los residuos "
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-64",
+      "Artículo 64. Promoción de sistemas de valorización inte"
     ]
   ],
   "biodegradable": [
@@ -19881,6 +19977,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-58",
       "Artículo 58. Traslado de residuos."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-63",
+      "Artículo 63. Planes de biometanización de los residuos "
     ]
   ],
   "biorresiduo": [
@@ -20205,6 +20307,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-21",
       "Artículo 21. Recogida selectiva para la preparación par"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-63",
+      "Artículo 63. Planes de biometanización de los residuos "
     ]
   ],
   "bisfenol": [
@@ -20311,6 +20419,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-58",
       "Artículo 58. Biocombustibles."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-64",
+      "Artículo 64. Promoción de sistemas de valorización inte"
     ]
   ],
   "biodegradacion": [
@@ -22293,6 +22407,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-9",
+      "Artículo 9. Escalas y especialidades de los cuerpos de "
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-10",
+      "Artículo 10. Escalas y especialidades de los cuerpos de"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-10",
+      "Artículo 10. Investigación en materia de pesca continen"
     ]
   ],
   "biopsicosocial": [
@@ -22427,6 +22571,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-65",
       "Artículo 65. Uso silvopastoral."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Gallega de Desar"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-122",
+      "Artículo 122. Espacios agrarios de experimentación."
     ]
   ],
   "bicicleta": [
@@ -24287,6 +24443,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-61",
       "Artículo 61. Movilidad sostenible en los centros de tra"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-43",
+      "Artículo 43. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-89",
+      "Artículo 89. Alojamientos compartidos."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title1",
+      "art-6",
+      "Artículo 6. Elementos funcionales de las carreteras."
     ]
   ],
   "biosfera": [
@@ -25979,6 +26159,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "bioticos": [
@@ -26559,6 +26745,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-157",
       "Artículo 157. Reglas especiales para la gestión de las "
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos de la delimitación espacial de un "
     ]
   ],
   "bici": [
@@ -26955,6 +27147,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bioquimicas": [
@@ -27019,6 +27217,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "biometrico": [
@@ -27163,6 +27367,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones del Consejo de la Xunta de Galici"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Gallega de Desar"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-29",
+      "Artículo 29. Informe bianual en relación con el mapa y "
     ]
   ],
   "bisabuelo": [
@@ -27483,6 +27699,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-20",
       "Artículo 20. Titulaciones de acceso a las escalas del c"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "binomial": [
@@ -27597,6 +27819,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-15",
       "Artículo 15. Recepción de nuevos académicos."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-69",
+      "Artículo 69. Incorporación al sistema educativo."
     ]
   ],
   "biocenosis": [
@@ -29869,6 +30097,62 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-20",
       "Artículo 20. Recogida selectiva de la materia orgánica "
+    ],
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-62",
+      "Artículo 62. Valorización integral de residuos biometan"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-63",
+      "Artículo 63. Planes de biometanización de los residuos "
+    ]
+  ],
+  "birx": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "biodiverso": [
+    [
+      "BOE-A-2026-3012",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ]
+  ],
+  "biotopos": [
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-29",
+      "Artículo 29. Ordenación y gestión de la caza en las exp"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ]
+  ],
+  "biometanizables": [
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-62",
+      "Artículo 62. Valorización integral de residuos biometan"
     ]
   ]
 };

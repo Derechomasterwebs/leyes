@@ -1036,5 +1036,13 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "art-96",
       "Artículo 96. Instituciones consultivas."
     ]
+  ],
+  "eicosenoico": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
   ]
 };

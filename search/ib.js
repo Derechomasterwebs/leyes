@@ -1503,6 +1503,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios informadores del sistema univers"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title4",
+      "art-21",
+      "Artículo 21. La Comisión Técnica de Instituciones Museí"
     ]
   ],
   "iberoamerica": [
@@ -1835,6 +1841,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-17",
       "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-67",
+      "Artículo 67. Configuración digital de los procedimiento"
     ]
   ],
   "iberoamericana": [

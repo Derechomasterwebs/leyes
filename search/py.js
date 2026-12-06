@@ -1371,6 +1371,48 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-58",
+      "Artículo 58. Tasa por la concesión de la etiqueta ecoló"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-11",
+      "Artículo 11. Inversor o inversora particular de apoyo a"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-29",
+      "Artículo 29. Contratación accesible a las pymes y empre"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-35",
+      "Artículo 35. Asistencia a los órganos de contratación y"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-22",
+      "Artículo 22. Finalidades y responsabilidad corporativa "
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-25",
+      "Artículo 25. Instrumentos de financiación."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuaciones de la Administración y partici"
     ]
   ],
   "pygmaeus": [

@@ -6521,6 +6521,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-45",
       "Artículo 45. Acceso al Inventario General de Bienes y D"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenidos del Catálogo de suelos agropecu"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-203",
+      "Artículo 203. Acceso por particulares a los datos del i"
     ]
   ],
   "numerica": [
@@ -7225,6 +7237,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-83",
       "Artículo 83. Tipología de las Mesas de Negociación."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-151",
+      "Artículo 151. Constitución y composición de las mesas d"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nulo": [
@@ -15855,6 +15879,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-59",
       "Artículo 59. Actas e informes."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-35",
+      "Artículo 35. Convocatoria de concursos de derechos mine"
     ]
   ],
   "numismatico": [
@@ -17503,6 +17533,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-20",
       "Artículo 20. Tesorería."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-18",
+      "Artículo 18. Entradas."
     ]
   ],
   "numericas": [
@@ -17685,6 +17721,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento administrativo de la identidad"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-16",
+      "Artículo 16. Plazos."
     ]
   ],
   "nupcias": [
@@ -18583,6 +18625,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios y valores."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-8",
+      "Artículo 8. El sistema rural y costero no urbano de Gal"
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-14",
+      "Artículo 14. Colaboración con el sector privado."
     ]
   ],
   "nucleares": [
@@ -20443,6 +20503,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas específicas de Investigación, Desa"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de los servicios de farmacia hos"
     ]
   ],
   "number": [
@@ -20735,6 +20801,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-60",
       "Artículo 60. Sistema de seguimiento de las poblaciones "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-62",
+      "Artículo 62. Responsabilidad por los daños que causan l"
     ]
   ],
   "nuda": [
@@ -20899,6 +20971,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-14",
       "Artículo 14. Tipo de gravamen en la modalidad de transm"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title2",
+      "art-5",
+      "Artículo 5. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-19",
+      "Artículo 19. Derechos reales."
     ]
   ],
   "nudo": [
@@ -22675,6 +22759,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-14",
       "Artículo 14. Red de espacios escénicos públicos y priva"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos asesores e consultivos."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-67",
+      "Artículo 67. Configuración digital de los procedimiento"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-29",
+      "Artículo 29. Horarios y servicios de guardia de las ofi"
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-14",
+      "Artículo 14. Colaboración con el sector privado."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-82",
+      "Artículo 82. Telecomunicaciones."
     ]
   ],
   "nube": [
@@ -24723,6 +24849,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-18",
       "Artículo 18. Desarrollo de los presupuestos participati"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-105",
+      "Artículo 105. Criterios para la intervención en el patr"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y principios rectores."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-16",
+      "Artículo 16. Objeto y fines generales."
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title3",
+      "art-10",
+      "Artículo 10. Directrices de paisaje."
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title4",
+      "art-14",
+      "Artículo 14. Formación, sensibilización, educación y co"
     ]
   ],
   "numeraciones": [
@@ -25343,6 +25499,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-108",
+      "Artículo 108. Determinación de la falta de interés cult"
     ]
   ],
   "nubesara": [

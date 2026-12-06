@@ -4723,6 +4723,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "lucrativos": [
@@ -6035,6 +6041,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-53",
       "Artículo 53. Creación."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-sexto-comision-de-trabajo-permanente-de-seguimiento",
+      "Artículo sexto. Comisión de trabajo permanente de segui"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-15",
+      "Artículo 15. Banco de Explotaciones."
     ]
   ],
   "lugano": [
@@ -6675,6 +6699,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del artículo 49 de la Ley 8/20"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title5",
+      "art-25",
+      "Artículo 25. Canon de explotación de actividades."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-21",
+      "Artículo 21. Deberes de los propietarios de suelo urban"
     ]
   ],
   "lubricantes": [
@@ -8389,6 +8431,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-35",
       "Artículo 35. Destino del patrimonio sobrante de la liqu"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-118",
+      "Artículo 118. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-9",
+      "Artículo 9. Cooperación entre administraciones públicas"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-34",
+      "Artículo 34. Determinaciones de eficacia diferida."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title6",
+      "art-51",
+      "Artículo 51. Normas de aplicación directa para las inst"
     ]
   ],
   "luminica": [
@@ -9073,6 +9145,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title12",
       "art-120",
       "Artículo 120. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "lucernarios": [
@@ -9239,6 +9323,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-25",
       "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-41",
+      "Artículo 41. Taxímetro e indicadores externos."
     ]
   ],
   "luminiscencia": [
@@ -9379,6 +9469,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-19",
       "Artículo 19. Acontecimientos accesibles."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-7",
+      "Artículo 7. Contingentación específica del número máxim"
     ]
   ],
   "ludicas": [
@@ -9513,6 +9609,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-61",
       "Artículo 61. Movilidad sostenible en los centros de tra"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title2",
+      "art-30",
+      "Artículo 30. Superficie útil de exposición y venta al p"
     ]
   ],
   "lujo": [
@@ -9791,6 +9905,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "ludicos": [
@@ -10115,6 +10235,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-25",
       "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "luna": [
@@ -10359,6 +10491,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-8",
       "Artículo 8. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-59",
+      "Artículo 59. Usos de aguas termales, minero-medicinales"
     ]
   ],
   "lumbreras": [
@@ -11445,6 +11595,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-6",
       "Artículo 6. Deducción autonómica por cuidado de hijos m"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "luminicas": [
@@ -11601,6 +11757,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ]
+  ],
+  "lusofonia": [
+    [
+      "BOE-A-2016-5942",
+      "title6",
+      "art-69",
+      "Artículo 69. Medidas específicas de salvaguarda."
     ]
   ]
 };

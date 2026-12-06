@@ -3747,6 +3747,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-18",
+      "Artículo 18. Objetos de arte, antigüedades, joyas, piel"
     ]
   ],
   "joyeria": [
@@ -3827,6 +3833,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-121",
+      "Artículo 121. Orden de prelación."
     ]
   ],
   "josep": [
@@ -3853,6 +3865,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de suelo urbanizable directam"
     ]
   ],
   "jose": [

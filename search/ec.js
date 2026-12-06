@@ -8273,6 +8273,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-95",
+      "Artículo 95. Pliegos de condiciones y criterios de eval"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title6",
+      "art-187",
+      "Artículo 187. Competencias."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-20",
+      "Artículo 20. Contratación eficiente y centralizada."
     ]
   ],
   "eco": [
@@ -9177,6 +9195,60 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-121",
       "Artículo 121. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-41",
+      "Artículo 41. Zonas de aclimatación."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title3",
+      "art-47",
+      "Artículo 47. Definición."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y criterios orientadores."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-4",
+      "Artículo 4. El desarrollo territorial sostenible."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-9",
+      "Artículo 9. La infraestructura verde."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-24",
+      "Artículo 24. Contenido de las Directrices de ordenación"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-32",
+      "Artículo 32. Objeto, ámbito y funciones de los planes t"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-17",
+      "Artículo 17. Contratación."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-79",
+      "Artículo 79. Desarrollo sostenible de las políticas y s"
     ]
   ],
   "ecologicos": [
@@ -12013,6 +12085,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-61",
+      "Artículo 61. Sueltas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-62",
+      "Artículo 62. Repoblaciones piscícolas."
     ]
   ],
   "economistas": [
@@ -12317,6 +12401,126 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-20",
       "Artículo 20. Impactos principales del cambio climático."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-11",
+      "Artículo 11. Determinaciones."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinaciones preceptivas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-116",
+      "Artículo 116. Actuaciones de ejecución."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-24",
+      "Artículo 24. Contenido de las Directrices de ordenación"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-30",
+      "Artículo 30. Contenido de los planes territoriales inte"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-33",
+      "Artículo 33. Contenido y documentación de los planes te"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-36",
+      "Artículo 36. Contenido de los planes sectoriales."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-44",
+      "Artículo 44. Contenido de los proyectos de interés auto"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-4",
+      "Artículo 4. Concreción de los beneficios sociales y eco"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-5",
+      "Artículo 5. Desarrollo de indicadores cuantitativos."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-9",
+      "Artículo 9. Valoración de los servicios ecosistémicos."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido del estudio de impacto ambiental"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-11",
+      "Artículo 11. Efectos sobre los servicios ecosistémicos."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-13",
+      "Artículo 13. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-14",
+      "Artículo 14. Impacto social y económico."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-15",
+      "Artículo 15. Análisis de los efectos sociales y económi"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-16",
+      "Artículo 16. Análisis de los efectos sociales y económi"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-19",
+      "Artículo 19. Fomento de la obtención de beneficios soci"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuaciones de la Administración y partici"
     ]
   ],
   "ecoinnovacion": [
@@ -12425,6 +12629,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-37",
       "Artículo 37. Regeneración urbana."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-5",
+      "Artículo 5. Directrices para los instrumentos de protec"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-11",
+      "Artículo 11. Efectos sobre los servicios ecosistémicos."
     ]
   ],
   "ecu": [
@@ -13657,6 +13873,48 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-141",
       "Artículo 141. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-90",
+      "Artículo 90. Reparación del daño e indemnizaciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-10",
+      "Artículo 10. Investigación en materia de pesca continen"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones en materia hidráulica."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-55",
+      "Artículo 55. Planes técnicos de gestión de los recursos"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-33",
+      "Artículo 33. Afectación de los ingresos generados por e"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-65",
+      "Artículo 65. Impulso de la innovación, tecnología y cre"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-95",
+      "Artículo 95. Innovación y tecnología en el medio rural "
     ]
   ],
   "ecr": [
@@ -15727,6 +15985,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Entidades que perciben transferencias de fi"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77",
+      "Artículo 77. Uso de los Caminos de Santiago."
     ]
   ],
   "ecuestres": [
@@ -16561,6 +16825,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de las propiedades peligrosas"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "economizadoras": [
@@ -17447,6 +17717,92 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de la actividad en materia de o"
+    ]
+  ],
+  "eclectica": [
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
+    ]
+  ],
+  "ecgm": [
+    [
+      "BOE-A-2022-18601",
+      "title5",
+      "art-86",
+      "Artículo 86. Estatutos."
+    ]
+  ],
+  "eccom": [
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-40",
+      "Artículo 40. Actividades sometidas a declaración respon"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-47",
+      "Artículo 47. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-48",
+      "Artículo 48. Autorización y registro."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-49",
+      "Artículo 49. Funcionamiento."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-50",
+      "Artículo 50. Control, inspección y precios mínimos."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-55",
+      "Artículo 55. Responsables."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-56",
+      "Artículo 56. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-59",
+      "Artículo 59. Graduación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-146-bis",
+      "Artículo 146 bis. Solicitudes de licencia y comunicacio"
+    ]
+  ],
+  "ecce": [
+    [
+      "BOE-A-2012-11415",
+      "title4",
+      "art-104",
+      "Artículo 104. Infracciones leves."
     ]
   ]
 };

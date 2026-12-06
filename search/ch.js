@@ -433,6 +433,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-185",
       "Artículo 185. Medios de recaudación y pago."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-103",
+      "Artículo 103. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-113",
+      "Artículo 113. Desarrollo."
     ]
   ],
   "cheques": [
@@ -813,6 +825,30 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-185",
       "Artículo 185. Medios de recaudación y pago."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-72",
+      "Artículo 72. Sanciones por infracciones simples."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-103",
+      "Artículo 103. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-123",
+      "Artículo 123. Comprobación e investigación de bienes y "
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-23",
+      "Artículo 23. Ingresos y medios de pago."
     ]
   ],
   "chipre": [
@@ -907,6 +943,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas para la reducción de la contaminaci"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "champinon": [
@@ -2401,6 +2449,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-48",
       "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-37",
+      "Artículo 37. Cohetes y otras formas de fuego."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-39",
+      "Artículo 39. Maquinaria y equipamiento."
     ]
   ],
   "choque": [
@@ -3327,6 +3387,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-12",
       "Artículo 12. El patrimonio etnológico."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
     ]
   ],
   "chequeos": [
@@ -4669,6 +4735,28 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-7",
       "Artículo 7. Negocios jurídicos excluidos."
+    ]
+  ],
+  "chozos": [
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-38",
+      "Artículo 38. Entornos de protección subsidiarios."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
+    ]
+  ],
+  "chats": [
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-38",
+      "Artículo 38. Interacciones informales."
     ]
   ]
 };

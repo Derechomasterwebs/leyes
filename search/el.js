@@ -7001,6 +7001,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-155",
       "Artículo 155. Sujetos intervinientes."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-32",
+      "Artículo 32. Coordinación con los instrumentos de orden"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-60",
+      "Artículo 60. Procedimiento para la aprobación del plan "
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. La consejería competente en materia de mina"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-38",
+      "Artículo 38. Limitaciones a la utilización de explosivo"
     ]
   ],
   "elaboracion": [
@@ -10719,6 +10743,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title5",
+      "art-85",
+      "Artículo 85. Procedimiento de constitución."
     ]
   ],
   "elaboraran": [
@@ -27961,6 +27991,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-31",
       "Artículo 31. Contratación de las actividades subvencion"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title2",
+      "art-17",
+      "Artículo 17. Fraude de ley."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-30",
+      "Artículo 30. Supuestos especiales de responsabilidad so"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-22",
+      "Artículo 22. Criterios sobre publicidad, promoción y pa"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-88",
+      "Artículo 88. Circunstancias agravantes."
     ]
   ],
   "elegiran": [
@@ -28593,6 +28647,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-10",
       "Artículo 10. Composición del patronato."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-19",
+      "Artículo 19. Elección de los puestos entre los aspirant"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title5",
+      "art-22",
+      "Artículo 22. Composición, funcionamiento y facultades."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-156",
+      "Artículo 156. Órganos de representación del personal fu"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-161",
+      "Artículo 161. Procedimiento electoral."
     ]
   ],
   "electorales": [
@@ -30307,6 +30385,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-33",
       "Artículo 33. Concepto e instrumentos de planeamiento ur"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-25",
+      "Artículo 25. Flujos financieros."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-31",
+      "Artículo 31. Catálogos parciales de suelos agropecuario"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-36-bis",
+      "Artículo 36 bis. Documentos de referencia para la elabo"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-72",
+      "Artículo 72. Expediente."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21-ter",
+      "Artículo 21 ter. Personas responsables."
     ]
   ],
   "electoral": [
@@ -37327,6 +37435,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-42",
       "Artículo 42. Funciones de la Agencia Catalana de Seguri"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-195",
+      "Artículo 195. Suspensión provisional de funciones."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title4",
+      "art-76",
+      "Artículo 76. Adjudicación directa de suelo para el desa"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-105",
+      "Artículo 105. Declaración de utilidad pública e interés"
     ]
   ],
   "eluda": [
@@ -37439,6 +37565,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-22",
       "Artículo 22. Eliminación."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases de modificaciones."
     ]
   ],
   "elevadores": [
@@ -39781,6 +39913,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-29",
       "Artículo 29. Sistema electoral."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-8",
+      "Artículo 8. Procesos de estabilización de empleo tempor"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title4",
+      "art-14",
+      "Artículo 14. La Vicepresidencia."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title5",
+      "art-22",
+      "Artículo 22. Composición, funcionamiento y facultades."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-156",
+      "Artículo 156. Órganos de representación del personal fu"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-92",
+      "Artículo 92. Designación, constitución y funcionamiento"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-112",
+      "Artículo 112. Elección del sistema de actuación."
     ]
   ],
   "els": [
@@ -39813,6 +39981,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-58",
+      "Artículo 58. Transmisibilidad del arrendamiento y subro"
     ]
   ],
   "elijan": [
@@ -42819,6 +42993,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-25",
       "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-161",
+      "Artículo 161. Procedimiento electoral."
     ]
   ],
   "elevaran": [
@@ -43589,6 +43769,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-69",
       "Artículo 69. Los Planes de iniciativa particular."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title4",
+      "art-16",
+      "Artículo 16. Reglamento orgánico y de funcionamiento."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-76",
+      "Artículo 76. Los/Las guardas de caza."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title1",
+      "art-2",
+      "Artículo 2. Racionalización, reordenación y reestructur"
     ]
   ],
   "elevado": [
@@ -45017,6 +45215,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-157",
       "Artículo 157. Sistemas de actuación."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-46",
+      "Artículo 46. Notificación a las personas interesadas qu"
     ]
   ],
   "electivos": [
@@ -45679,6 +45883,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13. Prohibiciones para la adquisición de la co"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-167",
+      "Artículo 167. Situación de servicios especiales."
     ]
   ],
   "elaborarlo": [
@@ -45833,6 +46043,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-53",
       "Artículo 53. Requisitos y contenido del proyecto de con"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-44",
+      "Artículo 44. Criterios de intervención en los bienes."
     ]
   ],
   "elementales": [
@@ -46075,6 +46291,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-107",
       "Artículo 107. Tipología de centros públicos."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Glosario."
     ]
   ],
   "electrica": [
@@ -48159,6 +48381,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-30",
+      "Artículo 30. Supuestos especiales de responsabilidad so"
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
     ]
   ],
   "elevarse": [
@@ -48575,6 +48809,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-197",
       "Artículo 197. Deber de conservación."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-56",
+      "Artículo 56. Aprovechamientos individuales en montes ve"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-88",
+      "Artículo 88. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-108",
+      "Artículo 108. Pago y formalización."
     ]
   ],
   "elegidas": [
@@ -49267,6 +49519,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-126",
+      "Artículo 126. Procedimiento restringido."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-40",
+      "Artículo 40. Condiciones."
     ]
   ],
   "elevados": [
@@ -50025,6 +50289,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-30",
       "Artículo 30. Prohibición de determinadas prácticas come"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones de la oferta."
     ]
   ],
   "elevando": [
@@ -50375,6 +50645,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-71",
       "Artículo 71. Otorgamiento de escritura pública de venta"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "electas": [
@@ -53983,6 +54259,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-88",
+      "Artículo 88. Principios rectores."
     ]
   ],
   "elegibilidad": [
@@ -54887,6 +55175,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-27",
       "Artículo 27. Reglas de valoración en los supuestos de o"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-30",
+      "Artículo 30. Supuestos especiales de responsabilidad so"
     ]
   ],
   "elevadas": [
@@ -57753,6 +58047,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-117",
       "Artículo 117. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-36",
+      "Artículo 36. Tasa por expedición de títulos y otros con"
     ]
   ],
   "electromecanicos": [
@@ -58145,6 +58445,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-44",
       "Artículo 44. Procedimiento de acceso a empleos."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-8",
+      "Artículo 8. Procesos de estabilización de empleo tempor"
     ]
   ],
   "elaborandose": [
@@ -58171,6 +58477,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-28",
       "Artículo 28. Actuaciones previas al acuerdo de reestruc"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-17",
+      "Artículo 17. Propuesta final."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento de modificación no sustancia"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento de aprobación de los planes "
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-54",
+      "Artículo 54. Procedimiento de aprobación de los instrum"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-55",
+      "Artículo 55. Procedimiento de aprobación de los instrum"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-57",
+      "Artículo 57. Procedimiento de modificación no sustancia"
     ]
   ],
   "elimine": [
@@ -58371,6 +58713,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-112",
       "Artículo 112. Integridad."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-septimo-mayoria-necesaria-para-la-aprobacion-de-med",
+      "Artículo séptimo. Mayoría necesaria para la aprobación "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-126",
+      "Artículo 126. Licencia por riesgo en el embarazo o dura"
     ]
   ],
   "electrodomesticos": [
@@ -58831,6 +59185,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-103",
       "Artículo 103. Las zonas de alto valor agrario."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasas del régimen de autorización ambienta"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title4",
+      "art-12",
+      "Artículo 12. Régimen de funcionamiento del Pleno."
     ]
   ],
   "electromagneticas": [
@@ -59645,6 +60011,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-66",
       "Artículo 66. Funciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
     ]
   ],
   "elipsoide": [
@@ -60095,6 +60467,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-44",
       "Artículo 44. Procedimiento de elaboración, formulación "
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-24",
+      "Artículo 24. Actuaciones de las sociedades participadas"
     ]
   ],
   "electrificados": [
@@ -60115,6 +60493,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "eliminaciones": [
@@ -60617,6 +61007,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-24",
+      "Artículo 24. Mapa de usos agroforestales de Galicia."
     ]
   ],
   "elevo": [
@@ -60749,6 +61145,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Redes primarias de fajas de gestión de"
     ]
   ],
   "elenco": [
@@ -61447,6 +61849,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "electroforesis": [
@@ -61765,6 +62173,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-57",
+      "Artículo 57. Evaluación del cumplimiento de los objetiv"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-65",
+      "Artículo 65. Permutas para eliminación de parcelas encl"
     ]
   ],
   "eligio": [
@@ -62005,6 +62431,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre transmisiones patrimoniales "
     ]
   ],
   "elevadora": [
@@ -62483,6 +62915,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-24",
       "Artículo 24. Procedimiento de elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-73",
+      "Artículo 73. Justificación de la aplicación de las subv"
     ]
   ],
   "elevador": [
@@ -62765,6 +63203,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-66",
       "Artículo 66. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-71",
+      "Artículo 71. Igualdad de condiciones en el acceso a pro"
     ]
   ],
   "ela": [
@@ -62961,6 +63405,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title17",
       "art-139",
       "Artículo 139. Cese de la actividad ilícita."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title2",
+      "art-17",
+      "Artículo 17. Fraude de ley."
     ]
   ],
   "elevandolo": [
@@ -63247,6 +63697,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-20",
+      "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos y obligaciones del público."
     ]
   ],
   "electrovalvulas": [
@@ -63295,6 +63757,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-41",
       "Artículo 41. Guías y Directrices del Consejo Superior d"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-120",
+      "Artículo 120. Procedimiento de formulación y aprobación"
     ]
   ],
   "eludido": [
@@ -63929,6 +64397,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "elec": [
@@ -64221,6 +64701,22 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Fines y usos de los espacios escénicos."
+    ]
+  ],
+  "electrobomba": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
+    ]
+  ],
+  "electrodo": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ]
 };

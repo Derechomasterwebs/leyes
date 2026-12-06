@@ -28,5 +28,13 @@ window.BOE_SEARCH_SHARDS["28"] = {
       "art-6-6",
       "Artículo 6. Exigencias para cada categoría."
     ]
+  ],
+  "280nm": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
   ]
 };

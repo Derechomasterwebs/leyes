@@ -1221,6 +1221,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-120",
       "Artículo 120. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-26",
+      "Artículo 26. Embarcaciones o artefactos flotantes."
     ]
   ],
   "fletes": [
@@ -1837,6 +1849,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-62",
       "Artículo 62. Embarcaciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-20",
+      "Artículo 20. Recargos y exenciones de tasas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-26",
+      "Artículo 26. Embarcaciones o artefactos flotantes."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-27",
+      "Artículo 27. Registro de embarcaciones o artefactos flo"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title6",
+      "art-80",
+      "Artículo 80. Objeto y ámbito."
     ]
   ],
   "flote": [
@@ -4901,6 +4949,54 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-106",
+      "Artículo 106. Reducciones y adaptaciones de la jornada "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-121",
+      "Artículo 121. Permiso por nacimiento para la madre biol"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-122",
+      "Artículo 122. Permiso por adopción, guarda con fines de"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-124",
+      "Artículo 124. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-124-bis",
+      "Artículo 124 bis. Permiso parental para el cuidado de h"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-89",
+      "Artículo 89. Objetivos perseguidos."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-91",
+      "Artículo 91. Desarrollo del puesto de trabajo digital."
     ]
   ],
   "flora": [
@@ -6905,6 +7001,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-76",
+      "Artículo 76. Los/Las guardas de caza."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-70",
+      "Artículo 70. Vigilantes privados de pesca fluvial."
     ]
   ],
   "flujo": [
@@ -8343,6 +8457,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-156",
       "Artículo 156. Criterios y reglas para la planificación "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-32",
+      "Artículo 32. Coordinación con los instrumentos de orden"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title4",
+      "art-32",
+      "Artículo 32. Excepciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones en materia hidráulica."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title5",
+      "art-78",
+      "Artículo 78. Documentos y finalidades."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y objetivos fundamentales en materia "
     ]
   ],
   "fletamento": [
@@ -10045,6 +10189,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-76",
       "Artículo 76. Fomento del empleo y apoyo a la emprendedu"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-45",
+      "Artículo 45. Clubes."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title4",
+      "art-77",
+      "Artículo 77. Flexibilización de los medios de pago del "
+    ],
+    [
+      "BOE-A-2014-883",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "flexibles": [
@@ -10511,6 +10673,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "flotacion": [
@@ -10777,6 +10951,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title11",
       "art-106",
       "Artículo 106. Infracciones sobre el dominio público hid"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-26",
+      "Artículo 26. Embarcaciones o artefactos flotantes."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-28",
+      "Artículo 28. Aparatos de flotación."
     ]
   ],
   "fluido": [
@@ -11937,6 +12129,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-169",
       "Artículo 169. Competencia para la formalización de las "
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-63",
+      "Artículo 63. Derecho de desistimiento."
     ]
   ],
   "fluctuacion": [
@@ -12027,6 +12225,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-47",
       "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-73",
+      "Artículo 73. Justificación de la aplicación de las subv"
     ]
   ],
   "flash": [
@@ -12309,6 +12513,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento para la obtención de la auto"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-31",
+      "Artículo 31. Concertación en la vía pública."
     ]
   ],
   "flamenco": [
@@ -12833,6 +13049,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-93",
       "Artículo 93. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-81",
+      "Artículo 81. Movilidad."
     ]
   ],
   "flojamente": [
@@ -12991,6 +13213,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
     ]
   ],
   "flotamiento": [
@@ -13813,6 +14041,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "florida": [
@@ -14513,6 +14747,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-7",
       "Artículo 7. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "florista": [
@@ -14785,6 +15025,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-113",
       "Artículo 113. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "flexliving": [

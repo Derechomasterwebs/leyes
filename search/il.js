@@ -739,6 +739,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-8",
       "Artículo 8. Del patrimonio escénico."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-36",
+      "Artículo 36. Otros usos del fuego."
     ]
   ],
   "ilicitas": [
@@ -1221,6 +1227,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-34",
+      "Artículo 34. Denegación del servicio."
     ]
   ],
   "ilegal": [
@@ -4837,6 +4849,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-203",
       "Artículo 203. Actividades ejecutadas ilegalmente."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "ilicitos": [
@@ -5427,6 +5445,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-31",
       "Artículo 31. Limitaciones del derecho de acceso a la in"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-89",
+      "Artículo 89. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-67",
+      "Artículo 67. Gradación."
     ]
   ],
   "ilustrisima": [
@@ -8153,6 +8183,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Colaboración interadministrativa."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-77",
+      "Artículo 77. Criterios para la graduación de las sancio"
     ]
   ],
   "ilustrada": [
@@ -8443,6 +8485,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones de terceros que consultan o a"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
     ]
   ],
   "ilimitado": [
@@ -8583,6 +8631,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-64",
+      "Artículo 64. Proyectos de I+D liderados por el sector p"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-85",
+      "Artículo 85. Comunicación previa."
     ]
   ],
   "iluminadores": [
@@ -9163,6 +9223,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-34",
       "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "ilevadas": [
@@ -9407,6 +9473,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-49",
       "Artículo 49. Condición de prisionero o desaparecido."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-90",
+      "Artículo 90. Trámites previos a la investigación de la "
     ]
   ],
   "illas": [
@@ -9685,6 +9757,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-19",
       "Artículo 19. Taxímetro."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-41",
+      "Artículo 41. Taxímetro e indicadores externos."
     ]
   ],
   "iluminarlos": [

@@ -13157,6 +13157,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de puesta en conocimiento por in"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-32",
+      "Artículo 32. Ingresos de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-96",
+      "Artículo 96. Autorización para la realización de activi"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-97",
+      "Artículo 97. Responsabilidad en la dirección de las act"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-99",
+      "Artículo 99. Hallazgos arqueológicos casuales."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-100",
+      "Artículo 100. Suspensión de la actividad por motivos ar"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-101",
+      "Artículo 101. Detectores de metales y otras técnicas an"
     ]
   ],
   "halle": [
@@ -23737,6 +23773,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-99",
       "Artículo 99. Prescripción."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-48",
+      "Artículo 48. Competencia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-150",
+      "Artículo 150. Denuncia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-204",
+      "Artículo 204. Control de inscripción en el Inventario g"
     ]
   ],
   "haciendose": [
@@ -24543,6 +24597,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-82",
       "Artículo 82. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-86",
+      "Artículo 86. Cancelación."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas de protección de la salud infantil"
     ]
   ],
   "habilitadas": [
@@ -27455,6 +27521,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-36",
       "Artículo 36. Sostenibilidad y protección del medio ambi"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-32",
+      "Artículo 32. Clases."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación de refugios de fauna."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-35",
+      "Artículo 35. Zonas habitadas."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-42",
+      "Artículo 42. Definición."
     ]
   ],
   "habilitantes": [
@@ -32227,6 +32317,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10. Instrumentos de planificación y ejecución "
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-76",
+      "Artículo 76. Itinerarios profesionales."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-106",
+      "Artículo 106. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento para la obtención de la auto"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-4",
+      "Artículo 4. Títulos habilitantes."
     ]
   ],
   "habilita": [
@@ -33293,6 +33419,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-90",
       "Artículo 90. Repercusión por entidades suministradoras."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-24",
+      "Artículo 24. Bolsas de personal interino."
     ]
   ],
   "haberla": [
@@ -33757,6 +33889,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Prolongación de la permanencia en el servic"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-48",
+      "Artículo 48. Cierre definitivo."
     ]
   ],
   "habil": [
@@ -41789,6 +41933,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-30",
+      "Artículo 30. Supuestos especiales de responsabilidad so"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-166",
+      "Artículo 166. Concurrencia de procedimientos penales, a"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-32",
+      "Artículo 32. Prestaciones y ayudas familiares por nacim"
     ]
   ],
   "hallados": [
@@ -44125,6 +44287,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-40",
       "Artículo 40. Información a los ciudadanos y usuarios."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-33",
+      "Artículo 33. Composición."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-73",
+      "Artículo 73. Sistemas de firma del personal empleado pú"
     ]
   ],
   "habitaciones": [
@@ -46195,6 +46369,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-37",
       "Artículo 37. Exención por reinversión de beneficios ext"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-87",
+      "Artículo 87. Decomiso."
     ]
   ],
   "hallarse": [
@@ -50051,6 +50231,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-108",
+      "Artículo 108. Presunción de certeza de las declaracione"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y deberes de las madres y padres o"
     ]
   ],
   "habersela": [
@@ -51233,6 +51425,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-147",
       "Artículo 147. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title2",
+      "art-26",
+      "Artículo 26. Reglas especiales."
     ]
   ],
   "habrian": [
@@ -51733,6 +51931,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-38",
       "Artículo 38. Negocios conjuntos."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-46",
+      "Artículo 46. Revocación y caducidad."
     ]
   ],
   "habida": [
@@ -53427,6 +53631,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-44",
       "Artículo 44. Medidas para la eliminación de la sobreocu"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-42",
+      "Artículo 42. Definición."
     ]
   ],
   "harinas": [
@@ -54007,6 +54217,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-17",
       "Artículo 17. Medidas de prevención de daños a la agricu"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-84",
+      "Artículo 84. Infracciones graves o muy graves por concu"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-80",
+      "Artículo 80. Faltas graves."
     ]
   ],
   "habiendolos": [
@@ -56033,6 +56255,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-51",
       "Artículo 51. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title1",
+      "art-5",
+      "Artículo 5. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-84",
+      "Artículo 84. Prescripción de las faltas."
     ]
   ],
   "hallase": [
@@ -56239,6 +56473,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-87",
       "Artículo 87. Agrupaciones españolas de interés económic"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-65",
+      "Artículo 65. Órganos competentes para la adquisición de"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-223",
+      "Artículo 223. Denuncia y premio en el procedimiento de "
     ]
   ],
   "habla": [
@@ -56855,6 +57101,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "habitan": [
@@ -57097,6 +57349,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Derecho a la vivienda. Uso adecuado de la v"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-89",
+      "Artículo 89. Medidas de fomento del realojo y retorno d"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-58",
+      "Artículo 58. Orden anual de pesca continental."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-53",
+      "Artículo 53. Tipo de gravamen."
     ]
   ],
   "habilitando": [
@@ -57267,6 +57537,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Suscripción y modificación de los concierto"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias de la Comunidad Autónoma de Ex"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-33",
+      "Artículo 33. Finalización de la evaluación ambiental si"
     ]
   ],
   "habilitaran": [
@@ -58007,6 +58289,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-32",
       "Artículo 32. Programas Anuales de Actuación Estadística"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-12",
+      "Artículo 12. Relaciones a través de medios electrónicos"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-37",
+      "Artículo 37. Limitaciones al consumo, venta, suministro"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-29",
+      "Artículo 29. Actividad física."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-25",
+      "Artículo 25. Efectos de la comunicación previa."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-86",
+      "Artículo 86. Acceso a internet en los edificios público"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-109",
+      "Artículo 109. Capacitación digital del personal emplead"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-115",
+      "Artículo 115. Canales para la innovación digital."
     ]
   ],
   "habilitaba": [
@@ -59229,6 +59553,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-145",
       "Artículo 145. Servicio activo."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-164",
+      "Artículo 164. Situaciones administrativas del personal "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-225",
+      "Artículo 225. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-226",
+      "Artículo 226. Inscripción."
     ]
   ],
   "habilitarlos": [
@@ -60547,6 +60889,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-62",
+      "Artículo 62. Repoblaciones piscícolas."
     ]
   ],
   "hacerla": [
@@ -61209,6 +61557,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificación de los proyectos."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-57",
+      "Artículo 57. Sustitución de las sanciones."
     ]
   ],
   "hablantes": [
@@ -61523,6 +61877,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Tipos de gravamen en la modalidad de Actos "
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hacerles": [
@@ -62023,6 +62383,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-88",
       "Artículo 88. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-46",
+      "Artículo 46. Revocación y caducidad."
     ]
   ],
   "habia": [
@@ -62505,6 +62871,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-40",
       "Artículo 40. Reducción de ratios en el segundo ciclo de"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-47",
+      "Artículo 47. Suspensión de licencias."
     ]
   ],
   "habitacional": [
@@ -63487,6 +63859,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-136",
       "Artículo 136. Revocación, oposición y cese del desampar"
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-2",
+      "Artículo 2. Reclasificación de suelos urbanos sin urban"
     ]
   ],
   "habitando": [
@@ -63937,6 +64315,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-19",
       "Artículo 19. Registro de la población estacional."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-99",
+      "Artículo 99. Notificaciones."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-24",
+      "Artículo 24. Información y requisitos en la venta."
     ]
   ],
   "hallazgo": [
@@ -64419,6 +64809,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-96",
+      "Artículo 96. Autorización para la realización de activi"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-97",
+      "Artículo 97. Responsabilidad en la dirección de las act"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-99",
+      "Artículo 99. Hallazgos arqueológicos casuales."
     ]
   ],
   "hablen": [
@@ -64605,6 +65013,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-52",
       "Artículo 52. Los servicios mínimos de los entes locales"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-44",
+      "Artículo 44. Zonas de adiestramiento de perros y aves d"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-32",
+      "Artículo 32. Especies amenazadas."
     ]
   ],
   "hallaba": [
@@ -64893,6 +65313,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-116",
       "Artículo 116. Presunción de vivienda protegida no habit"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-65",
+      "Artículo 65. Permutas para eliminación de parcelas encl"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Glosario."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-53",
+      "Artículo 53. Tipo de gravamen."
     ]
   ],
   "hac": [
@@ -65149,6 +65587,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-125",
       "Artículo 125. Destino."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-89",
+      "Artículo 89. Alojamientos compartidos."
     ]
   ],
   "hacerlos": [
@@ -65445,6 +65889,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-25",
+      "Artículo 25. Instrumentos de financiación."
     ]
   ],
   "habilitarla": [
@@ -66401,6 +66851,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de la competencia urbanística."
     ]
   ],
   "habersele": [
@@ -66771,6 +67227,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-15",
       "Artículo 15. Facultades de la administración."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-25",
+      "Artículo 25. Capacidad."
     ]
   ],
   "halar": [
@@ -67769,6 +68231,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-38",
+      "Artículo 38. Necesidad de título habilitante."
     ]
   ],
   "habilitadoras": [
@@ -67915,6 +68383,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "halladas": [
@@ -68325,6 +68799,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Tratamiento sanitario y esterilización."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-106",
+      "Artículo 106. Marco gallego de competencias digitales."
     ]
   ],
   "haciendolas": [

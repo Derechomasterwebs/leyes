@@ -3987,6 +3987,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Otros sujetos obligados."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
     ]
   ],
   "iguale": [
@@ -4387,6 +4393,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "iglesia": [
@@ -4965,6 +4977,48 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración de la Iglesia católica."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos asesores e consultivos."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-58",
+      "Artículo 58. Competencias específicas de autorización e"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-62",
+      "Artículo 62. Competencias específicas de autorización e"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-82",
+      "Artículo 82. Plan territorial integrado de los Caminos "
     ]
   ],
   "ignorancia": [
@@ -5093,6 +5147,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-16",
       "Artículo 16. Principios registrales y eficacia."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-89",
+      "Artículo 89. Circunstancias atenuantes."
     ]
   ],
   "igualitaria": [
@@ -5413,6 +5473,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-28",
       "Artículo 28. El principio de igualdad entre mujeres y h"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición."
     ]
   ],
   "igc": [
@@ -5709,6 +5775,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title12",
       "art-441",
       "Artículo 441. Casos especiales en la tramitación inicia"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-130",
+      "Artículo 130. Funciones."
     ]
   ],
   "ignorado": [
@@ -6231,6 +6303,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-23",
       "Artículo 23. Requisitos para la constitución."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-90",
+      "Artículo 90. Trámites previos a la investigación de la "
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento para la gestión de la biomas"
     ]
   ],
   "ignorarse": [
@@ -6355,6 +6439,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-51",
       "Artículo 51. Consejo Local de Comercio."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-21",
+      "Artículo 21. Mesa Local de Comercio."
     ]
   ],
   "igualen": [
@@ -7177,6 +7267,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title13",
       "art-14-2",
       "Artículo 14. Riesgo de incendio."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-37",
+      "Artículo 37. Cohetes y otras formas de fuego."
     ]
   ],
   "ignifugados": [
@@ -7185,6 +7281,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-14",
       "Art. 14."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-37",
+      "Artículo 37. Cohetes y otras formas de fuego."
     ]
   ],
   "ignifugas": [
@@ -8011,6 +8113,22 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-73",
       "Artículo 73. Instrumentos de gestión forestal sostenibl"
+    ]
+  ],
+  "igape": [
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-61",
+      "Artículo 61. Comité Técnico de Fondos de Recuperación."
+    ]
+  ],
+  "igvs": [
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-54",
+      "Artículo 54. Pago de las viviendas de promoción pública"
     ]
   ]
 };

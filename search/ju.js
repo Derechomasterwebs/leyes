@@ -24181,6 +24181,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del Reglamento de Juego del Bi"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-97",
+      "Artículo 97. Naturaleza y clasificación de las infracci"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-162",
+      "Artículo 162. Personas responsables."
     ]
   ],
   "jugada": [
@@ -30091,6 +30103,60 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones de terceros que consultan o a"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-98",
+      "Artículo 98. Adscripción por motivos de salud o rehabil"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-54",
+      "Artículo 54. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-64",
+      "Artículo 64. Revocación del reconocimiento de federacio"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-43",
+      "Artículo 43. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones incompatibles."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-12",
+      "Artículo 12. Extinción de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-18",
+      "Artículo 18. Vigencia."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-49",
+      "Artículo 49. Vigencia de las autorizaciones."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "justificado": [
@@ -31667,6 +31733,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-121",
       "Artículo 121. Fiscalización e intervención previa de pa"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-80",
+      "Artículo 80. Adaptación de la explotación de los contra"
     ]
   ],
   "juntas": [
@@ -33605,6 +33677,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-38",
       "Artículo 38. Calidad urbana y cohesión social."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-121",
+      "Artículo 121. Permiso por nacimiento para la madre biol"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-122",
+      "Artículo 122. Permiso por adopción, guarda con fines de"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-124",
+      "Artículo 124. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-124-bis",
+      "Artículo 124 bis. Permiso parental para el cuidado de h"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-29",
+      "Artículo 29. Contratación accesible a las pymes y empre"
     ]
   ],
   "jueza": [
@@ -34261,6 +34363,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-105",
+      "Artículo 105. Reglas comunes a los procedimientos."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-106",
+      "Artículo 106. Procedimiento abreviado."
     ]
   ],
   "justa": [
@@ -37847,6 +37961,54 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-141",
       "Artículo 141. Derecho a la información urbanística."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-29",
+      "Artículo 29. Requisitos."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-138",
+      "Artículo 138. Sujetos y contenido de la cesión de biene"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-144",
+      "Artículo 144. Resolución."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-150",
+      "Artículo 150. Denuncia."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-94",
+      "Artículo 94. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos para su titularidad."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-47",
+      "Artículo 47. Requisitos para desarrollar la actividad."
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
     ]
   ],
   "jueces": [
@@ -40517,6 +40679,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-148",
       "Artículo 148. Naturaleza y funciones de la inspección."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-57",
+      "Artículo 57. Facultades de la Administración deportiva "
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-40",
+      "Artículo 40. Régimen económico."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-55-bis",
+      "Artículo 55 bis. Procedimiento sancionador especial par"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-59",
+      "Artículo 59. Restricciones a los aprovechamientos piscí"
     ]
   ],
   "juvenil": [
@@ -46961,6 +47147,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-102",
       "Artículo 102. Anticipos de caja fija."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-54",
+      "Artículo 54. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-32",
+      "Artículo 32. Límites de sostenibilidad, calidad de vida"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-67",
+      "Artículo 67. Principios generales del procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-95",
+      "Artículo 95. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-9",
+      "Artículo 9. Capacitación para suscribir el informe de e"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones especiales para la declaración"
     ]
   ],
   "justificandose": [
@@ -47089,6 +47311,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-72",
       "Artículo 72. División y segregación de fincas de reempl"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-67",
+      "Artículo 67. Principios generales del procedimiento."
     ]
   ],
   "justificarlo": [
@@ -47235,6 +47463,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-41",
       "Artículo 41. El diseño de lotes."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title3",
+      "art-23",
+      "Artículo 23. Concepto y requisitos."
     ]
   ],
   "jurada": [
@@ -47651,6 +47885,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-16",
       "Artículo 16. Solvencia económica y financiera."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title4",
+      "art-40",
+      "Artículo 40. Inclusión en el Banco de Explotaciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-45",
+      "Artículo 45. Idioma en las relaciones con la administra"
     ]
   ],
   "justificante": [
@@ -50361,6 +50607,84 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-101",
       "Artículo 101. Efectos."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-99",
+      "Artículo 99. Redacción del proyecto técnico de ejecució"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-117",
+      "Artículo 117. Compromisos de la Administración autonómi"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Actividades exentas de declaración res"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-68",
+      "Artículo 68. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico de protección ordinaria."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-34",
+      "Artículo 34. Suelo rústico de especial protección."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-39",
+      "Artículo 39. Condiciones generales de las edificaciones"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-42",
+      "Artículo 42. Calidad de vida y cohesión social."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-63",
+      "Artículo 63. Planes básicos municipales."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-99",
+      "Artículo 99. Concepto y cálculo."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-35",
+      "Artículo 35. Convocatoria de concursos de derechos mine"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-20",
+      "Artículo 20. Vinculación de las determinaciones de los "
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-44",
+      "Artículo 44. Contenido de los proyectos de interés auto"
     ]
   ],
   "jurado": [
@@ -51131,6 +51455,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Especificidades de la contratación de proy"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-55",
+      "Artículo 55. Revisión de croquis de montes vecinales en"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Técnica de Precios y Valores."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-100",
+      "Artículo 100. Actuaciones de puesta en marcha del políg"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title1",
+      "art-11",
+      "Artículo 11. Jurado de Expropiación de Galicia."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-86",
+      "Artículo 86. Iniciación de expropiaciones por ministeri"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-118",
+      "Artículo 118. Tasación conjunta: tramitación, aprobació"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-125",
+      "Artículo 125. Proyecto de compensación."
     ]
   ],
   "justifica": [
@@ -52991,6 +53357,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-51",
       "Artículo 51. Definición y ámbito."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title5",
+      "art-54",
+      "Artículo 54. Acceso al empleo público de las personas c"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-115",
+      "Artículo 115. Permisos para la realización de tratamien"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-64",
+      "Artículo 64. Tasaciones periciales e informes técnicos."
     ]
   ],
   "justificadores": [
@@ -54633,6 +55017,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-38-ter",
       "Artículo 38 ter. Adopción de medidas preventivas en mat"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-85",
+      "Artículo 85. Reconocimiento de la responsabilidad."
     ]
   ],
   "juezas": [
@@ -55013,6 +55403,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-105",
+      "Artículo 105. Reglas comunes a los procedimientos."
     ]
   ],
   "juzgando": [
@@ -55455,6 +55851,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de la contratación pública."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-94",
+      "Artículo 94. Consultas tributarias."
     ]
   ],
   "juicios": [
@@ -56857,6 +57259,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-52",
       "Artículo 52. Profesorado emérito."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-82",
+      "Artículo 82. Régimen económico y tarifario de los servi"
     ]
   ],
   "jurista": [
@@ -57209,6 +57617,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title5",
+      "art-68",
+      "Artículo 68. Jubilación."
     ]
   ],
   "juntos": [
@@ -58183,6 +58597,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-88",
       "Artículo 88. Generaciones de crédito."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-26",
+      "Artículo 26. Naturaleza del bien o derecho adquirido."
     ]
   ],
   "juzguen": [
@@ -58599,6 +59025,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-126",
       "Artículo 126. Tramitación de la reclamación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-139",
+      "Artículo 139. Conductas constitutivas de ilícito penal."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-161",
+      "Artículo 161. Administración y gestión."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-222",
+      "Artículo 222. Procedimiento de investigación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-78",
+      "Artículo 78. Procedimiento de aprobación."
     ]
   ],
   "jurados": [
@@ -59051,6 +59501,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-15",
       "Artículo 15. Transparencia y publicidad de la contratac"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-97",
+      "Artículo 97. Naturaleza y clasificación de las infracci"
     ]
   ],
   "juan": [
@@ -59959,6 +60415,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-44",
       "Artículo 44. Pérdida de la categoría de espacio natural"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title4",
+      "art-31",
+      "Artículo 31. Dispensa de requisitos."
     ]
   ],
   "justipreciados": [
@@ -61033,6 +61495,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-149",
       "Artículo 149. Reparcelación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-104",
+      "Artículo 104. Objeto."
     ]
   ],
   "justipreciada": [
@@ -61113,6 +61581,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-217",
       "Artículo 217. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title6",
+      "art-134",
+      "Artículo 134. Destino del patrimonio público del suelo."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-23",
+      "Artículo 23. Pago en especie de los justiprecios exprop"
     ]
   ],
   "justificare": [
@@ -62653,6 +63133,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-132",
       "Artículo 132. Cooperativas junior."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
     ]
   ],
   "jurais": [
@@ -63275,6 +63761,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-25",
       "Artículo 25. Lotes."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-143",
+      "Artículo 143. Procedimiento de otorgamiento de licencia"
     ]
   ],
   "jurisconsultos": [

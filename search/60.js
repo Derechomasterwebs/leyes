@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["60"] = {
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
     ]
+  ],
+  "60u": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-33",
+      "Artículo 33. Tasa por expedición de licencias de caza y"
+    ]
   ]
 };

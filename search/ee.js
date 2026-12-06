@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuación de los organismos notificados en"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "eees": [

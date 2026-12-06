@@ -4105,6 +4105,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-41",
       "Artículo 41. Usos autorizables en la zona de servidumbr"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-44",
+      "Artículo 44. Usos autorizables en la zona de servidumbr"
     ]
   ],
   "isfg": [
@@ -5367,6 +5373,22 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducción excepcional y temporal del tipo d"
+    ]
+  ],
+  "isoamilicos": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "isobutanol": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ]
 };

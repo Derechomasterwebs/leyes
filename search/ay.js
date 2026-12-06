@@ -2983,6 +2983,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-47",
       "Artículo 47. Profesorado ayudante doctor."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-10",
+      "Artículo 10. Escalas y especialidades de los cuerpos de"
     ]
   ],
   "ayudar": [
@@ -3705,6 +3711,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-31",
       "Artículo 31. Deber de auxilio y colaboración."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de Interpretación."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-11",
+      "Artículo 11. Usos de la historia clínica."
     ]
   ],
   "ayuntamiento": [
@@ -5143,6 +5161,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "art-102",
       "Artículo 102. Cuerpos generales y especiales."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-41",
+      "Artículo 41. Cuerpos y escalas del personal funcionario"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-42",
+      "Artículo 42. Grupos de clasificación de los cuerpos y e"
     ]
   ],
   "ayudarse": [
@@ -5565,6 +5595,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-28",
       "Artículo 28. Acceso a la actividad escénica por parte d"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-159",
+      "Artículo 159. Infracciones de otras personas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones del Consejo de Gestión de la Tie"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas para la prevención, detección y tr"
     ]
   ],
   "ayude": [
@@ -6217,6 +6265,22 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "ayudaron": [
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
+    ]
+  ],
+  "ayudarlo": [
+    [
+      "BOE-A-2001-2353",
+      "title2",
+      "art-2",
+      "Artículo 2. Formulación y alcance del derecho a la info"
     ]
   ]
 };

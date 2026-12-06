@@ -4745,6 +4745,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-15",
       "Artículo 15. Suelo rústico."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-31",
+      "Artículo 31. Concepto y categorías."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title4",
+      "art-91",
+      "Artículo 91. Adaptación al ambiente y protección del pa"
     ]
   ],
   "hundido": [
@@ -4777,6 +4789,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-102",
       "Artículo 102. Medidas para garantizar la seguridad en l"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-102",
+      "Artículo 102. Definición."
     ]
   ],
   "hundidos": [
@@ -4959,6 +4977,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-95",
       "Artículo 95. Patrimonio arqueológico subacuático."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-102",
+      "Artículo 102. Definición."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
     ]
   ],
   "hubiere": [
@@ -10077,6 +10113,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-32",
       "Artículo 32. Energía y sostenibilidad ambiental y conec"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los establecimientos y serv"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos de los locales."
     ]
   ],
   "huida": [
@@ -10983,6 +11037,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-53",
       "Artículo 53. Régimen general y especialidades."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consello de la Xunta de Galicia."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-145",
+      "Artículo 145. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-147",
+      "Artículo 147. Derechos individuales de ejercicio colect"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-185",
+      "Artículo 185. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-53",
+      "Artículo 53. Limitación del derecho de huelga."
     ]
   ],
   "huespedes": [
@@ -11263,6 +11347,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-78",
       "Artículo 78. Muy graves."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-16",
+      "Artículo 16. La prevención en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-32",
+      "Artículo 32. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "humos": [
@@ -11517,6 +11625,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-76",
       "Artículo 76. Cambio de uso de locales a vivienda."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
     ]
   ],
   "humanitaria": [
@@ -12263,6 +12377,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-53",
       "Artículo 53. Cooperación al desarrollo y proyectos de a"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title2",
+      "art-5",
+      "Artículo 5. Especialidades en la tramitación de subvenc"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación de las actuaciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-130",
+      "Artículo 130. Licencias para la participación en proyec"
     ]
   ],
   "huelgas": [
@@ -12487,6 +12619,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-74",
       "Artículo 74. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-79",
+      "Artículo 79. Faltas muy graves."
     ]
   ],
   "humanitarias": [
@@ -13697,6 +13835,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-41",
       "Artículo 41. Infracciones administrativas respecto de l"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-29",
+      "Artículo 29. Autorizaciones especiales."
     ]
   ],
   "humanidades": [
@@ -13837,6 +13993,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-9",
       "Artículo 9. Universidades, institutos de investigación "
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "humanitarios": [
@@ -14363,6 +14525,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-29",
       "Artículo 29. Concesión directa."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-70",
+      "Artículo 70. Requisitos para la tramitación de subvenci"
     ]
   ],
   "humanidad": [
@@ -15343,6 +15511,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-37",
       "Artículo 37. Proyectos de absorción de emisiones."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title7",
+      "art-29",
+      "Artículo 29. Competencias de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title5",
+      "art-76",
+      "Artículo 76. Finalidad y objetivos de la planificación "
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y objetivos fundamentales en materia "
     ]
   ],
   "huerfanos": [
@@ -16829,6 +17021,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-52-bis",
       "Artículo 52 bis. Trámite ambiental."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huerfano": [
@@ -17849,6 +18047,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-28",
       "Artículo 28. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones especiales de la solicitud de "
     ]
   ],
   "hungria": [
@@ -19009,6 +19219,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-39",
       "Artículo 39. Campañas de información sobre el cambio cl"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-30",
+      "Artículo 30. Anotaciones de los asientos."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-5",
+      "Artículo 5. Desarrollo de indicadores cuantitativos."
     ]
   ],
   "hurtados": [
@@ -19171,6 +19393,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
     ]
   ],
   "humillante": [
@@ -19427,6 +19655,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-96",
+      "Artículo 96. Tecnologías y competitividad."
     ]
   ],
   "hueco": [
@@ -19755,6 +19989,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-18",
       "Artículo 18. Sacrificio y eutanasia de los animales."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
     ]
   ],
   "huron": [
@@ -19787,6 +20027,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
     ]
   ],
   "humedo": [
@@ -20189,6 +20435,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-32",
       "Artículo 32. Reservas ecológicas."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "humedal": [
@@ -20777,6 +21029,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "humanisticas": [
@@ -20963,6 +21221,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-50",
       "Artículo 50. Registro del Sistema Andaluz de Compensaci"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-23",
+      "Artículo 23. Suelo de núcleo rural."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-5",
+      "Artículo 5. Desarrollo de indicadores cuantitativos."
     ]
   ],
   "hurtada": [
@@ -21559,6 +21829,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-114",
       "Artículo 114. Causas de retirada."
+    ]
+  ],
+  "huir": [
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ]
 };

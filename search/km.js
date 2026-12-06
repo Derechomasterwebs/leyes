@@ -243,6 +243,12 @@ window.BOE_SEARCH_SHARDS["km"] = {
       "title3",
       "art-15",
       "Artículo 15. Zonas rurales periurbanas."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "kmy": [

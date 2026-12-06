@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Del servicio de transporte público del taxi"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-40",
+      "Artículo 40. Conservación y restauración de los fondos "
     ]
   ],
   "doce": [
@@ -8495,6 +8501,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-36",
+      "Artículo 36. Donaciones."
     ]
   ],
   "donaciones": [
@@ -15375,6 +15387,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-75",
       "Artículo 75. Conservación y restauración de los documen"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones de las oficinas de atención a la"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-71",
+      "Artículo 71. Identificación y firma electrónicas del pe"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-72",
+      "Artículo 72. Sistemas de identificación del personal em"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-73",
+      "Artículo 73. Sistemas de firma del personal empleado pú"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-74",
+      "Artículo 74. Tarjeta de acreditación personal."
     ]
   ],
   "doctorado": [
@@ -23421,6 +23463,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-32",
       "Artículo 32. Justificación de las subvenciones públicas"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-124",
+      "Artículo 124. Realización del embargo."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-52",
+      "Artículo 52. Accesos, parcelaciones y segregaciones."
     ]
   ],
   "domingos": [
@@ -23843,6 +23897,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-54",
       "Artículo 54. Jornadas y horarios."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-137",
+      "Artículo 137. Retribuciones complementarias."
     ]
   ],
   "domingo": [
@@ -24567,6 +24633,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-99",
+      "Artículo 99. Notificaciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-108",
+      "Artículo 108. Permisos por fallecimiento, accidente o e"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-131",
+      "Artículo 131. Licencia para supuestos de hospitalizació"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de los entes locales."
     ]
   ],
   "dotados": [
@@ -27695,6 +27785,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimiento de elaboración y aprobación "
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dolor": [
@@ -29555,6 +29651,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-23",
       "Artículo 23. Identificación, interpretación, señalizaci"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Naturaleza y competencias."
     ]
   ],
   "documentales": [
@@ -30555,6 +30657,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-39",
       "Artículo 39. Registro general de empresas audiovisuales"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title5",
+      "art-22",
+      "Artículo 22. Composición, funcionamiento y facultades."
     ]
   ],
   "dotarse": [
@@ -31199,6 +31307,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficina de Cambio Climático de Galicia."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-73",
+      "Artículo 73. Sistemas de firma del personal empleado pú"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-76",
+      "Artículo 76. Los/Las guardas de caza."
     ]
   ],
   "documentar": [
@@ -32005,6 +32125,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-238",
       "Artículo 238. Control."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-70",
+      "Artículo 70. Historia social única electrónica."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-15",
+      "Artículo 15. Pagos a las personas proveedoras."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-63",
+      "Artículo 63. Repercusión del canon."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracción tributaria por incumplir la obl"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracción tributaria por repercutir incor"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-74",
+      "Artículo 74. Infracción tributaria por repercutir incor"
     ]
   ],
   "domiciliado": [
@@ -33239,6 +33395,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Creación."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-38",
+      "Artículo 38. Supuestos especiales."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-114",
+      "Artículo 114. Plazos, forma y lugar de presentación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-33",
+      "Artículo 33. Contratación o reserva previa."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title5",
+      "art-63",
+      "Artículo 63. Autorización de las entidades de distribuc"
     ]
   ],
   "dolencia": [
@@ -34619,6 +34799,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-82",
       "Artículo 82. Concepto y condiciones para su aplicación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-33",
+      "Artículo 33. Contratación o reserva previa."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-46",
+      "Artículo 46. Competencias para su otorgamiento."
     ]
   ],
   "documentaran": [
@@ -35275,6 +35467,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-128",
       "Artículo 128. Informes de control financiero."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-134",
+      "Artículo 134. Documentación de las actuaciones inspecto"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title6",
+      "art-176",
+      "Artículo 176. Tramitación."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title6",
+      "art-180",
+      "Artículo 180. Tramitación."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title6",
+      "art-48",
+      "Artículo 48. De las actas."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-44",
+      "Artículo 44. La mediación."
     ]
   ],
   "doloso": [
@@ -37551,6 +37773,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-53",
       "Artículo 53. Documentación de la persona cazadora."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-12",
+      "Artículo 12. Obligaciones generales de las personas pro"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-80",
+      "Artículo 80. Condiciones del contrato de venta en subas"
     ]
   ],
   "dotar": [
@@ -39073,6 +39307,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-153",
       "Artículo 153. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-56",
+      "Artículo 56. Tasas por servicios de los Consejos Regula"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-15",
+      "Artículo 15. Pagos a las personas proveedoras."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-63",
+      "Artículo 63. Práctica de la toma de muestras."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-40",
+      "Artículo 40. Régimen económico."
     ]
   ],
   "documentada": [
@@ -39783,6 +40041,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-16",
+      "Artículo 16. Incoación del procedimiento de declaración"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-26",
+      "Artículo 26. Incoación del procedimiento de inclusión e"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-42",
+      "Artículo 42. Actuaciones autorizables según los niveles"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title8",
+      "art-132",
+      "Artículo 132. De las garantías en los controles y de su"
     ]
   ],
   "dolosa": [
@@ -40391,6 +40673,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones de los informantes."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-30",
+      "Artículo 30. Supuestos especiales de responsabilidad so"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title5",
+      "art-163",
+      "Artículo 163. Tramitación del procedimiento de inspecci"
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-231",
+      "Artículo 231. Responsabilidades."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-80",
+      "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-81",
+      "Artículo 81. Faltas leves."
     ]
   ],
   "dotandola": [
@@ -40787,6 +41111,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de conservación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-44",
+      "Artículo 44. Criterios de intervención en los bienes."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-94",
+      "Artículo 94. Consultas tributarias."
     ]
   ],
   "donativos": [
@@ -41733,6 +42069,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Tipos de gravamen en la modalidad de Actos "
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-135",
+      "Artículo 135. Actas de inspección: Contenido y lugar de"
     ]
   ],
   "dominante": [
@@ -44109,6 +44451,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title17",
       "art-256",
       "Artículo 256. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-32",
+      "Artículo 32. Disposiciones específicas en el ámbito del"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title6",
+      "art-83",
+      "Artículo 83. Normas sobre vertidos de aguas residuales "
     ]
   ],
   "domicilios": [
@@ -44897,6 +45257,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-46",
       "Artículo 46. Efectos."
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title2",
+      "art-5",
+      "Artículo 5. Especialidades en la tramitación de subvenc"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-105",
+      "Artículo 105. Carácter reservado de los datos con trasc"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-67",
+      "Artículo 67. Requisitos especiales."
     ]
   ],
   "doctrinal": [
@@ -47309,6 +47687,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-45",
       "Artículo 45. Iniciativa."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
     ]
   ],
   "dominada": [
@@ -47479,6 +47863,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-93",
       "Artículo 93. Aprovechamientos en masas consolidadas de "
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-23",
+      "Artículo 23. Contratación transparente y que fomente la"
     ]
   ],
   "doctorados": [
@@ -47541,6 +47931,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-36",
       "Artículo 36. Educación universitaria e investigación."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-95",
+      "Artículo 95. Innovación y tecnología en el medio rural "
     ]
   ],
   "doctores": [
@@ -48123,6 +48519,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-29",
       "Artículo 29. Acceso al Cuerpo."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title3",
+      "art-10",
+      "Artículo 10. Pérdida de la condición de miembro del Con"
     ]
   ],
   "domesticos": [
@@ -49141,6 +49543,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-96",
       "Artículo 96. Canon y garantía de urbanización."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-222",
+      "Artículo 222. Procedimiento de investigación."
     ]
   ],
   "donatario": [
@@ -50041,6 +50449,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-36",
+      "Artículo 36. Donaciones."
     ]
   ],
   "donataria": [
@@ -50617,6 +51031,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-32",
       "Artículo 32. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-114",
+      "Artículo 114. Plazos, forma y lugar de presentación."
     ]
   ],
   "dolencias": [
@@ -50933,6 +51353,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-52",
       "Artículo 52. Autopromotor."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-33",
+      "Artículo 33. Vinculación al fin."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-213",
+      "Artículo 213. Competencia para la defensa extrajudicial"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de la competencia urbanística."
     ]
   ],
   "documentes": [
@@ -50961,6 +51399,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-114",
+      "Artículo 114. Plazos, forma y lugar de presentación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-46",
+      "Artículo 46. Competencias para su otorgamiento."
     ]
   ],
   "documente": [
@@ -51299,6 +51749,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Tipo de gravamen en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-43",
+      "Artículo 43. Proyecto de intervención y memoria final d"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-73",
+      "Artículo 73. Concepto de los Caminos de Santiago."
     ]
   ],
   "dolosas": [
@@ -51613,6 +52075,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de museo y de colección museográ"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-5",
+      "Artículo 5. Museos."
     ]
   ],
   "domiciliarias": [
@@ -51711,6 +52179,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-126",
       "Artículo 126. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-54",
+      "Artículo 54. Concepto."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "domina": [
@@ -52893,6 +53373,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Preparador físico o preparadora física."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición y funciones."
     ]
   ],
   "domesticas": [
@@ -53303,6 +53789,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "donantes": [
@@ -54621,6 +55113,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-76",
+      "Artículo 76. Creación de unidades administrativas de ca"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-28",
+      "Artículo 28. Refinanciación de activos."
     ]
   ],
   "dor": [
@@ -55305,6 +55809,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-11",
       "Artículo 11. Ejecución de actuaciones compatibles con e"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title6",
+      "art-51",
+      "Artículo 51. Normas de aplicación directa para las inst"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title6",
+      "art-52",
+      "Artículo 52. Autorizaciones o permisos administrativos."
     ]
   ],
   "doctoradas": [
@@ -56031,6 +56547,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen aplicable a las actuaciones de tra"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title4",
+      "art-92",
+      "Artículo 92. Ordenación provisional en ámbitos sujetos "
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-42",
+      "Artículo 42. Calidad de vida y cohesión social."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-99",
+      "Artículo 99. Concepto y cálculo."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-105",
+      "Artículo 105. Contenido del instrumento de equidistribu"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación de los instrumentos de ordena"
     ]
   ],
   "dorado": [
@@ -56309,6 +56855,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-41",
       "Artículo 41. Promoción de la autonomía personal y la ac"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title7",
+      "art-70",
+      "Artículo 70. La distribución y dispensación de medicame"
     ]
   ],
   "docup": [
@@ -58505,6 +59063,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-44",
       "Artículo 44. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title4",
+      "art-58",
+      "Artículo 58. Dominio en los portales web."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title4",
+      "art-60",
+      "Artículo 60. Registro de nombres de dominio."
     ]
   ],
   "dorso": [
@@ -59295,6 +59865,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-39",
       "Artículo 39. Especialidades en el procedimiento de decl"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-83",
+      "Artículo 83. Disposición y funcionamiento del fondo de "
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-98",
+      "Artículo 98. Disposición y funcionamiento del fondo Rex"
     ]
   ],
   "donasen": [
@@ -59419,6 +60001,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de suelo urbanizable directam"
     ]
   ],
   "domiciliaciones": [
@@ -59847,6 +60435,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-43",
+      "Artículo 43. Parcelario."
     ]
   ],
   "donada": [
@@ -60551,6 +61145,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-25",
+      "Artículo 25. Instrumentos de financiación."
     ]
   ],
   "dorada": [
@@ -62709,6 +63309,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Unidades de vinculación."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title3",
+      "art-49",
+      "Artículo 49. Diario Oficial de Galicia."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title3",
+      "art-50",
+      "Artículo 50. Interoperabilidad en el ámbito jurídico."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title3",
+      "art-51",
+      "Artículo 51. Publicación."
     ]
   ],
   "dosimetrias": [
@@ -63557,6 +64175,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-61",
+      "Artículo 61. Deberes del/de la cazador/a."
     ]
   ],
   "doblar": [
@@ -63785,6 +64409,38 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección de los hábitats y otros element"
+    ]
+  ],
+  "donarla": [
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-36",
+      "Artículo 36. Donaciones."
+    ]
+  ],
+  "dolmenes": [
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-94",
+      "Artículo 94. Naturaleza y protección de los bienes arqu"
+    ]
+  ],
+  "domaio": [
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ]
+  ],
+  "documentase": [
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-33",
+      "Artículo 33. Contratación o reserva previa."
     ]
   ]
 };

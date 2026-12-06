@@ -673,6 +673,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title2",
       "art-3",
       "Artículo 3. Características generales."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-16",
+      "Artículo 16. Plazos."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-47",
+      "Artículo 47. Contenido mínimo de los estatutos."
     ]
   ],
   "dnsh": [

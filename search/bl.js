@@ -2531,6 +2531,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-8",
       "Artículo 8. Baremo para la valoración del desarrollo y "
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-8",
+      "Artículo 8. Procesos de estabilización de empleo tempor"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-9",
+      "Artículo 9. Proceso excepcional de estabilización de em"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
     ]
   ],
   "bloqueada": [
@@ -4929,6 +4947,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-65",
+      "Artículo 65. Armas."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "blandas": [
@@ -5035,6 +5071,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-33",
       "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "bloquearan": [
@@ -5173,6 +5215,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title9",
       "art-197",
       "Artículo 197. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-87",
+      "Artículo 87. Seguridad de la infraestructura digital."
     ]
   ],
   "blockchain": [

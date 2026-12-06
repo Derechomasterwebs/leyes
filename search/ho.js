@@ -685,6 +685,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-150",
       "Artículo 150. Criterios de formulación de la reparcelac"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-40",
+      "Artículo 40. Ámbitos afectados."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-46",
+      "Artículo 46. Concepto, declaración y contenido."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-48",
+      "Artículo 48. Efectos de la declaración de un área de in"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-82",
+      "Artículo 82. Fondo de cooperación para el apoyo a la fi"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-67",
+      "Artículo 67. Configuración digital de los procedimiento"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title8",
+      "art-121",
+      "Artículo 121. Comisión de Seguridad y Gobierno Electrón"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones en materia de coordinación."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias de la Comisión de Coordinació"
     ]
   ],
   "horizonte": [
@@ -1497,6 +1551,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-156",
       "Artículo 156. Criterios y reglas para la planificación "
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-7",
+      "Artículo 7. Clasificación."
     ]
   ],
   "homologaciones": [
@@ -1823,6 +1883,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title16",
       "art-250",
       "Artículo 250. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-12",
+      "Artículo 12. Hecho imponible."
     ]
   ],
   "homologacion": [
@@ -4433,6 +4499,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-16",
       "Artículo 16. Del dispositivo asistencial."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title2",
+      "art-7",
+      "Artículo 7. Supuestos especiales de entrega de medicame"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-57",
+      "Artículo 57. Servicios de farmacia hospitalaria propios"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-60",
+      "Artículo 60. Depósitos de medicamentos y productos sani"
     ]
   ],
   "hora": [
@@ -7759,6 +7849,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-128",
       "Artículo 128. Evaluación de la calidad."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-46",
+      "Artículo 46. Registros de personal y de puestos de trab"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title8",
+      "art-116",
+      "Artículo 116. Coordinación institucional."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto."
     ]
   ],
   "homogeneidad": [
@@ -9503,6 +9611,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. De la actividad y la práctica escénica del "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-89",
+      "Artículo 89. Concurso."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-34",
+      "Artículo 34. Tribunales de selección."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-49",
+      "Artículo 49. Comisiones de seguimiento del Fondo de Rec"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title7",
+      "art-60",
+      "Artículo 60. Comité técnico del Sistema voluntario de c"
     ]
   ],
   "homologado": [
@@ -17365,6 +17497,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-55",
       "Artículo 55. Intervención administrativa en protección "
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-106",
+      "Artículo 106. Reducciones y adaptaciones de la jornada "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-108",
+      "Artículo 108. Permisos por fallecimiento, accidente o e"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-113",
+      "Artículo 113. Permiso por nacimiento de hijos prematuro"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-131",
+      "Artículo 131. Licencia para supuestos de hospitalizació"
     ]
   ],
   "hospitalizados": [
@@ -17637,6 +17799,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-30",
       "Artículo 30. Autonomía del paciente menor de edad."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-106",
+      "Artículo 106. Reducciones y adaptaciones de la jornada "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-113",
+      "Artículo 113. Permiso por nacimiento de hijos prematuro"
     ]
   ],
   "hospitalaria": [
@@ -18631,6 +18805,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-102",
       "Artículo 102. Permiso por maternidad."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-121",
+      "Artículo 121. Permiso por nacimiento para la madre biol"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-124",
+      "Artículo 124. Permiso del progenitor diferente de la ma"
     ]
   ],
   "homogeneas": [
@@ -19485,6 +19671,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-73",
       "Artículo 73. Limitación de los créditos."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-43",
+      "Artículo 43. Procedimiento en la estimación indirecta."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-84",
+      "Artículo 84. Estudio de viabilidad."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-89",
+      "Artículo 89. Revisión del parcelario y estado de las pa"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-44",
+      "Artículo 44. División del suelo urbano y urbanizable."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-20",
+      "Artículo 20. Contratación eficiente y centralizada."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-28",
+      "Artículo 28. Incorporación de innovaciones tecnológicas"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-24",
+      "Artículo 24. Contenido de las Directrices de ordenación"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-29",
+      "Artículo 29. Objeto, ámbito y funciones de los planes t"
     ]
   ],
   "homogenea": [
@@ -20689,6 +20923,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-39",
       "Artículo 39. Funciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-12",
+      "Artículo 12. Personal laboral temporal que desempeñe pu"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-16",
+      "Artículo 16. Integración del personal laboral fijo de l"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-69",
+      "Artículo 69. Régimen de cofinanciación en los servicios"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de actuación."
     ]
   ],
   "hoteles": [
@@ -21135,6 +21393,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-26",
       "Artículo 26. Otros sistemas de gestión."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
     ]
   ],
   "hostales": [
@@ -21997,6 +22261,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-24",
       "Artículo 24. Medidas de prevención de envases y de gest"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos prioritarios de prevención."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-17",
+      "Artículo 17. La prevención en el ámbito de la hostelerí"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación en el ámbito de la hostelería y "
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title4",
+      "art-55",
+      "Artículo 55. Especialidades de los títulos municipales "
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "homofobia": [
@@ -22751,6 +23063,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-47",
       "Artículo 47. Unidad Municipal de Asesoramiento en Mater"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios específicos en materia de famili"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-35",
+      "Artículo 35. Ayudas para la mejora de las viviendas."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-107",
+      "Artículo 107. Atención a domicilio y acompañamiento par"
     ]
   ],
   "honorabilidad": [
@@ -24429,6 +24765,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-16",
       "Artículo 16. Del dispositivo asistencial."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-106",
+      "Artículo 106. Reducciones y adaptaciones de la jornada "
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title2",
+      "art-7",
+      "Artículo 7. Supuestos especiales de entrega de medicame"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-54",
+      "Artículo 54. Condiciones y requisitos."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-60",
+      "Artículo 60. Depósitos de medicamentos y productos sani"
     ]
   ],
   "honorables": [
@@ -28359,6 +28719,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-46",
       "Artículo 46. Actividades y fines."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-20",
+      "Artículo 20. Contratación eficiente y centralizada."
     ]
   ],
   "homologada": [
@@ -28649,6 +29015,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-16",
       "Artículo 16. Depósito de ADN y pruebas de identificació"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-41",
+      "Artículo 41. Límites de sostenibilidad."
     ]
   ],
   "hotelera": [
@@ -28929,6 +29301,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Laboreo del suelo y erosión."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-35",
+      "Artículo 35. Usos y actividades en suelo rústico."
     ]
   ],
   "homenaje": [
@@ -32383,6 +32761,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-75",
+      "Artículo 75. Contratos de gestión de servicios públicos"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-51",
+      "Artículo 51. Divulgación en materia de consumo."
     ]
   ],
   "honorifica": [
@@ -32559,6 +32955,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-36",
+      "Artículo 36. Beneficios de los deportistas de alto nive"
     ]
   ],
   "honradez": [
@@ -32711,6 +33113,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Función de prevención."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-73",
+      "Artículo 73. Principios de actuación."
     ]
   ],
   "horizontales": [
@@ -33205,6 +33613,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Características de la prestación del servic"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title1",
+      "art-4",
+      "Artículo 4. Simplificación y racionalización administra"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title1",
+      "art-6",
+      "Artículo 6. Habilitación de procedimientos administrati"
     ]
   ],
   "honorario": [
@@ -33515,6 +33935,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "hoc": [
@@ -34925,6 +35351,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-75",
       "Artículo 75. Aprovechamientos forestales de carácter tr"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
     ]
   ],
   "horticultura": [
@@ -36239,6 +36677,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-41",
+      "Artículo 41. Límites de sostenibilidad."
     ]
   ],
   "hormigon": [
@@ -36589,6 +37033,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
     ]
   ],
   "homopolar": [
@@ -37303,6 +37759,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-89",
+      "Artículo 89. Condiciones."
     ]
   ],
   "homofobico": [
@@ -37511,6 +37973,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-159",
+      "Artículo 159. Infracciones de otras personas."
     ]
   ],
   "hostiles": [
@@ -38123,6 +38591,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8",
       "Artículo 8. Función de evaluación."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y principios de actuación."
     ]
   ],
   "hollin": [
@@ -38689,6 +39163,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-39-bis",
       "Artículo 39 bis. Los servicios de intervención y asiste"
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-10",
+      "Artículo 10. Contenido de la historia clínica."
     ]
   ],
   "homonimas": [
@@ -38879,6 +39359,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-34",
       "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-38",
+      "Artículo 38. Sello para establecimientos amigables con "
     ]
   ],
   "hostilidad": [
@@ -39013,6 +39499,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-74",
       "Artículo 74. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-79",
+      "Artículo 79. Faltas muy graves."
     ]
   ],
   "hormona": [
@@ -39139,6 +39631,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "hongo": [
@@ -39231,6 +39729,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-17",
       "Artículo 17. Condiciones fitosanitarias de los material"
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title3",
+      "art-9",
+      "Artículo 9. Catálogos del paisaje."
     ]
   ],
   "homenajes": [
@@ -39529,6 +40033,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-62",
       "Artículo 62. Aprovechamientos forestales en montes priv"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "homologandolo": [
@@ -40107,6 +40617,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-10",
       "Artículo 10. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-41",
+      "Artículo 41. Límites de sostenibilidad."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-42",
+      "Artículo 42. Calidad de vida y cohesión social."
     ]
   ],
   "hormigonado": [
@@ -40567,6 +41089,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-235",
       "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-36",
+      "Artículo 36. Otros usos del fuego."
     ]
   ],
   "hoguera": [
@@ -41781,6 +42309,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Uniforme profesional."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title8",
+      "art-96",
+      "Artículo 96. Uniformidad."
     ]
   ],
   "holograma": [
@@ -42199,6 +42733,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-116",
       "Artículo 116. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "homocisteina": [
@@ -42355,6 +42895,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-49",
       "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-38",
+      "Artículo 38. Entornos de protección subsidiarios."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-92",
+      "Artículo 92. Hórreos, cruceiros y petos de ánimas."
     ]
   ],
   "honda": [

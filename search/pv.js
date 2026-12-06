@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title7",
       "art-24",
       "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "pvc": [
@@ -195,6 +201,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title5",
       "art-8-2",
       "Artículo 8. Equipos de protección individual."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
     ]
   ],
   "pvlref": [
@@ -341,6 +353,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title2",
       "art-28",
       "Artículo 28. Publicidad de los precios."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-26",
+      "Artículo 26. Información y marcado de precios en los es"
     ]
   ],
   "pvb": [

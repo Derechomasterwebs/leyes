@@ -300,5 +300,13 @@ window.BOE_SEARCH_SHARDS["23"] = {
       "articulo-septimo-modificacion-del-real-decreto-2392-2004-de-",
       "Artículo séptimo. Modificación del Real Decreto 2392/20"
     ]
+  ],
+  "232a04": [
+    [
+      "BOE-A-2022-9389",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación de las actuaciones."
+    ]
   ]
 };

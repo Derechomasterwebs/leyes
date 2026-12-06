@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "title4",
       "art-37",
       "Artículo 37. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-83-bis",
+      "Artículo 83 bis. Clases, competencia y ordenación."
     ]
   ],
   "windsurfing": [

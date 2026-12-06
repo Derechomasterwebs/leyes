@@ -6021,6 +6021,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-17",
       "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
     ]
   ],
   "laboratorios": [
@@ -8259,6 +8265,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-80",
       "Articulo 80. Métodos alternativos a la resolución de co"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-43",
+      "Artículo 43. El arbitraje."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "lactancia": [
@@ -9849,6 +9873,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "laborable": [
@@ -11559,6 +11589,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-16",
       "Artículo 16. Categorías de suelo rústico."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lagunas": [
@@ -12011,6 +12053,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-16",
       "Artículo 16. Categorías de suelo rústico."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones vinculadas con el turismo."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-30",
+      "Artículo 30. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-41",
+      "Artículo 41. Cotos de pesca."
     ]
   ],
   "laboratorio": [
@@ -13143,6 +13215,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-16",
       "Artículo 16. Adición de un apartado 11 al artículo 71 d"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lactantes": [
@@ -13447,6 +13531,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-68",
+      "Artículo 68. Dispositivos auxiliares prohibidos."
     ]
   ],
   "lana": [
@@ -14255,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-47",
       "Artículo 47. Unidad Municipal de Asesoramiento en Mater"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-37",
+      "Artículo 37. Cohetes y otras formas de fuego."
     ]
   ],
   "laterales": [
@@ -14515,6 +14611,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-63",
       "Artículo 63. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento para la gestión de la biomas"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "laicos": [
@@ -14675,6 +14789,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-27",
       "Artículo 27. Comunidades castellanas y leonesas en el e"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-23",
+      "Artículo 23. Suelo de núcleo rural."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "lamina": [
@@ -14893,6 +15019,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-37",
       "Artículo 37. Revisiones o modificaciones de los planes "
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "lateral": [
@@ -15369,6 +15501,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "laminados": [
@@ -16279,6 +16417,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-95",
       "Artículo 95. Procedimiento de desahucio administrativo "
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-51",
+      "Artículo 51. Condiciones de las autorizaciones y conces"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-82",
+      "Artículo 82. Procedimiento."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-85",
+      "Artículo 85. Competencia."
     ]
   ],
   "largas": [
@@ -16461,6 +16623,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-33",
       "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-66",
+      "Artículo 66. Armas prohibidas para el ejercicio de la c"
     ]
   ],
   "lados": [
@@ -16883,6 +17051,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title13",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-78",
+      "Artículo 78. Usos y actividades prohibidas en los Camin"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-82",
+      "Artículo 82. Plan territorial integrado de los Caminos "
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-42",
+      "Artículo 42. Definición."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-63",
+      "Artículo 63. Seguridad en las cacerías."
     ]
   ],
   "lapso": [
@@ -17285,6 +17489,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-142",
       "Artículo 142. Multas coercitivas y ejecución subsidiari"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-138",
+      "Artículo 138. Órdenes de ejecución, multas coercitivas "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-96",
+      "Artículo 96. Medios de ejecución forzosa."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-53-bis",
+      "Artículo 53 bis. Multas coercitivas y ejecución subsidi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-84",
+      "Artículo 84. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -18453,6 +18681,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-140",
+      "Artículo 140. Actuación directa o a través de una socie"
     ]
   ],
   "latentes": [
@@ -19319,6 +19553,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencias propias."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-74",
+      "Artículo 74. Naturaleza de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
     ]
   ],
   "lambert": [
@@ -20983,6 +21229,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-44",
       "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "laboratorial": [
@@ -21283,6 +21535,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-153",
+      "Artículo 153. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-61",
+      "Artículo 61. Tipificación de las infracciones."
     ]
   ],
   "laude": [
@@ -21783,6 +22047,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lanos": [
@@ -22097,6 +22367,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-74",
       "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
     ]
   ],
   "lavamanos": [
@@ -22959,6 +23235,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-19",
       "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-9",
+      "Artículo 9. Escalas y especialidades de los cuerpos de "
     ]
   ],
   "lavable": [
@@ -23059,6 +23347,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "lactico": [
@@ -23073,6 +23367,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "lacon": [
@@ -23565,6 +23865,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Modalidades de primera venta."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-17",
+      "Artículo 17. Periodos y días hábiles de pesca."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title6",
+      "art-65",
+      "Artículo 65. Pesca continental de carácter etnográfico."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "ladino": [
@@ -23757,6 +24081,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribución anual de la actividad de distri"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-30",
+      "Artículo 30. Contratación responsable."
     ]
   ],
   "laeq": [
@@ -23987,6 +24317,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title6",
+      "art-80",
+      "Artículo 80. Objeto y ámbito."
     ]
   ],
   "lancha": [
@@ -23995,6 +24337,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
     ]
   ],
   "lachar": [
@@ -24553,6 +24901,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title12",
       "art-119",
       "Artículo 119. Modalidades y técnicas de pesca."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-34",
+      "Artículo 34. Artes, medios y modalidades de pesca permi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
     ]
   ],
   "laxantes": [
@@ -24561,6 +24921,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title12",
       "art-116",
       "Artículo 116. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "lanzado": [
@@ -24791,6 +25157,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-13",
       "Artículo 13. Protocolo de exhumación y convenios."
+    ]
+  ],
+  "latinoamerica": [
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-4",
+      "Artículo 4. Patrimonio cultural de Galicia en el exteri"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title6",
+      "art-69",
+      "Artículo 69. Medidas específicas de salvaguarda."
+    ]
+  ],
+  "lampreas": [
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ]
+  ],
+  "lamparilla": [
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

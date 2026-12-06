@@ -8,5 +8,19 @@ window.BOE_SEARCH_SHARDS["jp"] = {
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
     ]
+  ],
+  "jpg": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-28",
+      "Artículo 28. Tasa por la expedición de productos de car"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-63",
+      "Artículo 63. Tasa por expedición de documentación, info"
+    ]
   ]
 };

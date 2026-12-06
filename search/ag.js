@@ -3073,6 +3073,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-28",
       "Artículo 28. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-88",
+      "Artículo 88. Ámbito electoral."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-54",
+      "Artículo 54. Oferta pública de arrendamiento de fincas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-55",
+      "Artículo 55. Arrendamiento pactado o de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title2",
+      "art-22",
+      "Artículo 22. Recursos contra actos de Aguas de Galicia."
     ]
   ],
   "agrupar": [
@@ -3609,6 +3633,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas extraordinarias en relación con la "
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-51",
+      "Artículo 51. Concepto."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-43",
+      "Artículo 43. Parcelario."
     ]
   ],
   "agente": [
@@ -6557,6 +6593,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-219",
       "Artículo 219. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-91",
+      "Artículo 91. Imposición de las sanciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title7",
+      "art-87",
+      "Artículo 87. Criterios para la determinación y graduaci"
     ]
   ],
   "agencias": [
@@ -8471,6 +8519,426 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-111",
       "Artículo 111. Mantenimiento y restauración del carácter"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-6",
+      "Artículo 6. Naturaleza de la Agencia Gallega de Desarro"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Gallega de Desar"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición y estructura del Consejo de Ges"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones del Consejo de Gestión de la Tie"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Técnica de Precios y Valores."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-16",
+      "Artículo 16. Agrupaciones de gestión conjunta."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-17",
+      "Artículo 17. Entidades colaboradoras de la Agencia Gall"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-20",
+      "Artículo 20. Revisión geométrica y topográfica de finca"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-24",
+      "Artículo 24. Mapa de usos agroforestales de Galicia."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenidos del Catálogo de suelos agropecu"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-27",
+      "Artículo 27. Elaboración del Catálogo de suelos agropec"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-28",
+      "Artículo 28. Aprobación del Catálogo de suelos agropecu"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-30",
+      "Artículo 30. Modificación del Catálogo de suelos agrope"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-31",
+      "Artículo 31. Catálogos parciales de suelos agropecuario"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-33",
+      "Artículo 33. Publicidad de los instrumentos de identifi"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title4",
+      "art-38",
+      "Artículo 38. Fomento del acceso a la tierra."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title4",
+      "art-40",
+      "Artículo 40. Inclusión en el Banco de Explotaciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-44",
+      "Artículo 44. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-49",
+      "Artículo 49. Superficie mínima de las fincas, incorpora"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-50",
+      "Artículo 50. Limitaciones a la incorporación."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-54",
+      "Artículo 54. Oferta pública de arrendamiento de fincas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-59",
+      "Artículo 59. Enajenación a título oneroso."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-60",
+      "Artículo 60. Cesión temporal gratuita."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-61",
+      "Artículo 61. Cesión gratuita con transmisión de la prop"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-62",
+      "Artículo 62. Permutas de fincas agroforestales de espec"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-67",
+      "Artículo 67. Objeto de los polígonos agroforestales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-68",
+      "Artículo 68. Caracteres generales de desarrollo de los "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-69",
+      "Artículo 69. Polígonos agroforestales de iniciativa púb"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-70",
+      "Artículo 70. Zonas preferentes para los polígonos de in"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-71",
+      "Artículo 71. Polígonos agroforestales de iniciativa pri"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-73",
+      "Artículo 73. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-78",
+      "Artículo 78. Gestión de las parcelas incluidas en el ám"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-79",
+      "Artículo 79. Principios generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-83",
+      "Artículo 83. Inicio del procedimiento de aprobación par"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-84",
+      "Artículo 84. Estudio de viabilidad."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-85",
+      "Artículo 85. Declaración de utilidad pública e interés "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-86",
+      "Artículo 86. Redacción del proyecto básico de polígono "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-87",
+      "Artículo 87. Exclusiones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-88",
+      "Artículo 88. Tramitación ambiental."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-90",
+      "Artículo 90. Trámites previos a la investigación de la "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-90-bis",
+      "Artículo 90 bis. Supuesto especial de trámites previos "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-91",
+      "Artículo 91. Exposición pública de las actuaciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-93",
+      "Artículo 93. Reestructuración de la propiedad de polígo"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-94",
+      "Artículo 94. Aprobación del proyecto básico."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-95",
+      "Artículo 95. Pliegos de condiciones y criterios de eval"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-96",
+      "Artículo 96. Aprobación del polígono agroforestal."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-97",
+      "Artículo 97. Procedimiento de concurrencia de las propu"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-99",
+      "Artículo 99. Redacción del proyecto técnico de ejecució"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-100",
+      "Artículo 100. Actuaciones de puesta en marcha del políg"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-101",
+      "Artículo 101. Finalización del polígono agroforestal."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-102",
+      "Artículo 102. Procedimiento de aprobación de los polígo"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-103",
+      "Artículo 103. Inicio del procedimiento de aprobación pa"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-104",
+      "Artículo 104. Informe de viabilidad."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-105",
+      "Artículo 105. Declaración de utilidad pública e interés"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-106",
+      "Artículo 106. Redacción del proyecto de polígono agrofo"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-107",
+      "Artículo 107. Exposición pública de las actuaciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-109",
+      "Artículo 109. Aprobación del proyecto de polígono agrof"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-111",
+      "Artículo 111. Solicitud de declaración de aldeas modelo"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-112",
+      "Artículo 112. Declaración de utilidad pública e interés"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title8",
+      "art-126",
+      "Artículo 126. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title8",
+      "art-129",
+      "Artículo 129. Medidas financieras de incentivo a la rec"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-134",
+      "Artículo 134. Objeto de las inspecciones de fincas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-135",
+      "Artículo 135. Contenido de las inspecciones de fincas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-139",
+      "Artículo 139. Infracciones."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-48",
+      "Artículo 48. Aportaciones privadas al Fondo de Recupera"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-91",
+      "Artículo 91. Impulso de las actividades agroforestales."
     ]
   ],
   "agricolas": [
@@ -9849,6 +10317,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-41",
       "Artículo 41. Reducción de ratios por agrupamientos de a"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-21",
+      "Artículo 21. Tecores de carácter local."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Negocios patrimoniales de enajenación "
     ]
   ],
   "agroalimentaria": [
@@ -11047,6 +11527,84 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-23",
       "Artículo 23. Derechos en suelo rústico."
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title1",
+      "art-5",
+      "Artículo 5. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-49",
+      "Artículo 49. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-51",
+      "Artículo 51. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Consejería del Medio Rur"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenidos del Catálogo de suelos agropecu"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-31",
+      "Artículo 31. Catálogos parciales de suelos agropecuario"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-32",
+      "Artículo 32. Coordinación con los instrumentos de orden"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-59",
+      "Artículo 59. Enajenación a título oneroso."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-70",
+      "Artículo 70. Zonas preferentes para los polígonos de in"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-34",
+      "Artículo 34. Suelo rústico de especial protección."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agregados": [
@@ -11715,6 +12273,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Tipos de instrumentos."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-50",
+      "Artículo 50. Limitaciones a la incorporación."
     ]
   ],
   "agroalimentario": [
@@ -12545,6 +13109,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-63",
       "Artículo 63. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "agrario": [
@@ -17219,6 +17789,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Medidas extraordinarias en materia de selec"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title5",
+      "art-49",
+      "Artículo 49. Principios generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-59",
+      "Artículo 59. Enajenación a título oneroso."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas de agilización procedimental."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title6",
+      "art-46",
+      "Artículo 46. Inspección de minas."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios y objetivos de la contratación "
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-32",
+      "Artículo 32. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-87",
+      "Artículo 87. Procedimiento."
     ]
   ],
   "agrupen": [
@@ -17947,6 +18565,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-29",
       "Artículo 29. Federaciones de las comunidades castellana"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-94",
+      "Artículo 94. Consultas tributarias."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento para la gestión de la biomas"
     ]
   ],
   "agoten": [
@@ -21937,6 +22573,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-64",
       "Artículo 64. Entrega y recepción de las obras."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-90",
+      "Artículo 90. Trámites previos a la investigación de la "
     ]
   ],
   "agrupadas": [
@@ -22701,6 +23349,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-20",
       "Artículo 20. Planes de acción local por el clima."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-93",
+      "Artículo 93. Reestructuración de la propiedad de polígo"
     ]
   ],
   "agregada": [
@@ -24557,6 +25211,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-214",
       "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-54",
+      "Artículo 54. Especificidades de la declaración de ruina"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-137",
+      "Artículo 137. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-80",
+      "Artículo 80. Medidas provisionales."
     ]
   ],
   "agrupados": [
@@ -25719,6 +26391,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-21",
       "Artículo 21. Transferencia e intercambio del conocimien"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title3",
+      "art-24",
+      "Artículo 24. Adquisición y pérdida de la condición de p"
     ]
   ],
   "agregadas": [
@@ -26377,6 +27055,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Agilización de procedimientos administrativ"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de agilización de los procesos sele"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-74",
+      "Artículo 74. Deberes y código de conducta."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas de agilización procedimental."
     ]
   ],
   "agrupa": [
@@ -26631,6 +27333,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-40",
+      "Artículo 40. Cuerpos y escalas."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-41",
+      "Artículo 41. Cuerpos y escalas del personal funcionario"
     ]
   ],
   "agenda": [
@@ -28695,6 +29409,138 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title1",
+      "art-5",
+      "Artículo 5. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones del Consejo de Gestión de la Tie"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Técnica de Precios y Valores."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-17",
+      "Artículo 17. Entidades colaboradoras de la Agencia Gall"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenidos del Catálogo de suelos agropecu"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-27",
+      "Artículo 27. Elaboración del Catálogo de suelos agropec"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-28",
+      "Artículo 28. Aprobación del Catálogo de suelos agropecu"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-30",
+      "Artículo 30. Modificación del Catálogo de suelos agrope"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-31",
+      "Artículo 31. Catálogos parciales de suelos agropecuario"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-32",
+      "Artículo 32. Coordinación con los instrumentos de orden"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-44",
+      "Artículo 44. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-47",
+      "Artículo 47. Incorporación a solicitud de la persona ti"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-50",
+      "Artículo 50. Limitaciones a la incorporación."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-62",
+      "Artículo 62. Permutas de fincas agroforestales de espec"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-70",
+      "Artículo 70. Zonas preferentes para los polígonos de in"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-74",
+      "Artículo 74. Objeto de las agrupaciones de gestión conj"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-84",
+      "Artículo 84. Estudio de viabilidad."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-139",
+      "Artículo 139. Infracciones."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-7",
+      "Artículo 7. Proyectos comprendidos en este título."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-45",
+      "Artículo 45. Recuperación integral del territorio afect"
     ]
   ],
   "agraria": [
@@ -31411,6 +32257,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-59",
       "Artículo 59. Calidad de los espacios de atención."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-74-bis",
+      "Artículo 74 bis. Procedimiento extraordinario de adjudi"
     ]
   ],
   "agresiones": [
@@ -31959,6 +32811,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-15",
+      "Artículo 15. Conductas gravemente perjudiciales para la"
     ]
   ],
   "agotaren": [
@@ -33003,6 +33861,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-56",
       "Artículo 56. Agentes de la autoridad."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-185",
+      "Artículo 185. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-159",
+      "Artículo 159. Infracciones de otras personas."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones incompatibles."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y deberes del alumnado."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-13",
+      "Artículo 13. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-16",
+      "Artículo 16. Conductas leves contrarias a la convivenci"
     ]
   ],
   "agrupado": [
@@ -33131,6 +34025,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-249",
       "Artículo 249. Agrupaciones de personal con sede adminis"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "agotados": [
@@ -33379,6 +34279,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-19",
       "Artículo 19. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-154",
+      "Artículo 154. Pactos y acuerdos."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-92",
+      "Artículo 92. El expediente sancionador y su caducidad."
     ]
   ],
   "agregarla": [
@@ -34089,6 +35001,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-84",
       "Artículo 84. Determinación de la cuota tributaria para "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenidos del Catálogo de suelos agropecu"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-43",
+      "Artículo 43. Parcelario."
     ]
   ],
   "agravar": [
@@ -34355,6 +35279,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-48",
       "Artículo 48. Actuaciones en salud laboral."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-142",
+      "Artículo 142. Criterios de gradaciones de las sanciones"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title1",
+      "art-12",
+      "Artículo 12. Igualdad digital."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-52",
+      "Artículo 52. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title7",
+      "art-87",
+      "Artículo 87. Criterios para la determinación y graduaci"
     ]
   ],
   "agilizar": [
@@ -35119,6 +36067,72 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas relativas a las ayudas para el alqu"
+    ],
+    [
+      "BOE-A-2021-11616",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen especial de concesión de subvencion"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de agilización de los procesos sele"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-7",
+      "Artículo 7. Puntos de atención al emprendedor."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-43",
+      "Artículo 43. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-75",
+      "Artículo 75. Especialidades en materia de gestión de pe"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title6",
+      "art-82-bis",
+      "Artículo 82 bis. Incorporación de los ayuntamientos emp"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title4",
+      "art-68",
+      "Artículo 68. Funciones de las oficinas de rehabilitació"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title4",
+      "art-74",
+      "Artículo 74. Atribuciones de funciones a los centros de"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-67",
+      "Artículo 67. Configuración digital de los procedimiento"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación."
     ]
   ],
   "agregaciones": [
@@ -35235,6 +36249,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-56",
+      "Artículo 56. Contenido del plan especial de protección."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-57",
+      "Artículo 57. Régimen transitorio en tanto no se apruebe"
     ]
   ],
   "agil": [
@@ -35861,6 +36887,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Cartera de servicios de salud pública."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de agilización de los procesos sele"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title9",
+      "art-111",
+      "Artículo 111. Definición y funciones de los museos."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title6",
+      "art-84",
+      "Artículo 84. Consideración de la iniciativa gallega de "
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-75",
+      "Artículo 75. Formación para el empleo."
     ]
   ],
   "agotamiento": [
@@ -38219,6 +39287,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Acceso a la información territorial y urban"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-153",
+      "Artículo 153. Órgano competente."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-94",
+      "Artículo 94. Resoluciones."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-35-quinquies",
+      "Artículo 35 quinquies. Régimen de funcionamiento."
     ]
   ],
   "agruparan": [
@@ -38455,6 +39541,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-51-ter",
       "Artículo 51 ter. El Sistema autonómico de integridad in"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title10",
+      "art-203",
+      "Artículo 203. Clasificación del personal funcionario de"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-93",
+      "Artículo 93. Reestructuración de la propiedad de polígo"
     ]
   ],
   "agilizara": [
@@ -38877,6 +39975,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-47",
       "Artículo 47. Agravación de la calificación."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-113",
+      "Artículo 113. Caducidad del procedimiento."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-48",
+      "Artículo 48. Extinción, remate, vigilancia, investigaci"
     ]
   ],
   "agotar": [
@@ -40881,6 +41991,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-99",
       "Artículo 99. Balance final."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-105",
+      "Artículo 105. Carácter reservado de los datos con trasc"
     ]
   ],
   "agregue": [
@@ -41447,6 +42563,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-19",
       "Artículo 19. Planes municipales de vivienda y suelo."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-48",
+      "Artículo 48. Otorgamiento de autorizaciones."
     ]
   ],
   "agilizarlos": [
@@ -41789,6 +42911,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-26",
       "Artículo 26. Zonas rurales periurbanas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title4",
+      "art-34",
+      "Artículo 34. Servicio público de intermediación para la"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-93",
+      "Artículo 93. Reestructuración de la propiedad de polígo"
     ]
   ],
   "agronomicas": [
@@ -41947,6 +43081,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenidos del Catálogo de suelos agropecu"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-47",
+      "Artículo 47. Incorporación a solicitud de la persona ti"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-84",
+      "Artículo 84. Estudio de viabilidad."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-99",
+      "Artículo 99. Redacción del proyecto técnico de ejecució"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-117",
+      "Artículo 117. Compromisos de la Administración autonómi"
     ]
   ],
   "agronomica": [
@@ -42087,6 +43257,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-25",
       "Artículo 25. Criterios para la tipificación de las zona"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-50",
+      "Artículo 50. Limitaciones a la incorporación."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-79",
+      "Artículo 79. Principios generales."
     ]
   ],
   "agrupadoras": [
@@ -43063,6 +44251,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-23",
       "Artículo 23. Derechos en suelo rústico."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-118",
+      "Artículo 118. Concepto y objeto de los planes de dinami"
     ]
   ],
   "agrifish": [
@@ -43415,6 +44609,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-126",
       "Artículo 126. El Jurado de Expropiación de Navarra."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-110",
+      "Artículo 110. Juntas electorales federativas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-44",
+      "Artículo 44. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-96",
+      "Artículo 96. Aprobación del polígono agroforestal."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-97",
+      "Artículo 97. Procedimiento de concurrencia de las propu"
     ]
   ],
   "agotasen": [
@@ -43631,6 +44849,378 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-32",
       "Artículo 32. Integración de la información forestal y a"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Consejería del Medio Rur"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Gallega de Desar"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición y estructura del Consejo de Ges"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones del Consejo de Gestión de la Tie"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Técnica de Precios y Valores."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-14",
+      "Artículo 14. Banco de Tierras de Galicia."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-15",
+      "Artículo 15. Banco de Explotaciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-16",
+      "Artículo 16. Agrupaciones de gestión conjunta."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-17",
+      "Artículo 17. Entidades colaboradoras de la Agencia Gall"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-22",
+      "Artículo 22. El Sistema de información de tierras de Ga"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-24",
+      "Artículo 24. Mapa de usos agroforestales de Galicia."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenidos del Catálogo de suelos agropecu"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-27",
+      "Artículo 27. Elaboración del Catálogo de suelos agropec"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-29",
+      "Artículo 29. Informe bianual en relación con el mapa y "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-31",
+      "Artículo 31. Catálogos parciales de suelos agropecuario"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-32",
+      "Artículo 32. Coordinación con los instrumentos de orden"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title4",
+      "art-36",
+      "Artículo 36. Bienes incorporados al Banco de Tierras de"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title4",
+      "art-37",
+      "Artículo 37. Destino de los bienes incorporados al Banc"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title4",
+      "art-38",
+      "Artículo 38. Fomento del acceso a la tierra."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title4",
+      "art-40",
+      "Artículo 40. Inclusión en el Banco de Explotaciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-46",
+      "Artículo 46. Incorporación de oficio."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-48",
+      "Artículo 48. Revisión previa de las fincas que pretenda"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-49",
+      "Artículo 49. Superficie mínima de las fincas, incorpora"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-55",
+      "Artículo 55. Arrendamiento pactado o de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido y forma del contrato de arrendam"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-62",
+      "Artículo 62. Permutas de fincas agroforestales de espec"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-66",
+      "Artículo 66. Medidas de fomento de las permutas de espe"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-67",
+      "Artículo 67. Objeto de los polígonos agroforestales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-68",
+      "Artículo 68. Caracteres generales de desarrollo de los "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-69",
+      "Artículo 69. Polígonos agroforestales de iniciativa púb"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-70",
+      "Artículo 70. Zonas preferentes para los polígonos de in"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-71",
+      "Artículo 71. Polígonos agroforestales de iniciativa pri"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-72",
+      "Artículo 72. Registro de Polígonos Agroforestales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-73",
+      "Artículo 73. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-74",
+      "Artículo 74. Objeto de las agrupaciones de gestión conj"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-76",
+      "Artículo 76. Reconocimiento de las agrupaciones agrogan"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-77",
+      "Artículo 77. Registro de Agrupaciones Agroforestales de"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-78",
+      "Artículo 78. Gestión de las parcelas incluidas en el ám"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-83",
+      "Artículo 83. Inicio del procedimiento de aprobación par"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-85",
+      "Artículo 85. Declaración de utilidad pública e interés "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-87",
+      "Artículo 87. Exclusiones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-92",
+      "Artículo 92. Compromisos de adhesión."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-93",
+      "Artículo 93. Reestructuración de la propiedad de polígo"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-95",
+      "Artículo 95. Pliegos de condiciones y criterios de eval"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-97",
+      "Artículo 97. Procedimiento de concurrencia de las propu"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-98",
+      "Artículo 98. Control del acaparamiento."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-99",
+      "Artículo 99. Redacción del proyecto técnico de ejecució"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-103",
+      "Artículo 103. Inicio del procedimiento de aprobación pa"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-107",
+      "Artículo 107. Exposición pública de las actuaciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title8",
+      "art-126",
+      "Artículo 126. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title8",
+      "art-128",
+      "Artículo 128. Interlocución con el Estado en el ámbito "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title8",
+      "art-130",
+      "Artículo 130. Contratos temporales de gestión pública."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-23",
+      "Artículo 23. Informes sectoriales emitidos por los órga"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-35",
+      "Artículo 35. Objeto, ámbito y funciones de los planes s"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-45",
+      "Artículo 45. Recuperación integral del territorio afect"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-91",
+      "Artículo 91. Impulso de las actividades agroforestales."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-92",
+      "Artículo 92. Sostenibilidad de las actividades agrofore"
     ]
   ],
   "agendas": [
@@ -44639,6 +46229,60 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-117",
       "Artículo 117. Sanciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-134",
+      "Artículo 134. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-99",
+      "Artículo 99. Principio de proporcionalidad."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-100",
+      "Artículo 100. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-161",
+      "Artículo 161. Reglas para determinar la cuantía de las "
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title4",
+      "art-108",
+      "Artículo 108. Multas y graduación."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-87",
+      "Artículo 87. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-88",
+      "Artículo 88. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-91",
+      "Artículo 91. Imposición de las sanciones."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-67",
+      "Artículo 67. Gradación."
     ]
   ],
   "agonistas": [
@@ -44901,6 +46545,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title4",
+      "art-38",
+      "Artículo 38. Fomento del acceso a la tierra."
     ]
   ],
   "agregara": [
@@ -45289,6 +46939,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77",
+      "Artículo 77. Uso de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones de rehabilitación edificatoria"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-36",
+      "Artículo 36. Áreas industriales."
     ]
   ],
   "agotando": [
@@ -45503,6 +47183,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-49",
       "Artículo 49. Participación local en instalaciones de ge"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-15",
+      "Artículo 15. Vigencia."
     ]
   ],
   "agotase": [
@@ -45585,6 +47271,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-104",
       "Artículo 104. Limitaciones a las licencias de parcelaci"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-150",
+      "Artículo 150. Régimen de parcelaciones y divisiones de "
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "agroindustriales": [
@@ -45953,6 +47651,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-220",
       "Artículo 220. Circunstancias agravantes, atenuantes o e"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-134",
+      "Artículo 134. Graduación de las sanciones."
     ]
   ],
   "aguilas": [
@@ -46359,6 +48063,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-51",
+      "Artículo 51. Tasa por la gestión técnico-facultativa de"
     ]
   ],
   "aguantarse": [
@@ -46691,6 +48401,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-35",
       "Artículo 35. Consejo Asesor de Bienestar Social del Pri"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-62",
+      "Artículo 62. Declaración de núcleo rural en estado de a"
     ]
   ],
   "agravara": [
@@ -46815,6 +48531,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-44",
+      "Artículo 44. Criterios de intervención en los bienes."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-97",
+      "Artículo 97. Naturaleza y clasificación de las infracci"
     ]
   ],
   "agresividad": [
@@ -47169,6 +48897,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "agravados": [
@@ -47631,6 +49365,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-68",
       "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenidos del Catálogo de suelos agropecu"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-32",
+      "Artículo 32. Coordinación con los instrumentos de orden"
     ]
   ],
   "agresivas": [
@@ -47741,6 +49493,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-95",
+      "Artículo 95. Clases de actividades arqueológicas."
     ]
   ],
   "aglutine": [
@@ -47821,6 +49585,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-63",
       "Artículo 63. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición y estructura del Consejo de Ges"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-16",
+      "Artículo 16. Agrupaciones de gestión conjunta."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-73",
+      "Artículo 73. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-75",
+      "Artículo 75. Requisitos de las agrupaciones agroganader"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-76",
+      "Artículo 76. Reconocimiento de las agrupaciones agrogan"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-113",
+      "Artículo 113. Proyecto de ordenación productiva."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title8",
+      "art-128",
+      "Artículo 128. Interlocución con el Estado en el ámbito "
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21",
+      "Artículo 21. Redes secundarias de fajas de gestión de b"
     ]
   ],
   "agradables": [
@@ -47993,6 +49805,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-153",
+      "Artículo 153. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "aglutinarse": [
@@ -48819,6 +50643,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-156",
       "Artículo 156. Principios generales."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-95",
+      "Artículo 95. Innovación y tecnología en el medio rural "
     ]
   ],
   "agudo": [
@@ -49419,6 +51249,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-64",
+      "Artículo 64. Promoción de sistemas de valorización inte"
     ]
   ],
   "agroenergeticos": [
@@ -49567,6 +51415,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-12",
       "Artículo 12. Programa de control de calidad de las etap"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-28",
+      "Artículo 28. Refinanciación de activos."
     ]
   ],
   "agronomo": [
@@ -49635,6 +51489,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "agronomos": [
@@ -49899,6 +51759,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
     ]
   ],
   "agilmente": [
@@ -49951,6 +51817,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-66-bis",
       "Artículo 66 bis. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-74",
+      "Artículo 74. Objeto de las agrupaciones de gestión conj"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-75",
+      "Artículo 75. Requisitos de las agrupaciones agroganader"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title8",
+      "art-126",
+      "Artículo 126. Medidas de fomento."
     ]
   ],
   "agarrotamiento": [
@@ -50427,6 +52317,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-55",
       "Artículo 55. Planes Especiales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-47",
+      "Artículo 47. Incorporación a solicitud de la persona ti"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-75",
+      "Artículo 75. Requisitos de las agrupaciones agroganader"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-76",
+      "Artículo 76. Reconocimiento de las agrupaciones agrogan"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title8",
+      "art-128",
+      "Artículo 128. Interlocución con el Estado en el ámbito "
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-45",
+      "Artículo 45. Recuperación integral del territorio afect"
     ]
   ],
   "aga166": [
@@ -50597,6 +52529,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-70",
       "Artículo 70. Apoyo a las producciones locales y el cons"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-122",
+      "Artículo 122. Espacios agrarios de experimentación."
     ]
   ],
   "aglutinante": [
@@ -50821,6 +52759,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-187",
       "Artículo 187. Tarifas."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-27",
+      "Artículo 27. Oferta, promoción y publicidad."
     ]
   ],
   "aglutinadora": [
@@ -50935,6 +52879,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "agravios": [
@@ -51199,6 +53149,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-54",
       "Artículo 54. Oferta, promoción y comunicación comercial"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-49",
+      "Artículo 49. Condiciones."
     ]
   ],
   "aguardos": [
@@ -51647,6 +53603,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-23",
       "Artículo 23. Atención psicológica."
+    ]
+  ],
+  "aguino": [
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ]
+  ],
+  "agader": [
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-123",
+      "Artículo 123. Declaración y ámbito espacial de los espa"
+    ]
+  ],
+  "agravasen": [
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

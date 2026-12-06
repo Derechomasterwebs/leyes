@@ -12245,6 +12245,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-57",
       "Artículo 57. Certificación forestal."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title7",
+      "art-57",
+      "Artículo 57. Sistema voluntario de créditos de carbono "
     ]
   ],
   "vayan": [
@@ -15151,6 +15157,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-168",
       "Artículo 168. Expedición de certificaciones."
+    ],
+    [
+      "BOE-A-1989-2954",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title5",
+      "art-56",
+      "Artículo 56. Clases de sistemas selectivos."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-160",
+      "Artículo 160. Toma de posesión y tratamiento de los bie"
     ]
   ],
   "validaciones": [
@@ -15623,6 +15647,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-105-bis",
       "Artículo 105 bis. Actos sujetos a declaración responsab"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-38",
+      "Artículo 38. Definición."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-40",
+      "Artículo 40. Cercados cinegéticos."
     ]
   ],
   "valores": [
@@ -20203,6 +20239,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. Otras medidas en materia de servicios socia"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-35",
+      "Artículo 35. Constitución de Depósitos de bienes de la "
     ]
   ],
   "variables": [
@@ -24665,6 +24707,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-15",
       "Artículo 15. Registro general de subvenciones de la Com"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-106",
+      "Artículo 106. Reducciones y adaptaciones de la jornada "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-176",
+      "Artículo 176. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-55-bis",
+      "Artículo 55 bis. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-219",
+      "Artículo 219. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-108",
+      "Artículo 108. Actuaciones y alegaciones al acuerdo de i"
     ]
   ],
   "valoraciones": [
@@ -29157,6 +29229,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Comunicación con fines científicos."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-116",
+      "Artículo 116. Actuaciones de ejecución."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-36",
+      "Artículo 36. Valoración de ofertas y resolución de conc"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-74",
+      "Artículo 74. Distinciones y recompensas."
     ]
   ],
   "vasco": [
@@ -31179,6 +31269,54 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-175",
       "Artículo 175. Inventario."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-133",
+      "Artículo 133. Clases."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-52",
+      "Artículo 52. Modificaciones de los proyectos en tramita"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-141",
+      "Artículo 141. Formalización e inscripción."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-163",
+      "Artículo 163. Excepciones a la enajenación: exclusiones"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-109",
+      "Artículo 109. Extinción o transformación de derechos y "
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes del profesorado."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos y deberes del personal de administ"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "valoren": [
@@ -31517,6 +31655,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisiones de Evaluación."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de estabilización del empleo tempo"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-36",
+      "Artículo 36. Beneficios de los deportistas de alto nive"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos, concesiones mineras y proyectos "
     ]
   ],
   "variar": [
@@ -32281,6 +32437,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-38",
       "Artículo 38. Planes técnicos de caza y de pesca."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title4",
+      "art-77-bis",
+      "Artículo 77 bis. Comercialización de inmuebles destinad"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title6",
+      "art-80",
+      "Artículo 80. Medidas municipales de fomento de la impla"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "valorativas": [
@@ -32427,6 +32601,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-127",
       "Artículo 127. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title5",
+      "art-176",
+      "Artículo 176. Reestructuración del patrimonio empresari"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-199",
+      "Artículo 199. Valoraciones de los bienes y derechos inv"
     ]
   ],
   "valiendose": [
@@ -32663,6 +32849,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title13",
       "art-179",
       "Artículo 179. Faltas graves."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-68",
+      "Artículo 68. Utilización de medios propios."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-80",
+      "Artículo 80. Faltas graves."
     ]
   ],
   "valer": [
@@ -33843,6 +34041,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-incremento-del-importe-de-las-plazas-y-del-se",
       "Artículo único. Incremento del importe de las plazas y "
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-45",
+      "Artículo 45. Acuerdos previos de valoración."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones incompatibles."
     ]
   ],
   "validas": [
@@ -35365,6 +35575,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-37",
       "Artículo 37. Selección de los contratistas y los proced"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-75",
+      "Artículo 75. Admisibilidad de variantes y ofertas con v"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-120",
+      "Artículo 120. Pliego de condiciones."
     ]
   ],
   "variaran": [
@@ -36203,6 +36425,60 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title4",
+      "art-22",
+      "Artículo 22. Concesiones."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-8",
+      "Artículo 8. Procesos de estabilización de empleo tempor"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-77",
+      "Artículo 77. Carrera horizontal del personal funcionari"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-45",
+      "Artículo 45. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-119",
+      "Artículo 119. Criterios de aplicación."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-112",
+      "Artículo 112. Capacitación digital en los procesos de s"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-82",
+      "Artículo 82. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-64",
+      "Artículo 64. Promoción de sistemas de valorización inte"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-57",
+      "Artículo 57. Promoción de la conciliación en la contrat"
     ]
   ],
   "valorados": [
@@ -38081,6 +38357,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-28",
       "Artículo 28. Designación de adjuntos y coordinadores."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-41",
+      "Artículo 41. Edificios no catalogados o con nivel de pr"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-42",
+      "Artículo 42. Edificios con nivel de protección estructu"
     ]
   ],
   "vacio": [
@@ -38515,6 +38803,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para establecimientos de alojamient"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-28",
+      "Artículo 28. Acoso escolar."
     ]
   ],
   "valencia": [
@@ -41535,6 +41835,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-25",
       "Artículo 25. Denegación de la inscripción."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "valencianidad": [
@@ -42411,6 +42717,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title6",
+      "art-23",
+      "Artículo 23. Relaciones con las Corts Valencianes."
     ]
   ],
   "valldigna": [
@@ -43207,6 +43519,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-91",
       "Artículo 91. Elecciones a rector o rectora."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigación de la titularidad."
     ]
   ],
   "valora": [
@@ -43497,6 +43815,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8",
       "Artículo 8. Tasas."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-83",
+      "Artículo 83. Concepto y principios inspiradores."
     ]
   ],
   "vacacional": [
@@ -43685,6 +44015,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-78",
       "Artículo 78. Devengo de retribuciones."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-29",
+      "Artículo 29. Horarios y servicios de guardia de las ofi"
     ]
   ],
   "validado": [
@@ -44725,6 +45061,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones en materia hidráulica."
     ]
   ],
   "varie": [
@@ -44913,6 +45255,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-25",
       "Artículo 25. Renovación de los títulos."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-38",
+      "Artículo 38. Base imponible."
     ]
   ],
   "variara": [
@@ -45391,6 +45739,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-34",
       "Artículo 34. Ordenación urbana."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-67",
+      "Artículo 67. Municiones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "variado": [
@@ -45771,6 +46131,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-18-bis",
       "Artículo 18 bis. Reutilización de la documentación acre"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-91",
+      "Artículo 91. Exposición pública de las actuaciones."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-64",
+      "Artículo 64. Tasaciones periciales e informes técnicos."
     ]
   ],
   "variedades": [
@@ -47233,6 +47605,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "variante": [
@@ -47457,6 +47835,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-87",
       "Artículo 87. Aplicación de la puja electrónica."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title1",
+      "art-6",
+      "Artículo 6. Elementos funcionales de las carreteras."
     ]
   ],
   "vaselina": [
@@ -47595,6 +47979,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-36",
       "Artículo 36. Efectos de la revocación respecto a la cua"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-154",
+      "Artículo 154. Instrucción."
     ]
   ],
   "valorarlos": [
@@ -47853,6 +48243,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-36",
       "Artículo 36. Sostenibilidad y protección del medio ambi"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-68",
+      "Artículo 68. Determinaciones."
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title3",
+      "art-11",
+      "Artículo 11. Estudios de impacto e integración paisajís"
     ]
   ],
   "valle": [
@@ -48457,6 +48859,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-106",
       "Artículo 106. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-35",
+      "Artículo 35. Usos y actividades en suelo rústico."
     ]
   ],
   "valorizar": [
@@ -48549,6 +48957,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-95",
       "Artículo 95. Objetivos."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Gallega de Desar"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-22",
+      "Artículo 22. Finalidades y responsabilidad corporativa "
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-64",
+      "Artículo 64. Promoción de sistemas de valorización inte"
     ]
   ],
   "vainilla": [
@@ -49013,6 +49439,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas extraordinarias en relación con la "
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-88",
+      "Artículo 88. Objeto y actuaciones protegidas en arrenda"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title4",
+      "art-104",
+      "Artículo 104. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-29",
+      "Artículo 29. Apoyo al acceso y a la permanencia en la v"
     ]
   ],
   "varian": [
@@ -51437,6 +51881,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Vinculación de los créditos."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas de protección de la salud infantil"
     ]
   ],
   "variados": [
@@ -51571,6 +52021,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-60",
       "Artículo 60. Medidas de fomento de la participación."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-32",
+      "Artículo 32. Disposiciones específicas en el ámbito del"
     ]
   ],
   "valide": [
@@ -52687,6 +53143,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas de protección de la salud infantil"
     ]
   ],
   "varsovia": [
@@ -55033,6 +55501,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-67",
+      "Artículo 67. Municiones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "vandalismo": [
@@ -55157,6 +55637,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-425-6",
       "Artículo 425-6. Naturaleza de la sustitución."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-10",
+      "Artículo 10. El precio de los productos y servicios."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-11",
+      "Artículo 11. Derecho de desistimiento."
     ]
   ],
   "vanguardia": [
@@ -55865,6 +56357,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-44",
       "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "valedero": [
@@ -55971,6 +56469,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-31",
       "Artículo 31. Contenido."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-31",
+      "Artículo 31. Especies pescables."
     ]
   ],
   "varaderos": [
@@ -56051,6 +56561,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title7",
+      "art-29",
+      "Artículo 29. Competencias de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "valverde": [
@@ -56599,6 +57121,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "valorizara": [
@@ -56937,6 +57465,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-43",
+      "Artículo 43. Usos autorizables en la zona de dominio pú"
     ]
   ],
   "varones": [
@@ -57217,6 +57751,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title13",
       "art-180",
       "Artículo 180. Comisión de Coordinación y Supervisión de"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-67",
+      "Artículo 67. Efectos de la inscripción en el Registro d"
     ]
   ],
   "vabt": [
@@ -58623,6 +59163,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-15",
       "Artículo 15. Registro general de subvenciones de la Com"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "varela": [
@@ -58895,6 +59441,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-105-bis",
       "Artículo 105 bis. Actos sujetos a declaración responsab"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
     ]
   ],
   "valiosa": [
@@ -59439,6 +59997,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
     ]
   ],
   "vallar": [
@@ -60189,6 +60753,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas de protección de la salud infantil"
     ]
   ],
   "valiosas": [
@@ -61107,6 +61677,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-57",
       "Artículo 57. Determinación de objetivos."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
     ]
   ],
   "valoradoras": [
@@ -61171,6 +61753,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-14",
       "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión para el Impulso Demográfico."
     ]
   ],
   "vaginal": [
@@ -62759,6 +63347,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-167",
+      "Artículo 167. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Naturaleza y competencias."
     ]
   ],
   "valedera": [
@@ -63023,6 +63623,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
     ]
   ],
   "valorizando": [
@@ -63051,6 +63657,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-30",
       "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases de carreteras."
     ]
   ],
   "varal": [
@@ -63155,6 +63767,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "vascofona": [
@@ -63163,6 +63787,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-46",
       "Artículo 46. Carácter de la formación."
+    ]
+  ],
+  "valos": [
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-74",
+      "Artículo 74. Naturaleza de los Caminos de Santiago."
+    ]
+  ],
+  "vanguardias": [
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
+    ]
+  ],
+  "vacunada": [
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas de protección de la salud infantil"
     ]
   ]
 };

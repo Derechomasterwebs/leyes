@@ -6329,6 +6329,72 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definición."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías de bienes inmuebles declarados "
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-38",
+      "Artículo 38. Entornos de protección subsidiarios."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-55",
+      "Artículo 55. Necesidad de aprobación de planes especial"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-56",
+      "Artículo 56. Contenido del plan especial de protección."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-60",
+      "Artículo 60. Contenido de los instrumentos específicos "
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-92",
+      "Artículo 92. Hórreos, cruceiros y petos de ánimas."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eticos": [
@@ -9319,6 +9385,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de víctimas canarias."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios específicos en materia de famili"
     ]
   ],
   "etilico": [
@@ -9869,6 +9941,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-21",
       "Artículo 21. Rutas de memoria democrática de Aragón."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones incompatibles."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title6",
+      "art-65",
+      "Artículo 65. Pesca continental de carácter etnográfico."
     ]
   ],
   "etias": [
@@ -11087,6 +11183,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-31",
       "Artículo 31. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-63",
+      "Artículo 63. Práctica de la toma de muestras."
     ]
   ],
   "etnica": [
@@ -11483,6 +11585,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-35",
       "Artículo 35. Consejo Asesor de Bienestar Social del Pri"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-150",
+      "Artículo 150. Denuncia."
     ]
   ],
   "etanol": [
@@ -11509,6 +11617,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "etiquetarse": [
@@ -12073,6 +12193,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-17",
       "Artículo 17. Medidas de sensibilización social e inform"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios básicos de actuación."
     ]
   ],
   "etnicos": [
@@ -13003,6 +13129,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-63",
       "Artículo 63. Cotos colaboradores."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-10",
+      "Artículo 10. Investigación en materia de pesca continen"
     ]
   ],
   "etnograficos": [
@@ -13167,6 +13299,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-63",
       "Artículo 63. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-81",
+      "Artículo 81. Catálogos."
     ]
   ],
   "etcs": [
@@ -14243,6 +14381,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title10",
       "art-133",
       "Artículo 133. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-92",
+      "Artículo 92. Hórreos, cruceiros y petos de ánimas."
     ]
   ],
   "etaria": [
@@ -14285,6 +14429,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de Bienes de Interés Turístic"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-24",
+      "Artículo 24. Contenido de las Directrices de ordenación"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-32",
+      "Artículo 32. Objeto, ámbito y funciones de los planes t"
     ]
   ],
   "etnografia": [
@@ -14293,6 +14449,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title8",
       "art-114",
       "Artículo 114. Clasificación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos asesores e consultivos."
     ]
   ],
   "etnologica": [
@@ -14367,6 +14529,22 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-6",
       "Artículo 6. Venta de bebidas alcohólicas."
+    ]
+  ],
+  "etxauri": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
+    ]
+  ],
+  "etilo": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ]
 };

@@ -294,5 +294,19 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "art-19",
       "Artículo 19. Unidades de Investigación de la Dehesa."
     ]
+  ],
+  "ifcg": [
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-24",
+      "Artículo 24. Mapa de usos agroforestales de Galicia."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-32",
+      "Artículo 32. Coordinación con los instrumentos de orden"
+    ]
   ]
 };

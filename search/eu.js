@@ -6889,6 +6889,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title8",
       "art-24",
       "Artículo 24. Estrategia de Internacionalización del Sis"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-10",
+      "Artículo 10. Colaboración y cooperación interadministra"
     ]
   ],
   "eurorregionales": [
@@ -9045,6 +9051,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-48",
       "Artículo 48. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-36",
+      "Artículo 36. Tasa por expedición de títulos y otros con"
     ]
   ],
   "euskaltzaindia": [
@@ -9847,6 +9859,20 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title13",
       "art-128",
       "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-51",
+      "Artículo 51. Condiciones que deben cumplir las repoblac"
+    ]
+  ],
+  "eusumo": [
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-14",
+      "Artículo 14. Políticas activas de la Xunta de Galicia e"
     ]
   ]
 };

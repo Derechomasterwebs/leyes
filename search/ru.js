@@ -613,6 +613,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-6",
       "Artículo 6. Venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-73",
+      "Artículo 73. Concepto de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-74",
+      "Artículo 74. Naturaleza de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-75",
+      "Artículo 75. Protección de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-76",
+      "Artículo 76. Delimitación de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-81",
+      "Artículo 81. Señalización de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-75",
+      "Artículo 75. Lugares destinados a la venta ambulante."
     ]
   ],
   "rural": [
@@ -2255,6 +2297,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-27",
       "Artículo 27. De la recepción de la propuesta escénica p"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-73",
+      "Artículo 73. Concepto de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-75",
+      "Artículo 75. Protección de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-76",
+      "Artículo 76. Delimitación de los Caminos de Santiago."
     ]
   ],
   "ruct": [
@@ -3563,6 +3623,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-29",
       "Artículo 29. Competencias de administración de los recu"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title2",
+      "art-13",
+      "Artículo 13. Normativa tributaria."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-24",
+      "Artículo 24. Contratación documentalmente simplificada."
     ]
   ],
   "rurales": [
@@ -6011,6 +6083,66 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-131",
       "Artículo 131. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-54",
+      "Artículo 54. Especificidades de la declaración de ruina"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-131",
+      "Artículo 131. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-137",
+      "Artículo 137. Registro de Solares."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-141",
+      "Artículo 141. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-62",
+      "Artículo 62. Declaración de núcleo rural en estado de a"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title4",
+      "art-75",
+      "Artículo 75. Funciones de los centros de regeneración u"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-104",
+      "Artículo 104. Inmueble declarado en estado de abandono."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-109",
+      "Artículo 109. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-57",
+      "Artículo 57. Obras ruinosas."
     ]
   ],
   "ruptura": [
@@ -6601,6 +6733,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-63",
       "Artículo 63. Derecho a la asistencia jurídica especiali"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20",
+      "Artículo 20. Redes de fajas de gestión de biomasa."
     ]
   ],
   "ruinosas": [
@@ -6669,6 +6807,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-12",
       "Artículo 12. Bolsa de suelo para vivienda asequible."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-57",
+      "Artículo 57. Obras ruinosas."
     ]
   ],
   "rustica": [
@@ -7523,6 +7667,54 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-41",
       "Artículo 41. Determinaciones de ordenación general."
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title1",
+      "art-5",
+      "Artículo 5. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title1",
+      "art-6",
+      "Artículo 6. Cooperativas de explotación comunitaria de "
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title2",
+      "art-27",
+      "Artículo 27. Beneficios fiscales aplicables a las coope"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Gallega de Desar"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title4",
+      "art-40",
+      "Artículo 40. Inclusión en el Banco de Explotaciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title8",
+      "art-128",
+      "Artículo 128. Interlocución con el Estado en el ámbito "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-64",
+      "Artículo 64. Tasaciones periciales e informes técnicos."
     ]
   ],
   "rusticos": [
@@ -8347,6 +8539,54 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto de monte."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-38",
+      "Artículo 38. Entornos de protección subsidiarios."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-49",
+      "Artículo 49. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-63",
+      "Artículo 63. Formalización."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-34",
+      "Artículo 34. Suelo rústico de especial protección."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21-quater",
+      "Artículo 21 quater. Sistema público de gestión de la bi"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento para la gestión de la biomas"
     ]
   ],
   "ruedas": [
@@ -9213,6 +9453,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-33",
       "Artículo 33. Accesibilidad universal y diseño para toda"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-18",
+      "Artículo 18. Objetos de arte, antigüedades, joyas, piel"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-25",
+      "Artículo 25. Capacidad."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-33",
+      "Artículo 33. Contratación o reserva previa."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-38",
+      "Artículo 38. Taxis adaptados."
     ]
   ],
   "rubi": [
@@ -11049,6 +11319,66 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-214",
       "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title4",
+      "art-77-bis",
+      "Artículo 77 bis. Comercialización de inmuebles destinad"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones del Consejo de Gestión de la Tie"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-65",
+      "Artículo 65. Permutas para eliminación de parcelas encl"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-74",
+      "Artículo 74. Objeto de las agrupaciones de gestión conj"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title8",
+      "art-128",
+      "Artículo 128. Interlocución con el Estado en el ámbito "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-67",
+      "Artículo 67. Principios generales del procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-72",
+      "Artículo 72. Expediente."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-103",
+      "Artículo 103. Formas de venta."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title4",
+      "art-32",
+      "Artículo 32. Excepciones."
     ]
   ],
   "ruinas": [
@@ -11111,6 +11441,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos económicos."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title4",
+      "art-75",
+      "Artículo 75. Funciones de los centros de regeneración u"
     ]
   ],
   "rubricas": [
@@ -11329,6 +11671,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-22",
+      "Artículo 22. Situación de los fondos de las entidades p"
     ]
   ],
   "ruidos": [
@@ -11931,6 +12279,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-121",
       "Artículo 121. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-42",
+      "Artículo 42. Tramitación de la licencia municipal del a"
     ]
   ],
   "rumania": [
@@ -12087,6 +12441,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-52",
       "Artículo 52. Autorizaciones de actividades arqueológica"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-94",
+      "Artículo 94. Naturaleza y protección de los bienes arqu"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-95",
+      "Artículo 95. Clases de actividades arqueológicas."
     ]
   ],
   "ruralidad": [
@@ -12335,6 +12701,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rubricara": [
@@ -12441,6 +12813,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-199",
       "Artículo 199. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-141",
+      "Artículo 141. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-104",
+      "Artículo 104. Inmueble declarado en estado de abandono."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-57",
+      "Artículo 57. Obras ruinosas."
     ]
   ],
   "rubricados": [
@@ -12873,6 +13263,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-18",
       "Artículo 18. Documento de identificación de los bovinos"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "rumiantes": [
@@ -13007,6 +13403,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "ruleta": [

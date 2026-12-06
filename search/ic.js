@@ -2765,6 +2765,36 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-63",
       "Artículo 63. Instalaciones de acuicultura continental."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-61",
+      "Artículo 61. Sueltas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-62",
+      "Artículo 62. Repoblaciones piscícolas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-63",
+      "Artículo 63. Centros ictiogénicos."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones muy graves."
     ]
   ],
   "iconograficos": [
@@ -2829,6 +2859,46 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-51",
       "Artículo 51. Dirección General."
+    ]
+  ],
+  "icticolas": [
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-10",
+      "Artículo 10. Investigación en materia de pesca continen"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-14",
+      "Artículo 14. Consejo Gallego de Pesca Continental."
+    ]
+  ],
+  "icticola": [
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones en materia hidráulica."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-78",
+      "Artículo 78. Reparación del daño causado e indemnizació"
     ]
   ]
 };

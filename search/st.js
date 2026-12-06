@@ -131,6 +131,18 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title3",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title1",
+      "art-6",
+      "Artículo 6. La consejería con competencias en materia d"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title4",
+      "art-56",
+      "Artículo 56. Instrumentos específicos de financiación p"
     ]
   ],
   "stocks": [

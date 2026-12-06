@@ -698,5 +698,27 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "art-152",
       "Artículo 152. Pago del precio de los contratos."
     ]
+  ],
+  "rcxg": [
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-83",
+      "Artículo 83. Infraestructura digital básica del sector "
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-85",
+      "Artículo 85. Acceso a la Red corporativa."
+    ]
+  ],
+  "rcio": [
+    [
+      "BOE-A-2011-1649",
+      "title7",
+      "art-94",
+      "Artículo 94. Ferias de oportunidades celebradas por per"
+    ]
   ]
 };

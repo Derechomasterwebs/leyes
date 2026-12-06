@@ -463,6 +463,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
     ]
   ],
   "municipal": [
@@ -9477,6 +9483,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-39",
       "Artículo 39. Inspección y vigilancia de los animales."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-78",
+      "Artículo 78. Reparación del daño causado e indemnizació"
     ]
   ],
   "muladares": [
@@ -9913,6 +9955,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "muestreo": [
@@ -12127,6 +12175,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-24",
       "Artículo 24. Medidas de fomento para los espacios escén"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-51",
+      "Artículo 51. Formulación y contenido."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-53",
+      "Artículo 53. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones de las unidades de farmacia de a"
     ]
   ],
   "multilingues": [
@@ -12533,6 +12599,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas en situación de urgencia o emerge"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención del juego problemático."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-164",
+      "Artículo 164. Remanente hereditario y caudal distribuib"
     ]
   ],
   "multidisciplinares": [
@@ -12841,6 +12919,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-52",
       "Artículo 52. Concepto."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-120",
+      "Artículo 120. Procedimiento de formulación y aprobación"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-23",
+      "Artículo 23. Información previa de las empresas prestad"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-19",
+      "Artículo 19. Instrumentos de ordenación del territorio."
     ]
   ],
   "mundial": [
@@ -14411,6 +14507,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-39",
       "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-83",
+      "Artículo 83. Concepto."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-86",
+      "Artículo 86. Patrimonio artístico de la Xunta de Galici"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-24",
+      "Artículo 24. Prohibición del empleo de imágenes con dis"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-29",
+      "Artículo 29. Limitaciones al acceso de personas menores"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "mutuo": [
@@ -24173,6 +24299,96 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-102",
       "Artículo 102. Aprovechamiento de proyecto de edificació"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-46",
+      "Artículo 46. Criterios específicos de intervención en e"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-74",
+      "Artículo 74. Naturaleza de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-79",
+      "Artículo 79. Principios generales."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones incompatibles."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-35",
+      "Artículo 35. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-41",
+      "Artículo 41. Límites de sostenibilidad."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title4",
+      "art-91",
+      "Artículo 91. Adaptación al ambiente y protección del pa"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-142",
+      "Artículo 142. Licencias urbanísticas y comunicaciones p"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-158",
+      "Artículo 158. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-38",
+      "Artículo 38. Definición."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-40",
+      "Artículo 40. Cercados cinegéticos."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-48",
+      "Artículo 48. Extinción, remate, vigilancia, investigaci"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title6",
+      "art-80",
+      "Artículo 80. Objeto y ámbito."
     ]
   ],
   "multilaterales": [
@@ -26693,6 +26909,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-245",
       "Artículo 245. Modo de ejercicio de los derechos de tant"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-150",
+      "Artículo 150. Mesas de negociación del personal funcion"
     ]
   ],
   "mutua": [
@@ -31867,6 +32089,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-42",
       "Artículo 42. Sistemas tributarios de distribución admis"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "multiplo": [
@@ -32323,6 +32551,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-21",
       "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-158",
+      "Artículo 158. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title2",
+      "art-30",
+      "Artículo 30. Superficie útil de exposición y venta al p"
     ]
   ],
   "multiplicando": [
@@ -37123,6 +37363,258 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-39",
       "Artículo 39. Constitución de depósitos de bienes de la "
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias de la Comunidad Autónoma de Ex"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de colaboración, fomen"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-4",
+      "Artículo 4. Categorías de Instituciones Museísticas."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-5",
+      "Artículo 5. Museos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-8",
+      "Artículo 8. Titulares de las Instituciones Museísticas."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la creación o reconocimient"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación y disolución de Museos, Coleccion"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación, reconocimiento y disolución de M"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-12",
+      "Artículo 12. Definición y objetivos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición de la Red de Instituciones Mus"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los/las titulares de las I"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-15",
+      "Artículo 15. Beneficios de la incorporación a la Red de"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-16",
+      "Artículo 16. Creación del Registro de la Red de Institu"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-17",
+      "Artículo 17. Causas de baja en el Registro de la Red de"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title4",
+      "art-20",
+      "Artículo 20. Obligaciones y beneficios de la integració"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title4",
+      "art-21",
+      "Artículo 21. La Comisión Técnica de Instituciones Museí"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-23",
+      "Artículo 23. Estructura de las Instituciones Museística"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-24",
+      "Artículo 24. El personal de las Instituciones Museístic"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-25",
+      "Artículo 25. Bibliotecas y centros de documentación de "
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-26",
+      "Artículo 26. Otros servicios de las Instituciones Museí"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen de visita pública."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso de las personas investigadoras."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-29",
+      "Artículo 29. Participación ciudadana y voluntariado."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-30",
+      "Artículo 30. Colección Museística de Extremadura."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-31",
+      "Artículo 31. Asignación y reordenación de fondos Museís"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-32",
+      "Artículo 32. Ingresos de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-33",
+      "Artículo 33. Ingresos temporales de los fondos museísti"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-34",
+      "Artículo 34. Admisión de depósitos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-35",
+      "Artículo 35. Constitución de Depósitos de bienes de la "
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-36",
+      "Artículo 36. Donaciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-37",
+      "Artículo 37. Salida de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-38",
+      "Artículo 38. Gestión documental."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-41",
+      "Artículo 41. Financiación de las restauraciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-42",
+      "Artículo 42. Obtención de imágenes y realización de rep"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-43",
+      "Artículo 43. Medidas de protección de los fondos Museís"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-44",
+      "Artículo 44. Infracciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-45",
+      "Artículo 45. Responsables."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-46",
+      "Artículo 46. Sanciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-50",
+      "Artículo 50. Competencia sancionadora."
     ]
   ],
   "mueble": [
@@ -37737,6 +38229,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-62",
       "Artículo 62. Bienes muebles de interés etnológico."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-24",
+      "Artículo 24. El personal de las Instituciones Museístic"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-30",
+      "Artículo 30. Colección Museística de Extremadura."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title9",
+      "art-115",
+      "Artículo 115. Instrumentos y medios de los museos."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-111",
+      "Artículo 111. Desistimiento."
     ]
   ],
   "mutualista": [
@@ -40241,6 +40763,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-52",
+      "Artículo 52. Cuota del canon."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-56",
+      "Artículo 56. Tipo de gravamen."
     ]
   ],
   "multiplicadores": [
@@ -41107,6 +41647,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-24",
       "Artículo 24. Zonificación demográfica."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title2",
+      "art-21",
+      "Artículo 21. Información pública e informe de las admin"
     ]
   ],
   "mutualizacion": [
@@ -42017,6 +42563,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen de prohibiciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "multiplicacion": [
@@ -42739,6 +43291,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-82",
+      "Artículo 82. Régimen económico y tarifario de los servi"
     ]
   ],
   "multiplicados": [
@@ -43761,6 +44319,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-24",
+      "Artículo 24. El personal de las Instituciones Museístic"
     ]
   ],
   "museologico": [
@@ -43889,6 +44453,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-26",
       "Artículo 26. Plan museológico."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la creación o reconocimient"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-22",
+      "Artículo 22. Plan Museológico."
     ]
   ],
   "museologicos": [
@@ -44025,6 +44601,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-12",
       "Artículo 12. Becas."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-24",
+      "Artículo 24. El personal de las Instituciones Museístic"
     ]
   ],
   "museal": [
@@ -44241,6 +44823,174 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias de la Comunidad Autónoma de Ex"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-8",
+      "Artículo 8. Titulares de las Instituciones Museísticas."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación y disolución de Museos, Coleccion"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación, reconocimiento y disolución de M"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los/las titulares de las I"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-15",
+      "Artículo 15. Beneficios de la incorporación a la Red de"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-16",
+      "Artículo 16. Creación del Registro de la Red de Institu"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-17",
+      "Artículo 17. Causas de baja en el Registro de la Red de"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title4",
+      "art-21",
+      "Artículo 21. La Comisión Técnica de Instituciones Museí"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-22",
+      "Artículo 22. Plan Museológico."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-24",
+      "Artículo 24. El personal de las Instituciones Museístic"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-25",
+      "Artículo 25. Bibliotecas y centros de documentación de "
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso de las personas investigadoras."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-30",
+      "Artículo 30. Colección Museística de Extremadura."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-31",
+      "Artículo 31. Asignación y reordenación de fondos Museís"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-32",
+      "Artículo 32. Ingresos de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-33",
+      "Artículo 33. Ingresos temporales de los fondos museísti"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-35",
+      "Artículo 35. Constitución de Depósitos de bienes de la "
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-36",
+      "Artículo 36. Donaciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-37",
+      "Artículo 37. Salida de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-38",
+      "Artículo 38. Gestión documental."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-40",
+      "Artículo 40. Conservación y restauración de los fondos "
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-41",
+      "Artículo 41. Financiación de las restauraciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-42",
+      "Artículo 42. Obtención de imágenes y realización de rep"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-43",
+      "Artículo 43. Medidas de protección de los fondos Museís"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-44",
+      "Artículo 44. Infracciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-49",
+      "Artículo 49. Adopción de medidas provisionales durante "
     ]
   ],
   "museisticos": [
@@ -44435,6 +45185,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias de la Comunidad Autónoma de Ex"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-5",
+      "Artículo 5. Museos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-30",
+      "Artículo 30. Colección Museística de Extremadura."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-31",
+      "Artículo 31. Asignación y reordenación de fondos Museís"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-32",
+      "Artículo 32. Ingresos de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-33",
+      "Artículo 33. Ingresos temporales de los fondos museísti"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-37",
+      "Artículo 37. Salida de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-39",
+      "Artículo 39. Instrumentos documentales de los fondos Mu"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-40",
+      "Artículo 40. Conservación y restauración de los fondos "
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-43",
+      "Artículo 43. Medidas de protección de los fondos Museís"
     ]
   ],
   "museistico": [
@@ -44515,6 +45325,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-73",
       "Artículo 73. Conservación, protección y fomento."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-42",
+      "Artículo 42. Obtención de imágenes y realización de rep"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-96",
+      "Artículo 96. Autorización para la realización de activi"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-97",
+      "Artículo 97. Responsabilidad en la dirección de las act"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-100",
+      "Artículo 100. Suspensión de la actividad por motivos ar"
     ]
   ],
   "museograficos": [
@@ -44547,6 +45387,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-42",
       "Artículo 42. Instrumentos de los fondos museográficos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-41",
+      "Artículo 41. Financiación de las restauraciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-44",
+      "Artículo 44. Infracciones."
     ]
   ],
   "muchos": [
@@ -44639,6 +45491,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y criterios de la rehabilitación"
     ]
   ],
   "multiculturales": [
@@ -44777,6 +45635,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-138",
       "Artículo 138. Planes Especiales de complejos e instalac"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-5",
+      "Artículo 5. Directrices para los instrumentos de protec"
     ]
   ],
   "multidimensional": [
@@ -45365,6 +46229,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "mutatis": [
@@ -46501,6 +47371,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-40",
       "Artículo 40. Comercialización y transporte de especies "
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-61",
+      "Artículo 61. Deberes del/de la cazador/a."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "multidivisa": [
@@ -48287,6 +49193,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title7",
+      "art-94",
+      "Artículo 94. Ferias de oportunidades celebradas por per"
     ]
   ],
   "musculatura": [
@@ -48897,6 +49809,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-67",
       "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-67",
+      "Artículo 67. Municiones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "mutacion": [
@@ -49157,6 +50081,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-92",
       "Artículo 92. Especialidades del proyecto de actuación."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title4",
+      "art-84",
+      "Artículo 84. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-20",
+      "Artículo 20. Mutación demanial."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-21",
+      "Artículo 21. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-30",
+      "Artículo 30. Adscripción y mutación demanial."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-31",
+      "Artículo 31. Competencia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-34",
+      "Artículo 34. Devolución."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-91",
+      "Artículo 91. Cambios de destino derivados de procedimie"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-232",
+      "Artículo 232. Infracciones."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-14",
+      "Artículo 14. Subrogación real."
     ]
   ],
   "mutilado": [
@@ -49413,6 +50397,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-77",
       "Artículo 77. Graves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-61",
+      "Artículo 61. Deberes del/de la cazador/a."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-67",
+      "Artículo 67. Municiones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "multipunto": [
@@ -50435,6 +51443,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-123",
       "Artículo 123. Currículum educativo."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de los servicios de farmacia hos"
     ]
   ],
   "mucosas": [
@@ -50713,6 +51733,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-26",
       "Artículo 26. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido del estudio de impacto ambiental"
     ]
   ],
   "murieron": [
@@ -50861,6 +51887,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-51",
       "Artículo 51. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title1",
+      "art-5",
+      "Artículo 5. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-80",
+      "Artículo 80. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-81",
+      "Artículo 81. Decomisos."
     ]
   ],
   "muda": [
@@ -51011,6 +52055,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-177",
       "Artículo 177. Cambio de calificación jurídica mediante "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-30",
+      "Artículo 30. Adscripción y mutación demanial."
     ]
   ],
   "musicas": [
@@ -51165,6 +52215,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen general."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-10",
+      "Artículo 10. Bienes inmuebles."
     ]
   ],
   "mutageno": [
@@ -51573,6 +52629,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Nuevos modelos de gobernanza y Administrac"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-88",
+      "Artículo 88. Venta multinivel. Concepto."
     ]
   ],
   "multiprofesional": [
@@ -52197,6 +53259,120 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-59",
       "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias de la Comunidad Autónoma de Ex"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-4",
+      "Artículo 4. Categorías de Instituciones Museísticas."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-6",
+      "Artículo 6. Colecciones Museográficas."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación y disolución de Museos, Coleccion"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación, reconocimiento y disolución de M"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición de la Red de Instituciones Mus"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title4",
+      "art-20",
+      "Artículo 20. Obligaciones y beneficios de la integració"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title4",
+      "art-21",
+      "Artículo 21. La Comisión Técnica de Instituciones Museí"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-23",
+      "Artículo 23. Estructura de las Instituciones Museística"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen de visita pública."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-30",
+      "Artículo 30. Colección Museística de Extremadura."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-31",
+      "Artículo 31. Asignación y reordenación de fondos Museís"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-33",
+      "Artículo 33. Ingresos temporales de los fondos museísti"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-35",
+      "Artículo 35. Constitución de Depósitos de bienes de la "
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-37",
+      "Artículo 37. Salida de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-38",
+      "Artículo 38. Gestión documental."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-39",
+      "Artículo 39. Instrumentos documentales de los fondos Mu"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-40",
+      "Artículo 40. Conservación y restauración de los fondos "
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-42",
+      "Artículo 42. Obtención de imágenes y realización de rep"
     ]
   ],
   "muera": [
@@ -52543,6 +53719,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title14",
       "art-339",
       "Artículo 339."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
     ]
   ],
   "muriere": [
@@ -53045,6 +54227,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-57",
       "Artículo 57. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de colaboración, fomen"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la creación o reconocimient"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación y disolución de Museos, Coleccion"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación, reconocimiento y disolución de M"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title4",
+      "art-21",
+      "Artículo 21. La Comisión Técnica de Instituciones Museí"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-31",
+      "Artículo 31. Asignación y reordenación de fondos Museís"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-37",
+      "Artículo 37. Salida de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-42",
+      "Artículo 42. Obtención de imágenes y realización de rep"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-44",
+      "Artículo 44. Infracciones."
     ]
   ],
   "mutualizar": [
@@ -53231,6 +54467,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-26",
       "Artículo 26. Zonas rurales periurbanas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-74",
+      "Artículo 74. Objeto de las agrupaciones de gestión conj"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-92",
+      "Artículo 92. Sostenibilidad de las actividades agrofore"
     ]
   ],
   "multirriesgo": [
@@ -54179,6 +55427,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-72",
       "Artículo 72. Planificación forestal."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-116",
+      "Artículo 116. Actuaciones de ejecución."
     ]
   ],
   "multilingue": [
@@ -54451,6 +55705,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-92-bis",
       "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-73",
+      "Artículo 73. Concepto de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "muras": [
@@ -54619,6 +55885,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-67",
       "Artículo 67. Creación de museos y exposiciones museográ"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-33",
+      "Artículo 33. Ingresos temporales de los fondos museísti"
     ]
   ],
   "multiplicandolo": [
@@ -54713,6 +55985,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-93",
       "Artículo 93. La investigación en el Sistema Autonómico "
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title5",
+      "art-40",
+      "Artículo 40. Creación, fines y objetivos."
     ]
   ],
   "mucosa": [
@@ -55099,6 +56377,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-26",
       "Artículo 26. Plan museológico."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de colaboración, fomen"
     ]
   ],
   "munidad": [
@@ -55155,6 +56439,68 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-97",
       "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
+    ]
+  ],
+  "mural": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-28",
+      "Artículo 28. Tasa por la expedición de productos de car"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-31",
+      "Artículo 31. Tasa por servicio de reprografía de docume"
+    ]
+  ],
+  "multidetector": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
+    ]
+  ],
+  "multiocio": [
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-20",
+      "Artículo 20. Restricciones a la publicidad, promoción y"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-25",
+      "Artículo 25. Limitaciones a la venta, suministro y tran"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-27",
+      "Artículo 27. Limitaciones al consumo de bebidas alcohól"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-35",
+      "Artículo 35. Publicidad, promoción y patrocinio de bebi"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-37",
+      "Artículo 37. Limitaciones al consumo, venta, suministro"
+    ]
+  ],
+  "mulleres": [
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios informadores."
     ]
   ]
 };

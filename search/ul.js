@@ -5997,6 +5997,24 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-10",
       "Artículo 10. Integración del personal de las Policías L"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-45",
+      "Artículo 45. Acuerdos previos de valoración."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-77",
+      "Artículo 77. Otras sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-15",
+      "Artículo 15. Carácter vinculante de la publicidad."
     ]
   ],
   "ultimacion": [
@@ -7669,6 +7687,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "ultrarrapidas": [

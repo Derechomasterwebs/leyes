@@ -3687,6 +3687,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-55",
       "Artículo 55. Intervención administrativa en protección "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title3",
+      "art-28",
+      "Artículo 28. Personal laboral indefinido."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-42",
+      "Artículo 42. Calidad de vida y cohesión social."
     ]
   ],
   "ajustadas": [
@@ -11277,6 +11289,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title11",
       "art-46",
       "Artículo 46. Entidad constitutiva de propiedad minorita"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title3",
+      "art-33",
+      "Artículo 33. Concepto."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-90",
+      "Artículo 90. Edificios fuera de ordenación."
     ]
   ],
   "ajustandose": [
@@ -16005,6 +16029,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-45",
       "Artículo 45. Valoración de los recursos."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title2",
+      "art-5",
+      "Artículo 5. Bienes y derechos exentos."
     ]
   ],
   "ajustaren": [
@@ -16623,6 +16653,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-18",
       "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-44",
+      "Artículo 44. Usos autorizables en la zona de servidumbr"
     ]
   ],
   "ajos": [
@@ -16883,6 +16919,34 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ]
+  ],
+  "ajustaba": [
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-47",
+      "Artículo 47. Suspensión de licencias."
+    ]
+  ],
+  "ajustasen": [
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-152",
+      "Artículo 152. Obras y usos sin título habilitante en cu"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-44",
+      "Artículo 44. Áreas territoriales de prestación conjunta"
     ]
   ]
 };

@@ -3375,6 +3375,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-80",
+      "Artículo 80. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-99",
+      "Artículo 99. Finalización del contrato."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-42",
+      "Artículo 42. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-46-bis",
+      "Artículo 46 bis. La red de vigilancia de los espacios f"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-6",
+      "Artículo 6. La cohesión social y económica y la perspec"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-28",
+      "Artículo 28. Refinanciación de activos."
     ]
   ],
   "optimizacion": [
@@ -11897,6 +11933,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-27",
       "Artículo 27. Medidas relativas al personal de la Empres"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title8",
+      "art-38",
+      "Artículo 38. Presentación de la declaración."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y principios de actuación."
     ]
   ],
   "operadores": [
@@ -18499,6 +18547,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-107",
       "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-98",
+      "Artículo 98. Control del acaparamiento."
     ]
   ],
   "optara": [
@@ -22301,6 +22355,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de estabilización del empleo tempo"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-13",
+      "Artículo 13. Condición de aspirante y requisitos."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-14",
+      "Artículo 14. Personal del cuerpo de bomberos y de la po"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-21",
+      "Artículo 21. Criterios de desempate."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-57",
+      "Artículo 57. Pago del precio del arrendamiento y garant"
     ]
   ],
   "opte": [
@@ -27697,6 +27781,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-26",
       "Artículo 26. Expulsión."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-24",
+      "Artículo 24. Alcance de la eficacia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-120",
+      "Artículo 120. Pliego de condiciones."
     ]
   ],
   "opere": [
@@ -31591,6 +31687,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-31",
       "Artículo 31. Proporcionalidad política de las Comisione"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-129",
+      "Artículo 129. Licencias para la realización de estudios"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-167",
+      "Artículo 167. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-55",
+      "Artículo 55. Declaración de las áreas de regeneración u"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-47",
+      "Artículo 47. Notificación a las personas interesadas qu"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-23",
+      "Artículo 23. Farmacéutico/a adjunto/a."
     ]
   ],
   "opera": [
@@ -33041,6 +33167,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-66",
       "Artículo 66. Puntos de recarga para vehículos eléctrico"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-70",
+      "Artículo 70. Historia social única electrónica."
     ]
   ],
   "oportunamente": [
@@ -33841,6 +33973,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-98",
       "Artículo 98. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title6",
+      "art-78",
+      "Artículo 78. Finalidad y competencia para su elaboració"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-153",
+      "Artículo 153. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-24",
+      "Artículo 24. Contratación documentalmente simplificada."
     ]
   ],
   "optase": [
@@ -33969,6 +34119,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-16",
       "Artículo 16. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-97",
+      "Artículo 97. Procedimiento de concurrencia de las propu"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-27",
+      "Artículo 27. Tramitación conjunta de los distintos proc"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-24",
+      "Artículo 24. Información y requisitos en la venta."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas de protección de la salud infantil"
     ]
   ],
   "opticos": [
@@ -34489,6 +34663,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación de categorías estatutarias del Se"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "opalo": [
@@ -37165,6 +37345,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-42",
       "Artículo 42. Tramitación de la oposición."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-16",
+      "Artículo 16. Plazos."
     ]
   ],
   "opusieren": [
@@ -38989,6 +39175,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas extraordinarias en relación con la "
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-35",
+      "Artículo 35. Documentación."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-45",
+      "Artículo 45. Documentación de los proyectos de interés "
     ]
   ],
   "optimicen": [
@@ -39401,6 +39599,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-16",
       "Artículo 16. Integración tarifaria, zonificación e inte"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención del juego problemático."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-83-ter",
+      "Artículo 83 ter. Regímenes de utilización de las estaci"
     ]
   ],
   "operadora": [
@@ -40491,6 +40701,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-17",
       "Artículo 17. Proyectos."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-47",
+      "Artículo 47. Planes de ordenación de recursos humanos."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-88",
+      "Artículo 88. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipología de los estudios y proyectos."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-55",
+      "Artículo 55. Planes técnicos de gestión de los recursos"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y principios informadores de las norm"
     ]
   ],
   "oponible": [
@@ -40835,6 +41075,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-26",
       "Artículo 26. Otros sistemas de gestión."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-16",
+      "Artículo 16. Cambios de adscripción por reestructuració"
     ]
   ],
   "opis": [
@@ -41511,6 +41757,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y criterios orientadores."
     ]
   ],
   "opusieron": [
@@ -41659,6 +41911,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Normativa aplicable y exacción del Impuesto"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-28",
+      "Artículo 28. Incorporación de informes."
     ]
   ],
   "oponibles": [
@@ -41799,6 +42057,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-111-6",
       "Artículo 111-6. Libertad civil."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title5",
+      "art-166",
+      "Artículo 166. Causas de oposición frente a las actuacio"
     ]
   ],
   "opusiera": [
@@ -41981,6 +42245,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-14",
       "Artículo 14. Procedimiento administrativo de apremio: t"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-131",
+      "Artículo 131. Facultades de la inspección de los tribut"
     ]
   ],
   "opuesto": [
@@ -42439,6 +42709,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-18",
       "Artículo 18. Enajenación y gravamen."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-62",
+      "Artículo 62. Régimen de responsabilidad de las presiden"
     ]
   ],
   "opuestas": [
@@ -42907,6 +43183,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title16",
       "art-282",
       "Artículo 282. Ejecución del fallo de la sentencia."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-57",
+      "Artículo 57. Pago del precio del arrendamiento y garant"
     ]
   ],
   "oponiendose": [
@@ -42963,6 +43245,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-84",
       "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios básicos de actuación."
     ]
   ],
   "optica": [
@@ -43331,6 +43619,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Tarifas de la modalidad de «Uso especial» d"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title5",
+      "art-45-quater",
+      "Artículo 45 quater. Efectos de la condición de municipi"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-15",
+      "Artículo 15. Otras actividades."
     ]
   ],
   "opcionales": [
@@ -44223,6 +44541,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-101",
       "Artículo 101. Características del sistema de actuación "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-70",
+      "Artículo 70. Zonas preferentes para los polígonos de in"
     ]
   ],
   "oponibilidad": [
@@ -44983,6 +45307,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-5",
       "Artículo 5. Exenciones."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-45",
+      "Artículo 45. Recuperación integral del territorio afect"
     ]
   ],
   "opiaceos": [
@@ -45021,6 +45351,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-36",
       "Artículo 36. Comisión Regional de Acreditación, Evaluac"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
     ]
   ],
   "optimiza": [
@@ -45265,6 +45601,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-75",
       "Artículo 75. Fondos y compartimentos de propósito espec"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-71",
+      "Artículo 71. Desistimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-111",
+      "Artículo 111. Desistimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-114",
+      "Artículo 114. Adjudicación."
     ]
   ],
   "opusiesen": [
@@ -45331,6 +45685,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title13",
       "art-277",
       "Artículo 277."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title5",
+      "art-59",
+      "Artículo 59. Órganos de selección."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-34",
+      "Artículo 34. Tribunales de selección."
     ]
   ],
   "operaba": [
@@ -45533,6 +45899,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-46-bis",
+      "Artículo 46 bis. La red de vigilancia de los espacios f"
     ]
   ],
   "optimistas": [
@@ -45589,6 +45961,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación de categorías estatutarias del Se"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "optometristas": [
@@ -46007,6 +46385,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores e informadores."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-71",
+      "Artículo 71. Tasa por expedición de copias de planos de"
     ]
   ],
   "opinables": [
@@ -46385,6 +46769,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-70",
       "Artículo 70. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-10",
+      "Artículo 10. Contenido de la historia clínica."
     ]
   ],
   "operatorias": [
@@ -46435,6 +46825,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Operaciones con terceros."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-94",
+      "Artículo 94. Competencia."
     ]
   ],
   "opaq": [

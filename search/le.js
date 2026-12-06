@@ -499,6 +499,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de los patronos."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y principios rectores."
     ]
   ],
   "lecho": [
@@ -861,6 +867,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-62",
       "Artículo 62. Bienestar animal."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "les": [
@@ -14151,6 +14163,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Aplazamiento de pago de deudas de canon del"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-57",
+      "Artículo 57. Interrupción."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-63",
+      "Artículo 63. Práctica de la toma de muestras."
     ]
   ],
   "lenguaje": [
@@ -15439,6 +15469,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-58",
       "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas correctoras de las conductas grave"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas correctoras de las conductas leves"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento para la imposición de medida"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-47",
+      "Artículo 47. Accesibilidad de los recursos y servicios "
     ]
   ],
   "lectiva": [
@@ -15795,6 +15849,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-11",
       "Artículo 11. Sustitución parcial de la jornada lectiva "
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-47",
+      "Artículo 47. Accesibilidad de los recursos y servicios "
     ]
   ],
   "legitimada": [
@@ -17055,6 +17115,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-12",
       "Artículo 12. Convenios para la prestación de servicios."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "legitimados": [
@@ -20183,6 +20249,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Potestades y competencias."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title3",
+      "art-5",
+      "Artículo 5. Formulación y alcance del derecho a la inti"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los establecimientos y serv"
     ]
   ],
   "legitimacion": [
@@ -26903,6 +26981,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-113",
       "Artículo 113. Deberes y facultades del personal que eje"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-143",
+      "Artículo 143. Suspensión de la ejecución del acto impug"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-145",
+      "Artículo 145. Clases de procedimientos especiales de re"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-147",
+      "Artículo 147. Declaración de lesividad de actos anulabl"
     ]
   ],
   "legados": [
@@ -27951,6 +28047,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-140",
+      "Artículo 140. Medios de revisión."
     ]
   ],
   "lenguas": [
@@ -31135,6 +31237,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-90",
       "Artículo 90. Facultades de la consejería competente en "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
     ]
   ],
   "legislaciones": [
@@ -31761,6 +31869,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-70",
       "Artículo 70. Régimen jurídico y obligaciones legales."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías de bienes inmuebles declarados "
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title10",
+      "art-120",
+      "Artículo 120. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-34",
+      "Artículo 34. Suelo rústico de especial protección."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-49",
+      "Artículo 49. Plan básico autonómico."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title4",
+      "art-91",
+      "Artículo 91. Adaptación al ambiente y protección del pa"
     ]
   ],
   "leve": [
@@ -34093,6 +34231,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17-bis",
       "Artículo 17 bis. Transmisión de las licencias o autoriz"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-137",
+      "Artículo 137. Medidas provisionales."
     ]
   ],
   "levantarse": [
@@ -34673,6 +34817,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-160",
       "Artículo 160. Reglas generales."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-96",
+      "Artículo 96. Mejoras."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-225",
+      "Artículo 225. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-80",
+      "Artículo 80. Medidas provisionales."
     ]
   ],
   "lenas": [
@@ -34837,6 +34999,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title13",
       "art-200",
       "Artículo 200. Hecho imponible."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "legitimado": [
@@ -35637,6 +35805,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-105-quater",
       "Artículo 105 quáter. Procedimiento y efectos."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title6",
+      "art-71",
+      "Artículo 71. Órgano de gestión del bien del patrimonio "
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-97",
+      "Artículo 97. Denuncia pública."
     ]
   ],
   "leyendas": [
@@ -37127,6 +37307,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-54",
       "Artículo 54. Criterios generales de intervención del pr"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones tributarias."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-68",
+      "Artículo 68. Infracciones graves."
     ]
   ],
   "lectora": [
@@ -41853,6 +42045,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title6",
+      "art-70",
+      "Artículo 70. Protección del patrimonio cultural inmater"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-80",
+      "Artículo 80. Faltas graves."
     ]
   ],
   "lesionen": [
@@ -42275,6 +42479,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-184",
       "Artículo 184. Adjudicación de terrenos."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-146",
+      "Artículo 146. Procedimiento de revisión de actos nulos "
     ]
   ],
   "legitime": [
@@ -43655,6 +43865,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-119",
       "Artículo 119. Apertura de los centros públicos fuera de"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas correctoras de las conductas grave"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas correctoras de las conductas leves"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento para la imposición de medida"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-47",
+      "Artículo 47. Accesibilidad de los recursos y servicios "
     ]
   ],
   "lesionan": [
@@ -44289,6 +44523,90 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-48",
       "Artículo 48. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-65-bis",
+      "Artículo 65 bis. Control de las obligaciones materiales"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-118",
+      "Artículo 118. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-61",
+      "Artículo 61. Medidas provisionales previas a la apertur"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-225",
+      "Artículo 225. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas provisionales previas a la apertur"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-115",
+      "Artículo 115. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-60",
+      "Artículo 60. Actuación de la Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-69",
+      "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-80",
+      "Artículo 80. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-57",
+      "Artículo 57. Personal inspector."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-65",
+      "Artículo 65. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-69",
+      "Artículo 69. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-83",
+      "Artículo 83. Medidas provisionales."
     ]
   ],
   "legalizada": [
@@ -45091,6 +45409,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-189",
       "Artículo 189. Ocupación directa."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-19",
+      "Artículo 19. Desadscripción por incumplimiento del fin "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-34",
+      "Artículo 34. Devolución."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-219",
+      "Artículo 219. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title6",
+      "art-49",
+      "Artículo 49. Medidas derivadas de la actividad inspecto"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "legatarios": [
@@ -46437,6 +46791,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-16",
       "Artículo 16. Categorías de suelo rústico."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "levantarla": [
@@ -48587,6 +48959,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-18",
       "Artículo 18. Enajenación y gravamen."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-147",
+      "Artículo 147. Declaración de lesividad de actos anulabl"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-194",
+      "Artículo 194. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-125",
+      "Artículo 125. Proyecto de compensación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "lento": [
@@ -49025,6 +49421,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-9",
       "Artículo 9. Reparación de los daños."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-79",
+      "Artículo 79. Faltas muy graves."
     ]
   ],
   "legitiman": [
@@ -50343,6 +50745,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-105",
       "Artículo 105. Obligación de información en las actuacio"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-63",
+      "Artículo 63. Repercusión del canon."
     ]
   ],
   "leyenda": [
@@ -50657,6 +51071,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-115",
       "Artículo 115."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title7",
+      "art-70",
+      "Artículo 70. La distribución y dispensación de medicame"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title8",
+      "art-96",
+      "Artículo 96. Uniformidad."
     ]
   ],
   "ler": [
@@ -51119,6 +51545,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-81",
       "Artículo 81. Modificación de la cubierta vegetal y dive"
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lenosas": [
@@ -51755,6 +52187,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de fomento y apoyo a la creación e"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-87",
+      "Artículo 87. Concepto."
     ]
   ],
   "lecto": [
@@ -52569,6 +53007,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen aplicable a las actuaciones de tra"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-43",
+      "Artículo 43. El arbitraje."
     ]
   ],
   "lejano": [
@@ -52855,6 +53299,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-52",
       "Artículo 52. Colaboración con la inspección de protecci"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-78",
+      "Artículo 78. Informe técnico y propuesta de adjudicació"
     ]
   ],
   "leader": [
@@ -53279,6 +53729,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-66",
+      "Artículo 66. Medidas administrativas para la corrección"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title1",
+      "art-5",
+      "Artículo 5. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-57",
+      "Artículo 57. Personal inspector."
     ]
   ],
   "leyendo": [
@@ -53349,6 +53817,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-16",
       "Artículo 16. Análisis."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title1",
+      "art-5",
+      "Artículo 5. Propiedad de las piezas de caza."
     ]
   ],
   "lena": [
@@ -53771,6 +54245,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-59",
       "Artículo 59. Medidas de protección."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-55",
+      "Artículo 55. Medidas de protección."
     ]
   ],
   "legalizables": [
@@ -53923,6 +54403,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-221",
       "Artículo 221. Reducción de sanciones."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-152",
+      "Artículo 152. Obras y usos sin título habilitante en cu"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-158",
+      "Artículo 158. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-162",
+      "Artículo 162. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-55",
+      "Artículo 55. Medidas de protección."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title7",
+      "art-89-bis",
+      "Artículo 89 bis. Procedimiento de reposición de la lega"
     ]
   ],
   "legalizarse": [
@@ -54133,6 +54643,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Denominación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones leves."
     ]
   ],
   "lea": [
@@ -54663,6 +55179,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "lee": [
@@ -54721,6 +55249,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-46-bis",
       "Artículo 46 bis. Medidas de adopción directa por los ag"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-63",
+      "Artículo 63. Medidas de adopción directa por los agente"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de adopción directa por los agente"
     ]
   ],
   "letal": [
@@ -54735,6 +55275,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-74",
       "Art. 74. Clasificación."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lesionar": [
@@ -55173,6 +55719,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-23",
       "Artículo 23. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-40",
+      "Artículo 40. Condiciones."
     ]
   ],
   "legionella": [
@@ -55807,6 +56359,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-105-quater",
       "Artículo 105 quáter. Procedimiento y efectos."
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-2",
+      "Artículo 2. Reclasificación de suelos urbanos sin urban"
     ]
   ],
   "legitimando": [
@@ -55901,6 +56459,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-46",
       "Artículo 46. Servicios de transporte turístico."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-84",
+      "Artículo 84. Infracciones graves o muy graves por concu"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-46",
+      "Artículo 46. Escenarios deportivo-sociales y de formaci"
     ]
   ],
   "leonardo": [
@@ -56335,6 +56911,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-35",
       "Artículo 35. Técnicas de garantía de la integridad del "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-229",
+      "Artículo 229. Potestad de desahucio."
     ]
   ],
   "legionaria": [
@@ -56941,6 +57523,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-220",
       "Artículo 220. Circunstancias agravantes, atenuantes o e"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-20",
+      "Artículo 20. Titularidad de las oficinas de farmacia."
     ]
   ],
   "legitimador": [
@@ -58623,6 +59211,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-49",
       "Artículo 49. El profesorado lector."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-37",
+      "Artículo 37. Tasa por expedición de duplicados de la ta"
     ]
   ],
   "leishmaniosis": [
@@ -58873,6 +59467,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-168",
       "Artículo 168. Responsabilidad patrimonial."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-39",
+      "Artículo 39. Otros servicios."
     ]
   ],
   "levanta": [
@@ -59119,6 +59719,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "lechoso": [
@@ -60047,6 +60653,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-61",
       "Artículo 61. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-151",
+      "Artículo 151. Premio."
     ]
   ],
   "leerlos": [
@@ -60785,6 +61397,22 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-26",
       "Artículo 26. Personas beneficiarias."
+    ]
+  ],
+  "legitimaba": [
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-232",
+      "Artículo 232. Infracciones."
+    ]
+  ],
+  "lecce": [
+    [
+      "BOE-A-2012-11415",
+      "title4",
+      "art-104",
+      "Artículo 104. Infracciones leves."
     ]
   ]
 };

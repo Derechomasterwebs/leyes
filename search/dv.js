@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "title12",
       "art-151",
       "Artículo 151. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-31",
+      "Artículo 31. Tasa por servicio de reprografía de docume"
     ]
   ],
   "dvb": [

@@ -2639,6 +2639,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-142",
       "Artículo 142. Reglas para la información pública."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-36",
+      "Artículo 36. Representación."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-114",
+      "Artículo 114. Notificación de las liquidaciones tributa"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-90",
+      "Artículo 90. Trámites previos a la investigación de la "
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Redes primarias de fajas de gestión de"
     ]
   ],
   "edicto": [
@@ -2983,6 +3007,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-36",
+      "Artículo 36. Representación."
     ]
   ],
   "editar": [
@@ -9409,6 +9439,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-51",
       "Artículo 51. Promoción del deporte."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-63",
+      "Artículo 63. Causas."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-64",
+      "Artículo 64. Por razón de edad."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-65",
+      "Artículo 65. Por disminución de aptitudes psicofísicas."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-11",
+      "Artículo 11. Políticas prioritarias para el impulso dem"
     ]
   ],
   "edificio": [
@@ -10643,6 +10697,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-245",
       "Artículo 245. Modo de ejercicio de los derechos de tant"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-105",
+      "Artículo 105. Contenido del instrumento de equidistribu"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-119",
+      "Artículo 119. Exclusión de la expropiación."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21-ter",
+      "Artículo 21 ter. Personas responsables."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-23",
+      "Artículo 23. Nuevas edificaciones en terrenos forestale"
     ]
   ],
   "edificar": [
@@ -13073,6 +13151,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-104",
       "Artículo 104. Limitaciones a las licencias de parcelaci"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de la competencia urbanística."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-41",
+      "Artículo 41. Límites de sostenibilidad."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-42",
+      "Artículo 42. Calidad de vida y cohesión social."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-79",
+      "Artículo 79. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-99",
+      "Artículo 99. Concepto y cálculo."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-114",
+      "Artículo 114. Cargas de la urbanización."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-124",
+      "Artículo 124. Incorporación de propietarios a la junta "
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-150",
+      "Artículo 150. Régimen de parcelaciones y divisiones de "
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-158",
+      "Artículo 158. Tipificación de las infracciones urbaníst"
     ]
   ],
   "editores": [
@@ -15691,6 +15823,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-27",
       "Artículo 27. Inserciones gratuitas y de pago."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-59",
+      "Artículo 59. Enajenación a título oneroso."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-90",
+      "Artículo 90. Trámites previos a la investigación de la "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-91",
+      "Artículo 91. Exposición pública de las actuaciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-94",
+      "Artículo 94. Aprobación del proyecto básico."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-107",
+      "Artículo 107. Exposición pública de las actuaciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-109",
+      "Artículo 109. Aprobación del proyecto de polígono agrof"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-115",
+      "Artículo 115. Aprobación del proyecto de ordenación pro"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-120",
+      "Artículo 120. Procedimiento de formulación y aprobación"
     ]
   ],
   "edificabilidad": [
@@ -16843,6 +17029,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-31",
+      "Artículo 31. Tasa por servicio de reprografía de docume"
     ]
   ],
   "editara": [
@@ -17617,6 +17809,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-157",
       "Artículo 157. Reglas especiales para la gestión de las "
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-22",
+      "Artículo 22. Aprovechamiento urbanístico en el suelo ur"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-24",
+      "Artículo 24. Régimen y condiciones de edificación en el"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-41",
+      "Artículo 41. Límites de sostenibilidad."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-51",
+      "Artículo 51. Formulación y contenido."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-54",
+      "Artículo 54. Determinaciones en suelo urbano no consoli"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-65",
+      "Artículo 65. Disposiciones comunes a los planes de desa"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-99",
+      "Artículo 99. Concepto y cálculo."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-105",
+      "Artículo 105. Contenido del instrumento de equidistribu"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos de la delimitación espacial de un "
     ]
   ],
   "editando": [
@@ -18059,6 +18305,84 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-31",
       "Artículo 31. Régimen del suelo urbano."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title4",
+      "art-55",
+      "Artículo 55. Especialidades de los títulos municipales "
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-21",
+      "Artículo 21. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-29",
+      "Artículo 29. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-90",
+      "Artículo 90. Edificios fuera de ordenación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-153",
+      "Artículo 153. Obras terminadas sin título habilitante."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y criterios de la rehabilitación"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-38",
+      "Artículo 38. Sustitución forzosa."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-54",
+      "Artículo 54. Delimitación de las áreas de regeneración "
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title4",
+      "art-75",
+      "Artículo 75. Funciones de los centros de regeneración u"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-95",
+      "Artículo 95. Actuaciones en el área de rehabilitación i"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-45-bis",
+      "Artículo 45 bis. Usos sujetos a declaración responsable"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-21",
+      "Artículo 21. Suspensión cautelar motivada por la formul"
     ]
   ],
   "edificatorio": [
@@ -18247,6 +18571,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-109",
       "Artículo 109. Venta y sustitución forzosas."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones incompatibles."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-113",
+      "Artículo 113. Cumplimiento de las previsiones de gestió"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-46",
+      "Artículo 46. Concepto, declaración y contenido."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-26",
+      "Artículo 26. Definición y naturaleza del Registro de Pr"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-46",
+      "Artículo 46. Usos prohibidos."
     ]
   ],
   "editado": [
@@ -18475,6 +18829,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Documento."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-9",
+      "Artículo 9. Promoción del uso adecuado y seguro de los "
     ]
   ],
   "educador": [
@@ -19431,6 +19791,132 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-14",
       "Artículo 14. Proyectos de desarrollo de viviendas de ti"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-82",
+      "Artículo 82. Actuaciones de rehabilitación edificatoria"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-99",
+      "Artículo 99. Concepto y cálculo."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y criterios de la rehabilitación"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas obligadas y sus deberes."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos previos para la ordenación de l"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos de la delimitación espacial de un "
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones de rehabilitación edificatoria"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-15",
+      "Artículo 15. Planificación de las actuaciones en el med"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-16",
+      "Artículo 16. Tramitación simplificada de las modificaci"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas específicas de gestión de la rehabi"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title4",
+      "art-66",
+      "Artículo 66. Coordinación administrativa."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title4",
+      "art-68",
+      "Artículo 68. Funciones de las oficinas de rehabilitació"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title4",
+      "art-72",
+      "Artículo 72. Procedimiento de creación de los centros d"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title4",
+      "art-75",
+      "Artículo 75. Funciones de los centros de regeneración u"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-78",
+      "Artículo 78. Programas de financiación."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-79",
+      "Artículo 79. Acuerdos para la financiación de las actua"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-81",
+      "Artículo 81. Ayudas para la elaboración y tramitación d"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-96",
+      "Artículo 96. Bonificaciones fiscales municipales y reca"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-29",
+      "Artículo 29. Apoyo al acceso y a la permanencia en la v"
     ]
   ],
   "editen": [
@@ -19561,6 +20047,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-8",
       "Artículo 8. Se modifica la Ley 6/2009, de 9 de octubre,"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-99",
+      "Artículo 99. Notificaciones."
     ]
   ],
   "edim": [
@@ -19709,6 +20201,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-89",
       "Artículo 89. Principios para la gestión del parque públ"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-72",
+      "Artículo 72. Suelo para viviendas protegidas."
     ]
   ],
   "edificaren": [
@@ -20181,6 +20679,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-154",
       "Artículo 154. Reparcelación económica."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20",
+      "Artículo 20. Redes de fajas de gestión de biomasa."
     ]
   ],
   "edifica": [
@@ -20563,6 +21067,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-96",
       "Artículo 96. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-68",
+      "Artículo 68. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-21",
+      "Artículo 21. Deberes de los propietarios de suelo urban"
     ]
   ],
   "edifico": [
@@ -20607,6 +21123,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-78",
       "Artículo 78. Planes de actuación energética para la red"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligatoriedad del informe de evaluación de"
     ]
   ],
   "educar": [
@@ -21243,6 +21765,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-14",
       "Artículo 14. Proyectos de desarrollo de viviendas de ti"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-34",
+      "Artículo 34. Determinaciones de eficacia diferida."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-43",
+      "Artículo 43. Normas de calidad ambiental y paisajística"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-53",
+      "Artículo 53. Determinaciones en suelo urbano consolidad"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-55",
+      "Artículo 55. Determinaciones en suelo de núcleo rural."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-68",
+      "Artículo 68. Determinaciones."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos previos para la ordenación de l"
     ]
   ],
   "edafologia": [
@@ -21663,6 +22227,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-174",
       "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-20",
+      "Artículo 20. Restricciones a la publicidad, promoción y"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-35",
+      "Artículo 35. Publicidad, promoción y patrocinio de bebi"
     ]
   ],
   "edifact": [
@@ -21995,6 +22571,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-59",
       "Artículo 59. Oficinas de turismo."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-28",
+      "Artículo 28. Tasa por la expedición de productos de car"
     ]
   ],
   "edafoclimatico": [
@@ -22593,6 +23175,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-38",
       "Artículo 38. Áreas para la regeneración y renovación ur"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-136",
+      "Artículo 136. Órdenes de ejecución."
     ]
   ],
   "edafologicos": [
@@ -22727,6 +23315,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-54",
+      "Artículo 54. Delimitación de las áreas de regeneración "
     ]
   ],
   "educarla": [
@@ -22879,6 +23473,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-104",
       "Artículo 104. Limitaciones a las licencias de parcelaci"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-150",
+      "Artículo 150. Régimen de parcelaciones y divisiones de "
     ]
   ],
   "eduquen": [
@@ -22911,6 +23511,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-241",
       "Artículo 241. Obligaciones del adquirente."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligaciones de la persona adquirente."
     ]
   ],
   "edafologico": [
@@ -22935,6 +23541,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Tramitación electrónica del procedimiento d"
+    ]
+  ],
+  "edificase": [
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-150",
+      "Artículo 150. Régimen de parcelaciones y divisiones de "
     ]
   ]
 };

@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title2",
       "art-89",
       "Artículo 89. Publicidad en contratos de valor estimado "
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de contratos a centros especiales "
     ]
   ],
   "cpc": [
@@ -391,6 +397,22 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title4",
       "art-13",
       "Artículo 13. Órganos del Sistema de Ciencia, Tecnología"
+    ]
+  ],
+  "cpdi": [
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-84",
+      "Artículo 84. Centros de procesamiento de datos."
+    ]
+  ],
+  "cpdr": [
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-84",
+      "Artículo 84. Centros de procesamiento de datos."
     ]
   ]
 };

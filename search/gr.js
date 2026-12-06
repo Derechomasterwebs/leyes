@@ -6193,6 +6193,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-219",
+      "Artículo 219. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-28",
+      "Artículo 28. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "gravemente": [
@@ -13071,6 +13095,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-156",
+      "Artículo 156. Medidas especiales en competiciones o enc"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-28",
+      "Artículo 28. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza y adscripción."
     ]
   ],
   "grabacion": [
@@ -16507,6 +16549,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-31",
       "Artículo 31. Educación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-150",
+      "Artículo 150. Denuncia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-151",
+      "Artículo 151. Premio."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-217",
+      "Artículo 217. Denuncia ciudadana."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-80",
+      "Artículo 80. Condiciones del contrato de venta en subas"
     ]
   ],
   "gratificaciones": [
@@ -18979,6 +19045,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-30",
+      "Artículo 30. Renta familiar estandarizada."
     ]
   ],
   "grabarse": [
@@ -19211,6 +19283,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Reglamentos de organización."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-44",
+      "Artículo 44. Infracciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-112",
+      "Artículo 112. Graduación de las sanciones."
     ]
   ],
   "gravedad": [
@@ -20457,6 +20541,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-79",
       "Artículo 79. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-99",
+      "Artículo 99. Principio de proporcionalidad."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-233",
+      "Artículo 233. Sanciones."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-161",
+      "Artículo 161. Reglas para determinar la cuantía de las "
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-78",
+      "Artículo 78. Concurrencia de procedimientos."
     ]
   ],
   "graduaran": [
@@ -20975,6 +21083,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-45",
       "Artículo 45. Sanciones."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-71",
+      "Artículo 71. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-59",
+      "Artículo 59. Graduación."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-112",
+      "Artículo 112. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title6",
+      "art-61",
+      "Artículo 61. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -23451,6 +23583,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-49",
       "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title5",
+      "art-45",
+      "Artículo 45. De la condición de los municipios mineros."
     ]
   ],
   "granel": [
@@ -25221,6 +25359,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-78",
+      "Artículo 78. Usos y actividades prohibidas en los Camin"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y objeto del impuesto."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-2",
+      "Artículo 2. Liquidación y pago de la tasa fiscal sobre "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-74",
+      "Artículo 74. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-43",
+      "Artículo 43. Naturaleza y objeto."
     ]
   ],
   "gratuitas": [
@@ -26479,6 +26653,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes especiales de desarrollo de viviend"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-110",
+      "Artículo 110. Patrimonio bibliográfico de Galicia."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentación de las Directrices de ordena"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-31",
+      "Artículo 31. Documentación de los planes territoriales "
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-33",
+      "Artículo 33. Contenido y documentación de los planes te"
     ]
   ],
   "gratuitos": [
@@ -27273,6 +27471,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-24",
+      "Artículo 24. Permisos de pesca sin muerte."
+    ],
+    [
+      "BOE-A-1988-3612",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "gramos": [
@@ -27815,6 +28025,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-67",
+      "Artículo 67. Municiones."
     ]
   ],
   "gratuitamente": [
@@ -28983,6 +29199,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-20",
       "Artículo 20. Tramitación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-106",
+      "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-18",
+      "Artículo 18. Objetos de arte, antigüedades, joyas, piel"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-152",
+      "Artículo 152. Condiciones de acceso al recinto."
     ]
   ],
   "gravados": [
@@ -31433,6 +31667,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-6",
       "Artículo 6. Sujetos pasivos y reglas de sujeción."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title5",
+      "art-26",
+      "Artículo 26. Régimen económico correspondiente a la exp"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-133",
+      "Artículo 133. Lugar de las actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title2",
+      "art-20",
+      "Artículo 20. Tipos de gravamen y cuota tributaria."
     ]
   ],
   "gravado": [
@@ -31783,6 +32035,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen de usos de los montes públicos."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title2",
+      "art-18",
+      "Artículo 18. Simulación."
     ]
   ],
   "graven": [
@@ -32559,6 +32817,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-16",
       "Artículo 16. Impuestos cubiertos."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title2",
+      "art-17",
+      "Artículo 17. Fraude de ley."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-63",
+      "Artículo 63. Hipoteca legal tácita."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-64",
+      "Artículo 64. Afectación."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-12",
+      "Artículo 12. Ventas con pérdida."
     ]
   ],
   "granalla": [
@@ -34553,6 +34835,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title3",
+      "art-6",
+      "Artículo 6. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title6",
+      "art-60",
+      "Artículo 60. Sanciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracción tributaria por incumplir la obl"
     ]
   ],
   "grabado": [
@@ -34893,6 +35193,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-66",
       "Artículo 66. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-37",
+      "Artículo 37. Graduación."
     ]
   ],
   "gravar": [
@@ -35459,6 +35765,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-31",
       "Artículo 31. Límites de la disposición de los derechos."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-118",
+      "Artículo 118. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-44",
+      "Artículo 44. Destino de los recursos económicos y regla"
     ]
   ],
   "gravimetrica": [
@@ -36081,6 +36405,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-113",
+      "Artículo 113. Desarrollo."
     ]
   ],
   "granjas": [
@@ -36629,6 +36959,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Tasas."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-56",
+      "Artículo 56. Tasas por servicios de los Consejos Regula"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-35",
+      "Artículo 35. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-29",
+      "Artículo 29. Ordenación y gestión de la caza en las exp"
     ]
   ],
   "gravan": [
@@ -36853,6 +37201,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-55",
       "Artículo 55. Dotación."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-65",
+      "Artículo 65. Derecho de retención."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-26",
+      "Artículo 26. Información y marcado de precios en los es"
     ]
   ],
   "grad": [
@@ -37159,6 +37519,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-75",
       "Artículo 75. Administración digital."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos generales de los obligados tributa"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-84",
+      "Artículo 84. Obligación de la Administración tributaria"
     ]
   ],
   "gravosas": [
@@ -37347,6 +37719,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-94",
       "Artículo 94. Convenios urbanísticos."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title3",
+      "art-99",
+      "Artículo 99. Expropiación en materia de accesibilidad."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title6",
+      "art-51",
+      "Artículo 51. Normas de aplicación directa para las inst"
     ]
   ],
   "graficas": [
@@ -37835,6 +38219,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-15",
       "Artículo 15. Transparencia y publicidad de la contratac"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-106",
+      "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-20",
+      "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-67",
+      "Artículo 67. Facultades del personal con funciones insp"
     ]
   ],
   "grande": [
@@ -39165,6 +39573,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-21",
+      "Artículo 21. Suspensión cautelar motivada por la formul"
     ]
   ],
   "granallas": [
@@ -39471,6 +39885,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-45-bis",
+      "Artículo 45 bis. Usos sujetos a declaración responsable"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-45-ter",
+      "Artículo 45 ter. Usos permitidos en la zona de servidum"
     ]
   ],
   "grua": [
@@ -40091,6 +40529,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "graciosa": [
@@ -40525,6 +40969,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-43",
       "Artículo 43. Corregulación y fomento de la autorregulac"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "grafismos": [
@@ -40895,6 +41345,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "granuladas": [
@@ -41477,6 +41933,60 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-18",
       "Artículo 18. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title4",
+      "art-22",
+      "Artículo 22. Concesiones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-124",
+      "Artículo 124. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-142",
+      "Artículo 142. Criterios de gradaciones de las sanciones"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-87",
+      "Artículo 87. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-55-bis",
+      "Artículo 55 bis. Procedimiento sancionador especial par"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-67",
+      "Artículo 67. Gradación."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-68",
+      "Artículo 68. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-9",
+      "Artículo 9. La infraestructura verde."
     ]
   ],
   "grifos": [
@@ -41567,6 +42077,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "grg": [
@@ -41779,6 +42295,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-37",
       "Artículo 37. Criterios de proporcionalidad de las sanci"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "grabo": [
@@ -42363,6 +42885,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-34",
       "Artículo 34. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-15",
+      "Artículo 15. La prevención en el ámbito comunitario."
     ]
   ],
   "grafes": [
@@ -42517,6 +43045,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
     ]
   ],
   "gravasen": [
@@ -43013,6 +43547,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-156",
+      "Artículo 156. Medidas especiales en competiciones o enc"
     ]
   ],
   "grosera": [
@@ -43931,6 +44471,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-35",
       "Artículo 35. Honores militares a rendir por la Guardia "
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-142",
+      "Artículo 142. Criterios de gradaciones de las sanciones"
     ]
   ],
   "gravera": [
@@ -43993,6 +44539,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "graena": [
@@ -44139,6 +44691,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "grm80": [
@@ -44163,6 +44721,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-2",
       "Artículo 2. Principios constitutivos, ámbito territoria"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-28",
+      "Artículo 28. Señalización, publicidad y promoción de la"
     ]
   ],
   "graduable": [
@@ -47235,6 +47799,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-7",
       "Artículo 7. Libertad de ejercicio y títulos habilitante"
+    ]
+  ],
+  "grao": [
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-10",
+      "Artículo 10. Escalas y especialidades de los cuerpos de"
+    ]
+  ],
+  "grafitis": [
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-158",
+      "Artículo 158. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-162-bis",
+      "Artículo 162 bis. Reposición de la situación alterada a"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-61",
+      "Artículo 61. Tipificación de las infracciones."
+    ]
+  ],
+  "granito": [
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición."
     ]
   ]
 };

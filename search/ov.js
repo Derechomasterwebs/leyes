@@ -819,6 +819,24 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "ovalos": [
@@ -987,6 +1005,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title6",
       "art-89",
       "Artículo 89. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-56",
+      "Artículo 56. Tasas por servicios de los Consejos Regula"
     ]
   ],
   "ovoide": [
@@ -1389,6 +1413,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "ovulos": [
@@ -1433,6 +1463,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-51",
       "Artículo 51. Reconocimiento de programas de mejora."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "ovocitos": [
@@ -2009,6 +2045,22 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title4",
       "art-81",
       "Artículo 81. Aprobación y efectos de los instrumentos d"
+    ]
+  ],
+  "ovedo": [
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-73",
+      "Artículo 73. Concepto de los Caminos de Santiago."
+    ]
+  ],
+  "ovoalbumina": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ]
 };

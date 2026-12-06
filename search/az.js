@@ -1669,6 +1669,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title5",
       "art-43",
       "Artículo 43. Corregulación y fomento de la autorregulac"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "azul": [
@@ -2193,6 +2199,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-79",
+      "Artículo 79. Desarrollo sostenible de las políticas y s"
     ]
   ],
   "azudes": [

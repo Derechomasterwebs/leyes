@@ -3753,6 +3753,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-25",
       "Artículo 25. Programas y presupuestos."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-80-bis",
+      "Artículo 80 bis. Colaboración entre administraciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "tarifario": [
@@ -4487,6 +4499,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-10",
       "Artículo 10. Estudio informativo o anteproyecto: defini"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen tarifario del Consorcio de Transpo"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-80-bis",
+      "Artículo 80 bis. Colaboración entre administraciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-82",
+      "Artículo 82. Régimen económico y tarifario de los servi"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-53",
+      "Artículo 53. Tipo de gravamen."
     ]
   ],
   "tasa": [
@@ -6881,6 +6917,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen excepcional de renuncia al régimen "
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-45",
+      "Artículo 45. Responsables."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-96",
+      "Artículo 96. Ejecución y conservación de obras de urban"
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title2",
+      "art-3",
+      "Artículo 3. El titular del derecho a la información asi"
     ]
   ],
   "tareas": [
@@ -10359,6 +10413,66 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-60",
       "Artículo 60. Toma de muestras y control analítico."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-63",
+      "Artículo 63. Hipoteca legal tácita."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-111",
+      "Artículo 111. Recursos contra las resoluciones adoptada"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title5",
+      "art-78",
+      "Artículo 78. Régimen de aplicación."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido y forma del contrato de arrendam"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-13",
+      "Artículo 13. Adscripciones y desadscripciones de bienes"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-94",
+      "Artículo 94. Competencia."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido del libro del edificio."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-64",
+      "Artículo 64. Práctica de las pruebas analíticas."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
     ]
   ],
   "tablon": [
@@ -11599,6 +11713,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-142",
       "Artículo 142. Reglas para la información pública."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-16",
+      "Artículo 16. Plazos."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-36",
+      "Artículo 36. Representación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-153",
+      "Artículo 153. Incoación del procedimiento, publicación "
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title2",
+      "art-21",
+      "Artículo 21. Información pública e informe de las admin"
     ]
   ],
   "tasacion": [
@@ -13585,6 +13723,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-26",
       "Artículo 26. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-32",
+      "Artículo 32. Limitaciones al consumo."
     ]
   ],
   "taxis": [
@@ -13869,6 +14019,54 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-46",
       "Artículo 46. Medidas complementarias a la educación esc"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-27",
+      "Artículo 27. Imagen."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-30",
+      "Artículo 30. Paradas."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-31",
+      "Artículo 31. Concertación en la vía pública."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-32",
+      "Artículo 32. Concertación mediante la utilización de me"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-37",
+      "Artículo 37. Servicio nocturno."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-38",
+      "Artículo 38. Taxis adaptados."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-41",
+      "Artículo 41. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-44",
+      "Artículo 44. Áreas territoriales de prestación conjunta"
     ]
   ],
   "tabaquica": [
@@ -13889,6 +14087,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-17",
       "Artículo 17. Del destino de las sanciones impuestas."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "tabacos": [
@@ -14973,6 +15177,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-61",
       "Artículo 61. Inspección."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-80-bis",
+      "Artículo 80 bis. Colaboración entre administraciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-83",
+      "Artículo 83. Integración tarifaria y de información del"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-68",
+      "Artículo 68. Utilización de medios propios."
     ]
   ],
   "tardar": [
@@ -16967,6 +17189,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-64",
       "Artículo 64. Efectos de la declaración de interés auton"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-87",
+      "Artículo 87. Financiación de las actuaciones de iniciat"
     ]
   ],
   "tasadora": [
@@ -17295,6 +17523,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas de gestión."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-24",
+      "Artículo 24. El personal de las Instituciones Museístic"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-64",
+      "Artículo 64. Tasaciones periciales e informes técnicos."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-118",
+      "Artículo 118. Tasación conjunta: tramitación, aprobació"
     ]
   ],
   "tarifa": [
@@ -21949,6 +22201,66 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-84",
       "Artículo 84. Los gestores, la recogida, el tratamiento,"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title2",
+      "art-4",
+      "Artículo 4. Tala del arbolado urbano."
+    ],
+    [
+      "BOE-A-2026-3012",
+      "title4",
+      "art-7",
+      "Artículo 7. Arbolado de especial protección."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-52",
+      "Artículo 52. De los instrumentos de ordenación o de ges"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-142",
+      "Artículo 142. Licencias urbanísticas y comunicaciones p"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Negocios patrimoniales de enajenación "
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "tampones": [
@@ -22847,6 +23159,48 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-48",
+      "Artículo 48. Tasa de espectáculos públicos y actividade"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-41",
+      "Artículo 41. Actividades sometidas a licencia o autoriz"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias autonómicas."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-16",
+      "Artículo 16. Protección de las personas menores de edad"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones graves."
     ]
   ],
   "tarjeta": [
@@ -24831,6 +25185,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-17",
       "Artículo 17. Extinción por prescripción de los créditos"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
     ]
   ],
   "taric": [
@@ -26485,6 +26845,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-21",
       "Artículo 21. Objetivos de la Estrategia Plurianual de C"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-15",
+      "Artículo 15. Políticas activas de la Xunta de Galicia e"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-75",
+      "Artículo 75. Especialidades en materia de gestión de pe"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-108",
+      "Artículo 108. Actuaciones para la inclusión digital."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-14",
+      "Artículo 14. Colaboración con el sector privado."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-63",
+      "Artículo 63. Educación no formal y voluntariado."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-68",
+      "Artículo 68. Estímulo de las actividades económicas."
     ]
   ],
   "tamanos": [
@@ -26613,6 +27009,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-58",
+      "Artículo 58. Orden anual de pesca continental."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-62",
+      "Artículo 62. Repoblaciones piscícolas."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión para el Impulso Demográfico."
     ]
   ],
   "tacticos": [
@@ -27807,6 +28221,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-100",
       "Artículo 100. Modalidades y ejercicio de la función int"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title5",
+      "art-45",
+      "Artículo 45. De la condición de los municipios mineros."
     ]
   ],
   "tablados": [
@@ -28545,6 +28965,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-32",
       "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-32",
+      "Artículo 32. Concertación mediante la utilización de me"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-40",
+      "Artículo 40. Régimen económico."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-41",
+      "Artículo 41. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
     ]
   ],
   "taxi": [
@@ -29363,6 +29807,90 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-4",
+      "Artículo 4. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos para su titularidad."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación del número de licencias de ta"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-7",
+      "Artículo 7. Contingentación específica del número máxim"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-8",
+      "Artículo 8. Adjudicación de licencias de taxi."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones cuantitativas por titular."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-10",
+      "Artículo 10. Dedicación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-11",
+      "Artículo 11. Suspensión de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-12",
+      "Artículo 12. Extinción de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de las autorizaciones interurb"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-14",
+      "Artículo 14. Determinación del número de las autorizaci"
     ]
   ],
   "tardia": [
@@ -29593,6 +30121,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-11",
       "Artículo 11. Exclusión de la renta derivada del transpo"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-69",
+      "Artículo 69. Incorporación al sistema educativo."
     ]
   ],
   "tacha": [
@@ -30351,6 +30885,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-7",
       "Artículo 7. Valoración en situación de suelo rural."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-129",
+      "Artículo 129. Obtención del suelo de los sistemas gener"
     ]
   ],
   "tarificacion": [
@@ -31393,6 +31933,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-18",
       "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title1",
+      "art-5",
+      "Artículo 5. Explanación, calzada y arcén."
     ]
   ],
   "talar": [
@@ -35221,6 +35767,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuantía y ejecución de la garantía."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
     ]
   ],
   "tachadura": [
@@ -36307,6 +36859,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-50",
       "Artículo 50. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-26",
+      "Artículo 26. Tasa por la prestación de servicios admini"
     ]
   ],
   "taludes": [
@@ -36483,6 +37041,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-119",
       "Artículo 119. Documentación técnica para la solicitud d"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-46",
+      "Artículo 46. Criterios específicos de intervención en e"
     ]
   ],
   "tangil": [
@@ -37211,6 +37787,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title15",
       "art-14-4",
       "Artículo 14. Otras reservas."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-6",
+      "Artículo 6. De las demarcaciones hidrográficas en Galic"
     ]
   ],
   "tajuna": [
@@ -37419,6 +38001,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-214",
       "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-45-bis",
+      "Artículo 45 bis. Usos sujetos a declaración responsable"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen general y competencia."
     ]
   ],
   "tablero": [
@@ -37463,6 +38081,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento para la gestión de la biomas"
     ]
   ],
   "talave": [
@@ -37925,6 +38549,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-34",
       "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-40",
+      "Artículo 40. Actividades sometidas a declaración respon"
     ]
   ],
   "tallar": [
@@ -39011,6 +39641,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-19",
       "Artículo 19. Taxímetro."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-41",
+      "Artículo 41. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-44",
+      "Artículo 44. Áreas territoriales de prestación conjunta"
     ]
   ],
   "taradas": [
@@ -39321,6 +39963,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de suelo urbanizable directam"
     ]
   ],
   "tacoronte": [
@@ -39857,6 +40511,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "talasoterapia": [
@@ -39929,6 +40589,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-42",
       "Artículo 42. Criterios específicos de intervención en e"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-46",
+      "Artículo 46. Criterios específicos de intervención en e"
     ]
   ],
   "tase": [
@@ -40069,6 +40735,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-8",
+      "Artículo 8. Adjudicación de licencias de taxi."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-17",
+      "Artículo 17. Transmisión de títulos habilitantes."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-33",
+      "Artículo 33. Contratación o reserva previa."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
     ]
   ],
   "talarse": [
@@ -40263,6 +40953,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ]
+  ],
+  "tartarica": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ]
 };

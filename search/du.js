@@ -1643,6 +1643,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-3",
       "Artículo 3. Características generales."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-5",
+      "Artículo 5. Desarrollo de indicadores cuantitativos."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-87",
+      "Artículo 87. Formación profesional."
     ]
   ],
   "duelo": [
@@ -2885,6 +2897,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-57",
       "Artículo 57. Contenido y finalidad del derecho."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases de carreteras."
     ]
   ],
   "duplicidad": [
@@ -4017,6 +4035,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-50",
       "Artículo 50. Operaciones estadísticas independientes."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title2",
+      "art-8",
+      "Artículo 8. Autoprovisión de bienes y de servicios dent"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación."
     ]
   ],
   "duplo": [
@@ -7021,6 +7051,60 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title15",
       "art-243",
       "Artículo 243. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-22",
+      "Artículo 22. Tasa por servicios administrativos."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-36",
+      "Artículo 36. Tasa por expedición de títulos y otros con"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-37",
+      "Artículo 37. Tasa por expedición de duplicados de la ta"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-40",
+      "Artículo 40. Tasa por la expedición de certificados de "
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-47",
+      "Artículo 47. Tasas derivadas de la actividad del juego."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-51",
+      "Artículo 51. Tasa por la gestión técnico-facultativa de"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "duda": [
@@ -11397,6 +11481,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-87",
       "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-21",
+      "Artículo 21. Reserva de viviendas de futura construcció"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-63",
+      "Artículo 63. Derecho de desistimiento."
     ]
   ],
   "duradera": [
@@ -11753,6 +11849,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-160",
       "Artículo 160. Contenido de la Cuenta General de la Comu"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos básicos de los consumidores."
     ]
   ],
   "dudar": [
@@ -12093,6 +12195,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "duchas": [
@@ -12275,6 +12389,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-28",
       "Artículo 28. Condiciones para el acceso y la utilizació"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "duenos": [
@@ -12841,6 +12967,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-192",
       "Artículo 192. Fomento de la reforestación."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-87",
+      "Artículo 87. Decomiso."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title6",
+      "art-51",
+      "Artículo 51. Normas de aplicación directa para las inst"
     ]
   ],
   "duplicaran": [
@@ -14167,6 +14317,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-51",
       "Artículo 51. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-12",
+      "Artículo 12. Perímetros de alto riesgo de incendio."
     ]
   ],
   "duraderas": [
@@ -14243,6 +14399,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-88",
+      "Artículo 88. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas correctoras de las conductas grave"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas correctoras de las conductas leves"
     ]
   ],
   "duero": [
@@ -14473,6 +14647,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-6",
+      "Artículo 6. De las demarcaciones hidrográficas en Galic"
     ]
   ],
   "dunares": [
@@ -14665,6 +14845,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-10",
       "Artículo 10. Información pública."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-16",
+      "Artículo 16. Servicios de apoyo."
     ]
   ],
   "duros": [
@@ -14925,6 +15111,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-26",
       "Artículo 26. Humedal protegido."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "duelas": [
@@ -15097,6 +15295,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Sistema de identificación."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title4",
+      "art-58",
+      "Artículo 58. Dominio en los portales web."
     ]
   ],
   "duque": [
@@ -15803,6 +16007,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
     ]
   ],
   "dudarse": [
@@ -16391,6 +16601,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "durables": [

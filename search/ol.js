@@ -891,6 +891,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "olimpicas": [
@@ -1033,6 +1039,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión de Evaluación del Deporte de Alto "
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-58",
+      "Artículo 58. Órganos de gobierno, de representación y d"
     ]
   ],
   "olimpiadas": [
@@ -1181,6 +1193,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-546-13",
       "Artículo 546-13. Inmisiones ilegítimas."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "olimpica": [
@@ -2107,6 +2125,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones específicas en relación con el"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "olivicultores": [
@@ -3177,6 +3201,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-99",
       "Artículo 99. Agrocultura en explotaciones agrarias pref"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "olfatometria": [

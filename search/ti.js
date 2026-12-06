@@ -14251,6 +14251,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-47",
       "Artículo 47. Órganos competentes para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-231",
+      "Artículo 231. Responsabilidades."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "titulados": [
@@ -15455,6 +15467,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-76",
       "Artículo 76. Fomento del empleo y apoyo a la emprendedu"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title6",
+      "art-83",
+      "Artículo 83. Requisitos de las instalaciones."
     ]
   ],
   "tipificacion": [
@@ -16599,6 +16617,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-71",
       "Artículo 71. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-184",
+      "Artículo 184. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-87",
+      "Artículo 87. Procedimiento."
     ]
   ],
   "tipificar": [
@@ -16835,6 +16865,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-132",
+      "Artículo 132. Responsables."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-67",
+      "Artículo 67. Infracciones simples."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-185",
+      "Artículo 185. Faltas muy graves."
     ]
   ],
   "tir": [
@@ -17909,6 +17957,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-26",
+      "Artículo 26. Otros servicios de las Instituciones Museí"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-33",
+      "Artículo 33. Limitaciones a la publicidad y patrocinio."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-34",
+      "Artículo 34. Limitaciones al acceso a determinados esta"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "tiendan": [
@@ -18421,6 +18505,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-5",
       "Artículo 5. Salud laboral."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos mínimos de las competiciones of"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-95",
+      "Artículo 95. Pliegos de condiciones y criterios de eval"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de los cuerpos de Policía local."
     ]
   ],
   "ticu": [
@@ -20429,6 +20531,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-73",
       "Artículo 73. Disposiciones especiales de las IIC de inv"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-25",
+      "Artículo 25. Instrumentos de financiación."
     ]
   ],
   "tipicas": [
@@ -20629,6 +20737,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title4",
+      "art-108",
+      "Artículo 108. Multas y graduación."
     ]
   ],
   "tipicos": [
@@ -21161,6 +21275,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-61",
       "Artículo 61. Definición de determinadas especificacione"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-16",
+      "Artículo 16. La prevención en el ámbito sanitario."
     ]
   ],
   "tipifique": [
@@ -21193,6 +21313,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-37",
       "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "titulizar": [
@@ -22519,6 +22645,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-86",
       "Artículo 86. Medios de cobro y pago."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-49",
+      "Artículo 49. Reducción de oficio de la cuota tributaria"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-51",
+      "Artículo 51. Formas de pago."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Aplazamiento y fraccionamiento del pag"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title2",
+      "art-9",
+      "Artículo 9. Administración y cobro."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "tierras": [
@@ -23507,6 +23663,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-62",
+      "Artículo 62. Coordinación catastral."
     ]
   ],
   "tiradas": [
@@ -24919,6 +25081,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-269",
       "Artículo 269. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-236",
+      "Artículo 236. Competencias sancionadoras."
     ]
   ],
   "titulizadas": [
@@ -26551,6 +26719,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-194",
       "Artículo 194. Competencia y procedimiento para el otorg"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-23",
+      "Artículo 23. Farmacéutico/a adjunto/a."
     ]
   ],
   "ticket": [
@@ -26597,6 +26771,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores en materia de vivienda."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-41",
+      "Artículo 41. Niveles de protección."
     ]
   ],
   "tienda": [
@@ -26977,6 +27157,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-9",
       "Artículo 9. Principio de equivalencia y determinación d"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-70",
+      "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-71",
+      "Artículo 71. Tipología de venta ambulante o no sedentar"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y objetivos fundamentales en materia "
     ]
   ],
   "tipologicas": [
@@ -27105,6 +27315,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-114",
       "Artículo 114. Exoneración de condiciones urbanísticas."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-46",
+      "Artículo 46. Criterios específicos de intervención en e"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-24",
+      "Artículo 24. Régimen y condiciones de edificación en el"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-39",
+      "Artículo 39. Condiciones generales de las edificaciones"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-55",
+      "Artículo 55. Determinaciones en suelo de núcleo rural."
     ]
   ],
   "tipifican": [
@@ -27485,6 +27719,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title12",
       "art-191",
       "Artículo 191. Calificación de las infracciones en mater"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-77",
+      "Artículo 77. Personas responsables, obligación de comun"
     ]
   ],
   "titularidades": [
@@ -28063,6 +28303,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-22",
       "Artículo 22. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-204",
+      "Artículo 204. Control de inscripción en el Inventario g"
     ]
   ],
   "tireostatico": [
@@ -28153,6 +28405,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-32",
       "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-10",
+      "Artículo 10. El precio de los productos y servicios."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-31",
+      "Artículo 31. Documento justificativo de la relación de "
     ]
   ],
   "tickets": [
@@ -28347,6 +28611,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-217",
       "Artículo 217. Demolición de edificaciones protegidas."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-133",
+      "Artículo 133. Formas de explotación de los bienes o der"
     ]
   ],
   "tipifi": [
@@ -28903,6 +29173,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Armamento."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-40",
+      "Artículo 40. Actividades sometidas a declaración respon"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-68",
+      "Artículo 68. Dispositivos auxiliares prohibidos."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios técnicos."
     ]
   ],
   "titeres": [
@@ -29473,6 +29761,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-32",
       "Artículo 32. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-186",
+      "Artículo 186. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-187",
+      "Artículo 187. Faltas leves."
     ]
   ],
   "tipograficamente": [
@@ -29601,6 +29901,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-22",
+      "Artículo 22. Criterios sobre publicidad, promoción y pa"
     ]
   ],
   "tirachinas": [
@@ -29649,6 +29955,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "tipografica": [
@@ -29669,6 +29981,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-81",
+      "Artículo 81. Señalización de los Caminos de Santiago."
     ]
   ],
   "titulara": [
@@ -30187,6 +30505,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-254",
       "Artículo 254. Infracciones de las entidades privadas co"
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title1",
+      "art-5",
+      "Artículo 5. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-107",
+      "Artículo 107. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-16",
+      "Artículo 16. Conductas leves contrarias a la convivenci"
     ]
   ],
   "tiflotecnico": [
@@ -31137,6 +31473,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-16",
       "Artículo 16. Categorías de los bienes muebles."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
     ]
   ],
   "tipologico": [

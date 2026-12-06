@@ -9491,6 +9491,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-61",
       "Artículo 61. Prescripción."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-48",
+      "Artículo 48. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-59",
+      "Artículo 59. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-165",
+      "Artículo 165. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-38",
+      "Artículo 38. Prescripción."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-88",
+      "Artículo 88. Prescripción."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title10",
+      "art-82",
+      "Artículo 82. Prescripción."
     ]
   ],
   "ejercitar": [
@@ -11453,6 +11489,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas en materia de subvenciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-63",
+      "Artículo 63. Derecho de desistimiento."
     ]
   ],
   "ejecuta": [
@@ -13931,6 +13973,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Potestades y competencias."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title1",
+      "art-8",
+      "Artículo 8. Presunción de legalidad. Ejecutividad."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-118",
+      "Artículo 118. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-155",
+      "Artículo 155. Actos impugnables."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-84",
+      "Artículo 84. Ejecutividad del planeamiento."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-152",
+      "Artículo 152. Obras y usos sin título habilitante en cu"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-92",
+      "Artículo 92. Reducción y eficacia de las sanciones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-95",
+      "Artículo 95. Ejecutividad de la resolución sancionadora"
     ]
   ],
   "ejes": [
@@ -14623,6 +14707,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-32",
       "Artículo 32. Contenido de la Estrategia Territorial de "
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan sectorial de actividades extractivas "
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-13",
+      "Artículo 13. Planeamiento de la defensa frente a los in"
     ]
   ],
   "eje": [
@@ -15363,6 +15459,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title4",
+      "art-92",
+      "Artículo 92. Protección de las vías de circulación."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-89",
+      "Artículo 89. Objetivos perseguidos."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-42",
+      "Artículo 42. Definición."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Redes primarias de fajas de gestión de"
     ]
   ],
   "ejecutiva": [
@@ -24595,6 +24715,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-45",
       "Artículo 45. Régimen de distribución imponible."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-57",
+      "Artículo 57. Definición de cazador/a."
     ]
   ],
   "ejercerlos": [
@@ -24777,6 +24903,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-47",
+      "Artículo 47. Educación y formación en materia de consum"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-48",
+      "Artículo 48. Actuación administrativa."
     ]
   ],
   "ejercerla": [
@@ -25103,6 +25241,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-61",
       "Artículo 61. Autorizaciones y registros sanitarios."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-83-bis",
+      "Artículo 83 bis. Clases, competencia y ordenación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-65",
+      "Artículo 65. Órganos competentes para la adquisición de"
     ]
   ],
   "ejecutarse": [
@@ -30949,6 +31099,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-10",
       "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza y adscripción."
     ]
   ],
   "ejecutoriedad": [
@@ -31475,6 +31631,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title3",
+      "art-63",
+      "Artículo 63. Contenido."
     ]
   ],
   "ejercerse": [
@@ -36191,6 +36353,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-16",
       "Artículo 16. Datos de origen administrativo."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-120",
+      "Artículo 120. Ejecución de la garantía."
     ]
   ],
   "ejecutando": [
@@ -36445,6 +36613,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-119",
       "Artículo 119. Suspensión y revisión de licencias."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-58",
+      "Artículo 58. Órganos de gobierno, de representación y d"
     ]
   ],
   "ejecutase": [
@@ -37609,6 +37783,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-77",
       "Artículo 77. Medidas de seguridad y defensa de los mont"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title2",
+      "art-22",
+      "Artículo 22. Aprobación definitiva."
     ]
   ],
   "ejecute": [
@@ -41103,6 +41289,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-49",
       "Artículo 49. Ejercicio de las opciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de los entes locales."
     ]
   ],
   "ejercerlo": [
@@ -42063,6 +42255,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-10",
       "Artículo 10. Composición del patronato."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-114",
+      "Artículo 114. Notificación de las liquidaciones tributa"
     ]
   ],
   "ejemplaridad": [
@@ -42287,6 +42485,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-64",
       "Artículo 64. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-73",
+      "Artículo 73. Principios de actuación."
     ]
   ],
   "ejercientes": [
@@ -43069,6 +43273,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-25",
       "Artículo 25. Acreditación y registro de entidades colab"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title8",
+      "art-73",
+      "Artículo 73. Incompatibilidades."
     ]
   ],
   "ejerciente": [
@@ -43799,6 +44009,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-38",
+      "Artículo 38. Necesidad de título habilitante."
     ]
   ],
   "ejercitasen": [
@@ -43831,6 +44047,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-26",
       "Artículo 26. Ejercicio de los derechos ante un encargad"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-42",
+      "Artículo 42. Derechos de las personas usuarias."
     ]
   ],
   "ejercitarlo": [
@@ -45395,6 +45617,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-81",
       "Artículo 81. Segundas y sucesivas transmisiones forzosa"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones graves."
     ]
   ],
   "ejerciera": [
@@ -46179,6 +46407,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones técnicas y de seguridad."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones de los/las artista"
     ]
   ],
   "ejecutorio": [
@@ -47271,6 +47529,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-15",
       "Artículo 15. Control de ejecución de los planes de inve"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-96",
+      "Artículo 96. Mejoras."
     ]
   ],
   "ejerciendolas": [
@@ -48291,6 +48555,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ejecutoriado": [
@@ -49961,6 +50231,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-57",
       "Artículo 57. Adquisición de terrenos por las comunidade"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-19",
+      "Artículo 19. Desadscripción por incumplimiento del fin "
     ]
   ],
   "ejecutivamente": [
@@ -50163,6 +50439,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-109",
       "Artículo 109. De las operaciones de endeudamiento de la"
+    ]
+  ],
+  "ejemplificador": [
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-11",
+      "Artículo 11. Inversor o inversora particular de apoyo a"
     ]
   ]
 };

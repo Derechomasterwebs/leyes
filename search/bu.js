@@ -3669,6 +3669,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones de los servicios comunitarios bá"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
     ]
   ],
   "buenas": [
@@ -7465,6 +7471,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-119",
       "Artículo 119. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-102",
+      "Artículo 102. Definición."
     ]
   ],
   "bursatil": [
@@ -7889,6 +7901,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-25",
       "Artículo 25. Derecho de superficie."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-19",
+      "Artículo 19. Programas y actuaciones complementarias a "
     ]
   ],
   "buscador": [
@@ -9119,6 +9137,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-29",
       "Artículo 29. Recogida de residuos, preparación para la "
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "butlleti": [
@@ -10985,6 +11009,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-94",
+      "Artículo 94. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20",
+      "Artículo 20. Redes de fajas de gestión de biomasa."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title5",
+      "art-76",
+      "Artículo 76. Finalidad y objetivos de la planificación "
     ]
   ],
   "buscaran": [
@@ -11113,6 +11155,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-62",
       "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title4",
+      "art-31",
+      "Artículo 31. Dispensa de requisitos."
     ]
   ],
   "burunduky": [
@@ -11447,6 +11495,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-14",
       "Artículo 14. Red Local por el Clima."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title3",
+      "art-51",
+      "Artículo 51. Publicación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-51",
+      "Artículo 51. Contratación del servicio."
     ]
   ],
   "burgos": [
@@ -12141,6 +12201,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title9",
       "art-54-bis",
       "Artículo 54 bis. Fomento de la actividad comercial en l"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-11",
+      "Artículo 11. Políticas prioritarias para el impulso dem"
     ]
   ],
   "bujias": [
@@ -12353,6 +12419,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-4",
       "Artículo 4. Actuaciones y programas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title3",
+      "art-49",
+      "Artículo 49. Plan de ordenación cinegética."
     ]
   ],
   "buzon": [
@@ -12513,6 +12591,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-17",
       "Artículo 17. Descripción del sistema."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title4",
+      "art-58",
+      "Artículo 58. Dominio en los portales web."
     ]
   ],
   "bullying": [
@@ -13067,6 +13151,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "buto": [
@@ -13569,6 +13659,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-28",
       "Artículo 28. Condiciones para la venta de productos u o"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-26",
+      "Artículo 26. Sistema único de registro."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-38",
+      "Artículo 38. Interacciones informales."
     ]
   ],
   "bubalus": [
@@ -13703,6 +13805,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title4",
+      "art-56",
+      "Artículo 56. Instrumentos específicos de financiación p"
     ]
   ],
   "buk": [
@@ -13749,6 +13857,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "buenavista": [
@@ -14219,6 +14333,22 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-76",
       "Artículo 76. Leves."
+    ]
+  ],
+  "butanol": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "buitrones": [
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ]
 };

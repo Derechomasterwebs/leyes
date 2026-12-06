@@ -37,6 +37,18 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos obligatorios mínimos de venta o c"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-34",
+      "Artículo 34. Limitaciones al acceso a determinados esta"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "cbrl": [

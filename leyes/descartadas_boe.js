@@ -3351,5 +3351,29 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2021-9286": {
     "fechaAct": "20260223T111949Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2022-2686": {
+    "fechaAct": "20260223T104958Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2022-15292": {
+    "fechaAct": "20260223T103215Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2023-24418": {
+    "fechaAct": "20260223T102101Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2024-16940": {
+    "fechaAct": "20260220T110948Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2025-10211": {
+    "fechaAct": "20260220T103404Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2021-4397": {
+    "fechaAct": "20260219T133608Z",
+    "motivo": "sin fecha informada"
   }
 };

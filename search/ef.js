@@ -12501,6 +12501,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-18",
       "Artículo 18. Enajenación y gravamen."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-38",
+      "Artículo 38. Interacciones informales."
     ]
   ],
   "efectuara": [
@@ -18131,6 +18143,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-63",
       "Artículo 63. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "efectue": [
@@ -23089,6 +23107,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title12",
       "art-142",
       "Artículo 142. Devengo."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos, concesiones mineras y proyectos "
     ]
   ],
   "efectuarla": [
@@ -23637,6 +23661,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-21",
       "Artículo 21. Gestión."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-103",
+      "Artículo 103. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-133",
+      "Artículo 133. Formas de explotación de los bienes o der"
     ]
   ],
   "eficazmente": [
@@ -24341,6 +24377,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-50",
       "Artículo 50. Agentes de la autoridad."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas para la prevención, detección y tr"
     ]
   ],
   "eficientes": [
@@ -26685,6 +26727,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-14",
       "Artículo 14. Identificación."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-158",
+      "Artículo 158. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto y funciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title3",
+      "art-30",
+      "Artículo 30. Nombramiento y cese del personal eventual."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-88",
+      "Artículo 88. Competencia y procedimiento."
     ]
   ],
   "efluente": [
@@ -26849,6 +26921,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title8",
       "art-57-sexies",
       "Artículo 57 sexies. Autorización de vertido."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "efluentes": [
@@ -27259,6 +27337,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-46",
       "Artículo 46. Prevención y lucha contra la contaminación"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-32",
+      "Artículo 32. Disposiciones específicas en el ámbito del"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title6",
+      "art-83",
+      "Artículo 83. Normas sobre vertidos de aguas residuales "
     ]
   ],
   "efectuarle": [
@@ -27415,6 +27511,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-70",
       "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-149",
+      "Artículo 149. Medidas para evitar actos violentos, raci"
     ]
   ],
   "efe": [
@@ -27943,6 +28045,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-10",
       "Artículo 10. Criterios de valoración sustantiva."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-114",
+      "Artículo 114. Fomento de la innovación digital."
     ]
   ],
   "efimeras": [
@@ -28141,6 +28249,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
     ]
   ],
   "efectuaba": [

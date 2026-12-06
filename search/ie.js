@@ -964,5 +964,13 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
     ]
+  ],
+  "iee": [
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de informe de evaluación de los ed"
+    ]
   ]
 };

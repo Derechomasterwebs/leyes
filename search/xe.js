@@ -679,6 +679,42 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-147",
+      "Artículo 147. Objetivos esenciales."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-149",
+      "Artículo 149. Medidas para evitar actos violentos, raci"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-157",
+      "Artículo 157. Infracciones de las personas organizadora"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-158",
+      "Artículo 158. Infracciones de los espectadores."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-159",
+      "Artículo 159. Infracciones de otras personas."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "xenofobos": [
@@ -807,6 +843,36 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-149",
+      "Artículo 149. Medidas para evitar actos violentos, raci"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-153",
+      "Artículo 153. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-157",
+      "Artículo 157. Infracciones de las personas organizadora"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-159",
+      "Artículo 159. Infracciones de otras personas."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-93",
+      "Artículo 93. Sanciones accesorias."
     ]
   ],
   "xenofobo": [
@@ -839,6 +905,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-153",
+      "Artículo 153. Condiciones de permanencia en el recinto."
     ]
   ],
   "xenofobas": [
@@ -913,6 +985,24 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title4",
       "art-37",
       "Artículo 37. Reglas específicas para la graduación de l"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-149",
+      "Artículo 149. Medidas para evitar actos violentos, raci"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-152",
+      "Artículo 152. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-163",
+      "Artículo 163. Criterios modificativos de la responsabil"
     ]
   ],
   "xerostomia": [
@@ -1019,6 +1109,28 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "xestur": [
+    [
+      "BOE-A-2022-18601",
+      "title1",
+      "art-5",
+      "Artículo 5. Censo de suelo empresarial de Galicia."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title6",
+      "art-56",
+      "Artículo 56. Incentivos en las condiciones de enajenaci"
+    ]
+  ],
+  "xestion": [
+    [
+      "BOE-A-2025-237",
+      "title6",
+      "art-56",
+      "Artículo 56. Incentivos en las condiciones de enajenaci"
     ]
   ]
 };

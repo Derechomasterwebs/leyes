@@ -12561,6 +12561,72 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-4",
+      "Artículo 4. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-10",
+      "Artículo 10. Objeto y ámbito territorial."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-13",
+      "Artículo 13. Tramitación y aprobación."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-14",
+      "Artículo 14. Entrada en vigor y publicidad."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-15",
+      "Artículo 15. Vigencia."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación y revisión."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title4",
+      "art-19",
+      "Artículo 19. Clasificación y ocupación de los tramos de"
     ]
   ],
   "pleno": [
@@ -20779,6 +20845,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-51",
       "Artículo 51. Criterios para el desarrollo del Plan Gene"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-202",
+      "Artículo 202. Acceso al Inventario general de bienes y "
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-58",
+      "Artículo 58. Concepto y objeto de los planes de dinamiz"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones en materia hidráulica."
     ]
   ],
   "planteados": [
@@ -21189,6 +21273,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. Planificación."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-41",
+      "Artículo 41. Silencio administrativo en determinados pr"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-60",
+      "Artículo 60. Procedimiento de planteamiento y aprobació"
     ]
   ],
   "plantearse": [
@@ -21917,6 +22013,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-154",
       "Artículo 154. Ámbito."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-43",
+      "Artículo 43. Procedimiento en la estimación indirecta."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-155",
+      "Artículo 155. Actos impugnables."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-161",
+      "Artículo 161. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-93",
+      "Artículo 93. Competencia y procedimiento."
     ]
   ],
   "planteamiento": [
@@ -23487,6 +23607,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-124",
       "Artículo 124. Discrepancias."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-94",
+      "Artículo 94. Consultas tributarias."
     ]
   ],
   "pluralidad": [
@@ -26269,6 +26395,60 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-10",
       "Artículo 10. Integración del personal de las Policías L"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-72",
+      "Artículo 72. Competencias y organización administrativa"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-125",
+      "Artículo 125. Garantía de derechos."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-126",
+      "Artículo 126. Licencia por riesgo en el embarazo o dura"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-146",
+      "Artículo 146. Régimen de la Seguridad Social y derechos"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-195",
+      "Artículo 195. Suspensión provisional de funciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-42",
+      "Artículo 42. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title5",
+      "art-79",
+      "Artículo 79. Prestación de servicios en áreas empresari"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-113",
+      "Artículo 113. Cumplimiento de las previsiones de gestió"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-128",
+      "Artículo 128. Sustitución del sistema de compensación."
     ]
   ],
   "plenaria": [
@@ -27353,6 +27533,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-53",
       "Artículo 53. Arbitraje y otras formas de resolución con"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title6",
+      "art-78",
+      "Artículo 78. Iniciativa gallega de ayuntamientos empren"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title1",
+      "art-11",
+      "Artículo 11. Suministro único de datos."
     ]
   ],
   "pluralismo": [
@@ -27853,6 +28051,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y principios de actuación."
     ]
   ],
   "plen": [
@@ -31269,6 +31473,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-155",
       "Artículo 155. Conflictos de competencia."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-162",
+      "Artículo 162. Solución extrajudicial de conflictos cole"
     ]
   ],
   "planos": [
@@ -32521,6 +32731,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-73",
+      "Artículo 73. Concepto de los Caminos de Santiago."
     ]
   ],
   "platino": [
@@ -33143,6 +33359,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-33",
       "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "plasticos": [
@@ -35897,6 +36131,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-51",
+      "Artículo 51. Tasa por la gestión técnico-facultativa de"
     ]
   ],
   "plantacion": [
@@ -39385,6 +39625,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title2",
+      "art-5",
+      "Artículo 5. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines de la actividad urbanística."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-22",
+      "Artículo 22. Aprovechamiento urbanístico en el suelo ur"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-51",
+      "Artículo 51. Formulación y contenido."
     ]
   ],
   "planchas": [
@@ -40689,6 +40953,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas generales."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías de bienes inmuebles declarados "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-85",
+      "Artículo 85. Periodicidad y efectos."
     ]
   ],
   "pluripatologias": [
@@ -43581,6 +43857,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-101",
       "Artículo 101. Planificación y programación."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-51",
+      "Artículo 51. Planificación."
     ]
   ],
   "plenario": [
@@ -44033,6 +44315,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-227",
       "Artículo 227. Bienes integrantes."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title6",
+      "art-79",
+      "Artículo 79. Requisitos."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-83-bis",
+      "Artículo 83 bis. Rectificación de errores de los instru"
     ]
   ],
   "plural": [
@@ -46157,6 +46451,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios de planificación."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-46",
+      "Artículo 46. Constitución, órganos de gobierno y régime"
     ]
   ],
   "planificadas": [
@@ -46525,6 +46825,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-157",
       "Artículo 157. Reglas especiales para la gestión de las "
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-45",
+      "Artículo 45. Sistema de notificaciones electrónicas de "
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-104",
+      "Artículo 104. Indisponibilidad técnica de los servicios"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-33",
+      "Artículo 33. Contenido y documentación de los planes te"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones."
     ]
   ],
   "pluviales": [
@@ -46953,6 +47277,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-46",
       "Artículo 46. Almacenamiento."
+    ],
+    [
+      "BOE-A-1989-2954",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-32",
+      "Artículo 32. Disposiciones específicas en el ámbito del"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-45",
+      "Artículo 45. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-65",
+      "Artículo 65. Liquidaciones y autoliquidaciones."
     ]
   ],
   "planificaciones": [
@@ -47135,6 +47483,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-37",
       "Artículo 37. Relaciones entre planes."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-35",
+      "Artículo 35. Objeto, ámbito y funciones de los planes s"
     ]
   ],
   "planificador": [
@@ -47751,6 +48105,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficina de Cambio Climático de Galicia."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-105",
+      "Artículo 105. Reglas comunes a los procedimientos."
     ]
   ],
   "plato": [
@@ -48071,6 +48431,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-16",
       "Artículo 16. Composición, administración y disposición "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-101",
+      "Artículo 101. Imposición de condiciones, cargas y gravá"
     ]
   ],
   "playa": [
@@ -48583,6 +48949,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title4",
+      "art-19",
+      "Artículo 19. Clasificación y ocupación de los tramos de"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title7",
+      "art-29",
+      "Artículo 29. Competencias de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-35",
+      "Artículo 35. Usos y actividades en suelo rústico."
     ]
   ],
   "plastica": [
@@ -48975,6 +49365,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Deslinde de términos municipales."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido de la ordenación del territorio."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentación de las Directrices de ordena"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-31",
+      "Artículo 31. Documentación de los planes territoriales "
     ]
   ],
   "ploidia": [
@@ -49245,6 +49653,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-156",
       "Artículo 156. Criterios y reglas para la planificación "
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios de planificación."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-15",
+      "Artículo 15. Planificación de las actuaciones en el med"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-59",
+      "Artículo 59. La Inspección de Consumo de la Xunta de Ga"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-12",
+      "Artículo 12. Perímetros de alto riesgo de incendio."
     ]
   ],
   "plurinacionales": [
@@ -49623,6 +50055,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-33",
       "Artículo 33. Contenidos mínimos del Plan de ciencia, te"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-106",
+      "Artículo 106. Concepto."
     ]
   ],
   "planas": [
@@ -49711,6 +50149,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-29",
       "Artículo 29. Empoderamiento y participación en el ámbit"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-31",
+      "Artículo 31. Actuaciones de suelo empresarial no previs"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-29",
+      "Artículo 29. Contratación accesible a las pymes y empre"
     ]
   ],
   "plantada": [
@@ -50635,6 +51085,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-61",
       "Artículo 61. Planes anuales de aprovechamientos foresta"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-97",
+      "Artículo 97. Auditorías de seguridad de la información."
     ]
   ],
   "pleamar": [
@@ -50915,6 +51371,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-42",
       "Artículo 42. Bienes litigiosos."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-110",
+      "Artículo 110. Venta de bienes y derechos litigiosos."
     ]
   ],
   "plantadas": [
@@ -51497,6 +51959,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "plasmen": [
@@ -51757,6 +52225,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-38",
+      "Artículo 38. Interacciones informales."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-29",
+      "Artículo 29. Objeto, ámbito y funciones de los planes t"
     ]
   ],
   "platica": [
@@ -51971,6 +52451,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-138",
       "Artículo 138. Expediente de contratación de tramitación"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
     ]
   ],
   "plumas": [
@@ -52611,6 +53103,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "planifique": [
@@ -52685,6 +53183,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-27",
       "Artículo 27. Catálogos de cláusulas climáticas para la "
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-10",
+      "Artículo 10. Objeto y ámbito territorial."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-15",
+      "Artículo 15. Beneficios de la incorporación a la Red de"
     ]
   ],
   "plaguicida": [
@@ -53223,6 +53733,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-546-9",
       "Artículo 546-9. Paso del agua."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
     ]
   ],
   "pliegues": [
@@ -53393,6 +53909,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Alianza Gallega por el Clima."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de prevención orientadas a la dism"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-73",
+      "Artículo 73. Establecimiento de servicios."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-35",
+      "Artículo 35. Documentación."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-41",
+      "Artículo 41. Efectos de la aprobación."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-40",
+      "Artículo 40. Objeto, ámbito y funciones de los proyecto"
     ]
   ],
   "plasticidad": [
@@ -53569,6 +54115,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-41",
+      "Artículo 41. Edificios no catalogados o con nivel de pr"
     ]
   ],
   "platforming": [
@@ -53647,6 +54199,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-564-4",
       "Artículo 564-4. Régimen jurídico voluntario."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-56",
+      "Artículo 56. Aprovechamientos individuales en montes ve"
     ]
   ],
   "plantare": [
@@ -53811,6 +54369,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. Revocación de la declaración."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-73",
+      "Artículo 73. Justificación de la aplicación de las subv"
     ]
   ],
   "pluvio": [
@@ -54151,6 +54715,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-119",
+      "Artículo 119. Contenido de los planes de dinamización d"
     ]
   ],
   "plurifuncionalidad": [
@@ -54385,6 +54955,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-60",
       "Artículo 60. Planes Parciales."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-38",
+      "Artículo 38. Entornos de protección subsidiarios."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones."
     ]
   ],
   "plantearen": [
@@ -54931,6 +55513,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-70",
       "Artículo 70. Determinaciones de protección de zonas pat"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-56",
+      "Artículo 56. Contenido del plan especial de protección."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-60",
+      "Artículo 60. Contenido de los instrumentos específicos "
     ]
   ],
   "pluralista": [
@@ -55147,6 +55741,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-28",
+      "Artículo 28. Tasa por la expedición de productos de car"
     ]
   ],
   "plazamiento": [
@@ -55857,6 +56457,38 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones legales."
+    ]
+  ],
+  "ploteada": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-28",
+      "Artículo 28. Tasa por la expedición de productos de car"
+    ]
+  ],
+  "plantearon": [
+    [
+      "BOE-A-2015-5677",
+      "title10",
+      "art-202",
+      "Artículo 202. Relación de puestos de trabajo."
+    ]
+  ],
+  "planifican": [
+    [
+      "BOE-A-2022-18601",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "pladiga": [
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-48",
+      "Artículo 48. Extinción, remate, vigilancia, investigaci"
     ]
   ]
 };

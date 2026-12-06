@@ -7069,6 +7069,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-45",
+      "Artículo 45. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-46",
+      "Artículo 46. Concesiones demaniales."
     ]
   ],
   "otorgue": [
@@ -8959,6 +8971,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title7",
+      "art-192",
+      "Artículo 192. Régimen urbanístico de los inmuebles del "
     ]
   ],
   "otorgara": [
@@ -10517,6 +10535,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-46",
+      "Artículo 46. Revocación y caducidad."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-21",
+      "Artículo 21. Acreditaciones."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title3",
+      "art-29",
+      "Artículo 29. Reposición de servicios y bienes afectados"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-49",
+      "Artículo 49. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title10",
+      "art-77",
+      "Artículo 77. Infracciones."
     ]
   ],
   "otorgaron": [
@@ -11247,6 +11295,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-103",
       "Artículo 103. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-56",
+      "Artículo 56. Rescate de las concesiones."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title4",
+      "art-8",
+      "Artículo 8. Las voluntades anticipadas."
     ]
   ],
   "otorgandole": [
@@ -11459,6 +11519,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-128",
       "Artículo 128. Procedimiento previo a la expropiación po"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-136",
+      "Artículo 136. Actas en disconformidad y de prueba preco"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-78",
+      "Artículo 78. Informe técnico y propuesta de adjudicació"
     ]
   ],
   "otorgantes": [
@@ -12103,6 +12175,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-91",
       "Artículo 91. Parcelación urbanística."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-56",
+      "Artículo 56. Rescate de las concesiones."
     ]
   ],
   "otorgaran": [
@@ -14373,6 +14451,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-21",
       "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-34",
+      "Artículo 34. Suelo rústico de especial protección."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-48",
+      "Artículo 48. Viviendas protegidas de promoción pública "
     ]
   ],
   "otorgasen": [
@@ -14399,6 +14489,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-8",
       "Artículo 8. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-64",
+      "Artículo 64. Tasaciones periciales e informes técnicos."
     ]
   ],
   "otorgando": [
@@ -14881,6 +14977,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-108",
       "Artículo 108. Especies exóticas invasoras."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-171",
+      "Artículo 171. Propuesta de reparto."
     ]
   ],
   "otorgaren": [
@@ -15131,6 +15233,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-34",
       "Artículo 34. Titulares de redes de distribución cerrada"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-54",
+      "Artículo 54. Transmisión de derechos reales."
     ]
   ],
   "otorgandose": [
@@ -15289,6 +15397,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-162",
       "Artículo 162. Tramitación de los Estatutos y constituci"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-63",
+      "Artículo 63. Repercusión del canon."
     ]
   ],
   "otc": [
@@ -15827,6 +15941,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-93",
       "Artículo 93. Ocupación directa."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-47",
+      "Artículo 47. Principios generales."
     ]
   ],
   "otorgaba": [
@@ -15847,6 +15967,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-58",
       "Artículo 58. Potestad de desahucio administrativo."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-230",
+      "Artículo 230. Procedimiento de desahucio."
     ]
   ],
   "otor": [
@@ -15889,6 +16015,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-62",
       "Artículo 62. Clases."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title8",
+      "art-57",
+      "Artículo 57. Clases de incentivos."
     ]
   ],
   "othello": [

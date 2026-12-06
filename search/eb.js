@@ -749,6 +749,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title8",
       "art-107",
       "Artículo 107. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-15",
+      "Artículo 15. Información mínima de las convocatorias."
     ]
   ],
   "eba": [

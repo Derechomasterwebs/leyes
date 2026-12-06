@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title3",
       "art-21",
       "Artículo 21. Objetivo nacional de reducción de la expos"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-48",
+      "Artículo 48. Otorgamiento de autorizaciones."
     ]
   ],
   "pm10": [
@@ -437,6 +443,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title7",
       "art-61",
       "Artículo 61. El Puesto de Mando Avanzado (PMA)."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
     ]
   ],
   "pmv": [

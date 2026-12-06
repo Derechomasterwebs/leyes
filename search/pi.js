@@ -3573,6 +3573,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-35",
+      "Artículo 35. Particularidades de los procedimientos de "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-14",
+      "Artículo 14. Cambio de régimen."
     ]
   ],
   "pierdan": [
@@ -3959,6 +3971,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-177",
       "Artículo 177. Cambio de calificación jurídica mediante "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-167",
+      "Artículo 167. Situación de servicios especiales."
     ]
   ],
   "piden": [
@@ -4353,6 +4371,180 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos autonómicos competentes."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-6",
+      "Artículo 6. Mecanismos de colaboración y cooperación."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones vinculadas con el turismo."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones en materia hidráulica."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-30",
+      "Artículo 30. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-31",
+      "Artículo 31. Especies pescables."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-36",
+      "Artículo 36. Comercialización y transporte de la pesca "
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-41",
+      "Artículo 41. Cotos de pesca."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-45",
+      "Artículo 45. Tramos de agua de especial interés para la"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-48",
+      "Artículo 48. Aguas no pescables."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-50",
+      "Artículo 50. Reservas piscícolas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-51",
+      "Artículo 51. Planificación."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-53",
+      "Artículo 53. Contenido y vigencia del Plan gallego de o"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-55",
+      "Artículo 55. Planes técnicos de gestión de los recursos"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-56",
+      "Artículo 56. Contenido y vigencia de los planes técnico"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento de aprobación de los planes "
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-58",
+      "Artículo 58. Orden anual de pesca continental."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-59",
+      "Artículo 59. Restricciones a los aprovechamientos piscí"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-60",
+      "Artículo 60. Frezaderos."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-61",
+      "Artículo 61. Sueltas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-62",
+      "Artículo 62. Repoblaciones piscícolas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-63",
+      "Artículo 63. Centros ictiogénicos."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title6",
+      "art-65",
+      "Artículo 65. Pesca continental de carácter etnográfico."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-70",
+      "Artículo 70. Vigilantes privados de pesca fluvial."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "pisos": [
@@ -4745,6 +4937,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-56",
       "Artículo 56. Medidas para el acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "pignoraticios": [
@@ -5681,6 +5879,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-74",
       "Artículo 74. Sistemas de actuación."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title5",
+      "art-70",
+      "Artículo 70. Pérdida de la condición de personal labora"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pignoracion": [
@@ -5953,6 +6163,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-14",
+      "Artículo 14. Políticas activas de la Xunta de Galicia e"
     ]
   ],
   "pinacotecas": [
@@ -6173,6 +6389,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-33",
       "Artículo 33. Autorización de intervenciones, prohibicio"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
     ]
   ],
   "pinturas": [
@@ -6397,6 +6619,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-105-bis",
       "Artículo 105 bis. Actos sujetos a declaración responsab"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-18",
+      "Artículo 18. Objetos de arte, antigüedades, joyas, piel"
     ]
   ],
   "pintados": [
@@ -6423,6 +6651,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-11-2",
       "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-53",
+      "Artículo 53. Publicidad."
     ]
   ],
   "pilotos": [
@@ -7207,6 +7441,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-121",
+      "Artículo 121. Orden de prelación."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "pinos": [
@@ -7891,6 +8149,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-134",
       "Artículo 134. Debate y votación."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-79",
+      "Artículo 79. Obligación de resolver."
     ]
   ],
   "pidieren": [
@@ -8569,6 +8833,102 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones en materia hidráulica."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-23",
+      "Artículo 23. Permisos de pesca."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-30",
+      "Artículo 30. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-32",
+      "Artículo 32. Especies amenazadas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-40",
+      "Artículo 40. Aguas sometidas a régimen especial."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-44",
+      "Artículo 44. Cotos de pesca intensiva."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-45",
+      "Artículo 45. Tramos de agua de especial interés para la"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-55",
+      "Artículo 55. Planes técnicos de gestión de los recursos"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-56",
+      "Artículo 56. Contenido y vigencia de los planes técnico"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-59",
+      "Artículo 59. Restricciones a los aprovechamientos piscí"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-78",
+      "Artículo 78. Reparación del daño causado e indemnizació"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-87",
+      "Artículo 87. Decomiso."
     ]
   ],
   "piedra": [
@@ -9073,6 +9433,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-33",
       "Artículo 33. Objetivos de mitigación de emisiones difus"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-5",
+      "Artículo 5. Desarrollo de indicadores cuantitativos."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "piscinas": [
@@ -9465,6 +9837,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para establecimientos de alojamient"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-32",
+      "Artículo 32. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-47",
+      "Artículo 47. Supuestos de no sujeción y exenciones."
     ]
   ],
   "pivat": [
@@ -13479,6 +13863,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-51",
+      "Artículo 51. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-81",
+      "Artículo 81. Causas."
     ]
   ],
   "pii": [
@@ -13847,6 +14249,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-3",
       "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20",
+      "Artículo 20. Redes de fajas de gestión de biomasa."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Redes terciarias de fajas de gestión d"
     ]
   ],
   "pipa": [
@@ -14961,6 +15375,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-110",
       "Artículo 110. Actividades permitidas, autorizables y pr"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones incompatibles."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-12",
+      "Artículo 12. Perímetros de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-16",
+      "Artículo 16. Planeamiento municipal de prevención y def"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20",
+      "Artículo 20. Redes de fajas de gestión de biomasa."
     ]
   ],
   "pignorado": [
@@ -15087,6 +15531,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title13",
       "art-178",
       "Artículo 178. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-56",
+      "Artículo 56. Tipo de gravamen."
     ]
   ],
   "pisshiki": [
@@ -15283,6 +15733,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-56",
       "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-18",
+      "Artículo 18. Objetos de arte, antigüedades, joyas, piel"
     ]
   ],
   "pintado": [
@@ -15321,6 +15777,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Adquisición de la vivienda habitual."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-45-bis",
+      "Artículo 45 bis. Usos sujetos a declaración responsable"
     ]
   ],
   "pic": [
@@ -15697,6 +16165,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-86",
       "Artículo 86. Deber de adaptación al ambiente."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title4",
+      "art-91",
+      "Artículo 91. Adaptación al ambiente y protección del pa"
     ]
   ],
   "pidiendo": [
@@ -16683,6 +17157,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-350",
       "Artículo 350. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-48",
+      "Artículo 48. Tasa de espectáculos públicos y actividade"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "pianeamiento": [
@@ -18779,6 +19265,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-67",
       "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-51",
+      "Artículo 51. Condiciones que deben cumplir las repoblac"
     ]
   ],
   "piezometrica": [
@@ -18949,6 +19441,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-12",
       "Artículo 12. Unidad de producción."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-56",
+      "Artículo 56. Tipo de gravamen."
     ]
   ],
   "pictografico": [
@@ -19091,6 +19589,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Matrícula de los buques y embarcaciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
     ]
   ],
   "pick": [
@@ -19203,6 +19707,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-158",
+      "Artículo 158. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-162-bis",
+      "Artículo 162 bis. Reposición de la situación alterada a"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-61",
+      "Artículo 61. Tipificación de las infracciones."
     ]
   ],
   "pistolas": [
@@ -20055,6 +20595,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos generales."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-11",
+      "Artículo 11. Desafectación y competencia."
     ]
   ],
   "piadosas": [
@@ -20349,6 +20895,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición."
     ]
   ],
   "piernas": [
@@ -21387,6 +21945,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-90",
+      "Artículo 90. Prohibición de las ventas piramidales."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "pisar": [
@@ -22339,6 +22909,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-19",
       "Artículo 19. Zona de protección."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-44",
+      "Artículo 44. Usos autorizables en la zona de servidumbr"
     ]
   ],
   "pielagos": [
@@ -22737,6 +23313,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title4",
+      "art-69",
+      "Artículo 69. Red de oficinas de rehabilitación."
     ]
   ],
   "pisef": [
@@ -23109,6 +23691,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-52",
       "Artículo 52. Los servicios mínimos de los entes locales"
+    ]
+  ],
+  "pictoricas": [
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-83",
+      "Artículo 83. Concepto."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-86",
+      "Artículo 86. Patrimonio artístico de la Xunta de Galici"
+    ]
+  ],
+  "pirotecnias": [
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-35",
+      "Artículo 35. Usos y actividades en suelo rústico."
+    ]
+  ],
+  "piramidales": [
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-90",
+      "Artículo 90. Prohibición de las ventas piramidales."
     ]
   ]
 };

@@ -3214,5 +3214,13 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "art-75",
       "Artículo 75. Zonas de marisqueo, especies permitidas y "
     ]
+  ],
+  "cnp": [
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-55-bis",
+      "Artículo 55 bis. Procedimiento sancionador especial par"
+    ]
   ]
 };

@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["rv"] = {
       "articulo-quinto-tasa-por-prestacion-de-servicios-y-realizaci",
       "Artículo quinto. Tasa por prestación de servicios y rea"
     ]
+  ],
+  "rvtc": [
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-51",
+      "Artículo 51. Contratación del servicio."
+    ]
   ]
 };

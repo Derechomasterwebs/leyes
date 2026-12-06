@@ -1005,6 +1005,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-84",
+      "Artículo 84. Disposiciones generales."
     ]
   ],
   "oneroso": [
@@ -3677,6 +3683,60 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-49",
+      "Artículo 49. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-142",
+      "Artículo 142. Criterios de gradaciones de las sanciones"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-65",
+      "Artículo 65. Órganos competentes para la adquisición de"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-93",
+      "Artículo 93. Objeto."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-162",
+      "Artículo 162. Enajenación onerosa."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-76",
+      "Artículo 76. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-52",
+      "Artículo 52. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-44",
+      "Artículo 44. Transmisión inter vivos."
     ]
   ],
   "onomastica": [
@@ -3837,6 +3897,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-98",
       "Artículo 98. Medidas provisionales y disposiciones caut"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-62",
+      "Artículo 62. Medidas provisionales durante el procedimi"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas preventivas durante el procedimien"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-83",
+      "Artículo 83. Medidas provisionales."
     ]
   ],
   "onda": [
@@ -4783,6 +4861,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title5",
+      "art-22",
+      "Artículo 22. Composición, funcionamiento y facultades."
     ]
   ],
   "ondeara": [

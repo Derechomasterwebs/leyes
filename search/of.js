@@ -4131,6 +4131,54 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-38",
       "Artículo 38. Procedimientos de pública concurrencia."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-76",
+      "Artículo 76. Adjudicación de los contratos de gestión d"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-89",
+      "Artículo 89. Concurso."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title6",
+      "art-83",
+      "Artículo 83. Requisitos de las instalaciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-37",
+      "Artículo 37. Requisitos generales."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-38",
+      "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-81",
+      "Artículo 81. Requisitos de la oferta en subasta pública"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-33",
+      "Artículo 33. Servicios de atención al consumidor."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-43",
+      "Artículo 43. Movilidad."
     ]
   ],
   "ofrecer": [
@@ -13311,6 +13359,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-48",
+      "Artículo 48. Concepto."
     ]
   ],
   "ofrecerse": [
@@ -13745,6 +13799,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-49",
       "Artículo 49. Acceso a la información de la licitación."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-20",
+      "Artículo 20. Restricciones a la publicidad, promoción y"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-35",
+      "Artículo 35. Publicidad, promoción y patrocinio de bebi"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-160",
+      "Artículo 160. Sanciones."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-21",
+      "Artículo 21. Reserva de viviendas de futura construcció"
     ]
   ],
   "ofertadas": [
@@ -14599,6 +14677,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-92",
       "Artículo 92. Fórmulas de acceso al parque público de vi"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-48",
+      "Artículo 48. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-74",
+      "Artículo 74. Reservas."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-56",
+      "Artículo 56. Concepto."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-43",
+      "Artículo 43. Movilidad."
     ]
   ],
   "ofertada": [
@@ -14883,6 +14985,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-210",
       "Artículo 210. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-16",
+      "Artículo 16. Menciones obligatorias en la publicidad de"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-43",
+      "Artículo 43. Movilidad."
     ]
   ],
   "ofertar": [
@@ -15401,6 +15521,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-93",
       "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-82",
+      "Artículo 82. Régimen económico y tarifario de los servi"
     ]
   ],
   "ofrecido": [
@@ -16485,6 +16611,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-37",
       "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-15",
+      "Artículo 15. Conductas gravemente perjudiciales para la"
     ]
   ],
   "ofrezca": [
@@ -18175,6 +18307,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de estabilización del empleo tempo"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-49",
+      "Artículo 49. Condiciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "ofrecen": [
@@ -19199,6 +19349,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-72",
       "Artículo 72. Clarificación de la propiedad, acceso y mo"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-10",
+      "Artículo 10. El precio de los productos y servicios."
     ]
   ],
   "ofrecera": [
@@ -20589,6 +20745,78 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-3",
       "Artículo 3. Cálculo de la compensación económica para c"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-54",
+      "Artículo 54. Oferta pública de arrendamiento de fincas."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-95",
+      "Artículo 95. Pliegos de condiciones y criterios de eval"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-97",
+      "Artículo 97. Procedimiento de concurrencia de las propu"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-100",
+      "Artículo 100. Actuaciones de puesta en marcha del políg"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-116",
+      "Artículo 116. Actuaciones de ejecución."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-77",
+      "Artículo 77. Apertura de propuestas."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-121",
+      "Artículo 121. Procedimiento abierto."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-129",
+      "Artículo 129. Concurrencia de adquirentes."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones de la oferta."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-37",
+      "Artículo 37. Requisitos generales."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-60",
+      "Artículo 60. Necesidad de consentimiento expreso."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title8",
+      "art-64",
+      "Artículo 64. Promoción de sistemas de valorización inte"
     ]
   ],
   "ofreceran": [
@@ -21203,6 +21431,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-30-bis",
       "Artículo 30 bis. Derecho a la protección en caso de cat"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de estabilización del empleo tempo"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title4",
+      "art-58",
+      "Artículo 58. Dominio en los portales web."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-70",
+      "Artículo 70. Guías en materia de configuración digital "
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-92",
+      "Artículo 92. Intranet corporativa."
     ]
   ],
   "ofreciera": [
@@ -21247,6 +21499,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-147",
       "Artículo 147. Cumplimiento de los plazos."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-10",
+      "Artículo 10. El precio de los productos y servicios."
     ]
   ],
   "ofrecerle": [
@@ -22229,6 +22487,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-19",
       "Artículo 19. Especificidades relativas a la admisibilid"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de estabilización del empleo tempo"
     ]
   ],
   "oficinales": [
@@ -22615,6 +22879,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-19",
+      "Artículo 19. Zonas de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones de las unidades de farmacia de a"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title7",
+      "art-70",
+      "Artículo 70. La distribución y dispensación de medicame"
     ]
   ],
   "oferte": [
@@ -22779,6 +23067,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-6",
       "Artículo 6. Pérdida de las garantías."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-80",
+      "Artículo 80. Adaptación de la explotación de los contra"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-81",
+      "Artículo 81. Requisitos de la oferta en subasta pública"
     ]
   ],
   "ofendida": [
@@ -23501,6 +23801,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "ofertarse": [
@@ -24351,6 +24657,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-1988-3612",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "ofimaticos": [
@@ -25065,6 +25383,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-56",
       "Artículo 56. Información."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-15",
+      "Artículo 15. Carácter vinculante de la publicidad."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-18",
+      "Artículo 18. Información previa a la venta."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-59",
+      "Artículo 59. Información previa."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-69",
+      "Artículo 69. Condiciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-79",
+      "Artículo 79. Concepto."
     ]
   ],
   "ofreciese": [
@@ -25587,6 +25935,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-94",
       "Artículo 94. Desahucio administrativo de las viviendas "
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Glosario."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-23",
+      "Artículo 23. Objeto, ámbito y funciones de las Directri"
     ]
   ],
   "ofrecerla": [
@@ -26373,6 +26733,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-119",
       "Artículo 119. Gestión del sistema de expropiación por c"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-46",
+      "Artículo 46. Derechos lingüísticos de los consumidores."
     ]
   ],
   "ofrecieran": [
@@ -26617,6 +26983,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-69",
       "Artículo 69. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title4",
+      "art-56",
+      "Artículo 56. Instrumentos específicos de financiación p"
     ]
   ],
   "ofesauto": [
@@ -27171,6 +27543,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-66",
       "Artículo 66. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-16",
+      "Artículo 16. Conductas leves contrarias a la convivenci"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-23",
+      "Artículo 23. Graduación de las medidas correctoras."
     ]
   ],
   "oftalmologo": [
@@ -27379,6 +27763,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-42",
       "Artículo 42. Listas complementarias derivadas de proces"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title4",
+      "art-77-bis",
+      "Artículo 77 bis. Comercialización de inmuebles destinad"
     ]
   ],
   "ofensor": [
@@ -27549,6 +27939,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-102",
       "Artículo 102. Cuerpos generales y especiales."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-41",
+      "Artículo 41. Cuerpos y escalas del personal funcionario"
     ]
   ],
   "ofendan": [
@@ -27733,6 +28129,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-39",
       "Artículo 39. Venta automática."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-75",
+      "Artículo 75. Admisibilidad de variantes y ofertas con v"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-116",
+      "Artículo 116. Cuarta subasta."
     ]
   ],
   "ofimatico": [
@@ -28039,6 +28447,22 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas sociales y sanitarias."
+    ]
+  ],
+  "ofertarlos": [
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-62",
+      "Artículo 62. Declaración de núcleo rural en estado de a"
+    ]
+  ],
+  "ofertasen": [
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-37",
+      "Artículo 37. Requisitos generales."
     ]
   ]
 };

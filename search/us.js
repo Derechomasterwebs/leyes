@@ -5449,6 +5449,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-86",
+      "Artículo 86. Objeto y personas beneficiarias."
     ]
   ],
   "usados": [
@@ -7681,6 +7687,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-52",
       "Artículo 52. Aprobación inicial e información pública."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-81",
+      "Artículo 81. Señalización de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-60",
+      "Artículo 60. Cesión temporal gratuita."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-28",
+      "Artículo 28. Señalización, publicidad y promoción de la"
     ]
   ],
   "usando": [
@@ -10431,6 +10461,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos y obligaciones de la ciudadanía en"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-46",
+      "Artículo 46. Sujeto pasivo y otros obligados tributario"
     ]
   ],
   "usufructuario": [
@@ -11147,6 +11189,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-17",
       "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-19",
+      "Artículo 19. Derechos reales."
     ]
   ],
   "usufructos": [
@@ -11263,6 +11311,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-17",
+      "Artículo 17. Seguros de vida y rentas temporales o vita"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-19",
+      "Artículo 19. Derechos reales."
     ]
   ],
   "usan": [
@@ -11837,6 +11897,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-77",
       "Artículo 77. Determinación del uso de agua."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-51",
+      "Artículo 51. Condiciones de las autorizaciones y conces"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-67",
+      "Artículo 67. Municiones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-47",
+      "Artículo 47. Supuestos de no sujeción y exenciones."
     ]
   ],
   "usual": [
@@ -12133,6 +12223,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-25",
       "Artículo 25. Delegación de firma."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title2",
+      "art-16",
+      "Artículo 16. Interpretación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-109",
+      "Artículo 109. Pago aplazado del precio de venta."
     ]
   ],
   "usura": [
@@ -13031,6 +13133,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-81",
       "Artículo 81. Segundas y sucesivas transmisiones forzosa"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-16",
+      "Artículo 16. Menciones obligatorias en la publicidad de"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-48",
+      "Artículo 48. Base imponible y métodos de determinación "
     ]
   ],
   "usb": [
@@ -13057,6 +13177,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-28",
+      "Artículo 28. Tasa por la expedición de productos de car"
     ]
   ],
   "usd": [
@@ -13159,6 +13285,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-47",
       "Artículo 47. Otros incentivos."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-43",
+      "Artículo 43. El ejercicio de la caza en las zonas de se"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
     ]
   ],
   "usarla": [
@@ -13593,6 +13731,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-45",
+      "Artículo 45. Suelo para viviendas protegidas."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-211",
+      "Artículo 211. Aseguramiento."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-72",
+      "Artículo 72. Suelo para viviendas protegidas."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
     ]
   ],
   "usufructuaria": [
@@ -13729,6 +13891,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-33",
       "Artículo 33. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-149",
+      "Artículo 149. Medidas para evitar actos violentos, raci"
     ]
   ],
   "usurpacion": [
@@ -13947,6 +14115,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-56",
       "Artículo 56. Sujetos destinatarios de las viviendas pro"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-227",
+      "Artículo 227. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-232",
+      "Artículo 232. Infracciones."
     ]
   ],
   "usurpados": [
@@ -14137,6 +14317,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-178",
       "Artículo 178. Alteración tácita."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-32",
+      "Artículo 32. Ingresos de los fondos Museísticos."
     ]
   ],
   "usuj": [
@@ -14409,6 +14595,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-117",
       "Artículo 117."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-232",
+      "Artículo 232. Infracciones."
     ]
   ],
   "usucapir": [

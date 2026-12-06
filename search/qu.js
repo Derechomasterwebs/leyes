@@ -9161,6 +9161,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-108",
+      "Artículo 108. Permisos por fallecimiento, accidente o e"
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-10",
+      "Artículo 10. Contenido de la historia clínica."
     ]
   ],
   "quinientos": [
@@ -9631,6 +9649,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-132",
       "Artículo 132. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-232",
+      "Artículo 232. Infracciones."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-32",
+      "Artículo 32. Módulos de población."
     ]
   ],
   "quorum": [
@@ -14227,6 +14257,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title2",
+      "art-22",
+      "Artículo 22. Concepto general de establecimiento comerc"
     ]
   ],
   "quintas": [
@@ -17113,6 +17155,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Estructura y composición."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title3",
+      "art-10",
+      "Artículo 10. Pérdida de la condición de miembro del Con"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión para el Impulso Demográfico."
     ]
   ],
   "quieran": [
@@ -18543,6 +18603,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-203",
       "Artículo 203. Venta forzosa."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-17",
+      "Artículo 17. Notificación, publicación y efectos de la "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-95",
+      "Artículo 95. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-36",
+      "Artículo 36. Venta forzosa."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-41",
+      "Artículo 41. Delimitación de la línea límite de edifica"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-85",
+      "Artículo 85. Prescripción de las sanciones."
     ]
   ],
   "quedado": [
@@ -19881,6 +19977,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-161",
       "Artículo 161. Efectos de la resolución del contrato."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title3",
+      "art-56",
+      "Artículo 56. Finalización de la actividad cinegética."
     ]
   ],
   "quirofano": [
@@ -21083,6 +21185,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-56",
+      "Artículo 56. Tasas por servicios de los Consejos Regula"
     ]
   ],
   "quinque": [
@@ -23983,6 +24091,54 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-41",
       "Artículo 41. Supuestos de mediación gratuita."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-105",
+      "Artículo 105. Carácter reservado de los datos con trasc"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-118",
+      "Artículo 118. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title5",
+      "art-161",
+      "Artículo 161. Excepciones a la práctica de liquidacione"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title5",
+      "art-162",
+      "Artículo 162. Regularización voluntaria."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title5",
+      "art-163",
+      "Artículo 163. Tramitación del procedimiento de inspecci"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title5",
+      "art-165",
+      "Artículo 165. Recaudación de la deuda liquidada en caso"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title5",
+      "art-168",
+      "Artículo 168. Responsables."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
     ]
   ],
   "quebrantamiento": [
@@ -24573,6 +24729,54 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-115",
       "Artículo 115. Clasificación de las infracciones en mate"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-87",
+      "Artículo 87. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-157",
+      "Artículo 157. Infracciones de las personas organizadora"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-158",
+      "Artículo 158. Infracciones de los espectadores."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-160",
+      "Artículo 160. Sanciones."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-106",
+      "Artículo 106. Garantía."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-144",
+      "Artículo 144. Resolución."
     ]
   ],
   "quebrantado": [
@@ -25065,6 +25269,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-137",
       "Artículo 137. Quórum de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title2",
+      "art-21",
+      "Artículo 21. Compensación de cuotas negativas."
     ]
   ],
   "quimica": [
@@ -27753,6 +27963,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-71",
       "Artículo 71. Sanciones."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-56",
+      "Artículo 56. Sanciones."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title4",
+      "art-108",
+      "Artículo 108. Multas y graduación."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-86",
+      "Artículo 86. Sanciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-53",
+      "Artículo 53. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title10",
+      "art-78",
+      "Artículo 78. Sanciones y criterios de graduación."
     ]
   ],
   "quincena": [
@@ -28315,6 +28555,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Identidad de género."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-12",
+      "Artículo 12. Conservación de la historia clínica."
     ]
   ],
   "quirurgicas": [
@@ -28605,6 +28851,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title4",
+      "art-6",
+      "Artículo 6. El consentimiento informado."
     ]
   ],
   "queriendo": [
@@ -28981,6 +29233,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-30",
       "Artículo 30. Desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title3",
+      "art-48",
+      "Artículo 48. Obligación de la ordenación."
     ]
   ],
   "quisiere": [
@@ -29701,6 +29959,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-111",
       "Artículo 111. Actividades prohibidas e incompatibles."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-34",
+      "Artículo 34. Comunicaciones y autorizaciones de quemas "
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-35",
+      "Artículo 35. Autorización de quemas controladas."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-36",
+      "Artículo 36. Otros usos del fuego."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-48",
+      "Artículo 48. Extinción, remate, vigilancia, investigaci"
     ]
   ],
   "quieren": [
@@ -30355,6 +30643,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-12",
       "Artículo 12. Principios financieros, presupuestarios y "
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-76",
+      "Artículo 76. Procedimiento para el ejercicio del derech"
     ]
   ],
   "quemar": [
@@ -30441,6 +30735,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones en materia de reestructuraci"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-34",
+      "Artículo 34. Comunicaciones y autorizaciones de quemas "
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-35",
+      "Artículo 35. Autorización de quemas controladas."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-36",
+      "Artículo 36. Otros usos del fuego."
     ]
   ],
   "quebrante": [
@@ -31623,6 +31935,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-16",
+      "Artículo 16. Cambios de adscripción por reestructuració"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-198",
+      "Artículo 198. Custodia de títulos."
     ]
   ],
   "queso": [
@@ -31915,6 +32239,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-37",
       "Artículo 37. Formas de prestación de los servicios bibl"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title7",
+      "art-91",
+      "Artículo 91. Multas coercitivas y prohibición de obtene"
     ]
   ],
   "quedarian": [
@@ -32095,6 +32425,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quehaceres": [
@@ -32609,6 +32945,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title29",
       "art-29-8",
       "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-44",
+      "Artículo 44. Limitaciones a la actividad cinegética."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-49",
+      "Artículo 49. Mantenimiento y restauración de los terren"
     ]
   ],
   "quitar": [
@@ -32635,6 +32989,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "queserias": [
@@ -32655,6 +33015,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-277",
       "Artículo 277. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-56",
+      "Artículo 56. Tasas por servicios de los Consejos Regula"
     ]
   ],
   "quelados": [
@@ -32745,6 +33111,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza del sistema de registros de apoy"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-97",
+      "Artículo 97. Naturaleza y clasificación de las infracci"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-144",
+      "Artículo 144. Resolución."
     ]
   ],
   "quebrantados": [
@@ -32985,6 +33363,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-132",
       "Artículo 132. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-42",
+      "Artículo 42. Aprovechamiento de madera quemada."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones en materia de incendios fores"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-52",
+      "Artículo 52. Criterios para la graduación de las sancio"
     ]
   ],
   "quemas": [
@@ -33017,6 +33413,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-47",
       "Artículo 47. Eliminación de residuos."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-12",
+      "Artículo 12. Perímetros de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-34",
+      "Artículo 34. Comunicaciones y autorizaciones de quemas "
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-35",
+      "Artículo 35. Autorización de quemas controladas."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-36",
+      "Artículo 36. Otros usos del fuego."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-51",
+      "Artículo 51. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-52",
+      "Artículo 52. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-55-bis",
+      "Artículo 55 bis. Procedimiento sancionador especial par"
     ]
   ],
   "quinquenios": [
@@ -33525,6 +33963,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-322",
       "Artículo 322. Responsables."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios informadores."
     ]
   ],
   "quebrantase": [
@@ -33557,6 +34007,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-47",
       "Artículo 47. De la prescripción de las infracciones y d"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-102",
+      "Artículo 102. Prescripción de infracciones y sanciones."
     ]
   ],
   "quinques": [
@@ -34245,6 +34701,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-86",
       "Artículo 86. Pastoreo."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de prevención y defensa contra ince"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-43",
+      "Artículo 43. Limitaciones al pastoreo."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-48",
+      "Artículo 48. Extinción, remate, vigilancia, investigaci"
     ]
   ],
   "quiosco": [
@@ -34307,6 +34781,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-37",
       "Artículo 37. Quóum y votaciones."
+    ]
+  ],
+  "quieta": [
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

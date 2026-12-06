@@ -130,5 +130,53 @@ window.BOE_SEARCH_SHARDS["sv"] = {
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
+  ],
+  "sv04": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
+    ]
+  ],
+  "sv01": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
+    ]
+  ],
+  "sv05": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
+    ]
+  ],
+  "sv06": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
+    ]
+  ],
+  "sv03": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
+    ]
+  ],
+  "sv02": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
+    ]
   ]
 };

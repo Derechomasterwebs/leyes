@@ -877,6 +877,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-194",
       "Artículo 194. Competencia y procedimiento para el otorg"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-7",
+      "Artículo 7. Contingentación específica del número máxim"
     ]
   ],
   "evaluacion": [
@@ -5519,6 +5525,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibiciones generales en relación con el"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "eventualmente": [
@@ -8009,6 +8021,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-19",
       "Artículo 19. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-77",
+      "Artículo 77. Criterios para la graduación de las sancio"
     ]
   ],
   "evaluara": [
@@ -13835,6 +13865,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducción excepcional y temporal del tipo d"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-36",
+      "Artículo 36. Beneficios de los deportistas de alto nive"
     ]
   ],
   "evidencia": [
@@ -15453,6 +15495,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-76",
       "Artículo 76. Diálogo competitivo."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-16",
+      "Artículo 16. La prevención en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-115",
+      "Artículo 115. Aprobación del proyecto de ordenación pro"
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title3",
+      "art-11",
+      "Artículo 11. Estudios de impacto e integración paisajís"
     ]
   ],
   "evaluaciones": [
@@ -17233,6 +17293,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-48-bis",
       "Artículo 48 bis. Control municipal de las instalaciones"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y principios rectores."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones especiales para la declaración"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title7",
+      "art-59",
+      "Artículo 59. Plataforma de créditos de carbono."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-51",
+      "Artículo 51. Desarrollo profesional."
     ]
   ],
   "evaluada": [
@@ -17805,6 +17889,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-7",
       "Artículo 7. Baremo y determinación de objetivos."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-33",
+      "Artículo 33. Tasa por expedición de licencias de caza y"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-116",
+      "Artículo 116. Actuaciones de ejecución."
     ]
   ],
   "evita": [
@@ -18025,6 +18121,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-101",
       "Artículo 101. Medidas relativas a embarcaciones, vehícu"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-41",
+      "Artículo 41. Niveles de protección."
     ]
   ],
   "evaluen": [
@@ -18315,6 +18417,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-65",
       "Artículo 65. Coste del ciclo de vida."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-32",
+      "Artículo 32. Principios del sistema de selección."
     ]
   ],
   "evaluarse": [
@@ -21335,6 +21443,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-75",
       "Artículo 75. Faltas graves."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-25",
+      "Artículo 25. Limitaciones a la venta, suministro y tran"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-31",
+      "Artículo 31. Limitaciones a la venta y suministro."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-37",
+      "Artículo 37. Limitaciones al consumo, venta, suministro"
     ]
   ],
   "evaporada": [
@@ -22331,6 +22457,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-105",
       "Artículo 105. Responsables."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-45",
+      "Artículo 45. Responsables."
     ]
   ],
   "evacuaran": [
@@ -23797,6 +23929,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-24",
       "Artículo 24. Evaluación climática estratégica de planes"
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-12",
+      "Artículo 12. Conservación de la historia clínica."
     ]
   ],
   "evaluarle": [
@@ -25745,6 +25883,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-92",
       "Artículo 92. Procedimiento de licencia ambiental."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-159",
+      "Artículo 159. Recurso extraordinario de revisión."
     ]
   ],
   "evasivas": [
@@ -26551,6 +26695,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-117",
       "Artículo 117. Régimen de infraestructuras y dotaciones "
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-42",
+      "Artículo 42. Tramitación de la licencia municipal del a"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen jurídico de las obras hidráulicas "
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-56",
+      "Artículo 56. Tipo de gravamen."
     ]
   ],
   "evaluativas": [
@@ -27555,6 +27717,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-61",
+      "Artículo 61. Tipificación de las infracciones."
     ]
   ],
   "evitan": [
@@ -27979,6 +28147,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title6",
+      "art-186",
+      "Artículo 186. Principios de gestión."
     ]
   ],
   "evacue": [
@@ -28657,6 +28831,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-110",
       "Artículo 110. Inspección técnica de edicifios."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-39",
+      "Artículo 39. Actuaciones previas."
     ]
   ],
   "evaluadoras": [
@@ -28755,6 +28935,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-37",
       "Artículo 37. Cooperación."
+    ],
+    [
+      "BOE-A-2021-11616",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación y contenido de las bases regulad"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title4",
+      "art-12",
+      "Artículo 12. Aprobación y contenido de las bases regula"
     ]
   ],
   "evocaciones": [
@@ -29629,6 +29821,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-161-bis",
       "Artículo 161 bis. Acumulación de procedimientos de reso"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-23",
+      "Artículo 23. Consulta a las administraciones públicas e"
     ]
   ],
   "evaluativa": [
@@ -29771,6 +29969,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-46",
       "Artículo 46. Seguimiento de las declaraciones ambiental"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
     ]
   ],
   "evacuada": [
@@ -29931,6 +30135,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-41",
       "Artículo 41. Programa de Divulgación Forestal."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
     ]
   ],
   "evidenciase": [
@@ -30243,6 +30453,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-169",
       "Artículo 169. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-186",
+      "Artículo 186. Faltas graves."
     ]
   ],
   "evalua": [
@@ -30731,6 +30947,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-79",
       "Artículo 79. Diferencias entre caudal consumido y el ve"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "evocacion": [
@@ -31661,6 +31883,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-55",
       "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-160",
+      "Artículo 160. Toma de posesión y tratamiento de los bie"
     ]
   ],
   "evaporaciones": [
@@ -31985,6 +32213,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-12",
       "Artículo 12. Asesoría Jurídica General de la Defensa."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-33",
+      "Artículo 33. Afectación de los ingresos generados por e"
     ]
   ],
   "evaporadas": [
@@ -32481,6 +32715,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-26",
       "Artículo 26. Centros para alojamiento temporal."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-69",
+      "Artículo 69. Medidas provisionales."
     ]
   ],
   "evolucione": [

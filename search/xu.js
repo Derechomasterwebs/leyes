@@ -942,5 +942,13 @@ window.BOE_SEARCH_SHARDS["xu"] = {
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
     ]
+  ],
+  "xufre": [
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ]
   ]
 };

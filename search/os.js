@@ -4491,6 +4491,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-124",
       "Artículo 124. Régimen de la reclamación especial en mat"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-123",
+      "Artículo 123. Comprobación e investigación de bienes y "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title7",
+      "art-149",
+      "Artículo 149. Principios generales de la negociación co"
     ]
   ],
   "ostentada": [
@@ -7103,6 +7115,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-40",
+      "Artículo 40. Caducidad de la autorización."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title8",
+      "art-89",
+      "Artículo 89. Funciones."
     ]
   ],
   "ostentaria": [
@@ -7921,6 +7945,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title9",
       "art-110",
       "Artículo 110. Órganos de selección."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title5",
+      "art-59",
+      "Artículo 59. Órganos de selección."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-34",
+      "Artículo 34. Tribunales de selección."
     ]
   ],
   "ostentaban": [
@@ -8351,6 +8387,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-22",
       "Artículo 22. Venta de saldos."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-42",
+      "Artículo 42. Condiciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-67",
+      "Artículo 67. Tipos de medidas de corrección del mercado"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-33",
+      "Artículo 33. Asunción de la gestión y explotación de la"
     ]
   ],
   "oscile": [
@@ -8705,6 +8759,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-88",
       "Artículo 88. Deber de colaboración de los antiguos admi"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-147",
+      "Artículo 147. Declaración de lesividad de actos anulabl"
     ]
   ],
   "ostento": [
@@ -8921,6 +8981,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title10",
       "art-75",
       "Artículo 75. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-74",
+      "Artículo 74. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-96",
+      "Artículo 96. Responsables."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-100",
+      "Artículo 100. Otros responsables."
     ]
   ],
   "osce": [
@@ -9263,6 +9341,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-14",
       "Artículo 14. De la compensación de deudas y de las rete"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-10",
+      "Artículo 10. Terrenos cinegéticos sometidos a régimen e"
     ]
   ],
   "ostentarlo": [

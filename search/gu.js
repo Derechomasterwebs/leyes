@@ -1581,6 +1581,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-108",
       "Artículo 108. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-154",
+      "Artículo 154. Declaraciones de alto riesgo de los acont"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-156",
+      "Artículo 156. Medidas especiales en competiciones o enc"
     ]
   ],
   "guias": [
@@ -4513,6 +4525,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-39",
+      "Artículo 39. Condiciones generales de las edificaciones"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes del profesorado."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos y deberes del personal de administ"
     ]
   ],
   "guardadoras": [
@@ -4995,6 +5025,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-27",
       "Artículo 27. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-25",
+      "Artículo 25. Limitaciones a la venta, suministro y tran"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-28",
+      "Artículo 28. Limitaciones al acceso de personas menores"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-37",
+      "Artículo 37. Limitaciones al consumo, venta, suministro"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-54",
+      "Artículo 54. Responsables."
     ]
   ],
   "guardadores": [
@@ -5471,6 +5531,42 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-9",
       "Artículo 9. Personas responsables."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-25",
+      "Artículo 25. Limitaciones a la venta, suministro y tran"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-28",
+      "Artículo 28. Limitaciones al acceso de personas menores"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-37",
+      "Artículo 37. Limitaciones al consumo, venta, suministro"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-54",
+      "Artículo 54. Responsables."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-160",
+      "Artículo 160. Personas responsables."
     ]
   ],
   "guardador": [
@@ -5689,6 +5785,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-225-5",
       "Artículo 225-5. Extinción."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-29",
+      "Artículo 29. Limitaciones al acceso de personas menores"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-112",
+      "Artículo 112. Permiso por lactancia."
     ]
   ],
   "guardadora": [
@@ -5823,6 +5931,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-104",
       "Artículo 104. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-29",
+      "Artículo 29. Limitaciones al acceso de personas menores"
     ]
   ],
   "guardara": [
@@ -6305,6 +6419,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-25",
       "Artículo 25. Centros de acogida y mantenimiento de anim"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-102",
+      "Artículo 102. Definición."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-121",
+      "Artículo 121. Orden de prelación."
     ]
   ],
   "guardar": [
@@ -8351,6 +8477,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-149",
+      "Artículo 149. Medidas para evitar actos violentos, raci"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-157",
+      "Artículo 157. Infracciones de las personas organizadora"
     ]
   ],
   "guarde": [
@@ -9109,6 +9253,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-49",
       "Artículo 49. Deslocalización empresarial."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title8",
+      "art-168",
+      "Artículo 168. Formalización y perfeccionamiento."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-93",
+      "Artículo 93. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-33",
+      "Artículo 33. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-43",
+      "Artículo 43. Movilidad."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas para la prevención, detección y tr"
     ]
   ],
   "guie": [
@@ -12081,6 +12255,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-21",
       "Artículo 21. Comisión Gubernamental para el Reto Demogr"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-51",
+      "Artículo 51. Condiciones de las autorizaciones y conces"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-150",
+      "Artículo 150. Denuncia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-223",
+      "Artículo 223. Denuncia y premio en el procedimiento de "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-225",
+      "Artículo 225. Procedimiento de deslinde."
     ]
   ],
   "guipuzcoa": [
@@ -14053,6 +14251,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-136",
       "Artículo 136. Sociedades Tenedoras de Participaciones E"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-45",
+      "Artículo 45. Zonas de caza permanente."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-51",
+      "Artículo 51. Planificación."
     ]
   ],
   "guiara": [
@@ -14243,6 +14453,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-21",
+      "Artículo 21. Situación de los fondos de la Comunidad Au"
     ]
   ],
   "guiar": [
@@ -14551,6 +14767,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-90",
+      "Artículo 90. Planes de conservación del patrimonio arqu"
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines de las actuaciones de las administrac"
     ]
   ],
   "guardas": [
@@ -14925,6 +15153,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-65",
       "Artículo 65. Vigilancia."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-75",
+      "Artículo 75. Vigilancia de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-76",
+      "Artículo 76. Los/Las guardas de caza."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
     ]
   ],
   "guinovart": [
@@ -14977,6 +15223,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-22",
       "Artículo 22. Ayudas para la creación de guiones y al de"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title5",
+      "art-22",
+      "Artículo 22. Composición, funcionamiento y facultades."
     ]
   ],
   "guarderias": [
@@ -15337,6 +15589,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-25",
       "Artículo 25. Deber de reserva."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-77",
+      "Artículo 77. Criterios para la graduación de las sancio"
     ]
   ],
   "guardadas": [
@@ -18359,6 +18617,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-114",
       "Artículo 114. Apertura de proposiciones y adjudicación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-124",
+      "Artículo 124. Apertura de proposiciones y adjudicación."
     ]
   ],
   "guiarlas": [

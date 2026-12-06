@@ -20473,6 +20473,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-82",
       "Artículo 82. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "sacrificio": [
@@ -21479,6 +21485,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "salado": [
@@ -21647,6 +21659,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9. Declaración de recogida."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
     ]
   ],
   "sal": [
@@ -24819,6 +24837,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-63",
+      "Artículo 63. Centros ictiogénicos."
     ]
   ],
   "sanitaria": [
@@ -26925,6 +26949,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-107",
+      "Artículo 107. Valorización cultural de los bienes cient"
     ]
   ],
   "salariales": [
@@ -30455,6 +30485,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-47",
       "Artículo 47. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-125",
+      "Artículo 125. Proyecto de compensación."
     ]
   ],
   "salario": [
@@ -31965,6 +32001,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-46",
       "Artículo 46. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title3",
+      "art-6",
+      "Artículo 6. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-194",
+      "Artículo 194. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-37",
+      "Artículo 37. Graduación."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title4",
+      "art-107",
+      "Artículo 107. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones y restricciones al ejercicio "
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-108",
+      "Artículo 108. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "satisfaga": [
@@ -38089,6 +38167,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-184",
+      "Artículo 184. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-69",
+      "Artículo 69. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-82",
+      "Artículo 82. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title7",
+      "art-88",
+      "Artículo 88. Sanciones."
     ]
   ],
   "satisfactoria": [
@@ -38673,6 +38775,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Excepciones al régimen general."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-32",
+      "Artículo 32. Reclamaciones de los consumidores."
     ]
   ],
   "sancionaran": [
@@ -42979,6 +43087,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Publicidad de las secciones registrales y d"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-106",
+      "Artículo 106. Reducciones y adaptaciones de la jornada "
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-39",
+      "Artículo 39. Condiciones generales de las edificaciones"
     ]
   ],
   "satisfacerla": [
@@ -45519,6 +45639,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-161",
       "Artículo 161. Formación de la Cuenta General de la Comu"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-21",
+      "Artículo 21. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-121",
+      "Artículo 121. Formas de gestión del sistema."
     ]
   ],
   "satisfacerlas": [
@@ -45677,6 +45809,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-138",
       "Artículo 138. Expediente de contratación de tramitación"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos constitutivos de la tasa."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del informe de evaluación de los "
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-33",
+      "Artículo 33. Justificación de la necesidad e idoneidad "
     ]
   ],
   "satisfactoriamente": [
@@ -48357,6 +48507,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-51",
       "Artículo 51. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title1",
+      "art-5",
+      "Artículo 5. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title5",
+      "art-42",
+      "Artículo 42. Creación, fines y objetivos."
     ]
   ],
   "sanatorios": [
@@ -48401,6 +48563,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
     ]
   ],
   "salvar": [
@@ -49469,6 +49637,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title16",
       "art-250",
       "Artículo 250. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-47",
+      "Artículo 47. Tasas derivadas de la actividad del juego."
     ]
   ],
   "sabia": [
@@ -53695,6 +53869,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-108",
+      "Artículo 108. Permisos por fallecimiento, accidente o e"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-132",
+      "Artículo 132. Vacaciones del personal funcionario."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-137",
+      "Artículo 137. Retribuciones complementarias."
     ]
   ],
   "sancione": [
@@ -56739,6 +56937,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-134",
       "Artículo 134. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-66",
+      "Artículo 66. Régimen general."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-77",
+      "Artículo 77. Non bis in idem."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "salvado": [
@@ -57071,6 +57287,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-192",
       "Artículo 192. Responsables."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-66",
+      "Artículo 66. Régimen general."
     ]
   ],
   "saneen": [
@@ -59577,6 +59799,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-14",
+      "Artículo 14. La prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-15",
+      "Artículo 15. La prevención en el ámbito comunitario."
     ]
   ],
   "sancionen": [
@@ -59741,6 +59987,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-195",
       "Artículo 195. Criterios de graduación y régimen de sanc"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-142",
+      "Artículo 142. Criterios de gradaciones de las sanciones"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-52",
+      "Artículo 52. Criterios para la graduación de las sancio"
     ]
   ],
   "sad": [
@@ -59849,6 +60107,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-25",
       "Artículo 25. Mecanismos de intermediación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-53",
+      "Artículo 53. Criterios específicos de intervención en b"
     ]
   ],
   "satisfactorios": [
@@ -60089,6 +60353,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salinas": [
@@ -60253,6 +60523,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "saturacion": [
@@ -60477,6 +60753,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-42",
+      "Artículo 42. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "saca": [
@@ -61373,6 +61661,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-48",
       "Artículo 48. Régimen de personal."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
     ]
   ],
   "sacas": [
@@ -61637,6 +61931,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-81",
+      "Artículo 81. Requisitos de la oferta en subasta pública"
     ]
   ],
   "sabor": [
@@ -62251,6 +62551,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-106",
       "Artículo 106. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-41",
+      "Artículo 41. Concepto."
     ]
   ],
   "sacarse": [
@@ -62591,6 +62897,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación de la Ley de Cantabria 2/2002"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-56",
+      "Artículo 56. Tipo de gravamen."
     ]
   ],
   "salvaguardas": [
@@ -66529,6 +66847,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-203",
       "Artículo 203. Venta forzosa."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-138",
+      "Artículo 138. Venta forzosa."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-36",
+      "Artículo 36. Venta forzosa."
     ]
   ],
   "sabadell": [
@@ -66923,6 +67253,132 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos asesores e consultivos."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-59",
+      "Artículo 59. Necesidad de aprobación de instrumentos es"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-62",
+      "Artículo 62. Competencias específicas de autorización e"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-73",
+      "Artículo 73. Concepto de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-74",
+      "Artículo 74. Naturaleza de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-75",
+      "Artículo 75. Protección de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-76",
+      "Artículo 76. Delimitación de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77",
+      "Artículo 77. Uso de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-78",
+      "Artículo 78. Usos y actividades prohibidas en los Camin"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-79",
+      "Artículo 79. Ocupación de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-80",
+      "Artículo 80. Expropiación forzosa de tramos o terrenos "
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-81",
+      "Artículo 81. Señalización de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-82",
+      "Artículo 82. Plan territorial integrado de los Caminos "
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-23",
+      "Artículo 23. Informes sectoriales emitidos por los órga"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones de rehabilitación edificatoria"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-75",
+      "Artículo 75. Lugares destinados a la venta ambulante."
     ]
   ],
   "salamanca": [
@@ -67209,6 +67665,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-147",
       "Artículo 147. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-105",
+      "Artículo 105. Contenido del instrumento de equidistribu"
     ]
   ],
   "sardina": [
@@ -67633,6 +68095,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-161",
+      "Artículo 161. Administración y gestión."
     ]
   ],
   "salvada": [
@@ -67675,6 +68143,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-26",
       "Artículo 26. Humedal protegido."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "saliera": [
@@ -67697,6 +68171,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-8",
       "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
     ]
   ],
   "saliesen": [
@@ -68309,6 +68789,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Delegación de competencias."
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de suelo urbanizable directam"
     ]
   ],
   "sahagun": [
@@ -68361,6 +68853,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-74-bis",
       "Artículo 74 bis."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-49",
+      "Artículo 49. Tasa por ocupación temporal de vías pecuar"
     ]
   ],
   "sarrollo": [
@@ -68951,6 +69449,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-30",
       "Artículo 30. Energía hidroeléctrica."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-82",
+      "Artículo 82. Régimen económico y tarifario de los servi"
     ]
   ],
   "saciedad": [
@@ -69023,6 +69527,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "sancionando": [
@@ -69791,6 +70301,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
     ]
   ],
   "salarlo": [
@@ -70101,6 +70617,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title13",
       "art-226",
       "Artículo 226. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones en materia hidráulica."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-34",
+      "Artículo 34. Artes, medios y modalidades de pesca permi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "salinizacion": [
@@ -70385,6 +70925,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sagunto": [
@@ -70641,6 +71187,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-26",
       "Artículo 26. Humedal protegido."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "salmueras": [
@@ -70917,6 +71469,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "saludo": [
@@ -71081,6 +71639,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-76",
       "Artículo 76. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-81",
+      "Artículo 81. Faltas leves."
     ]
   ],
   "saqueo": [
@@ -72177,6 +72741,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-92",
       "Artículo 92. Forma de expresión del voto."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-43",
+      "Artículo 43. Parcelario."
     ]
   ],
   "sazonadores": [
@@ -72207,6 +72777,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-36",
+      "Artículo 36. Comercialización y transporte de la pesca "
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "salsifies": [
@@ -72241,6 +72841,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-33",
+      "Artículo 33. Limitaciones a la publicidad y patrocinio."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-34",
+      "Artículo 34. Limitaciones al acceso a determinados esta"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "sar": [
@@ -72885,6 +73509,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-98",
+      "Artículo 98. Suelo empresarial."
     ]
   ],
   "saneados": [
@@ -72945,6 +73575,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Aportaciones dinerarias."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salda": [
@@ -73141,6 +73777,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-82",
+      "Artículo 82. Relación entre las partes intervinientes."
     ]
   ],
   "saquee": [
@@ -74297,6 +74939,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-10",
       "Artículo 10. Ejecución de la garantía financiera."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "santader": [
@@ -74617,6 +75265,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "saro": [
@@ -74913,6 +75567,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "santaella": [
@@ -75269,6 +75929,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos asesores e consultivos."
     ]
   ],
   "santuario": [
@@ -75347,6 +76013,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "sangrias": [
@@ -75467,6 +76139,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
     ]
   ],
   "sabina": [
@@ -75491,6 +76169,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-34",
+      "Artículo 34. Artes, medios y modalidades de pesca permi"
     ]
   ],
   "sacadera": [
@@ -75499,6 +76183,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-121",
       "Artículo 121. Práctica de la pesca de captura y suelta."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-34",
+      "Artículo 34. Artes, medios y modalidades de pesca permi"
     ]
   ],
   "salvacamas": [
@@ -75523,6 +76213,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-24-bis",
+      "Artículo 24 bis. Depósitos de subproductos forestales."
     ]
   ],
   "sace": [
@@ -75787,6 +76483,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "satisficiese": [
@@ -75849,6 +76551,78 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-76",
       "Artículo 76."
+    ]
+  ],
+  "sac": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "sabedores": [
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-152",
+      "Artículo 152. Actuaciones previas: informe preliminar."
+    ]
+  ],
+  "salabardo": [
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "salabre": [
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "salmon": [
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-20",
+      "Artículo 20. Recargos y exenciones de tasas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-36",
+      "Artículo 36. Comercialización y transporte de la pesca "
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ]
+  ],
+  "salmoneros": [
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ]
 };

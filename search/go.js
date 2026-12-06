@@ -3783,6 +3783,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-69",
+      "Artículo 69. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-70",
+      "Artículo 70. Órganos competentes para sancionar y proce"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-73",
+      "Artículo 73. Sanciones accesorias por infracciones simp"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-76",
+      "Artículo 76. Sanciones por infracciones graves."
     ]
   ],
   "gobiernos": [
@@ -8041,6 +8065,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-54",
       "Artículo 54. Infracciones de las personas que realizan "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-166",
+      "Artículo 166. Situación de servicio activo."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico y fiscal de la Agencia Gal"
     ]
   ],
   "gocen": [
@@ -12557,6 +12593,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-47",
+      "Artículo 47. Supuestos de no sujeción y exenciones."
     ]
   ],
   "gonzalo": [
@@ -13123,6 +13171,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-21",
       "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title2",
+      "art-30",
+      "Artículo 30. Superficie útil de exposición y venta al p"
     ]
   ],
   "goverment": [
@@ -13519,6 +13573,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title10",
       "art-95",
       "Artículo 95. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-124",
+      "Artículo 124. Permiso del progenitor diferente de la ma"
     ]
   ],
   "gosque": [

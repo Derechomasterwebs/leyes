@@ -669,6 +669,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-71",
       "Artículo 71. La dirección."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-38",
+      "Artículo 38. Zonas de protección de la carretera y líne"
     ]
   ],
   "girar": [
@@ -1033,6 +1039,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-23",
+      "Artículo 23. Ingresos y medios de pago."
     ]
   ],
   "gitana": [
@@ -1273,6 +1285,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-15",
       "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-64",
+      "Artículo 64. Afectación."
     ]
   ],
   "girara": [
@@ -1431,6 +1449,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-38",
       "Artículo 38. Canon por aprovechamiento en suelo rústico"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-52",
+      "Artículo 52. Plazos y recargos."
     ]
   ],
   "girada": [
@@ -2741,6 +2765,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones específicas en relación con el"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "gijon": [
@@ -3977,6 +4007,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title7",
       "art-209",
       "Artículo 209. Procedimiento."
+    ]
+  ],
+  "gii": [
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ]
 };

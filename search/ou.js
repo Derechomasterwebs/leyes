@@ -191,6 +191,12 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title3",
       "art-23",
       "Artículo 23. Venta de excedentes."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title2",
+      "art-25",
+      "Artículo 25. Centros de fabricantes o outlets."
     ]
   ],
   "outlets": [
@@ -199,6 +205,12 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title2",
+      "art-25",
+      "Artículo 25. Centros de fabricantes o outlets."
     ]
   ],
   "oulet": [

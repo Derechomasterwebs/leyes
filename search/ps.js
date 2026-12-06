@@ -883,6 +883,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-75",
       "Artículo 75. Faltas graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-150",
+      "Artículo 150. Consumo y venta de bebidas alcohólicas y "
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-152",
+      "Artículo 152. Condiciones de acceso al recinto."
     ]
   ],
   "psicologicos": [
@@ -1299,6 +1317,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-45",
       "Artículo 45. Recursos de acogida."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-122",
+      "Artículo 122. Permiso por adopción, guarda con fines de"
     ]
   ],
   "psicologica": [
@@ -4803,6 +4833,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title2",
+      "art-3",
+      "Artículo 3. El titular del derecho a la información asi"
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title4",
+      "art-7",
+      "Artículo 7. Excepciones a la exigencia del consentimien"
     ]
   ],
   "psiquicamente": [
@@ -5769,6 +5811,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-18",
       "Artículo 18. De la asistencia sanitaria pública."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-13",
+      "Artículo 13. Condición de aspirante y requisitos."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title5",
+      "art-50",
+      "Artículo 50. Requisitos para el acceso al empleo públic"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-65",
+      "Artículo 65. Por disminución de aptitudes psicofísicas."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuadro de aptitudes."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-73",
+      "Artículo 73. Tribunal médico."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-15",
+      "Artículo 15. Conductas gravemente perjudiciales para la"
     ]
   ],
   "psiquicos": [
@@ -6245,6 +6323,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-6",
       "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-104",
+      "Artículo 104. Movilidad interadministrativa."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-106",
+      "Artículo 106. Reducciones y adaptaciones de la jornada "
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-177-bis",
+      "Artículo 177 bis. Excedencia por razón de violencia ter"
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title4",
+      "art-7",
+      "Artículo 7. Excepciones a la exigencia del consentimien"
     ]
   ],
   "psicotecnicas": [
@@ -6409,6 +6511,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-44",
       "Artículo 44. Procedimiento de acceso a empleos."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title5",
+      "art-55",
+      "Artículo 55. Principios de los procesos selectivos."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-32",
+      "Artículo 32. Principios del sistema de selección."
     ]
   ],
   "ps40": [
@@ -7297,6 +7411,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title5",
+      "art-68",
+      "Artículo 68. Jubilación."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-62",
+      "Artículo 62. Segunda actividad."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-79",
+      "Artículo 79. Faltas muy graves."
     ]
   ],
   "psicofisicas": [
@@ -8947,6 +9079,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-36",
       "Artículo 36. Atención y recuperación psicosocial integr"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
     ]
   ],
   "psicofisico": [
@@ -9093,6 +9231,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-32",
       "Artículo 32. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
     ]
   ],
   "psicoactivas": [
@@ -9233,6 +9377,78 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-44",
       "Artículo 44. Controles de alcoholemia y sustancias psic"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-7",
+      "Artículo 7. Promoción del no consumo de sustancias psic"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de prevención orientadas a la dism"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-15",
+      "Artículo 15. La prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-16",
+      "Artículo 16. La prevención en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-17",
+      "Artículo 17. La prevención en el ámbito de la hostelerí"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación en el ámbito de la hostelería y "
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title5",
+      "art-40",
+      "Artículo 40. Sistema de información sobre el consumo de"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title5",
+      "art-41",
+      "Artículo 41. Medidas de información en el ámbito sanita"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de los servicios de farmacia hos"
     ]
   ],
   "psicotropicos": [
@@ -9845,6 +10061,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-97",
       "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "psicomotriz": [
@@ -10245,6 +10467,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-7",
       "Artículo 7. Comité de Buenas Prácticas y Transparencia "
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "psicofarmacos": [
@@ -10793,6 +11021,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-9",
+      "Artículo 9. Escalas y especialidades de los cuerpos de "
     ]
   ],
   "psicotropos": [
@@ -11273,6 +11507,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-105",
       "Artículo 105. Concepto."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-59",
+      "Artículo 59. Consumo de drogas, estupefacientes y susta"
     ]
   ],
   "psicotecnia": [
@@ -11473,6 +11713,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-72",
       "Artículo 72. Proceso selectivo de los auxiliares de pol"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-35",
+      "Artículo 35. Ingreso en la categoría de policía."
     ]
   ],
   "psicometrico": [
@@ -11647,6 +11893,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
     ]
   ],
   "psl": [
@@ -12051,6 +12309,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos básicos."
+    ]
+  ],
+  "psicoterapias": [
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-16",
+      "Artículo 16. La prevención en el ámbito sanitario."
+    ]
+  ],
+  "psicopatologica": [
+    [
+      "BOE-A-2026-3386",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
+    ]
+  ],
+  "psx": [
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-9",
+      "Artículo 9. Escalas y especialidades de los cuerpos de "
     ]
   ]
 };

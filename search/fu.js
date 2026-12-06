@@ -7131,6 +7131,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-35",
       "Artículo 35. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-152",
+      "Artículo 152. Actuaciones previas: informe preliminar."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-41",
+      "Artículo 41. Declaración de interés autonómico."
     ]
   ],
   "futuro": [
@@ -23441,6 +23453,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-103",
       "Artículo 103. Renuncia a la adjudicación del contrato y"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen general."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-92",
+      "Artículo 92. Designación, constitución y funcionamiento"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-52",
+      "Artículo 52. Exclusión de fincas del Banco de Tierras d"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "fundamentada": [
@@ -24007,6 +24055,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-60",
       "Artículo 60. Toma de muestras y control analítico."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-50",
+      "Artículo 50. Del procedimiento de deslinde de montes ve"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-87",
+      "Artículo 87. Clases de movilidad."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-45",
+      "Artículo 45. Criterios generales de actuación en materi"
     ]
   ],
   "fundamento": [
@@ -29529,6 +29601,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-24",
       "Artículo 24. Memoria económico-financiera."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-222",
+      "Artículo 222. Procedimiento de investigación."
     ]
   ],
   "futura": [
@@ -32607,6 +32685,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-36",
       "Artículo 36. El Protectorado."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-46",
+      "Artículo 46. Constitución, órganos de gobierno y régime"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-47",
+      "Artículo 47. Contenido mínimo de los estatutos."
     ]
   ],
   "funcionalidades": [
@@ -33149,6 +33239,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-28",
       "Artículo 28. Acceso a la información en materia de camb"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-78",
+      "Artículo 78. Plataforma de intermediación."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title8",
+      "art-125",
+      "Artículo 125. Entidad con competencias en desarrollo di"
     ]
   ],
   "funcionar": [
@@ -33955,6 +34057,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-153",
+      "Artículo 153. Órgano competente."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
     ]
   ],
   "fumando": [
@@ -34753,6 +34867,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-12",
       "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-31",
+      "Artículo 31. Limitaciones a la venta y suministro."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-32",
+      "Artículo 32. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-43",
+      "Artículo 43. Deberes de las personas usuarias."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-37",
+      "Artículo 37. Cohetes y otras formas de fuego."
     ]
   ],
   "funiculares": [
@@ -35911,6 +36067,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-119",
       "Artículo 119. Junta de Contratación Pública."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-78",
+      "Artículo 78. Plataforma de intermediación."
     ]
   ],
   "fuesen": [
@@ -37259,6 +37421,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-11",
       "Artículo 11. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-64",
+      "Artículo 64. Tasaciones periciales e informes técnicos."
     ]
   ],
   "funciona": [
@@ -38789,6 +38957,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-146",
       "Artículo 146. Principio general."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigación de la titularidad."
     ]
   ],
   "funcionaria": [
@@ -40505,6 +40679,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-46",
       "Artículo 46. Efectos."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-32",
+      "Artículo 32. Reclamaciones de los consumidores."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-79",
+      "Artículo 79. Principios generales."
     ]
   ],
   "funde": [
@@ -41221,6 +41407,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-126",
       "Artículo 126. Tramitación de la reclamación."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-159",
+      "Artículo 159. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-43",
+      "Artículo 43. Iniciación del procedimiento."
     ]
   ],
   "fundadamente": [
@@ -41571,6 +41775,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-123",
       "Artículo 123. Legitimación."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-107",
+      "Artículo 107. Medios y valoración de pruebas."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-42",
+      "Artículo 42. Definición."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "fundamente": [
@@ -42125,6 +42347,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-14",
       "Artículo 14. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-57",
+      "Artículo 57. Interrupción."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-146",
+      "Artículo 146. Procedimiento de revisión de actos nulos "
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-82",
+      "Artículo 82. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-25",
+      "Artículo 25. Formas de finalización de los procedimient"
     ]
   ],
   "fundacionales": [
@@ -42757,6 +43003,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-42",
       "Artículo 42. Funciones en relación con la modificación,"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación y disolución de Museos, Coleccion"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-27",
+      "Artículo 27. Participación de las asociaciones y fundac"
     ]
   ],
   "fusionadas": [
@@ -45003,6 +45261,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores que informan esta ley f"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-72",
+      "Artículo 72. Competencias y organización administrativa"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-74",
+      "Artículo 74. Deberes y código de conducta."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-39",
+      "Artículo 39. Actuaciones previas."
     ]
   ],
   "funerales": [
@@ -45779,6 +46055,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title13",
       "art-79",
       "Artículo 79. Servicios accesorios incluidos en el régim"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-37",
+      "Artículo 37. Cohetes y otras formas de fuego."
     ]
   ],
   "fueros": [
@@ -47421,6 +47703,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-30",
       "Artículo 30. Encuesta previa al acuerdo de reestructura"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas específicas de gestión de la rehabi"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "fundamentadas": [
@@ -50331,6 +50625,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-18",
       "Artículo 18. Documentación de los proyectos."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-124",
+      "Artículo 124. Realización del embargo."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-98",
+      "Artículo 98. Licitud del tratamiento de datos personale"
     ]
   ],
   "funcionado": [
@@ -50653,6 +50965,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-25",
       "Artículo 25. Asignación de iniciativas residenciales a "
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-65-bis",
+      "Artículo 65 bis. Control de las obligaciones materiales"
     ]
   ],
   "fusionado": [
@@ -51253,6 +51571,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-27",
       "Artículo 27. Gobierno del municipio."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-22",
+      "Artículo 22. Farmacéutico/a sustituto/a."
     ]
   ],
   "funerarias": [
@@ -51509,6 +51833,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Medidas extraordinarias en materia de selec"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-43",
+      "Artículo 43. Agrupaciones profesionales del personal fu"
     ]
   ],
   "fundamentaron": [
@@ -51577,6 +51907,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-341",
       "Artículo 341. Contenido y efectos."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-45",
+      "Artículo 45. Acuerdos previos de valoración."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación de los instrumentos de ordena"
     ]
   ],
   "futbol": [
@@ -52079,6 +52421,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-15",
+      "Artículo 15. Pagos a las personas proveedoras."
     ]
   ],
   "fusiones": [
@@ -52705,6 +53053,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-80",
       "Artículo 80. Operaciones societarias sobre viviendas pr"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-7",
+      "Artículo 7. Movilidad interadministrativa."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-104",
+      "Artículo 104. Movilidad interadministrativa."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-14",
+      "Artículo 14. Cambio de régimen."
     ]
   ],
   "funcionariado": [
@@ -52857,6 +53223,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-56",
       "Artículo 56. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-76",
+      "Artículo 76. Mesa de contratación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-154",
+      "Artículo 154. Instrucción."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-194",
+      "Artículo 194. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-99",
+      "Artículo 99. Actividad inspectora en materia de comerci"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-100",
+      "Artículo 100. Personal de la Inspección de Comercio."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "fundo": [
@@ -53059,6 +53461,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Tratamiento y cesión de datos personales."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title1",
+      "art-11",
+      "Artículo 11. Jurado de Expropiación de Galicia."
     ]
   ],
   "funebres": [
@@ -53921,6 +54329,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-121",
       "Artículo 121. Instrucción del expediente."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-23",
+      "Artículo 23. Consulta a las administraciones públicas e"
     ]
   ],
   "fundara": [
@@ -54453,6 +54867,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-203",
+      "Artículo 203. Acceso por particulares a los datos del i"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-83",
+      "Artículo 83. Modificación de los instrumentos de planea"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21",
+      "Artículo 21. Redes secundarias de fajas de gestión de b"
     ]
   ],
   "funerarios": [
@@ -55509,6 +55941,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Tenencia y cría en cautividad de fauna sil"
+    ],
+    [
+      "BOE-A-1989-2954",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "fungible": [
@@ -55813,6 +56251,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-22",
       "Artículo 22. Derecho de preferencia de los no fumadores"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "furgonetas": [
@@ -55965,6 +56409,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-73",
       "Artículo 73. Vehículos de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
     ]
   ],
   "fuerteventura": [
@@ -57065,6 +57515,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-26",
       "Artículo 26. Centros para alojamiento temporal."
+    ],
+    [
+      "BOE-A-1989-2954",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-53",
+      "Artículo 53. Tipo de gravamen."
     ]
   ],
   "fuerte": [
@@ -57379,6 +57841,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-40",
+      "Artículo 40. Objeto, ámbito y funciones de los proyecto"
     ]
   ],
   "fundadora": [
@@ -57625,6 +58093,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-31",
       "Artículo 31. Fusión."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-54",
+      "Artículo 54. Constitución de federaciones deportivas."
     ]
   ],
   "funcione": [
@@ -59019,6 +59493,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-73",
       "Artículo 73. Vehículos de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
     ]
   ],
   "fumat": [
@@ -59341,6 +59821,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-15",
+      "Artículo 15. Plan de prevención y defensa contra los in"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-37",
+      "Artículo 37. Cohetes y otras formas de fuego."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-46-bis",
+      "Artículo 46 bis. La red de vigilancia de los espacios f"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-47",
+      "Artículo 47. Sistemas de vigilancia móvil."
     ]
   ],
   "fundan": [
@@ -59475,6 +59979,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
     ]
   ],
   "funeraria": [
@@ -59725,6 +60235,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "fumigenos": [
@@ -60005,6 +60527,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-116",
       "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-152",
+      "Artículo 152. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-153",
+      "Artículo 153. Condiciones de permanencia en el recinto."
     ]
   ],
   "futbolistas": [
@@ -60655,6 +61189,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-73",
       "Artículo 73. Jubilación."
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title3",
+      "art-9",
+      "Artículo 9. Catálogos del paisaje."
     ]
   ],
   "funicular": [
@@ -60869,6 +61409,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Funcionarización de personal laboral."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-80",
+      "Artículo 80. Promoción interna vertical del personal fu"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-90",
+      "Artículo 90. Concurso ordinario."
     ]
   ],
   "fustes": [
@@ -60901,6 +61453,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-253",
       "Artículo 253. Retribuciones complementarias."
+    ]
+  ],
+  "fundamentarlos": [
+    [
+      "BOE-A-2001-3494",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades de Derecho Público."
+    ]
+  ],
+  "furanchos": [
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "fumigadores": [
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-37",
+      "Artículo 37. Cohetes y otras formas de fuego."
     ]
   ]
 };

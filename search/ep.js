@@ -415,6 +415,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías de bienes inmuebles declarados "
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-80",
+      "Artículo 80. Faltas graves."
     ]
   ],
   "epoca": [
@@ -963,6 +975,132 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-80",
       "Artículo 80. Graves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-87",
+      "Artículo 87. Concepto."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-109",
+      "Artículo 109. Patrimonio documental de Galicia."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-44",
+      "Artículo 44. Zonas de adiestramiento de perros y aves d"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-9",
+      "Artículo 9. Épocas de peligro."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title4",
+      "art-31",
+      "Artículo 31. Limitaciones de acceso, circulación y perm"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-35",
+      "Artículo 35. Autorización de quemas controladas."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-36",
+      "Artículo 36. Otros usos del fuego."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-37",
+      "Artículo 37. Cohetes y otras formas de fuego."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-39",
+      "Artículo 39. Maquinaria y equipamiento."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-49",
+      "Artículo 49. Mantenimiento y restauración de los terren"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-51",
+      "Artículo 51. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-52",
+      "Artículo 52. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-55-bis",
+      "Artículo 55 bis. Procedimiento sancionador especial par"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-29",
+      "Artículo 29. Autorizaciones especiales."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "epidemiologica": [
@@ -1733,6 +1871,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-50",
       "Artículo 50. Creación de la Red de Vigilancia de la Sal"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title5",
+      "art-40",
+      "Artículo 40. Sistema de información sobre el consumo de"
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title2",
+      "art-4",
+      "Artículo 4. Formulación del derecho a la información ep"
     ]
   ],
   "epigrafes": [
@@ -4103,6 +4253,84 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-12",
       "Artículo 12. Convenios para la prestación de servicios."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-44",
+      "Artículo 44. Criterios de intervención en los bienes."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-38",
+      "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-44",
+      "Artículo 44. Zonas de adiestramiento de perros y aves d"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title3",
+      "art-54",
+      "Artículo 54. Regulación de la temporada anual de caza."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-9",
+      "Artículo 9. Épocas de peligro."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-10",
+      "Artículo 10. Índice de riesgo diario de incendio forest"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title3",
+      "art-58",
+      "Artículo 58. Orden anual de pesca continental."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-62",
+      "Artículo 62. Repoblaciones piscícolas."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "epidemiologicas": [
@@ -4285,6 +4513,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-40",
       "Artículo 40. Atención a las personas mayores y al envej"
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-11",
+      "Artículo 11. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-47",
+      "Artículo 47. Accesibilidad de los recursos y servicios "
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas de protección de la salud infantil"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-102",
+      "Artículo 102. Criterios generales de actuación para el "
     ]
   ],
   "epidemiologicos": [
@@ -4617,6 +4869,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-55-bis",
       "Artículo 55 bis. Procedimiento para la adopción de medi"
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-12",
+      "Artículo 12. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición y funciones."
     ]
   ],
   "epizootias": [
@@ -5081,6 +5345,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-85",
       "Artículo 85. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title3",
+      "art-51",
+      "Artículo 51. Revisión del plan de ordenación cinegética"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-83",
+      "Artículo 83. Sujetos responsables."
     ]
   ],
   "episiotomia": [
@@ -5559,6 +5847,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-9",
       "Artículo 9. Sistema de Información de Salud Pública."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
     ]
   ],
   "epresa": [
@@ -6529,6 +6823,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-16",
       "Artículo 16. Obligaciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "epa": [
@@ -7231,6 +7531,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-10",
       "Artículo 10. Financiación."
+    ]
+  ],
+  "epicrisis": [
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-10",
+      "Artículo 10. Contenido de la historia clínica."
     ]
   ]
 };

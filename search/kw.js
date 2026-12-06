@@ -511,6 +511,24 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title6",
       "art-100",
       "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-48",
+      "Artículo 48. Base imponible y métodos de determinación "
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-57",
+      "Artículo 57. Usos industriales de refrigeración y usos "
     ]
   ],
   "kwe": [

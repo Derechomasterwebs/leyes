@@ -667,6 +667,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-12",
       "Artículo 12. Categorías de suelo urbano."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-39",
+      "Artículo 39. Instrumentos documentales de los fondos Mu"
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-15",
+      "Artículo 15. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title1",
+      "art-10",
+      "Artículo 10. Catálogos de carreteras e inventarios de t"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-27",
+      "Artículo 27. Eficacia de las Directrices de ordenación "
     ]
   ],
   "clasificacion": [
@@ -2821,6 +2851,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-26",
       "Artículo 26. Ejercicio de las funciones reservadas."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-40",
+      "Artículo 40. Modelos de intervenciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-41",
+      "Artículo 41. Niveles de protección."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title2",
+      "art-23",
+      "Artículo 23. Coordinación con el planeamiento urbanísti"
     ]
   ],
   "clausulas": [
@@ -3863,6 +3911,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido."
     ]
   ],
   "clase": [
@@ -17205,6 +17259,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-71",
       "Artículo 71. Concursos."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-46",
+      "Artículo 46. Constitución, órganos de gobierno y régime"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-47",
+      "Artículo 47. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-58",
+      "Artículo 58. Órganos de gobierno, de representación y d"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
     ]
   ],
   "climatica": [
@@ -20913,6 +20991,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-17",
       "Artículo 17. Medidas para la promoción de la igualdad."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-18",
+      "Artículo 18. Información previa a la venta."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-23",
+      "Artículo 23. Información previa de las empresas prestad"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "clasificaciones": [
@@ -24165,6 +24261,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-44",
+      "Artículo 44. Clasificación del personal laboral."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title10",
+      "art-203",
+      "Artículo 203. Clasificación del personal funcionario de"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico de protección ordinaria."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-34",
+      "Artículo 34. Suelo rústico de especial protección."
     ]
   ],
   "claros": [
@@ -27149,6 +27275,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-19",
       "Artículo 19. Compra pública ecológica."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "clinicas": [
@@ -28987,6 +29119,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-98",
       "Artículo 98. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-74",
+      "Artículo 74. Deberes y código de conducta."
     ]
   ],
   "clima": [
@@ -31631,6 +31769,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-85",
       "Artículo 85. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-6",
+      "Artículo 6. Ahorro energético y fomento de materiales y"
     ]
   ],
   "climaticamente": [
@@ -32809,6 +32953,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de suelo urbanizable directam"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-40",
+      "Artículo 40. Cuerpos y escalas."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación de los terrenos."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "clasifiquen": [
@@ -34045,6 +34213,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-5",
+      "Artículo 5. Directrices para los instrumentos de protec"
     ]
   ],
   "cloro": [
@@ -34749,6 +34923,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-28",
       "Artículo 28. Plan de Actuación."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-67",
+      "Artículo 67. Tipos de medidas de corrección del mercado"
     ]
   ],
   "cluster": [
@@ -34775,6 +34955,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title5",
+      "art-40",
+      "Artículo 40. Creación, fines y objetivos."
     ]
   ],
   "clasica": [
@@ -34855,6 +35041,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
       "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "clinicoestadistica": [
@@ -34871,6 +35063,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-16",
       "Artículo 16. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-10",
+      "Artículo 10. Contenido de la historia clínica."
     ]
   ],
   "clinicoasistencial": [
@@ -34879,6 +35077,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-16",
       "Artículo 16. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-11",
+      "Artículo 11. Usos de la historia clínica."
     ]
   ],
   "climaterio": [
@@ -35089,6 +35293,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-72",
       "Artículo 72. Clarificación de la propiedad, acceso y mo"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-68",
+      "Artículo 68. Procedimiento de adopción de medidas defin"
     ]
   ],
   "clerigos": [
@@ -35193,6 +35403,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-79",
       "Artículo 79. Concursos."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-18",
+      "Artículo 18. Entradas."
     ]
   ],
   "clasificando": [
@@ -35589,6 +35805,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-45",
       "Artículo 45. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-67",
+      "Artículo 67. Tipos de medidas de corrección del mercado"
     ]
   ],
   "clasicos": [
@@ -35927,6 +36149,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de los servicios meteorológicos, cli"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "climatizado": [
@@ -36111,6 +36339,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-8",
       "Artículo 8. Lugares a los que se debe facilitar el acce"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-46",
+      "Artículo 46. Reglas de aplicación a las transmisiones i"
     ]
   ],
   "climatologico": [
@@ -36333,6 +36567,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "clausure": [
@@ -37155,6 +37395,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title13",
       "art-128",
       "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "clc": [

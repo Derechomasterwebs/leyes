@@ -6543,6 +6543,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión para el Impulso Demográfico."
     ]
   ],
   "torax": [
@@ -9221,6 +9227,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-58",
       "Artículo 58. Supuestos de exención de responsabilidad."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-66",
+      "Artículo 66. Régimen general."
     ]
   ],
   "toxicomania": [
@@ -14813,6 +14825,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-81",
+      "Artículo 81. Señalización de los Caminos de Santiago."
     ]
   ],
   "tomarse": [
@@ -15897,6 +15915,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title12",
       "art-195",
       "Artículo 195. Criterios de graduación y régimen de sanc"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-54",
+      "Artículo 54. Concepto."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-31",
+      "Artículo 31. Zonas farmacéuticas."
     ]
   ],
   "tomadora": [
@@ -19637,6 +19667,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-51",
       "Artículo 51. Control de instalaciones de vertido e inci"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-28",
+      "Artículo 28. Tasa por la expedición de productos de car"
     ]
   ],
   "toneladas": [
@@ -21511,6 +21547,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title13",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-46-bis",
+      "Artículo 46 bis. La red de vigilancia de los espacios f"
     ]
   ],
   "toxico": [
@@ -22327,6 +22375,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-37",
       "Artículo 37. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "toponimia": [
@@ -22455,6 +22515,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-25",
       "Artículo 25. Procedimiento de cambio de denominación o "
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza de los bienes."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-35",
+      "Artículo 35. Protección del patrimonio cultural en el p"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title6",
+      "art-68",
+      "Artículo 68. Identificación, documentación e investigac"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title6",
+      "art-69",
+      "Artículo 69. Medidas específicas de salvaguarda."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-20",
+      "Artículo 20. Publicidad."
     ]
   ],
   "topografico": [
@@ -22649,6 +22739,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-36",
       "Artículo 36. Base imponible."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-56",
+      "Artículo 56. Contenido del plan especial de protección."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-60",
+      "Artículo 60. Contenido de los instrumentos específicos "
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-28",
+      "Artículo 28. Tasa por la expedición de productos de car"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-20",
+      "Artículo 20. Revisión geométrica y topográfica de finca"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-89",
+      "Artículo 89. Revisión del parcelario y estado de las pa"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-100",
+      "Artículo 100. Actuaciones de puesta en marcha del políg"
     ]
   ],
   "topograficas": [
@@ -22825,6 +22951,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-39",
+      "Artículo 39. Instrumentos documentales de los fondos Mu"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-55",
+      "Artículo 55. Revisión de croquis de montes vecinales en"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-35",
+      "Artículo 35. Documentación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-23",
+      "Artículo 23. Suelo de núcleo rural."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-37",
+      "Artículo 37. Limitaciones de apertura de caminos."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-45",
+      "Artículo 45. Documentación de los proyectos de interés "
     ]
   ],
   "torneo": [
@@ -24887,6 +25049,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-13",
       "Artículo 13. Actuaciones relativas a los establecimient"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title6",
+      "art-59",
+      "Artículo 59. Consumo de drogas, estupefacientes y susta"
     ]
   ],
   "totalizados": [
@@ -25121,6 +25289,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-461-15",
       "Artículo 461-15. Toma de inventario."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-75",
+      "Artículo 75. Contratos de gestión de servicios públicos"
     ]
   ],
   "tomarsele": [
@@ -25917,6 +26091,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-50",
       "Artículo 50. Personal inspector."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-23",
+      "Artículo 23. Criterios de cese."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title4",
+      "art-56",
+      "Artículo 56. Instrumentos específicos de financiación p"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-62",
+      "Artículo 62. Tomas de muestras."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-109",
+      "Artículo 109. Prueba."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-23",
+      "Artículo 23. Nuevas edificaciones en terrenos forestale"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-31",
+      "Artículo 31. Disposiciones específicas en el ámbito del"
     ]
   ],
   "tolerancias": [
@@ -26453,6 +26669,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-119",
       "Artículo 119. Documentación técnica para la solicitud d"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-46",
+      "Artículo 46. Criterios específicos de intervención en e"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-39",
+      "Artículo 39. Condiciones generales de las edificaciones"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-44",
+      "Artículo 44. Usos autorizables en la zona de servidumbr"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-45-ter",
+      "Artículo 45 ter. Usos permitidos en la zona de servidum"
     ]
   ],
   "tocante": [
@@ -26631,6 +26883,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-69",
       "Artículo 69. Determinaciones de protección de conjuntos"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Gallega de Desar"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-20",
+      "Artículo 20. Revisión geométrica y topográfica de finca"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-21",
+      "Artículo 21. Actualización de datos catastrales."
     ]
   ],
   "topograficamente": [
@@ -27081,6 +27351,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "tomarlos": [
@@ -27549,6 +27825,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-34",
       "Artículo 34. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-82",
+      "Artículo 82. Vigencia de los instrumentos de planeamien"
     ]
   ],
   "torrejon": [
@@ -28987,6 +29269,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-48",
+      "Artículo 48. Tasa de espectáculos públicos y actividade"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "totalizadas": [
@@ -29623,6 +29917,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-412",
       "Artículo 412."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-77",
+      "Artículo 77. Personas responsables, obligación de comun"
     ]
   ],
   "toscamente": [
@@ -29993,6 +30293,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Aplazamiento y fraccionamiento del pag"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-47",
+      "Artículo 47. Tasas derivadas de la actividad del juego."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-40",
+      "Artículo 40. Actividades sometidas a declaración respon"
     ]
   ],
   "torremolinos": [
@@ -31609,6 +31927,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-66",
       "Artículo 66. Protección agraria."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-32",
+      "Artículo 32. Disposiciones específicas en el ámbito del"
     ]
   ],
   "toleradas": [
@@ -32157,6 +32481,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-81",
       "Artículo 81. Categorías del suelo urbano."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-23",
+      "Artículo 23. Suelo de núcleo rural."
     ]
   ],
   "torrasa": [
@@ -32777,6 +33107,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-39",
       "Artículo 39. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "tonfas": [
@@ -33143,6 +33479,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-151",
       "Artículo 151. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-156",
+      "Artículo 156. Medidas especiales en competiciones o enc"
     ]
   ],
   "torniquetes": [
@@ -33609,6 +33951,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-63",
       "Artículo 63. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-15",
+      "Artículo 15. La prevención en el ámbito comunitario."
     ]
   ],
   "torreta": [

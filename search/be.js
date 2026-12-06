@@ -5711,6 +5711,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-48",
+      "Artículo 48. Aportaciones privadas al Fondo de Recupera"
     ]
   ],
   "beneficioso": [
@@ -5887,6 +5893,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-93",
       "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-69",
+      "Artículo 69. Impulso de servicios digitales a empresas "
     ]
   ],
   "bellas": [
@@ -6471,6 +6483,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-20",
       "Artículo 20. Titulaciones de acceso a las escalas del c"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos asesores e consultivos."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "beneficas": [
@@ -6929,6 +6953,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-29",
       "Artículo 29. Conciertos, convenios y subvenciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuantía."
     ]
   ],
   "benefico": [
@@ -7243,6 +7273,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Enumeración."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-81",
+      "Artículo 81. Decomisos."
     ]
   ],
   "becas": [
@@ -10197,6 +10233,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-30",
       "Artículo 30. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title5",
+      "art-79",
+      "Artículo 79. Prestación de servicios en áreas empresari"
     ]
   ],
   "beneficiarse": [
@@ -11743,6 +11785,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-9",
       "Artículo 9. Sujetos pasivos y responsables del impuesto"
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title3",
+      "art-34",
+      "Artículo 34. Deducción por doble imposición."
     ]
   ],
   "beneficencia": [
@@ -12299,6 +12347,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-6",
       "Artículo 6. Venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-20",
+      "Artículo 20. Restricciones a la publicidad, promoción y"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-28",
+      "Artículo 28. Limitaciones al acceso de personas menores"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-35",
+      "Artículo 35. Publicidad, promoción y patrocinio de bebi"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho de admisión."
     ]
   ],
   "belico": [
@@ -13465,6 +13543,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-24",
       "Artículo 24. Deberes de las personas usuarias del taxi."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-43",
+      "Artículo 43. Deberes de las personas usuarias."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "beneficiados": [
@@ -13755,6 +13845,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-70",
       "Artículo 70. Actuaciones de urbanización."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-24",
+      "Artículo 24. Tasa por publicación de anuncios en el «Bo"
     ]
   ],
   "beneficiadas": [
@@ -13961,6 +14057,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-43",
       "Artículo 43. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-169",
+      "Artículo 169. Solicitud de participación."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title3",
+      "art-32",
+      "Artículo 32. Contribuciones especiales."
     ]
   ],
   "benefactores": [
@@ -15729,6 +15837,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-48",
       "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-99",
+      "Artículo 99. Principio de proporcionalidad."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-59",
+      "Artículo 59. Graduación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-231",
+      "Artículo 231. Responsabilidades."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-37",
+      "Artículo 37. Graduación."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-91",
+      "Artículo 91. Imposición de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -15989,6 +16127,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-27",
+      "Artículo 27. Oferta, promoción y publicidad."
     ]
   ],
   "belleza": [
@@ -16219,6 +16363,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. La arquitectura y sus valores."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title2",
+      "art-9",
+      "Artículo 9. Valoración de los servicios ecosistémicos."
     ]
   ],
   "becario": [
@@ -16409,6 +16559,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-48",
+      "Artículo 48. Otorgamiento de autorizaciones."
     ]
   ],
   "bellezas": [
@@ -16489,6 +16645,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-86",
       "Artículo 86. Deber de adaptación al ambiente."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title4",
+      "art-91",
+      "Artículo 91. Adaptación al ambiente y protección del pa"
     ]
   ],
   "beneficiaren": [
@@ -17329,6 +17491,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "beneficiencia": [
@@ -17635,6 +17803,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-115",
       "Artículo 115. Museos públicos."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-24",
+      "Artículo 24. Autorización de nombramientos."
     ]
   ],
   "beneficiaban": [
@@ -17855,6 +18029,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-152",
+      "Artículo 152. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-153",
+      "Artículo 153. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-155",
+      "Artículo 155. Control y gestión de accesos y de venta d"
     ]
   ],
   "benissanet": [
@@ -17993,6 +18185,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-76",
       "Artículo 76. Leves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "beneficiarlos": [
@@ -18413,6 +18617,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title6",
+      "art-80",
+      "Artículo 80. Objeto y ámbito."
     ]
   ],
   "bermas": [
@@ -19235,6 +19451,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "beaume": [
@@ -19243,6 +19465,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "beam": [
@@ -19483,6 +19711,22 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-10",
       "Artículo 10. Ayudas o becas dirigidas a titulados."
+    ]
+  ],
+  "behenico": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "beneficiasen": [
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-38",
+      "Artículo 38. Necesidad de título habilitante."
     ]
   ]
 };

@@ -1643,6 +1643,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-93",
+      "Artículo 93. Sanciones accesorias."
     ]
   ],
   "lgtbifobicas": [

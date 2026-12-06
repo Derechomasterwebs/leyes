@@ -509,6 +509,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
     ]
   ],
   "zanja": [
@@ -1337,6 +1343,28 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "zapeos": [
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-42",
+      "Artículo 42. Definición."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-63",
+      "Artículo 63. Seguridad en las cacerías."
+    ]
+  ],
+  "zapeo": [
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
     ]
   ]
 };

@@ -3485,6 +3485,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del artículo 75 de la Ley 8/20"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-56",
+      "Artículo 56. Contenido del plan especial de protección."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title1",
+      "art-5",
+      "Artículo 5. Censo de suelo empresarial de Galicia."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title3",
+      "art-49",
+      "Artículo 49. Plan de ordenación cinegética."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-23",
+      "Artículo 23. Nuevas edificaciones en terrenos forestale"
     ]
   ],
   "zonificaran": [
@@ -3813,6 +3837,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-35",
       "Artículo 35. Concesiones zonales. Concesiones y servici"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-35",
+      "Artículo 35. Relación entre instrumentos de planificaci"
     ]
   ],
   "zoonosis": [
@@ -4423,6 +4453,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 6/2009, de 6 de may"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-61",
+      "Artículo 61. Distancias de explotaciones ganaderas porc"
     ]
   ],
   "zootecnico": [
@@ -4745,6 +4781,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "zootecnicas": [
@@ -4989,6 +5031,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title11",
       "art-56",
       "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-63",
+      "Artículo 63. Seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
     ]
   ],
   "zoosanitarios": [
@@ -5561,6 +5615,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-21",
       "Artículo 21. Requisitos."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title7",
+      "art-70",
+      "Artículo 70. La distribución y dispensación de medicame"
     ]
   ],
   "zoosanitario": [
@@ -6833,6 +6899,22 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title9",
       "art-39",
       "Artículo 39. Inspección y vigilancia de los animales."
+    ]
+  ],
+  "zoonoticas": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
+    ]
+  ],
+  "zorros": [
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
     ]
   ]
 };

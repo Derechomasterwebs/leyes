@@ -1261,6 +1261,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-6",
       "Artículo 6. Tarifas de la modalidad de «Uso especial» d"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title2",
+      "art-6",
+      "Artículo 6. Modalidades de venta de medicamentos y prod"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title8",
+      "art-73",
+      "Artículo 73. Incompatibilidades."
     ]
   ],
   "ods": [

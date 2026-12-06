@@ -14041,6 +14041,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-187",
       "Artículo 187. Cesiones gratuitas."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-24",
+      "Artículo 24. Alcance de la eficacia."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-20",
+      "Artículo 20. Vinculación de las determinaciones de los "
     ]
   ],
   "llegasen": [
@@ -15445,6 +15457,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-189",
       "Artículo 189. Permutas."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-106",
+      "Artículo 106. Garantía."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llegado": [
@@ -16409,6 +16439,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-17",
       "Artículo 17. Solvencia técnica o profesional."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-63",
+      "Artículo 63. Responsabilidad."
     ]
   ],
   "lleguen": [
@@ -17269,6 +17305,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-8",
       "Artículo 8. Localización de las entidades constitutivas"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-52",
+      "Artículo 52. Plazos y recargos."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-127",
+      "Artículo 127. Enajenación de bienes embargados."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-103",
+      "Artículo 103. Formas de venta."
     ]
   ],
   "llegaren": [
@@ -17675,6 +17735,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-106",
       "Artículo 106. Ejecución de avales."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-195",
+      "Artículo 195. Suspensión provisional de funciones."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-103",
+      "Artículo 103. Formas de venta."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos previos para la ordenación de l"
     ]
   ],
   "llengua": [
@@ -17985,6 +18063,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-54-bis",
       "Artículo 54 bis. Fomento de la actividad comercial en l"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-53",
+      "Artículo 53. Tipo de gravamen."
     ]
   ],
   "llamada": [
@@ -18839,6 +18923,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-58",
+      "Artículo 58. Propuesta de contratación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-29",
+      "Artículo 29. Forma de concertación."
     ]
   ],
   "llamamientos": [
@@ -19965,6 +20061,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-25",
       "Artículo 25. Contabilidad."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-20",
+      "Artículo 20. Revisión geométrica y topográfica de finca"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-61",
+      "Artículo 61. Tipificación de las infracciones."
     ]
   ],
   "llamados": [
@@ -20615,6 +20723,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-165",
       "Artículo 165. Prescripción."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-149",
+      "Artículo 149. Deber de comunicación."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "llamando": [
@@ -21461,6 +21587,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-10",
       "Artículo 10. Composición del patronato."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-56",
+      "Artículo 56. Concepto."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-90",
+      "Artículo 90. Prohibición de las ventas piramidales."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "llamaran": [
@@ -22397,6 +22541,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-74",
       "Artículo 74. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones leves."
     ]
   ],
   "llenado": [
@@ -22963,6 +23113,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-47",
+      "Artículo 47. Supuestos de no sujeción y exenciones."
     ]
   ],
   "llull": [
@@ -23049,6 +23205,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-10",
       "Artículo 10. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-44",
+      "Artículo 44. Transmisión inter vivos."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios básicos de actuación."
     ]
   ],
   "llegare": [
@@ -23491,6 +23659,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-174",
       "Artículo 174. Adquisición de bienes."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-86",
+      "Artículo 86. Iniciación de expropiaciones por ministeri"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-60",
+      "Artículo 60. Personas inhabilitadas para renovar la lic"
     ]
   ],
   "llano": [
@@ -24087,6 +24273,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-49",
       "Artículo 49. Obligaciones del promotor de viviendas pro"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-99",
+      "Artículo 99. Finalización del contrato."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-82",
+      "Artículo 82. Procedimiento."
     ]
   ],
   "llevo": [
@@ -24191,6 +24389,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-34",
       "Artículo 34. Masa común."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-59",
+      "Artículo 59. Masa común."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-82",
+      "Artículo 82. Relación entre las partes intervinientes."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento para la gestión de la biomas"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-85",
+      "Artículo 85. Prescripción de las sanciones."
     ]
   ],
   "llama": [
@@ -24403,6 +24625,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-565-3",
       "Artículo 565-3. Constitución del censo."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "llegase": [
@@ -24567,6 +24795,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-172",
       "Artículo 172. Constitución de servidumbres."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-33",
+      "Artículo 33. Finalización de la evaluación ambiental si"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-34",
+      "Artículo 34. Finalización de la evaluación ambiental po"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-77",
+      "Artículo 77. Procedimiento para el ejercicio del derech"
     ]
   ],
   "llegarse": [
@@ -24871,6 +25117,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-15",
+      "Artículo 15. La prevención en el ámbito comunitario."
     ]
   ],
   "llubi": [
@@ -25179,6 +25431,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-58",
       "Artículo 58. Las agencias de viajes."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-64",
+      "Artículo 64. Práctica de las pruebas analíticas."
     ]
   ],
   "llenos": [
@@ -25483,6 +25741,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-51",
       "Artículo 51. Definición."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-83-bis",
+      "Artículo 83 bis. Clases, competencia y ordenación."
     ]
   ],
   "lleida": [
@@ -26251,6 +26515,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-78",
       "Artículo 78. Muy graves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "llevandolas": [
@@ -26487,6 +26757,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-27",
       "Artículo 27. Tramitación anticipada de expedientes de g"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-7",
+      "Artículo 7. Clasificación."
     ]
   ],
   "llevaba": [
@@ -27569,6 +27845,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ]
+  ],
+  "llanamente": [
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-4",
+      "Artículo 4. Excepciones."
     ]
   ]
 };

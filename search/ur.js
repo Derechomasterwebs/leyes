@@ -12437,6 +12437,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-88",
       "Artículo 88. Ejecución de la actuación."
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-2",
+      "Artículo 2. Reclasificación de suelos urbanos sin urban"
     ]
   ],
   "url": [
@@ -13179,6 +13185,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-135",
       "Artículo 135. Proyectos de Obras Ordinarias."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21",
+      "Artículo 21. Redes secundarias de fajas de gestión de b"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-23",
+      "Artículo 23. Nuevas edificaciones en terrenos forestale"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title3",
+      "art-32",
+      "Artículo 32. Contribuciones especiales."
     ]
   ],
   "urbanas": [
@@ -15551,6 +15575,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-10",
       "Artículo 10. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title4",
+      "art-75",
+      "Artículo 75. Proyectos empresariales singulares."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title5",
+      "art-81",
+      "Artículo 81. Entidades urbanísticas de conservación de "
     ]
   ],
   "urbanizables": [
@@ -16057,6 +16093,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes especiales de desarrollo de viviend"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-38",
+      "Artículo 38. Entornos de protección subsidiarios."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-51",
+      "Artículo 51. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-42",
+      "Artículo 42. Calidad de vida y cohesión social."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title2",
+      "art-23",
+      "Artículo 23. Coordinación con el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-9",
+      "Artículo 9. La infraestructura verde."
     ]
   ],
   "urbanisticamente": [
@@ -16197,6 +16263,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-47",
       "Artículo 47. Instalaciones solares en Planes o Proyecto"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-54",
+      "Artículo 54. Delimitación de las áreas de regeneración "
     ]
   ],
   "urbanizadas": [
@@ -16355,6 +16427,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-22",
       "Artículo 22. Condición de solar."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title3",
+      "art-50",
+      "Artículo 50. Contenido."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-18",
+      "Artículo 18. Solares."
     ]
   ],
   "urbanizada": [
@@ -16435,6 +16525,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-194",
       "Artículo 194. Competencia y procedimiento para el otorg"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title3",
+      "art-28",
+      "Artículo 28. Expropiaciones."
     ]
   ],
   "urbanizar": [
@@ -16779,6 +16881,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "art-156",
       "Artículo 156. Criterios y reglas para la planificación "
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title4",
+      "art-75",
+      "Artículo 75. Proyectos empresariales singulares."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title4",
+      "art-77-bis",
+      "Artículo 77 bis. Comercialización de inmuebles destinad"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-29",
+      "Artículo 29. Deberes de los propietarios de suelo urban"
     ]
   ],
   "urbanizador": [
@@ -17615,6 +17735,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-117",
       "Artículo 117. Sanciones."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-113",
+      "Artículo 113. Cumplimiento de las previsiones de gestió"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-120",
+      "Artículo 120. Características del sistema."
     ]
   ],
   "urbanizarse": [
@@ -17799,6 +17931,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-182",
       "Artículo 182. Facultades de la Comisión gestora para la"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-124",
+      "Artículo 124. Incorporación de propietarios a la junta "
     ]
   ],
   "urgentemente": [
@@ -18403,6 +18541,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes especiales de desarrollo de viviend"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title5",
+      "art-78",
+      "Artículo 78. Régimen de aplicación."
     ]
   ],
   "urgel": [
@@ -19329,6 +19473,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-24",
       "Artículo 24. Deberes y limitaciones en suelo rústico."
+    ]
+  ],
+  "urha": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
     ]
   ]
 };

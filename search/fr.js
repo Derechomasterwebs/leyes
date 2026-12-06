@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "frecuencias": [
@@ -3267,6 +3273,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "frondosas": [
@@ -3341,6 +3353,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-22",
       "Artículo 22. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-78",
+      "Artículo 78. Usos y actividades prohibidas en los Camin"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-74",
+      "Artículo 74. Objeto de las agrupaciones de gestión conj"
     ]
   ],
   "fraccion": [
@@ -4581,6 +4605,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-27",
       "Artículo 27. Catálogos de cláusulas climáticas para la "
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-15",
+      "Artículo 15. Pagos a las personas proveedoras."
     ]
   ],
   "frontera": [
@@ -7565,6 +7595,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-32",
       "Artículo 32. Pago."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-176",
+      "Artículo 176. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-114",
+      "Artículo 114. Plazos, forma y lugar de presentación."
     ]
   ],
   "fraccionaria": [
@@ -7983,6 +8025,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-16",
       "Artículo 16. Irregularidades en la circulación en régim"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Solicitudes de reclasificación de dere"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-35",
+      "Artículo 35. Convocatoria de concursos de derechos mine"
     ]
   ],
   "fraudulentos": [
@@ -8303,6 +8357,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-71",
+      "Artículo 71. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "francas": [
@@ -10699,6 +10765,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-33",
       "Artículo 33. Gestión de la recaudación ejecutiva."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Aplazamiento y fraccionamiento del pag"
     ]
   ],
   "fraccionarse": [
@@ -11073,6 +11145,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-35",
       "Artículo 35. Efectividad de los derechos de naturaleza "
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Aplazamiento y fraccionamiento del pag"
+    ],
+    [
+      "BOE-A-1988-3612",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "frecuentes": [
@@ -11435,6 +11519,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-119",
       "Artículo 119. Junta de Contratación Pública."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-56",
+      "Artículo 56. Concepto."
     ]
   ],
   "francesa": [
@@ -11575,6 +11665,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "francia": [
@@ -12235,6 +12331,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-52",
       "Artículo 52. Requisitos para la inscripción en el Regis"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title6",
+      "art-92",
+      "Artículo 92. Concepto y condiciones."
     ]
   ],
   "frio": [
@@ -12819,6 +12921,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "fronteriza": [
@@ -14633,6 +14741,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-11",
+      "Artículo 11. Determinaciones."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinaciones preceptivas."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-30",
+      "Artículo 30. Contenido de los planes territoriales inte"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-33",
+      "Artículo 33. Contenido y documentación de los planes te"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-36",
+      "Artículo 36. Contenido de los planes sectoriales."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-44",
+      "Artículo 44. Contenido de los proyectos de interés auto"
     ]
   ],
   "frutas": [
@@ -15753,6 +15897,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-60",
       "Artículo 60. Almacenamiento de estupefacientes y termol"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "franco": [
@@ -16031,6 +16181,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Solicitudes de reclasificación de dere"
     ]
   ],
   "frances": [
@@ -16201,6 +16357,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-14",
       "Artículo 14. Criterios generales para la ordenación pai"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-73",
+      "Artículo 73. Concepto de los Caminos de Santiago."
     ]
   ],
   "fronteras": [
@@ -18467,6 +18629,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-55",
       "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-30",
+      "Artículo 30. Supuestos especiales de responsabilidad so"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-159",
+      "Artículo 159. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-64",
+      "Artículo 64. Pago mediante tarjeta."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-111",
+      "Artículo 111. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-93",
+      "Artículo 93. Sanciones accesorias."
     ]
   ],
   "fraccionados": [
@@ -19491,6 +19683,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-34",
       "Artículo 34. Retención de pagos."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-118",
+      "Artículo 118. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
     ]
   ],
   "fraccionado": [
@@ -20201,6 +20405,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 9/2005, de 29 de dic"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-114",
+      "Artículo 114. Plazos, forma y lugar de presentación."
     ]
   ],
   "franjas": [
@@ -20761,6 +20971,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-15-bis",
       "Artículo 15 bis."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-38",
+      "Artículo 38. Entornos de protección subsidiarios."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-75",
+      "Artículo 75. Contratos de gestión de servicios públicos"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-39",
+      "Artículo 39. Delimitación de la zona de servidumbre."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-40",
+      "Artículo 40. Delimitación de la zona de afección."
     ]
   ],
   "frustrar": [
@@ -21881,6 +22127,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-123",
+      "Artículo 123. Especialidades en los casos de adopción o"
     ]
   ],
   "fraccionar": [
@@ -22063,6 +22315,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-209",
       "Artículo 209. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos generales de los obligados tributa"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Aplazamiento y fraccionamiento del pag"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-144",
+      "Artículo 144. Reembolso de los costes de las garantías"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-114",
+      "Artículo 114. Plazos, forma y lugar de presentación."
     ]
   ],
   "fraccionamientos": [
@@ -22329,6 +22605,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Inexigibilidad de intereses moratorios en a"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-50",
+      "Artículo 50. Deuda tributaria."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-52",
+      "Artículo 52. Plazos y recargos."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-54",
+      "Artículo 54. Pago de las viviendas de promoción pública"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-62",
+      "Artículo 62. Competencias en cuanto a la aplicación del"
     ]
   ],
   "fraudulento": [
@@ -23187,6 +23487,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "frenado": [
@@ -23615,6 +23921,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-114",
       "Artículo 114. Catálogo de los hábitats en peligro de de"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
     ]
   ],
   "frutales": [
@@ -24399,6 +24711,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-121",
+      "Artículo 121. Orden de prelación."
     ]
   ],
   "fracturacion": [
@@ -25805,6 +26129,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-285",
       "Artículo 285. Costes por suplidos."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "frustracion": [
@@ -26117,6 +26447,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. De las situaciones de exclusión, vulnerabil"
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title3",
+      "art-11",
+      "Artículo 11. Estudios de impacto e integración paisajís"
     ]
   ],
   "franquicias": [
@@ -28907,6 +29243,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "frri": [
@@ -30021,6 +30363,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title6",
+      "art-92",
+      "Artículo 92. Concepto y condiciones."
     ]
   ],
   "franquiciada": [
@@ -30041,6 +30389,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title6",
+      "art-92",
+      "Artículo 92. Concepto y condiciones."
     ]
   ],
   "fruticolas": [
@@ -30067,6 +30421,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fritos": [
@@ -30301,6 +30661,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-52",
       "Artículo 52. Protección de los montes contra agentes no"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-70",
+      "Artículo 70. Zonas preferentes para los polígonos de in"
     ]
   ],
   "fragmentar": [
@@ -30455,6 +30827,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-13",
       "Artículo 13. Habilitación a la imposición de nuevas obl"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-156",
+      "Artículo 156. Medidas especiales en competiciones o enc"
     ]
   ],
   "frene": [
@@ -30687,6 +31065,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-86",
       "Artículo 86. Facultades y deberes del personal inspecto"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-100",
+      "Artículo 100. Personal de la Inspección de Comercio."
     ]
   ],
   "fracasadas": [
@@ -30743,6 +31127,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-83",
       "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-60",
+      "Artículo 60. Frezaderos."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
     ]
   ],
   "frezaderos": [
@@ -30769,6 +31165,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-63",
       "Artículo 63. Instalaciones de acuicultura continental."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-60",
+      "Artículo 60. Frezaderos."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title4",
+      "art-63",
+      "Artículo 63. Centros ictiogénicos."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones muy graves."
     ]
   ],
   "freza": [
@@ -30783,6 +31215,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title14",
       "art-144",
       "Artículo 144. Gestión de caudales y volúmenes hidráulic"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "frondosidades": [
@@ -30849,6 +31293,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-13",
       "Artículo 13. Aplazamiento o fraccionamiento de las can­"
+    ]
+  ],
+  "frondoso": [
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-78",
+      "Artículo 78. Usos y actividades prohibidas en los Camin"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ]
+  ],
+  "freixo": [
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ]
+  ],
+  "fracasos": [
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición y funciones."
     ]
   ]
 };

@@ -587,6 +587,18 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "pcm": [
@@ -619,6 +631,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title1",
       "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
       "Artículo único. Concesión por las Delegaciones de Econo"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title2",
+      "art-3",
+      "Artículo 3. Personas afectadas por el conflicto en Ucra"
     ]
   ],
   "pca": [

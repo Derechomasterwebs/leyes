@@ -151,6 +151,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-48",
       "Artículo 48. Ferias internacionales."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title7",
+      "art-93",
+      "Artículo 93. De las actividades feriales."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-102",
+      "Artículo 102. Concepto y clases."
     ]
   ],
   "ferroviarias": [
@@ -4441,6 +4453,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "febrero": [
@@ -7093,6 +7111,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen de visita pública."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza de los bienes."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-137",
+      "Artículo 137. Retribuciones complementarias."
     ]
   ],
   "fenomenos": [
@@ -8119,6 +8155,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-30",
       "Artículo 30. Funciones de las federaciones de las comun"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-19",
+      "Artículo 19. Competiciones oficiales de ámbito autonómi"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos mínimos de las competiciones of"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-27",
+      "Artículo 27. Necesidad de licencia."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-32",
+      "Artículo 32. Clases de deportistas."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-48",
+      "Artículo 48. Afiliación a las federaciones deportivas g"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-87",
+      "Artículo 87. Ámbito disciplinario."
     ]
   ],
   "federacion": [
@@ -13889,6 +13973,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-47",
       "Artículo 47. Organización."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-70",
+      "Artículo 70. Concepto."
     ]
   ],
   "feria": [
@@ -14113,6 +14203,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-40",
+      "Artículo 40. Actividades sometidas a declaración respon"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title7",
+      "art-94",
+      "Artículo 94. Ferias de oportunidades celebradas por per"
     ]
   ],
   "ferroviarios": [
@@ -16293,6 +16401,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-40",
       "Artículo 40. Detección y atención en materia de mutilac"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-17",
+      "Artículo 17. Contratación."
     ]
   ],
   "fedatario": [
@@ -17677,6 +17791,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-24",
       "Artículo 24. Fomento de la investigación, el desarrollo"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-51",
+      "Artículo 51. Tasa por la gestión técnico-facultativa de"
     ]
   ],
   "fermentada": [
@@ -18005,6 +18125,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-12",
       "Artículo 12. Venta en festejos."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-41",
+      "Artículo 41. Actividades sometidas a licencia o autoriz"
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias autonómicas."
     ]
   ],
   "feder": [
@@ -19097,6 +19229,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-42",
       "Artículo 42. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-126",
+      "Artículo 126. Licencia por riesgo en el embarazo o dura"
     ]
   ],
   "felicitaciones": [
@@ -19407,6 +19545,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-121",
       "Artículo 121. Entidades selvícolas de colaboración."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-28",
+      "Artículo 28. Expedición y contenido de las licencias."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-55",
+      "Artículo 55. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title5",
+      "art-73",
+      "Artículo 73. Titulaciones requeridas por federaciones d"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-87",
+      "Artículo 87. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-110",
+      "Artículo 110. Juntas electorales federativas."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-111",
+      "Artículo 111. Recursos contra las resoluciones adoptada"
     ]
   ],
   "fes": [
@@ -19959,6 +20133,78 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-30",
       "Artículo 30. Funciones de las federaciones de las comun"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-10",
+      "Artículo 10. Actividad deportiva y actividad física."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-27",
+      "Artículo 27. Necesidad de licencia."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-51",
+      "Artículo 51. Concepto."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-57",
+      "Artículo 57. Facultades de la Administración deportiva "
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-58",
+      "Artículo 58. Órganos de gobierno, de representación y d"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-65",
+      "Artículo 65. Selecciones deportivas gallegas."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-93",
+      "Artículo 93. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-98",
+      "Artículo 98. Sanciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-120",
+      "Artículo 120. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-121",
+      "Artículo 121. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-122",
+      "Artículo 122. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title8",
+      "art-133",
+      "Artículo 133. De la competencia para la realización de "
     ]
   ],
   "federativos": [
@@ -20165,6 +20411,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-62",
       "Artículo 62. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-28",
+      "Artículo 28. Expedición y contenido de las licencias."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-57",
+      "Artículo 57. Facultades de la Administración deportiva "
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-62",
+      "Artículo 62. Régimen de responsabilidad de las presiden"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-96",
+      "Artículo 96. Disposiciones generales sobre faltas y san"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-97",
+      "Artículo 97. Naturaleza y clasificación de las infracci"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-98",
+      "Artículo 98. Sanciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "federada": [
@@ -20215,6 +20509,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-13",
       "Artículo 13. Supuestos de no sujeción y de exención."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-16",
+      "Artículo 16. Deporte y discapacidad."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-45",
+      "Artículo 45. Clubes."
     ]
   ],
   "federativo": [
@@ -20301,6 +20607,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-160",
       "Artículo 160. Fases del procedimiento."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-10",
+      "Artículo 10. Actividad deportiva y actividad física."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-55-bis",
+      "Artículo 55 bis. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-166",
+      "Artículo 166. Concurrencia de procedimientos penales, a"
     ]
   ],
   "federado": [
@@ -20477,6 +20801,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-55",
+      "Artículo 55. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-59",
+      "Artículo 59. Licencias. Validez y clases."
     ]
   ],
   "federados": [
@@ -20617,6 +20953,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-34",
       "Artículo 34. Presentación y proclamación de candidatos."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-87",
+      "Artículo 87. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-95",
+      "Artículo 95. Solución extrajudicial de conflictos no sa"
     ]
   ],
   "federatario": [
@@ -21119,6 +21467,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-67",
       "Artículo 67. Dinamización de las energías renovables y "
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-21",
+      "Artículo 21. Criterios de desempate."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios informadores."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-14",
+      "Artículo 14. Políticas activas de la Xunta de Galicia e"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-15",
+      "Artículo 15. Políticas activas de la Xunta de Galicia e"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-17",
+      "Artículo 17. Políticas públicas de igualdad y no discri"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title5",
+      "art-45",
+      "Artículo 45. De la condición de los municipios mineros."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title1",
+      "art-4",
+      "Artículo 4. Concreción de los beneficios sociales y eco"
     ]
   ],
   "fehacientes": [
@@ -22037,6 +22427,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-77",
       "Artículo 77. Graves."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-42",
+      "Artículo 42. Definición."
     ]
   ],
   "ferrea": [
@@ -26141,6 +26537,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-85",
       "Artículo 85. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-56",
+      "Artículo 56. Contenido del plan especial de protección."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-44",
+      "Artículo 44. Asistencia sanitaria a la reproducción."
     ]
   ],
   "fechara": [
@@ -26543,6 +26951,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-69",
       "Artículo 69. Distritos sanitarios."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title6",
+      "art-80",
+      "Artículo 80. Objeto y ámbito."
     ]
   ],
   "fecharla": [
@@ -26727,6 +27141,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-35",
       "Artículo 35. Del fomento de la animación escénica."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "fechando": [
@@ -27115,6 +27535,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-57",
       "Artículo 57. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
     ]
   ],
   "festividad": [
@@ -28917,6 +29343,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-115",
+      "Artículo 115. Permisos para la realización de tratamien"
     ]
   ],
   "ferrosos": [
@@ -29003,6 +29435,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
     ]
   ],
   "festejo": [
@@ -29431,6 +29869,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title12",
       "art-116",
       "Artículo 116. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
     ]
   ],
   "felipe": [
@@ -29573,6 +30017,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-11",
+      "Artículo 11. Políticas prioritarias para el impulso dem"
     ]
   ],
   "ferez": [
@@ -30063,6 +30519,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "femoral": [
@@ -30227,6 +30689,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-48",
+      "Artículo 48. Afiliación a las federaciones deportivas g"
     ]
   ],
   "febriles": [
@@ -30251,6 +30719,26 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-84",
       "Artículo 84. El comité de asesoramiento."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title5",
+      "art-63",
+      "Artículo 63. Mecanismos de participación de la sociedad"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21-quater",
+      "Artículo 21 quater. Sistema público de gestión de la bi"
+    ]
+  ],
+  "feminas": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
     ]
   ]
 };

@@ -406,5 +406,19 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
     ]
+  ],
+  "zer": [
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-47",
+      "Artículo 47. Clases de áreas de intervención en el medi"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-56",
+      "Artículo 56. Declaraciones de zona de especial necesida"
+    ]
   ]
 };

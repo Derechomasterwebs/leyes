@@ -2851,6 +2851,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. La arquitectura y sus valores."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-83",
+      "Artículo 83. Concepto y principios inspiradores."
     ]
   ],
   "millas": [
@@ -12997,6 +13003,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-33",
       "Artículo 33. Exclusión de minimis."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-133",
+      "Artículo 133. Clases."
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title2",
+      "art-21",
+      "Artículo 21. Compensación de cuotas negativas."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "mientras": [
@@ -15819,6 +15843,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-42",
       "Artículo 42. De los espacios protegidos Red Natura 2000"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-67",
+      "Artículo 67. Mejora del saldo migratorio y de las tasas"
     ]
   ],
   "migratoria": [
@@ -23617,6 +23647,66 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-46",
+      "Artículo 46. Catastro Minero de Galicia."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. La consejería competente en materia de mina"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro Minero de Galicia."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro de Solicitudes de Derechos Minero"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterios orientadores."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title3",
+      "art-14",
+      "Artículo 14. Participación de la consejería competente "
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-16",
+      "Artículo 16. Órgano minero competente."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-17",
+      "Artículo 17. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-18",
+      "Artículo 18. Solicitudes de derechos mineros."
     ]
   ],
   "minerales": [
@@ -26769,6 +26859,174 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-62",
+      "Artículo 62. Tasas por servicios en materia de industri"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-46",
+      "Artículo 46. Catastro Minero de Galicia."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-4",
+      "Artículo 4. El Consejo de la Xunta."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro Minero de Galicia."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro de Solicitudes de Derechos Minero"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterios orientadores."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido del Plan sectorial de actividade"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title3",
+      "art-14",
+      "Artículo 14. Participación de la consejería competente "
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-15",
+      "Artículo 15. Derechos mineros."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-16",
+      "Artículo 16. Órgano minero competente."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-17",
+      "Artículo 17. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-18",
+      "Artículo 18. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Solicitudes de reclasificación de dere"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-23",
+      "Artículo 23. Consulta a las administraciones públicas e"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-24",
+      "Artículo 24. Compatibilidad de derechos mineros y con u"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-25",
+      "Artículo 25. Formas de finalización de los procedimient"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-27",
+      "Artículo 27. Notificación y publicidad."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-28",
+      "Artículo 28. Contenido de los derechos mineros."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-29",
+      "Artículo 29. Vigencia temporal de los derechos mineros."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-30",
+      "Artículo 30. Renovación y prórroga de derechos mineros."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-31",
+      "Artículo 31. Derechos de prioridad."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-32",
+      "Artículo 32. Garantías financieras."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-34",
+      "Artículo 34. Plan anual de labores."
     ]
   ],
   "mixtos": [
@@ -27575,6 +27833,60 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-74",
       "Artículo 74. Gastos plurianuales."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-63",
+      "Artículo 63. Contratación pública de innovación."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-73",
+      "Artículo 73. Establecimiento de servicios."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-74",
+      "Artículo 74. Prestación de servicios regulares permanen"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-79",
+      "Artículo 79. Racionalización e integración de servicios"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-80",
+      "Artículo 80. Adaptación de la explotación de los contra"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-82",
+      "Artículo 82. Régimen económico y tarifario de los servi"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-74",
+      "Artículo 74. Objeto de las agrupaciones de gestión conj"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-28",
+      "Artículo 28. Contratación pública de innovación."
     ]
   ],
   "mixta": [
@@ -29295,6 +29607,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-34",
       "Artículo 34. Ordenación urbana."
+    ],
+    [
+      "BOE-A-2023-3623",
+      "title1",
+      "art-2",
+      "Artículo 2. Reclasificación de suelos urbanos sin urban"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "minoraran": [
@@ -33513,6 +33837,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-63",
       "Artículo 63. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-74",
+      "Artículo 74. Reservas."
     ]
   ],
   "minorias": [
@@ -33899,6 +34229,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de víctimas canarias."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios específicos en materia de famili"
     ]
   ],
   "microfilmes": [
@@ -34235,6 +34577,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "minoraciones": [
@@ -34519,6 +34867,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-223",
       "Artículo 223. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-80-bis",
+      "Artículo 80 bis. Colaboración entre administraciones."
     ]
   ],
   "milesimas": [
@@ -38969,6 +39323,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-20",
       "Artículo 20. Impactos principales del cambio climático."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-35",
+      "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title5",
+      "art-64",
+      "Artículo 64. Pesca profesional en aguas continentales."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación."
     ]
   ],
   "minoria": [
@@ -41301,6 +41679,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title13",
       "art-170-bis",
       "Artículo 170 bis. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Aplazamiento y fraccionamiento del pag"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-58",
+      "Artículo 58. Tasa por la concesión de la etiqueta ecoló"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-86",
+      "Artículo 86. Sanciones."
     ]
   ],
   "miento": [
@@ -42697,6 +43099,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasas del régimen de autorización ambienta"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-61",
+      "Artículo 61. Tasas del régimen de gestión de residuos d"
     ]
   ],
   "minimizacion": [
@@ -43413,6 +43833,66 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Secreto estadístico."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinaciones preceptivas."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-35",
+      "Artículo 35. Documentación."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-102",
+      "Artículo 102. Procedimiento de aprobación de los polígo"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title5",
+      "art-39",
+      "Artículo 39. Investigación."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-31",
+      "Artículo 31. Documentación de los planes territoriales "
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-37",
+      "Artículo 37. Documentación de los planes sectoriales."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-44",
+      "Artículo 44. Contenido de los proyectos de interés auto"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-45",
+      "Artículo 45. Documentación de los proyectos de interés "
     ]
   ],
   "microrredes": [
@@ -44567,6 +45047,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-17",
       "Artículo 17. Impuestos cubiertos ajustados."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-19",
+      "Artículo 19. Derechos reales."
     ]
   ],
   "milla": [
@@ -44689,6 +45175,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Fiestas y excursiones en barcos."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minore": [
@@ -45043,6 +45535,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-78",
       "Artículo 78. Devengo de retribuciones."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-33",
+      "Artículo 33. Sucesores en los derechos y obligaciones t"
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-20",
+      "Artículo 20. Correspondencia entre la construcción y el"
     ]
   ],
   "miradores": [
@@ -45317,6 +45827,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-86",
       "Artículo 86. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title2",
+      "art-5",
+      "Artículo 5. Bienes y derechos exentos."
     ]
   ],
   "microbuses": [
@@ -47163,6 +47679,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-66",
+      "Artículo 66. Armas prohibidas para el ejercicio de la c"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-67",
+      "Artículo 67. Municiones."
     ]
   ],
   "mililitro": [
@@ -48227,6 +48755,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-15",
       "Artículo 15. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title5",
+      "art-28",
+      "Artículo 28. Base liquidable."
     ]
   ],
   "miercoles": [
@@ -48259,6 +48793,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-26",
       "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-99",
+      "Artículo 99. Notificaciones."
     ]
   ],
   "minuta": [
@@ -49073,6 +49613,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-193",
       "Artículo 193. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-33",
+      "Artículo 33. Servicios de atención al consumidor."
     ]
   ],
   "minimicen": [
@@ -49609,6 +50155,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-21",
       "Artículo 21. Participación."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-85",
+      "Artículo 85. Periodicidad y efectos."
     ]
   ],
   "miden": [
@@ -50013,6 +50565,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "minoritarias": [
@@ -50129,6 +50687,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-112",
       "Artículo 112. Escolarización equilibrada del alumnado c"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos e instrumentos económicos de fin"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title3",
+      "art-26",
+      "Artículo 26. Instrumentos de capital o cuasicapital."
     ]
   ],
   "minimizaran": [
@@ -50457,6 +51027,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-83-bis",
+      "Artículo 83 bis. Clases, competencia y ordenación."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-68",
+      "Artículo 68. Diseño de los procedimientos y servicios d"
     ]
   ],
   "mimeticas": [
@@ -50507,6 +51089,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de conservación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-44",
+      "Artículo 44. Criterios de intervención en los bienes."
     ]
   ],
   "mitades": [
@@ -51227,6 +51815,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-17",
       "Artículo 17. Medidas de sensibilización social e inform"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "mitos": [
@@ -52035,6 +52629,108 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-47",
+      "Artículo 47. Régimen específico de las intervenciones e"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-9",
+      "Artículo 9. Escalas y especialidades de los cuerpos de "
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-46",
+      "Artículo 46. Catastro Minero de Galicia."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-35",
+      "Artículo 35. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-4",
+      "Artículo 4. El Consejo de la Xunta."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. La consejería competente en materia de mina"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro Minero de Galicia."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan sectorial de actividades extractivas "
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterios orientadores."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido del Plan sectorial de actividade"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-15",
+      "Artículo 15. Derechos mineros."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-16",
+      "Artículo 16. Órgano minero competente."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-18",
+      "Artículo 18. Solicitudes de derechos mineros."
     ]
   ],
   "mino": [
@@ -52343,6 +53039,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-6",
+      "Artículo 6. De las demarcaciones hidrográficas en Galic"
     ]
   ],
   "minusvaloren": [
@@ -52383,6 +53085,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-42",
       "Artículo 42. Sanciones y contramedidas financieras inte"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento y medidas cautelares."
     ]
   ],
   "microcreditos": [
@@ -52505,6 +53213,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Los instrumentos de la cooperación internac"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos e instrumentos económicos de fin"
     ]
   ],
   "midan": [
@@ -54533,6 +55247,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "migas": [
@@ -55117,6 +55837,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-17",
       "Artículo 17. Reconocimiento de la condición de perro de"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "mimos": [
@@ -55609,6 +56335,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "microorganismo": [
@@ -56035,6 +56767,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-87",
       "Artículo 87. Cuota variable reducida aplicable a determ"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "miteco": [
@@ -56101,6 +56839,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-33",
       "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-66",
+      "Artículo 66. Armas prohibidas para el ejercicio de la c"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-68",
+      "Artículo 68. Dispositivos auxiliares prohibidos."
     ]
   ],
   "mitigarlo": [
@@ -56255,6 +57005,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "miera": [
@@ -56779,6 +57535,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "microbiologicamente": [
@@ -59153,6 +59915,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos legales."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title6",
+      "art-41",
+      "Artículo 41. Financiación de las restauraciones."
     ]
   ],
   "misoginos": [
@@ -59643,6 +60411,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-22",
       "Artículo 22. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-11",
+      "Artículo 11. Especialidades de los bienes muebles."
     ]
   ],
   "milenaria": [
@@ -60049,6 +60823,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "minionda": [
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ]
+  ],
+  "microforma": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-31",
+      "Artículo 31. Tasa por servicio de reprografía de docume"
+    ]
+  ],
+  "miristico": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "minimizandose": [
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-37",
+      "Artículo 37. Limitaciones de apertura de caminos."
+    ]
+  ],
+  "mineira": [
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-26",
+      "Artículo 26."
+    ]
+  ],
+  "migradora": [
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

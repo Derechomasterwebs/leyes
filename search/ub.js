@@ -4173,6 +4173,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-8",
       "Artículo 8. Ámbito de intervención."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-39",
+      "Artículo 39. Condiciones generales de las edificaciones"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-42",
+      "Artículo 42. Calidad de vida y cohesión social."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-52",
+      "Artículo 52. Determinaciones de carácter general."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-53",
+      "Artículo 53. Determinaciones en suelo urbano consolidad"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-45",
+      "Artículo 45. Zonas de caza permanente."
     ]
   ],
   "ubicaciones": [
@@ -6183,6 +6213,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-38",
       "Artículo 38. Compañías residentes."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-23",
+      "Artículo 23. Suelo de núcleo rural."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-41",
+      "Artículo 41. Cambio de ubicación, tipos y limitaciones."
     ]
   ],
   "ubicada": [
@@ -7371,6 +7413,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-62",
       "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-32",
+      "Artículo 32. Concertación mediante la utilización de me"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20",
+      "Artículo 20. Redes de fajas de gestión de biomasa."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-92",
+      "Artículo 92. Sostenibilidad de las actividades agrofore"
     ]
   ],
   "ubicado": [
@@ -8473,6 +8533,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-26",
       "Artículo 26. Centros para alojamiento temporal."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title6",
+      "art-79",
+      "Artículo 79. Principios generales."
     ]
   ],
   "ubicar": [
@@ -8859,6 +8925,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-49",
       "Artículo 49. Planes especiales de reforma interior."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición de actividad emprendedora."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-24",
+      "Artículo 24. Régimen y condiciones de edificación en el"
     ]
   ],
   "ubicara": [
@@ -9035,6 +9113,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-11",
       "Artículo 11. Asociación de Entidades Locales para la ej"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-95",
+      "Artículo 95. Procedimiento."
     ]
   ],
   "ubicuidad": [
@@ -9083,6 +9167,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20",
+      "Artículo 20. Redes de fajas de gestión de biomasa."
     ]
   ],
   "ubl": [

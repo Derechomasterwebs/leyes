@@ -6591,6 +6591,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-55",
+      "Artículo 55. Implicación del sector empresarial."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-93",
+      "Artículo 93. Diversificación de la actividad económica."
     ]
   ],
   "tutorizado": [
@@ -7267,6 +7279,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-26-bis",
       "Artículo 26 bis."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-17",
+      "Artículo 17. Políticas públicas de igualdad y no discri"
     ]
   ],
   "tutora": [
@@ -7791,6 +7815,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-26-bis",
       "Artículo 26 bis."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-29",
+      "Artículo 29. Limitaciones al acceso de personas menores"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-11",
+      "Artículo 11. Condición de autoridad pública del profeso"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento para la imposición de medida"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-26",
+      "Artículo 26. Procedimiento para la imposición de medida"
     ]
   ],
   "tutor": [
@@ -18453,6 +18501,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-52",
       "Artículo 52. El consejo asesor de túneles y otras obras"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-37",
+      "Artículo 37. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-39",
+      "Artículo 39. Delimitación de la zona de servidumbre."
     ]
   ],
   "turisticas": [
@@ -20745,6 +20811,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title8",
+      "art-73",
+      "Artículo 73. Incompatibilidades."
     ]
   ],
   "tutelando": [
@@ -22173,6 +22245,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "tutorias": [
@@ -22471,6 +22549,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8",
       "Artículo 8. Cálculo del Canon."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-48",
+      "Artículo 48. Base imponible y métodos de determinación "
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-57",
+      "Artículo 57. Usos industriales de refrigeración y usos "
     ]
   ],
   "turismos": [
@@ -22761,6 +22851,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
     ]
   ],
   "turba": [
@@ -23195,6 +23297,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-23",
       "Artículo 23. Identificación, interpretación, señalizaci"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-77",
+      "Artículo 77. Non bis in idem."
     ]
   ],
   "tutelante": [
@@ -24351,6 +24459,96 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-27",
       "Artículo 27. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-25",
+      "Artículo 25. Limitaciones a la venta, suministro y tran"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-28",
+      "Artículo 28. Limitaciones al acceso de personas menores"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-37",
+      "Artículo 37. Limitaciones al consumo, venta, suministro"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-54",
+      "Artículo 54. Responsables."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y principios informadores de las norm"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y principios informadores de las norm"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y deberes de las madres y padres o"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes del profesorado."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-13",
+      "Artículo 13. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-18",
+      "Artículo 18. Principios generales de las medidas correc"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-27",
+      "Artículo 27. Responsabilidad de las madres y padres o d"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas para la prevención, detección y tr"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title4",
+      "art-31",
+      "Artículo 31. Procedimientos de consulta y participación"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title4",
+      "art-33",
+      "Artículo 33. Acceso de las madres y padres o de las tut"
     ]
   ],
   "turbinacion": [
@@ -26091,6 +26289,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-64",
       "Artículo 64. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-69",
+      "Artículo 69. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "turista": [
@@ -26345,6 +26549,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-58",
       "Artículo 58. Modificación del control de la calidad de "
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "turbinados": [
@@ -26411,6 +26621,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos del centro solicitante de la equ"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-57",
+      "Artículo 57. Determinaciones en suelo rústico."
     ]
   ],
   "tuberculina": [
@@ -26459,6 +26675,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tuercas": [
@@ -27231,6 +27453,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-106",
+      "Artículo 106. Reducciones y adaptaciones de la jornada "
     ]
   ],
   "tubular": [
@@ -27785,6 +28013,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-35",
       "Artículo 35. Principios rectores de la actividad de reh"
+    ]
+  ],
+  "turas": [
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
     ]
   ]
 };

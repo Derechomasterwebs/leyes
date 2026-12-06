@@ -2021,6 +2021,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-22",
       "Artículo 22. Registro de Núcleos Zoológicos."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-40",
+      "Artículo 40. Actividades sometidas a declaración respon"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-83",
+      "Artículo 83. Servicios para las personas mayores en el "
     ]
   ],
   "italia": [
@@ -2181,6 +2193,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title3",
       "art-11",
       "Artículo 11. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "italiano": [
@@ -2375,6 +2393,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-94",
       "Artículo 94. Aplicación de las garantías de financiació"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligatoriedad del informe de evaluación de"
     ]
   ],
   "itc": [

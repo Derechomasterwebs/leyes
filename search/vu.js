@@ -823,6 +823,48 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-66",
       "Artículo 66. Las infracciones."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-44",
+      "Artículo 44. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-134",
+      "Artículo 134. Determinación de las cuantías de las retr"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-61",
+      "Artículo 61. Régimen económico."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title7",
+      "art-87",
+      "Artículo 87. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-157",
+      "Artículo 157. Definición de las infracciones urbanístic"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones viarias."
     ]
   ],
   "vulnerar": [
@@ -1455,6 +1497,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-37",
       "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-46",
+      "Artículo 46. Relación con otros instrumentos de ordenac"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-51",
+      "Artículo 51. Gestión de los proyectos de interés autonó"
     ]
   ],
   "vulnerado": [
@@ -1799,6 +1859,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-213",
       "Artículo 213. Personas responsables."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title7",
+      "art-29",
+      "Artículo 29. Competencias de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title7",
+      "art-30",
+      "Artículo 30. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title7",
+      "art-31",
+      "Artículo 31. Órganos competentes en materia de protecci"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-186",
+      "Artículo 186. Faltas graves."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de la competencia urbanística."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title6",
+      "art-48",
+      "Artículo 48. De las actas."
     ]
   ],
   "vuelva": [
@@ -3391,6 +3487,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-67",
       "Artículo 67. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-63",
+      "Artículo 63. Contratación pública de innovación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-158",
+      "Artículo 158. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-28",
+      "Artículo 28. Contratación pública de innovación."
     ]
   ],
   "vulnerables": [
@@ -5171,6 +5285,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para establecimientos de alojamient"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
     ]
   ],
   "vuelo": [
@@ -6905,6 +7025,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-61",
+      "Artículo 61. Deberes del/de la cazador/a."
     ]
   ],
   "vulnerabilidad": [
@@ -8033,6 +8159,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-342",
       "Artículo 342."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title7",
+      "art-46",
+      "Artículo 46. Sanciones."
     ]
   ],
   "vulneradas": [
@@ -8071,6 +8203,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-160",
       "Artículo 160. Impugnación de actos con extralimitación "
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title2",
+      "art-23",
+      "Artículo 23. Coordinación con el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-39",
+      "Artículo 39. Informe de Augas de Galicia de los planes "
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title2",
+      "art-7",
+      "Artículo 7. Cooperación en materia de paisaje."
     ]
   ],
   "vulcanologica": [
@@ -8477,6 +8627,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-149",
       "Artículo 149. El control contable y los principios cont"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-156",
+      "Artículo 156. Legitimación para promover las reclamacio"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
     ]
   ],
   "vuelvan": [
@@ -9479,6 +9641,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-27",
       "Artículo 27. Consumidores vulnerables."
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-23",
+      "Artículo 23. Graduación de las medidas correctoras."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-15",
+      "Artículo 15. Colaboración del tercer sector social."
     ]
   ],
   "vui": [
@@ -9629,6 +9815,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-82",
       "Artículo 82. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title3",
+      "art-14",
+      "Artículo 14. Participación de la consejería competente "
     ]
   ],
   "vulnerabilidades": [
@@ -9949,6 +10141,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-20",
       "Artículo 20. Planes de acción local por el clima."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title4",
+      "art-75",
+      "Artículo 75. Funciones de los centros de regeneración u"
     ]
   ],
   "vuelven": [
@@ -10275,6 +10473,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-1994-19853",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de pérdida de la condición de cooper"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-62",
+      "Artículo 62. Régimen de responsabilidad de las presiden"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones en materia de incendios fores"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios básicos de actuación."
     ]
   ],
   "vuelto": [
@@ -10957,6 +11179,28 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-111",
       "Artículo 111. Concurso."
+    ]
+  ],
+  "vulneraron": [
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-77",
+      "Artículo 77. Non bis in idem."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-102",
+      "Artículo 102. Iniciación del procedimiento sancionador."
+    ]
+  ],
+  "vulnerasen": [
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-31",
+      "Artículo 31. Concertación en la vía pública."
     ]
   ]
 };

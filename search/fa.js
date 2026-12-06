@@ -2851,6 +2851,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-34",
       "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "facilitando": [
@@ -10049,6 +10061,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigación de la titularidad."
     ]
   ],
   "facturar": [
@@ -14819,6 +14837,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-37",
       "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-220",
+      "Artículo 220. Obstaculización o resistencia a la inspec"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-232",
+      "Artículo 232. Infracciones."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title4",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
     ]
   ],
   "facultado": [
@@ -23275,6 +23311,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-70",
+      "Artículo 70. Tasa por informes, certificados y demás ac"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-51",
+      "Artículo 51. Formulación y contenido."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios por los que se rige la atención "
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-19",
+      "Artículo 19. Instrumentos de ordenación del territorio."
     ]
   ],
   "fase": [
@@ -27485,6 +27551,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-125",
       "Artículo 125. Destino."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-30",
+      "Artículo 30. Facilitación de la actividad física."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title1",
+      "art-6",
+      "Artículo 6. La consejería con competencias en materia d"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-100",
+      "Artículo 100. Otros responsables."
     ]
   ],
   "factores": [
@@ -33259,6 +33349,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-64",
       "Artículo 64. Declaración de fuera de ordenación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-153",
+      "Artículo 153. Obras terminadas sin título habilitante."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title5",
+      "art-44",
+      "Artículo 44. Permutas."
     ]
   ],
   "facultativa": [
@@ -34697,6 +34799,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-202",
       "Artículo 202. Continuidad de la prestación."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-9",
+      "Artículo 9. Red de viveros Galicia Emprende."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title4",
+      "art-25",
+      "Artículo 25. Facultades inspectoras."
     ]
   ],
   "fabricacion": [
@@ -36297,6 +36411,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-174",
       "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-68",
+      "Artículo 68. Diseño de los procedimientos y servicios d"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-83",
+      "Artículo 83. Infraestructura digital básica del sector "
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title8",
+      "art-118",
+      "Artículo 118. Catálogo de los sistemas digitales."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-98",
+      "Artículo 98. Obligaciones de las personas inspeccionada"
     ]
   ],
   "falsa": [
@@ -37339,6 +37477,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-64",
       "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-68",
+      "Artículo 68. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-71",
+      "Artículo 71. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-77",
+      "Artículo 77. Otras sanciones por infracciones graves."
     ]
   ],
   "falsos": [
@@ -40193,6 +40349,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-70",
       "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-77",
+      "Artículo 77. Procedimiento de adjudicación directa."
     ]
   ],
   "facilmente": [
@@ -44641,6 +44803,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-74",
+      "Artículo 74. Deberes y código de conducta."
     ]
   ],
   "favoreceran": [
@@ -45285,6 +45453,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de organización."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y criterios de la rehabilitación"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios específicos en materia de famili"
     ]
   ],
   "fabricas": [
@@ -46917,6 +47097,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-23",
       "Artículo 23. Información sobre contratación pública."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title3",
+      "art-19",
+      "Artículo 19. Información al público en caso de establec"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-26",
+      "Artículo 26. Sistema único de registro."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-41",
+      "Artículo 41. Administración electrónica."
     ]
   ],
   "favoritismo": [
@@ -47491,6 +47689,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de agilización de los procesos sele"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-63",
+      "Artículo 63. Contratación pública de innovación."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-23",
+      "Artículo 23. Contratación transparente y que fomente la"
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-28",
+      "Artículo 28. Contratación pública de innovación."
     ]
   ],
   "falsee": [
@@ -47547,6 +47775,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-98",
       "Artículo 98. Reparación de los daños causados."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-63",
+      "Artículo 63. Contratación pública de innovación."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title3",
+      "art-28",
+      "Artículo 28. Contratación pública de innovación."
     ]
   ],
   "factura": [
@@ -50831,6 +51071,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-67",
       "Artículo 67. Información sobre las condiciones de subro"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-63",
+      "Artículo 63. Derecho de desistimiento."
     ]
   ],
   "facilitadas": [
@@ -51355,6 +51601,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-33",
       "Artículo 33. Deberes especiales de colaboración."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-21",
+      "Artículo 21. Finalidad de la Carpeta ciudadana de la Xu"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-114",
+      "Artículo 114. Fomento de la innovación digital."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-28",
+      "Artículo 28. Constancia de las condiciones de las ofert"
     ]
   ],
   "favorecera": [
@@ -52101,6 +52365,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-26",
       "Artículo 26. Medidas de fomento de Redes y circuitos. F"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title3",
+      "art-12",
+      "Artículo 12. Definición y objetivos."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-106",
+      "Artículo 106. Marco gallego de competencias digitales."
+    ],
+    [
+      "BOE-A-2008-14097",
+      "title4",
+      "art-14",
+      "Artículo 14. Formación, sensibilización, educación y co"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-84",
+      "Artículo 84. Servicios para las personas con discapacid"
     ]
   ],
   "fabriquen": [
@@ -53119,6 +53413,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title1",
+      "art-12",
+      "Artículo 12. Ventas con pérdida."
     ]
   ],
   "facturacion": [
@@ -55891,6 +56191,66 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-157",
       "Artículo 157. Reglas especiales para la gestión de las "
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-38",
+      "Artículo 38. Entornos de protección subsidiarios."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-56",
+      "Artículo 56. Contenido del plan especial de protección."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title4",
+      "art-57",
+      "Artículo 57. Régimen transitorio en tanto no se apruebe"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-39",
+      "Artículo 39. Condiciones generales de las edificaciones"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos de la delimitación espacial de un "
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-41",
+      "Artículo 41. Edificios no catalogados o con nivel de pr"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-45-bis",
+      "Artículo 45 bis. Usos sujetos a declaración responsable"
     ]
   ],
   "fachada": [
@@ -56229,6 +56589,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-157",
       "Artículo 157. Reglas especiales para la gestión de las "
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-41",
+      "Artículo 41. Edificios no catalogados o con nivel de pr"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-42",
+      "Artículo 42. Edificios con nivel de protección estructu"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-44",
+      "Artículo 44. Licencias directas."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido del libro del edificio."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-28",
+      "Artículo 28. Señalización, publicidad y promoción de la"
     ]
   ],
   "facial": [
@@ -56471,6 +56873,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del Reglamento de Juego del Bi"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-72",
+      "Artículo 72. Sanciones por infracciones simples."
     ]
   ],
   "falte": [
@@ -57001,6 +57409,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-26",
       "Artículo 26. Causas determinantes de las vacantes."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-99",
+      "Artículo 99. Permuta de puestos de trabajo."
     ]
   ],
   "facture": [
@@ -57147,6 +57561,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-85",
       "Artículo 85. Cuota fija para usos industriales."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-48",
+      "Artículo 48. Base imponible y métodos de determinación "
     ]
   ],
   "favorablemente": [
@@ -59969,6 +60389,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-27",
       "Artículo 27. De la recepción de la propuesta escénica p"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title6",
+      "art-83",
+      "Artículo 83. Requisitos de las instalaciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title6",
+      "art-85",
+      "Artículo 85. Uso de las instalaciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title4",
+      "art-35",
+      "Artículo 35. Finalidad y gestión del Banco de Tierras."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y criterios de la rehabilitación"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-18",
+      "Artículo 18. Ayudas y subvenciones públicas."
     ]
   ],
   "falsificacion": [
@@ -60541,6 +61009,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-220",
       "Artículo 220. Circunstancias agravantes, atenuantes o e"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-97",
+      "Artículo 97. Bienes identificados."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-15",
+      "Artículo 15. Conductas gravemente perjudiciales para la"
     ]
   ],
   "factico": [
@@ -62429,6 +62909,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-67",
+      "Artículo 67. Infracciones simples."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-27",
+      "Artículo 27. Oferta, promoción y publicidad."
     ]
   ],
   "farmaceuticas": [
@@ -63283,6 +63775,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios por los que se rige la atención "
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición y funciones."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-30",
+      "Artículo 30. Planificación de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-31",
+      "Artículo 31. Zonas farmacéuticas."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-32",
+      "Artículo 32. Módulos de población."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-33",
+      "Artículo 33. Distancias entre las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-34",
+      "Artículo 34. Mapa farmacéutico."
     ]
   ],
   "faltando": [
@@ -65347,6 +65881,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-80",
+      "Artículo 80. Faltas graves."
     ]
   ],
   "facultativos": [
@@ -66859,6 +67405,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-12",
       "Artículo 12. Exhumaciones."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-104",
+      "Artículo 104. Movilidad interadministrativa."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-106",
+      "Artículo 106. Reducciones y adaptaciones de la jornada "
     ]
   ],
   "falsedades": [
@@ -67709,6 +68267,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias delegadas."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-135",
+      "Artículo 135. Reparación de daños."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-51",
+      "Artículo 51. Efectos de la incorporación."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-46",
+      "Artículo 46. Revocación y caducidad."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-24",
+      "Artículo 24. Obligaciones relativas a la edificación, c"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-20",
+      "Artículo 20. Correspondencia entre la construcción y el"
     ]
   ],
   "facilitan": [
@@ -68071,6 +68659,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-50",
       "Artículo 50. Información."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-10",
+      "Artículo 10. Escalas y especialidades de los cuerpos de"
     ]
   ],
   "favorecen": [
@@ -68483,6 +69077,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-36",
       "Artículo 36. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-80",
+      "Artículo 80. Faltas graves."
     ]
   ],
   "facilitador": [
@@ -69379,6 +69979,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Identidad de género."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-16",
+      "Artículo 16. La prevención en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones."
     ]
   ],
   "falseen": [
@@ -69489,6 +70101,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones de los informantes."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-44",
+      "Artículo 44. Criterios de intervención en los bienes."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-15",
+      "Artículo 15. Carácter vinculante de la publicidad."
     ]
   ],
   "falsea": [
@@ -69655,6 +70279,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-137",
+      "Artículo 137. Obligaciones de las personas titulares de"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-21",
+      "Artículo 21. Finalidad de la Carpeta ciudadana de la Xu"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title3",
+      "art-61",
+      "Artículo 61. Colaboración con la administración compete"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y objetivos fundamentales en materia "
     ]
   ],
   "facilitarlo": [
@@ -70131,6 +70779,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-67",
+      "Artículo 67. Configuración digital de los procedimiento"
     ]
   ],
   "fajas": [
@@ -70205,6 +70859,102 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-101",
       "Artículo 101. Inventario de Infraestructuras Preventiva"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-111",
+      "Artículo 111. Solicitud de declaración de aldeas modelo"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title7",
+      "art-117",
+      "Artículo 117. Compromisos de la Administración autonómi"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-16",
+      "Artículo 16. Planeamiento municipal de prevención y def"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-18",
+      "Artículo 18. Redes de defensa contra los incendios fore"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20",
+      "Artículo 20. Redes de fajas de gestión de biomasa."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21",
+      "Artículo 21. Redes secundarias de fajas de gestión de b"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Redes terciarias de fajas de gestión d"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21-quater",
+      "Artículo 21 quater. Sistema público de gestión de la bi"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento para la gestión de la biomas"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title7",
+      "art-51",
+      "Artículo 51. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "farmacias": [
@@ -70423,6 +71173,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-29",
+      "Artículo 29. Horarios y servicios de guardia de las ofi"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-36",
+      "Artículo 36. Reglas de procedimiento y de competencia."
     ]
   ],
   "fallecimientos": [
@@ -70811,6 +71573,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos de familia monoparental y de fami"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title6",
+      "art-29",
+      "Artículo 29. Devengo del Impuesto."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-121",
+      "Artículo 121. Permiso por nacimiento para la madre biol"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-149",
+      "Artículo 149. Deber de comunicación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-150",
+      "Artículo 150. Denuncia."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa."
     ]
   ],
   "fallecido": [
@@ -71859,6 +72651,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-38",
       "Artículo 38. Carácter prioritario."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-104",
+      "Artículo 104. Contenido del patrimonio industrial."
     ]
   ],
   "facilitasen": [
@@ -73755,6 +74553,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento de aprobación del gasto y de"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen general."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-25",
+      "Artículo 25. Conceptos no deducibles."
     ]
   ],
   "fallidos": [
@@ -75589,6 +76399,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Características."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-63",
+      "Artículo 63. Repercusión del canon."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracción tributaria por incumplir la obl"
     ]
   ],
   "facturando": [
@@ -75823,6 +76645,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-89",
       "Artículo 89. Autoliquidación."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-65",
+      "Artículo 65. Liquidaciones y autoliquidaciones."
     ]
   ],
   "facturado": [
@@ -76233,6 +77061,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-53",
+      "Artículo 53. Tipo de gravamen."
     ]
   ],
   "faltan": [
@@ -77395,6 +78235,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. Proyectos."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipología de los estudios y proyectos."
     ]
   ],
   "fabrique": [
@@ -77685,6 +78531,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-12",
       "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-51",
+      "Artículo 51. Condiciones."
     ]
   ],
   "farmaceutico": [
@@ -78849,6 +79701,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-88",
       "Artículo 88. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-57",
+      "Artículo 57. Usos industriales de refrigeración y usos "
     ]
   ],
   "facilitarian": [
@@ -79679,6 +80537,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-49",
       "Artículo 49. Salud pública."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición y funciones."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de los servicios de farmacia hos"
     ]
   ],
   "farmacoepidemiologia": [
@@ -80477,6 +81353,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-116",
       "Artículo 116. Medidas administrativas."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
     ]
   ],
   "facilitandose": [
@@ -80997,6 +81879,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-12",
       "Artículo 12. Eliminación temporal de la participación e"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-63",
+      "Artículo 63. Repercusión del canon."
     ]
   ],
   "favorecedores": [
@@ -81371,6 +82259,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-41",
       "Artículo 41. Plazos para resolver la solicitud y sentid"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-19",
+      "Artículo 19. Responsabilidades de las empresas en mater"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-77",
+      "Artículo 77. Non bis in idem."
     ]
   ],
   "facilitarle": [
@@ -81721,6 +82621,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Agentes que participan en la obra pública."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title6",
+      "art-79",
+      "Artículo 79. Deber de colaboración."
     ]
   ],
   "facilitarlos": [
@@ -83005,6 +83911,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de Financiación, Aseguramiento y"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-73",
+      "Artículo 73. Mercado laboral."
     ]
   ],
   "facto": [
@@ -83639,6 +84551,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-52",
       "Artículo 52. Prevención."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-21-ter",
+      "Artículo 21 ter. Personas responsables."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-23",
+      "Artículo 23. Nuevas edificaciones en terrenos forestale"
     ]
   ],
   "faenas": [
@@ -83931,6 +84861,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-34",
       "Artículo 34. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas para la prevención, detección y tr"
     ]
   ],
   "facultando": [
@@ -84301,6 +85237,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. El plan director."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-170",
+      "Artículo 170. Valoración de las solicitudes de particip"
     ]
   ],
   "farmacologica": [
@@ -84563,6 +85505,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-11",
       "Artículo 11. Derechos básicos en el ámbito asistencial."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-60",
+      "Artículo 60. Depósitos de medicamentos y productos sani"
     ]
   ],
   "fasciculo": [
@@ -84787,6 +85735,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-80",
       "Artículo 80. Graves."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-111",
+      "Artículo 111. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-93",
+      "Artículo 93. Sanciones accesorias."
     ]
   ],
   "farolas": [
@@ -84927,6 +85887,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-88",
       "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-72",
+      "Artículo 72. Sanciones por infracciones simples."
     ]
   ],
   "fallecieron": [
@@ -85223,6 +86189,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-207",
       "Artículo 207. Cesiones onerosas."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title5",
+      "art-182",
+      "Artículo 182. Enajenación de títulos representativos de"
     ]
   ],
   "falleciese": [
@@ -85279,6 +86251,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-63",
+      "Artículo 63. Personas beneficiarias."
     ]
   ],
   "fallecio": [
@@ -85813,6 +86791,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Operaciones de distribución de beneficios "
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-109",
+      "Artículo 109. Extinción o transformación de derechos y "
     ]
   ],
   "farmacoterapeutico": [
@@ -85857,6 +86841,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-48",
       "Artículo 48. Principios generales de la prestación farm"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos y obligaciones de la ciudadanía."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición y funciones."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones de las unidades de farmacia de a"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de los servicios de farmacia hos"
     ]
   ],
   "farmacodinamicos": [
@@ -86017,6 +87025,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones de las unidades de farmacia de a"
     ]
   ],
   "farmacoterapia": [
@@ -86031,6 +87045,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-81",
       "Artículo 81. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones de las unidades de farmacia de a"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de los servicios de farmacia hos"
     ]
   ],
   "farmacoterapeutica": [
@@ -86105,6 +87131,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-49",
       "Artículo 49. Prestación farmacéutica en los centros soc"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones de las unidades de farmacia de a"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de los servicios de farmacia hos"
     ]
   ],
   "farmacocinetica": [
@@ -86143,6 +87181,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-45",
       "Artículo 45. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de los servicios de farmacia hos"
     ]
   ],
   "farmacoeconomica": [
@@ -86407,6 +87451,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-67",
       "Artículo 67. Especial protección."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title2",
+      "art-25",
+      "Artículo 25. Centros de fabricantes o outlets."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title4",
+      "art-51",
+      "Artículo 51. Condiciones."
     ]
   ],
   "favoreciendose": [
@@ -86539,6 +87595,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-27",
       "Artículo 27. Empresa familiarmente responsable."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-57",
+      "Artículo 57. Promoción de la conciliación en la contrat"
     ]
   ],
   "favorecido": [
@@ -88149,6 +89211,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-1989-2954",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "farmacognosia": [
@@ -88305,6 +89379,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-82",
       "Artículo 82. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "falcidia": [
@@ -88403,6 +89483,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-40",
+      "Artículo 40. Régimen económico."
     ]
   ],
   "favorecerlo": [
@@ -88829,6 +89915,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ]
+  ],
+  "facsimilar": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-31",
+      "Artículo 31. Tasa por servicio de reprografía de docume"
+    ]
+  ],
+  "family": [
+    [
+      "BOE-A-2021-5210",
+      "title4",
+      "art-56",
+      "Artículo 56. Instrumentos específicos de financiación p"
+    ]
+  ],
+  "facturables": [
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-40",
+      "Artículo 40. Régimen económico."
     ]
   ]
 };

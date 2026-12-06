@@ -2333,6 +2333,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-58",
       "Artículo 58. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-45",
+      "Artículo 45. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title3",
+      "art-29",
+      "Artículo 29. Reposición de servicios y bienes afectados"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-49",
+      "Artículo 49. Efectos de la autorización."
     ]
   ],
   "uniformes": [
@@ -2929,6 +2947,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-27",
       "Artículo 27. Uniformes, distintivos, armas y credencial"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title6",
+      "art-186",
+      "Artículo 186. Principios de gestión."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de la competencia urbanística."
     ]
   ],
   "unicamente": [
@@ -14753,6 +14783,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-19-bis",
       "Artículo 19 bis. Responsabilidad solidaria y subsidiari"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-30",
+      "Artículo 30. Supuestos especiales de responsabilidad so"
     ]
   ],
   "unilateral": [
@@ -15613,6 +15649,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-207",
       "Artículo 207. Contenido del contrato."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-51",
+      "Artículo 51. Condiciones de las autorizaciones y conces"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-55",
+      "Artículo 55. Extinción de las autorizaciones y concesio"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-138",
+      "Artículo 138. Sujetos y contenido de la cesión de biene"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "unilaterales": [
@@ -15755,6 +15815,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-15",
       "Artículo 15. Compensación de deudas."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-99",
+      "Artículo 99. Concepto y cálculo."
     ]
   ],
   "unanime": [
@@ -16081,6 +16147,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-82",
       "Artículo 82. Especialidades del proyecto de actuación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-75",
+      "Artículo 75. Protección de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title5",
+      "art-86",
+      "Artículo 86. Estatutos."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title5",
+      "art-125",
+      "Artículo 125. Proyecto de compensación."
     ]
   ],
   "uniendose": [
@@ -19099,6 +19183,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Funcionamiento del patronato."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-133",
+      "Artículo 133. Formas de explotación de los bienes o der"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas específicas de gestión de la rehabi"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas específicas de gestión de la regene"
     ]
   ],
   "unidas": [
@@ -21421,6 +21523,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-13",
       "Artículo 13. Principios de la actividad económico-finan"
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-44",
+      "Artículo 44. La mediación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "unificacion": [
@@ -22107,6 +22221,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-18",
       "Artículo 18. Coordinación."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto."
     ]
   ],
   "unitario": [
@@ -23299,6 +23419,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-80",
       "Artículo 80. Criterios para la elaboración de una propu"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-75",
+      "Artículo 75. Protección de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-102",
+      "Artículo 102. Definición."
     ]
   ],
   "univocamente": [
@@ -25653,6 +25785,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-35",
       "Artículo 35. Extinción."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "unido": [
@@ -26315,6 +26453,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-50",
+      "Artículo 50. Clases de áreas de rehabilitación integral"
     ]
   ],
   "unipersonales": [
@@ -28891,6 +29035,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-27",
       "Artículo 27. Uniformes, distintivos, armas y credencial"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-9",
+      "Artículo 9. Uniformidad."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones en materia de coordinación."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias de la Comisión de Coordinació"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-81",
+      "Artículo 81. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title8",
+      "art-94",
+      "Artículo 94. Uniformidad y medios técnicos."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title8",
+      "art-96",
+      "Artículo 96. Uniformidad."
     ]
   ],
   "univoca": [
@@ -28965,6 +29145,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-49-bis",
       "Artículo 49 bis. Historia Social Única."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-61",
+      "Artículo 61. Inventario de información administrativa."
     ]
   ],
   "undecimo": [
@@ -29369,6 +29555,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigación de la titularidad."
     ]
   ],
   "unifamiliares": [
@@ -29845,6 +30037,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-115",
       "Artículo 115. Vivienda unifamiliar en suelo no urbaniza"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title3",
+      "art-49",
+      "Artículo 49. Áreas de rehabilitación integral."
     ]
   ],
   "unir": [
@@ -30039,6 +30237,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-13",
       "Artículo 13. Clasificación y sus efectos."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-43",
+      "Artículo 43. Parcelario."
     ]
   ],
   "undecies": [
@@ -30953,6 +31157,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-31",
       "Artículo 31. Convocatorias de pruebas selectivas."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-69",
+      "Artículo 69. Impulso de servicios digitales a empresas "
     ]
   ],
   "unit": [
@@ -32225,6 +32435,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-119",
+      "Artículo 119. Naturaleza del procedimiento de apremio."
     ]
   ],
   "uniran": [
@@ -33491,6 +33707,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10. Supuestos de incorporación o fusión de mun"
+    ],
+    [
+      "BOE-A-1989-2954",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "unicas": [
@@ -34725,6 +34947,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title5",
+      "art-91",
+      "Artículo 91. Comisión de coordinación de la gestión de "
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-48",
+      "Artículo 48. Normas técnicas de planeamiento."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-16",
+      "Artículo 16. Otorgamiento de licencias de taxi y de aut"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-21",
+      "Artículo 21. Protocolos de colaboración y reciprocidad "
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title2",
+      "art-48",
+      "Artículo 48. Eficacia de los proyectos de interés auton"
     ]
   ],
   "unira": [
@@ -37115,6 +37367,180 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-9",
       "Artículo 9. Medidas en materia de suspensión de plazos "
+    ],
+    [
+      "BOE-A-2021-11616",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación y contenido de las bases regulad"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title4",
+      "art-12",
+      "Artículo 12. Aprobación y contenido de las bases regula"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-153",
+      "Artículo 153. Órgano competente."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-57",
+      "Artículo 57. Facultades de la Administración deportiva "
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-4",
+      "Artículo 4. Excepciones."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-11",
+      "Artículo 11. Desafectación y competencia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-21",
+      "Artículo 21. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-25",
+      "Artículo 25. Formalización."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-31",
+      "Artículo 31. Competencia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-36",
+      "Artículo 36. Competencia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-48",
+      "Artículo 48. Competencia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-51",
+      "Artículo 51. Condiciones de las autorizaciones y conces"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-63",
+      "Artículo 63. Formalización."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-65",
+      "Artículo 65. Órganos competentes para la adquisición de"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-71",
+      "Artículo 71. Desistimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-72",
+      "Artículo 72. Expediente."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-76",
+      "Artículo 76. Mesa de contratación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-81",
+      "Artículo 81. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-94",
+      "Artículo 94. Competencia."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-104",
+      "Artículo 104. Órganos competentes."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-105",
+      "Artículo 105. Incoación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-116",
+      "Artículo 116. Cuarta subasta."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-128",
+      "Artículo 128. Tramitación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-135",
+      "Artículo 135. Procedimiento de adjudicación directa de "
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-142",
+      "Artículo 142. Vinculación al fin de los bienes o derech"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-145",
+      "Artículo 145. Cesión de bienes muebles y de derechos de"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-210",
+      "Artículo 210. Inscripciones de los bienes y derechos de"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-213",
+      "Artículo 213. Competencia para la defensa extrajudicial"
     ]
   ],
   "unifican": [
@@ -37995,6 +38421,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza de los bienes."
     ]
   ],
   "unificador": [
@@ -38213,6 +38645,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "unicliente": [
@@ -38579,6 +39017,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-23",
       "Artículo 23. Derechos en suelo rústico."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-45",
+      "Artículo 45. Suelo para viviendas protegidas."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-72",
+      "Artículo 72. Suelo para viviendas protegidas."
     ]
   ],
   "uniformados": [
@@ -38693,6 +39143,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-51",
       "Artículo 51. Centros sanitarios de atención primaria y "
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-49",
+      "Artículo 49. Educación infantil 0-3."
     ]
   ],
   "uns": [
@@ -38867,6 +39323,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-36",
       "Artículo 36. Unificación de concesiones."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-45",
+      "Artículo 45. Modelo de plan especial de protección."
     ]
   ],
   "unidireccionales": [
@@ -39489,6 +39951,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-9",
+      "Artículo 9. Uniformidad."
     ]
   ],
   "unado": [
@@ -39915,6 +40383,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-21",
       "Artículo 21. Criterios a tener en cuenta en las medidas"
+    ]
+  ],
+  "unia": [
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-150",
+      "Artículo 150. Denuncia."
     ]
   ]
 };

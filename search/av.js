@@ -4513,6 +4513,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-111",
       "Artículo 111. Definición, estructura y organización de "
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-57",
+      "Artículo 57. Facultades de la Administración deportiva "
     ]
   ],
   "avalada": [
@@ -4875,6 +4881,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-17",
       "Artículo 17. Solvencia técnica o profesional."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title5",
+      "art-59",
+      "Artículo 59. Enajenación a título oneroso."
     ]
   ],
   "avalados": [
@@ -5667,6 +5679,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-180",
       "Artículo 180. Inspección."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-25",
+      "Artículo 25. Conceptos no deducibles."
     ]
   ],
   "avalar": [
@@ -6295,6 +6313,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-60",
       "Artículo 60. Investigación policial."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title1",
+      "art-5",
+      "Artículo 5. Servicios públicos digitales."
     ]
   ],
   "avalista": [
@@ -6525,6 +6549,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-160",
       "Artículo 160. Causas de resolución de los contratos adm"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-25",
+      "Artículo 25. Conceptos no deducibles."
     ]
   ],
   "avances": [
@@ -8607,6 +8637,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-18",
+      "Artículo 18. Objetos de arte, antigüedades, joyas, piel"
     ]
   ],
   "avion": [
@@ -10413,6 +10449,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-16",
       "Artículo 16. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-43",
+      "Artículo 43. Sistemas de firma electrónica admitidos."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-42",
+      "Artículo 42. Reserva de aparcamiento para las familias."
     ]
   ],
   "avanzar": [
@@ -11087,6 +11141,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-40",
       "Artículo 40. Integración de la perspectiva climática en"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y principios informadores de las norm"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-15",
+      "Artículo 15. Colaboración del tercer sector social."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-31",
+      "Artículo 31. Incremento de la inversión en políticas de"
     ]
   ],
   "averiguacion": [
@@ -13543,6 +13621,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-106",
+      "Artículo 106. Marco gallego de competencias digitales."
     ]
   ],
   "avisar": [
@@ -13901,6 +13985,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-123",
       "Artículo 123. Justiprecio y pago en especie, órgano com"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas específicas de gestión de la rehabi"
     ]
   ],
   "avenamiento": [
@@ -13997,6 +14087,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-18",
+      "Artículo 18. Objetos de arte, antigüedades, joyas, piel"
     ]
   ],
   "averiguaciones": [
@@ -17991,6 +18087,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
       "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-72",
+      "Artículo 72. Modalidades de caza."
     ]
   ],
   "avalado": [
@@ -18435,6 +18537,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-58",
       "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y objetivos."
     ]
   ],
   "avituallarse": [
@@ -18971,6 +19079,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-10",
+      "Artículo 10. Escalas y especialidades de los cuerpos de"
     ]
   ],
   "avisara": [
@@ -19647,6 +19761,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-24",
       "Artículo 24. Comprobación de los requisitos."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-96",
+      "Artículo 96. Autorización para la realización de activi"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-17",
+      "Artículo 17. Reconocimiento de modalidades y especialid"
     ]
   ],
   "avd": [
@@ -20039,6 +20165,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-42",
       "Artículo 42. Apoyo a la dependencia y la discapacidad."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-49",
+      "Artículo 49. Educación infantil 0-3."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-54",
+      "Artículo 54. Recursos de conciliación."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-87",
+      "Artículo 87. Formación profesional."
     ]
   ],
   "aventura": [
@@ -20759,6 +20903,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-123",
       "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por la expedición de documentos sanit"
     ]
   ],
   "avancarga": [
@@ -20989,6 +21139,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "averigua": [
@@ -21319,6 +21475,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-81",
       "Artículo 81. Modificación de la cubierta vegetal y dive"
+    ]
+  ],
+  "avalara": [
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-38",
+      "Artículo 38. Sello para establecimientos amigables con "
     ]
   ]
 };

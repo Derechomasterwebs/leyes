@@ -6795,6 +6795,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-195",
       "Artículo 195. Diligencias previas."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title9",
+      "art-186",
+      "Artículo 186. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-80",
+      "Artículo 80. Faltas graves."
     ]
   ],
   "jefa": [
@@ -7119,6 +7131,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica y denominación."
     ]
   ],
   "jeep": [
@@ -7837,6 +7855,54 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-51",
       "Artículo 51. Permuta de empleos."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-22",
+      "Artículo 22. Plazas adjudicadas en adscripción provisio"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-91",
+      "Artículo 91. Concurso específico."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title6",
+      "art-96",
+      "Artículo 96. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-144",
+      "Artículo 144. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title4",
+      "art-111",
+      "Artículo 111. Competencias."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-113",
+      "Artículo 113. Órganos competentes para la imposición de"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-80",
+      "Artículo 80. Competencia sancionadora."
     ]
   ],
   "jerez": [
@@ -8203,6 +8269,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "articulo-treinta-y-tres",
       "Artículo treinta y tres."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title6",
+      "art-71",
+      "Artículo 71. Órgano de gestión del bien del patrimonio "
     ]
   ],
   "jerarquizadas": [
@@ -8357,6 +8429,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-16",
       "Artículo 16. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title4",
+      "art-52",
+      "Artículo 52. Principios generales de la presencia del s"
     ]
   ],
   "jerarquizaran": [
@@ -8483,6 +8561,14 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-24",
       "Artículo 24. Procedimiento de elaboración y aprobación."
+    ]
+  ],
+  "jerarquizar": [
+    [
+      "BOE-A-2016-5942",
+      "title6",
+      "art-70",
+      "Artículo 70. Protección del patrimonio cultural inmater"
     ]
   ]
 };

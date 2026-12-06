@@ -100,5 +100,47 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "art-2",
       "Artículo 2. Concepto y régimen jurídico de vivienda de "
     ]
+  ],
+  "vpd": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-49",
+      "Artículo 49. Tasa por ocupación temporal de vías pecuar"
+    ]
+  ],
+  "vpp": [
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-45",
+      "Artículo 45. Clases de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-46",
+      "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-54",
+      "Artículo 54. Pago de las viviendas de promoción pública"
+    ]
+  ],
+  "vpa": [
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-45",
+      "Artículo 45. Clases de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-56",
+      "Artículo 56. Concepto."
+    ]
   ]
 };

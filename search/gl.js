@@ -487,6 +487,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-103",
       "Artículo 103. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-134",
+      "Artículo 134. Determinación de las cuantías de las retr"
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-5",
+      "Artículo 5. La racionalidad territorial."
     ]
   ],
   "globales": [
@@ -2539,6 +2551,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimiento de elaboración y aprobación "
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-70",
+      "Artículo 70. Historia social única electrónica."
     ]
   ],
   "glp": [
@@ -3155,6 +3173,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-37",
+      "Artículo 37. Cohetes y otras formas de fuego."
     ]
   ],
   "globalizador": [
@@ -3273,6 +3297,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "glucosas": [
@@ -3319,6 +3349,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-2",
       "Artículo 2. Glosario de términos."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Glosario."
     ]
   ],
   "gluten": [
@@ -3455,6 +3491,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "gliceridica": [
@@ -3591,6 +3633,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title8",
       "art-98",
       "Artículo 98. Limitación de accesos."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-52",
+      "Artículo 52. Accesos, parcelaciones y segregaciones."
     ]
   ],
   "glorieta": [
@@ -3877,6 +3925,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "glicerol": [

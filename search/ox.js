@@ -1191,6 +1191,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title2",
       "art-35",
       "Artículo 35. Exenciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-56",
+      "Artículo 56. Tipo de gravamen."
     ]
   ],
   "oxofragmentable": [

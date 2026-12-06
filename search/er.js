@@ -3547,6 +3547,54 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-24",
       "Artículo 24. Deberes y limitaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-31",
+      "Artículo 31. Concepto y categorías."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-32",
+      "Artículo 32. Facultades y deberes de los propietarios e"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-135",
+      "Artículo 135. Deberes de uso, conservación y rehabilita"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-11",
+      "Artículo 11. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-12",
+      "Artículo 12. Perímetros de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title5",
+      "art-35",
+      "Artículo 35. Autorización de quemas controladas."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-49",
+      "Artículo 49. Mantenimiento y restauración de los terren"
+    ],
+    [
+      "BOE-A-2025-237",
+      "title5",
+      "art-45",
+      "Artículo 45. Recuperación integral del territorio afect"
     ]
   ],
   "erradicar": [
@@ -4853,6 +4901,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-26",
       "Artículo 26. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-8",
+      "Artículo 8. Procesos de estabilización de empleo tempor"
     ]
   ],
   "erronea": [
@@ -5119,6 +5173,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "eruptivos": [
@@ -5681,6 +5741,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-16",
       "Artículo 16. Irregularidades en la circulación en régim"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-25",
+      "Artículo 25. Formalización."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-50",
+      "Artículo 50. Transmisibilidad de las autorizaciones."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "erasmus": [
@@ -5949,6 +6033,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2021-4519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y criterios orientadores."
     ]
   ],
   "erige": [
@@ -6245,6 +6335,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-17",
       "Artículo 17. Acceso y subsanación."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-151",
+      "Artículo 151. Premio."
     ]
   ],
   "erupcion": [
@@ -6735,6 +6831,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-82",
       "Artículo 82. Edificios fuera de ordenación."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title3",
+      "art-90",
+      "Artículo 90. Edificios fuera de ordenación."
     ]
   ],
   "erizos": [
@@ -7033,6 +7135,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-9",
+      "Artículo 9. Escalas y especialidades de los cuerpos de "
     ]
   ],
   "erratica": [
@@ -7593,6 +7701,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-74",
       "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto."
     ]
   ],
   "ervilia": [
@@ -8201,6 +8315,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-88",
+      "Artículo 88. Contenido del patrimonio arquitectónico."
     ]
   ],
   "erts89": [
@@ -8461,6 +8581,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-19",
       "Artículo 19. Estadística y estudios."
+    ]
+  ],
+  "errada": [
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Negocios patrimoniales de enajenación "
     ]
   ]
 };

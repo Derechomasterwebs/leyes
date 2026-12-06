@@ -19681,6 +19681,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-226",
       "Artículo 226. Concepto y clases."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-23",
+      "Artículo 23. Formación continua."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-26",
+      "Artículo 26. Competencias de la Administración hidráuli"
     ]
   ],
   "autonomo": [
@@ -22033,6 +22045,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Potestades y competencias."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title1",
+      "art-2",
+      "Artículo 2. Potestad de autoorganización."
     ]
   ],
   "autoempleo": [
@@ -22479,6 +22497,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios informadores."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-14",
+      "Artículo 14. Políticas activas de la Xunta de Galicia e"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-64",
+      "Artículo 64. Impulso del emprendimiento."
     ]
   ],
   "autonomicos": [
@@ -23965,6 +24001,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-54",
       "Artículo 54. Responsabilidad y autocontrol."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-21",
+      "Artículo 21. Acuerdos en materia de autolimitación de l"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-36",
+      "Artículo 36. Acuerdos en materia de autolimitación de l"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-34",
+      "Artículo 34. Solicitud de declaración de incidencia amb"
     ]
   ],
   "automatico": [
@@ -28103,6 +28157,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-12",
+      "Artículo 12. Relaciones a través de medios electrónicos"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-64",
+      "Artículo 64. Copias de documentos."
     ]
   ],
   "autos": [
@@ -33409,6 +33475,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Especificidades de la contratación de proy"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-43",
+      "Artículo 43. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-56",
+      "Artículo 56. Concepto."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-28",
+      "Artículo 28. Incorporación de innovaciones tecnológicas"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title3",
+      "art-100",
+      "Artículo 100. Servicios financieros y bancarios."
     ]
   ],
   "audiovisual": [
@@ -35395,6 +35485,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-40",
       "Artículo 40. Reducción de ratios en el segundo ciclo de"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title7",
+      "art-108",
+      "Artículo 108. Actuaciones para la inclusión digital."
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-19",
+      "Artículo 19. Programas y actuaciones complementarias a "
     ]
   ],
   "audiovisuales": [
@@ -36695,6 +36797,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-40",
       "Artículo 40. Reducción de ratios en el segundo ciclo de"
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-19",
+      "Artículo 19. Programas y actuaciones complementarias a "
     ]
   ],
   "automaticas": [
@@ -37087,6 +37195,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Exposición de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-40",
+      "Artículo 40. Actividades sometidas a declaración respon"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-52",
+      "Artículo 52. Concepto."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-96",
+      "Artículo 96. Responsables."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-66",
+      "Artículo 66. Armas prohibidas para el ejercicio de la c"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
     ]
   ],
   "auxiliar": [
@@ -38959,6 +39097,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-113",
+      "Artículo 113. Permiso por nacimiento de hijos prematuro"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-117",
+      "Artículo 117. Permisos para el cumplimiento de deberes "
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-22",
+      "Artículo 22. Farmacéutico/a sustituto/a."
     ]
   ],
   "automatizados": [
@@ -39597,6 +39753,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Seguridad de la información."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-56",
+      "Artículo 56. Concepto."
     ]
   ],
   "automaticamente": [
@@ -40735,6 +40897,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-15",
       "Artículo 15. Funciones del personal funcionario y labor"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-12",
+      "Artículo 12. Relaciones a través de medios electrónicos"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido de la sede electrónica de la Xun"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones de las oficinas de atención a la"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title3",
+      "art-49",
+      "Artículo 49. Diario Oficial de Galicia."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-64",
+      "Artículo 64. Copias de documentos."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-77",
+      "Artículo 77. Objeto y alcance del Registro del Personal"
     ]
   ],
   "audioconferencias": [
@@ -42367,6 +42571,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-27",
       "Artículo 27. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-31",
+      "Artículo 31. Tasa por servicio de reprografía de docume"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-42-bis",
+      "Artículo 42 bis. Prestación de servicios de modo remoto"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-76",
+      "Artículo 76. Actuación administrativa automatizada."
     ]
   ],
   "auditadas": [
@@ -45833,6 +46055,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-46",
       "Artículo 46. Medidas complementarias a la educación esc"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-83-bis",
+      "Artículo 83 bis. Clases, competencia y ordenación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-36",
+      "Artículo 36. Situaciones especiales."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title1",
+      "art-6",
+      "Artículo 6. Elementos funcionales de las carreteras."
     ]
   ],
   "autentico": [
@@ -46075,6 +46321,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Directrices en planes y proyectos educativ"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title3",
+      "art-49",
+      "Artículo 49. Diario Oficial de Galicia."
     ]
   ],
   "autentican": [
@@ -49109,6 +49361,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-82",
       "Artículo 82. Adquisición de vivienda protegida por suce"
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-74",
+      "Artículo 74. Caza con otros fines."
     ]
   ],
   "auditados": [
@@ -51733,6 +51991,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Facultades del patronato."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-139",
+      "Artículo 139. Plazo de las actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-95",
+      "Artículo 95. Relaciones con proveedores digitales."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-103",
+      "Artículo 103. Plan de continuidad de la prestación de l"
     ]
   ],
   "automoviles": [
@@ -54471,6 +54747,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-245",
       "Artículo 245. Modo de ejercicio de los derechos de tant"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza de los bienes."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title8",
+      "art-54",
+      "Artículo 54. Responsables."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title9",
+      "art-145",
+      "Artículo 145. Sujetos responsables."
     ]
   ],
   "autores": [
@@ -60025,6 +60319,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-31",
+      "Artículo 31. Recibos acreditativos de la presentación."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-22",
+      "Artículo 22. Tecores de carácter societario."
     ]
   ],
   "autorizase": [
@@ -61441,6 +61747,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-184",
       "Artículo 184. Cuentas bancarias."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-22",
+      "Artículo 22. Situación de los fondos de las entidades p"
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-39",
+      "Artículo 39. Concurso de nueva adjudicación."
     ]
   ],
   "ausentado": [
@@ -61963,6 +62281,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-55",
       "Artículo 55. Políticas de ordenación territorial, urban"
+    ],
+    [
+      "BOE-A-2022-9389",
+      "title3",
+      "art-8",
+      "Artículo 8. Revisión del precio y modificación del cont"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-83-ter",
+      "Artículo 83 ter. Regímenes de utilización de las estaci"
     ]
   ],
   "autotutela": [
@@ -62267,6 +62597,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "autocar": [
@@ -62517,6 +62853,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Órganos competentes en reestructuración pa"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title8",
+      "art-132",
+      "Artículo 132. De las garantías en los controles y de su"
     ]
   ],
   "auditiva": [
@@ -63257,6 +63599,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Acceso a la actividad escénica por parte d"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-84",
+      "Artículo 84. Obligación de la Administración tributaria"
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "aumentandose": [
@@ -63417,6 +63771,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Aplicación del canon eólico."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-120",
+      "Artículo 120. Órganos de colaboración."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2025-237",
+      "title4",
+      "art-40",
+      "Artículo 40. Aplicación del canon."
     ]
   ],
   "ausente": [
@@ -64329,6 +64701,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal que ocupe puestos de carácter dir"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-73",
+      "Artículo 73. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-74",
+      "Artículo 74. Deberes y código de conducta."
     ]
   ],
   "autoctona": [
@@ -64847,6 +65231,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-17",
+      "Artículo 17. Reconocimiento de modalidades y especialid"
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title7",
+      "art-87",
+      "Artículo 87. Decomiso."
     ]
   ],
   "autorizan": [
@@ -66487,6 +66889,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-4-9",
       "Artículo 4.1-9 Plazo de presentación de la autoliquidac"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "aumentaran": [
@@ -67503,6 +67911,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-42",
       "Artículo 42. Inteligencia artificial y robotización apl"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-29",
+      "Artículo 29. Acceso al Registro Electrónico General."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-67",
+      "Artículo 67. Configuración digital de los procedimiento"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-69",
+      "Artículo 69. Impulso de servicios digitales a empresas "
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-88",
+      "Artículo 88. Principios rectores."
     ]
   ],
   "autofinanciacion": [
@@ -69285,6 +69717,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-70",
       "Artículo 70. Capital social."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-19",
+      "Artículo 19. Derechos reales."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-16",
+      "Artículo 16. Tramitación simplificada de las modificaci"
     ]
   ],
   "auna": [
@@ -69871,6 +70321,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 9/2005, de 29 de dic"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-2",
+      "Artículo 2. Liquidación y pago de la tasa fiscal sobre "
     ]
   ],
   "aumentarse": [
@@ -70089,6 +70545,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-16",
+      "Artículo 16. La prevención en el ámbito sanitario."
     ]
   ],
   "automaticidad": [
@@ -71051,6 +71513,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-101",
       "Artículo 101. Transformación en sociedad cooperativa."
+    ],
+    [
+      "BOE-A-1993-2877",
+      "title4",
+      "art-16",
+      "Artículo 16. Demás valores representativos de la partic"
     ]
   ],
   "autoconsumidos": [
@@ -71139,6 +71607,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-45",
       "Artículo 45. Condiciones generales."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
     ]
   ],
   "autocaravanas": [
@@ -71291,6 +71765,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-64",
       "Artículo 64. Modalidades de alojamiento turístico."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-35",
+      "Artículo 35. Usos y actividades en suelo rústico."
     ]
   ],
   "autoliquidadas": [
@@ -71347,6 +71833,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-12",
       "Artículo 12. Exención del pago del canon del agua y del"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-32",
+      "Artículo 32. Supuestos especiales de responsabilidad su"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-55",
+      "Artículo 55. Plazos."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-117",
+      "Artículo 117. Recaudación en periodo ejecutivo."
+    ],
+    [
+      "BOE-A-2013-5623",
+      "title1",
+      "articulo-primero-ley-foral-general-tributaria",
+      "Artículo primero. Ley Foral General Tributaria."
     ]
   ],
   "autoria": [
@@ -71709,6 +72219,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza de los bienes."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-43",
+      "Artículo 43. Proyecto de intervención y memoria final d"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title8",
+      "art-97",
+      "Artículo 97. Responsabilidad en la dirección de las act"
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title4",
+      "art-84",
+      "Artículo 84. Obligación de la Administración tributaria"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-48",
+      "Artículo 48. Extinción, remate, vigilancia, investigaci"
     ]
   ],
   "autoliquidada": [
@@ -72667,6 +73207,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-79",
       "Artículo 79. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-70",
+      "Artículo 70. Historia social única electrónica."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-41",
+      "Artículo 41. Cambio de ubicación, tipos y limitaciones."
     ]
   ],
   "auditable": [
@@ -73347,6 +73899,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Sistema integral de información o de gestió"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-82",
+      "Artículo 82. Política de gestión documental electrónica"
     ]
   ],
   "austria": [
@@ -76085,6 +76643,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-17",
       "Artículo 17. Actuaciones previas al procedimiento sanci"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-58",
+      "Artículo 58. Propuesta de contratación."
     ]
   ],
   "autocontratacion": [
@@ -76583,6 +77147,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas en el ámbito de los medios de comu"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-15",
+      "Artículo 15. La prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title1",
+      "art-9",
+      "Artículo 9. Códigos de buenas prácticas."
     ]
   ],
   "autoctonos": [
@@ -76789,6 +77371,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-32",
       "Artículo 32. Energía y sostenibilidad ambiental y conec"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-15",
+      "Artículo 15. Deportes autóctonos."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title4",
+      "art-51",
+      "Artículo 51. Concepto."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinaciones preceptivas."
+    ],
+    [
+      "BOE-A-2022-18601",
+      "title3",
+      "art-63",
+      "Artículo 63. Contenido."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-6",
+      "Artículo 6. Ahorro energético y fomento de materiales y"
     ]
   ],
   "automocion": [
@@ -77603,6 +78221,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-41",
       "Artículo 41. Actuaciones administrativas automatizadas."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title1",
+      "art-5",
+      "Artículo 5. Servicios públicos digitales."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido de la sede electrónica de la Xun"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-67",
+      "Artículo 67. Configuración digital de los procedimiento"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-68",
+      "Artículo 68. Diseño de los procedimientos y servicios d"
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title5",
+      "art-76",
+      "Artículo 76. Actuación administrativa automatizada."
     ]
   ],
   "autolesion": [
@@ -77765,6 +78413,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
       "Artículo único. Aprobación de la Instrucción técnica co"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "autenticadas": [
@@ -78395,6 +79049,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-20",
       "Artículo 20. Presentación de declaraciones y autoliquid"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-2",
+      "Artículo 2. Liquidación y pago de la tasa fiscal sobre "
     ]
   ],
   "autorizadora": [
@@ -78837,6 +79497,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
     ]
   ],
   "auditables": [
@@ -80197,6 +80863,66 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title2",
+      "art-42",
+      "Artículo 42. Definición."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20",
+      "Artículo 20. Redes de fajas de gestión de biomasa."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title4",
+      "art-32",
+      "Artículo 32. Excepciones."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-37",
+      "Artículo 37. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-39",
+      "Artículo 39. Delimitación de la zona de servidumbre."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-40",
+      "Artículo 40. Delimitación de la zona de afección."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-41",
+      "Artículo 41. Delimitación de la línea límite de edifica"
     ]
   ],
   "autopromocion": [
@@ -80787,6 +81513,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-77-bis",
+      "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title7",
+      "art-78",
+      "Artículo 78. Usos y actividades prohibidas en los Camin"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-130",
+      "Artículo 130. Infracciones graves."
     ]
   ],
   "auricular": [
@@ -81241,6 +81985,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Contratación y control de calidad artístic"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-39",
+      "Artículo 39. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "autodeterminacion": [
@@ -81461,6 +82217,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Promoción de la salud y de los hábitos sal"
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-25",
+      "Artículo 25. Formación en el ámbito educativo."
     ]
   ],
   "autoocupacion": [
@@ -81807,6 +82569,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-135",
+      "Artículo 135. Deberes de uso, conservación y rehabilita"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos previos para la ordenación de l"
     ]
   ],
   "autonomias": [
@@ -82013,6 +82787,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-75",
       "Artículo 75. Gestión de importes de canon DMA justifica"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-63",
+      "Artículo 63. Repercusión del canon."
     ]
   ],
   "autoignicion": [
@@ -82577,6 +83357,60 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-64",
       "Artículo 64. Declaración de fuera de ordenación."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-42",
+      "Artículo 42. Actuaciones autorizables según los niveles"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title5",
+      "art-65",
+      "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-49",
+      "Artículo 49. Tasa por ocupación temporal de vías pecuar"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title3",
+      "art-25",
+      "Artículo 25. Catálogo de suelos agropecuarios y foresta"
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title2",
+      "art-32",
+      "Artículo 32. Facultades y deberes de los propietarios e"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-42-bis",
+      "Artículo 42 bis. Clasificación de los usos."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-43",
+      "Artículo 43. Usos autorizables en la zona de dominio pú"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-44",
+      "Artículo 44. Usos autorizables en la zona de servidumbr"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-45",
+      "Artículo 45. Usos autorizables en la zona de afección."
     ]
   ],
   "autentificacion": [
@@ -83691,6 +84525,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title3",
+      "art-53",
+      "Artículo 53. Vehículos adscritos a la actividad."
     ]
   ],
   "autocanceladas": [
@@ -83753,6 +84593,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-91",
       "Artículo 91. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-41",
+      "Artículo 41. Tasa por servicios sanitarios."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-15",
+      "Artículo 15. Otras actividades."
     ]
   ],
   "autocertificacion": [
@@ -84767,6 +85619,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-21",
+      "Artículo 21. Acuerdos en materia de autolimitación de l"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title3",
+      "art-36",
+      "Artículo 36. Acuerdos en materia de autolimitación de l"
     ]
   ],
   "autoexcluirse": [
@@ -84933,6 +85797,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-45",
       "Artículo 45. Responsables."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza de los bienes."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title11",
+      "art-132",
+      "Artículo 132. Responsables."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-162",
+      "Artículo 162. Personas responsables."
+    ],
+    [
+      "BOE-A-2016-3191",
+      "title7",
+      "art-160",
+      "Artículo 160. Personas responsables."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title4",
+      "art-109",
+      "Artículo 109. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title6",
+      "art-48",
+      "Artículo 48. Extinción, remate, vigilancia, investigaci"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-77",
+      "Artículo 77. Personas responsables, obligación de comun"
     ]
   ],
   "autosostenida": [
@@ -85493,6 +86399,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-80-bis",
+      "Artículo 80 bis. Colaboración entre administraciones."
     ]
   ],
   "audiofonologica": [
@@ -86185,6 +87097,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-99",
       "Artículo 99. La gestión integrada de recursos humanos."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title4",
+      "art-46",
+      "Artículo 46. Registros de personal y de puestos de trab"
     ]
   ],
   "autorreactiva": [
@@ -87121,6 +88039,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Formalidades de la inscripción."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-225",
+      "Artículo 225. Procedimiento de deslinde."
     ]
   ],
   "auxiliables": [
@@ -88177,6 +89101,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficina de Cambio Climático de Galicia."
+    ],
+    [
+      "BOE-A-2014-1586",
+      "title2",
+      "art-8",
+      "Artículo 8. Autoprovisión de bienes y de servicios dent"
     ]
   ],
   "aunen": [
@@ -88365,6 +89295,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title13",
       "art-221",
       "Artículo 221. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
     ]
   ],
   "autorregenerativa": [
@@ -88389,6 +89325,94 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-31",
+      "Artículo 31. Disposiciones específicas en el ámbito del"
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title3",
+      "art-39",
+      "Artículo 39. Informe de Augas de Galicia de los planes "
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-56",
+      "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-63",
+      "Artículo 63. Repercusión del canon."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title4",
+      "art-65",
+      "Artículo 65. Liquidaciones y autoliquidaciones."
+    ],
+    [
+      "BOE-A-2010-18559",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones leves."
+    ]
+  ],
+  "autobaremacion": [
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de agilización de los procesos sele"
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-13",
+      "Artículo 13. Condición de aspirante y requisitos."
+    ]
+  ],
+  "autobaremo": [
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-16",
+      "Artículo 16. Plazos."
+    ]
+  ],
+  "autoescuela": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-43",
+      "Artículo 43. Tasa de actividades y servicios relativos "
+    ]
+  ],
+  "autoescala": [
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-44",
+      "Artículo 44. Tasa por servicios de extinción de incendi"
+    ]
+  ],
+  "autoguiado": [
+    [
+      "BOE-A-2021-4520",
+      "title2",
+      "art-36",
+      "Artículo 36. Comercialización y transporte de la pesca "
     ]
   ]
 };

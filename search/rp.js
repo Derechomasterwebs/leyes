@@ -1702,5 +1702,13 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "rpg": [
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-26",
+      "Artículo 26. Definición y naturaleza del Registro de Pr"
+    ]
   ]
 };

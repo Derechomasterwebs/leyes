@@ -12587,6 +12587,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-49",
       "Artículo 49. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-60",
+      "Artículo 60. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title10",
+      "art-82",
+      "Artículo 82. Prescripción."
     ]
   ],
   "votado": [
@@ -16381,6 +16393,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Bases reguladoras de la concesión de las su"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-57",
+      "Artículo 57. Evaluación del cumplimiento de los objetiv"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Consejería del Medio Rur"
+    ],
+    [
+      "BOE-A-2014-883",
+      "title2",
+      "art-18",
+      "Artículo 18. Apoyo al emprendimiento en el medio rural "
+    ],
+    [
+      "BOE-A-2011-13121",
+      "title3",
+      "art-19",
+      "Artículo 19. Programas y actuaciones complementarias a "
     ]
   ],
   "volcanicas": [
@@ -17075,6 +17117,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-18",
       "Artículo 18. Forma jurídica."
+    ],
+    [
+      "BOE-A-2021-5210",
+      "title3",
+      "art-27",
+      "Artículo 27. Tramitación conjunta de los distintos proc"
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-112",
+      "Artículo 112. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title2",
+      "art-44",
+      "Artículo 44. La mediación."
     ]
   ],
   "volado": [
@@ -17825,6 +17885,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-42",
       "Artículo 42. Sistemas tributarios de distribución admis"
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title9",
+      "art-165",
+      "Artículo 165. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title8",
+      "art-108",
+      "Artículo 108. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-58",
+      "Artículo 58. Daños y perjuicios causados al dominio púb"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-65",
+      "Artículo 65. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title5",
+      "art-70",
+      "Artículo 70. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-84",
+      "Artículo 84. Prescripción de las faltas."
     ]
   ],
   "voluntarios": [
@@ -18843,6 +18939,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-16",
       "Artículo 16. Identificación de personas."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-56",
+      "Artículo 56. Tasas por servicios de los Consejos Regula"
     ]
   ],
   "votar": [
@@ -20533,6 +20635,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-56",
+      "Artículo 56. Tasas por servicios de los Consejos Regula"
     ]
   ],
   "volcanologia": [
@@ -22359,6 +22467,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "vocalia": [
@@ -23051,6 +23165,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-36-bis",
       "Artículo 36 bis. Del Instituto Valenciano de Estadístic"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición y estructura del Consejo de Ges"
+    ],
+    [
+      "BOE-A-2021-10669",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Técnica de Precios y Valores."
+    ],
+    [
+      "BOE-A-2021-5136",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión para el Impulso Demográfico."
     ]
   ],
   "voluminosos": [
@@ -23791,6 +23923,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-34",
       "Artículo 34. La expresión de la voluntad con carácter p"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-86",
+      "Artículo 86. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-152",
+      "Artículo 152. Actuaciones previas: informe preliminar."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title4",
+      "art-8",
+      "Artículo 8. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2001-2353",
+      "title5",
+      "art-12",
+      "Artículo 12. Conservación de la historia clínica."
     ]
   ],
   "volviesen": [
@@ -23909,6 +24065,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-66",
       "Artículo 66. Demoliciones."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
     ]
   ],
   "vota": [
@@ -24243,6 +24405,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-44",
+      "Artículo 44. Criterios de intervención en los bienes."
     ]
   ],
   "volverse": [
@@ -24655,6 +24823,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "volumetria": [
@@ -24795,6 +24969,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title3",
+      "art-18",
+      "Artículo 18. Actuaciones sometidas al régimen de declar"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title4",
+      "art-23",
+      "Artículo 23. Obras en construcciones existentes con con"
+    ],
+    [
+      "BOE-A-2020-9553",
+      "title7",
+      "art-30",
+      "Artículo 30. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "voladizos": [
@@ -24827,6 +25025,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-62",
       "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen de intervenciones en el entorno de"
     ]
   ],
   "volcanicos": [
@@ -25235,6 +25439,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-63",
       "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-53",
+      "Artículo 53. Publicidad."
     ]
   ],
   "voladores": [
@@ -25531,6 +25741,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-36",
       "Artículo 36. Utilización de aves de cetrería y hurones."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "volitiva": [
@@ -25653,6 +25869,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "volada": [

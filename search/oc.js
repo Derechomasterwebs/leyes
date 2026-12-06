@@ -10159,6 +10159,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-16",
       "Artículo 16. Del dispositivo asistencial."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-84",
+      "Artículo 84. Actuaciones de protección en las áreas de "
+    ],
+    [
+      "BOE-A-2019-7839",
+      "title5",
+      "art-121",
+      "Artículo 121. Actuaciones impulsadas por la Xunta de Ga"
     ]
   ],
   "ocupaciones": [
@@ -14887,6 +14905,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. Del patrimonio escénico."
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación y disolución de Museos, Coleccion"
+    ],
+    [
+      "BOE-A-2020-16421",
+      "title5",
+      "art-23",
+      "Artículo 23. Estructura de las Instituciones Museística"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title6",
+      "art-98",
+      "Artículo 98. Adscripción por motivos de salud o rehabil"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-176",
+      "Artículo 176. Excedencia por cuidado de familiares."
     ]
   ],
   "ocupe": [
@@ -16343,6 +16385,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-36",
       "Artículo 36. Horario general."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-52",
+      "Artículo 52. Concepto."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-71",
+      "Artículo 71. Tipología de venta ambulante o no sedentar"
     ]
   ],
   "ochenta": [
@@ -17913,6 +17967,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7640",
+      "title4",
+      "art-19",
+      "Artículo 19. Personal."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-94",
+      "Artículo 94. Rehabilitación aislada."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ocurra": [
@@ -20971,6 +21043,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-31",
       "Artículo 31. Convocatorias de pruebas selectivas."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-19",
+      "Artículo 19. Elección de los puestos entre los aspirant"
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-169",
+      "Artículo 169. Reingreso al servicio activo."
     ]
   ],
   "ocasionar": [
@@ -22137,6 +22221,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-38",
       "Artículo 38. Información anual de actividad."
+    ],
+    [
+      "BOE-A-2001-3494",
+      "title3",
+      "art-65-bis",
+      "Artículo 65 bis. Control de las obligaciones materiales"
     ]
   ],
   "ocupa": [
@@ -23701,6 +23791,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-79",
       "Artículo 79. Leves."
+    ],
+    [
+      "BOE-A-2015-5677",
+      "title8",
+      "art-169",
+      "Artículo 169. Reingreso al servicio activo."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-76",
+      "Artículo 76. Ámbito de aplicación."
     ]
   ],
   "oculten": [
@@ -23823,6 +23937,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title1",
+      "art-15",
+      "Artículo 15. Carácter vinculante de la publicidad."
     ]
   ],
   "ocultarlos": [
@@ -23879,6 +23999,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-141",
       "Artículo 141. Régimen general."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-64",
+      "Artículo 64. Uso y tenencia de perros de caza y aves de"
     ]
   ],
   "ocio": [
@@ -25835,6 +25961,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Base reguladora."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-32",
+      "Artículo 32. Módulos de población."
     ]
   ],
   "occitana": [
@@ -26599,6 +26731,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos."
+    ],
+    [
+      "BOE-A-2022-13798",
+      "title1",
+      "art-22",
+      "Artículo 22. Plazas adjudicadas en adscripción provisio"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-88",
+      "Artículo 88. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-228",
+      "Artículo 228. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-230",
+      "Artículo 230. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-81",
+      "Artículo 81. Causas."
     ]
   ],
   "ocde": [
@@ -27311,6 +27473,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13518",
+      "title6",
+      "art-94",
+      "Artículo 94. Gestión de incidentes de seguridad."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-10",
+      "Artículo 10. Índice de riesgo diario de incendio forest"
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-11",
+      "Artículo 11. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2007-10022",
+      "title2",
+      "art-12",
+      "Artículo 12. Perímetros de alto riesgo de incendio."
     ]
   ],
   "ocultas": [
@@ -27355,6 +27541,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title11",
       "art-118",
       "Artículo 118. Autorización."
+    ],
+    [
+      "BOE-A-1989-2954",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ocultos": [
@@ -27585,6 +27777,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-160",
       "Artículo 160. Reglas generales."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-84",
+      "Artículo 84. Efectos de la venta en subasta pública."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-51",
+      "Artículo 51. Garantías."
     ]
   ],
   "ocasionalmente": [
@@ -27953,6 +28157,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-162",
+      "Artículo 162. Enajenación onerosa."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title4",
+      "art-168",
+      "Artículo 168. Convocatoria."
+    ],
+    [
+      "BOE-A-2023-6377",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-54",
+      "Artículo 54. Concepto."
+    ],
+    [
+      "BOE-A-2011-1649",
+      "title5",
+      "art-79",
+      "Artículo 79. Concepto."
+    ],
+    [
+      "BOE-A-2012-5595",
+      "title4",
+      "art-102",
+      "Artículo 102. Iniciación del procedimiento sancionador."
     ]
   ],
   "octiesdecies": [
@@ -28751,6 +28991,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-75",
       "Artículo 75. Faltas graves."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title2",
+      "art-9",
+      "Artículo 9. Uniformidad."
     ]
   ],
   "ocasionan": [
@@ -29009,6 +29261,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title2",
+      "art-38",
+      "Artículo 38. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title9",
+      "art-231",
+      "Artículo 231. Responsabilidades."
+    ],
+    [
+      "BOE-A-2019-13517",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos de los locales."
     ]
   ],
   "ocuparan": [
@@ -29371,6 +29641,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-10",
       "Artículo 10. Asistencia sanitaria a través del Servicio"
+    ],
+    [
+      "BOE-A-2016-5942",
+      "title6",
+      "art-69",
+      "Artículo 69. Medidas específicas de salvaguarda."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-70",
+      "Artículo 70. Adquisiciones por entidades públicas instr"
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title3",
+      "art-94",
+      "Artículo 94. Competencia."
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title2",
+      "art-65",
+      "Artículo 65. Destino y ocupación."
     ]
   ],
   "ocuparen": [
@@ -30553,6 +30847,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-10",
       "Artículo 10. Donaciones para contribuir a la financiaci"
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title3",
+      "art-80-bis",
+      "Artículo 80 bis. Colaboración entre administraciones."
     ]
   ],
   "ocasionada": [
@@ -31239,6 +31539,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Plazos excepcionales de presentación e ingr"
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-13",
+      "Artículo 13. La prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2026-3386",
+      "title2",
+      "art-14",
+      "Artículo 14. La prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2021-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ocultando": [
@@ -32291,6 +32609,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "ocean": [
@@ -32523,6 +32847,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-20",
       "Artículo 20. Tramitación."
+    ],
+    [
+      "BOE-A-2013-7477",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos para su titularidad."
     ]
   ],
   "ocupaba": [
@@ -33839,6 +34169,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2014-883",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
     ]
   ],
   "ocasionara": [
@@ -34213,6 +34549,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-42",
+      "Artículo 42. Tasa por inspecciones y controles sanitari"
     ]
   ],
   "ochoa": [
@@ -34453,6 +34795,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-82",
       "Artículo 82. Comisión de servicios ordinaria voluntaria"
+    ],
+    [
+      "BOE-A-2008-11587",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones especiales para la declaración"
     ]
   ],
   "ocvv": [
@@ -35125,6 +35473,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2014-887",
+      "title3",
+      "art-55",
+      "Artículo 55. Jornada hábil de caza."
     ]
   ],
   "oceanografica": [
@@ -36259,6 +36613,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-9",
       "Artículo 9. Tipos de inspectores."
+    ],
+    [
+      "BOE-A-2017-3823",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción a ramas de conocimiento de las"
     ]
   ],
   "ocasionaran": [
@@ -36997,6 +37357,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-542-21",
       "Artículo 542-21. Hallazgo de objetos de valor extraordi"
+    ],
+    [
+      "BOE-A-2012-11415",
+      "title4",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "ocultare": [
@@ -37055,6 +37421,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Mantenimiento de servicios esenciales."
+    ],
+    [
+      "BOE-A-2013-8086",
+      "title4",
+      "art-51",
+      "Artículo 51. Garantías."
     ]
   ],
   "ocasionarseles": [
@@ -37075,6 +37447,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-5596",
+      "title3",
+      "art-23",
+      "Artículo 23. Seguro de responsabilidad civil."
     ]
   ],
   "ocupase": [
@@ -37101,6 +37479,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2023-24124",
+      "title8",
+      "art-228",
+      "Artículo 228. Procedimiento de recuperación posesoria."
     ]
   ],
   "ochos": [
@@ -37299,6 +37683,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title20",
       "art-376",
       "Artículo 376."
+    ],
+    [
+      "BOE-A-2007-11323",
+      "title7",
+      "art-80",
+      "Artículo 80. Faltas graves."
     ]
   ],
   "ocuparlos": [
@@ -37833,6 +38223,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-3492",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
   ],
   "ochocientas": [
@@ -38031,6 +38427,22 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ]
+  ],
+  "ocultandose": [
+    [
+      "BOE-A-2014-887",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación de las especies "
+    ]
+  ],
+  "ocurrencias": [
+    [
+      "BOE-A-2007-10022",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };
