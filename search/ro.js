@@ -571,6 +571,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title9",
+      "art-87",
+      "Artículo 87. Fomento de la iniciativa social sin ánimo "
+    ],
+    [
+      "BOE-A-2011-402",
+      "title10",
+      "art-104-bis",
+      "Artículo 104 bis. Órgano de participación de entidades "
     ]
   ],
   "rol": [
@@ -1029,6 +1041,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas en materia de servicios sociales."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-37",
+      "Artículo 37. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-16",
+      "Artículo 16. Las Administraciones públicas, la responsa"
     ]
   ],
   "rojo": [
@@ -3075,6 +3099,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-28",
       "Artículo 28. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-7",
+      "Artículo 7. Perspectiva de género en las estadísticas y"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el sistema educativo."
     ]
   ],
   "rodeado": [
@@ -5017,6 +5053,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-21",
       "Artículo 21. Elección."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "rompa": [
@@ -5819,6 +5861,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-23",
+      "Artículo 23. La promoción en el ámbito socioeconómico."
     ]
   ],
   "roca": [
@@ -6921,6 +6969,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-67",
       "Artículo 67. Cesación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-18",
+      "Artículo 18. Distribución competencial."
     ]
   ],
   "robotica": [
@@ -7023,6 +7077,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-24",
+      "Artículo 24. Zonas de Caza Limitada."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-25",
+      "Artículo 25. Enclaves."
     ]
   ],
   "rodeada": [
@@ -7657,6 +7723,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title3",
+      "art-17",
+      "Artículo 17. Iluminación artística y comercial."
     ]
   ],
   "rodadura": [
@@ -8989,6 +9061,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-16",
       "Artículo 16. Mercadillos en suelo privado."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-39",
+      "Artículo 39. Zonas saturadas."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "rotulo": [
@@ -9405,6 +9489,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-23",
       "Artículo 23. Geodestinos turísticos."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-38",
+      "Artículo 38. Información."
     ]
   ],
   "rotaciones": [
@@ -9873,6 +9963,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-35",
+      "Artículo 35. Las competencias básicas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-49",
+      "Artículo 49. Áreas."
     ]
   ],
   "romanos": [
@@ -11149,6 +11251,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-13",
+      "Artículo 13. Prohibiciones generales."
     ]
   ],
   "rotlo": [
@@ -11509,6 +11617,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-100",
       "Artículo 100. Régimen de responsabilidades."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-137",
+      "Artículo 137. Los proyectos."
     ]
   ],
   "robotizacion": [
@@ -14177,6 +14291,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-31",
       "Artículo 31. De las zonas no cinegéticas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-25",
+      "Artículo 25. Enclaves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-7",
+      "Artículo 7. Aguas libres para la pesca."
     ]
   ],
   "roscas": [
@@ -14927,6 +15053,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "romanones": [
@@ -15423,6 +15555,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-69",
       "Artículo 69. Objeto."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto."
     ]
   ],
   "robotizados": [
@@ -15615,6 +15753,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-81",
       "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
+    ]
+  ],
+  "rochapea": [
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ]
 };

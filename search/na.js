@@ -9271,6 +9271,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-73",
+      "Artículo 73. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title3",
+      "art-11",
+      "Artículo 11. Toponimia."
     ]
   ],
   "naviero": [
@@ -12589,6 +12601,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-55",
       "Artículo 55. Requisitos de creación de cámaras."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title3",
+      "art-6",
+      "Artículo 6. Comunicación previa."
     ]
   ],
   "nacida": [
@@ -13795,6 +13813,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title4",
+      "art-9",
+      "Artículo 9. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "navegabilidad": [
@@ -17403,6 +17433,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-83",
       "Artículo 83. Jornada, descanso semanal, fiestas, vacaci"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "nacidas": [
@@ -17717,6 +17753,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-112",
+      "Artículo 112. Acuerdo de disolución."
     ]
   ],
   "nacido": [
@@ -20369,6 +20411,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title3",
+      "art-12",
+      "Artículo 12. Composición."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title3",
+      "art-16",
+      "Artículo 16. La Junta Técnico-Asistencial."
     ]
   ],
   "nauticos": [
@@ -30947,6 +31001,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Piezas de caza."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title3",
+      "art-20",
+      "Artículo 20. Especies objeto de pesca."
     ]
   ],
   "nativa": [
@@ -32043,6 +32103,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "nava": [
@@ -34077,6 +34143,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-7",
       "Artículo 7. Clasificación de los núcleos a partir de su"
+    ]
+  ],
+  "navafria": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

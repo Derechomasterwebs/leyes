@@ -2965,6 +2965,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-24",
       "Artículo 24. Señalización."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-32",
+      "Artículo 32. Derecho a limitar la grabación y difusión "
     ]
   ],
   "iconografico": [

@@ -21365,6 +21365,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-107",
       "Artículo 107. De la cría de las especies de la fauna si"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección de las especies cinegéticas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-46",
+      "Artículo 46. Certificación de calidad cinegética."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-47",
+      "Artículo 47. Ayudas, subvenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-35",
+      "Artículo 35. Estudio y conservación del medio y de las "
     ]
   ],
   "puro": [
@@ -26529,6 +26553,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-25",
       "Artículo 25. Otros profesores o profesoras."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
     ]
   ],
   "publicado": [
@@ -37361,6 +37391,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-70",
       "Artículo 70. Ferrocarriles en desuso (O)."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
     ]
   ],
   "pueblo": [
@@ -38441,6 +38477,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de Ordenación con Incidencia Territori"
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la empresa pública Extremadura "
     ]
   ],
   "pudiese": [
@@ -39731,6 +39773,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho de información."
     ]
   ],
   "publicarlo": [
@@ -39957,6 +40005,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-10",
       "Artículo 10. Información económica, presupuestaria y es"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title5",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "puja": [
@@ -42821,6 +42875,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-68",
       "Artículo 68. Turismo ligado al patrimonio cultural (B)."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "publicitarios": [
@@ -44517,6 +44577,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-27",
       "Artículo 27. Actuaciones promocionales."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de las campañas institucionales."
     ]
   ],
   "puros": [
@@ -49333,6 +49399,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-32",
       "Artículo 32. Declaración de área y punto de interés art"
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantía de autenticidad."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-15",
+      "Artículo 15. Concepto."
     ]
   ],
   "pudo": [
@@ -49761,6 +49839,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-147",
       "Artículo 147. Personas trabajadoras de la sociedad coop"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-160",
+      "Artículo 160. Prescripción de infracción y sanciones."
     ]
   ],
   "puso": [
@@ -51999,6 +52083,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-25",
       "Artículo 25. Control de otras sustancias adictivas o no"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-34",
+      "Artículo 34. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-45",
+      "Artículo 45. Concepto."
     ]
   ],
   "publicitar": [
@@ -52295,6 +52397,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-24",
       "Artículo 24. Obligaciones generales"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "publicandolas": [
@@ -53371,6 +53479,48 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Transformación de Cajas de Ahorros en fund"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos de las mujeres que viven en el me"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-ter",
+      "Artículo 49 ter. Intervención de centros de servicios s"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-sexies",
+      "Artículo 49 sexies. Cooperación y colaboración administ"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title1",
+      "art-12",
+      "Artículo 12. De las obligaciones de las personas en rel"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-59",
+      "Artículo 59. Convenios de cooperación."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-9",
+      "Artículo 9. Garantías en la asistencia de las personas "
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-22",
+      "Artículo 22. Garantías en la asistencia de los enfermos"
     ]
   ],
   "puntuaciones": [
@@ -53971,6 +54121,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Situaciones de violencia de género."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-23",
+      "Artículo 23. La participación de las familias en el pro"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-24",
+      "Artículo 24. Otros derechos de los padres y madres o tu"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-25",
+      "Artículo 25. Deberes de los padres y madres o tutores y"
     ]
   ],
   "puntuaran": [
@@ -55283,6 +55451,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Colaboradores con la Red."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title5",
+      "art-40",
+      "Artículo 40. Publicidad de la gestión del Ente."
     ]
   ],
   "pulica": [
@@ -56175,6 +56349,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos y deberes del profesorado."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-23",
+      "Artículo 23. La participación de las familias en el pro"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-24",
+      "Artículo 24. Otros derechos de los padres y madres o tu"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-25",
+      "Artículo 25. Deberes de los padres y madres o tutores y"
     ]
   ],
   "pubico": [
@@ -59191,6 +59383,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-19",
       "Artículo 19. Publicidad de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-49",
+      "Artículo 49. Clasificación."
     ]
   ],
   "puz": [
@@ -59419,6 +59617,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-36",
       "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-52",
+      "Artículo 52. Publicidad discriminatoria."
     ]
   ],
   "pulpar": [

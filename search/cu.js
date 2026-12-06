@@ -46615,6 +46615,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-29",
       "Artículo 29. Nacimiento del derecho."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title3",
+      "art-10",
+      "Artículo 10. Formación Profesional."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-62",
+      "Artículo 62. Estructura."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-87",
+      "Artículo 87. Nivel básico."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-141",
+      "Artículo 141. Servicio de transporte escolar."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-142",
+      "Artículo 142. Servicio de comedor escolar."
     ]
   ],
   "cuentan": [
@@ -48661,6 +48691,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-33",
       "Artículo 33. Reconocimiento de periodos de estudios, tí"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-70",
+      "Artículo 70. Currículo."
     ]
   ],
   "curricular": [
@@ -53589,6 +53625,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-9",
+      "Artículo 9. Igualdad de derechos y deberes."
     ]
   ],
   "cumplimentaran": [
@@ -56839,6 +56881,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-48",
       "Artículo 48. Obligación de declaración de datos relativ"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-115",
+      "Artículo 115. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
     ]
   ],
   "cuantificables": [
@@ -58867,6 +58921,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-14",
       "Artículo 14. Organización."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title9",
+      "art-105",
+      "Artículo 105. Entidades colaboradoras de adopción inter"
     ]
   ],
   "cumpliran": [
@@ -67371,6 +67431,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-45",
       "Artículo 45. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-22",
+      "Artículo 22. La cualidad de socio de la cooperativa."
     ]
   ],
   "culpa": [
@@ -85293,6 +85359,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos de violencia."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para intervenir en un "
     ]
   ],
   "cuantificaran": [
@@ -91163,6 +91235,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-35",
       "Artículo 35. Transportes regulares temporales."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-106",
+      "Artículo 106. Ejercicio de funciones públicas necesaria"
     ]
   ],
   "cumpliria": [
@@ -92485,6 +92563,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-17",
       "Artículo 17. Adopción de medidas cautelares en supuesto"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-13",
+      "Artículo 13. Revisión y modificación."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-37",
+      "Artículo 37. Zonas de protección acústica especial."
     ]
   ],
   "cubriera": [
@@ -93251,6 +93341,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Flexibilidad y conexiones del sistema."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-14",
+      "Artículo 14. Educación infantil, primaria y secundaria "
     ]
   ],
   "cuidar": [
@@ -94959,6 +95055,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-121",
       "Artículo 121. Inscripción."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-103",
+      "Artículo 103. Información a los socios sobre la fusión."
     ]
   ],
   "cuantificandolos": [
@@ -97293,6 +97395,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
     ]
   ],
   "cuadernos": [
@@ -99387,6 +99495,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento para la creación por segrega"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-48",
+      "Artículo 48. Estructura."
     ]
   ],
   "cumplian": [
@@ -101483,6 +101597,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-15",
       "Artículo 15. Daños en sedes de partidos políticos, sind"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la libertad ideológica, religios"
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-11",
+      "Artículo 11. Daños en las sedes de los partidos polític"
     ]
   ],
   "cumplidamente": [
@@ -102971,6 +103097,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-32",
       "Artículo 32. Vacantes."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-61",
+      "Artículo 61. Duración, cese y vacantes."
     ]
   ],
   "cubre": [
@@ -104321,6 +104453,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios programáticos de organización y "
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "cultiven": [
@@ -104395,6 +104533,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-36",
       "Artículo 36. Modificación de la Ley 15/2006, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-14",
+      "Artículo 14. Explotaciones de acuicultura."
     ]
   ],
   "cuartel": [
@@ -106431,6 +106575,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
     ]
   ],
   "curvas": [
@@ -107125,6 +107275,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Servicio a la sociedad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-36",
+      "Artículo 36. La educación en valores."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-89",
+      "Artículo 89. Otras enseñanzas de idiomas."
     ]
   ],
   "cuidando": [
@@ -107469,6 +107631,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-37",
       "Artículo 37. Protección de los derechos de las personas"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho de audiencia."
     ]
   ],
   "cuantificado": [
@@ -109083,6 +109251,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-50",
       "Artículo 50. Tipo de gravamen y cuota."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-5",
+      "Artículo 5. Ley 18/2003, de 29 de diciembre, por la que"
     ]
   ],
   "cup": [
@@ -109675,6 +109849,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-63",
       "Artículo 63. Posadas."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-20",
+      "Artículo 20. Solicitud de calificación como integral."
     ]
   ],
   "cumplirla": [
@@ -110263,6 +110443,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title8",
+      "art-48",
+      "Artículo 48. Documentación para la autorización de las "
     ]
   ],
   "cunetas": [
@@ -113683,6 +113869,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-9",
+      "Artículo 9. Declaraciones responsables."
     ]
   ],
   "curativos": [
@@ -117475,6 +117667,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-185",
       "Artículo 185. Modificación del artículo 110 de la Ley 2"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "curiosidad": [
@@ -118339,6 +118537,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-37",
       "Artículo 37. Modificación de la ley 6/2004, de 28 de di"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos de las mujeres que viven en el me"
     ]
   ],
   "cuidarla": [
@@ -119893,6 +120097,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-24",
       "Artículo 24. Extinción del derecho a la prestación."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title5",
+      "art-26",
+      "Artículo 26. Servicios de ayuda a domicilio, teleasiste"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title2",
+      "art-19",
+      "Artículo 19. Prestaciones esenciales."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title6",
+      "art-52",
+      "Artículo 52. Principios de actuación de los profesional"
     ]
   ],
   "cundo": [
@@ -122259,6 +122481,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-41",
       "Artículo 41. Declaración oficial de enfermedad."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quater",
+      "Artículo 49 quater. Adopción de medidas preventivas en "
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-41",
+      "Artículo 41. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-48",
+      "Artículo 48. Intervención sobre las personas."
     ]
   ],
   "cultivando": [
@@ -123269,6 +123515,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Formalización y efectos de los acuerdos de "
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
     ]
   ],
   "cuartil": [
@@ -125673,6 +125925,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "cud": [
@@ -127171,6 +127429,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-46",
       "Artículo 46. Ejercicio del derecho de recuperación."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title8",
+      "art-48",
+      "Artículo 48. Documentación para la autorización de las "
     ]
   ],
   "cultivan": [
@@ -127601,6 +127865,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title18",
       "art-450",
       "Artículo 450."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-25",
+      "Artículo 25. Socio colaborador."
     ]
   ],
   "cultive": [
@@ -128045,6 +128315,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-27",
       "Artículo 27. Creación del Consejo Valenciano de Respons"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación del Consejo Autonómico para el fo"
     ]
   ],
   "cultivandose": [
@@ -129075,6 +129351,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "cuchilla": [
@@ -129505,6 +129787,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de los Jefes de Servicios Asisten"
     ]
   ],
   "culmine": [
@@ -129785,6 +130073,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-93",
       "Artículo 93. Actuaciones posteriores a la ejecución de "
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "cuidada": [
@@ -131337,6 +131631,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "curaduria": [
@@ -132057,6 +132357,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
     ]
   ],
   "culminadas": [
@@ -132223,6 +132529,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-22",
       "Artículo 22. Coordinación entre los ámbitos educativo, "
+    ],
+    [
+      "BOE-A-2011-402",
+      "title2",
+      "art-19",
+      "Artículo 19. Prestaciones esenciales."
     ]
   ],
   "cubillas": [

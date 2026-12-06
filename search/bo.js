@@ -10131,6 +10131,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-34",
       "Artículo 34. Medios de caza."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "botanica": [
@@ -13619,6 +13625,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-105",
       "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "bombones": [
@@ -15519,6 +15531,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-41",
+      "Artículo 41. Autorizaciones."
     ]
   ],
   "bombas": [
@@ -17811,6 +17841,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-95",
       "Artículo 95. Prevención de riesgos geológicos, meteorol"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades turísticas complementarias y c"
     ]
   ],
   "bolsos": [
@@ -20423,6 +20459,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos para el suministro de alimentos"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "botulismo": [
@@ -20859,6 +20901,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "bonificarse": [
@@ -21083,6 +21131,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-37",
       "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "bombeadas": [
@@ -24985,6 +25039,72 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-9",
       "Artículo 9. Ayudas de acción social."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-105",
+      "Artículo 105. Consultas previas a las administraciones "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-107",
+      "Artículo 107. Información pública, informes sectoriales"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-109",
+      "Artículo 109. Aprobación del plan o programa sometido a"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-110",
+      "Artículo 110. Vigencia, prórroga y modificación de la d"
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-5",
+      "Artículo 5. Del objeto y contenido del «Boletín Oficial"
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-6",
+      "Artículo 6. De la publicación del BORM."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantía de autenticidad."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso al BORM."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-9",
+      "Artículo 9. De la inserción de disposiciones y actos o "
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title3",
+      "art-18",
+      "Artículo 18. Régimen jurídico de sus actos."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos económicos."
     ]
   ],
   "boligrafos": [

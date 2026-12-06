@@ -5931,6 +5931,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-27",
       "Artículo 27. Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la asistencia sanitaria de calid"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-14",
+      "Artículo 14. Comité Ético de Investigación de Extremadu"
     ]
   ],
   "etnologico": [
@@ -9853,6 +9865,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-9",
       "Artículo 9. Paz, libertad y convivencia."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-41",
+      "Artículo 41. Responsabilidades del Sistema Público de S"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-39",
+      "Artículo 39. Mujeres inmigrantes y pertenecientes a min"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-19",
+      "Artículo 19. Colectivos específicos."
     ]
   ],
   "etilico": [
@@ -10607,6 +10637,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones de los museos y colecc"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-35",
+      "Artículo 35. Clasificación y categorías."
     ]
   ],
   "etias": [
@@ -11951,6 +11987,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-22",
+      "Artículo 22. La Administración pública consumidora."
     ]
   ],
   "etnica": [
@@ -12193,6 +12241,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-65",
       "Artículo 65. Cultura."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "etnicidad": [
@@ -12653,6 +12707,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-68",
       "Artículo 68. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-86",
+      "Artículo 86. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "etanol": [
@@ -13621,6 +13687,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-22",
       "Artículo 22. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios Generales de la Ley Foral."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "etnicos": [
@@ -13999,6 +14083,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-8",
       "Artículo 8. Cambio de uso forestal y modificaciones de "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Formato de la documentación de los plan"
     ]
   ],
   "ett": [

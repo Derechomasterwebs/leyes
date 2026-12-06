@@ -7409,6 +7409,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras agrupaciones o asociaciones empresar"
     ]
   ],
   "aislarse": [

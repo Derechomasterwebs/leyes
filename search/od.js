@@ -2010,5 +2010,13 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "art-42",
       "Artículo 42. Obligaciones."
     ]
+  ],
+  "oda": [
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-43",
+      "Artículo 43. Competencias de la asamblea."
+    ]
   ]
 };

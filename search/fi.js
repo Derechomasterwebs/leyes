@@ -41257,6 +41257,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2011-2908",
+      "title1",
+      "art-5",
+      "Artículo 5. Ampliación de plazos concesionales."
     ]
   ],
   "firmeza": [
@@ -53261,6 +53267,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-36",
       "Artículo 36. Fomento de la iniciativa social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-52",
+      "Artículo 52. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-14",
+      "Artículo 14. Actas de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido."
     ]
   ],
   "fijo": [
@@ -62653,6 +62677,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Duración de funciones."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-16",
+      "Artículo 16. Duración del mandato."
     ]
   ],
   "fijando": [
@@ -64073,6 +64103,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-14",
       "Artículo 14. Gestión presupuestaria."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-52",
+      "Artículo 52. Acta de la asamblea."
     ]
   ],
   "ficheros": [
@@ -66581,6 +66617,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-53",
       "Artículo 53. Reuniones del Consejo."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-6",
+      "Artículo 6. Verificación de la responsabilidad social."
     ]
   ],
   "financieramente": [
@@ -66961,6 +67003,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-59",
       "Artículo 59. Anteproyectos."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-54",
+      "Artículo 54. Medidas de actuación."
     ]
   ],
   "firmante": [
@@ -67767,6 +67815,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-133",
       "Artículo 133. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-157",
+      "Artículo 157. Otras modalidades de colaboración económi"
     ]
   ],
   "fiscalizacion": [
@@ -70849,6 +70903,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-53",
+      "Artículo 53. Negativa a recibir un tratamiento sanitari"
     ]
   ],
   "fiscalizador": [
@@ -71755,6 +71815,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-17",
       "Artículo 17. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios Generales de la Ley Foral."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la libertad ideológica, religios"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de la Ley."
     ]
   ],
   "fiscalidad": [
@@ -72213,6 +72291,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-46",
       "Artículo 46. Fiscalidad."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title7",
+      "art-118",
+      "Artículo 118. Fiscalidad ambiental."
     ]
   ],
   "figuras": [
@@ -78447,6 +78531,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-61",
       "Artículo 61. Documentación adjunta."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-65",
+      "Artículo 65. Procedimiento ordinario."
     ]
   ],
   "fiabilidad": [
@@ -82611,6 +82701,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-59",
       "Artículo 59. Calidad turística."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
     ]
   ],
   "figuraban": [
@@ -82703,6 +82799,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-89",
       "Artículo 89. Forma de incorporación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-75",
+      "Artículo 75. Modificación del capital social."
     ]
   ],
   "filpe": [
@@ -84133,6 +84235,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-53",
       "Artículo 53. Reuniones del Consejo."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-52",
+      "Artículo 52. Venta ocasional."
     ]
   ],
   "fisicamente": [
@@ -86089,6 +86197,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-60",
       "Artículo 60. Órganos competentes para el arrendamiento "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-47",
+      "Artículo 47. Lugar de celebración."
     ]
   ],
   "filial": [
@@ -87385,6 +87499,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-74",
       "Artículo 74. Devengo."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title8",
+      "art-48",
+      "Artículo 48. Documentación para la autorización de las "
     ]
   ],
   "fianza": [
@@ -90289,6 +90409,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-34",
       "Artículo 34. El pleno."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "ficcion": [
@@ -90501,6 +90627,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-29",
+      "Artículo 29. Contrato programa."
     ]
   ],
   "fitosanitario": [
@@ -93495,6 +93627,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-81",
       "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-15",
+      "Artículo 15. Participación, conocimiento, implicación y"
     ]
   ],
   "fijandose": [
@@ -97069,6 +97207,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Medidas específicas de reducción de trabas "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-62",
+      "Artículo 62. Deberes de diligencia, lealtad y secreto."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-18",
+      "Artículo 18. Estatuto personal."
     ]
   ],
   "ficticios": [
@@ -100921,6 +101071,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-92",
       "Artículo 92. Otros ingresos."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title5",
+      "art-46",
+      "Artículo 46. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title5",
+      "art-47",
+      "Artículo 47. Financiación de la Red nacional de emancip"
     ]
   ],
   "finalizando": [
@@ -101869,6 +102031,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-19",
       "Artículo 19. Contenido de los informes de fiscalización"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-34",
+      "Artículo 34. Contabilidad y auditoría."
     ]
   ],
   "filtro": [
@@ -105825,6 +105993,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-12",
       "Artículo 12. Límite del gasto no financiero."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "fisionables": [
@@ -106029,6 +106203,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-24",
       "Artículo 24. Marco Europeo para las Categorías de Inves"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title5",
+      "art-12",
+      "Artículo 12. Sistema de formación, investigación e inno"
     ]
   ],
   "fine": [
@@ -113005,6 +113185,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
     ]
   ],
   "fiscalizada": [
@@ -113081,6 +113267,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-96",
       "Artículo 96. Funciones de los liquidadores."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-115",
+      "Artículo 115. Intervención de la liquidación."
     ]
   ],
   "fila": [
@@ -116971,6 +117163,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligaciones de las personas usuarias de l"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title1",
+      "art-12",
+      "Artículo 12. De las obligaciones de las personas en rel"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title7",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "fitoplancton": [
@@ -118401,6 +118605,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-51",
       "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-22",
+      "Artículo 22. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "filmados": [
@@ -118441,6 +118651,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-30",
       "Artículo 30. Inclusión en las estrategias."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-46",
+      "Artículo 46. Salud y Género."
     ]
   ],
   "finada": [
@@ -118611,6 +118827,38 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ]
+  ],
+  "firmasen": [
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-44",
+      "Artículo 44. Clases de asambleas."
+    ]
+  ],
+  "filtra": [
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "fidelizando": [
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-52",
+      "Artículo 52. Proyección nacional e internacional del Si"
+    ]
+  ],
+  "filologicos": [
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-15",
+      "Artículo 15. Universidades."
     ]
   ]
 };

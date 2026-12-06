@@ -4069,6 +4069,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-8",
       "Artículo 8. Estadísticas no incluidas en los Planes y P"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-100",
+      "Artículo 100. Objetivos y finalidad."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-159",
+      "Artículo 159. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title4",
+      "art-44",
+      "Artículo 44. Acuerdos de colaboración y cauces de coord"
     ]
   ],
   "duplicidades": [
@@ -6519,6 +6537,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-65",
       "Artículo 65. Ejercicio."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-77",
+      "Artículo 77. Servicio de acogimiento residencial."
     ]
   ],
   "duradero": [
@@ -9455,6 +9479,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-21",
       "Artículo 21. Prevención en el ámbito de los medios de c"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-13",
+      "Artículo 13. Prohibiciones generales."
     ]
   ],
   "dueno": [
@@ -12671,6 +12701,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de la Ley 5/2011, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-17",
+      "Artículo 17. Ingreso y promoción en los cuerpos de la f"
     ]
   ],
   "duplicadas": [
@@ -14665,6 +14701,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis. Inmuebles vacantes y sin dueño conocid"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-55",
+      "Artículo 55. Utilización de perros y de otros medios au"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-91",
+      "Artículo 91. Decomiso."
     ]
   ],
   "duplicaran": [
@@ -16181,6 +16229,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-67",
       "Artículo 67. Ecodiseño y requisitos aplicables a la con"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "duales": [
@@ -16765,6 +16819,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-5",
+      "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
     ]
   ],
   "duros": [
@@ -16957,6 +17017,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-7",
+      "Artículo 7. Impuesto sobre las Bolsas de Plástico de un"
     ]
   ],
   "dulces": [
@@ -17683,6 +17749,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-41-quater",
       "Artículo 41 quater. Régimen de personal de los Servicio"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title4",
+      "art-22",
+      "Artículo 22. Provisión de los órganos de dirección de l"
     ]
   ],
   "dudan": [
@@ -18381,6 +18453,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-67",
       "Artículo 67. Trámites especiales para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-3",
+      "Artículo 3. Principio in dubio pro apertura o favor lib"
     ]
   ],
   "ductilidad": [
@@ -18785,6 +18863,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "durables": [

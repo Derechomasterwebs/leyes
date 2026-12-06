@@ -11223,6 +11223,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title2",
+      "art-3",
+      "Artículo 3. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title4",
+      "art-9",
+      "Artículo 9. Requisitos para ejercer la actividad."
     ]
   ],
   "equipamiento": [
@@ -16017,6 +16029,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-82",
       "Artículo 82. Infraestructuras para actividades producti"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 8/1997, de 23 de dic"
     ]
   ],
   "equivalent": [
@@ -16965,6 +16983,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-104",
       "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title5",
+      "art-18",
+      "Artículo 18. Certificados y equivalencias."
     ]
   ],
   "equiparable": [
@@ -18519,6 +18543,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-14",
       "Artículo 14. Directrices para la corrección del déficit"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-54",
+      "Artículo 54. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos del Plan de Carreteras."
     ]
   ],
   "equitativos": [
@@ -18707,6 +18743,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-46",
       "Artículo 46. Financiación de la capitalidad."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title4",
+      "art-26",
+      "Artículo 26. Concesión."
     ]
   ],
   "equiparara": [
@@ -19371,6 +19413,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-16",
       "Artículo 16. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2011-2213",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen del personal."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-28",
+      "Artículo 28. Cazadores participantes en la Oferta Públi"
     ]
   ],
   "equiparadas": [
@@ -21293,6 +21347,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-5",
+      "Artículo 5. Denominación."
     ]
   ],
   "equivoco": [
@@ -22045,6 +22105,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-11",
       "Artículo 11. Escenario presupuestario plurianual."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección de las especies cinegéticas."
     ]
   ],
   "equivalga": [
@@ -23271,6 +23337,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-13",
       "Artículo 13. Composición."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quater",
+      "Artículo 49 quater. Adopción de medidas preventivas en "
     ]
   ],
   "equidos": [
@@ -26239,6 +26311,22 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones higiénico-sanitarias."
+    ]
+  ],
+  "equilibrador": [
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación funcional: la red regional de"
+    ]
+  ],
+  "equilibradora": [
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación funcional: la red regional de"
     ]
   ]
 };

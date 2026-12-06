@@ -5753,6 +5753,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-57",
       "Artículo 57. Participación económica de las personas us"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-51",
+      "Artículo 51. Apoyo económico por otras Administraciones"
     ]
   ],
   "beneficioso": [
@@ -5995,6 +6001,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-63",
       "Artículo 63. Promoción de la tutela ordinaria."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-37",
+      "Artículo 37. Criterios generales para la aplicación de "
     ]
   ],
   "bellas": [
@@ -12451,6 +12463,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-7",
       "Artículo 7. Transferencias de derechos de replantación."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-156",
+      "Artículo 156. Reglas comunes para la clasificación de i"
     ]
   ],
   "beneficencia": [
@@ -13175,6 +13193,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-70",
       "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicio turístico de restauración."
     ]
   ],
   "belico": [
@@ -13363,6 +13387,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-27",
       "Artículo 27. Planes especiales."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title6",
+      "art-95",
+      "Artículo 95. Programas de estancias temporales."
     ]
   ],
   "beneficia": [
@@ -15483,6 +15513,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Autorizaciones."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
     ]
   ],
   "beca": [
@@ -17559,6 +17595,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-27",
       "Artículo 27. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-84",
+      "Artículo 84. Clases de infracciones y de sanciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-61",
+      "Artículo 61. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-59",
+      "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "beneficiosas": [
@@ -18649,6 +18715,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-40",
       "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho a la protección de la salud."
     ]
   ],
   "betillas": [
@@ -20261,6 +20333,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "beneficiarlos": [
@@ -21853,6 +21931,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-57",
       "Artículo 57. Fomento de las mancomunidades."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-51",
+      "Artículo 51. Apoyo económico por otras Administraciones"
     ]
   ],
   "beneficiocoste": [

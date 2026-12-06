@@ -16467,6 +16467,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-97",
       "Artículo 97. Políticas de apoyo."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-5",
+      "Artículo 5. Del objeto y contenido del «Boletín Oficial"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Director de Salud Mental."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title4",
+      "art-19",
+      "Artículo 19. De los actos administrativos."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title4",
+      "art-22",
+      "Artículo 22. De los recursos y reclamaciones previas."
     ]
   ],
   "emanadas": [
@@ -19149,6 +19173,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-21",
       "Artículo 21. Centro de Coordinación Operativa de La Rio"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "empleados": [
@@ -28887,6 +28917,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-95",
       "Artículo 95. Prevención de riesgos geológicos, meteorol"
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-10",
+      "Artículo 10. Lenguas."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title4",
+      "art-35",
+      "Artículo 35. Sistema unificado de información."
     ]
   ],
   "embutida": [
@@ -29467,6 +29509,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-13",
       "Artículo 13. Fines y funciones."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones."
     ]
   ],
   "empleen": [
@@ -31843,6 +31891,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-64",
       "Artículo 64. Un modelo de turismo sostenible (B)."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title8",
+      "art-122",
+      "Artículo 122. Sistemas de gestión y auditorías ambienta"
     ]
   ],
   "emitidas": [
@@ -35597,6 +35651,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-24",
       "Artículo 24. Funciones propias."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-31",
+      "Artículo 31. Conservación."
     ]
   ],
   "empleara": [
@@ -43267,6 +43327,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-60",
       "Artículo 60. Embarazo, maternidad y paternidad."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title1",
+      "art-3",
+      "Artículo 3. Prioridad de la protección."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-43",
+      "Artículo 43. Embarazo, maternidad, paternidad."
     ]
   ],
   "embriaguez": [
@@ -56387,6 +56459,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-25",
       "Artículo 25. Dictámenes."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-19",
+      "Artículo 19. Medios de radiodifusión y televisión."
     ]
   ],
   "embargables": [
@@ -61409,6 +61487,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title4",
+      "art-20",
+      "Artículo 20. De la revocación de actos nulos."
     ]
   ],
   "empleadora": [
@@ -61795,6 +61879,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-20",
+      "Artículo 20. Obligaciones de la Administración pública."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-24",
+      "Artículo 24. La Administración pública empleadora."
     ]
   ],
   "empatado": [
@@ -63013,6 +63115,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Fondos museísticos, bibliográficos, archiví"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-162",
+      "Artículo 162. Descalificación de la cooperativa."
     ]
   ],
   "emano": [
@@ -63967,6 +64075,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-38",
       "Artículo 38. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-62",
+      "Artículo 62. Concepto y competencias."
     ]
   ],
   "emprestitos": [
@@ -64137,6 +64257,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-67",
       "Artículo 67. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title7",
+      "art-22",
+      "Artículo 22. Régimen económico."
     ]
   ],
   "embarcar": [
@@ -67227,6 +67353,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-43",
       "Artículo 43. Comunicación de cambios no sustanciales y "
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-18",
+      "Artículo 18. Responsabilidad, diálogo y cooperación."
     ]
   ],
   "empresarias": [
@@ -68929,6 +69061,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Derechos de las personas menores de edad."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-51",
+      "Artículo 51. Otorgamiento del consentimiento por repres"
     ]
   ],
   "empadronamiento": [
@@ -70013,6 +70151,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-3",
+      "Artículo 3 Ámbito de aplicación."
     ]
   ],
   "empadronados": [
@@ -70225,6 +70369,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "emanar": [
@@ -71263,6 +71413,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-17",
       "Artículo 17. Funciones del mediador familiar."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-31",
+      "Artículo 31. Igualdad de trato y de oportunidades en la"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio inspirador básico."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-40",
+      "Artículo 40. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-77",
+      "Artículo 77. Servicio de acogimiento residencial."
     ]
   ],
   "emblemas": [
@@ -74183,6 +74357,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-53",
       "Artículo 53. Aparatos de flotación."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-33",
+      "Artículo 33. Disminución crítica de aguas y vaciados."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "embalsada": [
@@ -74233,6 +74419,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-47",
       "Artículo 47. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title8",
+      "art-47",
+      "Artículo 47. Autorización de las explotaciones de acuic"
     ]
   ],
   "embargar": [
@@ -75117,6 +75309,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-10",
       "Artículo 10. Convenios de colaboración y subvenciones."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title1",
+      "art-2",
+      "Artículo 2. Asistencia y asesoramiento."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-4",
+      "Artículo 4. Protección de las menores gestantes."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de prestación de servicios."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-7",
+      "Artículo 7. Información obligatoria."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de apoyo a la mujer embarazad"
     ]
   ],
   "empadronado": [
@@ -77923,6 +78151,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-6",
       "Artículo 6. Capacidad."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-48",
+      "Artículo 48. Libertad de decisión del paciente."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-10",
+      "Artículo 10. El titular del derecho a la información as"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-20",
+      "Artículo 20. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-29",
+      "Artículo 29. Acceso por el paciente."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-54",
+      "Artículo 54. Personas responsables."
     ]
   ],
   "emplazando": [
@@ -80345,6 +80603,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-28",
       "Artículo 28. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-37",
+      "Artículo 37. Tipicidad y prescripción."
     ]
   ],
   "embarazos": [
@@ -80539,6 +80803,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-61",
       "Artículo 61. Políticas de salud."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-31",
+      "Artículo 31. Igualdad de trato y de oportunidades en la"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-46",
+      "Artículo 46. Salud y Género."
     ]
   ],
   "emigracion": [
@@ -82041,6 +82317,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-51",
+      "Artículo 51. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-20",
+      "Artículo 20. Otorgamiento del consentimiento por repres"
     ]
   ],
   "empatica": [
@@ -82243,6 +82531,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-30",
       "Artículo 30. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-141",
+      "Artículo 141. Cese de actividades no legalizables."
     ]
   ],
   "empresariado": [
@@ -82407,6 +82701,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-42",
       "Artículo 42. Igualdad en el trabajo."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title6",
+      "art-63",
+      "Artículo 63. La interlocución entre las administracione"
     ]
   ],
   "emancipado": [
@@ -85469,6 +85769,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-24",
       "Artículo 24. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-153",
+      "Artículo 153. Principios y objetivos de la formación pe"
     ]
   ],
   "embaladas": [
@@ -86179,6 +86485,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. La prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto social."
     ]
   ],
   "embriotoxicidad": [
@@ -87213,6 +87525,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones y convenios."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de atención a la infancia y la "
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title6",
+      "art-93",
+      "Artículo 93. Concepto."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title6",
+      "art-94",
+      "Artículo 94. Programas de cooperación al desarrollo."
     ]
   ],
   "emporda": [
@@ -88109,6 +88445,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-8",
       "Artículo 8. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-54",
+      "Artículo 54. Voluntades anticipadas."
     ]
   ],
   "embragarlo": [
@@ -88257,6 +88599,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-36",
       "Artículo 36. Consejería competente en materia de partic"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-170",
+      "Artículo 170. Evaluación de los centros docentes."
     ]
   ],
   "emir": [
@@ -90257,6 +90605,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-31",
       "Artículo 31. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "emakunde": [
@@ -90455,6 +90809,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-106-bis",
       "Artículo 106 bis. Infracciones y régimen sancionador po"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a la educación."
     ]
   ],
   "ematen": [
@@ -90571,6 +90931,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "emulsibilidad": [

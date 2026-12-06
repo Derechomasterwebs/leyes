@@ -5881,6 +5881,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-34",
       "Artículo 34. Potestad autoorganizatoria de la Xunta de "
+    ],
+    [
+      "BOE-A-2011-1648",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de productos farmacéuticos de la C"
     ]
   ],
   "movimientos": [
@@ -12129,6 +12135,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-69",
       "Artículo 69. Convenios para la gestión de servicios inc"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title9",
+      "art-95",
+      "Artículo 95. Convenios para la gestión de las prestacio"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-4",
+      "Artículo 4. Ley 10/2002, de 21 de diciembre, por la que"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos del alumnado."
     ]
   ],
   "motivo": [
@@ -33563,6 +33587,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-77",
+      "Artículo 77. Participaciones obligatorias."
     ]
   ],
   "motivaran": [
@@ -37325,6 +37355,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. El presidente o la presidenta."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-22",
+      "Artículo 22. Funciones institucionales y de representac"
     ]
   ],
   "motivar": [
@@ -45831,6 +45867,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-37",
       "Artículo 37. Guías de Turismo."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del Plan de Carreteras."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-50",
+      "Artículo 50. Concepto."
     ]
   ],
   "montana": [
@@ -48327,6 +48375,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencia del Gobierno de Canarias y prin"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
     ]
   ],
   "moral": [
@@ -52827,6 +52881,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos."
     ]
   ],
   "mobiliarios": [
@@ -53585,6 +53645,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-107",
       "Artículo 107. Competencias, estructura y organización."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-83",
+      "Artículo 83. Modalidades de financiación no integrantes"
     ]
   ],
   "motivados": [
@@ -57301,6 +57373,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-62",
       "Artículo 62. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-49",
+      "Artículo 49. Prevención de la discriminación por razón "
     ]
   ],
   "montadas": [
@@ -59535,6 +59613,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-70",
       "Artículo 70. Funciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-sexies",
+      "Artículo 49 sexies. Cooperación y colaboración administ"
     ]
   ],
   "monte": [
@@ -69347,6 +69431,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la denominación y de los f"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-50",
+      "Artículo 50. Respuesta a la diversidad."
     ]
   ],
   "motivaciones": [
@@ -69667,6 +69757,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-77",
       "Artículo 77. Valoración de la idoneidad para adoptar."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-121",
+      "Artículo 121. Las necesidades educativas del alumnado."
     ]
   ],
   "mojones": [
@@ -78199,6 +78295,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-13",
+      "Artículo 13. Asamblea de aprobación provisional de los "
     ]
   ],
   "modificaran": [
@@ -78549,6 +78651,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Fondos museísticos, bibliográficos, archiví"
+    ],
+    [
+      "BOE-A-2011-2908",
+      "title1",
+      "art-4",
+      "Artículo 4. Contratos/Programa."
     ]
   ],
   "mostrasen": [
@@ -79375,6 +79483,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title11",
       "art-89",
       "Artículo 89. Responsabilidad subsidiaria de los titular"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-26",
+      "Artículo 26. Zonas de Seguridad."
     ]
   ],
   "molestias": [
@@ -82677,6 +82797,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-26",
       "Artículo 26. Medidas de sensibilización."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title5",
+      "art-60",
+      "Artículo 60. Informes y monografías sobre igualdad de g"
     ]
   ],
   "modulares": [
@@ -83251,6 +83377,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-53",
       "Artículo 53. Principios registrales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-19",
+      "Artículo 19. Eficacia."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-65",
+      "Artículo 65. Apoderamientos generales. Gerentes y Direc"
     ]
   ],
   "modernas": [
@@ -85227,6 +85365,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-17",
       "Artículo 17. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-122",
+      "Artículo 122. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios Generales de la Ley Foral."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la libertad ideológica, religios"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de la Ley."
     ]
   ],
   "modifico": [
@@ -86381,6 +86543,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del artículo 20 de la Ley 9/19"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "modificandolas": [
@@ -87153,6 +87327,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title5",
+      "art-60",
+      "Artículo 60. Informes y monografías sobre igualdad de g"
     ]
   ],
   "moruha": [
@@ -88665,6 +88845,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-21",
       "Artículo 21. Zona de servicios generales."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "motonave": [
@@ -90509,6 +90695,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-39",
       "Artículo 39. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-39",
+      "Artículo 39. Actuaciones de intervención en relación a "
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación e inspección sanitaria."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias de las corporaciones locales."
     ]
   ],
   "moderado": [
@@ -90945,6 +91149,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-146",
       "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "molesta": [
@@ -91733,6 +91943,90 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-29",
       "Artículo 29. Protección sanitaria."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto de desprotección moderada."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-54",
+      "Artículo 54. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-55",
+      "Artículo 55. Intervención de los Servicios Sociales de "
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-56",
+      "Artículo 56. Cartera de servicios para situaciones de d"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-57",
+      "Artículo 57. Servicio de intervención familiar."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-58",
+      "Artículo 58. Servicio de centro de día."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-64",
+      "Artículo 64. Intervención de los Servicios Sociales de "
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-65",
+      "Artículo 65. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-66",
+      "Artículo 66. Procedimiento de urgencia."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-84",
+      "Artículo 84. Prestación económica en el marco del siste"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title8",
+      "art-102",
+      "Artículo 102. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-11",
+      "Artículo 11. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantías."
     ]
   ],
   "monitorizada": [
@@ -91877,6 +92171,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Plan Territorial de Protección Civil de La"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-18",
+      "Artículo 18. Financiación de carreteras a explotar en r"
     ]
   ],
   "momentaneas": [
@@ -91973,6 +92273,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-15",
       "Artículo 15. Lugares en los que se restringe el consumo"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-16",
+      "Artículo 16. Tipología de equipamientos comerciales."
     ]
   ],
   "motorizado": [
@@ -93090,6 +93396,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2015-4104",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2011-404",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -95087,6 +95399,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "mortuorias": [
@@ -95331,6 +95655,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Transformación de la sociedad mercantil est"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-71",
+      "Artículo 71. Comisión o comité de recursos."
     ]
   ],
   "motivarla": [
@@ -96757,6 +97087,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-6",
+      "Artículo 6. Instalaciones de servicios en las carretera"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
     ]
   ],
   "motocarros": [
@@ -97843,6 +98185,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-31",
       "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del Plan de Carreteras."
     ]
   ],
   "mop": [
@@ -99081,6 +99429,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-45",
       "Artículo 45. Modificación de puntos de alta siniestrali"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-33",
+      "Artículo 33. Disminución crítica de aguas y vaciados."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "mobile": [
@@ -99931,6 +100297,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
     ]
   ],
   "morsas": [
@@ -100653,6 +101025,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-60",
       "Artículo 60. Servicios básicos y complementarios."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title7",
+      "art-19",
+      "Artículo 19. Competencias."
     ]
   ],
   "motoras": [
@@ -101383,6 +101761,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-48",
+      "Artículo 48. El cazador y el personal auxiliar."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-53",
+      "Artículo 53. Permisos de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-59",
+      "Artículo 59. Acciones cinegéticas que requieren comunic"
     ]
   ],
   "monteria": [
@@ -101445,6 +101847,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-52",
       "Artículo 52. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "mostrarlos": [
@@ -101731,6 +102145,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title7",
+      "art-75",
+      "Artículo 75. Agentes de la autoridad de la Consejería c"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title9",
+      "art-53",
+      "Artículo 53. Vigilancia en la actividad de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "motivantes": [
@@ -102565,6 +103003,62 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ]
+  ],
+  "monetica": [
+    [
+      "BOE-A-2011-2908",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para el establecimiento de las co"
+    ]
+  ],
+  "motivarles": [
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de apoyo a la mujer embarazad"
+    ]
+  ],
+  "monitoraje": [
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
+    ]
+  ],
+  "motel": [
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
+    ]
+  ],
+  "monocromatica": [
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "monocromaticas": [
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "monocromaticos": [
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ]
 };

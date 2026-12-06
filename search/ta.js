@@ -7193,6 +7193,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-29",
       "Artículo 29. Responsables."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-43",
+      "Artículo 43. Destinatarios del derecho a la información"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-10",
+      "Artículo 10. El titular del derecho a la información as"
     ]
   ],
   "tareas": [
@@ -12277,6 +12289,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos del profesorado."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title4",
+      "art-54",
+      "Artículo 54. Prevención del acoso sexual y del acoso po"
+    ],
+    [
+      "BOE-A-2010-20015",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos del personal docente."
     ]
   ],
   "tasacion": [
@@ -16011,6 +16035,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-48",
       "Artículo 48. Tarifas."
+    ],
+    [
+      "BOE-A-2011-2908",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para el establecimiento de las co"
     ]
   ],
   "tardar": [
@@ -33841,6 +33871,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "talar": [
@@ -34141,6 +34183,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-80",
       "Artículo 80. Bares."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "tardiamente": [
@@ -34191,6 +34239,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-28",
       "Artículo 28. Alumnado de incorporación tardía al sistem"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-14",
+      "Artículo 14. Educación infantil, primaria y secundaria "
     ]
   ],
   "tantum": [
@@ -36971,6 +37025,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-31",
+      "Artículo 31. Talla mínima de peces."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "tallas": [
@@ -37087,6 +37153,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-12",
+      "Artículo 12. Tramos de pesca sin muerte."
     ]
   ],
   "tacos": [
@@ -41185,6 +41257,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-46",
       "Artículo 46. Taxidermia."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-65",
+      "Artículo 65. Comercialización y transporte de piezas de"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-67",
+      "Artículo 67. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-84",
+      "Artículo 84. Clases de infracciones y de sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-87",
+      "Artículo 87. Infracciones muy graves y sus sanciones."
     ]
   ],
   "taquigrafia": [
@@ -42807,6 +42909,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-14",
       "Artículo 14. Distribución."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "tapada": [
@@ -43517,6 +43625,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-68",
       "Artículo 68. Libro de registro de actividades en taller"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-67",
+      "Artículo 67. Talleres de taxidermia."
     ]
   ],
   "taculos": [

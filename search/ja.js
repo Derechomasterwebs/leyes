@@ -2607,6 +2607,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura de la Dirección de Salud Mental."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "jable": [
@@ -3375,6 +3387,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-27",
       "Artículo 27. Modificación del título XII del texto refu"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-22",
+      "Artículo 22. Cotos Privados de Caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "jamas": [

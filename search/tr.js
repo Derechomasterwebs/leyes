@@ -8709,6 +8709,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-22",
       "Artículo 22. Infraestructuras ferroviarias. Integración"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-10",
+      "Artículo 10. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-41",
+      "Artículo 41. Clasificación."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-91",
+      "Artículo 91. Decomiso."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title2",
+      "art-7",
+      "Artículo 7. Adquisición y pérdida de la condición de mi"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-63",
+      "Artículo 63. Devolución y destrucción de las artes y me"
     ]
   ],
   "tramos": [
@@ -47505,6 +47535,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-19",
       "Artículo 19. Procedimiento básico de intervención."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "tratamiento": [
@@ -53125,6 +53161,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "trimestralmente": [
@@ -57709,6 +57751,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-31",
+      "Artículo 31. Transmisión de la condición de socio."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quinquies",
+      "Artículo 49 quinquies. Protección de la salud pública a"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-6",
+      "Artículo 6. Intervenciones públicas sobre personas."
     ]
   ],
   "transmisibles": [
@@ -65201,6 +65273,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-35",
       "Artículo 35. Criterios comunes de evaluación de actuaci"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quinquies",
+      "Artículo 49 quinquies. Protección de la salud pública a"
     ]
   ],
   "transmitir": [
@@ -69251,6 +69329,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-42",
       "Artículo 42. Red de Agrupaciones de Voluntariado de Pro"
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title6",
+      "art-18",
+      "Artículo 18. Órganos de inspección."
     ]
   ],
   "trimestre": [
@@ -73603,6 +73687,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-109",
+      "Artículo 109. Escisión."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-72",
+      "Artículo 72. Competencias de las entidades locales meno"
     ]
   ],
   "trasladen": [
@@ -74073,6 +74169,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-45",
       "Artículo 45. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
     ]
   ],
   "tradicion": [
@@ -74867,6 +74969,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-67",
+      "Artículo 67. Declaraciones de interés turístico de Cast"
     ]
   ],
   "transitar": [
@@ -76829,6 +76943,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Cuantificación del coste de la delegación."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title11",
+      "art-115",
+      "Artículo 115. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-24",
+      "Artículo 24. Centros de emergencia."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos y prescripción de las sanciones."
     ]
   ],
   "transmisiones": [
@@ -80757,6 +80889,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-160",
+      "Artículo 160. Infracciones administrativas."
     ]
   ],
   "trabajan": [
@@ -82333,6 +82471,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-138",
       "Artículo 138. Eficacia y principios generales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-19",
+      "Artículo 19. Eficacia."
     ]
   ],
   "tramitaran": [
@@ -84759,6 +84903,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-71",
       "Artículo 71. Seguridad pública."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "trabajarse": [
@@ -86453,6 +86603,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-94",
+      "Artículo 94. Documentación social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-99",
+      "Artículo 99. Transformación de otras sociedades en coop"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-100",
+      "Artículo 100. Transformación de la cooperativa."
     ]
   ],
   "transmitan": [
@@ -87307,6 +87475,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el sistema educativo."
     ]
   ],
   "transmitidos": [
@@ -91729,6 +91909,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Transformación de Cajas de Ahorros en fund"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-99",
+      "Artículo 99. Transformación de otras sociedades en coop"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-100",
+      "Artículo 100. Transformación de la cooperativa."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-156",
+      "Artículo 156. Régimen económico y normativa supletoria."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-162",
+      "Artículo 162. Descalificación de la cooperativa."
     ]
   ],
   "transformaciones": [
@@ -93011,6 +93215,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Transformación de fundaciones del sector pú"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-99",
+      "Artículo 99. Transformación de otras sociedades en coop"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-100",
+      "Artículo 100. Transformación de la cooperativa."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión del servicio."
     ]
   ],
   "trienal": [
@@ -95845,6 +96067,54 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-30",
+      "Artículo 30. Derechos de las mujeres prostituidas."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias susceptibles de mediación."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la vida y a la integridad física"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title4",
+      "art-45",
+      "Artículo 45. Protocolos de Intervención."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-34",
+      "Artículo 34. Confidencialidad de otros datos especialme"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-64",
+      "Artículo 64. Derechos de acceso a la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-7",
+      "Artículo 7. Confidencialidad de otros datos especialmen"
     ]
   ],
   "transborden": [
@@ -115377,6 +115647,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-107",
+      "Artículo 107. Información pública, informes sectoriales"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-109",
+      "Artículo 109. Aprobación del plan o programa sometido a"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas de promoción turística."
     ]
   ],
   "transposicion": [
@@ -121019,6 +121307,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-99",
       "Artículo 99. Otros recursos de atención a la infancia y"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la vida y a la integridad física"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-40",
+      "Artículo 40. Acceso a los recursos específicos."
     ]
   ],
   "transmitido": [
@@ -125715,6 +126015,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad de miembros del consejo re"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-51",
+      "Artículo 51. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-64",
+      "Artículo 64. Acción social e individual de responsabili"
     ]
   ],
   "traspasa": [
@@ -127503,6 +127815,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-15",
       "Artículo 15. Transmisibilidad."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-31",
+      "Artículo 31. Transmisión de la condición de socio."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-81",
+      "Artículo 81. Transmisión de las participaciones."
     ]
   ],
   "tributacion": [
@@ -131207,6 +131531,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title4",
+      "art-35",
+      "Artículo 35. Retirada de alimentos y deberes de comunic"
     ]
   ],
   "transeuntes": [
@@ -131467,6 +131797,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito subjetivo y contenido material del d"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-64",
+      "Artículo 64. Intervención de los Servicios Sociales de "
+    ],
+    [
+      "BOE-A-2011-402",
+      "title1",
+      "art-10",
+      "Artículo 10. Destinatarios del sistema."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-11",
+      "Artículo 11. Titulares del derecho a la asistencia sani"
     ]
   ],
   "traductores": [
@@ -132877,6 +133225,48 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-47",
       "Artículo 47. Trofeos de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-65",
+      "Artículo 65. Comercialización y transporte de piezas de"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-66",
+      "Artículo 66. Importación y exportación de piezas de caz"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-67",
+      "Artículo 67. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title7",
+      "art-73",
+      "Artículo 73. Comisión de homologación de trofeos de caz"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-91",
+      "Artículo 91. Decomiso."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
     ]
   ],
   "tramitarlos": [
@@ -137553,6 +137943,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "transfronterizo": [
@@ -142973,6 +143369,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-14",
       "Artículo 14. Obligaciones accesorias y autorizaciones d"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title10",
+      "art-108",
+      "Artículo 108. Secciones."
     ]
   ],
   "transitos": [
@@ -145083,6 +145485,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title6",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "tramitarlas": [
@@ -150681,6 +151095,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-30",
+      "Artículo 30. Régimen retributivo."
     ]
   ],
   "transcurrida": [
@@ -151713,6 +152133,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-53",
       "Artículo 53. Actuación ante la situación de desamparo."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-22",
+      "Artículo 22. La Administración pública consumidora."
     ]
   ],
   "trebep": [
@@ -152335,6 +152767,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios de relación con la ciudadanía."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-91",
+      "Artículo 91. Decomiso."
     ]
   ],
   "traigan": [
@@ -153027,6 +153465,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Justicia."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title5",
+      "art-25",
+      "Artículo 25. Asistencia psicológica."
     ]
   ],
   "tranquilidad": [
@@ -153401,6 +153845,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos de los turistas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-35",
+      "Artículo 35. Prohibición de procedimientos masivos o no"
     ]
   ],
   "trajera": [
@@ -154085,6 +154541,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-75",
       "Artículo 75. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-48",
+      "Artículo 48. Medios de comunicación de titularidad públ"
     ]
   ],
   "trasladarlas": [
@@ -157293,6 +157755,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-30",
+      "Artículo 30. Gradación de las sanciones al mediador o l"
     ]
   ],
   "transforman": [
@@ -157421,6 +157889,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-92",
       "Artículo 92. Transformación de otras sociedades en soci"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-99",
+      "Artículo 99. Transformación de otras sociedades en coop"
     ]
   ],
   "transmitirlos": [
@@ -159035,6 +159509,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-95",
       "Artículo 95. Enajenación de títulos representativos del"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "traspasen": [
@@ -159333,6 +159813,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-29",
       "Artículo 29. Trámites preceptivos."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title2",
+      "art-8",
+      "Artículo 8. Autorización de apertura al tráfico."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto y contenidos."
     ]
   ],
   "transpuesto": [
@@ -160851,6 +161343,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Tipo de gravamen aplicable a los juegos de "
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-21",
+      "Artículo 21. Cotos Sociales."
     ]
   ],
   "transcurriesen": [
@@ -160955,6 +161453,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-39-bis",
       "Artículo 39 bis. Deducción aplicable a las escrituras y"
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-24",
+      "Artículo 24. Rehabilitación de la condición de personal"
     ]
   ],
   "transdisciplinar": [
@@ -161421,6 +161925,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
     ]
   ],
   "trabajaran": [
@@ -161729,6 +162239,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-30",
       "Artículo 30. Juventud."
+    ],
+    [
+      "BOE-A-2011-554",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "transformandose": [
@@ -165329,6 +165845,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-9",
       "Artículo 9. Solicitud de reconocimiento y registro de D"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-130",
+      "Artículo 130. Concepto y caracteres."
     ]
   ],
   "trashumante": [
@@ -166485,6 +167007,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-73",
       "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-39",
+      "Artículo 39. Concepto y régimen jurídico."
     ]
   ],
   "tranquilo": [
@@ -166869,6 +167397,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-133",
       "Artículo 133. Planes de acción."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-34",
+      "Artículo 34. Fines y contenido de los planes."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación de las infracciones."
     ]
   ],
   "tributa": [
@@ -167281,6 +167833,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-90",
       "Artículo 90. Transformación en cooperativas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-99",
+      "Artículo 99. Transformación de otras sociedades en coop"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-100",
+      "Artículo 100. Transformación de la cooperativa."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "tranvias": [
@@ -168409,6 +168979,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-119",
+      "Artículo 119. Extinción."
     ]
   ],
   "tratare": [
@@ -168927,6 +169503,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-195",
       "Artículo 195. Plazo de resolución y efectos del silenci"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-25",
+      "Artículo 25. Socio colaborador."
     ]
   ],
   "trabajase": [
@@ -170933,6 +171515,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-62",
       "Artículo 62. Asociaciones sectoriales."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-23",
+      "Artículo 23. La Administración pública inversora."
     ]
   ],
   "transformadora": [
@@ -171341,6 +171929,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Transformación de Cajas de Ahorros en fund"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-109",
+      "Artículo 109. Escisión."
     ]
   ],
   "transcurrieron": [
@@ -171549,6 +172143,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-63",
       "Artículo 63. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-38",
+      "Artículo 38. Concepto."
     ]
   ],
   "transfer": [
@@ -173049,6 +173649,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de carretera y clasificación técni"
     ]
   ],
   "transportan": [
@@ -175649,6 +176255,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-120",
       "Artículo 120. Objeto y actividades."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-35",
+      "Artículo 35. Las competencias básicas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-106",
+      "Artículo 106. Los compromisos singulares."
     ]
   ],
   "traumatologia": [
@@ -177377,6 +177995,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-47",
       "Artículo 47. Objeto y contestación de consultas y solic"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
     ]
   ],
   "trozas": [
@@ -179097,6 +179721,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Fines."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de apoyo a la mujer embarazad"
     ]
   ],
   "triplicado": [
@@ -179601,6 +180231,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. De las licencias y las autorizaciones."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-65",
+      "Artículo 65. Procedimiento ordinario."
     ]
   ],
   "traducciones": [
@@ -181429,6 +182065,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-4",
+      "Artículo 4. La unidad de la lengua occitana."
     ]
   ],
   "traccionadas": [
@@ -181661,6 +182309,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "traslacional": [
@@ -181729,6 +182383,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-14",
+      "Artículo 14. Comité Ético de Investigación de Extremadu"
     ]
   ],
   "triturado": [
@@ -182779,6 +183439,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-106-quater",
       "Artículo 106 quáter. Infracciones muy graves en materia"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias de la Consejería competente e"
     ]
   ],
   "transbordar": [
@@ -184823,6 +185489,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-84",
       "Artículo 84. Modificación del Decreto ley 1/2009."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "transhumacion": [
@@ -185475,6 +186147,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-37",
       "Artículo 37. Mandato y constitución."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-88",
+      "Artículo 88. Sesión de constitución de la Junta Vecinal"
     ]
   ],
   "transmisoras": [
@@ -189301,6 +189979,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 8/1997, de 23 de dic"
     ]
   ],
   "trasmitidas": [
@@ -190209,6 +190893,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-32",
       "Artículo 32. Integración de redes de energía (B)."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-41",
+      "Artículo 41. Autorizaciones."
     ]
   ],
   "tractor": [
@@ -190677,6 +191379,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-19",
       "Artículo 19. Clasificación de las masas de agua por sus"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-38",
+      "Artículo 38. Otras limitaciones."
     ]
   ],
   "traviesas": [
@@ -192047,6 +192755,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-30",
       "Art. 30."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-76",
+      "Artículo 76. Resolución del Consejo de Gobierno de la J"
     ]
   ],
   "trascendentes": [
@@ -192917,6 +193631,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-39",
       "Artículo 39. Inspección."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-55",
+      "Artículo 55. Utilización de perros y de otros medios au"
     ]
   ],
   "transceptores": [
@@ -193163,6 +193883,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-33",
       "Artículo 33. Sanciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title11",
+      "art-84",
+      "Artículo 84. Graduación."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-61",
+      "Artículo 61. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-56",
+      "Artículo 56. Graduación."
     ]
   ],
   "trla": [
@@ -194355,6 +195093,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-67",
+      "Artículo 67. Talleres de taxidermia."
     ]
   ],
   "transportara": [
@@ -197011,6 +197755,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-50",
       "Artículo 50. Convocatoria y constitución de la asamblea"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-67",
+      "Artículo 67. Procedimiento para la adopción de acuerdos"
     ]
   ],
   "tradicionalista": [
@@ -197497,6 +198247,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-88",
       "Artículo 88. Clases y procedimiento."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-109",
+      "Artículo 109. Escisión."
     ]
   ],
   "trituradores": [
@@ -199143,6 +199899,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas generales."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title4",
+      "art-38",
+      "Artículo 38. Definición y estructuras."
     ]
   ],
   "tridimensional": [
@@ -199491,6 +200259,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-63",
+      "Artículo 63. Coordinación del ejercicio de las competen"
     ]
   ],
   "troquelar": [
@@ -200457,6 +201231,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 8/1997, de 23 de dic"
     ]
   ],
   "tratarlos": [
@@ -201099,6 +201879,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-212",
       "Artículo 212. Navegabilidad del buque."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "trasplantar": [
@@ -203843,6 +204629,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
     ]
   ],
   "trasmitente": [
@@ -203873,6 +204665,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-139",
       "Artículo 139. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-160",
+      "Artículo 160. Infracciones administrativas."
     ]
   ],
   "trasportes": [
@@ -204811,6 +205609,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-38",
+      "Artículo 38. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-40",
+      "Artículo 40. Señuelos y cebado de las aguas."
     ]
   ],
   "tridentes": [
@@ -206395,6 +207205,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-38",
       "Artículo 38. Observatorio Gallego de Acción Voluntaria."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-34",
+      "Artículo 34. Consejos escolares."
     ]
   ],
   "tridente": [
@@ -206419,6 +207235,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "trascendiendo": [
@@ -206569,6 +207391,22 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-78",
       "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ]
+  ],
+  "trascurriesen": [
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-16",
+      "Artículo 16. Inscripción registral. Sociedad irregular."
+    ]
+  ],
+  "trescasas": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

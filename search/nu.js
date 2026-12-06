@@ -4673,6 +4673,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-9",
       "Artículo 9. Paz, libertad y convivencia."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-50",
+      "Artículo 50. Impulso de la I+D+i empresarial."
     ]
   ],
   "numeracion": [
@@ -7381,6 +7387,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios de representatividad y participac"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-40",
+      "Artículo 40. Contenidos educativos y requisitos de los "
     ]
   ],
   "nulo": [
@@ -26907,6 +26919,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "nutritivas": [
@@ -28311,6 +28335,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-12",
       "Artículo 12. Consejería competente en investigación, de"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-10",
+      "Artículo 10. Consejería competente."
     ]
   ],
   "nuria": [

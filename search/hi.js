@@ -745,6 +745,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-122",
       "Artículo 122. Exigibilidad de las aportaciones a las pe"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "historico": [
@@ -22301,6 +22307,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad de miembros del consejo re"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-63",
+      "Artículo 63. Responsabilidad de los miembros del órgano"
     ]
   ],
   "hipotecaria": [
@@ -24959,6 +24971,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-64",
+      "Artículo 64. Derechos de acceso a la historia clínica."
     ]
   ],
   "hipotecados": [
@@ -29953,6 +29971,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-45",
       "Artículo 45. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-62",
+      "Artículo 62. Responsabilidad."
     ]
   ],
   "hitos": [
@@ -31987,6 +32017,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-32",
       "Artículo 32. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-123",
+      "Artículo 123. Trabajadores/as de la cooperativa."
     ]
   ],
   "hipocarbonicos": [
@@ -32557,6 +32593,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-40",
       "Artículo 40. Audiencia y participación de terceros."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title4",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "higienicas": [
@@ -33411,6 +33453,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-104",
       "Artículo 104. Infracciones muy graves"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-39",
+      "Artículo 39. Actuaciones de intervención en relación a "
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "hidrologico": [
@@ -41733,6 +41793,60 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-56",
       "Artículo 56. Datos e historias, obtención y seguridad."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-58",
+      "Artículo 58. Definición y tratamiento de la historia cl"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-60",
+      "Artículo 60. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-61",
+      "Artículo 61. La conservación de la documentación clínic"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-62",
+      "Artículo 62. Custodia y gestión."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-63",
+      "Artículo 63. Destrucción de historias clínicas y conser"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-65",
+      "Artículo 65. Derechos en relación con el contenido de l"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-31",
+      "Artículo 31. Conservación."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-32",
+      "Artículo 32. Custodia y gestión."
     ]
   ],
   "hincapie": [
@@ -42047,6 +42161,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "hito": [
@@ -47371,6 +47491,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-133",
+      "Artículo 133. Cooperación con las corporaciones locales"
     ]
   ],
   "hispanistas": [
@@ -48949,6 +49075,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Propiedad de las piezas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
     ]
   ],
   "hipersexualizadas": [
@@ -49433,6 +49565,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "hidrobiologico": [
@@ -49453,6 +49591,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-29",
       "Artículo 29. Vedados."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-9",
+      "Artículo 9. Refugios de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-10",
+      "Artículo 10. Vedados de pesca."
     ]
   ],
   "hidrometricos": [
@@ -49713,6 +49863,22 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ]
+  ],
+  "hidroterapia": [
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades turísticas complementarias y c"
+    ]
+  ],
+  "hidrobiologia": [
+    [
+      "BOE-A-2010-19048",
+      "title8",
+      "art-48",
+      "Artículo 48. Documentación para la autorización de las "
     ]
   ]
 };

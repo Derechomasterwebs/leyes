@@ -33997,6 +33997,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-11",
       "Artículo 11. El presidente y los vicepresidentes."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-48",
+      "Artículo 48. Constitución y funcionamiento de la asambl"
     ]
   ],
   "facultativa": [
@@ -35567,6 +35573,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-40",
       "Artículo 40. De los perros."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-13",
+      "Artículo 13. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-16",
+      "Artículo 16. Inscripción registral. Sociedad irregular."
     ]
   ],
   "fabricacion": [
@@ -37299,6 +37317,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-37",
+      "Artículo 37. Concertación social y dialogo social."
     ]
   ],
   "falsa": [
@@ -38407,6 +38431,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones y sus clases."
     ]
   ],
   "falsos": [
@@ -41423,6 +41453,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-15",
       "Artículo 15. Formación en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-13",
+      "Artículo 13. Promoción y divulgación de los derechos de"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-27",
+      "Artículo 27. Derecho a la integración social."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title6",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "facilmente": [
@@ -43385,6 +43445,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. Modificaciones en la Ley 4/2010, de 16 de "
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación del Registro de Instalaciones Aero"
     ]
   ],
   "facil": [
@@ -45365,6 +45431,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-50",
       "Artículo 50. La identificación de los productos agrario"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-70",
+      "Artículo 70. Disposición general sobre órganos facultat"
     ]
   ],
   "facilitarles": [
@@ -49603,6 +49675,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-63",
       "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-152",
+      "Artículo 152. Infracciones y sanciones en materia de li"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "falsee": [
@@ -53159,6 +53249,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-104",
       "Artículo 104. Infracciones muy graves"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "facilitadas": [
@@ -53779,6 +53881,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de los operadores agroalimenta"
+    ],
+    [
+      "BOE-A-2010-15623",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "favorecera": [
@@ -55163,6 +55271,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-56",
       "Artículo 56. La autorización sanitaria."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-12",
+      "Artículo 12. Ordenación e inspección farmacéutica."
     ]
   ],
   "fabricado": [
@@ -58723,6 +58837,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-109",
       "Artículo 109. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
     ]
   ],
   "fachada": [
@@ -60121,6 +60247,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-79",
       "Artículo 79. Cese y sustitución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-133",
+      "Artículo 133. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "facture": [
@@ -64147,6 +64279,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-121",
       "Artículo 121. Medida provisional de suspensión y cese d"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-76",
+      "Artículo 76. Medidas de carácter provisional."
     ]
   ],
   "factico": [
@@ -71241,6 +71379,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-25",
       "Artículo 25. Requisitos de las máquinas de juego o disp"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-155",
+      "Artículo 155. Infracciones y sanciones relativas a la d"
     ]
   ],
   "facultara": [
@@ -72819,6 +72963,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-144",
+      "Artículo 144. Factores de calidad educativa."
     ]
   ],
   "falseando": [
@@ -73079,6 +73235,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-38",
       "Artículo 38. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title11",
+      "art-80",
+      "Artículo 80. Infracciones."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "facilitador": [
@@ -73853,6 +74021,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "farmacologicos": [
@@ -74323,6 +74497,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-116",
       "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-46",
+      "Artículo 46. Salud y Género."
     ]
   ],
   "falseen": [
@@ -75143,6 +75323,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-85",
       "Artículo 85. Silencio administrativo."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-40-bis",
+      "Artículo 40 bis. Ayudas económicas por fallecimiento po"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-40-ter",
+      "Artículo 40 ter. Garantía de acceso a estudios universi"
     ]
   ],
   "fair": [
@@ -76271,6 +76463,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-45",
       "Artículo 45. Transmisión mortis causa del derecho del a"
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title5",
+      "art-27",
+      "Artículo 27. Beneficiarios."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-67",
+      "Artículo 67. Otros accesos."
     ]
   ],
   "fallecido": [
@@ -79177,6 +79381,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12",
       "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-7",
+      "Artículo 7. Impuesto sobre las Bolsas de Plástico de un"
     ]
   ],
   "fallido": [
@@ -81439,6 +81649,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-13",
       "Artículo 13. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title2",
+      "art-3",
+      "Artículo 3. Derechos de los usuarios."
     ]
   ],
   "facturando": [
@@ -81715,6 +81931,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-50",
       "Artículo 50. Compatibilidad con actividades públicas."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos económicos."
     ]
   ],
   "facturado": [
@@ -83551,6 +83773,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-25",
       "Artículo 25. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title2",
+      "art-11",
+      "Artículo 11. Fines ambientales de las autorizaciones re"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-20",
+      "Artículo 20. Estudios y proyectos de carreteras."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-55",
+      "Artículo 55. Formalización y registro de las voluntades"
     ]
   ],
   "fabrique": [
@@ -86837,6 +87077,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-25",
       "Artículo 25. Promoción turística."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-125",
+      "Artículo 125. Los centros de educación especial."
     ]
   ],
   "facilitadores": [
@@ -86983,6 +87229,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-27",
       "Artículo 27. Principios del procedimiento y derechos de"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "faltasen": [
@@ -88001,6 +88253,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-74",
       "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "factoria": [
@@ -88897,6 +89155,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. Deberes respecto a la información clínica."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-44",
+      "Artículo 44. Garantías del derecho a la información asi"
     ]
   ],
   "facilitarlos": [
@@ -89055,6 +89325,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-92",
       "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
     ]
   ],
   "faltara": [
@@ -91599,6 +91875,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-47",
       "Artículo 47. Acciones y medidas de prevención."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title1",
+      "art-12",
+      "Artículo 12. De las obligaciones de las personas en rel"
     ]
   ],
   "facultando": [
@@ -91789,6 +92071,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-74",
       "Artículo 74. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones y medidas principales."
     ]
   ],
   "fallecieran": [
@@ -92447,6 +92735,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos generales en el ámbito de la asist"
     ]
   ],
   "fasciculo": [
@@ -92669,6 +92963,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "falsificada": [
@@ -92773,6 +93079,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-72",
       "Artículo 72. Decomisos."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-69",
+      "Artículo 69. Sanciones accesorias."
     ]
   ],
   "farolas": [
@@ -93711,6 +94023,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-44",
       "Artículo 44. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-58",
+      "Artículo 58. Graduación de las sanciones."
     ]
   ],
   "facility": [
@@ -94335,6 +94653,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-45",
       "Artículo 45. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-12",
+      "Artículo 12. Ordenación e inspección farmacéutica."
     ]
   ],
   "farmacologos": [
@@ -94751,6 +95075,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "facturae": [

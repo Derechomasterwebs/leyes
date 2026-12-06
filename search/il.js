@@ -1521,6 +1521,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-32",
+      "Artículo 32. Exclusión de socios."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "ilegal": [
@@ -4905,6 +4917,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-25",
+      "Artículo 25. Socio colaborador."
     ]
   ],
   "ilegalidades": [
@@ -5347,6 +5365,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-76",
+      "Artículo 76. Consecuencias del incumplimiento de los pr"
     ]
   ],
   "ilicitos": [
@@ -8219,6 +8249,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-48",
       "Artículo 48. Impugnación de los acuerdos del consejo re"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-54",
+      "Artículo 54. Impugnación de acuerdos de la asamblea gen"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-68",
+      "Artículo 68. Impugnación de acuerdos del Consejo rector"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-97",
+      "Artículo 97. Requisitos y modalidades de la modificació"
     ]
   ],
   "ilicitud": [
@@ -9131,6 +9179,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title12",
       "art-57",
       "Artículo 57. Sanciones."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title3",
+      "art-16",
+      "Artículo 16. Sanciones."
     ]
   ],
   "ilustrada": [
@@ -9351,6 +9405,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-7",
+      "Artículo 7. Capital social y responsabilidad."
     ]
   ],
   "iliquidez": [
@@ -9633,6 +9693,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-36",
       "Artículo 36. Potenciación del desarrollo tecnológico y "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-25",
+      "Artículo 25. Socio colaborador."
     ]
   ],
   "iluminadores": [
@@ -9901,6 +9967,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho al honor, a la intimidad y a la pr"
     ]
   ],
   "ilmo": [
@@ -10207,6 +10279,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-3",
       "Artículo 3. Justicia."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho al honor, a la intimidad y a la pr"
     ]
   ],
   "ilegitimidad": [
@@ -10405,6 +10483,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-37",
       "Artículo 37. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "ilevadas": [
@@ -10489,6 +10579,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "ildefonso": [
@@ -10503,6 +10605,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "iliquida": [
@@ -11217,6 +11325,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-3",
       "Artículo 3. Educación Secundaria y Formación Profesiona"
+    ]
+  ],
+  "iluminen": [
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-13",
+      "Artículo 13. Prohibiciones generales."
     ]
   ]
 };

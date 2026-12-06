@@ -3999,6 +3999,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-69",
       "Artículo 69. Inventario de Travesías."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-5",
+      "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
     ]
   ],
   "kilotonelada": [

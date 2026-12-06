@@ -19191,6 +19191,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-23",
       "Artículo 23. Directorio vasco de redes de inversoras e "
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices Sectoriales de Equipamiento Co"
     ]
   ],
   "evaluarse": [
@@ -20347,6 +20353,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo de Turismo de Extremadura."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-141",
+      "Artículo 141. Garantías especiales."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-13",
+      "Artículo 13. Consejo Asesor de Comercio del Principado "
     ]
   ],
   "evaluadas": [
@@ -20979,6 +20997,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-26",
       "Artículo 26. Clases y alcance de las cartas ciudadanas."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de participación en el ámbito de l"
     ]
   ],
   "evaluables": [
@@ -23015,6 +23039,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-43",
       "Artículo 43. Deberes."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-77",
+      "Artículo 77. Servicio de acogimiento residencial."
     ]
   ],
   "evaporada": [
@@ -27671,6 +27701,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-48",
       "Artículo 48. Recurso extraordinario de revisión. Objeto"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-37",
+      "Artículo 37. Zonas de protección acústica especial."
     ]
   ],
   "evasivas": [
@@ -29107,6 +29143,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title20",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title6",
+      "art-66",
+      "Artículo 66. Calidad y evaluación del Sistema Extremeño"
     ]
   ],
   "evaluadores": [
@@ -29559,6 +29601,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Evaluación del sistema de I+D+i de Castill"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title6",
+      "art-66",
+      "Artículo 66. Calidad y evaluación del Sistema Extremeño"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-170",
+      "Artículo 170. Evaluación de los centros docentes."
     ]
   ],
   "evaluarlos": [
@@ -29787,6 +29841,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones y sus clases."
     ]
   ],
   "evitan": [
@@ -30355,6 +30415,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-97",
       "Artículo 97. Principios de gestión."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-11",
+      "Artículo 11. El Jefe del Servicio Técnico-Asistencial y"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-11",
+      "Artículo 11. Promoción y protección de la sanidad ambie"
     ]
   ],
   "evacue": [
@@ -31129,6 +31201,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-18",
       "Artículo 18. Comisión de Impacto de Género de los Presu"
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-12",
+      "Artículo 12. Propuestas normativas y otras actuaciones."
     ]
   ],
   "evaluadoras": [
@@ -32097,6 +32175,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y fines de actuación."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-3",
+      "Artículo 3. Principio in dubio pro apertura o favor lib"
     ]
   ],
   "eventualidad": [
@@ -32729,6 +32813,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "evacuada": [
@@ -33617,6 +33713,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del artículo 67 del texto refu"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-22",
+      "Artículo 22. Estructura y contenido."
     ]
   ],
   "evisceracion": [
@@ -34325,6 +34427,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-21",
       "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-22",
+      "Artículo 22. Estructura y contenido."
     ]
   ],
   "evidenciales": [
@@ -34731,6 +34839,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-42",
       "Artículo 42. Derechos de especial protección de la infa"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-24",
+      "Artículo 24. Derecho a la cultura y al ocio."
     ]
   ],
   "evolucionen": [
@@ -34951,6 +35065,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-19",
+      "Artículo 19. Asistencia psicosocial de secuelas."
     ]
   ],
   "evolutiva": [
@@ -35109,6 +35229,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-75",
       "Artículo 75. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones y medidas principales."
     ]
   ],
   "evitandose": [
@@ -35207,6 +35333,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-23",
       "Artículo 23. Deberes con respecto a la adecuación del e"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-58",
+      "Artículo 58. Definición y tratamiento de la historia cl"
     ]
   ],
   "evaporaciones": [
@@ -35607,6 +35739,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-47",
       "Artículo 47. Acciones y medidas de prevención."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
     ]
   ],
   "evacua": [
@@ -36219,6 +36357,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación de la Ley de Cantabria 8/2010"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-71",
+      "Artículo 71. Medidas en evitación de perjuicios a perso"
     ]
   ],
   "evolucione": [

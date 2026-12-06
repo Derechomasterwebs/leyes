@@ -777,6 +777,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-57",
       "Artículo 57. Definición."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-9",
+      "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-69",
+      "Artículo 69. Delegación de facultades."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "girar": [
@@ -1537,6 +1555,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-64",
       "Artículo 64. Afectación."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
     ]
   ],
   "girara": [
@@ -2311,6 +2335,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de elección de facultativo y centr"
     ]
   ],
   "ginecologie": [

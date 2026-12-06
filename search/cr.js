@@ -21989,6 +21989,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la vida y a la integridad física"
     ]
   ],
   "criminalmente": [
@@ -22685,6 +22691,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de las personas y de las famili"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la vida y a la integridad física"
     ]
   ],
   "creencias": [
@@ -27503,6 +27515,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
     ]
   ],
   "crisis": [
@@ -29109,6 +29133,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
     ]
   ],
   "criminales": [
@@ -30721,6 +30757,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-88",
+      "Artículo 88. Sesión de constitución de la Junta Vecinal"
     ]
   ],
   "creaciones": [
@@ -32093,6 +32135,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-20",
+      "Artículo 20. Reconocimiento al profesorado."
     ]
   ],
   "cruzadas": [
@@ -32329,6 +32383,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la letra b) del apartado 2 "
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de carretera y clasificación técni"
     ]
   ],
   "creadores": [
@@ -36687,6 +36747,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción de las políticas de juventud."
     ]
   ],
   "creativa": [
@@ -37433,6 +37505,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-41",
       "Artículo 41. Atribución de competencias."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-19",
+      "Artículo 19. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-25",
+      "Artículo 25. Personas con enfermedades crónicas."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "crece": [
@@ -37803,6 +37899,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-15",
       "Artículo 15. Promoción de las obras teatrales y de repr"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto y carácter."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "cruzamientos": [
@@ -38569,6 +38677,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-30",
       "Artículo 30. Normas, decretos y órdenes forales de caza"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad en la crianza y formación."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-18",
+      "Artículo 18. Reservas de Caza."
     ]
   ],
   "criminalizacion": [
@@ -38955,6 +39075,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-112",
       "Artículo 112. Promoción interna cruzada."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de carretera y clasificación técni"
     ]
   ],
   "cronologica": [
@@ -39017,6 +39143,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-15",
+      "Artículo 15. Concepto."
     ]
   ],
   "cre": [
@@ -41011,6 +41143,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-49",
       "Artículo 49. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto de desprotección moderada."
     ]
   ],
   "cronograma": [
@@ -41665,6 +41803,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-54",
       "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "creativos": [
@@ -42023,6 +42167,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-14",
+      "Artículo 14. Explotaciones de acuicultura."
     ]
   ],
   "crowdfunding": [
@@ -42937,6 +43087,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-55",
+      "Artículo 55. Utilización de perros y de otros medios au"
     ]
   ],
   "criadora": [
@@ -43291,6 +43453,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la libertad ideológica, religios"
     ]
   ],
   "criador": [
@@ -45245,6 +45419,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-25",
+      "Artículo 25. Personas con enfermedades crónicas."
     ]
   ],
   "cristianas": [
@@ -45321,6 +45501,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-67",
+      "Artículo 67. Talleres de taxidermia."
     ]
   ],
   "crotal": [
@@ -45965,6 +46151,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title23",
       "art-617",
       "Artículo 617."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
     ]
   ],
   "creia": [
@@ -46361,6 +46553,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-54",
+      "Artículo 54. Relación con el Espacio Europeo de Investi"
     ]
   ],
   "crue": [
@@ -47623,6 +47827,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-46",
       "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
     ]
   ],
   "cronificacion": [
@@ -47649,6 +47859,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-24",
       "Artículo 24. Control de medicamentos, estupefacientes y"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
     ]
   ],
   "cristianofobia": [
@@ -47981,6 +48197,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "crecido": [
@@ -48493,6 +48715,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. Directrices para la mejora de equipamiento"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-99",
+      "Artículo 99. Definición, clasificación y denominación d"
     ]
   ]
 };

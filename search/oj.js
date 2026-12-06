@@ -247,6 +247,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ojiva": [
@@ -341,6 +347,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-48",
+      "Artículo 48. El cazador y el personal auxiliar."
     ]
   ],
   "ojeo": [
@@ -391,6 +403,18 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-53",
+      "Artículo 53. Permisos de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "ojeador": [
@@ -473,6 +497,18 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-48",
+      "Artículo 48. El cazador y el personal auxiliar."
     ]
   ],
   "ojrm": [

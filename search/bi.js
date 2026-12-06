@@ -8803,6 +8803,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-8",
       "Artículo 8. Derechos."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "billetes": [
@@ -10475,6 +10481,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Municipio Industrial Excelente."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-16",
+      "Artículo 16. Planes de seguridad vial."
     ]
   ],
   "biblioteca": [
@@ -15741,6 +15753,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-34",
       "Artículo 34. Red de Bibliotecas Especializadas y Centro"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-146",
+      "Artículo 146. La biblioteca escolar."
     ]
   ],
   "biometricos": [
@@ -23255,6 +23273,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-28",
       "Artículo 28. Naturaleza y funciones del Pleno del Conse"
+    ],
+    [
+      "BOE-A-2011-1648",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de productos farmacéuticos de la C"
     ]
   ],
   "bimestre": [
@@ -23659,6 +23683,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-7",
+      "Artículo 7. Impuesto sobre las Bolsas de Plástico de un"
     ]
   ],
   "biorresiduos": [
@@ -24819,6 +24849,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-12",
+      "Artículo 12. Ordenación e inspección farmacéutica."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias de la Consejería competente e"
     ]
   ],
   "biomedica": [
@@ -25535,6 +25577,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-62",
       "Artículo 62. Investigación biomédica."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-29",
+      "Artículo 29. Derecho a la intimidad."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-14",
+      "Artículo 14. Investigación biosanitaria y biotecnológic"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la intimidad."
     ]
   ],
   "bilingue": [
@@ -25801,6 +25861,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-17",
       "Artículo 17. De la Investigación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-17",
+      "Artículo 17. Ingreso y promoción en los cuerpos de la f"
     ]
   ],
   "bilingues": [
@@ -25911,6 +25977,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-9",
       "Artículo 9. Acceso a la información bibliográfica."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-20",
+      "Artículo 20. Reconocimiento al profesorado."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-49",
+      "Artículo 49. Áreas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-56",
+      "Artículo 56. Materias y ámbitos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-147",
+      "Artículo 147. Las secciones bilingües."
     ]
   ],
   "bienales": [
@@ -27443,6 +27533,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-28",
       "Artículo 28. Comités de Ética Asistencial"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-46",
+      "Artículo 46. Salud y Género."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-47",
+      "Artículo 47. Participación equilibrada de hombres y muj"
     ]
   ],
   "bioliquido": [
@@ -29213,6 +29315,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-29",
       "Artículo 29. Actividades con incidencia en el ámbito tu"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "biosfera": [
@@ -29611,6 +29719,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-29",
       "Artículo 29. Prescripción."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-54",
+      "Artículo 54. Recursos turísticos estratégicos."
     ]
   ],
   "bilbao": [
@@ -30521,6 +30635,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-25",
       "Artículo 25. Licencias obligatorias por dependencia."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-3",
+      "Artículo 3. La prestación de salud pública."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-14",
+      "Artículo 14. Investigación biosanitaria y biotecnológic"
     ]
   ],
   "biparentales": [
@@ -32345,6 +32471,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del Plan de Carreteras."
     ]
   ],
   "biosimilar": [
@@ -32959,6 +33091,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-16",
       "Artículo 16. Plan de Impulso y Promoción de las Entidad"
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title3",
+      "art-9",
+      "Artículo 9. La Asamblea."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-168",
+      "Artículo 168. Evaluación del sistema educativo."
     ]
   ],
   "bisabuelo": [
@@ -36203,6 +36347,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-57",
+      "Artículo 57. Derechos sobre los tejidos o muestras biol"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-37",
+      "Artículo 37. Derecho sobre los tejidos o muestras bioló"
     ]
   ],
   "biomicroscopia": [
@@ -36437,6 +36593,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-25",
       "Artículo 25. Actividades investigadoras en los centros "
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-3",
+      "Artículo 3. La prestación de salud pública."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-14",
+      "Artículo 14. Investigación biosanitaria y biotecnológic"
     ]
   ],
   "bito": [
@@ -36987,6 +37155,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-39",
       "Artículo 39. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title4",
+      "art-22",
+      "Artículo 22. Planes Técnicos de Gestión."
     ]
   ],
   "bizkargi": [

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2010-19959 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2010-19959"] = {
+  "idBoe": "BOE-A-2010-19959",
+  "titulo": "Ley Foral 16/2010, de 8 de noviembre, por la que se crea el registro de profesionales en relación con la interrupción voluntaria del embarazo.",
+  "rango": "Ley Foral",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20101108",
+  "fechaPublicacion": "20101228",
+  "fechaVigencia": "20101116",
+  "fechaActualizacionBoe": "20251219T123844Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-nc/lf/2010/11/08/16",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19959/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19959/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Declaración de objeción de conciencia.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19959/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Registro de objetores de conciencia a realizar la interrupción voluntaria del embarazo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19959/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Acceso al Registro.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19959/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Datos del registro y confidencialidad.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19959/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

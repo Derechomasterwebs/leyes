@@ -131,6 +131,12 @@ window.BOE_SEARCH_SHARDS["wa"] = {
       "title3",
       "art-109",
       "Artículo 109. Tarifas."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
     ]
   ],
   "wakesurf": [

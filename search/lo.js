@@ -8825,6 +8825,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-58",
+      "Artículo 58. Definición y tratamiento de la historia cl"
     ]
   ],
   "logicos": [
@@ -9183,6 +9189,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligaciones con respecto a las personas q"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "logicas": [
@@ -10421,6 +10433,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-112",
+      "Artículo 112. Acuerdo de disolución."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title11",
+      "art-116",
+      "Artículo 116. Graduación de las sanciones."
     ]
   ],
   "lograrlos": [
@@ -14177,6 +14201,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-19",
       "Artículo 19. La aplicación de los objetivos ambientales"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-89",
+      "Artículo 89. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-67",
+      "Artículo 67. Multas coercitivas."
     ]
   ],
   "logisticas": [
@@ -18275,6 +18311,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido de los Planes de fomento de la le"
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "locomocion": [
@@ -18837,6 +18879,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "longitud": [
@@ -24033,6 +24081,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-35",
+      "Artículo 35. Prohibición de procedimientos masivos o no"
     ]
   ],
   "locomotores": [
@@ -25559,6 +25613,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title26",
       "art-16-6",
       "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "louro": [
@@ -25965,6 +26025,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-79",
       "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-126",
+      "Artículo 126. La atención educativa hospitalaria y domi"
     ]
   ],
   "localizaron": [

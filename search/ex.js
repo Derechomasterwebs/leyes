@@ -40231,6 +40231,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title4",
+      "art-30",
+      "Artículo 30. El control oficial en el ámbito de la segu"
     ]
   ],
   "excepcionales": [
@@ -57537,6 +57549,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
     ]
   ],
   "externos": [
@@ -61489,6 +61507,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title14",
       "art-199",
       "Artículo 199. Infracciones en materia de explotaciones "
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "externo": [
@@ -69699,6 +69723,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-31",
+      "Artículo 31. Talla mínima de peces."
     ]
   ],
   "extensiva": [
@@ -70583,6 +70613,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-57",
       "Artículo 57. Directrices generales para la actividad pr"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-160",
+      "Artículo 160. Características básicas."
     ]
   ],
   "explotaciones": [
@@ -74109,6 +74145,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-61",
       "Artículo 61. Agricultura ecológica, producción integrad"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de reserva."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-22",
+      "Artículo 22. Cotos Privados de Caza."
     ]
   ],
   "examinar": [
@@ -78283,6 +78331,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-40",
       "Artículo 40. Obras de reparación, mejoras e inversiones"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-19",
+      "Artículo 19. Colaboración de particulares."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title9",
+      "art-54",
+      "Artículo 54. Guardas de Pesca."
     ]
   ],
   "extracto": [
@@ -117381,6 +117441,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-31",
       "Artículo 31. Sensibilización."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-124",
+      "Artículo 124. Régimen de prestación del trabajo."
     ]
   ],
   "externalizaciones": [
@@ -118995,6 +119061,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-67",
       "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "existiendo": [
@@ -121647,6 +121719,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-33",
+      "Artículo 33. Comisión Especial de Cuentas."
     ]
   ],
   "expresando": [
@@ -127231,6 +127309,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-92",
       "Artículo 92. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title5",
+      "art-37",
+      "Artículo 37. Control del Parlamento."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-72",
+      "Artículo 72. Funciones de la inspección de turismo."
     ]
   ],
   "extenderan": [
@@ -136475,6 +136565,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-34",
       "Artículo 34. Clases y convocatoria de la Asamblea Gener"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-97",
+      "Artículo 97. Requisitos y modalidades de la modificació"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-100",
+      "Artículo 100. Transformación de la cooperativa."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-10",
+      "Artículo 10. Registros públicos."
     ]
   ],
   "excepcionado": [
@@ -142337,6 +142457,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Base imponible."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos de las empresas turísticas."
     ]
   ],
   "examinarse": [
@@ -142519,6 +142645,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-16",
       "Artículo 16. Reunión inicial."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-47",
+      "Artículo 47. Procedimiento de autorización ambiental se"
     ]
   ],
   "expidan": [
@@ -148205,6 +148337,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-70",
       "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicio turístico de restauración."
     ]
   ],
   "expoliacion": [
@@ -160845,6 +160983,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentos públicos y privados."
     ]
   ],
   "expedirse": [
@@ -161663,6 +161807,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-49",
       "Artículo 49. Jornada de trabajo a tiempo parcial del pe"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "extingan": [
@@ -162367,6 +162517,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-36",
       "Artículo 36. Fusión de las entidades de previsión socia"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-29",
+      "Artículo 29. Efectos económicos de las bajas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-102",
+      "Artículo 102. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-120",
+      "Artículo 120. Situaciones concursales."
     ]
   ],
   "expedidas": [
@@ -163313,6 +163481,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-26",
       "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-45",
+      "Artículo 45. Obligación de restitución."
     ]
   ],
   "externalizacion": [
@@ -163693,6 +163867,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de recursos humanos de "
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-4",
+      "Artículo 4. Misión del servicio público."
     ]
   ],
   "existiere": [
@@ -164205,6 +164385,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-67",
       "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-27",
+      "Artículo 27. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-32",
+      "Artículo 32. Exclusión de socios."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-57",
+      "Artículo 57. Nombramiento e incompatibilidades."
     ]
   ],
   "extinguida": [
@@ -167457,6 +167661,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripciones y desadscripciones de bienes"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho de información."
     ]
   ],
   "excusa": [
@@ -172035,6 +172245,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-11",
       "Artículo 11. Objeto de la consulta."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-121",
+      "Artículo 121. Clasificación y régimen jurídico aplicabl"
     ]
   ],
   "explicando": [
@@ -173645,6 +173861,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-78",
       "Artículo 78. Planes de Ordenación de Zonas de Especial "
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title4",
+      "art-20",
+      "Artículo 20. De la revocación de actos nulos."
     ]
   ],
   "extremaran": [
@@ -174351,6 +174573,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-34",
       "Artículo 34. Reservas demaniales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-89",
+      "Artículo 89. Imputación de pérdidas."
     ]
   ],
   "externalizar": [
@@ -178017,6 +178245,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-4",
       "Artículo 4. Hecho imponible y exenciones."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title9",
+      "art-95",
+      "Artículo 95. Convenios para la gestión de las prestacio"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-56",
+      "Artículo 56. Información y consentimiento en procedimie"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-23",
+      "Artículo 23. Advertencia del carácter experimental de l"
     ]
   ],
   "explotar": [
@@ -179761,6 +180007,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-23",
       "Artículo 23. Exclusividad."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-37",
+      "Artículo 37. Exclusividad y localización."
     ]
   ],
   "exima": [
@@ -179961,6 +180219,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-14",
       "Artículo 14. Obligaciones de las personas usuarias."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes de los turistas."
     ]
   ],
   "expida": [
@@ -183667,6 +183931,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-15",
       "Artículo 15. Edad."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-64",
+      "Artículo 64. Intervención de los Servicios Sociales de "
     ]
   ],
   "eximirse": [
@@ -186599,6 +186869,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-42",
       "Artículo 42. Contenido."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-7",
+      "Artículo 7. Capital social y responsabilidad."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-9",
+      "Artículo 9. Secciones."
     ]
   ],
   "excediese": [
@@ -187727,6 +188009,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "articulo-decimosexto",
       "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-21",
+      "Artículo 21. Carreteras y ordenación urbanística y terr"
     ]
   ],
   "exigio": [
@@ -188947,6 +189235,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación parcial de la Ley 13/2002, de "
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title2",
+      "art-6",
+      "Artículo 6. La Ciencia, la Tecnología y la Innovación c"
     ]
   ],
   "extendiendose": [
@@ -190195,6 +190489,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-34",
       "Artículo 34. Cese o separación del cargo de Presidente "
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-10",
+      "Artículo 10. El precio de los productos y servicios."
     ]
   ],
   "explotados": [
@@ -190593,6 +190893,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-46",
       "Artículo 46. Campamentos de turismo o campings."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-77",
+      "Artículo 77. Ámbito territorial y patrimonio."
     ]
   ],
   "extraordinariamente": [
@@ -193287,6 +193593,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-21",
       "Artículo 21. Excepciones a la consecución de los objeti"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores."
     ]
   ],
   "expresiva": [
@@ -196609,6 +196927,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-29",
       "Artículo 29. Representación equilibrada de los órganos "
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-5",
+      "Artículo 5. La participación y representación equilibra"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title2",
+      "art-13",
+      "Artículo 13. Confidencialidad."
     ]
   ],
   "expidieron": [
@@ -197343,6 +197673,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-83",
       "Artículo 83. Agencias de viaje."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "exploraciones": [
@@ -197753,6 +198089,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-15",
       "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-61",
+      "Artículo 61. La conservación de la documentación clínic"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación e inspección sanitaria."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido de la historia clínica."
     ]
   ],
   "exportador": [
@@ -199247,6 +199601,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-10",
       "Artículo 10. Fondo de reserva."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-78",
+      "Artículo 78. Participaciones voluntarias."
     ]
   ],
   "extractos": [
@@ -200101,6 +200461,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos vinculados a actividades comerci"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-59",
+      "Artículo 59. Actividades feriales."
     ]
   ],
   "exportados": [
@@ -202695,6 +203061,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-50",
       "Artículo 50. De la seguridad alimentaria."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-25",
+      "Artículo 25. Socio colaborador."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-32",
+      "Artículo 32. Exclusión de socios."
     ]
   ],
   "exacciones": [
@@ -203471,6 +203849,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-81",
+      "Artículo 81. Atribuciones de la Junta Vecinal."
     ]
   ],
   "explanacion": [
@@ -204139,6 +204523,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-31",
+      "Artículo 31. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-41",
+      "Artículo 41. Autorizaciones."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones y sus clases."
     ]
   ],
   "exhibidas": [
@@ -204889,6 +205303,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-10",
       "Artículo 10. Usos que favorecen el desarrollo de la act"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "extemporaneamente": [
@@ -208213,6 +208633,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-99",
       "Artículo 99. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "extravio": [
@@ -211285,6 +211711,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-17",
       "Artículo 17. De las tarifas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-63",
+      "Artículo 63. Responsabilidad de los miembros del órgano"
     ]
   ],
   "explotadores": [
@@ -211773,6 +212205,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-46",
+      "Artículo 46. Personas responsables."
     ]
   ],
   "expuesta": [
@@ -212561,6 +212999,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-16",
       "Artículo 16. Regulación de la venta ambulante."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-38",
+      "Artículo 38. Información."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-39",
+      "Artículo 39. Información."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
     ]
   ],
   "expulsada": [
@@ -213653,6 +214109,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-33",
       "Artículo 33. Clasificación administrativa de los establ"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title6",
+      "art-67",
+      "Artículo 67. El personal inspector."
     ]
   ],
   "expulsiones": [
@@ -215779,6 +216241,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones de cooperativa."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-9",
+      "Artículo 9. Secciones."
     ]
   ],
   "expresaran": [
@@ -218013,6 +218481,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-61",
+      "Artículo 61. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-79",
+      "Artículo 79. Remuneración de las participaciones social"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-95",
+      "Artículo 95. Contabilidad."
     ]
   ],
   "exigieren": [
@@ -218099,6 +218585,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-25",
+      "Artículo 25. Socio colaborador."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-61",
+      "Artículo 61. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-67",
+      "Artículo 67. Procedimiento para la adopción de acuerdos"
     ]
   ],
   "expositiva": [
@@ -219155,6 +219659,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title4",
+      "art-53",
+      "Artículo 53. Del acoso sexual y por razón de sexo."
     ]
   ],
   "expresaren": [
@@ -219199,6 +219709,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-77",
+      "Artículo 77. Participaciones obligatorias."
     ]
   ],
   "exigiere": [
@@ -220995,6 +221511,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-73",
       "Artículo 73. Apoyo público a la iniciativa social sin á"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-30",
+      "Artículo 30. Presupuesto."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-56",
+      "Artículo 56. Información y consentimiento en procedimie"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "extraprocesal": [
@@ -221815,6 +222349,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title11",
       "art-102",
       "Artículo 102. Inspección."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-16",
+      "Artículo 16. Reorganización de los instrumentos de gest"
     ]
   ],
   "expira": [
@@ -223551,6 +224091,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-9",
+      "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-39",
+      "Artículo 39. Zonas saturadas."
     ]
   ],
   "extendida": [
@@ -224003,6 +224555,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-130",
+      "Artículo 130. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-31",
+      "Artículo 31. Talla mínima de peces."
     ]
   ],
   "exigirlos": [
@@ -225495,6 +226059,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-25",
       "Artículo 25. Compromisos de gasto de carácter plurianua"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title11",
+      "art-87",
+      "Artículo 87. Medidas coercitivas."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-60",
+      "Artículo 60. Multas coercitivas."
     ]
   ],
   "eximen": [
@@ -225695,6 +226271,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-22",
       "Artículo 22. Régimen de ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-59",
+      "Artículo 59. Control preventivo de las actividades."
     ]
   ],
   "explicitarse": [
@@ -226037,6 +226625,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-33",
       "Artículo 33. Exención en tasas autonómicas."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-42",
+      "Artículo 42. Autorizaciones, registros, comunicaciones "
     ]
   ],
   "extendieran": [
@@ -226431,6 +227025,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-18",
       "Artículo 18. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de las condiciones de prestac"
     ]
   ],
   "explicitadas": [
@@ -230869,6 +231469,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios de representatividad y participac"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-22",
+      "Artículo 22. Actividades y equipamientos culturales."
     ]
   ],
   "explosion": [
@@ -231357,6 +231963,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "exotermica": [
@@ -231927,6 +232545,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios orientadores de la acción volunt"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-16",
+      "Artículo 16. Tipología de equipamientos comerciales."
     ]
   ],
   "examinando": [
@@ -233367,6 +233991,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-37",
       "Artículo 37. Régimen de contratación y responsabilidad "
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-106",
+      "Artículo 106. Ejercicio de funciones públicas necesaria"
     ]
   ],
   "exhaustivos": [
@@ -234043,6 +234673,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-41",
       "Artículo 41. Formas de gestión."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "exceden": [
@@ -234327,6 +234963,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-29",
       "Artículo 29. Nueva consulta."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-41",
+      "Artículo 41. La atención educativa."
     ]
   ],
   "excesivos": [
@@ -234845,6 +235493,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Pago a proveedores."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-145",
+      "Artículo 145. Otros supuestos de restablecimiento de la"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
     ]
   ],
   "exigirsele": [
@@ -238429,6 +239089,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-88",
+      "Artículo 88. Aplicación de los excedentes. El retorno c"
     ]
   ],
   "extrapresupuestario": [
@@ -240987,6 +241653,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-82",
       "Artículo 82. Información a los socios sobre la fusión."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title9",
+      "art-75",
+      "Artículo 75. Derechos de los profesionales de los centr"
     ]
   ],
   "expongan": [
@@ -241689,6 +242361,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-58",
       "Artículo 58. Medidas generales para la detección, atenc"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-6",
+      "Artículo 6. Verificación de la responsabilidad social."
     ]
   ],
   "examinarla": [
@@ -243597,6 +244275,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Incompatibilidades y deberes."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title4",
+      "art-55",
+      "Artículo 55. Prevención de la discriminación retributiv"
     ]
   ],
   "expidiera": [
@@ -243883,6 +244567,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-8",
       "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-32",
+      "Artículo 32. Información pública."
     ]
   ],
   "exponiendose": [
@@ -245311,6 +246001,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-33",
       "Artículo 33. Clasificación administrativa de los establ"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-63",
+      "Artículo 63. Responsabilidad de los miembros del órgano"
     ]
   ],
   "excesivo": [
@@ -246687,6 +247383,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-110",
       "Artículo 110. Restitución del exceso percibido."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-49",
+      "Artículo 49. Requisitos para el ejercicio de la caza."
     ]
   ],
   "exhiba": [
@@ -246903,6 +247605,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "exhibiente": [
@@ -247467,6 +248175,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-19",
       "Artículo 19. Requisitos específicos del tramo personal "
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-8",
+      "Artículo 8. Acuerdo expresivo de la voluntad inicial de"
     ]
   ],
   "examinado": [
@@ -248723,6 +249437,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-139",
       "Artículo 139. Calificación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-19",
+      "Artículo 19. Eficacia."
     ]
   ],
   "expedirla": [
@@ -249485,6 +250205,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title2",
+      "art-19",
+      "Artículo 19. Prestaciones esenciales."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-49",
+      "Artículo 49. Cierre de empresas o sus instalaciones y s"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-142",
+      "Artículo 142. Servicio de comedor escolar."
     ]
   ],
   "extremadamente": [
@@ -250151,6 +250895,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones administrativas de protección "
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-48",
+      "Artículo 48. Libertad de decisión del paciente."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-14",
+      "Artículo 14. Principios relacionados con el respeto a l"
     ]
   ],
   "excepcionalidad": [
@@ -250711,6 +251467,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-83-bis",
       "Artículo 83 bis. Establecimientos singulares."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-23",
+      "Artículo 23. Acceso a las actuaciones protegidas en mat"
     ]
   ],
   "excederse": [
@@ -251101,6 +251863,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-12",
       "Artículo 12. Ejercicio indirecto de la actividad financ"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-42",
+      "Artículo 42. Funciones públicas necesarias en la mancom"
     ]
   ],
   "excavaciones": [
@@ -252769,6 +253537,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-15",
       "Artículo 15. Infraestructuras y presupuestos."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-36",
+      "Artículo 36. Accesos."
     ]
   ],
   "explote": [
@@ -253361,6 +254135,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-38",
       "Artículo 38. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-137",
+      "Artículo 137. Aplicación de la ley de responsabilidad m"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-14",
+      "Artículo 14. Valores límite de ruido y vibraciones."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de calidad acústica."
     ]
   ],
   "explorar": [
@@ -254179,6 +254971,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-80",
       "Artículo 80. Defensoría de la clientela."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-49",
+      "Artículo 49. Prevención de la discriminación por razón "
     ]
   ],
   "exigente": [
@@ -256591,6 +257389,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-34",
       "Artículo 34. Reservas demaniales."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto y contenidos."
     ]
   ],
   "exteriormente": [
@@ -256821,6 +257631,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-61",
       "Artículo 61. Preservación de la actividad de los puerto"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-31",
+      "Artículo 31. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
     ]
   ],
   "externalizaran": [
@@ -257887,6 +258709,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-58",
       "Artículo 58. Conservación y explotación de los sistemas"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-22",
+      "Artículo 22. Cotos Privados de Caza."
     ]
   ],
   "extracoste": [
@@ -258219,6 +259047,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho al acompañamiento"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho al acompañamiento."
     ]
   ],
   "exp": [
@@ -258751,6 +259585,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-102",
       "Artículo 102. Medidas educativas correctoras."
+    ],
+    [
+      "BOE-A-2010-20015",
+      "title2",
+      "art-8",
+      "Artículo 8. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2010-15028",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidad y reparación de daños."
     ]
   ],
   "excipientes": [
@@ -259171,6 +260017,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-21",
       "Artículo 21. Fomento de la eliminación de la brecha sal"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "excepcionalidades": [
@@ -259925,6 +260777,60 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-49",
       "Artículo 49. Perspectiva de género en la universidad y "
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title5",
+      "art-29",
+      "Artículo 29. Ayudas escolares."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-17",
+      "Artículo 17. Ingreso y promoción en los cuerpos de la f"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-133",
+      "Artículo 133. Cooperación con las corporaciones locales"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-135",
+      "Artículo 135. Colaboración con otras entidades."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-138",
+      "Artículo 138. Finalidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-139",
+      "Artículo 139. Apoyo y financiación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-142",
+      "Artículo 142. Servicio de comedor escolar."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-145",
+      "Artículo 145. El estímulo de la lectura."
     ]
   ],
   "exceptuara": [
@@ -260439,6 +261345,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-52",
+      "Artículo 52. Intervención de los Servicios Sociales de "
     ]
   ],
   "experimentados": [
@@ -261309,6 +262221,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-10",
       "Artículo 10. De los conductores."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-18",
+      "Artículo 18. Financiación de carreteras a explotar en r"
     ]
   ],
   "extendiendo": [
@@ -261569,6 +262487,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-25",
       "Artículo 25. Órganos competentes."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "extrapolacion": [
@@ -261807,6 +262731,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. El precio en los productos y servicios."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-10",
+      "Artículo 10. El precio de los productos y servicios."
     ]
   ],
   "extintivos": [
@@ -261893,6 +262823,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-53",
       "Artículo 53. Principios registrales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-19",
+      "Artículo 19. Eficacia."
     ]
   ],
   "extrinseca": [
@@ -262995,6 +263931,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-10",
       "Artículo 10. Prevención y protección integral contra cu"
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "exoneraran": [
@@ -263771,6 +264713,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "extrapolar": [
@@ -264971,6 +265919,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-24",
       "Artículo 24. Garantía."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-63",
+      "Artículo 63. Responsabilidad de los miembros del órgano"
     ]
   ],
   "exonerable": [
@@ -265269,6 +266223,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicidad de las sesiones."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-5",
+      "Artículo 5. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
     ]
   ],
   "explicativo": [
@@ -266255,6 +267221,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-67",
       "Artículo 67. Explotación de las infraestructuras agrari"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-27",
+      "Artículo 27. Modos de explotación."
     ]
   ],
   "explotaran": [
@@ -267293,6 +268265,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-24",
+      "Artículo 24. Expropiación forzosa de bienes y derechos."
     ]
   ],
   "expropiante": [
@@ -268689,6 +269667,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. El precio en los productos y servicios."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-10",
+      "Artículo 10. El precio de los productos y servicios."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-104",
+      "Artículo 104. La programación general y la memoria anua"
     ]
   ],
   "extracooperativos": [
@@ -269021,6 +270011,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-73",
       "Artículo 73. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-85",
+      "Artículo 85. Ejercicio económico."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-86",
+      "Artículo 86. Cuenta de pérdidas y ganancias del ejercic"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-87",
+      "Artículo 87. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-89",
+      "Artículo 89. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-90",
+      "Artículo 90. Fondo de Reserva Obligatorio."
     ]
   ],
   "expedito": [
@@ -270429,6 +271449,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "examinarlas": [
@@ -272563,6 +273589,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title3",
+      "art-12",
+      "Artículo 12. Participación de otros órganos y entidades"
     ]
   ],
   "experimentara": [
@@ -273947,6 +274979,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-69",
       "Artículo 69. Criterios de aplicación."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-37",
+      "Artículo 37. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-75",
+      "Artículo 75. Servicio de acogimiento familiar."
     ]
   ],
   "extrapresupuestaria": [
@@ -274925,6 +275969,54 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-26",
       "Artículo 26. Objetivos de la Promoción Turística."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-19",
+      "Artículo 19. Cotos Regionales de Caza."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-19",
+      "Artículo 19. La Administración pública y el empleo soci"
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen de personal."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title4",
+      "art-39",
+      "Artículo 39. Reconocimiento de méritos."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title4",
+      "art-42",
+      "Artículo 42. Relaciones del personal de investigación c"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-54",
+      "Artículo 54. Relación con el Espacio Europeo de Investi"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-56",
+      "Artículo 56. Coordinación con otros planes de investiga"
     ]
   ],
   "extraterritoriales": [
@@ -274957,6 +276049,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para ser personas o empresas ben"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "extremenas": [
@@ -275493,6 +276591,72 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-28",
       "Artículo 28. Extremadura como marca turística."
+    ],
+    [
+      "BOE-A-2011-554",
+      "title1",
+      "art-3",
+      "Artículo 3. Zona de atención especial."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-5",
+      "Artículo 5. Evaluación de la responsabilidad social."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-7",
+      "Artículo 7. Calificación de «Empresa socialmente respon"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación del Consejo Autonómico para el fo"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-13",
+      "Artículo 13. Fomento de la responsabilidad social empre"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-16",
+      "Artículo 16. Las Administraciones públicas, la responsa"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-21",
+      "Artículo 21. Objetivos."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-35",
+      "Artículo 35. Registro de los agentes del SECTI."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-50",
+      "Artículo 50. Impulso de la I+D+i empresarial."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-52",
+      "Artículo 52. Proyección nacional e internacional del Si"
     ]
   ],
   "extremeno": [
@@ -279105,6 +280269,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-58",
       "Artículo 58. Duración."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-13",
+      "Artículo 13. Integración del patrimonio de las extintas"
     ]
   ],
   "extremara": [
@@ -279315,6 +280485,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho a la protección de la salud."
     ]
   ],
   "experimento": [
@@ -284451,6 +285627,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-150",
       "Artículo 150."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-27",
+      "Artículo 27. Modos de explotación."
     ]
   ],
   "explotarlo": [
@@ -285107,6 +286289,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-48",
+      "Artículo 48. Constitución y funcionamiento de la asambl"
     ]
   ],
   "excitando": [
@@ -286087,6 +287275,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
     ]
   ],
   "exploratorios": [
@@ -286787,6 +287981,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-69",
       "Artículo 69. Condiciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos."
     ]
   ],
   "expenden": [
@@ -286813,6 +288013,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-69",
       "Artículo 69. Condiciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos."
     ]
   ],
   "expidiendosele": [
@@ -286861,6 +288067,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-30",
       "Artículo 30. Derecho y deber de convivencia."
+    ],
+    [
+      "BOE-A-2010-15028",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas de convivencia."
     ]
   ],
   "extremandose": [
@@ -290623,6 +291835,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos relacionados con la integridad e i"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-32",
+      "Artículo 32. Derecho a limitar la grabación y difusión "
     ]
   ],
   "exaccionara": [
@@ -291539,6 +292757,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-63",
       "Artículo 63. Funciones y composición."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-81",
+      "Artículo 81. Transmisión de las participaciones."
     ]
   ],
   "expresaron": [
@@ -291707,6 +292931,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ]
+  ],
+  "excluyeren": [
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-23",
+      "Artículo 23. Socio temporal."
+    ]
+  ],
+  "extrarradios": [
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ]
+  ],
+  "expandiendo": [
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-52",
+      "Artículo 52. Proyección nacional e internacional del Si"
     ]
   ]
 };

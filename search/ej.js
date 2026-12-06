@@ -14387,6 +14387,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-31",
       "Artículo 31. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-5",
+      "Artículo 5. Prerrogativas, competencias y potestades de"
     ]
   ],
   "ejes": [
@@ -25471,6 +25477,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-23",
+      "Artículo 23. Refugios para la Caza."
     ]
   ],
   "ejercerlos": [
@@ -26249,6 +26261,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-33",
       "Artículo 33. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title3",
+      "art-6",
+      "Artículo 6. Comunicación previa."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title4",
+      "art-16",
+      "Artículo 16. Declaración de Nueva Empresa."
     ]
   ],
   "ejecutarse": [
@@ -32209,6 +32233,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-19",
       "Artículo 19. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-29",
+      "Artículo 29. Acciones judiciales."
     ]
   ],
   "ejecutoriedad": [
@@ -32849,6 +32879,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-38",
       "Artículo 38. Municipios."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ejercerse": [
@@ -37945,6 +37981,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificaciones sobre régimen de suelo."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones del Jefe del Servicio de Gestión"
     ]
   ],
   "ejecutase": [
@@ -39193,6 +39235,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-101",
       "Artículo 101. Control y verificación."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-146",
+      "Artículo 146. Ejecución subsidiaria."
     ]
   ],
   "ejecute": [
@@ -42115,6 +42163,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-60",
       "Artículo 60. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-64",
+      "Artículo 64. Acción social e individual de responsabili"
     ]
   ],
   "ejerciten": [
@@ -42933,6 +42987,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-28",
       "Artículo 28. Comités de Ética Asistencial"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-46",
+      "Artículo 46. Forma de convocatoria."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-71",
+      "Artículo 71. Potestades de las entidades locales menore"
     ]
   ],
   "ejercerlo": [
@@ -44115,6 +44181,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-6",
       "Artículo 6. Reserva autonómica de derechos de plantació"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-35",
+      "Artículo 35. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos de las mujeres que viven en el me"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "ejemplaridad": [
@@ -46169,6 +46253,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-31",
       "Artículo 31. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
     ]
   ],
   "ejercitasen": [
@@ -46741,6 +46831,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-23",
       "Artículo 23. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-5",
+      "Artículo 5. Prerrogativas, competencias y potestades de"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración de la Com"
     ]
   ],
   "ejecutoriados": [
@@ -48271,6 +48373,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-56",
+      "Artículo 56. Competencia de gestión y poder de represen"
     ]
   ],
   "ejecutantes": [
@@ -49773,6 +49881,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-40",
       "Artículo 40. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-22",
+      "Artículo 22. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-26",
+      "Artículo 26. Desarrollo."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-30",
+      "Artículo 30. Funciones de asistencia."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title3",
+      "art-32",
+      "Artículo 32. Profesionales de las políticas de juventud"
     ]
   ],
   "ejerciere": [
@@ -53471,6 +53603,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones de las escalas."
+    ]
+  ],
+  "ejemplificadores": [
+    [
+      "BOE-A-2011-2547",
+      "title7",
+      "art-113",
+      "Artículo 113. Investigación, desarrollo e innovación en"
     ]
   ]
 };

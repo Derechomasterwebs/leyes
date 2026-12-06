@@ -1144,5 +1144,19 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "art-192",
       "Artículo 192. Autorización autonómica de las ECUs."
     ]
+  ],
+  "dne": [
+    [
+      "BOE-A-2010-19049",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title4",
+      "art-16",
+      "Artículo 16. Declaración de Nueva Empresa."
+    ]
   ]
 };

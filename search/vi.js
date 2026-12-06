@@ -7391,6 +7391,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-19",
       "Artículo 19. Otras funciones de la Federación Canaria d"
+    ],
+    [
+      "BOE-A-2010-20015",
+      "title2",
+      "art-8",
+      "Artículo 8. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-11",
+      "Artículo 11. Promoción y protección de la sanidad ambie"
     ]
   ],
   "viaria": [
@@ -12383,6 +12395,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Garantía de derechos."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios informadores."
     ]
   ],
   "vinculado": [
@@ -15331,6 +15349,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-65",
       "Artículo 65. Ejercicio."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-17",
+      "Artículo 17. Inspección de aguas para la pesca."
     ]
   ],
   "visualizacion": [
@@ -15867,6 +15891,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-65",
       "Artículo 65. Cultura."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
     ]
   ],
   "violencia": [
@@ -25643,6 +25673,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-50",
       "Artículo 50. Dirección de la cooperativa."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-28",
+      "Artículo 28. Usos de la historia clínica."
     ]
   ],
   "virtuales": [
@@ -29107,6 +29143,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-26",
+      "Artículo 26. Derechos de las mujeres mayores."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "viceversa": [
@@ -54857,6 +54911,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-80",
       "Artículo 80. Defensoría de la clientela."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-56",
+      "Artículo 56. Competencia de gestión y poder de represen"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "viniendo": [
@@ -59301,6 +59367,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-112",
       "Artículo 112. Aseguramiento."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-34",
+      "Artículo 34. Escala de agentes facultativos medioambien"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-74",
+      "Artículo 74. Requisitos para la creación de entidades l"
     ]
   ],
   "viables": [
@@ -60643,6 +60721,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-40",
       "Artículo 40. Actuaciones de colaboración."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-56",
+      "Artículo 56. Competencia de gestión y poder de represen"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-101",
+      "Artículo 101. La escolarización en centros públicos y p"
     ]
   ],
   "violentamente": [
@@ -61549,6 +61639,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-16",
+      "Artículo 16. Planes de seguridad vial."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-15",
+      "Artículo 15. Emisores acústicos."
     ]
   ],
   "visitas": [
@@ -64227,6 +64329,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-26",
       "Artículo 26. Estructura y organización de personal."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "vivas": [
@@ -64901,6 +65009,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-60",
       "Artículo 60. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-63",
+      "Artículo 63. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-91",
+      "Artículo 91. Decomiso."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-13",
+      "Artículo 13. Escenarios para concursos de pesca."
     ]
   ],
   "viaductos": [
@@ -65065,6 +65191,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "viajes": [
@@ -71043,6 +71175,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2011-2908",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para el establecimiento de las co"
     ]
   ],
   "vistos": [
@@ -71129,6 +71267,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Generación de créditos."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "videojuegos": [
@@ -72433,6 +72577,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación de la Tasa 19 por prestación "
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-18",
+      "Artículo 18. Estatuto personal."
     ]
   ],
   "videocasetes": [
@@ -75495,6 +75645,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-47",
       "Artículo 47. Medidas respecto del personal funcionario,"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el sistema educativo."
     ]
   ],
   "viven": [
@@ -77281,6 +77437,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
     ]
   ],
   "vizcaya": [
@@ -79637,6 +79799,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "articulo-vigesimo",
       "Artículo vigésimo."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-32",
+      "Artículo 32. Nuevas disposiciones adicionales del texto"
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-34",
+      "Artículo 34. Escala de agentes facultativos medioambien"
     ]
   ],
   "vinculaciones": [
@@ -81249,6 +81423,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-52-bis",
       "Artículo 52 bis. Publicidad y comercialización de activ"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-33",
+      "Artículo 33. Confidencialidad de los datos genéticos."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-34",
+      "Artículo 34. Confidencialidad de otros datos especialme"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-6",
+      "Artículo 6. Confidencialidad de los datos genéticos."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-7",
+      "Artículo 7. Confidencialidad de otros datos especialmen"
     ]
   ],
   "vive": [
@@ -81593,6 +81791,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-81",
       "Artículo 81. Modificación de la Ley 13/2006."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-50",
+      "Artículo 50. Concepto de riesgo de desprotección."
     ]
   ],
   "violentos": [
@@ -82321,6 +82525,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-32",
       "Artículo 32. Oficina de Atención a la Víctima del Delit"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-33",
+      "Artículo 33. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-135",
+      "Artículo 135. Colaboración con otras entidades."
     ]
   ],
   "virus": [
@@ -82869,6 +83085,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificación del título IV del texto refun"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-23",
+      "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
     ]
   ],
   "visibilidad": [
@@ -84873,6 +85095,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-44",
       "Artículo 44. Deberes específicos."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
     ]
   ],
   "vision": [
@@ -87117,6 +87351,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Sobre la persona representante designada e"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-46",
+      "Artículo 46. Salud y Género."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-54",
+      "Artículo 54. Voluntades anticipadas."
     ]
   ],
   "videos": [
@@ -87767,6 +88019,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-29",
+      "Artículo 29. Derecho a la intimidad."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-32",
+      "Artículo 32. Derecho a limitar la grabación y difusión "
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la intimidad."
     ]
   ],
   "victimizacion": [
@@ -88375,6 +88651,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-20",
       "Artículo 20. Estrategias de las medidas de sensibilizac"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección ante la victimización secundari"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title4",
+      "art-45",
+      "Artículo 45. Protocolos de Intervención."
     ]
   ],
   "visibilizando": [
@@ -90993,6 +91281,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. De los conductores."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-27",
+      "Artículo 27. Derechos de las mujeres viudas."
     ]
   ],
   "vitalicio": [
@@ -91689,6 +91983,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipos y características de prestaciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-91",
+      "Artículo 91. Decomiso."
     ]
   ],
   "vitrinas": [
@@ -91781,6 +92081,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-16",
+      "Artículo 16. Tipología de equipamientos comerciales."
     ]
   ],
   "vinagre": [
@@ -92453,6 +92759,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-40",
       "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
     ]
   ],
   "viere": [
@@ -95155,6 +95467,84 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-22",
       "Artículo 22. Planificación y gestión medioambiental."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-34",
+      "Artículo 34. Informe del ayuntamiento."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-64",
+      "Artículo 64. Procedimiento de licencia de actividad."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-7",
+      "Artículo 7. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-14",
+      "Artículo 14. Valores límite de ruido y vibraciones."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-19",
+      "Artículo 19. Servidumbres acústicas de infraestructuras"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-23",
+      "Artículo 23. Sensibilización y formación."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-32",
+      "Artículo 32. Calidad acústica en la edificación."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-33",
+      "Artículo 33. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-39",
+      "Artículo 39. Zonas saturadas."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-42",
+      "Artículo 42. Ejercicio de la actividad de inspección."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias de las corporaciones locales."
     ]
   ],
   "vientos": [
@@ -96381,6 +96771,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title4",
+      "art-22",
+      "Artículo 22. Provisión de los órganos de dirección de l"
     ]
   ],
   "vivero": [
@@ -99145,6 +99547,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-23",
+      "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
     ]
   ],
   "visor": [
@@ -99837,6 +100245,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-20",
+      "Artículo 20. Mapas de ruido."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-36",
+      "Artículo 36. Coordinación de actuaciones en la elaborac"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-18",
+      "Artículo 18. Organización administrativa y territorial."
     ]
   ],
   "vigesimocuarta": [
@@ -104061,6 +104487,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-58",
       "Artículo 58. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title5",
+      "art-99",
+      "Artículo 99. Seguimiento y vigilancia."
     ]
   ],
   "visite": [
@@ -109197,6 +109629,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-29",
       "Artículo 29. Recuperación e integración paisajística de"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "vigilada": [
@@ -109625,6 +110063,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-91",
       "Artículo 91. Medidas de medio abierto."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title5",
+      "art-89",
+      "Artículo 89. Servicio de intervención en medio abierto."
     ]
   ],
   "viejos": [
@@ -110373,6 +110817,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de la Ley Foral del Impuest"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-134",
+      "Artículo 134. Cooperación con las universidades."
     ]
   ],
   "vilagarcia": [
@@ -112231,6 +112681,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-42",
+      "Artículo 42. Ejercicio de la actividad de inspección."
     ]
   ],
   "virolas": [
@@ -112407,6 +112863,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "viviere": [
@@ -114779,6 +115247,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
     ]
   ],
   "vicedirector": [
@@ -116571,6 +117045,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-44",
       "Artículo 44. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices Sectoriales de Equipamiento Co"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-25",
+      "Artículo 25. Otros supuestos."
     ]
   ],
   "virica": [
@@ -117029,6 +117515,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-60",
       "Artículo 60. Procedimiento de inspección de la segurida"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-16",
+      "Artículo 16. Tipología de equipamientos comerciales."
     ]
   ],
   "visitador": [
@@ -118779,6 +119271,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de la Ley Foral del Impuest"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-69",
+      "Artículo 69. Estructura y oferta."
     ]
   ],
   "virtualizacion": [
@@ -120877,6 +121375,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-11",
       "Artículo 11. Promoción cultural de las lenguas y modali"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-22",
+      "Artículo 22. Actividades y equipamientos culturales."
     ]
   ],
   "vicealcaldesas": [
@@ -123197,6 +123701,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para el ejercicio de la caza."
+    ]
+  ],
+  "vinculatoria": [
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-39",
+      "Artículo 39. Contenido y publicidad de la resolución."
+    ]
+  ],
+  "vibratorio": [
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-24",
+      "Artículo 24. Planificación y ordenación territorial."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-30",
+      "Artículo 30. Infraestructuras existentes."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-32",
+      "Artículo 32. Calidad acústica en la edificación."
+    ]
+  ],
+  "vibratorios": [
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación de las infracciones."
     ]
   ]
 };

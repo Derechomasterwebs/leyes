@@ -769,6 +769,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title4",
       "art-12",
       "Artículo 12. Financiación pública para la creación y la"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-17",
+      "Artículo 17. Fomento de la responsabilidad social empre"
     ]
   ],
   "pymes": [

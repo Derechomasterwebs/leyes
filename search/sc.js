@@ -1058,5 +1058,13 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "art-34",
       "Artículo 34. Superficie construida ponderada de las áre"
     ]
+  ],
+  "scattering": [
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
   ]
 };

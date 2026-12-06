@@ -28369,6 +28369,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-73",
       "Artículo 73. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title6",
+      "art-19",
+      "Artículo 19. Ejercicio de la función inspectora."
     ]
   ],
   "cautelar": [
@@ -37023,6 +37029,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-53",
       "Artículo 53. Transferencia de tecnología y de conocimie"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-84",
+      "Artículo 84. Participaciones especiales."
     ]
   ],
   "caducados": [
@@ -37613,6 +37625,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-37",
       "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-164",
+      "Artículo 164. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-57",
+      "Artículo 57. Sanciones."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title4",
+      "art-32",
+      "Artículo 32. Autocontrol."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-60",
+      "Artículo 60. Sanciones accesorias."
     ]
   ],
   "causen": [
@@ -39827,6 +39863,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-46",
       "Artículo 46. Documentación del Patrimonio Cultural de C"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "cargadas": [
@@ -48561,6 +48603,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-37",
+      "Artículo 37. Artes y medios permitidos para la pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-38",
+      "Artículo 38. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title8",
+      "art-48",
+      "Artículo 48. Documentación para la autorización de las "
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "carnicas": [
@@ -52387,6 +52453,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-132",
       "Artículo 132. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-31",
+      "Artículo 31. Talla mínima de peces."
     ]
   ],
   "canas": [
@@ -52485,6 +52557,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-38",
+      "Artículo 38. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "cancelaciones": [
@@ -53093,6 +53177,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Distribución competencial."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-81",
+      "Artículo 81. Infracciones leves."
     ]
   ],
   "campanas": [
@@ -61215,6 +61305,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-38",
       "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title1",
+      "art-2",
+      "Artículo 2. La acción de cazar."
     ]
   ],
   "canceladas": [
@@ -64129,6 +64225,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la «Universidad Internaci"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-4",
+      "Artículo 4. Los principios rectores del sistema educati"
     ]
   ],
   "caracterizan": [
@@ -69405,6 +69507,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
     ]
   ],
   "capaciten": [
@@ -75827,6 +75935,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-14",
       "Artículo 14. Complemento por incapacidad temporal, emba"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
     ]
   ],
   "catorce": [
@@ -80923,6 +81037,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-13",
       "Artículo 13. Potestad de control e intervención de la a"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title4",
+      "art-22",
+      "Artículo 22. Tipificación y prescripción de infraccione"
     ]
   ],
   "causadas": [
@@ -89307,6 +89433,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title5",
+      "art-92",
+      "Artículo 92. Servicio de internamiento."
     ]
   ],
   "causalidad": [
@@ -89585,6 +89717,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-11",
       "Artículo 11. Resolución de las solicitudes."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de simultaneidad y preferencia."
     ]
   ],
   "capitulos": [
@@ -92473,6 +92611,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-63",
+      "Artículo 63. Responsabilidad de los miembros del órgano"
     ]
   ],
   "carpetas": [
@@ -92585,6 +92729,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-80",
       "Artículo 80. Autorización insular de eventos deportivos"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title5",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "cadena": [
@@ -109051,6 +109201,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-35",
       "Artículo 35. Participación en la Administración de la C"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title2",
+      "art-9",
+      "Artículo 9. Comunidades Castellanas y Leonesas en el ex"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas de promoción turística."
     ]
   ],
   "cauciones": [
@@ -112289,6 +112451,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-81",
       "Artículo 81. Modificación del artículo 15 de la Ley 9/2"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-2",
+      "Artículo 2. Función de servicio público."
     ]
   ],
   "catalanas": [
@@ -113089,6 +113257,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-178",
       "Artículo 178. Modificación del artículo 10 de la Ley 26"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-2",
+      "Artículo 2. Lengua propia y lenguas oficiales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-15",
+      "Artículo 15. Universidades."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "catalunya": [
@@ -124897,6 +125101,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-27",
       "Artículo 27. Depuración de aguas residuales (B)."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto de desprotección moderada."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-57",
+      "Artículo 57. Servicio de intervención familiar."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-73",
+      "Artículo 73. Servicio de intervención familiar especial"
     ]
   ],
   "canalice": [
@@ -127305,6 +127533,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-36",
       "Artículo 36. Fusión de las entidades de previsión socia"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-27",
+      "Artículo 27. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-44",
+      "Artículo 44. Daños al dominio público viario."
     ]
   ],
   "campana": [
@@ -136499,6 +136739,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-106-quater",
       "Artículo 106 quáter. Infracciones muy graves en materia"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-119",
+      "Artículo 119. Extinción."
+    ],
+    [
+      "BOE-A-2011-2213",
+      "title1",
+      "art-3",
+      "Artículo 3. Cesión de los bienes."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "catastroficos": [
@@ -138537,6 +138795,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-18",
       "Artículo 18. Organización de la colombofilia en Canaria"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-125",
+      "Artículo 125. Suspensión y excedencia."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-92",
+      "Artículo 92. Retirada y devolución de armas."
     ]
   ],
   "caracterizacion": [
@@ -143151,6 +143421,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title5",
+      "art-48",
+      "Artículo 48. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title11",
+      "art-110",
+      "Artículo 110. Financiación compartida."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title1",
+      "art-4",
+      "Artículo 4. Las piezas de caza."
     ]
   ],
   "cancelen": [
@@ -144731,6 +145019,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-55",
+      "Artículo 55. Planes de orientación comercial."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-39",
+      "Artículo 39. Concepto y régimen jurídico."
     ]
   ],
   "cargaderos": [
@@ -147453,6 +147753,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title12",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-133",
+      "Artículo 133. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-30",
+      "Artículo 30. Régimen retributivo."
     ]
   ],
   "calificada": [
@@ -150617,6 +150929,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-104",
       "Artículo 104. Infracciones muy graves"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias de las corporaciones locales."
     ]
   ],
   "carpinteria": [
@@ -151557,6 +151875,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-24",
       "Artículo 24. Modificación del anexo 1 de la Ley 6/2009."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-30",
+      "Artículo 30. Tipos de establecimientos de alojamiento t"
     ]
   ],
   "casa": [
@@ -153269,6 +153593,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-19",
       "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
     ]
   ],
   "caritativo": [
@@ -157863,6 +158193,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-72",
       "Artículo 72. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades turísticas complementarias y c"
     ]
   ],
   "cargado": [
@@ -158413,6 +158749,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-128",
       "Artículo 128. Prescripción."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-160",
+      "Artículo 160. Infracciones administrativas."
     ]
   ],
   "cargados": [
@@ -161557,6 +161899,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-72",
       "Artículo 72. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-6",
+      "Artículo 6. Instalaciones de servicios en las carretera"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "cadiz": [
@@ -164693,6 +165047,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-54",
+      "Artículo 54. Recursos turísticos estratégicos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-5",
+      "Artículo 5. Los ejes básicos del sistema educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-47",
+      "Artículo 47. Finalidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-56",
+      "Artículo 56. Materias y ámbitos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-89",
+      "Artículo 89. Otras enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-120",
+      "Artículo 120. Principios de equidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-133",
+      "Artículo 133. Cooperación con las corporaciones locales"
     ]
   ],
   "calificador": [
@@ -167489,6 +167891,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-142",
+      "Artículo 142. Competencia para ordenar el cese de activ"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-51",
+      "Artículo 51. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-20",
+      "Artículo 20. Otorgamiento del consentimiento por repres"
     ]
   ],
   "casados": [
@@ -175385,6 +175805,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-51",
+      "Artículo 51. Adopción de acuerdos."
     ]
   ],
   "carecera": [
@@ -176647,6 +177073,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "cartografico": [
@@ -180149,6 +180593,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2010-20015",
+      "title2",
+      "art-8",
+      "Artículo 8. Responsabilidad y reparación de daños."
     ]
   ],
   "caudal": [
@@ -181523,6 +181973,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-11",
       "Artículo 11. Efectos de los informes."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-69",
+      "Artículo 69. Sanciones accesorias."
     ]
   ],
   "causahabientes": [
@@ -183867,6 +184323,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Autorización para el comienzo de actividade"
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title3",
+      "art-11",
+      "Artículo 11. Enseñanza universitaria."
     ]
   ],
   "catedras": [
@@ -183995,6 +184457,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-36",
       "Artículo 36. Igualdad de oportunidades en el ámbito de "
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-35",
+      "Artículo 35. Igualdad de trato y de oportunidades en la"
     ]
   ],
   "carbono": [
@@ -187773,6 +188241,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-31-bis",
       "Artículo 31 bis. Estatus durante una suspensión de lice"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-57",
+      "Artículo 57. Caza deportiva."
     ]
   ],
   "campeones": [
@@ -191669,6 +192143,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "captaciones": [
@@ -193451,6 +193931,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-34",
       "Artículo 34. Causas de la pérdida de calificación de ma"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-23",
+      "Artículo 23. Causas de la descalificación de la mancomu"
     ]
   ],
   "causantes": [
@@ -195341,6 +195827,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title4",
+      "art-22",
+      "Artículo 22. Provisión de los órganos de dirección de l"
     ]
   ],
   "cante": [
@@ -195893,6 +196391,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title4",
+      "art-22",
+      "Artículo 22. Tipificación y prescripción de infraccione"
     ]
   ],
   "calculadas": [
@@ -199329,6 +199833,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-15",
       "Artículo 15. Trámites administrativos «post mortem»."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "canerias": [
@@ -199491,6 +200001,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-40",
       "Artículo 40. Actividades sometidas a declaración respon"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicio turístico de restauración."
     ]
   ],
   "carnes": [
@@ -202685,6 +203201,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
     ]
   ],
   "calamidades": [
@@ -203581,6 +204103,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "carroceria": [
@@ -204299,6 +204839,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuota líquida y bonificación."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-16",
+      "Artículo 16. Duración del mandato."
     ]
   ],
   "calentamiento": [
@@ -206387,6 +206933,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "categoricamente": [
@@ -207761,6 +208313,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y principios."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "calentadas": [
@@ -209535,6 +210105,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-11",
       "Artículo 11. Reglamentos sectoriales."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-22",
+      "Artículo 22. La Administración pública consumidora."
     ]
   ],
   "cannabidiol": [
@@ -210523,6 +211099,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del Plan de Carreteras."
     ]
   ],
   "catenaria": [
@@ -210731,6 +211313,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-30",
+      "Artículo 30. Condiciones de franqueabilidad de peces."
     ]
   ],
   "cambiadores": [
@@ -211691,6 +212279,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-12",
+      "Artículo 12. Tramos de pesca sin muerte."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-31",
+      "Artículo 31. Talla mínima de peces."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-61",
+      "Artículo 61. Criterios para la graduación de las sancio"
     ]
   ],
   "caramelos": [
@@ -212195,6 +212807,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-60",
       "Artículo 60. Actuaciones de apoyo a la familia."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-54",
+      "Artículo 54. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-85",
+      "Artículo 85. Finalidad."
     ]
   ],
   "cac": [
@@ -214399,6 +215023,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-35",
       "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
     ]
   ],
   "capacite": [
@@ -216707,6 +217337,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-62",
+      "Artículo 62. Acuerdos."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-76",
+      "Artículo 76. Consecuencias del incumplimiento de los pr"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-91",
+      "Artículo 91. Decomiso."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-13",
+      "Artículo 13. Escenarios para concursos de pesca."
     ]
   ],
   "canalizados": [
@@ -217373,6 +218033,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "cambiantes": [
@@ -217591,6 +218257,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title8",
+      "art-82",
+      "Artículo 82. Atención integrada de carácter social y sa"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-154",
+      "Artículo 154. Organización de la formación permanente."
     ]
   ],
   "cableados": [
@@ -220025,6 +220703,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-7",
       "Artículo 7. Principios generales de actuación administr"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title7",
+      "art-113",
+      "Artículo 113. Investigación, desarrollo e innovación en"
     ]
   ],
   "cartucheria": [
@@ -224423,6 +225107,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Municipio Industrial Excelente."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-35",
+      "Artículo 35. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title7",
+      "art-87",
+      "Artículo 87."
     ]
   ],
   "canamo": [
@@ -225301,6 +225997,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-28",
       "Artículo 28. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title6",
+      "art-68",
+      "Artículo 68. Responsabilidad patrimonial por daños prod"
     ]
   ],
   "cabria": [
@@ -225351,6 +226053,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos de adjudicación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "cambiarios": [
@@ -226077,6 +226785,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-106",
       "Artículo 106. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-53",
+      "Artículo 53. Calificación."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title2",
+      "art-16",
+      "Artículo 16. El catálogo de servicios sociales de Casti"
     ]
   ],
   "canalizan": [
@@ -229591,6 +230311,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del Plan de Carreteras."
     ]
   ],
   "canalizarse": [
@@ -230565,6 +231297,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-19",
+      "Artículo 19. Colaboración de particulares."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-36",
+      "Artículo 36. Accesos."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-11",
+      "Artículo 11. Características fotométricas de los pavime"
     ]
   ],
   "carecieren": [
@@ -232673,6 +233435,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios y objetivos de la Política cloud"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-32",
+      "Artículo 32. Piezas de caza en cautividad."
     ]
   ],
   "calibrara": [
@@ -233817,6 +234585,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-136",
       "Artículo 136. Características, estructura y ámbito comp"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title7",
+      "art-100",
+      "Artículo 100. Funciones."
     ]
   ],
   "cantabro": [
@@ -235391,6 +236165,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-35",
       "Artículo 35. Armas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
     ]
   ],
   "cardumenes": [
@@ -235545,6 +236325,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "calarse": [
@@ -238581,6 +239367,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-93",
       "Artículo 93. Sobre la atención de emergencia y especial"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-59",
+      "Artículo 59. Convenios de cooperación."
     ]
   ],
   "cargamentos": [
@@ -238861,6 +239653,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-155",
+      "Artículo 155. Socios, órganos y derecho de voto."
     ]
   ],
   "canela": [
@@ -241037,6 +241835,90 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title1",
+      "art-2",
+      "Artículo 2. La acción de cazar."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-21",
+      "Artículo 21. Cotos Sociales."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-26",
+      "Artículo 26. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-48",
+      "Artículo 48. El cazador y el personal auxiliar."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-49",
+      "Artículo 49. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-83",
+      "Artículo 83. Registro Extremeño de Infractores de Caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-87",
+      "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
     ]
   ],
   "cacle": [
@@ -241891,6 +242773,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-16",
       "Artículo 16. Sanciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title11",
+      "art-83",
+      "Artículo 83. Sanciones."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "cambiados": [
@@ -242211,6 +243105,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-86",
       "Artículo 86. Pastoreo."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "campmojo": [
@@ -242299,6 +243199,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "caberle": [
@@ -243531,6 +244437,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-60",
       "Artículo 60. Constitución del capital social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-7",
+      "Artículo 7. Capital social y responsabilidad."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "capitalizada": [
@@ -244327,6 +245245,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-57",
+      "Artículo 57. Caza deportiva."
     ]
   ],
   "causo": [
@@ -246213,6 +247137,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-116",
       "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la asistencia sanitaria de calid"
     ]
   ],
   "carestia": [
@@ -247901,6 +248831,126 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-19",
+      "Artículo 19. Cotos Regionales de Caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-21",
+      "Artículo 21. Cotos Sociales."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-24",
+      "Artículo 24. Zonas de Caza Limitada."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-27",
+      "Artículo 27. Oferta Pública de Caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-28",
+      "Artículo 28. Cazadores participantes en la Oferta Públi"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-33",
+      "Artículo 33. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-43",
+      "Artículo 43. Planes Técnicos de Caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-46",
+      "Artículo 46. Certificación de calidad cinegética."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-47",
+      "Artículo 47. Ayudas, subvenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-48",
+      "Artículo 48. El cazador y el personal auxiliar."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-50",
+      "Artículo 50. La licencia de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-52",
+      "Artículo 52. Vigencia de las licencias de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-57",
+      "Artículo 57. Caza deportiva."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title7",
+      "art-71",
+      "Artículo 71. Sociedades Locales de Cazadores y otras en"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title7",
+      "art-72",
+      "Artículo 72. Organizaciones Profesionales de Caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title7",
+      "art-75",
+      "Artículo 75. Agentes de la autoridad de la Consejería c"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-87",
+      "Artículo 87. Infracciones muy graves y sus sanciones."
     ]
   ],
   "campeo": [
@@ -248321,6 +249371,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-22",
       "Artículo 22. Actuaciones administrativas en materia de "
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-11",
+      "Artículo 11. Tipos de áreas acústicas."
     ]
   ],
   "caliza": [
@@ -250551,6 +251607,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Reservas en los alojamientos turísticos y o"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-38",
+      "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-39",
+      "Artículo 39. Categorías."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "cascos": [
@@ -250751,6 +251825,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices Sectoriales de Equipamiento Co"
     ]
   ],
   "cabana": [
@@ -252213,6 +253293,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios de graduación de las sanciones."
     ]
   ],
   "captando": [
@@ -252365,6 +253451,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-13",
       "Artículo 13. Gobernanza del enfoque institucional."
+    ],
+    [
+      "BOE-A-2011-1648",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de modificación del catálogo."
     ]
   ],
   "cards": [
@@ -252763,6 +253855,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-50",
       "Artículo 50. Seguridad en la caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-58",
+      "Artículo 58. Seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "cazadas": [
@@ -253373,6 +254477,84 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-48",
+      "Artículo 48. El cazador y el personal auxiliar."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-49",
+      "Artículo 49. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Formación y profesionalización del caz"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-54",
+      "Artículo 54. Armas y seguro obligatorio."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-57",
+      "Artículo 57. Caza deportiva."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title6",
+      "art-69",
+      "Artículo 69. Responsabilidad por daños del cazador."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title7",
+      "art-71",
+      "Artículo 71. Sociedades Locales de Cazadores y otras en"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title7",
+      "art-72",
+      "Artículo 72. Organizaciones Profesionales de Caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-87",
+      "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-92",
+      "Artículo 92. Retirada y devolución de armas."
     ]
   ],
   "caceria": [
@@ -253627,6 +254809,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-62",
       "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "carnivoros": [
@@ -253871,6 +255059,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-49",
       "Artículo 49. Planes de formación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-61",
+      "Artículo 61. Finalidad."
     ]
   ],
   "calificarlos": [
@@ -254639,6 +255833,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-76",
       "Artículo 76. Decomiso de artes y ejemplares pescados."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-41",
+      "Artículo 41. Anillamiento y marcado de especies cinegét"
     ]
   ],
   "calostro": [
@@ -255091,6 +256291,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-132",
       "Artículo 132. Preparación para la vida independiente."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-41",
+      "Artículo 41. Responsabilidades del Sistema Público de S"
     ]
   ],
   "castrenses": [
@@ -255247,6 +256453,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-38",
+      "Artículo 38. Concepto."
     ]
   ],
   "cabezales": [
@@ -257293,6 +258505,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-36",
       "Artículo 36. El Consejo Gallego de Acción Voluntaria."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "castanas": [
@@ -257423,6 +258641,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-60",
       "Artículo 60. Capital social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "canjeada": [
@@ -257851,6 +259075,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "caias": [
@@ -259607,6 +260843,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-24",
       "Artículo 24. Funciones de la Biblioteca de Castilla-La "
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-52",
+      "Artículo 52. Desarrollo turístico sostenible."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-14",
+      "Artículo 14. Investigación biosanitaria y biotecnológic"
     ]
   ],
   "capellanes": [
@@ -260037,6 +261285,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-133",
+      "Artículo 133. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "canalizarlo": [
@@ -260125,6 +261379,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-16",
       "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicio turístico de restauración."
     ]
   ],
   "cautivo": [
@@ -260507,6 +261767,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "campesinas": [
@@ -262293,6 +263565,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-38",
+      "Artículo 38. Otras limitaciones."
     ]
   ],
   "calcinacion": [
@@ -262443,6 +263721,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-68",
       "Artículo 68. Finalidad de la prevención."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-37",
+      "Artículo 37. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-57",
+      "Artículo 57. Servicio de intervención familiar."
     ]
   ],
   "cabuyeria": [
@@ -265713,6 +267003,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Denominación."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title6",
+      "art-94",
+      "Artículo 94. Programas de cooperación al desarrollo."
     ]
   ],
   "causaban": [
@@ -266497,6 +267793,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Especies de interés cinegético."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-44",
+      "Artículo 44. Orden General de Vedas."
     ]
   ],
   "cazado": [
@@ -266751,6 +268053,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-53",
       "Artículo 53. Requisitos."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
     ]
   ],
   "cado": [
@@ -267449,6 +268757,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-37",
+      "Artículo 37. Artes y medios permitidos para la pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "cazadoras": [
@@ -267681,6 +269007,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title9",
+      "art-87",
+      "Artículo 87. Fomento de la iniciativa social sin ánimo "
+    ],
+    [
+      "BOE-A-2011-402",
+      "title10",
+      "art-104-bis",
+      "Artículo 104 bis. Órgano de participación de entidades "
     ]
   ],
   "carrerada": [
@@ -268241,6 +269579,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "caneras": [
@@ -268261,6 +269605,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "capacitarla": [
@@ -268311,6 +269661,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-39",
       "Artículo 39. Protección de los términos referidos a la "
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-44",
+      "Artículo 44. Especialidades."
     ]
   ],
   "capacitadores": [
@@ -269075,6 +270431,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-82",
+      "Artículo 82. Infracciones graves."
     ]
   ],
   "capitaneen": [
@@ -269763,6 +271125,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Municipio Industrial Excelente."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-5",
+      "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
     ]
   ],
   "caminales": [
@@ -270039,6 +271407,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-32",
       "Artículo 32. Beneficiarias de las subvenciones para gas"
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-17",
+      "Artículo 17. Suelo rústico protegido."
     ]
   ],
   "caducifolias": [
@@ -270515,6 +271889,52 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-37",
       "Artículo 37. Consejería competente en materia de protec"
+    ]
+  ],
+  "caropa": [
+    [
+      "BOE-A-2011-2213",
+      "title1",
+      "art-3",
+      "Artículo 3. Cesión de los bienes."
+    ],
+    [
+      "BOE-A-2011-2213",
+      "title1",
+      "art-4",
+      "Artículo 4. Administración del resto de bienes."
+    ]
+  ],
+  "casla": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "cazan": [
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-22",
+      "Artículo 22. Cotos Privados de Caza."
+    ]
+  ],
+  "capturase": [
+    [
+      "BOE-A-2010-19048",
+      "title3",
+      "art-18",
+      "Artículo 18. Especies amenazadas."
+    ]
+  ],
+  "capturables": [
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ]
 };

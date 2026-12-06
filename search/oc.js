@@ -16973,6 +16973,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-63",
+      "Artículo 63. Infracciones leves."
     ]
   ],
   "ochenta": [
@@ -18741,6 +18753,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-63",
       "Artículo 63. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
     ]
   ],
   "ocurra": [
@@ -24787,6 +24805,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-66",
       "Artículo 66. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-57",
+      "Artículo 57. Nombramiento e incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-33",
+      "Artículo 33. Nueva disposición transitoria del texto re"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-79",
+      "Artículo 79. Personal del CICYTEX."
     ]
   ],
   "oculten": [
@@ -24977,6 +25013,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-64",
       "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-55",
+      "Artículo 55. Utilización de perros y de otros medios au"
     ]
   ],
   "ocio": [
@@ -27049,6 +27091,78 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-51",
       "Artículo 51. Lengua y cultura."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-2",
+      "Artículo 2. Lengua propia y lenguas oficiales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-4",
+      "Artículo 4. La unidad de la lengua occitana."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-16",
+      "Artículo 16. Educación permanente de personas adultas y"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación y títulos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title5",
+      "art-18",
+      "Artículo 18. Certificados y equivalencias."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-19",
+      "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-20",
+      "Artículo 20. Otros medios de comunicación."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-22",
+      "Artículo 22. Actividades y equipamientos culturales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-24",
+      "Artículo 24. Colaboración con otros territorios de leng"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-25",
+      "Artículo 25. La proyección exterior de la lengua occita"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción de las políticas de juventud."
     ]
   ],
   "ocupacionales": [
@@ -27771,6 +27885,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title3",
+      "art-16",
+      "Artículo 16. La Junta Técnico-Asistencial."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración de Castill"
     ]
   ],
   "occitano": [
@@ -27869,6 +28025,60 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-84",
       "Artículo 84. La Comisión Bilateral Gobierno de la Gener"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-4",
+      "Artículo 4. La unidad de la lengua occitana."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-10",
+      "Artículo 10. Registros públicos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-15",
+      "Artículo 15. Universidades."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-19",
+      "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-20",
+      "Artículo 20. Otros medios de comunicación."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-22",
+      "Artículo 22. Actividades y equipamientos culturales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-24",
+      "Artículo 24. Colaboración con otros territorios de leng"
     ]
   ],
   "ocupante": [
@@ -30101,6 +30311,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title6",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "octiesdecies": [
@@ -31825,6 +32041,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-9",
       "Artículo 9. Medios personales asociados a la delegación"
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-9",
+      "Artículo 9. Reparación por daños materiales."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-19",
+      "Artículo 19. Plantillas y provisión de puestos docentes"
     ]
   ],
   "ocuparen": [
@@ -33109,6 +33337,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-96",
+      "Artículo 96. Participación en los ingresos del municipi"
     ]
   ],
   "ocasionada": [
@@ -35469,6 +35703,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-15",
       "Artículo 15. Seguro de responsabilidad."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title4",
+      "art-9",
+      "Artículo 9. Requisitos para ejercer la actividad."
     ]
   ],
   "ocupaba": [
@@ -36319,6 +36565,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-108",
       "Artículo 108. Revocación del pacto sucesorio."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones y sanciones en actividades s"
     ]
   ],
   "octanaje": [
@@ -37109,6 +37361,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones y sanciones en actividades s"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-152",
+      "Artículo 152. Infracciones y sanciones en materia de li"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones de los centros de mediación q"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-88",
+      "Artículo 88. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-56",
+      "Artículo 56. Graduación."
     ]
   ],
   "ocasionara": [
@@ -39113,6 +39407,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-16",
       "Artículo 16. Adición del título III bis al texto refund"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-24",
+      "Artículo 24. Socio de trabajo."
     ]
   ],
   "ocana": [
@@ -41735,6 +42035,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-13",
+      "Artículo 13. El aranés en la enseñanza."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-16",
+      "Artículo 16. Educación permanente de personas adultas y"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-24",
+      "Artículo 24. Colaboración con otros territorios de leng"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-25",
+      "Artículo 25. La proyección exterior de la lengua occita"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción de las políticas de juventud."
     ]
   ],
   "ocultada": [
@@ -41999,6 +42329,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuación."
+    ]
+  ],
+  "ocasionandoles": [
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-31",
+      "Artículo 31. Talla mínima de peces."
     ]
   ]
 };

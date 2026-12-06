@@ -3881,6 +3881,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title6",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "josep": [
@@ -4843,6 +4849,14 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "joyeros": [
+    [
+      "BOE-A-2010-16139",
+      "title6",
+      "art-74",
+      "Artículo 74."
     ]
   ]
 };

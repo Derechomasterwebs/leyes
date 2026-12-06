@@ -11383,6 +11383,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-38",
       "Artículo 38. Información al Parlamento."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-65",
+      "Artículo 65. Apoderamientos generales. Gerentes y Direc"
     ]
   ],
   "geograficos": [
@@ -24695,6 +24701,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-69",
       "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "generalista": [
@@ -27531,6 +27543,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Incorporación de innovaciones tecnológicas"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quinquies",
+      "Artículo 49 quinquies. Protección de la salud pública a"
     ]
   ],
   "generasen": [
@@ -29849,6 +29867,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-4",
+      "Artículo 4. Protección de las menores gestantes."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-43",
+      "Artículo 43. Embarazo, maternidad, paternidad."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-11",
+      "Artículo 11. Titulares del derecho a la asistencia sani"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "generalizada": [
@@ -33607,6 +33649,102 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Entes locales beneficiarios."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-2",
+      "Artículo 2. Lengua propia y lenguas oficiales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-4",
+      "Artículo 4. La unidad de la lengua occitana."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-5",
+      "Artículo 5. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title3",
+      "art-11",
+      "Artículo 11. Toponimia."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-14",
+      "Artículo 14. Educación infantil, primaria y secundaria "
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-16",
+      "Artículo 16. Educación permanente de personas adultas y"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación y títulos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title5",
+      "art-18",
+      "Artículo 18. Certificados y equivalencias."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-19",
+      "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-20",
+      "Artículo 20. Otros medios de comunicación."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-21",
+      "Artículo 21. Fomento de la lengua propia de Arán."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-22",
+      "Artículo 22. Actividades y equipamientos culturales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-23",
+      "Artículo 23. La promoción en el ámbito socioeconómico."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-24",
+      "Artículo 24. Colaboración con otros territorios de leng"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-25",
+      "Artículo 25. La proyección exterior de la lengua occita"
     ]
   ],
   "generaciones": [
@@ -38193,6 +38331,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-19",
       "Artículo 19. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-39",
+      "Artículo 39. Zonas saturadas."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones del ámbito de aplicación de la "
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-28",
+      "Artículo 28. Los parques científico-tecnológicos."
     ]
   ],
   "generadora": [
@@ -47133,6 +47289,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-9",
+      "Artículo 9. Establecimiento de valores límite frente a "
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a obtener medicamentos y productos"
     ]
   ],
   "gestacion": [
@@ -48861,6 +49029,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Las áreas funcionales."
+    ],
+    [
+      "BOE-A-2011-554",
+      "title1",
+      "art-3",
+      "Artículo 3. Zona de atención especial."
     ]
   ],
   "genital": [
@@ -50915,6 +51089,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-56",
+      "Artículo 56. Competencia de gestión y poder de represen"
     ]
   ],
   "gestionaran": [
@@ -51709,6 +51889,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-23",
       "Artículo 23. Métodos de producción."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido de las indemnizaciones."
     ]
   ],
   "gestoria": [
@@ -52331,6 +52517,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-12",
       "Artículo 12. Difusión de estudios e investigaciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-129",
+      "Artículo 129. Concepto y caracteres."
     ]
   ],
   "generaria": [
@@ -52809,6 +53001,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-32",
       "Artículo 32. Colaboración con otras entidades territori"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos del Plan de Carreteras."
     ]
   ],
   "genericamente": [
@@ -57677,6 +57875,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-19",
       "Artículo 19. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-53",
+      "Artículo 53. Iniciativas de desarrollo local e innovaci"
     ]
   ],
   "generaron": [
@@ -58901,6 +59105,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "generase": [
@@ -59383,6 +59605,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Proyectos."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-20",
+      "Artículo 20. Estudios y proyectos de carreteras."
     ]
   ],
   "gestionarlos": [
@@ -60911,6 +61139,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines básicos de la política turística."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-165",
+      "Artículo 165. Finalidad."
     ]
   ],
   "generalizaran": [
@@ -61705,6 +61939,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-33",
+      "Artículo 33. Confidencialidad de los datos genéticos."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-6",
+      "Artículo 6. Confidencialidad de los datos genéticos."
     ]
   ],
   "gerontologica": [
@@ -63377,6 +63623,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2011-2908",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para el establecimiento de las co"
     ]
   ],
   "gespro": [
@@ -65811,6 +66063,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-27",
       "Artículo 27. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "gea": [
@@ -65933,6 +66191,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "geoparques": [
@@ -67419,6 +67683,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "geomorfologia": [
@@ -69204,6 +69474,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2015-4104",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2011-404",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -71679,6 +71955,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-48",
       "Artículo 48. Tarifas."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "geras": [
@@ -71701,6 +71983,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Transformación de fundaciones del sector pú"
+    ]
+  ],
+  "generalitzacion": [
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-58",
+      "Artículo 58. Graduación de las sanciones."
+    ]
+  ],
+  "gemologos": [
+    [
+      "BOE-A-2010-16139",
+      "title6",
+      "art-74",
+      "Artículo 74."
+    ]
+  ],
+  "gemologia": [
+    [
+      "BOE-A-2010-16139",
+      "title6",
+      "art-74",
+      "Artículo 74."
     ]
   ]
 };

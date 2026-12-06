@@ -4271,6 +4271,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-61",
       "Artículo 61. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title3",
+      "art-15",
+      "Artículo 15. Intervención administrativa sobre alumbrad"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-22",
+      "Artículo 22. Garantías en la asistencia de los enfermos"
     ]
   ],
   "ajena": [
@@ -16713,6 +16731,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-5",
       "Artículo 5. Agentes del Sistema gallego de investigació"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-39",
+      "Artículo 39. Actuaciones de intervención en relación a "
     ]
   ],
   "ajustandolo": [
@@ -16977,6 +17001,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-19",
+      "Artículo 19. Colaboración de particulares."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "ajos": [
@@ -17029,6 +17065,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-unico-actos-promovidos-por-las-administraciones-pub",
       "Artículo único. Actos promovidos por las administracion"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-121",
+      "Artículo 121. Clasificación y régimen jurídico aplicabl"
     ]
   ],
   "ajonjoli": [

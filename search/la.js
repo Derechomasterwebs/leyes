@@ -6081,6 +6081,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
     ]
   ],
   "laboratorios": [
@@ -10131,6 +10143,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-29",
       "Artículo 29. Adopción de medidas."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-22",
+      "Artículo 22. Días laborables."
     ]
   ],
   "laborable": [
@@ -11979,6 +11997,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title1",
+      "art-2",
+      "Artículo 2. Cursos y masas de agua."
     ]
   ],
   "lagunas": [
@@ -12539,6 +12563,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-152",
       "Artículo 152. Modificación del artículo 2 de la Ley 10/"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title1",
+      "art-2",
+      "Artículo 2. Cursos y masas de agua."
     ]
   ],
   "laboratorio": [
@@ -14089,6 +14119,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "lana": [
@@ -17493,6 +17529,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
     ]
   ],
   "lados": [
@@ -18005,6 +18047,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-31",
+      "Artículo 31. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "lapso": [
@@ -18151,6 +18217,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-41",
       "Artículo 41. Sueltas."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-11",
+      "Artículo 11. Procesos electorales y de referendo."
     ]
   ],
   "laminada": [
@@ -18647,6 +18719,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-94",
       "Artículo 94. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-89",
+      "Artículo 89. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title11",
+      "art-87",
+      "Artículo 87. Medidas coercitivas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-67",
+      "Artículo 67. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-53",
+      "Artículo 53. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-60",
+      "Artículo 60. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -21161,6 +21263,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-29",
+      "Artículo 29. Contrato programa."
     ]
   ],
   "lacustres": [
@@ -23143,6 +23251,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-169",
       "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
     ]
   ],
   "lavarse": [
@@ -24431,6 +24551,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "lasesa": [
@@ -26779,6 +26905,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-15",
+      "Artículo 15. Concentración parcelaria de carácter priva"
     ]
   ],
   "lampuguera": [
@@ -27793,6 +27925,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-69",
       "Artículo 69. Medidas específicas de salvaguarda."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas de promoción turística."
     ]
   ],
   "lampreas": [
@@ -28139,6 +28277,40 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "lacra": [
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de las Entidades Locales."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-10",
+      "Artículo 10. Investigación."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title6",
+      "art-28",
+      "Artículo 28. Régimen de otorgamiento."
+    ]
+  ],
+  "laseres": [
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-13",
+      "Artículo 13. Prohibiciones generales."
     ]
   ]
 };

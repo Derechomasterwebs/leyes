@@ -27473,6 +27473,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-28",
       "Artículo 28. Efectos de los premios."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-40",
+      "Artículo 40. Condiciones."
     ]
   ],
   "gasolinas": [
@@ -28021,6 +28027,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-66",
       "Artículo 66. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "gasoleos": [
@@ -30559,6 +30571,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-43",
       "Artículo 43. Estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
     ]
   ],
   "gaseosas": [
@@ -33973,6 +33991,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-40",
       "Artículo 40. Planificación de actuaciones y programació"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "gallegas": [
@@ -37121,6 +37145,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-27",
       "Artículo 27. Modificación del preámbulo de la Ley 2/199"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-44",
+      "Artículo 44. Especialidades."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-54",
+      "Artículo 54. Recursos turísticos estratégicos."
     ]
   ],
   "ganados": [
@@ -38941,6 +38977,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-66",
       "Artículo 66. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "gaseoso": [
@@ -40661,6 +40703,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-18",
       "Artículo 18. Del derecho a la educación y del acceso en"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-53",
+      "Artículo 53. Operaciones de crédito."
     ]
   ],
   "gasificacion": [
@@ -41533,6 +41581,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-52",
       "Artículo 52. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "gamba": [
@@ -41959,6 +42019,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "garantir": [
@@ -44325,6 +44391,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción y fomento de la calidad."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-67",
+      "Artículo 67. Declaraciones de interés turístico de Cast"
     ]
   ],
   "gana": [
@@ -44905,6 +44977,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-21",
       "Artículo 21. Hipódromos, pistas hípicas y canódromos."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-24",
+      "Artículo 24. Zonas de Caza Limitada."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "gasteiz": [
@@ -45741,6 +45825,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-48",
+      "Artículo 48. El cazador y el personal auxiliar."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-53",
+      "Artículo 53. Permisos de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-59",
+      "Artículo 59. Acciones cinegéticas que requieren comunic"
     ]
   ],
   "gaj": [
@@ -46965,6 +47073,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-23",
       "Artículo 23. Diversificación de la oferta turística."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-33",
+      "Artículo 33. Especialización."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-44",
+      "Artículo 44. Especialidades."
     ]
   ],
   "gastronomicos": [
@@ -47393,6 +47513,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "garfios": [
@@ -48197,6 +48323,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-30",
       "Artículo 30. Formalización de depósitos."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title2",
+      "art-3",
+      "Artículo 3. Promoción y divulgación de valores relativo"
     ]
   ],
   "garrotxa": [
@@ -48355,6 +48487,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "garantizandoseles": [
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de las mujeres víctimas de violen"
     ]
   ]
 };

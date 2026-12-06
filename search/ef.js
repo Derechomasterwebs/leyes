@@ -12579,6 +12579,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-6",
       "Artículo 6. Fondos museísticos, bibliográficos, archiví"
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación."
     ]
   ],
   "efectuara": [
@@ -23323,6 +23329,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-48",
       "Artículo 48. Representantes de las personas impositoras"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-114",
+      "Artículo 114. Liquidación."
     ]
   ],
   "efectuarla": [

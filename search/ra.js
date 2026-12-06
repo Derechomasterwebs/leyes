@@ -709,6 +709,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title4",
+      "art-10",
+      "Artículo 10. Funciones del Sistema de información en sa"
     ]
   ],
   "razon": [
@@ -10247,6 +10253,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos en el ejercicio de la función doce"
+    ],
+    [
+      "BOE-A-2010-15028",
+      "title1",
+      "art-4",
+      "Artículo 4. Función docente."
     ]
   ],
   "ratificara": [
@@ -10447,6 +10459,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-42",
       "Artículo 42. Creación de un plan de previsión social."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-16",
+      "Artículo 16. Reorganización de los instrumentos de gest"
     ]
   ],
   "razonables": [
@@ -20287,6 +20305,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-71",
       "Artículo 71. Protección del cliente."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-9",
+      "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-63",
+      "Artículo 63. Responsabilidad de los miembros del órgano"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-139",
+      "Artículo 139. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-56",
+      "Artículo 56. Separación voluntaria."
     ]
   ],
   "ratificar": [
@@ -21045,6 +21087,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Planes territoriales de protección civil m"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-109",
+      "Artículo 109. Procedimiento de supresión."
     ]
   ],
   "rastrojeras": [
@@ -26327,6 +26375,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-76",
+      "Artículo 76. Obligación de aportación al capital social"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-14",
+      "Artículo 14. Aprobación del proyecto por los municipios"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-68",
+      "Artículo 68. Procedimiento de disolución."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-69",
+      "Artículo 69. Publicidad del acuerdo de disolución."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-24",
+      "Artículo 24. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-49",
+      "Artículo 49. Cierre de empresas o sus instalaciones y s"
     ]
   ],
   "ratifican": [
@@ -27665,6 +27749,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-60",
       "Artículo 60. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-90",
+      "Artículo 90. Medidas provisionales."
     ]
   ],
   "ratificase": [
@@ -28035,6 +28125,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-19",
+      "Artículo 19. Medios de radiodifusión y televisión."
     ]
   ],
   "radiofonica": [
@@ -28975,6 +29071,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-9",
       "Artículo 9. Formación. Autonomía."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-147",
+      "Artículo 147. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-32",
+      "Artículo 32. Las agrupaciones de empresas que constituy"
     ]
   ],
   "razonadamente": [
@@ -29661,6 +29769,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-19",
       "Artículo 19. Final de la mediación familiar."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-47",
+      "Artículo 47. Procedimiento de autorización ambiental se"
     ]
   ],
   "ratio": [
@@ -31177,6 +31291,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title6",
+      "art-50",
+      "Artículo 50. Establecimiento de criterios de calidad."
     ]
   ],
   "rangos": [
@@ -33019,6 +33139,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-62",
       "Artículo 62. Facultades del departamento competente en "
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-69",
+      "Artículo 69. Red de Oficinas de Turismo de Castilla y L"
     ]
   ],
   "ramos": [
@@ -33801,6 +33927,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-171",
       "Artículo 171. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-145",
+      "Artículo 145. Concepto y caracteres."
     ]
   ],
   "radiologicas": [
@@ -34653,6 +34785,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-39",
       "Artículo 39. Propuesta de instrucción, resolución direc"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "ratifique": [
@@ -34979,6 +35117,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-105",
       "Artículo 105. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-9",
+      "Artículo 9. Secciones."
     ]
   ],
   "radiactivas": [
@@ -38285,6 +38429,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-22",
       "Artículo 22. Evaluación ambiental estratégica simplific"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de los municipios."
     ]
   ],
   "racionalidad": [
@@ -40211,6 +40361,174 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-33",
       "Artículo 33. Televisión Autonómica de la Región de Murc"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión del servicio."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-4",
+      "Artículo 4. Misión del servicio público."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-5",
+      "Artículo 5. Mandato marco y contratos programa."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-6",
+      "Artículo 6. Naturaleza."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras sociedades y participación en socieda"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen jurídico del ente."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen jurídico de las empresas filiales."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-12",
+      "Artículo 12. Órganos del ente."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-18",
+      "Artículo 18. Estatuto personal."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-19",
+      "Artículo 19. Competencias."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-21",
+      "Artículo 21. El director o la directora general del Ent"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-24",
+      "Artículo 24. El Consejo Asesor de Contenidos y de Progr"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios generales de la programación."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de difusión."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-28",
+      "Artículo 28. Acceso social."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-29",
+      "Artículo 29. Contrato programa."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-30",
+      "Artículo 30. Presupuesto."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-32",
+      "Artículo 32. Endeudamiento."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-34",
+      "Artículo 34. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-35",
+      "Artículo 35. Régimen de personal."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-36",
+      "Artículo 36. Cargos directivos."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title5",
+      "art-37",
+      "Artículo 37. Control del Parlamento."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title5",
+      "art-38",
+      "Artículo 38. Control del Consejo Audiovisual."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title5",
+      "art-39",
+      "Artículo 39. Control de la Sindicatura de Cuentas."
     ]
   ],
   "radicado": [
@@ -44583,6 +44901,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. De los centros de estudio y difusión de la"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
     ]
   ],
   "ratificarla": [
@@ -45585,6 +45909,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias susceptibles de mediación."
     ]
   ],
   "raices": [
@@ -48523,6 +48853,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "rastreo": [
@@ -48833,6 +49175,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-90",
       "Artículo 90. Concepto."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "railes": [
@@ -49495,6 +49843,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-40",
       "Artículo 40. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-18",
+      "Artículo 18. Estatuto personal."
     ]
   ],
   "rampa": [
@@ -50241,6 +50595,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-19",
+      "Artículo 19. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "radioactivas": [
@@ -50339,6 +50705,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "ramsar": [
@@ -56703,6 +57087,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-45",
       "Artículo 45. Unidades de radiofarmacia."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-5",
+      "Artículo 5. Ley 18/2003, de 29 de diciembre, por la que"
     ]
   ],
   "radiactiva": [
@@ -57471,6 +57861,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "rastreos": [
@@ -57959,6 +58355,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-8",
       "Artículo 8. Simplificación de procedimientos."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title8",
+      "art-84",
+      "Artículo 84. Acceso a las prestaciones y servicios."
     ]
   ],
   "radiofonicas": [
@@ -58059,6 +58461,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-80",
       "Artículo 80. Bares."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "racion": [
@@ -61335,6 +61743,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-32",
       "Artículo 32. Garantía de disponibilidad de determinados"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación e inspección sanitaria."
     ]
   ],
   "raimundo": [
@@ -62419,6 +62833,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Cuentas públicas."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-96",
+      "Artículo 96. Participación en los ingresos del municipi"
     ]
   ],
   "ramillas": [
@@ -63045,6 +63465,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación e inspección sanitaria."
     ]
   ],
   "razonaran": [
@@ -63309,6 +63735,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
     ]
   ],
   "radicantes": [
@@ -64573,6 +65005,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "raton": [
@@ -66409,6 +66847,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-72",
       "Artículo 72. Actividades de montaña (B)."
+    ]
+  ],
+  "radioactividad": [
+    [
+      "BOE-A-2011-1141",
+      "title6",
+      "art-95",
+      "Artículo 95. Programas de estancias temporales."
     ]
   ]
 };

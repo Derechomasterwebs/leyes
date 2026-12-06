@@ -13441,6 +13441,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-74",
+      "Artículo 74. Requisitos para la creación de entidades l"
     ]
   ],
   "notorio": [
@@ -25897,6 +25903,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-56",
       "Artículo 56. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-24",
+      "Artículo 24. Transmisión de la titularidad de la autori"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-48",
+      "Artículo 48. Tratamiento de la información sobre maltra"
     ]
   ],
   "notaria": [
@@ -26409,6 +26427,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-15",
       "Artículo 15. Proyecto de escritura pública del préstamo"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-76",
+      "Artículo 76. Obligación de aportación al capital social"
     ]
   ],
   "notificar": [
@@ -28509,6 +28533,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-100",
       "Artículo 100. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title6",
+      "art-52",
+      "Artículo 52. Principios de actuación de los profesional"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
     ]
   ],
   "noventa": [
@@ -30247,6 +30289,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 5/2002, de "
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-62",
+      "Artículo 62. Estructura."
     ]
   ],
   "noche": [
@@ -30819,6 +30891,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title2",
+      "art-19",
+      "Artículo 19. Prestaciones esenciales."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-42",
+      "Artículo 42. Ejercicio de la actividad de inspección."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-41",
+      "Artículo 41. Clasificación."
     ]
   ],
   "normalmente": [
@@ -40185,6 +40275,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title4",
+      "art-26",
+      "Artículo 26. Concesión."
     ]
   ],
   "normativos": [
@@ -42745,6 +42841,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-56",
       "Artículo 56. Patrimonio documental integrante del Patri"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentos públicos y privados."
     ]
   ],
   "nombren": [
@@ -42921,6 +43023,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-27",
+      "Artículo 27. Miembros de los órganos colegiados."
     ]
   ],
   "nota": [
@@ -45989,6 +46097,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-21",
       "Artículo 21. Empresas operadoras de máquinas de juego."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-31",
+      "Artículo 31. Transmisión de la condición de socio."
     ]
   ],
   "notablemente": [
@@ -48331,6 +48445,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-58",
+      "Artículo 58. Definición y tratamiento de la historia cl"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación y títulos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-120",
+      "Artículo 120. Principios de equidad."
     ]
   ],
   "nominados": [
@@ -49529,6 +49661,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-49",
       "Artículo 49. Premios y distinciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "notifican": [
@@ -52121,6 +52265,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Formato de la documentación de los plan"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "noches": [
@@ -55053,6 +55227,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-16",
       "Artículo 16. Administraciones locales."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title7",
+      "art-113",
+      "Artículo 113. Investigación, desarrollo e innovación en"
     ]
   ],
   "notorias": [
@@ -55393,6 +55573,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-40",
       "Artículo 40. Régimen jurídico de las inscripciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "notoria": [
@@ -58221,6 +58407,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-92",
       "Artículo 92. Actuaciones de sensibilización, prevención"
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title2",
+      "art-6",
+      "Artículo 6. de los medios de comunicación social."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-48",
+      "Artículo 48. Tratamiento de la información sobre maltra"
     ]
   ],
   "nombro": [
@@ -59845,6 +60043,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-49",
+      "Artículo 49. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title1",
+      "art-6",
+      "Artículo 6. Organización y principios del procedimiento"
     ]
   ],
   "normalizadoras": [
@@ -59871,6 +60087,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-20",
       "Artículo 20. Servicios y actuaciones de naturaleza mate"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-120",
+      "Artículo 120. Principios de equidad."
     ]
   ],
   "normalizarla": [
@@ -60633,6 +60855,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "articulo-decimoctavo",
       "Artículo decimoctavo."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones del Jefe del Servicio de Gestión"
     ]
   ],
   "notificandolo": [
@@ -61399,6 +61627,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas para la aplicación del régimen de la"
+    ],
+    [
+      "BOE-A-2011-1648",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-1648",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de productos farmacéuticos de la C"
+    ],
+    [
+      "BOE-A-2011-1648",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de modificación del catálogo."
     ]
   ],
   "notificando": [
@@ -62067,6 +62313,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-108",
+      "Artículo 108. Análisis técnico del expediente y Declara"
     ]
   ],
   "notificarla": [
@@ -63753,6 +64005,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-37",
+      "Artículo 37. Tipicidad y prescripción."
     ]
   ],
   "notificante": [
@@ -66275,6 +66533,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-9",
       "Artículo 9. Medios personales asociados a la delegación"
+    ],
+    [
+      "BOE-A-2011-2213",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen del personal."
     ]
   ],
   "notifico": [
@@ -66427,6 +66691,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-112",
+      "Artículo 112. Acuerdo de disolución."
     ]
   ],
   "notarialmente": [
@@ -66921,6 +67191,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-76",
       "Artículo 76. Llamamiento previo a la enajenación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-76",
+      "Artículo 76. Obligación de aportación al capital social"
     ]
   ],
   "notificase": [
@@ -67019,6 +67295,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-31",
       "Artículo 31. Aprobaciones."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-55",
+      "Artículo 55. Contenido del acuerdo de incorporación a l"
     ]
   ],
   "notar": [
@@ -67409,6 +67691,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-42",
       "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "novedosos": [
@@ -67817,6 +68111,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-108",
       "Artículo 108. Graduación de las sanciones en materia al"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
     ]
   ],
   "nociva": [
@@ -68813,6 +69119,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Destinatarios."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las campañas institucionales."
     ]
   ],
   "novedosas": [
@@ -69191,6 +69503,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Previsión."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-125",
+      "Artículo 125. Los centros de educación especial."
     ]
   ],
   "notificarselo": [
@@ -69637,6 +69955,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-22",
       "Artículo 22. Catálogo de Prestaciones y Servicios del S"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-13",
+      "Artículo 13. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
     ]
   ],
   "novatorios": [
@@ -71275,6 +71623,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-77",
+      "Artículo 77. Participaciones obligatorias."
     ]
   ],
   "no2": [
@@ -72265,6 +72619,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Impulso de la figura del emprendedor en el "
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title4",
+      "art-44",
+      "Artículo 44. Incorporación de la juventud a la activida"
     ]
   ],
   "novarse": [
@@ -72381,6 +72741,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-63",
       "Artículo 63. Rectificación de errores."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title4",
+      "art-21",
+      "Artículo 21. De la rectificación de errores."
     ]
   ],
   "nocional": [
@@ -73351,6 +73717,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-25",
       "Artículo 25. Tratamiento de los complementos que se dev"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-88",
+      "Artículo 88. Criterios de graduación de las sanciones."
     ]
   ],
   "novillos": [
@@ -74771,6 +75143,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title14",
       "art-51",
       "Artículo 51. Reincidencia."
+    ]
+  ],
+  "normativizacion": [
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-24",
+      "Artículo 24. Colaboración con otros territorios de leng"
     ]
   ]
 };

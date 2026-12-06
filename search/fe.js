@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-59",
+      "Artículo 59. Actividades feriales."
     ]
   ],
   "ferroviarias": [
@@ -4625,6 +4631,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-19",
       "Artículo 19. Objetivo de las medidas y campañas de sens"
+    ],
+    [
+      "BOE-A-2011-554",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos generales en el ámbito de la salud"
     ]
   ],
   "fermentacion": [
@@ -9259,6 +9283,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-30",
       "Artículo 30. Competencia para el ejercicio de la potest"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
     ]
   ],
   "federacion": [
@@ -14997,6 +15027,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-36",
       "Artículo 36. Recogida de firmas."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentos públicos y privados."
     ]
   ],
   "ferial": [
@@ -15427,6 +15463,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-74",
       "Artículo 74. Ferias de oportunidades."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-25",
+      "Artículo 25. Otros supuestos."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-59",
+      "Artículo 59. Actividades feriales."
     ]
   ],
   "ferroviarios": [
@@ -19447,6 +19495,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title5",
+      "art-85",
+      "Artículo 85. Órgano ambiental y órgano sustantivo."
     ]
   ],
   "fermentada": [
@@ -22165,6 +22219,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-21",
       "Artículo 21. Aseos."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública de la"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la corresponsabilidad familiar y"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
     ]
   ],
   "federativa": [
@@ -24947,6 +25019,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-28",
       "Artículo 28. Extinción de la responsabilidad."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-49",
+      "Artículo 49. Requisitos para el ejercicio de la caza."
     ]
   ],
   "federados": [
@@ -25333,6 +25411,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-45",
+      "Artículo 45. Concepto."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-21",
+      "Artículo 21. Cotos Sociales."
     ]
   ],
   "federatario": [
@@ -26309,6 +26399,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-64",
       "Artículo 64. Actividad física y deportes."
+    ],
+    [
+      "BOE-A-2011-2908",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para el establecimiento de las co"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública de la"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos de las mujeres que viven en el me"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-36",
+      "Artículo 36. Incentivos al empleo femenino."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
     ]
   ],
   "fehacientes": [
@@ -27045,6 +27165,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-23",
+      "Artículo 23. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "ferreas": [
@@ -27371,6 +27503,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-13",
+      "Artículo 13. Vías públicas."
     ]
   ],
   "ferrea": [
@@ -33481,6 +33619,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-17",
       "Artículo 17. Declaración artesana."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-66",
+      "Artículo 66. Cumplimentación de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-27",
+      "Artículo 27. Cumplimentación de la historia clínica."
     ]
   ],
   "fermentados": [
@@ -34227,6 +34377,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "feldsher": [
@@ -35447,6 +35603,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-12",
       "Artículo 12. Día de Aragón."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-67",
+      "Artículo 67. Declaraciones de interés turístico de Cast"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
     ]
   ],
   "festejo": [
@@ -37391,6 +37559,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "fecundaciones": [
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-46",
+      "Artículo 46. Salud y Género."
     ]
   ]
 };

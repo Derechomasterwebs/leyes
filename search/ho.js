@@ -8497,6 +8497,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-57",
       "Artículo 57. Alojamientos turísticos hoteleros."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title2",
+      "art-15",
+      "Artículo 15. Organización de las prestaciones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-35",
+      "Artículo 35. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "homogeneidad": [
@@ -18433,6 +18457,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-26",
       "Artículo 26. Estancia en habitación individual para per"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49",
+      "Artículo 49. Intervención cautelar de medios personales"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura de la Dirección de Salud Mental."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-10",
+      "Artículo 10. Áreas de Salud Mental."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-6",
+      "Artículo 6. Intervenciones públicas sobre personas."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-26",
+      "Artículo 26. Enfermos en procesos terminales."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-48",
+      "Artículo 48. Intervención sobre las personas."
     ]
   ],
   "hospitalizados": [
@@ -18765,6 +18843,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-53",
       "Artículo 53. Otros permisos."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-61",
+      "Artículo 61. La conservación de la documentación clínic"
     ]
   ],
   "hospitalaria": [
@@ -19771,6 +19861,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-124",
       "Artículo 124. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-126",
+      "Artículo 126. La atención educativa hospitalaria y domi"
     ]
   ],
   "homogeneas": [
@@ -22051,6 +22147,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-11",
       "Artículo 11. Coordinación."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title5",
+      "art-47",
+      "Artículo 47. Distribución material de las competencias "
     ]
   ],
   "hoteles": [
@@ -22749,6 +22851,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-69",
       "Artículo 69. Definiciones de cada clase."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-6",
+      "Artículo 6. Instalaciones de servicios en las carretera"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-33",
+      "Artículo 33. Especialización."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias de las corporaciones locales."
     ]
   ],
   "hostales": [
@@ -22883,6 +23009,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-57",
       "Artículo 57. Alojamientos turísticos hoteleros."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
     ]
   ],
   "hosteleria": [
@@ -30927,6 +31059,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-55",
       "Artículo 55. Voluntariado de protección civil."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-82",
+      "Artículo 82. Las enseñanzas profesionales de música y d"
     ]
   ],
   "homologada": [
@@ -32039,6 +32183,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Reparación."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "hoteleras": [
@@ -32185,6 +32335,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Grandes instalaciones de ocio."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la asistencia sanitaria de calid"
     ]
   ],
   "hologramas": [
@@ -33403,6 +33559,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-62",
       "Artículo 62. Albergues turísticos."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-29",
+      "Artículo 29. Servicio de alojamiento turístico."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-31",
+      "Artículo 31. Concepto."
     ]
   ],
   "homologables": [
@@ -40235,6 +40403,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-27",
       "Artículo 27. Gobierno de los datos."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "hormigon": [
@@ -40895,6 +41069,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias de la Junta de Comunidades de "
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de medidas."
     ]
   ],
   "honorifico": [
@@ -41545,6 +41725,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Otras instituciones de la Generalidad."
+    ],
+    [
+      "BOE-A-2010-15623",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "homofobico": [
@@ -41945,6 +42131,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
     ]
   ],
   "hostiles": [
@@ -43447,6 +43639,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-104",
       "Artículo 104. Infracciones muy graves"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-31",
+      "Artículo 31. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-33",
+      "Artículo 33. Especialización."
     ]
   ],
   "homogeneizados": [
@@ -43807,6 +44023,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-53",
       "Artículo 53. Servicios de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
     ]
   ],
   "homonimas": [
@@ -45711,6 +45933,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-59",
       "Artículo 59. Hotel Balneario."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-30",
+      "Artículo 30. Tipos de establecimientos de alojamiento t"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicio turístico de restauración."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-24",
+      "Artículo 24. Alojamiento provisional."
     ]
   ],
   "hormigonado": [
@@ -47821,6 +48061,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-59",
       "Artículo 59. Hotel Balneario."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-33",
+      "Artículo 33. Especialización."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-35",
+      "Artículo 35. Clasificación y categorías."
     ]
   ],
   "horticultor": [
@@ -49249,6 +49507,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-62",
       "Artículo 62. Pensiones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
     ]
   ],
   "hoz": [

@@ -1075,6 +1075,30 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-47",
       "Artículo 47. Recuperación de zonas ambientalmente degra"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title1",
+      "art-2",
+      "Artículo 2. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-8",
+      "Artículo 8. Aguas sometidas a régimen especial."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-33",
+      "Artículo 33. Disminución crítica de aguas y vaciados."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "champinon": [
@@ -3395,6 +3419,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-64",
       "Artículo 64. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto."
     ]
   ],
   "chirivel": [
@@ -4923,6 +4953,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "chelva": [

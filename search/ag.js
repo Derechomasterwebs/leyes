@@ -9365,6 +9365,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-59",
+      "Artículo 59. Control preventivo de las actividades."
     ]
   ],
   "agricolas": [
@@ -10869,6 +10875,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-86",
       "Artículo 86. Federación de Cajas de Ahorros de Canarias"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-155",
+      "Artículo 155. Socios, órganos y derecho de voto."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-42",
+      "Artículo 42. Funciones públicas necesarias en la mancom"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-106",
+      "Artículo 106. Ejercicio de funciones públicas necesaria"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-43",
+      "Artículo 43. Planes Técnicos de Caza."
     ]
   ],
   "agroalimentaria": [
@@ -12193,6 +12223,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-109",
       "Artículo 109. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-17",
+      "Artículo 17. Suelo rústico protegido."
     ]
   ],
   "agregados": [
@@ -17841,6 +17877,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title5",
+      "art-164",
+      "Artículo 164. Uniones, federaciones y confederaciones."
     ]
   ],
   "agilidad": [
@@ -25723,6 +25765,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-146",
       "Artículo 146. Uniones, federaciones y confederaciones d"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-130",
+      "Artículo 130. Concepto y caracteres."
     ]
   ],
   "agregado": [
@@ -26747,6 +26795,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-22",
       "Artículo 22. Revisión de la situación de dependencia."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto de desprotección moderada."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
     ]
   ],
   "agrupados": [
@@ -29023,6 +29083,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios éticos."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y principios."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-25",
+      "Artículo 25. Personas con enfermedades crónicas."
     ]
   ],
   "agrupa": [
@@ -29397,6 +29469,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title6",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "agenda": [
@@ -31677,6 +31755,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación del artículo 11 del texto refu"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agraria": [
@@ -32817,6 +32901,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-28",
       "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-50",
+      "Artículo 50. Respuesta a la diversidad."
     ]
   ],
   "agrupan": [
@@ -34407,6 +34497,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-120",
+      "Artículo 120. Principios de equidad."
     ]
   ],
   "agraviado": [
@@ -34481,6 +34577,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-96",
       "Artículo 96. Balance final."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-117",
+      "Artículo 117. Balance final."
     ]
   ],
   "agresor": [
@@ -37181,6 +37283,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Colaboración de las empresas, de los agent"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "agotados": [
@@ -38227,6 +38335,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-41",
       "Artículo 41. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-20",
+      "Artículo 20. Mapas de ruido."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-34",
+      "Artículo 34. Fines y contenido de los planes."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-36",
+      "Artículo 36. Coordinación de actuaciones en la elaborac"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación de las infracciones."
     ]
   ],
   "agregar": [
@@ -44651,6 +44795,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-67",
       "Artículo 67. Duración, modificación, renovación y extin"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-32",
+      "Artículo 32. Exclusión de socios."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-33",
+      "Artículo 33. Disminución crítica de aguas y vaciados."
     ]
   ],
   "agricultora": [
@@ -46351,6 +46507,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-67",
       "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-156",
+      "Artículo 156. Régimen económico y normativa supletoria."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-43",
+      "Artículo 43. Planes Técnicos de Caza."
     ]
   ],
   "agraviada": [
@@ -48181,6 +48349,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-29",
       "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-147",
+      "Artículo 147. Las secciones bilingües."
     ]
   ],
   "agilice": [
@@ -50569,6 +50743,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-14",
+      "Artículo 14. Asistencia y cooperación de los entes loca"
     ]
   ],
   "agregando": [
@@ -50915,6 +51095,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title3",
+      "art-26",
+      "Artículo 26. Áreas de Acción Social."
     ]
   ],
   "age": [
@@ -51917,6 +52103,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-49",
       "Artículo 49. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-158",
+      "Artículo 158. Graduación de las sanciones."
     ]
   ],
   "agonistas": [
@@ -52957,6 +53149,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-82",
       "Artículo 82. Infraestructuras para actividades producti"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-12",
+      "Artículo 12. Núcleos rurales y áreas industriales."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-26",
+      "Artículo 26. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-8",
+      "Artículo 8. Aguas sometidas a régimen especial."
     ]
   ],
   "agotando": [
@@ -53207,6 +53417,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-33",
+      "Artículo 33. Requisitos."
     ]
   ],
   "agotase": [
@@ -54329,6 +54545,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-99",
       "Artículo 99. Suspensión de actividades."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
     ]
   ],
   "aglomerado": [
@@ -54617,6 +54839,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de la autorización ambiental i"
     ]
   ],
   "agravara": [
@@ -55017,6 +55245,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title6",
+      "art-94",
+      "Artículo 94. Programas de cooperación al desarrollo."
     ]
   ],
   "aguda": [
@@ -55359,6 +55593,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones específicas de las personas p"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de las mujeres víctimas de violen"
     ]
   ],
   "aguacero": [
@@ -55893,6 +56133,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-57",
       "Artículo 57. Directrices generales para la actividad pr"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title1",
+      "art-4",
+      "Artículo 4. Las piezas de caza."
     ]
   ],
   "agresivas": [
@@ -56839,6 +57085,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-50",
       "Artículo 50. Programas de intervención con hombres en r"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-9",
+      "Artículo 9. Sensibilización."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-28",
+      "Artículo 28. Concepto."
     ]
   ],
   "agroclimaticas": [
@@ -58797,6 +59055,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-52",
       "Artículo 52. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "agilmente": [
@@ -60403,6 +60667,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-49",
       "Artículo 49. Condiciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-40",
+      "Artículo 40. Condiciones."
     ]
   ],
   "aguardos": [
@@ -60993,6 +61263,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20. Colaboración sociosanitaria."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de Información y Atención al ciu"
     ]
   ],
   "agrariamente": [
@@ -61505,6 +61781,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-14",
       "Artículo 14. Fondos de suelo agrario."
+    ]
+  ],
+  "agrupandola": [
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido mínimo."
     ]
   ]
 };

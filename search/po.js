@@ -18313,6 +18313,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-69",
       "Artículo 69. Hospederías rurales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-135",
+      "Artículo 135. Objeto y ámbito."
     ]
   ],
   "poseerse": [
@@ -32517,6 +32523,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-92",
       "Artículo 92. Medidas de promoción turística."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-57",
+      "Artículo 57. Planificación turística."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas de promoción turística."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-51",
+      "Artículo 51. Investigación cooperativa y en redes."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-56",
+      "Artículo 56. Coordinación con otros planes de investiga"
     ]
   ],
   "porcinos": [
@@ -36015,6 +36051,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias de las corporaciones locales."
     ]
   ],
   "porcino": [
@@ -43351,6 +43393,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title3",
+      "art-11",
+      "Artículo 11. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-35",
+      "Artículo 35. Igualdad de trato y de oportunidades en la"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
     ]
   ],
   "porcentajes": [
@@ -47165,6 +47225,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-72",
       "Artículo 72. Contenido del plan director de infraestruc"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-19",
+      "Artículo 19. Equipos de Salud Pública."
     ]
   ],
   "posiciones": [
@@ -48519,6 +48585,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Creación de un Registro de Órganos de Repre"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-107",
+      "Artículo 107. Información pública, informes sectoriales"
     ]
   ],
   "portavoces": [
@@ -49971,6 +50043,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-17",
       "Artículo 17. Funciones del mediador familiar."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos de las mujeres que viven en el me"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-19",
+      "Artículo 19. Colectivos específicos."
     ]
   ],
   "polizas": [
@@ -51439,6 +51529,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title11",
       "art-203",
       "Artículo 203. Criterios para la graduación."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-108",
+      "Artículo 108. Análisis técnico del expediente y Declara"
     ]
   ],
   "portados": [
@@ -60243,6 +60339,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-19",
       "Artículo 19. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-128",
+      "Artículo 128. Atención específica a la escuela rural."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-141",
+      "Artículo 141. Servicio de transporte escolar."
     ]
   ],
   "poblaciones": [
@@ -61381,6 +61495,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-24",
       "Artículo 24. Plan de Apoyo a la Creación de Empresas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-120",
+      "Artículo 120. Principios de equidad."
     ]
   ],
   "positivas": [
@@ -64823,6 +64949,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-41",
       "Artículo 41. Formas de gestión."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-43",
+      "Artículo 43. Procedimiento previo de adecuación a la le"
     ]
   ],
   "ponerse": [
@@ -79171,6 +79309,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-47",
+      "Artículo 47. Procedimiento de autorización ambiental se"
     ]
   ],
   "ponderados": [
@@ -80095,6 +80239,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8",
       "Artículo 8. Modelo de atención y de intervención."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-20",
+      "Artículo 20. Menores."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "porcentuales": [
@@ -81491,6 +81647,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title8",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-60",
+      "Artículo 60. Fomento del asociacionismo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-135",
+      "Artículo 135. Colaboración con otras entidades."
     ]
   ],
   "postor": [
@@ -83803,6 +83977,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-11",
       "Artículo 11. Objetividad, imparcialidad y sigilo."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "posponer": [
@@ -87335,6 +87515,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-29",
       "Artículo 29. Recuperación e integración paisajística de"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-34",
+      "Artículo 34. Informe del ayuntamiento."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-64",
+      "Artículo 64. Procedimiento de licencia de actividad."
     ]
   ],
   "porrata": [
@@ -92697,6 +92895,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-50",
       "Artículo 50. Programas de intervención con hombres en r"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-25",
+      "Artículo 25. Personas con enfermedades crónicas."
     ]
   ],
   "potencialmente": [
@@ -93921,6 +94125,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-46",
       "Artículo 46. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-60",
+      "Artículo 60. Coordinación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-67",
+      "Artículo 67. Coordinación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-128",
+      "Artículo 128. Atención específica a la escuela rural."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-129",
+      "Artículo 129. Becas y ayudas al estudio."
     ]
   ],
   "pospuesta": [
@@ -98165,6 +98393,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-19",
       "Artículo 19. Creación, modificación y supresión de cent"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title4",
+      "art-40",
+      "Artículo 40. Formación del personal de investigación."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-68",
+      "Artículo 68. Fines y funciones."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-21",
+      "Artículo 21. Becas y ayudas al estudio."
     ]
   ],
   "polos": [
@@ -101213,6 +101459,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-22",
       "Artículo 22. Objetivos."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title6",
+      "art-71",
+      "Artículo 71. Actividades de investigación e innovación "
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Manifestaciones culturales y artísticas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-153",
+      "Artículo 153. Principios y objetivos de la formación pe"
     ]
   ],
   "potencialidades": [
@@ -101671,6 +101935,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-34",
       "Artículo 34. Promoción de la Igualdad de género en los "
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-31",
+      "Artículo 31. Igualdad de trato y de oportunidades en la"
+    ],
+    [
+      "BOE-A-2011-554",
+      "title2",
+      "art-6",
+      "Artículo 6. Programas de Actuación Integral."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Formación y profesionalización del caz"
     ]
   ],
   "poseidos": [
@@ -104241,6 +104523,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-49",
+      "Artículo 49. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-16",
+      "Artículo 16. Características de la información previa a"
     ]
   ],
   "portamerica": [
@@ -104931,6 +105231,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-16",
       "Artículo 16. Cotos de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-22",
+      "Artículo 22. Cotos Privados de Caza."
     ]
   ],
   "pondere": [
@@ -105029,6 +105335,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-60",
       "Artículo 60. Competiciones experimentales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
     ]
   ],
   "ponderadas": [
@@ -105607,6 +105919,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-58",
       "Artículo 58. Unificación o segregación de los contratos"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quater",
+      "Artículo 49 quater. Adopción de medidas preventivas en "
     ]
   ],
   "porosas": [
@@ -112877,6 +113195,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-29",
       "Artículo 29. Actividades con incidencia en el ámbito tu"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-16",
+      "Artículo 16. Las Administraciones públicas, la responsa"
     ]
   ],
   "posautorizacion": [
@@ -113813,6 +114137,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-63",
       "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-17",
+      "Artículo 17. Suelo rústico protegido."
     ]
   ],
   "postcombustion": [
@@ -115097,6 +115427,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de la salud pública."
     ]
   ],
   "portatil": [
@@ -119163,6 +119499,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-64",
       "Artículo 64. Modificación del artículo 29 de la Ley 12/"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-115",
+      "Artículo 115. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-33",
+      "Artículo 33. Disminución crítica de aguas y vaciados."
     ]
   ],
   "pollen": [
@@ -120387,6 +120735,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación funcional: la red regional de"
     ]
   ],
   "portero": [
@@ -124005,6 +124359,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
     ]
   ],
   "postgraduada": [
@@ -127841,6 +128201,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-17",
       "Artículo 17. El secretario o la secretaria general."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-104",
+      "Artículo 104. Inicio del procedimiento. Solicitud de in"
     ]
   ],
   "porterias": [
@@ -128109,6 +128475,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-67",
       "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-35",
+      "Artículo 35. Clasificación y categorías."
     ]
   ],
   "porches": [
@@ -128549,6 +128921,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-21",
+      "Artículo 21. Becas y ayudas al estudio."
     ]
   ],
   "porto": [
@@ -129277,6 +129655,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias susceptibles de mediación."
     ]
   ],
   "podredumbre": [
@@ -130425,6 +130809,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-130",
       "Artículo 130. Modificación del artículo 158 de la Ley 1"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-78",
+      "Artículo 78. Servicio de adopción."
     ]
   ],
   "pomatomidae": [
@@ -133461,6 +133851,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
     ]
   ],
   "pornogafico": [
@@ -135229,6 +135625,28 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "polucion": [
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ]
+  ],
+  "poblarlas": [
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-33",
+      "Artículo 33. Disminución crítica de aguas y vaciados."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ]
 };

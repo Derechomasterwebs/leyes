@@ -14237,6 +14237,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-89",
+      "Artículo 89. Comisión Gestora en entidades locales meno"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-92",
+      "Artículo 92. Moción de censura."
     ]
   ],
   "voluntariado": [
@@ -17939,6 +17951,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-54",
       "Artículo 54. Actuaciones de responsabilidad social de l"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "volado": [
@@ -21179,6 +21197,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-66",
       "Artículo 66. Composición."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-51",
+      "Artículo 51. Adopción de acuerdos."
     ]
   ],
   "votaron": [
@@ -21411,6 +21435,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-26",
       "Artículo 26. Selección."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-16",
+      "Artículo 16. Aprobación definitiva de los estatutos y c"
     ]
   ],
   "votantes": [
@@ -24515,6 +24545,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-15",
       "Artículo 15. Estructura de los consejos reguladores."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-61",
+      "Artículo 61. Duración, cese y vacantes."
     ]
   ],
   "voluminosos": [
@@ -25027,6 +25063,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de la Tasa 28 por servicios a"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de la autorización ambiental i"
     ]
   ],
   "voltio": [
@@ -25633,6 +25675,48 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-28",
       "Artículo 28. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos generales en el ámbito de la asist"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-26",
+      "Artículo 26. Enfermos en procesos terminales."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-54",
+      "Artículo 54. Voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-55",
+      "Artículo 55. Formalización y registro de las voluntades"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-24",
+      "Artículo 24. Voluntades Anticipadas."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido de la historia clínica."
     ]
   ],
   "volviesen": [

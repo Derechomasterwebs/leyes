@@ -25239,6 +25239,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
     ]
   ],
   "sanitaria": [
@@ -32691,6 +32697,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-71",
       "Artículo 71. Responsabilidad penal."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-67",
+      "Artículo 67. Prescripción de las infracciones."
     ]
   ],
   "satisfaga": [
@@ -39133,6 +39145,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-159",
+      "Artículo 159. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-59",
+      "Artículo 59. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos y prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "satisfactoria": [
@@ -43335,6 +43383,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-89",
+      "Artículo 89. Imputación de pérdidas."
     ]
   ],
   "satisfactorio": [
@@ -43979,6 +44033,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title2",
+      "art-11",
+      "Artículo 11. Fines ambientales de las autorizaciones re"
     ]
   ],
   "salvaguardando": [
@@ -48381,6 +48441,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-28",
+      "Artículo 28. Pertenencia previa al inventario."
     ]
   ],
   "satisfagan": [
@@ -50247,6 +50313,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico de las fundaciones pública"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
     ]
   ],
   "sanatorios": [
@@ -51917,6 +51989,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-72",
       "Artículo 72. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "sabia": [
@@ -57047,6 +57131,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-54",
       "Artículo 54. Duración del mandato."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-29",
+      "Artículo 29. Efectos económicos de las bajas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-31",
+      "Artículo 31. Transmisión de la condición de socio."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-90",
+      "Artículo 90. Fondo de Reserva Obligatorio."
     ]
   ],
   "salientes": [
@@ -59697,6 +59799,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-119",
       "Artículo 119. Modificación del artículo 8 de la Ley 19/"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones y sanciones en actividades s"
     ]
   ],
   "salvado": [
@@ -60101,6 +60209,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-95",
       "Artículo 95. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "saneen": [
@@ -63945,6 +64059,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices Sectoriales de Equipamiento Co"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-39",
+      "Artículo 39. Zonas saturadas."
     ]
   ],
   "saca": [
@@ -66049,6 +66175,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-113",
       "Artículo 113. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-37",
+      "Artículo 37. Exclusividad y localización."
     ]
   ],
   "sacarse": [
@@ -66697,6 +66829,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-63",
       "Artículo 63. Salida de archivos y documentos del Patrim"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title2",
+      "art-6",
+      "Artículo 6. La Ciencia, la Tecnología y la Innovación c"
     ]
   ],
   "sabores": [
@@ -67029,6 +67167,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Declaraciones responsables, comunicaciones"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-39",
+      "Artículo 39. Zonas saturadas."
     ]
   ],
   "sandwich": [
@@ -67437,6 +67581,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-157",
       "Artículo 157. Modificación del artículo 21 de la Ley 10"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-29",
+      "Artículo 29. Sanciones al mediador o la mediadora."
     ]
   ],
   "sanos": [
@@ -68475,6 +68625,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-104",
       "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-45",
+      "Artículo 45. Medidas preventivas."
     ]
   ],
   "satisfacen": [
@@ -69401,6 +69563,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-17",
       "Artículo 17. Ámbitos de Coordinación urbanística."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-39",
+      "Artículo 39. Zonas saturadas."
     ]
   ],
   "sargento": [
@@ -71561,6 +71735,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-68",
       "Artículo 68. Turismo ligado al patrimonio cultural (B)."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-41",
+      "Artículo 41. Clasificación."
     ]
   ],
   "salamanca": [
@@ -73645,6 +73825,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-23",
       "Artículo 23. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias de las corporaciones locales."
     ]
   ],
   "saturados": [
@@ -74133,6 +74319,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-77",
       "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-39",
+      "Artículo 39. Excepciones."
     ]
   ],
   "salmo": [
@@ -74801,6 +74999,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "salarlo": [
@@ -75429,6 +75633,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "sangonera": [
@@ -75665,6 +75875,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title18",
       "art-32-4",
       "Artículo 32. Medidas relativas a las captaciones de mas"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-56",
+      "Artículo 56. Espacio turístico saturado."
     ]
   ],
   "salinidad": [
@@ -77183,6 +77399,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones."
     ]
   ],
   "sacado": [
@@ -77661,6 +77883,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-59",
       "Artículo 59. Hotel apartamento."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "sazonadores": [
@@ -80273,6 +80501,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-38",
+      "Artículo 38. Información."
     ]
   ],
   "santader": [
@@ -81663,6 +81897,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-113",
       "Artículo 113. Artes auxiliares de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-38",
+      "Artículo 38. Otras limitaciones."
     ]
   ],
   "salabardos": [
@@ -83065,6 +83305,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ]
+  ],
+  "santiuste": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "salbardos": [
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ]
 };

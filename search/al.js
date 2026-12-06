@@ -13115,6 +13115,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-5",
+      "Artículo 5. La participación y representación equilibra"
     ]
   ],
   "alcanzar": [
@@ -18079,6 +18085,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-92",
       "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-137",
+      "Artículo 137. Disposiciones específicas sobre los socio"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-41",
+      "Artículo 41. Autorizaciones."
     ]
   ],
   "almacen": [
@@ -23369,6 +23387,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Conflictos susceptibles de mediación famili"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-40",
+      "Artículo 40. Derechos específicos de las personas menor"
     ]
   ],
   "altas": [
@@ -30619,6 +30643,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Causas justificadas de desocupación de una "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-19",
+      "Artículo 19. Eficacia."
     ]
   ],
   "alegacion": [
@@ -32177,6 +32207,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-55",
       "Artículo 55. La gestión de las crisis alimentarias."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
     ]
   ],
   "alteren": [
@@ -43401,6 +43437,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de seguridad."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de los terrenos."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "alijen": [
@@ -50483,6 +50531,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "alterado": [
@@ -56147,6 +56201,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Cuantificación del coste de la delegación."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-40",
+      "Artículo 40. Condiciones."
     ]
   ],
   "alzado": [
@@ -57297,6 +57357,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-89",
       "Artículo 89. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-55",
+      "Artículo 55. Contenido del acuerdo de incorporación a l"
     ]
   ],
   "alzando": [
@@ -57949,6 +58015,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-37",
+      "Artículo 37. Trámite de audiencia y propuesta de resolu"
     ]
   ],
   "alzara": [
@@ -61573,6 +61645,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-36",
       "Artículo 36. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicio turístico de restauración."
     ]
   ],
   "aland": [
@@ -69015,6 +69093,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-13",
       "Artículo 13. Instrumentos para la protección, gestión y"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión promotora."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-13",
+      "Artículo 13. Asamblea de aprobación provisional de los "
     ]
   ],
   "aliviar": [
@@ -69305,6 +69395,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-13",
+      "Artículo 13. De la actividad complementaria ante las en"
     ]
   ],
   "alcantarillados": [
@@ -70901,6 +71003,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title4",
+      "art-33",
+      "Artículo 33. Trazabilidad."
     ]
   ],
   "alhajas": [
@@ -71865,6 +71973,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-95",
       "Artículo 95. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-23",
+      "Artículo 23. Valoración de méritos en los procesos sele"
     ]
   ],
   "alarma": [
@@ -77909,6 +78023,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-28",
       "Artículo 28. Comités de Ética Asistencial"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-26",
+      "Artículo 26. Enfermos en procesos terminales."
     ]
   ],
   "alcaldes": [
@@ -79209,6 +79329,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-112-bis",
       "Artículo 112 bis. Carrera profesional y promoción de lo"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-44",
+      "Artículo 44. Daños al dominio público viario."
     ]
   ],
   "alcaldias": [
@@ -85493,6 +85619,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho de las personas al alivio del sufr"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "almacenada": [
@@ -86781,6 +86913,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-23",
       "Artículo 23. Calidad en la gestión."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-56",
+      "Artículo 56. Coordinación con otros planes de investiga"
     ]
   ],
   "alveo": [
@@ -88857,6 +88995,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title3",
+      "art-32",
+      "Artículo 32. Los Equipos Multidisciplinares Específicos"
     ]
   ],
   "alzadas": [
@@ -90355,6 +90499,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-66",
       "Artículo 66. Otras modalidades de acampada."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-40",
+      "Artículo 40. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-41",
+      "Artículo 41. Clasificación."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-23",
+      "Artículo 23. La promoción en el ámbito socioeconómico."
     ]
   ],
   "aljibes": [
@@ -92705,6 +92867,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-49",
+      "Artículo 49. Multas coercitivas."
     ]
   ],
   "allanare": [
@@ -93709,6 +93877,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-106",
       "Artículo 106. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
     ]
   ],
   "alquitran": [
@@ -94949,6 +95135,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-6",
+      "Artículo 6. Instalaciones de servicios en las carretera"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title5",
+      "art-48",
+      "Artículo 48. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title5",
+      "art-23",
+      "Artículo 23. Medio acuático."
     ]
   ],
   "alimentarias": [
@@ -96135,6 +96339,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-18",
       "Artículo 18. Revisión y actualización."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "aledanos": [
@@ -97359,6 +97569,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-20",
       "Artículo 20. Estrategias de las medidas de sensibilizac"
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-20",
+      "Artículo 20. Asistencia psicopedagógica."
     ]
   ],
   "alzarse": [
@@ -97857,6 +98073,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Autorizaciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "alineamiento": [
@@ -97991,6 +98213,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de calidad institucional."
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones."
     ]
   ],
   "alternandola": [
@@ -98757,6 +98985,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-11",
       "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2010-20015",
+      "title2",
+      "art-8",
+      "Artículo 8. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-52",
+      "Artículo 52. Evaluación y promoción."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-122",
+      "Artículo 122. Detección y planificación de la respuesta"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-139",
+      "Artículo 139. Apoyo y financiación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-142",
+      "Artículo 142. Servicio de comedor escolar."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-160",
+      "Artículo 160. Características básicas."
     ]
   ],
   "alumnas": [
@@ -106453,6 +106717,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-59",
       "Artículo 59. Delegación en alianzas de Cajas de Ahorros"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de cooperativa."
     ]
   ],
   "alzadamente": [
@@ -106879,6 +107149,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-16",
       "Artículo 16. Organización de las elecciones"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-57",
+      "Artículo 57. Nombramiento e incompatibilidades."
     ]
   ],
   "alzamientos": [
@@ -108007,6 +108283,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-16",
       "Artículo 16. Mercadillos en suelo privado."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-26",
+      "Artículo 26. Zonas de Seguridad."
     ]
   ],
   "alba": [
@@ -108809,6 +109091,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-44",
       "Artículo 44. Deberes específicos."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-30",
+      "Artículo 30. Tipos de establecimientos de alojamiento t"
     ]
   ],
   "alcoholemia": [
@@ -109657,6 +109945,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "aloja": [
@@ -109859,6 +110153,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-28",
       "Artículo 28. Del principio de igualdad en el sistema ed"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "ala": [
@@ -111607,6 +111907,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-26",
       "Artículo 26. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-15",
+      "Artículo 15. Duración."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title1",
+      "art-6",
+      "Artículo 6. Organización y principios del procedimiento"
     ]
   ],
   "alfanumericos": [
@@ -112783,6 +113095,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-39",
       "Artículo 39. Educación universitaria."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title3",
+      "art-11",
+      "Artículo 11. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-134",
+      "Artículo 134. Cooperación con las universidades."
     ]
   ],
   "alzira": [
@@ -116195,6 +116519,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
     ]
   ],
   "alejen": [
@@ -118551,6 +118881,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-13",
       "Artículo 13. Comunicación y difusión."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-55",
+      "Artículo 55. Utilización de perros y de otros medios au"
     ]
   ],
   "almanaque": [
@@ -119463,6 +119799,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "alumbradas": [
@@ -120421,6 +120763,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-95",
       "Artículo 95. Dificultades específicas y actuaciones en "
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title8",
+      "art-71",
+      "Artículo 71. Respeto a las prescripciones y medidas san"
     ]
   ],
   "alcubierre": [
@@ -124471,6 +124825,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-11",
       "Artículo 11. Junta de gobierno metropolitana."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-42",
+      "Artículo 42. Autoridad sanitaria. Agentes de la autorid"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-41",
+      "Artículo 41. Autoridad sanitaria."
     ]
   ],
   "altipuertos": [
@@ -124971,6 +125337,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "alojarlo": [
@@ -125823,6 +126195,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuota líquida y bonificación."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-31",
+      "Artículo 31. Talla mínima de peces."
     ]
   ],
   "alineandose": [
@@ -126027,6 +126405,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-69",
+      "Artículo 69. Finalidades."
     ]
   ],
   "alertan": [
@@ -126175,6 +126559,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-69",
       "Artículo 69. Un importante patrimonio cultural ligado a"
+    ]
+  ],
+  "alimentoso": [
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ]
+  ],
+  "alimentosos": [
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ]
+  ],
+  "aldealengua": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

@@ -1773,6 +1773,30 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-71",
       "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-34",
+      "Artículo 34. Informe del ayuntamiento."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-64",
+      "Artículo 64. Procedimiento de licencia de actividad."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-145",
+      "Artículo 145. Otros supuestos de restablecimiento de la"
     ]
   ],
   "olvido": [

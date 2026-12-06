@@ -4889,6 +4889,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices Sectoriales de Equipamiento Co"
     ]
   ],
   "ubiquen": [
@@ -6645,6 +6651,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-13",
       "Artículo 13. Informe social."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-32",
+      "Artículo 32. Información pública."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title5",
+      "art-85",
+      "Artículo 85. Órgano ambiental y órgano sustantivo."
     ]
   ],
   "ubicada": [

@@ -7433,6 +7433,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-107",
       "Artículo 107. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-31",
+      "Artículo 31. Transmisión de la condición de socio."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-61",
+      "Artículo 61. Duración, cese y vacantes."
     ]
   ],
   "ostentaria": [
@@ -7935,6 +7947,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios de actuación de los miembros de"
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title4",
+      "art-26",
+      "Artículo 26. Concesión."
     ]
   ],
   "oscilara": [
@@ -8757,6 +8775,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-23",
       "Artículo 23. Procedimiento de otorgamiento de la conces"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-31",
+      "Artículo 31. Transmisión de la condición de socio."
     ]
   ],
   "oscura": [
@@ -8963,6 +8987,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "oscile": [
@@ -9107,6 +9137,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-47",
       "Artículo 47. Creación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-31",
+      "Artículo 31. Transmisión de la condición de socio."
     ]
   ],
   "oscuridad": [
@@ -9345,6 +9381,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Capital mínimo."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-83",
+      "Artículo 83. Modalidades de financiación no integrantes"
     ]
   ],
   "ostentaron": [
@@ -9771,6 +9813,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-124",
       "Artículo 124. Competencias."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "ostracismo": [
@@ -10535,6 +10583,108 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas para la aplicación del régimen de la"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-6",
+      "Artículo 6. El Director de Salud Mental."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Director de Salud Mental."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de los Jefes de Servicios Asisten"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title4",
+      "art-22",
+      "Artículo 22. Provisión de los órganos de dirección de l"
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de objeción de conciencia."
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de objetores de conciencia a reali"
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso al Registro."
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos del registro y confidencialidad."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la segunda opinión médica."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-38",
+      "Artículo 38. Información relativa al sistema sanitario "
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-46",
+      "Artículo 46. Participación social."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-47",
+      "Artículo 47. Reclamaciones y sugerencias."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-55",
+      "Artículo 55. Formalización y registro de las voluntades"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-69",
+      "Artículo 69. Emisión de certificados médicos."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title11",
+      "art-85",
+      "Artículo 85. Órganos sancionadores competentes."
     ]
   ],
   "oseas": [

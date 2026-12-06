@@ -24817,6 +24817,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Artículo 19. Definición de Municipio Turístico de Andal"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-54",
+      "Artículo 54. Recursos turísticos estratégicos."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas de promoción turística."
     ]
   ],
   "univocamente": [
@@ -27327,6 +27339,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-50",
       "Artículo 50. Representantes de las corporaciones munici"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-50",
+      "Artículo 50. Voto por representación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-81",
+      "Artículo 81. Transmisión de las participaciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-133",
+      "Artículo 133. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-138",
+      "Artículo 138. Disposiciones especificas sobre el órgano"
     ]
   ],
   "unido": [
@@ -33161,6 +33197,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-9",
       "Artículo 9. Servicios integrales de apoyo a la creación"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title4",
+      "art-34",
+      "Artículo 34. Organización integrada del sistema."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title4",
+      "art-35",
+      "Artículo 35. Sistema unificado de información."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title4",
+      "art-36",
+      "Artículo 36. El acceso unificado al sistema a través de"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title5",
+      "art-47",
+      "Artículo 47. Distribución material de las competencias "
+    ],
+    [
+      "BOE-A-2011-402",
+      "title5",
+      "art-48",
+      "Artículo 48. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title8",
+      "art-80",
+      "Artículo 80. Otros instrumentos de coordinación interad"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
     ]
   ],
   "unit": [
@@ -34523,6 +34601,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores fundamentales y principios inspirad"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-141",
+      "Artículo 141. Garantías especiales."
     ]
   ],
   "uniran": [
@@ -37305,6 +37389,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-94",
       "Artículo 94. Sobre la atención complementaria."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-50",
+      "Artículo 50. Impulso de la I+D+i empresarial."
     ]
   ],
   "unira": [
@@ -38701,6 +38791,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de pareja de hecho y ámbito de apl"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-149",
+      "Artículo 149. Personas responsables."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de incompatibilidad."
     ]
   ],
   "unificadas": [
@@ -40533,6 +40635,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-28",
       "Artículo 28. Unificación de concesiones."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title4",
+      "art-36",
+      "Artículo 36. El acceso unificado al sistema a través de"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title4",
+      "art-37",
+      "Artículo 37. Procedimientos e instrumentos de acceso a "
+    ],
+    [
+      "BOE-A-2011-402",
+      "title4",
+      "art-41",
+      "Artículo 41. Acceso y contenido unificados de las prest"
     ]
   ],
   "unitarias": [
@@ -42989,6 +43109,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "unmanned": [
@@ -43297,6 +43423,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-9",
       "Artículo 9. Sensibilización."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "unibertsitatea": [
@@ -43621,6 +43753,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-70",
       "Artículo 70. Ferrocarriles en desuso (O)."
+    ]
+  ],
+  "unificarlas": [
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-33",
+      "Artículo 33. Prestaciones tecnológicas."
     ]
   ]
 };

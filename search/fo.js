@@ -50831,6 +50831,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-53",
       "Artículo 53. Encuestas."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "fomente": [
@@ -51643,6 +51649,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines básicos de la política turística."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-51",
+      "Artículo 51. Imagen de las mujeres en la publicidad."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-14",
+      "Artículo 14. Investigación biosanitaria y biotecnológic"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información epidemiológica."
     ]
   ],
   "formalizados": [
@@ -55709,6 +55733,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-105",
+      "Artículo 105. Consultas previas a las administraciones "
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-9",
+      "Artículo 9. Igualdad de derechos y deberes."
     ]
   ],
   "forense": [
@@ -64079,6 +64115,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Definición y estructura de la Red de Bibli"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto."
     ]
   ],
   "fortuitas": [
@@ -66667,6 +66709,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-37",
       "Artículo 37. Límite."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-96",
+      "Artículo 96. Participación en los ingresos del municipi"
     ]
   ],
   "forzoso": [
@@ -77289,6 +77337,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "fotovoltaicas": [
@@ -78547,6 +78601,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-111",
       "Artículo 111. Fases de ejecución."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones del Jefe del Servicio de Gestión"
     ]
   ],
   "forestalmente": [
@@ -79079,6 +79139,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-60",
       "Artículo 60. Reparación del daño causado y decomiso."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de las condiciones de prestac"
     ]
   ],
   "forjado": [
@@ -79729,6 +79795,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
     ]
   ],
   "foso": [
@@ -82025,6 +82097,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-33",
       "Artículo 33. Protección de la juventud LGTBI+."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-155",
+      "Artículo 155. La red de formación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-156",
+      "Artículo 156. El Plan de formación permanente."
     ]
   ],
   "focos": [
@@ -82585,6 +82669,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios generales de competencia municipa"
     ]
   ],
   "foco": [
@@ -83097,6 +83187,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la instalación o actividad"
     ]
   ],
   "fortaleciendo": [
@@ -83237,6 +83333,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-32",
       "Artículo 32. Concepto de apoyo familiar."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "formarles": [
@@ -85205,6 +85307,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Quejas."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos generales en el ámbito de la salud"
     ]
   ],
   "fondee": [
@@ -85781,6 +85889,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-12",
       "Artículo 12. Medidas de promoción de la salud en el ámb"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title2",
+      "art-15",
+      "Artículo 15. Organización de las prestaciones."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-47",
+      "Artículo 47. Incentivos a la I+D+i."
     ]
   ],
   "folklore": [
@@ -87515,6 +87635,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-44",
       "Artículo 44. Cierre del ejercicio."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-86",
+      "Artículo 86. Procedimiento electoral."
     ]
   ],
   "forzar": [
@@ -88457,6 +88583,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-22",
       "Artículo 22. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
     ]
   ],
   "fotogramas": [
@@ -88707,6 +88839,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-25",
       "Artículo 25. Convenios de gestión."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-55",
+      "Artículo 55. Formalización y registro de las voluntades"
     ]
   ],
   "fonacion": [
@@ -90005,6 +90143,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-54",
+      "Artículo 54. Finalidad."
     ]
   ],
   "food": [
@@ -90315,6 +90459,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-28",
       "Artículo 28. Sugerencias y propuestas de actuación admi"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title7",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "fogasa": [
@@ -91789,6 +91939,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Planes de acción para el fomento de las aso"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title4",
+      "art-42",
+      "Artículo 42. Formas de participación juvenil."
     ]
   ],
   "folk": [
@@ -92321,6 +92477,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a realizar la Declaración de Volunt"
+    ]
+  ],
+  "fotometricas": [
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-11",
+      "Artículo 11. Características fotométricas de los pavime"
     ]
   ]
 };

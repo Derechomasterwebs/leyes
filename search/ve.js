@@ -18583,6 +18583,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-94",
       "Artículo 94. Financiación y control."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-6",
+      "Artículo 6. Verificación de la responsabilidad social."
     ]
   ],
   "verificadores": [
@@ -18807,6 +18813,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-16",
+      "Artículo 16. Las Administraciones públicas, la responsa"
     ]
   ],
   "verificaciones": [
@@ -27459,6 +27471,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-28",
+      "Artículo 28. Cese en un puesto de trabajo provisto por "
     ]
   ],
   "versar": [
@@ -28079,6 +28097,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Alcance de la mediación familiar."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-22",
+      "Artículo 22. Información pública."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido."
     ]
   ],
   "vendra": [
@@ -31645,6 +31675,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-17",
       "Artículo 17. Duración de la jornada anual."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-16",
+      "Artículo 16. Reorganización de los instrumentos de gest"
     ]
   ],
   "veintidos": [
@@ -38453,6 +38489,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. El precio en los productos y servicios."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-10",
+      "Artículo 10. El precio de los productos y servicios."
     ]
   ],
   "veintisiete": [
@@ -42293,6 +42335,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-11",
       "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios generales de la programación."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-13",
+      "Artículo 13. El aranés en la enseñanza."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-14",
+      "Artículo 14. Educación infantil, primaria y secundaria "
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-56",
+      "Artículo 56. Materias y ámbitos."
     ]
   ],
   "veraz": [
@@ -49773,6 +49839,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones de los centros de mediación q"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title8",
+      "art-74",
+      "Artículo 74. Lealtad y veracidad en la aportación de lo"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-54",
+      "Artículo 54. Relación con el Espacio Europeo de Investi"
     ]
   ],
   "vencimientos": [
@@ -52619,6 +52703,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-27",
       "Artículo 27. Clasificación de la persona mediadora."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-21",
+      "Artículo 21. La Administración pública contratante."
     ]
   ],
   "vendedores": [
@@ -53781,6 +53871,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-76",
       "Artículo 76. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title4",
+      "art-21",
+      "Artículo 21. Criterios de adjudicación de contratos púb"
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-9",
+      "Artículo 9. Contratos."
     ]
   ],
   "venga": [
@@ -57251,6 +57353,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-37",
       "Artículo 37. Derecho de información."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho de información."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-13",
+      "Artículo 13. Sesión constitutiva."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-9",
+      "Artículo 9. Garantías en la asistencia de las personas "
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-22",
+      "Artículo 22. Garantías en la asistencia de los enfermos"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-42",
+      "Artículo 42. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la información asistencial."
     ]
   ],
   "vencida": [
@@ -58817,6 +58955,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-18",
       "Artículo 18. Ayudas extraordinarias."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-66",
+      "Artículo 66. Composición y designación de cargos."
     ]
   ],
   "verifiquen": [
@@ -61575,6 +61719,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de conducta."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-38",
+      "Artículo 38. Contratación pública."
     ]
   ],
   "verbal": [
@@ -64197,6 +64347,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-30",
       "Artículo 30. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-50",
+      "Artículo 50. Aportaciones económicas de los miembros de"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-100",
+      "Artículo 100. Compensación de deudas."
     ]
   ],
   "venzan": [
@@ -68271,6 +68433,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-23",
       "Artículo 23. Características básicas de los centros de "
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "vengan": [
@@ -72575,6 +72743,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "veintiocho": [
@@ -73633,6 +73807,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-38",
+      "Artículo 38. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "verdad": [
@@ -74337,6 +74523,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Verdad."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las campañas institucionales."
     ]
   ],
   "versaran": [
@@ -74609,6 +74801,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-20",
       "Artículo 20. Planes estratégicos."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title9",
+      "art-92",
+      "Artículo 92. Requisitos de las entidades."
     ]
   ],
   "versado": [
@@ -75465,6 +75663,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido y principios generales."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-49",
+      "Artículo 49. Autorizaciones."
     ]
   ],
   "veintiun": [
@@ -79511,6 +79715,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-64",
       "Artículo 64. Un modelo de turismo sostenible (B)."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho de los municipios y de las entidade"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title4",
+      "art-45",
+      "Artículo 45. Fomento del asociacionismo juvenil."
     ]
   ],
   "velando": [
@@ -83421,6 +83643,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "vestirse": [
@@ -84127,6 +84373,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-36",
       "Artículo 36. Protección de las personas trans mayores."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title3",
+      "art-8",
+      "Artículo 8. Líneas estratégicas de las prestaciones de "
     ]
   ],
   "veda": [
@@ -84609,6 +84861,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-32",
+      "Artículo 32. Prohibiciones en épocas de veda."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-38",
+      "Artículo 38. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "vendido": [
@@ -86125,6 +86413,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title15",
       "art-390",
       "Artículo 390."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-16",
+      "Artículo 16. Inscripción registral. Sociedad irregular."
     ]
   ],
   "venderan": [
@@ -87051,6 +87345,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-79",
       "Artículo 79. Agencias de Viajes."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-42",
+      "Artículo 42. Concepto."
     ]
   ],
   "ventanillas": [
@@ -87209,6 +87509,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-11",
       "Artículo 11. Distribución geográfica de puntos de activ"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-70",
+      "Artículo 70. Presentación de la declaración responsable"
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-7",
+      "Artículo 7. Validez de los medios telemáticos, ventanil"
     ]
   ],
   "verticalmente": [
@@ -90835,6 +91147,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-84",
       "Artículo 84. Instituto de la Mujer de Extremadura."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-36",
+      "Artículo 36. La educación en valores."
     ]
   ],
   "verificadas": [
@@ -92711,6 +93029,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-2",
       "Artículo 2. Formulación y alcance del derecho a la info"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-49",
+      "Artículo 49. Consentimiento informado."
     ]
   ],
   "verifican": [
@@ -93925,6 +94249,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-43",
       "Artículo 43. Responsabilidad social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-141",
+      "Artículo 141. Garantías especiales."
     ]
   ],
   "vertidas": [
@@ -94409,6 +94739,102 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-43",
+      "Artículo 43. Planes Técnicos de Caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-44",
+      "Artículo 44. Orden General de Vedas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-57",
+      "Artículo 57. Caza deportiva."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title1",
+      "art-4",
+      "Artículo 4. Especies objeto de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-10",
+      "Artículo 10. Vedados de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-11",
+      "Artículo 11. Cotos de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-12",
+      "Artículo 12. Tramos de pesca sin muerte."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title3",
+      "art-19",
+      "Artículo 19. Especies de carácter invasor."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-29",
+      "Artículo 29. Orden General de Vedas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-31",
+      "Artículo 31. Talla mínima de peces."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-38",
+      "Artículo 38. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-40",
+      "Artículo 40. Señuelos y cebado de las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "vestigios": [
@@ -95151,6 +95577,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-79",
       "Artículo 79. Agencias de Viajes."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-36",
+      "Artículo 36. Prohibiciones."
     ]
   ],
   "vertices": [
@@ -97845,6 +98277,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-35",
+      "Artículo 35. Excepciones al derecho a la confidencialid"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-7",
+      "Artículo 7. Confidencialidad de otros datos especialmen"
     ]
   ],
   "velez": [
@@ -98487,6 +98937,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-117",
+      "Artículo 117. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Publicidad."
     ]
   ],
   "vector": [
@@ -99831,6 +100293,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "velan": [
@@ -100251,6 +100725,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos generales de la política de desa"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos del Plan de Carreteras."
     ]
   ],
   "vecina": [
@@ -102653,6 +103133,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-8",
+      "Artículo 8. Aguas sometidas a régimen especial."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-10",
+      "Artículo 10. Vedados de pesca."
     ]
   ],
   "venganza": [
@@ -102925,6 +103417,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "venturimetricos": [
@@ -104709,6 +105213,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "vecindarios": [
@@ -104871,6 +105381,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-87",
+      "Artículo 87. Infracciones muy graves y sus sanciones."
     ]
   ],
   "venciminto": [
@@ -105627,6 +106149,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos generales en el ámbito de la salud"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información epidemiológica."
     ]
   ],
   "verificaria": [
@@ -105969,6 +106503,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-69",
       "Artículo 69. Un importante patrimonio cultural ligado a"
+    ]
+  ],
+  "ventosilla": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

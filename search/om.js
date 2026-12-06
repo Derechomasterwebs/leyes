@@ -3153,6 +3153,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-33",
       "Artículo 33. Declaraciones de actividades, bienes, dere"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title7",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "omitido": [
@@ -5381,6 +5387,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-112",
       "Artículo 112. Responsabilidad en la comisión de infracc"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
     ]
   ],
   "omisiva": [

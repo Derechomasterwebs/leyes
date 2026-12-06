@@ -1304,5 +1304,13 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "art-129",
       "Artículo 129."
     ]
+  ],
+  "eira": [
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-99",
+      "Artículo 99. Definición, clasificación y denominación d"
+    ]
   ]
 };

@@ -227,6 +227,12 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title2",
       "art-27",
       "Artículo 27. Venta de artículos fuera de temporada (out"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-38",
+      "Artículo 38. Información."
     ]
   ],
   "outlets": [

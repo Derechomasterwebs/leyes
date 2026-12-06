@@ -11467,6 +11467,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-95",
       "Artículo 95. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
     ]
   ],
   "negarse": [
@@ -14631,6 +14643,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Propiedad de las piezas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-63",
+      "Artículo 63. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-64",
+      "Artículo 64. Recogida e introducción de huevos de espec"
     ]
   ],
   "negociados": [
@@ -16719,6 +16743,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-48",
       "Artículo 48. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-24",
+      "Artículo 24. Colaboración con otros territorios de leng"
     ]
   ],
   "negociacion": [
@@ -25903,6 +25933,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibición de discriminación."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-29",
+      "Artículo 29. Servicio de alojamiento turístico."
     ]
   ],
   "negociara": [
@@ -26437,6 +26473,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-31",
       "Artículo 31. Servicio de mediación."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-79",
+      "Artículo 79. Servicio de punto de encuentro."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-5",
+      "Artículo 5. Evaluación de la responsabilidad social."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-4",
+      "Artículo 4. Los principios rectores del sistema educati"
     ]
   ],
   "negocian": [
@@ -33761,6 +33815,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-46",
       "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones del departamento competente en ma"
     ]
   ],
   "negar": [
@@ -34381,6 +34441,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-63",
       "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho de información."
     ]
   ],
   "negociable": [
@@ -35875,6 +35941,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-19",
       "Artículo 19. Definición de Municipio Turístico de Andal"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-80",
+      "Artículo 80. Servicio de intervención terapéutica y reh"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-18",
+      "Artículo 18. El consentimiento informado."
     ]
   ],
   "negros": [
@@ -37199,6 +37277,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública de la"
     ]
   ],
   "nervio": [
@@ -37753,6 +37837,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-14",
       "Artículo 14. Promoción de la salud y prevención de la d"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-20",
+      "Artículo 20. Menores."
     ]
   ],
   "neurodegenerativos": [
@@ -39141,6 +39231,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido de la evaluación."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuación administrativa."
     ]
   ],
   "negandoles": [
@@ -39717,6 +39813,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-14",
+      "Artículo 14. Comité Ético de Investigación de Extremadu"
     ]
   ],
   "necesitado": [
@@ -42557,6 +42665,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-106",
       "Artículo 106. La Red de centros de recuperación de anim"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-61",
+      "Artículo 61. La conservación de la documentación clínic"
     ]
   ],
   "nectarina": [
@@ -44219,6 +44339,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ]
+  ],
+  "necesitandose": [
+    [
+      "BOE-A-2011-401",
+      "title3",
+      "art-19",
+      "Artículo 19. Acuerdos de la Junta Técnico-Asistencial."
     ]
   ]
 };

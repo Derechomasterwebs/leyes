@@ -1939,6 +1939,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title8",
       "art-95",
       "Artículo 95. Prevención de riesgos geológicos, meteorol"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-11",
+      "Artículo 11. Características fotométricas de los pavime"
     ]
   ],
   "dragados": [
@@ -2581,6 +2587,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de la Ley 9/2012, de 29 de no"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-78",
+      "Artículo 78. Finalidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-79",
+      "Artículo 79. Estructura."
     ]
   ],
   "drenajes": [
@@ -3985,6 +4003,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-55",
       "Artículo 55. Compromisos presupuestarios."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-46",
+      "Artículo 46. Salud y Género."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title5",
+      "art-86",
+      "Artículo 86. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-19",
+      "Artículo 19. Colectivos específicos."
     ]
   ],
   "droga": [
@@ -4555,6 +4591,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-22",
       "Artículo 22. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
     ]
   ],
   "drogadiccion": [
@@ -4617,6 +4659,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-13",
       "Artículo 13. Actuaciones en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
     ]
   ],
   "dragonera": [
@@ -5177,6 +5225,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las campañas institucionales."
     ]
   ]
 };

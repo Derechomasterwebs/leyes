@@ -21309,6 +21309,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-27",
       "Artículo 27. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-56",
+      "Artículo 56. Graduación."
     ]
   ],
   "graduaran": [
@@ -22115,6 +22121,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title12",
       "art-57",
       "Artículo 57. Sanciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-161",
+      "Artículo 161. Sanciones y procedimiento."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-70",
+      "Artículo 70. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title4",
+      "art-24",
+      "Artículo 24. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-61",
+      "Artículo 61. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title3",
+      "art-16",
+      "Artículo 16. Sanciones."
     ]
   ],
   "grandes": [
@@ -27177,6 +27213,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza, objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "gratuitas": [
@@ -30029,6 +30077,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
     ]
   ],
   "gratuitamente": [
@@ -38381,6 +38435,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Cláusulas generales."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-5",
+      "Artículo 5. Prerrogativas, competencias y potestades de"
     ]
   ],
   "gravimetrica": [
@@ -39863,6 +39923,54 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-44",
       "Artículo 44. Transporte."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-12",
+      "Artículo 12. Núcleos rurales y áreas industriales."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-32",
+      "Artículo 32. Piezas de caza en cautividad."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-63",
+      "Artículo 63. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-64",
+      "Artículo 64. Recogida e introducción de huevos de espec"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-65",
+      "Artículo 65. Comercialización y transporte de piezas de"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-84",
+      "Artículo 84. Clases de infracciones y de sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "gravan": [
@@ -42077,6 +42185,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-110",
       "Artículo 110. Competencia."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido de la historia clínica."
     ]
   ],
   "granada": [
@@ -42553,6 +42673,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-23",
+      "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
     ]
   ],
   "graficamente": [
@@ -43931,6 +44057,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-87",
+      "Artículo 87. Infracciones muy graves y sus sanciones."
     ]
   ],
   "graciosa": [
@@ -45587,6 +45725,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-38",
       "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-30",
+      "Artículo 30. Gradación de las sanciones al mediador o l"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-32",
+      "Artículo 32. Sanciones a los centros de mediación."
     ]
   ],
   "grifos": [
@@ -45967,6 +46117,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-58",
+      "Artículo 58. Graduación de las sanciones."
     ]
   ],
   "grabo": [
@@ -46303,6 +46459,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-93",
       "Artículo 93. Sobre la atención de emergencia y especial"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-81",
+      "Artículo 81. Las enseñanzas elementales de música y dan"
     ]
   ],
   "grupaje": [
@@ -47071,6 +47233,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-15",
       "Artículo 15. Elección."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-87",
+      "Artículo 87. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title11",
+      "art-84",
+      "Artículo 84. Graduación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-35",
+      "Artículo 35. Las competencias básicas."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-56",
+      "Artículo 56. Graduación."
     ]
   ],
   "gravasen": [
@@ -47279,6 +47465,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones y ámbito."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-5",
+      "Artículo 5. Evaluación de la responsabilidad social."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-6",
+      "Artículo 6. Verificación de la responsabilidad social."
     ]
   ],
   "graminea": [

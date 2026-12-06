@@ -6371,6 +6371,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-84",
       "Artículo 84. Instituto de la Mujer de Extremadura."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de las Entidades Locales."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-5",
+      "Artículo 5. Profesionales de la prestación de salud púb"
     ]
   ],
   "lugano": [
@@ -9175,6 +9193,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-73",
       "Artículo 73. Apoyo público a la iniciativa social sin á"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-17",
+      "Artículo 17. Características, estructura y objeto."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-57",
+      "Artículo 57. Nombramiento e incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title11",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
     ]
   ],
   "luminica": [
@@ -9453,6 +9489,90 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-29",
       "Artículo 29. Transparencia sobre la situación medioambi"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-34",
+      "Artículo 34. Informe del ayuntamiento."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-64",
+      "Artículo 64. Procedimiento de licencia de actividad."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias y criterios adicionales para l"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios generales de competencia municipa"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title3",
+      "art-16",
+      "Artículo 16. Contratación pública."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title4",
+      "art-22",
+      "Artículo 22. Tipificación y prescripción de infraccione"
     ]
   ],
   "lucrativamente": [
@@ -10253,6 +10373,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
     ]
   ],
   "luminiscencia": [
@@ -10273,6 +10417,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "lubricacion": [
@@ -10337,6 +10487,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ludica": [
@@ -10719,6 +10875,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-8",
       "Artículo 8. Determinación del número de licencias de ta"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-24",
+      "Artículo 24. Derecho a la cultura y al ocio."
     ]
   ],
   "lujo": [
@@ -11081,6 +11243,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title25",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title3",
+      "art-17",
+      "Artículo 17. Iluminación artística y comercial."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
     ]
   ],
   "ludicos": [
@@ -11233,6 +11425,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-18",
       "Artículo 18. Programa de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-45",
+      "Artículo 45. Concepto."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
     ]
   ],
   "lusitania": [
@@ -11391,6 +11595,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title10",
       "art-146",
       "Artículo 146. Regulación específica de los derechos y d"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios generales de competencia municipa"
     ]
   ],
   "luminosas": [
@@ -11591,6 +11801,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones del ámbito de aplicación de la "
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "luna": [
@@ -11715,6 +11955,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title25",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios generales de competencia municipa"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-13",
+      "Artículo 13. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de las Administraciones Públi"
     ]
   ],
   "luchas": [
@@ -12267,6 +12537,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "luto": [
@@ -12567,6 +12843,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
     ]
   ],
   "luminosamente": [
@@ -12955,6 +13243,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-169",
       "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "luminiscente": [
@@ -13089,6 +13383,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglamentación técnica."
     ]
   ],
   "lumbares": [
@@ -13223,6 +13523,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "luminancias": [
@@ -13251,6 +13557,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-169",
       "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
     ]
   ],
   "luminaria": [
@@ -13259,6 +13571,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "luacion": [
@@ -13527,6 +13845,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "luminicas": [
@@ -13571,6 +13895,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-56",
       "Artículo 56. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones del ámbito de aplicación de la "
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias y criterios adicionales para l"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title3",
+      "art-17",
+      "Artículo 17. Iluminación artística y comercial."
     ]
   ],
   "luchan": [
@@ -13973,6 +14327,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-33",
+      "Artículo 33. Especialización."
     ]
   ],
   "lugarteniente": [
@@ -14021,6 +14381,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "luminotecnico": [
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ]
 };

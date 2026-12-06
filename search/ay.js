@@ -3013,6 +3013,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-14",
       "Artículo 14. Categorías de personal docente e investiga"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-48",
+      "Artículo 48. El cazador y el personal auxiliar."
     ]
   ],
   "ayudar": [
@@ -5539,6 +5545,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-49",
+      "Artículo 49. Consentimiento informado."
     ]
   ],
   "ayuden": [
@@ -6135,6 +6147,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-25",
       "Artículo 25. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-55",
+      "Artículo 55. Ordenación territorial de los recursos tur"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones complementarias de los municip"
     ]
   ],
   "ayude": [
@@ -6511,6 +6547,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Unidades de asistencia y asesoramiento a la"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "ayudarles": [

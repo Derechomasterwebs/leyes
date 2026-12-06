@@ -5941,6 +5941,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-6",
       "Artículo 6. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "ritmo": [
@@ -11665,6 +11671,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del artículo 64 del texto refu"
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title6",
+      "art-32",
+      "Artículo 32. Ejercicio de la acción popular."
     ]
   ],
   "rigiendo": [
@@ -12095,6 +12107,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "riqueza": [
@@ -14985,6 +15003,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-19",
       "Artículo 19. La aplicación de los objetivos ambientales"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-28",
+      "Artículo 28. Acuerdos voluntarios para la determinación"
     ]
   ],
   "rieles": [
@@ -15919,6 +15943,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones y composición."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-56",
+      "Artículo 56. Competencia de gestión y poder de represen"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-59",
+      "Artículo 59. Acciones cinegéticas que requieren comunic"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title9",
+      "art-53",
+      "Artículo 53. Vigilancia en la actividad de pesca."
     ]
   ],
   "ritmos": [
@@ -16125,6 +16167,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-46",
+      "Artículo 46. Orientaciones metodológicas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-51",
+      "Artículo 51. Orientación y acción tutorial."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-57",
+      "Artículo 57. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-93",
+      "Artículo 93. Principios generales y organizativos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-121",
+      "Artículo 121. Las necesidades educativas del alumnado."
     ]
   ],
   "rindan": [
@@ -17651,6 +17723,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-28",
       "Artículo 28. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividad comercial minorista."
     ]
   ],
   "rina": [
@@ -19763,6 +19841,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4.º"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "ribarroja": [
@@ -23881,6 +23965,20 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "rifles": [
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ]
 };

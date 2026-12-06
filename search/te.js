@@ -30249,6 +30249,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-5",
+      "Artículo 5. La participación y representación equilibra"
     ]
   ],
   "terrorismo": [
@@ -42753,6 +42759,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-50",
       "Artículo 50. Prestación por profesionales y empresas tu"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-19",
+      "Artículo 19. La Administración pública y el empleo soci"
     ]
   ],
   "teoricas": [
@@ -47485,6 +47497,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Formato de la documentación de los plan"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-12",
+      "Artículo 12. Número de mediadores y mediadoras."
     ]
   ],
   "tenido": [
@@ -54437,6 +54461,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-29",
       "Artículo 29. Prescripción."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-133",
+      "Artículo 133. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "temas": [
@@ -56669,6 +56699,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-17",
       "Artículo 17. De las tarifas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-162",
+      "Artículo 162. Descalificación de la cooperativa."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title1",
+      "art-11",
+      "Artículo 11. Derechos de las personas en relación con l"
     ]
   ],
   "testigo": [
@@ -63309,6 +63351,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-32",
       "Artículo 32. El Registro de Zonas Protegidas."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-33",
+      "Artículo 33. Especialización."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades turísticas complementarias y c"
     ]
   ],
   "television": [
@@ -70955,6 +71009,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Aportaciones documentales."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-9",
+      "Artículo 9. De la inserción de disposiciones y actos o "
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-20",
+      "Artículo 20. Otros medios de comunicación."
     ]
   ],
   "telematicamente": [
@@ -72315,6 +72381,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos medioambientales para las aguas "
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-8",
+      "Artículo 8. Información y vigilancia epidemiológica."
     ]
   ],
   "tendranla": [
@@ -79407,6 +79479,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificaciones sobre la calificación y sus "
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-16",
+      "Artículo 16. Reorganización de los instrumentos de gest"
     ]
   ],
   "tenedores": [
@@ -81287,6 +81365,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencia del Gobierno de Canarias y prin"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "telegraficos": [
@@ -88067,6 +88151,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Otros servicios sociales y de interés gene"
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title5",
+      "art-26",
+      "Artículo 26. Servicios de ayuda a domicilio, teleasiste"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title2",
+      "art-19",
+      "Artículo 19. Prestaciones esenciales."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title5",
+      "art-47",
+      "Artículo 47. Distribución material de las competencias "
+    ],
+    [
+      "BOE-A-2011-402",
+      "title5",
+      "art-48",
+      "Artículo 48. Competencias de las entidades locales."
     ]
   ],
   "teatros": [
@@ -88591,6 +88699,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tervicies": [
@@ -91799,6 +91913,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas para eliminar desigualdades y prom"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-15",
+      "Artículo 15. Formación."
     ]
   ],
   "termalismo": [
@@ -96809,6 +96929,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-17",
       "Artículo 17. Mapa de Bibliotecas de Castilla-La Mancha."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-33",
+      "Artículo 33. Prestaciones tecnológicas."
     ]
   ],
   "terna": [
@@ -103237,6 +103363,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Previsión."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades turísticas complementarias y c"
     ]
   ],
   "tensiones": [
@@ -109071,6 +109203,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-70",
       "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
     ]
   ],
   "terraplenes": [
@@ -109211,6 +109349,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "tendidos": [
@@ -110187,6 +110331,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Sobre la persona representante designada e"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-7",
+      "Artículo 7. Capital social y responsabilidad."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-105",
+      "Artículo 105. Consultas previas a las administraciones "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-108",
+      "Artículo 108. Análisis técnico del expediente y Declara"
     ]
   ],
   "tensionado": [
@@ -114651,6 +114813,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Actuaciones territoriales estratégicas. Def"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-16",
+      "Artículo 16. Tipología de equipamientos comerciales."
     ]
   ],
   "teledisparo": [
@@ -116259,6 +116427,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "telemandado": [
@@ -116935,6 +117109,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-48",
       "Artículo 48. Deberes."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title6",
+      "art-53",
+      "Artículo 53. Formación de los profesionales."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "teleformacion": [
@@ -120149,6 +120335,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Acceso y permanencia en la escolarización o"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-123",
+      "Artículo 123. Recursos materiales y personales de apoyo"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-133",
+      "Artículo 133. Cooperación con las corporaciones locales"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-140",
+      "Artículo 140. La cooperación frente al absentismo y el "
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-160",
+      "Artículo 160. Características básicas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-174",
+      "Artículo 174. La descentralización administrativa y par"
     ]
   ],
   "temporalizacion": [
@@ -120463,6 +120679,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-32",
       "Artículo 32. Fomento de la permanencia en el sistema ed"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-140",
+      "Artículo 140. La cooperación frente al absentismo y el "
     ]
   ],
   "tempestiva": [
@@ -121029,6 +121251,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos para el restablecimiento de la pr"
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title2",
+      "art-6",
+      "Artículo 6. de los medios de comunicación social."
     ]
   ],
   "terapias": [
@@ -124215,6 +124443,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-24",
       "Artículo 24. Venta con rebaja."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-14",
+      "Artículo 14. Concepto y clases de establecimientos come"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-10",
+      "Artículo 10. Vedados de pesca."
     ]
   ],
   "telescopicas": [
@@ -124697,6 +124937,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-11",
+      "Artículo 11. Características fotométricas de los pavime"
     ]
   ],
   "tenazas": [
@@ -126061,6 +126307,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "terremoto": [
@@ -126761,6 +127013,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-11",
+      "Artículo 11. Tipos de áreas acústicas."
     ]
   ],
   "televisivos": [
@@ -127027,6 +127285,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas específicas de apoyo a las familia"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-19",
+      "Artículo 19. Medios de radiodifusión y televisión."
     ]
   ],
   "tenadas": [
@@ -128475,6 +128739,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-47",
       "Artículo 47. Acciones y medidas de prevención."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-18",
+      "Artículo 18. Estatuto personal."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-33",
+      "Artículo 33. Compensación por razón de servicio público"
     ]
   ],
   "tender": [
@@ -128669,6 +128945,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-70",
       "Artículo 70. Ferrocarriles en desuso (O)."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "temporeros": [
@@ -130959,6 +131247,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title3",
+      "art-16",
+      "Artículo 16. La Junta Técnico-Asistencial."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración de Castill"
     ]
   ],
   "tensores": [
@@ -132923,6 +133253,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-32",
       "Artículo 32. Ayudas en el ámbito de la vivienda."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-23",
+      "Artículo 23. Acceso a las actuaciones protegidas en mat"
     ]
   ],
   "telesenalizacion": [
@@ -133989,6 +134325,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-70",
       "Artículo 70. Planes rectores de uso y gestión."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-22",
+      "Artículo 22. Actividades y equipamientos culturales."
     ]
   ],
   "tepes": [
@@ -135489,6 +135831,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title12",
       "art-112",
       "Artículo 112. Artes de pesca permitidas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-38",
+      "Artículo 38. Otras limitaciones."
     ]
   ],
   "termonuclear": [
@@ -135871,6 +136219,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-56",
       "Artículo 56. Concepto."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-44",
+      "Artículo 44. Concepto."
     ]
   ],
   "territorializando": [
@@ -136143,6 +136497,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-17981",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
     ]
   ],
   "temporeras": [
@@ -136657,6 +137023,14 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-15",
       "Artículo 15. Equipamientos culturales y deportivos (B)."
+    ]
+  ],
+  "tejadilla": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

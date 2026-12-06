@@ -3349,6 +3349,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-21",
       "Artículo 21. Fines."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "flexibilidad": [
@@ -8943,6 +8949,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-36",
       "Artículo 36. Municiones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title3",
+      "art-20",
+      "Artículo 20. Especies objeto de pesca."
     ]
   ],
   "fletamento": [
@@ -9185,6 +9197,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-11",
       "Artículo 11. Exclusión de la renta derivada del transpo"
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title4",
+      "art-9",
+      "Artículo 9. Requisitos para ejercer la actividad."
     ]
   ],
   "fluidos": [
@@ -11071,6 +11089,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-59",
       "Artículo 59. Conciliación en el empleo público."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-64",
+      "Artículo 64. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-72",
+      "Artículo 72. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-81",
+      "Artículo 81. Las enseñanzas elementales de música y dan"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-88",
+      "Artículo 88. Niveles intermedio y avanzado."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-120",
+      "Artículo 120. Principios de equidad."
     ]
   ],
   "flexibles": [
@@ -11709,6 +11757,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-82",
       "Artículo 82. Infraestructuras para actividades producti"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title2",
+      "art-7",
+      "Artículo 7. Sensibilización, divulgación y participació"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-120",
+      "Artículo 120. Principios de equidad."
     ]
   ],
   "fluye": [
@@ -13863,6 +13923,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-5",
       "Artículo 5. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto."
     ]
   ],
   "flamenco": [
@@ -16505,6 +16571,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-20",
       "Artículo 20. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos con libertad de horario."
     ]
   ],
   "flamencas": [
@@ -16939,6 +17011,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-29",
       "Artículo 29. Explotación de los servicios integrados zo"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-103",
+      "Artículo 103. El proyecto educativo."
     ]
   ],
   "fletadoras": [

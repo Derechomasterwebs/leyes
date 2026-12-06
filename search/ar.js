@@ -451,6 +451,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-54",
+      "Artículo 54. Voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-13",
+      "Artículo 13. Escenarios para concursos de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "artificiales": [
@@ -13801,6 +13819,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-55",
       "Artículo 55. Bases para el desarrollo económico del ámb"
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title3",
+      "art-29",
+      "Artículo 29. Organización de las estructuras funcionale"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluación acústica."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-5",
+      "Artículo 5. Los ejes básicos del sistema educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-159",
+      "Artículo 159. Finalidad."
     ]
   ],
   "articule": [
@@ -14037,6 +14085,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "arbolada": [
@@ -27431,6 +27485,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-20",
       "Artículo 20. El corredor subcantábrico como eje estruct"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title10",
+      "art-105",
+      "Artículo 105. Otros cauces de participación."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title4",
+      "art-38",
+      "Artículo 38. Definición y estructuras."
     ]
   ],
   "aras": [
@@ -34015,6 +34081,114 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-35",
       "Artículo 35. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-2",
+      "Artículo 2. Lengua propia y lenguas oficiales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos lingüísticos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-4",
+      "Artículo 4. La unidad de la lengua occitana."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-5",
+      "Artículo 5. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicaciones oficiales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentos públicos y privados."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-9",
+      "Artículo 9. Administración de justicia."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-10",
+      "Artículo 10. Registros públicos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title3",
+      "art-11",
+      "Artículo 11. Toponimia."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-13",
+      "Artículo 13. El aranés en la enseñanza."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-14",
+      "Artículo 14. Educación infantil, primaria y secundaria "
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-16",
+      "Artículo 16. Educación permanente de personas adultas y"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación y títulos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title5",
+      "art-18",
+      "Artículo 18. Certificados y equivalencias."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-19",
+      "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-20",
+      "Artículo 20. Otros medios de comunicación."
     ]
   ],
   "aranes": [
@@ -34197,6 +34371,120 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12",
       "Artículo 12. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-2",
+      "Artículo 2. Lengua propia y lenguas oficiales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-4",
+      "Artículo 4. La unidad de la lengua occitana."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-5",
+      "Artículo 5. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicaciones oficiales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentos públicos y privados."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-9",
+      "Artículo 9. Administración de justicia."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-10",
+      "Artículo 10. Registros públicos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title3",
+      "art-12",
+      "Artículo 12. Antroponimia."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-13",
+      "Artículo 13. El aranés en la enseñanza."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-14",
+      "Artículo 14. Educación infantil, primaria y secundaria "
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-16",
+      "Artículo 16. Educación permanente de personas adultas y"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación y títulos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title5",
+      "art-18",
+      "Artículo 18. Certificados y equivalencias."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-19",
+      "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-22",
+      "Artículo 22. Actividades y equipamientos culturales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-23",
+      "Artículo 23. La promoción en el ámbito socioeconómico."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-25",
+      "Artículo 25. La proyección exterior de la lengua occita"
     ]
   ],
   "araneses": [
@@ -34259,6 +34547,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-92",
       "Artículo 92. Otros ingresos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-4",
+      "Artículo 4. La unidad de la lengua occitana."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title3",
+      "art-11",
+      "Artículo 11. Toponimia."
     ]
   ],
   "artistica": [
@@ -38237,6 +38537,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-18",
       "Artículo 18. Organización de la colombofilia en Canaria"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title7",
+      "art-20",
+      "Artículo 20. Relaciones con la consejería competente en"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-26",
+      "Artículo 26. Desarrollo."
     ]
   ],
   "aranceles": [
@@ -38955,6 +39267,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-85",
       "Artículo 85. Vinculación al fin de los bienes o derecho"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-148",
+      "Artículo 148. Derechos laborales."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-17",
+      "Artículo 17. Terrenos Cinegéticos bajo Gestión Pública."
     ]
   ],
   "arbitrara": [
@@ -39437,6 +39761,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-44",
       "Artículo 44. Escolarización inmediata de hijos de vícti"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-39",
+      "Artículo 39. Escolarización en el primer ciclo de educa"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-129",
+      "Artículo 129. Becas y ayudas al estudio."
     ]
   ],
   "armonizadas": [
@@ -43191,6 +43527,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-91",
       "Artículo 91. Uso de palabra."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title4",
+      "art-21",
+      "Artículo 21. De la rectificación de errores."
     ]
   ],
   "armamento": [
@@ -44913,6 +45255,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Control e inspección."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-4",
+      "Artículo 4. Protección de las menores gestantes."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-70",
+      "Artículo 70. Presentación de la declaración responsable"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-50",
+      "Artículo 50. Respuesta a la diversidad."
     ]
   ],
   "arquitectura": [
@@ -49003,6 +49369,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivo global: la calidad de vida (P)."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-141",
+      "Artículo 141. Garantías especiales."
     ]
   ],
   "arruina": [
@@ -49795,6 +50167,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-18",
       "Artículo 18. Vehículos."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-21",
+      "Artículo 21. Cotos Sociales."
     ]
   ],
   "arrendador": [
@@ -51563,6 +51941,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title3",
+      "art-16",
+      "Artículo 16. Designación."
     ]
   ],
   "arrendamientos": [
@@ -59925,6 +60309,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de los recursos turísticos."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "arco": [
@@ -60041,6 +60431,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-24",
+      "Artículo 24. Zonas de Caza Limitada."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción de las políticas de juventud."
     ]
   ],
   "arbitren": [
@@ -61871,6 +62273,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-26",
       "Artículo 26. Indemnización en los casos de denegación d"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-77",
+      "Artículo 77. Prejudicialidad penal."
     ]
   ],
   "arbitrariedad": [
@@ -62837,6 +63245,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-63",
       "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
     ]
   ],
   "artesanas": [
@@ -64945,6 +65359,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-108",
+      "Artículo 108. Análisis técnico del expediente y Declara"
     ]
   ],
   "aragones": [
@@ -67309,6 +67729,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos lingüísticos."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-20",
+      "Artículo 20. Mapas de ruido."
     ]
   ],
   "aragonesas": [
@@ -71253,6 +71685,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-24",
       "Artículo 24. Sanciones a deportistas."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
     ]
   ],
   "arroyos": [
@@ -71507,6 +71945,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Clasificación de los terrenos a efectos de"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title1",
+      "art-2",
+      "Artículo 2. Cursos y masas de agua."
     ]
   ],
   "arrastren": [
@@ -72189,6 +72633,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29",
       "Artículo 29. Recuperación e integración paisajística de"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "arborea": [
@@ -74595,6 +75045,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Participaciones obligatorias para las nuev"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-77",
+      "Artículo 77. Participaciones obligatorias."
     ]
   ],
   "arrendataria": [
@@ -78627,6 +79083,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-53",
       "Artículo 53. Informe urbanístico del ayuntamiento."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-35",
+      "Artículo 35. Instalaciones en suelo no urbanizable o ur"
     ]
   ],
   "argumentar": [
@@ -80543,6 +81005,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-49",
       "Artículo 49. Resolución del contrato."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "arrojan": [
@@ -81859,6 +82327,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-31",
+      "Artículo 31. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
     ]
   ],
   "arista": [
@@ -82197,6 +82677,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-41",
+      "Artículo 41. Autorizaciones."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones y sus clases."
     ]
   ],
   "armonizados": [
@@ -83363,6 +83867,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-39",
       "Artículo 39. Verificación y subsanación de la solicitud"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-16",
+      "Artículo 16. Inscripción registral. Sociedad irregular."
     ]
   ],
   "arranques": [
@@ -86553,6 +87063,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Archivo electrónico."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-62",
+      "Artículo 62. Custodia y gestión."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-32",
+      "Artículo 32. Custodia y gestión."
     ]
   ],
   "artis": [
@@ -88225,6 +88747,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-135",
+      "Artículo 135. Objeto y ámbito."
     ]
   ],
   "arrendando": [
@@ -90257,6 +90785,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-41",
       "Artículo 41. Impuesto de la Comunidad Autónoma de Canar"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
     ]
   ],
   "arrendatarias": [
@@ -91689,6 +92223,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title6",
+      "art-94",
+      "Artículo 94. Programas de cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para su concesión."
     ]
   ],
   "armazon": [
@@ -94439,6 +94985,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Actividad comercial. Concepto."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividad comercial minorista."
     ]
   ],
   "arreglistas": [
@@ -95983,6 +96541,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos de violencia."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "articulo102": [
@@ -96539,6 +97109,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y principios."
     ]
   ],
   "arbitra": [
@@ -96559,6 +97135,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-105",
       "Artículo 105. Reglas comunes a los procedimientos."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-76",
+      "Artículo 76. Contrato de gestión."
     ]
   ],
   "arrojar": [
@@ -96819,6 +97401,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "arbitrarias": [
@@ -99393,6 +100011,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title13",
       "art-96",
       "Artículo 96. Infracciones en materia de abastecimiento,"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-153",
+      "Artículo 153. Infracciones y sanciones en materia verti"
     ]
   ],
   "aromaticos": [
@@ -99597,6 +100221,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "arquitecturas": [
@@ -100653,6 +101283,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-44",
       "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-17",
+      "Artículo 17. Suelo rústico protegido."
     ]
   ],
   "arboreo": [
@@ -102197,6 +102833,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Explanación, calzada y arcén."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "arcenes": [
@@ -102391,6 +103033,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title25",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones y sus clases."
     ]
   ],
   "arrimado": [
@@ -104735,6 +105389,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-26",
+      "Artículo 26. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-49",
+      "Artículo 49. Requisitos para el ejercicio de la caza."
     ]
   ],
   "arnes": [
@@ -106141,6 +106807,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-21",
       "Artículo 21. La zona de conservación y custodia de cadá"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "arados": [
@@ -106375,6 +107047,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-16",
       "Artículo 16. Libre acceso a los establecimientos turíst"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
     ]
   ],
   "articulaciones": [
@@ -107873,6 +108551,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-78",
       "Artículo 78. Medios de comunicación social y servicios "
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicaciones oficiales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-10",
+      "Artículo 10. Registros públicos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title3",
+      "art-11",
+      "Artículo 11. Toponimia."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-19",
+      "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-20",
+      "Artículo 20. Otros medios de comunicación."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-22",
+      "Artículo 22. Actividades y equipamientos culturales."
     ]
   ],
   "arterial": [
@@ -107917,6 +108637,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-70",
       "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-39",
+      "Artículo 39. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento."
     ]
   ],
   "articularlas": [
@@ -108121,6 +108853,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-84",
       "Artículo 84. La Comisión Bilateral Gobierno de la Gener"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-5",
+      "Artículo 5. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
     ]
   ],
   "armonioso": [
@@ -109145,6 +109889,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "arribados": [
@@ -110335,6 +111085,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-6",
       "Artículo 6. Subáreas estructurales (P)."
+    ]
+  ],
+  "arquetipos": [
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública de la"
+    ]
+  ],
+  "arahuetes": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "arevalillo": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

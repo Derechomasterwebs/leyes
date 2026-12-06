@@ -9765,6 +9765,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-35",
       "Artículo 35. Directrices sobre la conectividad espacial"
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-17",
+      "Artículo 17. Suelo rústico protegido."
     ]
   ],
   "ecologicos": [
@@ -11125,6 +11131,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-17",
       "Artículo 17. Procedimiento de declaración."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias susceptibles de mediación."
     ]
   ],
   "ecologico": [
@@ -13567,6 +13579,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-11",
       "Artículo 11. Planes específicos de actuación."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title7",
+      "art-113",
+      "Artículo 113. Investigación, desarrollo e innovación en"
     ]
   ],
   "ecoeficiente": [
@@ -18407,6 +18425,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-88",
       "Artículo 88. Requisitos específicos de calidad exigible"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title7",
+      "art-112",
+      "Artículo 112. Acuerdos voluntarios. Registro de comprom"
     ]
   ],
   "ecoarqueologicas": [
@@ -19099,6 +19123,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-57",
       "Artículo 57. Objetivos."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-14",
+      "Artículo 14. Información y sensibilización de los actor"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-22",
+      "Artículo 22. La Administración pública consumidora."
     ]
   ],
   "echano": [

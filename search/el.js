@@ -6603,6 +6603,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-21",
       "Artículo 21. Sección de Estudios e Informes."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title3",
+      "art-9",
+      "Artículo 9. La Asamblea."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen de personal."
     ]
   ],
   "elaborando": [
@@ -7301,6 +7313,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-55",
+      "Artículo 55. Intervención de los Servicios Sociales de "
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-31",
+      "Artículo 31. Derecho a la confidencialidad de la inform"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de protección."
     ]
   ],
   "elaboracion": [
@@ -28597,6 +28633,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones de los centros de mediación q"
     ]
   ],
   "elegiran": [
@@ -29409,6 +29451,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de constitución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-132",
+      "Artículo 132. Régimen de los socios."
     ]
   ],
   "electorales": [
@@ -35917,6 +35965,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-41",
       "Artículo 41. Elección del síndico."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-86",
+      "Artículo 86. Procedimiento electoral."
     ]
   ],
   "electos": [
@@ -39411,6 +39465,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Previsión."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-23",
+      "Artículo 23. Consejo Rector."
     ]
   ],
   "elevada": [
@@ -44577,6 +44637,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-24",
       "Artículo 24. Consejeros generales elegidos por el secto"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-35",
+      "Artículo 35. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-160",
+      "Artículo 160. Infracciones administrativas."
     ]
   ],
   "elevaran": [
@@ -48433,6 +48505,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-74",
       "Artículo 74. Normativa básica de construcción y funcion"
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title3",
+      "art-9",
+      "Artículo 9. Educación infantil, educación básica y otra"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-79",
+      "Artículo 79. Estructura."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-81",
+      "Artículo 81. Las enseñanzas elementales de música y dan"
     ]
   ],
   "electrica": [
@@ -52851,6 +52941,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-43",
       "Artículo 43. Efectos de los acuerdos adoptados durante "
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones de la oferta."
+    ],
+    [
+      "BOE-A-2011-554",
+      "title1",
+      "art-3",
+      "Artículo 3. Zona de atención especial."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-11",
+      "Artículo 11. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-14",
+      "Artículo 14. Investigación biosanitaria y biotecnológic"
     ]
   ],
   "elevando": [
@@ -54027,6 +54141,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-35",
       "Artículo 35. Dedicación exclusiva al cargo público."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-91",
+      "Artículo 91. Procedimiento de elección del Alcalde Pedá"
     ]
   ],
   "eliminatorias": [
@@ -56563,6 +56683,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-22",
       "Artículo 22. Colaboración con la Comunidad Autónoma en "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title2",
+      "art-11",
+      "Artículo 11. Fines ambientales de las autorizaciones re"
     ]
   ],
   "elevaciones": [
@@ -57493,6 +57619,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Juventud y educación."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública de la"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
     ]
   ],
   "elegibilidad": [
@@ -59173,6 +59311,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-1648",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de modificación del catálogo."
     ]
   ],
   "eliminarse": [
@@ -59367,6 +59511,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-19",
       "Artículo 19. La evaluación, selección y eliminación de "
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-29",
+      "Artículo 29. Gabinete de Crisis de Salud Pública."
     ]
   ],
   "elevandose": [
@@ -59519,6 +59669,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-164",
+      "Artículo 164. Procedimiento sancionador."
     ]
   ],
   "elcano": [
@@ -60681,6 +60837,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. El secretario o la secretaria general."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-24",
+      "Artículo 24. Elaboración y tramitación."
     ]
   ],
   "elevarlas": [
@@ -62089,6 +62251,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "elevarle": [
@@ -62723,6 +62891,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-22",
+      "Artículo 22. La Administración pública consumidora."
     ]
   ],
   "elevan": [
@@ -68803,6 +68977,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title5",
+      "art-165",
+      "Artículo 165. Normas comunes."
     ]
   ],
   "electrovalvulas": [
@@ -68981,6 +69161,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-62",
       "Artículo 62. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-84",
+      "Artículo 84. Prescripción de las infracciones."
     ]
   ],
   "eligiese": [
@@ -69653,6 +69839,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "elec": [

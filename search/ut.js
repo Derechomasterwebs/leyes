@@ -12687,6 +12687,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-32",
       "Artículo 32. Formación del personal docente."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
     ]
   ],
   "utilizadas": [
@@ -16187,6 +16193,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-32",
       "Artículo 32. Fines, funciones y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-29",
+      "Artículo 29. Contrato programa."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-25",
+      "Artículo 25. La Administración pública prestadora de se"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios Generales de la Ley Foral."
     ]
   ],
   "utensilios": [
@@ -16717,6 +16741,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-143",
+      "Artículo 143. Suspensión de actividades y otras medidas"
     ]
   ],
   "utilizo": [
@@ -17435,6 +17465,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-50",
       "Artículo 50. La identificación de los productos agrario"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-ter",
+      "Artículo 49 ter. Intervención de centros de servicios s"
     ]
   ],
   "utiliza": [
@@ -18713,6 +18749,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title9",
       "art-46",
       "Artículo 46. Ubicación."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "utilidades": [
@@ -19967,6 +20009,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-8",
       "Artículo 8. Cambio de uso forestal y modificaciones de "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Formato de la documentación de los plan"
     ]
   ],
   "utillaje": [
@@ -20769,6 +20817,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-43",
       "Artículo 43. Obligaciones de los gestores de residuos."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras agrupaciones o asociaciones empresar"
     ]
   ],
   "ute06": [
@@ -20983,6 +21037,20 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-33",
       "Artículo 33. Fomento de la alimentación sostenible."
+    ]
+  ],
+  "utilizandolos": [
+    [
+      "BOE-A-2010-19960",
+      "title8",
+      "art-72",
+      "Artículo 72. Utilización adecuada de los recursos y las"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title3",
+      "art-45",
+      "Artículo 45. Deberes en relación con el adecuado uso de"
     ]
   ]
 };

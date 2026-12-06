@@ -4035,6 +4035,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-62",
       "Artículo 62. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title4",
+      "art-20",
+      "Artículo 20. Corrección de deficiencias y medidas provi"
     ]
   ],
   "onda": [
@@ -4289,6 +4295,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "onr": [
@@ -5743,6 +5755,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos estratégicos de las políticas de "
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-24",
+      "Artículo 24. Personas con discapacidad."
     ]
   ],
   "onobrychis": [

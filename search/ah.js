@@ -2157,6 +2157,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ahillones": [

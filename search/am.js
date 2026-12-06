@@ -13251,6 +13251,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-17",
       "Artículo 17. Planes de actuación municipal."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-105",
+      "Artículo 105. Consultas previas a las administraciones "
     ]
   ],
   "ampliando": [
@@ -13547,6 +13553,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-20",
       "Artículo 20. Vigencia de la declaración ambiental estra"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "amistad": [
@@ -13963,6 +13975,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-34",
       "Artículo 34. Causas de abstención."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-36",
+      "Artículo 36. La educación en valores."
     ]
   ],
   "ampliables": [
@@ -15341,6 +15365,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-18",
       "Artículo 18. Ámbito territorial del desempeño del servi"
+    ],
+    [
+      "BOE-A-2011-554",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ampliaciones": [
@@ -17301,6 +17331,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-41",
       "Artículo 41. Igualdad de oportunidades en el acceso al "
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-7",
+      "Artículo 7. Ordenanzas municipales."
     ]
   ],
   "amarillo": [
@@ -20299,6 +20341,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-50",
       "Artículo 50. De los avales."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-32",
+      "Artículo 32. Endeudamiento."
     ]
   ],
   "ampliado": [
@@ -31993,6 +32041,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title3",
+      "art-18",
+      "Artículo 18. Especies amenazadas."
     ]
   ],
   "amplian": [
@@ -34717,6 +34771,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Extinción y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-130",
+      "Artículo 130. Concepto y caracteres."
     ]
   ],
   "amparadas": [
@@ -36295,6 +36361,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-91",
       "Artículo 91. Medidas de medio abierto."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title5",
+      "art-89",
+      "Artículo 89. Servicio de intervención en medio abierto."
     ]
   ],
   "amistosos": [
@@ -37473,6 +37545,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title11",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-46",
+      "Artículo 46. Fomento de la I+D+i."
     ]
   ],
   "amenace": [
@@ -38297,6 +38381,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones y medidas principales."
     ]
   ],
   "amoniaco": [
@@ -42143,6 +42233,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-126-quater",
       "Artículo 126 quater. Contenido del Mecanismo de garantí"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-2",
+      "Artículo 2. Lengua propia y lenguas oficiales."
     ]
   ],
   "amigable": [
@@ -43941,6 +44037,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-74",
       "Artículo 74. Actividades acuáticas (B)."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-103",
+      "Artículo 103. Fases de la evaluación ambiental estratég"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-104",
+      "Artículo 104. Inicio del procedimiento. Solicitud de in"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title7",
+      "art-113",
+      "Artículo 113. Investigación, desarrollo e innovación en"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title8",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "amplificacion": [
@@ -44227,6 +44347,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-72",
+      "Artículo 72. Declaración responsable en el caso de acti"
     ]
   ],
   "amarillas": [
@@ -44673,6 +44799,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-9",
       "Artículo 9. Teléfono gratuito."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-9",
+      "Artículo 9. Información a través de nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-11",
+      "Artículo 11. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-7",
+      "Artículo 7. Prevención de las enfermedades y de las def"
     ]
   ],
   "ambientacion": [
@@ -45615,6 +45759,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos para la concesión de la Medalla"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-54",
+      "Artículo 54. Relación con el Espacio Europeo de Investi"
     ]
   ],
   "amoneste": [
@@ -46689,6 +46839,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "amc": [
@@ -47727,6 +47883,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-93",
       "Artículo 93. Operaciones a largo plazo."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura de la Dirección de Salud Mental."
     ]
   ],
   "americanas": [
@@ -49633,6 +49801,22 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ]
+  ],
+  "ambientado": [
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-44",
+      "Artículo 44. Especialidades."
+    ]
+  ],
+  "ampararla": [
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ]
 };

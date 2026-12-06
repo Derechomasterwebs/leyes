@@ -28877,6 +28877,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-64",
       "Artículo 64. Centros Mujer."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-28",
+      "Artículo 28. Sesiones de los órganos colegiados."
     ]
   ],
   "fundacion": [
@@ -31401,6 +31407,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Fusión y absorción de las Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-101",
+      "Artículo 101. Modalidades y efectos de la fusión."
     ]
   ],
   "futuros": [
@@ -33765,6 +33777,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-42",
       "Artículo 42. Composición y elección."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-13",
+      "Artículo 13. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-15",
+      "Artículo 15. La cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-16",
+      "Artículo 16. Inscripción registral. Sociedad irregular."
     ]
   ],
   "funcionalidades": [
@@ -34415,6 +34451,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-20",
       "Artículo 20. Entidades del sistema autonómico de protec"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quinquies",
+      "Artículo 49 quinquies. Protección de la salud pública a"
     ]
   ],
   "funcionar": [
@@ -40721,6 +40763,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Capacidad para fundar."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimientos de constitución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-13",
+      "Artículo 13. Escritura de constitución."
     ]
   ],
   "funcionaria": [
@@ -41697,6 +41751,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "fundamentar": [
@@ -44489,6 +44555,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la «Universidad Internaci"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-143",
+      "Artículo 143. Suspensión de actividades y otras medidas"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto de desprotección moderada."
     ]
   ],
   "fundacionales": [
@@ -47829,6 +47907,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios éticos."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title1",
+      "art-10",
+      "Artículo 10. Agencia Tributaria de Galicia."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "funerales": [
@@ -48463,6 +48553,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-77",
       "Artículo 77. Clubes de promoción deportiva."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimientos de constitución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-76",
+      "Artículo 76. Obligación de aportación al capital social"
     ]
   ],
   "fundicion": [
@@ -50439,6 +50547,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-143",
+      "Artículo 143. Suspensión de actividades y otras medidas"
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-3",
+      "Artículo 3. Principio in dubio pro apertura o favor lib"
     ]
   ],
   "fundamentadas": [
@@ -53493,6 +53613,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-110",
       "Artículo 110. Control."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatutos sociales."
     ]
   ],
   "funcionado": [
@@ -54185,6 +54311,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-36",
       "Artículo 36. Fusión de las entidades de previsión socia"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-101",
+      "Artículo 101. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-102",
+      "Artículo 102. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-104",
+      "Artículo 104. El acuerdo de fusión."
     ]
   ],
   "funcionen": [
@@ -54649,6 +54793,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-29",
       "Artículo 29. Las bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglamentación técnica."
     ]
   ],
   "funerarias": [
@@ -54753,6 +54903,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Comunicación de datos por parte de las empr"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "funcionariales": [
@@ -55045,6 +55201,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title12",
       "art-46",
       "Artículo 46. Protectorado de Asociaciones de Utilidad P"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-164",
+      "Artículo 164. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-8",
+      "Artículo 8. Duración, prórroga y revocación de la calif"
     ]
   ],
   "futbol": [
@@ -56347,6 +56521,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Fusión y absorción de las Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-108",
+      "Artículo 108. Fusión de cooperativas con otras sociedad"
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-3",
+      "Artículo 3. Controles."
     ]
   ],
   "funcionariado": [
@@ -57577,6 +57763,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "fumado": [
@@ -57827,6 +58019,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-36",
       "Artículo 36. Informes preceptivos y determinantes emiti"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-14",
+      "Artículo 14. Asistencia y cooperación de los entes loca"
     ]
   ],
   "fundara": [
@@ -58473,6 +58671,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-67",
+      "Artículo 67. Otros accesos."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-30",
+      "Artículo 30. Otros accesos."
     ]
   ],
   "funerarios": [
@@ -58691,6 +58901,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-79",
       "Artículo 79. Los transportes funerarios."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-72",
+      "Artículo 72. Competencias de las entidades locales meno"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "fuertes": [
@@ -60919,6 +61153,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Inicio de la actividad."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-16",
+      "Artículo 16. Reorganización de los instrumentos de gest"
     ]
   ],
   "fusione": [
@@ -62275,6 +62515,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-86",
       "Artículo 86. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-107",
+      "Artículo 107. Escritura e inscripción de la fusión."
     ]
   ],
   "funcione": [

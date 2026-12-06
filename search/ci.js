@@ -23935,6 +23935,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-21",
       "Artículo 21. Reunión inicial."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-11",
+      "Artículo 11. Sesión informativa y designación del media"
     ]
   ],
   "ciertas": [
@@ -25031,6 +25037,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-9",
       "Artículo 9. Establecimiento de una contingentación espe"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-45",
+      "Artículo 45. Remisión a la normativa estatal."
     ]
   ],
   "ciclica": [
@@ -28943,6 +28955,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-94",
       "Artículo 94. Prevención de riesgos en materia de aguas "
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "cine": [
@@ -32447,6 +32465,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-45",
       "Artículo 45. Deberes de la infancia y la adolescencia."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-14",
+      "Artículo 14. Información y sensibilización de los actor"
     ]
   ],
   "civica": [
@@ -32809,6 +32833,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-14",
+      "Artículo 14. Información y sensibilización de los actor"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-36",
+      "Artículo 36. La educación en valores."
     ]
   ],
   "cinegeticos": [
@@ -35261,6 +35297,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-84",
       "Artículo 84. Recuperación de construcciones tradicional"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-65",
+      "Artículo 65. Procedimiento ordinario."
     ]
   ],
   "circular": [
@@ -36537,6 +36579,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2010-15623",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de categorías."
     ]
   ],
   "circulares": [
@@ -45289,6 +45337,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ciclomotores": [
@@ -46059,6 +46113,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "cinegeticas": [
@@ -47197,6 +47257,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-11",
       "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cif": [
@@ -47977,6 +48043,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-4",
+      "Artículo 4. Misión del servicio público."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-23",
+      "Artículo 23. Sensibilización y formación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-34",
+      "Artículo 34. Objetivos del currículo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-143",
+      "Artículo 143. Residencias escolares públicas."
     ]
   ],
   "circuito": [
@@ -48777,6 +48867,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de los operadores agroalimenta"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "circunstanciada": [
@@ -49109,6 +49205,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-143",
+      "Artículo 143. Suspensión de actividades y otras medidas"
     ]
   ],
   "cincos": [
@@ -49123,6 +49225,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-70",
       "Artículo 70. Puesta a disposición del público de los ma"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-23",
+      "Artículo 23. Socio temporal."
     ]
   ],
   "civilmente": [
@@ -49449,6 +49557,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-60",
       "Artículo 60. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-60",
+      "Artículo 60. Responsabilidad."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-62",
+      "Artículo 62. Responsabilidad."
     ]
   ],
   "cia": [
@@ -49923,6 +50043,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Delimitación de zonas de vuelo, lugares de"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "cifrada": [
@@ -50135,6 +50267,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-73",
       "Artículo 73. Liquidación y reembolso de las aportacione"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-52",
+      "Artículo 52. Presupuesto de la mancomunidad."
     ]
   ],
   "circulo": [
@@ -55647,6 +55785,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-40",
       "Artículo 40. Confidencialidad, protección y comprobació"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title8",
+      "art-72",
+      "Artículo 72. Utilización adecuada de los recursos y las"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title3",
+      "art-45",
+      "Artículo 45. Deberes en relación con el adecuado uso de"
     ]
   ],
   "cite": [
@@ -57551,6 +57707,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-35",
       "Artículo 35. Armas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "circunscriba": [
@@ -58641,6 +58803,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-63",
       "Artículo 63. Investigación biomédica y sociosanitaria."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-14",
+      "Artículo 14. Investigación biosanitaria y biotecnológic"
     ]
   ],
   "cin": [
@@ -61215,6 +61383,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title31",
       "art-179",
       "Artículo 179."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-80",
+      "Artículo 80. Funciones del Alcalde Pedáneo."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-81",
+      "Artículo 81. Atribuciones de la Junta Vecinal."
     ]
   ],
   "ciomc": [
@@ -61405,6 +61585,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios generales de la programación."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-24",
+      "Artículo 24. Personas con discapacidad."
     ]
   ],
   "cibelina": [
@@ -63393,6 +63585,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Tramo de inserción."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto y contenidos."
     ]
   ],
   "cinematograficos": [
@@ -66835,6 +67039,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title25",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones y sus clases."
     ]
   ],
   "ciclologistica": [
@@ -66865,6 +67075,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-33",
       "Artículo 33. Hacienda del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-79",
+      "Artículo 79. Remuneración de las participaciones social"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-83",
+      "Artículo 83. Modalidades de financiación no integrantes"
     ]
   ],
   "cifren": [
@@ -66917,6 +67139,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-90",
       "Artículo 90. Suelo urbano."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "circunvalaciones": [
@@ -70421,6 +70649,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-51",
       "Artículo 51. Adaptación al espacio universitario europe"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-123",
+      "Artículo 123. Trabajadores/as de la cooperativa."
     ]
   ],
   "circunden": [
@@ -70709,6 +70943,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-48",
       "Artículo 48. Procedimiento de disolución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-88",
+      "Artículo 88. Aplicación de los excedentes. El retorno c"
     ]
   ],
   "civismo": [
@@ -70831,6 +71071,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-59",
+      "Artículo 59. Actividades feriales."
     ]
   ],
   "ciberamenaza": [
@@ -73325,6 +73571,156 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-7",
       "Artículo 7. Clasificación de los núcleos a partir de su"
+    ]
+  ],
+  "cinegeticamente": [
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ]
+  ],
+  "cit": [
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-27",
+      "Artículo 27. Los Centros públicos y privados de I+D+i."
+    ]
+  ],
+  "cicytex": [
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-67",
+      "Artículo 67. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-68",
+      "Artículo 68. Fines y funciones."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-69",
+      "Artículo 69. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-70",
+      "Artículo 70. Contenido mínimo de los Estatutos."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-71",
+      "Artículo 71. Extinción."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-72",
+      "Artículo 72. Estructura."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-73",
+      "Artículo 73. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-74",
+      "Artículo 74. Órganos ejecutivos."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-76",
+      "Artículo 76. Contrato de gestión."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-77",
+      "Artículo 77. El Plan de acción anual."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-78",
+      "Artículo 78. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-79",
+      "Artículo 79. Personal del CICYTEX."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-80",
+      "Artículo 80. Estatuto del Personal de investigación fun"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-81",
+      "Artículo 81. Oferta pública de empleo."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-82",
+      "Artículo 82. Procesos selectivos, provisión de puestos "
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-83",
+      "Artículo 83. Ordenación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-84",
+      "Artículo 84. Recursos económicos."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-85",
+      "Artículo 85. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-86",
+      "Artículo 86. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-87",
+      "Artículo 87. Presupuesto."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-88",
+      "Artículo 88. Contabilidad."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-89",
+      "Artículo 89. Control."
     ]
   ]
 };

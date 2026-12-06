@@ -26811,6 +26811,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-37",
       "Artículo 37. Comunicación exterior del Gobierno."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción de las políticas de juventud."
     ]
   ],
   "mencion": [
@@ -43971,6 +43977,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-15",
       "Artículo 15. Formación en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-46",
+      "Artículo 46. Orientaciones metodológicas."
     ]
   ],
   "memorias": [
@@ -45709,6 +45721,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-73",
+      "Artículo 73. El comité social. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-19",
+      "Artículo 19. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "mediacion": [
@@ -65967,6 +65997,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-61",
       "Artículo 61. Medio ambiente."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "meteorologia": [
@@ -71593,6 +71629,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de conducta."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title11",
+      "art-80",
+      "Artículo 80. Infracciones."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "meramente": [
@@ -82803,6 +82851,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-43",
       "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades turísticas complementarias y c"
     ]
   ],
   "mentalmente": [
@@ -85561,6 +85615,54 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-41",
       "Artículo 41. Atribución de competencias."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title3",
+      "art-16",
+      "Artículo 16. La Junta Técnico-Asistencial."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-19",
+      "Artículo 19. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos de los enfermos mentales."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-22",
+      "Artículo 22. Garantías en la asistencia de los enfermos"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-23",
+      "Artículo 23. Derecho a comunicaciones y visitas de los "
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-35",
+      "Artículo 35. Excepciones al derecho a la confidencialid"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "mezclados": [
@@ -86827,6 +86929,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Fomento del asociacionismo."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición, naturaleza y aplicación."
     ]
   ],
   "medias": [
@@ -88235,6 +88343,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de las campañas institucionales."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-29",
+      "Artículo 29. Información."
     ]
   ],
   "mencione": [
@@ -93023,6 +93143,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Deberes del mediador familiar."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-74",
+      "Artículo 74. Requisitos para la creación de entidades l"
     ]
   ],
   "merman": [
@@ -94541,6 +94667,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "medioambiente": [
@@ -97255,6 +97387,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Políticas activas de fomento del empleo aut"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos del Plan de Carreteras."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-77",
+      "Artículo 77. Colaboración con empresas y universidades."
     ]
   ],
   "mejoraran": [
@@ -98659,6 +98815,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-34",
       "Artículo 34. Principios para la planificación de los se"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title1",
+      "art-11",
+      "Artículo 11. Derechos de las personas en relación con l"
     ]
   ],
   "mediatica": [
@@ -99869,6 +100031,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias turísticas de las Diputaciones"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y principios."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de las provincias."
     ]
   ],
   "medien": [
@@ -100171,6 +100345,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-43",
       "Artículo 43. Renuncias."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-143",
+      "Artículo 143. Suspensión de actividades y otras medidas"
     ]
   ],
   "mecanizacion": [
@@ -106161,6 +106341,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-83",
       "Artículo 83. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-106",
+      "Artículo 106. Derecho de oposición de los acreedores."
     ]
   ],
   "meros": [
@@ -106787,6 +106973,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-29",
       "Artículo 29. Recuperación e integración paisajística de"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "medidos": [
@@ -107389,6 +107581,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-31",
+      "Artículo 31. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "metodologico": [
@@ -107673,6 +107889,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-12",
       "Artículo 12. Informes metodológicos."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-15",
+      "Artículo 15. Formación."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-22",
+      "Artículo 22. Estructura y contenido."
     ]
   ],
   "mentol": [
@@ -108747,6 +108975,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-82",
       "Artículo 82. Infraestructuras para actividades producti"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-53",
+      "Artículo 53. Del fomento de la actividad comercial."
     ]
   ],
   "mencionando": [
@@ -109039,6 +109273,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones dirigidas a la incorporación de"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-6",
+      "Artículo 6. La protección de la salud y la promoción de"
     ]
   ],
   "metalicas": [
@@ -109839,6 +110085,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-5",
+      "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
     ]
   ],
   "mecu": [
@@ -113041,6 +113293,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "mejorase": [
@@ -113827,6 +114085,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Negocios jurídicos excluidos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-31",
+      "Artículo 31. Transmisión de la condición de socio."
     ]
   ],
   "mercator": [
@@ -114301,6 +114565,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción y fomento de la calidad."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "medallones": [
@@ -114575,6 +114845,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-25",
       "Artículo 25. Recursos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-134",
+      "Artículo 134. Cooperación con las universidades."
     ]
   ],
   "metilicos": [
@@ -115305,6 +115581,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-146",
       "Artículo 146. Modificación del artículo 84 de la Ley 5/"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-130",
+      "Artículo 130. Concepto y caracteres."
     ]
   ],
   "mezcladas": [
@@ -115561,6 +115843,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
     ]
   ],
   "membrete": [
@@ -116423,6 +116711,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-25",
+      "Artículo 25. Otros supuestos."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
     ]
   ],
   "mejorandolas": [
@@ -117867,6 +118173,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-50",
       "Artículo 50. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-12",
+      "Artículo 12. Número de mediadores y mediadoras."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones del mediador o la mediadora."
     ]
   ],
   "mecanicamente": [
@@ -118399,6 +118729,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-115",
       "Artículo 115. Modificación del artículo 97 de la Ley 12"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "menu": [
@@ -120137,6 +120473,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-30",
       "Artículo 30. Objeto."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones de la Junta Técnico-Asistencial."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-30",
+      "Artículo 30. Tipos de establecimientos de alojamiento t"
     ]
   ],
   "meteoritos": [
@@ -120365,6 +120713,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-24",
       "Artículo 24. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-17",
+      "Artículo 17. Suelo rústico protegido."
     ]
   ],
   "mediatico": [
@@ -121329,6 +121683,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-174",
       "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "megafonia": [
@@ -122501,6 +122861,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-12",
       "Artículo 12. Inmediatez y presencialidad."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-12",
+      "Artículo 12. Número de mediadores y mediadoras."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-15",
+      "Artículo 15. Duración."
     ]
   ],
   "mezquitas": [
@@ -123865,6 +124237,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-52",
       "Artículo 52. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la vida y a la integridad física"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones y medidas principales."
     ]
   ],
   "mendaz": [
@@ -124911,6 +125295,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-64",
       "Artículo 64. Modificaciones en la designación."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
     ]
   ],
   "metrologicamente": [
@@ -126167,6 +126557,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title9",
+      "art-87",
+      "Artículo 87. Fomento de la iniciativa social sin ánimo "
     ]
   ],
   "mentariamente": [
@@ -126477,6 +126873,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. Registro municipal de venta ambulante o no"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-48",
+      "Artículo 48. Ordenanzas municipales."
     ]
   ],
   "mentoras": [
@@ -127519,6 +127921,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "meson": [
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-44",
+      "Artículo 44. Especialidades."
     ]
   ]
 };

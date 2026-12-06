@@ -2285,6 +2285,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-33",
       "Artículo 33. Los productos turísticos y marcas turístic"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-24",
+      "Artículo 24. Colaboración con otros territorios de leng"
     ]
   ],
   "itet": [
@@ -3537,6 +3543,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-128",
+      "Artículo 128. Atención específica a la escuela rural."
     ]
   ],
   "its": [
@@ -3781,6 +3793,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
     ]
   ],
   "ites": [

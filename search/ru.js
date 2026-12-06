@@ -3339,6 +3339,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-30",
+      "Artículo 30. Funcionamiento de la Asamblea."
     ]
   ],
   "rubrica": [
@@ -4151,6 +4157,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-142",
       "Artículo 142. Modificación de la rúbrica del título IV "
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title7",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title7",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "rurales": [
@@ -6821,6 +6845,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-38",
+      "Artículo 38. Construcciones ruinosas que puedan ocasion"
     ]
   ],
   "ruptura": [
@@ -7633,6 +7663,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-35",
       "Articulo 35. Puntos de encuentro familiar."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-32",
+      "Artículo 32. Puntos de encuentro."
     ]
   ],
   "ruinosas": [
@@ -7707,6 +7743,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-57",
       "Artículo 57. Obras ruinosas."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-38",
+      "Artículo 38. Construcciones ruinosas que puedan ocasion"
     ]
   ],
   "rustica": [
@@ -10645,6 +10687,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-83",
+      "Artículo 83. Asistencia a órganos del municipio matriz."
     ]
   ],
   "rubricado": [
@@ -13563,6 +13611,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-71",
       "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-9",
+      "Artículo 9. Establecimiento de valores límite frente a "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-34",
+      "Artículo 34. Informe del ayuntamiento."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-64",
+      "Artículo 64. Procedimiento de licencia de actividad."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-145",
+      "Artículo 145. Otros supuestos de restablecimiento de la"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-23",
+      "Artículo 23. Sensibilización y formación."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias de las corporaciones locales."
     ]
   ],
   "rumania": [
@@ -14175,6 +14265,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-38",
+      "Artículo 38. Construcciones ruinosas que puedan ocasion"
     ]
   ],
   "rubricados": [

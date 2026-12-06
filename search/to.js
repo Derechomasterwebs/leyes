@@ -655,6 +655,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-42",
       "Artículo 42. Contenido de los acuerdos adoptados durant"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-52",
+      "Artículo 52. Acta de la asamblea."
     ]
   ],
   "totalidad": [
@@ -14371,6 +14377,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "toxinicas": [
@@ -15419,6 +15443,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-22",
       "Artículo 22. Toponimia."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title3",
+      "art-11",
+      "Artículo 11. Toponimia."
     ]
   ],
   "tomarse": [
@@ -23347,6 +23377,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-66",
       "Artículo 66. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "toponimia": [
@@ -23565,6 +23601,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-22",
       "Artículo 22. Toponimia."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-2",
+      "Artículo 2. Lengua propia y lenguas oficiales."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title3",
+      "art-11",
+      "Artículo 11. Toponimia."
     ]
   ],
   "topografico": [
@@ -25117,6 +25165,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-40",
+      "Artículo 40. Señuelos y cebado de las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "totalizacion": [
@@ -29001,6 +29061,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "tomarlos": [
@@ -33495,6 +33561,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-102",
       "Artículo 102. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-48",
+      "Artículo 48. Tratamiento de las infracciones en las ord"
     ]
   ],
   "totalitarismo": [
@@ -34399,6 +34477,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-35",
       "Artículo 35. Ordenanzas locales reguladoras del servici"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
     ]
   ],
   "toleradas": [
@@ -37069,6 +37153,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "tocadiscos": [
@@ -37183,6 +37273,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-39",
       "Artículo 39. Normas para las modalidades de caza menor."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "tor": [
@@ -37413,6 +37509,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "torrecaballeros": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

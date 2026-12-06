@@ -5683,6 +5683,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "eruptivos": [
@@ -6377,6 +6383,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-28",
       "Artículo 28. Modificación del título XII del texto refu"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-119",
+      "Artículo 119. Extinción."
     ]
   ],
   "erasmus": [
@@ -8663,6 +8675,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "erigidas": [
@@ -9679,6 +9697,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-70",
       "Artículo 70. Sociedad de la Información y del conocimie"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
     ]
   ],
   "eritrodiol": [
@@ -10391,6 +10415,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ]
+  ],
+  "ermitagana": [
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ]
 };

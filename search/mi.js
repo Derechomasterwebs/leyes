@@ -26461,6 +26461,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title9",
+      "art-87",
+      "Artículo 87. Fomento de la iniciativa social sin ánimo "
     ]
   ],
   "mineros": [
@@ -34413,6 +34419,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Reservas en los edificios destinados a vivi"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-36",
+      "Artículo 36. Incentivos al empleo femenino."
     ]
   ],
   "minorias": [
@@ -35087,6 +35099,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-26",
       "Artículo 26. Prevención en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-4",
+      "Artículo 4. Misión del servicio público."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-39",
+      "Artículo 39. Mujeres inmigrantes y pertenecientes a min"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-19",
+      "Artículo 19. Colectivos específicos."
     ]
   ],
   "microfilmes": [
@@ -41509,6 +41539,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-49",
       "Artículo 49. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-45",
+      "Artículo 45. Competencia e iniciativa para convocar la "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-141",
+      "Artículo 141. Garantías especiales."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-40",
+      "Artículo 40. Derechos específicos de las personas menor"
     ]
   ],
   "miras": [
@@ -44789,6 +44837,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-178",
       "Artículo 178. Principios generales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-81",
+      "Artículo 81. Transmisión de las participaciones."
     ]
   ],
   "microempresa": [
@@ -50199,6 +50253,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-36",
       "Artículo 36. Municiones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
     ]
   ],
   "mililitro": [
@@ -53867,6 +53927,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-36",
       "Artículo 36. «Business angels» e inversores privados."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title6",
+      "art-19",
+      "Artículo 19. Medios de radiodifusión y televisión."
     ]
   ],
   "minimizaran": [
@@ -54739,6 +54805,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-44",
       "Artículo 44. Duración del mandato y renovación."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-12",
+      "Artículo 12. Consejo Asesor de la Ciencia, la Tecnologí"
     ]
   ],
   "milimetro": [
@@ -57061,6 +57133,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-29",
       "Artículo 29. Requisitos para acceder al cargo de consej"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-79",
+      "Artículo 79. Personal del CICYTEX."
     ]
   ],
   "microeconomicos": [
@@ -58779,6 +58857,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
     ]
   ],
   "minos": [
@@ -60655,6 +60739,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-60",
       "Artículo 60. Hotel balneario."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-33",
+      "Artículo 33. Especialización."
     ]
   ],
   "microorganismo": [
@@ -60917,6 +61007,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-30",
       "Artículo 30. Funciones del Laboratorio de salud pública"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-23",
+      "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
     ]
   ],
   "microcredencial": [
@@ -63477,6 +63573,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen de las infraestructuras."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-29",
+      "Artículo 29. Infraestructuras de nueva construcción."
     ]
   ],
   "miniatura": [
@@ -65803,6 +65905,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-69",
       "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "minifundismo": [
@@ -66697,6 +66805,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-82",
       "Artículo 82. Infraestructuras para actividades producti"
+    ]
+  ],
+  "milagrosa": [
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ]
 };

@@ -21173,6 +21173,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-24",
       "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-50",
+      "Artículo 50. Lugares de venta."
     ]
   ],
   "sitio": [
@@ -34069,6 +34075,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación parcial de la Ley 9/2001, de "
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de simultaneidad y preferencia."
     ]
   ],
   "significativa": [
@@ -37531,6 +37543,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-16",
       "Artículo 16. Ejercicio del cargo."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title4",
+      "art-39",
+      "Artículo 39. Entidades juveniles."
     ]
   ],
   "sindicacion": [
@@ -38911,6 +38929,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-46",
       "Artículo 46. Representantes de entidades fundadoras y c"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-85",
+      "Artículo 85. Presentación y proclamación de candidatos."
     ]
   ],
   "singularmente": [
@@ -42225,6 +42249,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Previsión."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title2",
+      "art-6",
+      "Artículo 6. de los medios de comunicación social."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title4",
+      "art-18",
+      "Artículo 18. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title4",
+      "art-19",
+      "Artículo 19. Criterios de determinación de la cuantía d"
     ]
   ],
   "significativas": [
@@ -45775,6 +45823,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-25",
+      "Artículo 25. Enclaves."
     ]
   ],
   "similares": [
@@ -48415,6 +48469,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Jornada, horario, permisos y licencias."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-95",
+      "Artículo 95. Contabilidad."
     ]
   ],
   "situa": [
@@ -48789,6 +48849,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-77",
+      "Artículo 77. El Plan de acción anual."
     ]
   ],
   "singularidad": [
@@ -59973,6 +60045,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-8",
       "Artículo 8. Protección."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "simplificados": [
@@ -60581,6 +60659,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-11",
       "Artículo 11. Excepciones y modulación de los criterios."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title8",
+      "art-84",
+      "Artículo 84. Acceso a las prestaciones y servicios."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-43",
+      "Artículo 43. Planes Técnicos de Caza."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-58",
+      "Artículo 58. Plazo de resolución de los procedimientos "
     ]
   ],
   "significativos": [
@@ -64179,6 +64275,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-5",
+      "Artículo 5. Evaluación de la responsabilidad social."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "significativamente": [
@@ -70475,6 +70583,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-71",
       "Artículo 71. Directrices generales (P)."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-69",
+      "Artículo 69. Finalidades."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "signifiquen": [
@@ -71003,6 +71129,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-124",
       "Artículo 124. Documentación."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title2",
+      "art-14",
+      "Artículo 14. Registros ambientales."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title3",
+      "art-34",
+      "Artículo 34. Censo de equipamientos y servicios juvenil"
     ]
   ],
   "sintetizarse": [
@@ -72379,6 +72517,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Reservas en el transporte."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-39",
+      "Artículo 39. Zonas saturadas."
     ]
   ],
   "silla": [
@@ -74941,6 +75085,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-19",
       "Artículo 19. Acceso al empleo."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-166",
+      "Artículo 166. Reconocimiento de responsabilidad."
     ]
   ],
   "sitos": [
@@ -75697,6 +75847,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-28",
       "Artículo 28. Servicios turísticos."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-45",
+      "Artículo 45. Concepto."
     ]
   ],
   "singularizados": [
@@ -76933,6 +77089,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-28",
       "Artículo 28. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-7",
+      "Artículo 7. Perspectiva de género en las estadísticas y"
     ]
   ],
   "situen": [
@@ -77625,6 +77787,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-36",
+      "Artículo 36. Incentivos al empleo femenino."
     ]
   ],
   "simplificada": [
@@ -78691,6 +78859,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Información en los centros sociales y sanit"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-23",
+      "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
     ]
   ],
   "sientan": [
@@ -79945,6 +80119,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3",
       "Artículo 3. Tribunal Administrativo de Contratación Púb"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-57",
+      "Artículo 57. Nombramiento e incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-56",
+      "Artículo 56. Planes locales de orientación comercial."
     ]
   ],
   "significa": [
@@ -86965,6 +87151,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Situación de los fondos."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "sincrona": [
@@ -87481,6 +87673,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen jurídico de las infraestructuras de"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title4",
+      "art-11",
+      "Artículo 11. Tratamiento de la información."
     ]
   ],
   "simulaciones": [
@@ -87937,6 +88135,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-29",
       "Artículo 29. Servicio social de base."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-37",
+      "Artículo 37. Concertación social y dialogo social."
     ]
   ],
   "sistematicas": [
@@ -88269,6 +88473,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación del Decreto Legislativo 62/08,"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-8",
+      "Artículo 8. Información y vigilancia epidemiológica."
     ]
   ],
   "simplifiquen": [
@@ -88933,6 +89143,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones de la Administración sanitaria."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-23",
+      "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
     ]
   ],
   "sincronizacion": [
@@ -89917,6 +90133,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-14",
       "Artículo 14. Reparación por daños en sedes de partidos "
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-11",
+      "Artículo 11. Daños en las sedes de los partidos polític"
     ]
   ],
   "simientes": [
@@ -90565,6 +90787,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Símbolo Internacional de Accesibilidad."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-9",
+      "Artículo 9. Declaraciones responsables."
     ]
   ],
   "singapur": [
@@ -91101,6 +91329,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-20",
       "Artículo 20. Desarrollo de las colecciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title5",
+      "art-85",
+      "Artículo 85. Órgano ambiental y órgano sustantivo."
     ]
   ],
   "siguiera": [
@@ -91439,6 +91673,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-15",
       "Artículo 15. Daños en sedes de partidos políticos, sind"
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-12",
+      "Artículo 12. Daños en vehículos."
     ]
   ],
   "sialp": [
@@ -92251,6 +92491,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de los Jefes de Servicios Asisten"
     ]
   ],
   "simultanee": [
@@ -93183,6 +93429,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "silicatos": [
@@ -94225,6 +94495,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-42",
       "Artículo 42. Derecho a la atención sanitaria."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho a la protección de la salud con pe"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-46",
+      "Artículo 46. Salud y Género."
     ]
   ],
   "siripq": [
@@ -96265,6 +96547,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Formato de la documentación de los plan"
     ]
   ],
   "sidras": [
@@ -98033,6 +98321,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-96",
       "Artículo 96. Balance final."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-117",
+      "Artículo 117. Balance final."
     ]
   ],
   "silenciadores": [
@@ -100637,6 +100931,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-2",
+      "Artículo 2. Lengua propia y lenguas oficiales."
     ]
   ],
   "sifones": [
@@ -102643,6 +102943,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-33",
       "Artículo 33. Medidas."
+    ]
+  ],
+  "siguiendola": [
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
     ]
   ]
 };

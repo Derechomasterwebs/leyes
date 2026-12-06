@@ -7969,6 +7969,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-104",
       "Artículo 104. Infracciones muy graves"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones del profesorado y apoyo a la pro"
     ]
   ],
   "ateniendose": [
@@ -8403,6 +8409,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-90",
       "Artículo 90. Expediente personal de la o el menor."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-116",
+      "Artículo 116. Funciones de los liquidadores."
     ]
   ],
   "atribuciones": [
@@ -9817,6 +9829,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-66",
       "Artículo 66. Criterio para la graduación de las sancion"
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title7",
+      "art-27",
+      "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios de graduación de las sanciones."
     ]
   ],
   "atender": [
@@ -13329,6 +13353,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-20",
       "Artículo 20. Estrategias de las medidas de sensibilizac"
+    ],
+    [
+      "BOE-A-2011-2908",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para el establecimiento de las co"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-49",
+      "Artículo 49. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-60",
+      "Artículo 60. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atiendan": [
@@ -16667,6 +16721,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-128",
       "Artículo 128. Sanciones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-87",
+      "Artículo 87. Criterios para la graduación de las sancio"
     ]
   ],
   "atribuir": [
@@ -23779,6 +23839,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Clasificación del suelo urbano."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-7",
+      "Artículo 7. Calificación de «Empresa socialmente respon"
     ]
   ],
   "atendidas": [
@@ -28111,6 +28177,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-31",
+      "Artículo 31. Personal de atención educativa complementa"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-38",
+      "Artículo 38. Principios generales."
     ]
   ],
   "atribuibles": [
@@ -29633,6 +29711,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-27",
       "Artículo 27. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-158",
+      "Artículo 158. Graduación de las sanciones."
     ]
   ],
   "atribuible": [
@@ -30511,6 +30595,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-11",
       "Artículo 11. Instrumentación del principio de responsab"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "atribuyera": [
@@ -32277,6 +32367,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-48",
       "Artículo 48. Señalización de los terrenos cinegéticos."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title6",
+      "art-28",
+      "Artículo 28. Régimen de otorgamiento."
     ]
   ],
   "atribuyendola": [
@@ -34975,6 +35071,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-24",
       "Artículo 24. Ampliación de información."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title4",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "atravesar": [
@@ -35145,6 +35247,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-95",
       "Artículo 95. Prevención de riesgos geológicos, meteorol"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "atenderan": [
@@ -36135,6 +36243,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-50",
       "Artículo 50. Dirección de la cooperativa."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-22",
+      "Artículo 22. Plan de ordenación de recursos humanos."
     ]
   ],
   "atenten": [
@@ -37771,6 +37885,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-55",
       "Artículo 55. Voluntariado de protección civil."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de elección de facultativo y centr"
     ]
   ],
   "atenuando": [
@@ -38969,6 +39089,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico y potestades."
     ]
   ],
   "atmosferas": [
@@ -40937,6 +41063,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title4",
+      "art-53",
+      "Artículo 53. Del acoso sexual y por razón de sexo."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
     ]
   ],
   "atane": [
@@ -43993,6 +44131,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-56",
       "Artículo 56. Servicios de la Administración y concesion"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la instalación o actividad"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "atenderlo": [
@@ -44043,6 +44193,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-8",
       "Artículo 8. Suspensión de la garantía."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-69",
+      "Artículo 69. Guarda."
     ]
   ],
   "atractivo": [
@@ -45115,6 +45271,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de la caza."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las campañas institucionales."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title1",
+      "art-2",
+      "Artículo 2. La acción de cazar."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "atenuacion": [
@@ -45695,6 +45869,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-23",
       "Artículo 23. Actos electorales."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title3",
+      "art-32",
+      "Artículo 32. Profesionales de las políticas de juventud"
     ]
   ],
   "atraiga": [
@@ -46575,6 +46761,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-55",
+      "Artículo 55. Modos de organizar la administración."
     ]
   ],
   "ataque": [
@@ -47299,6 +47491,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title2",
+      "art-10",
+      "Artículo 10. Autorización y excepciones."
     ]
   ],
   "atacar": [
@@ -48635,6 +48833,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title4",
+      "art-22",
+      "Artículo 22. Provisión de los órganos de dirección de l"
     ]
   ],
   "atfm": [
@@ -49335,6 +49539,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-100",
       "Artículo 100. Facultades de las inspectoras e inspector"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-40",
+      "Artículo 40. Derechos específicos de las personas menor"
     ]
   ],
   "aticos": [
@@ -49529,6 +49739,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-20",
       "Artículo 20. Estrategias de las medidas de sensibilizac"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title4",
+      "art-42",
+      "Artículo 42. Formas de participación juvenil."
     ]
   ],
   "atracar": [
@@ -50175,6 +50391,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-26",
       "Artículo 26. Financiación de la renta de ciudadanía."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-60",
+      "Artículo 60. Desprotección grave con riesgo de desampar"
     ]
   ],
   "atipicos": [
@@ -51819,6 +52041,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-80",
       "Artículo 80. Contrato plurianual de gestión."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-7",
+      "Artículo 7. Acreditación de la situación de violencia."
     ]
   ],
   "atacan": [
@@ -52297,6 +52525,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Propiedad de las piezas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
     ]
   ],
   "atendibles": [
@@ -52745,6 +52979,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la instalación o actividad"
     ]
   ],
   "atomos": [
@@ -53143,6 +53383,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-70",
       "Artículo 70. Responsabilidad en accidentes de tráfico o"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title6",
+      "art-68",
+      "Artículo 68. Responsabilidad patrimonial por daños prod"
     ]
   ],
   "atravesarla": [
@@ -55739,6 +55985,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "atracan": [
@@ -55979,6 +56231,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-28",
       "Art. 28."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-56",
+      "Artículo 56. Competencia de gestión y poder de represen"
     ]
   ],
   "atribuirlo": [
@@ -56525,6 +56783,22 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-92",
       "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ]
+  ],
+  "atraparlos": [
+    [
+      "BOE-A-2010-19851",
+      "title1",
+      "art-2",
+      "Artículo 2. La acción de cazar."
+    ]
+  ],
+  "atrase": [
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-54",
+      "Artículo 54. Voluntades anticipadas."
     ]
   ]
 };

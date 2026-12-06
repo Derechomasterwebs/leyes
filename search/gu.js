@@ -7361,6 +7361,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-53",
       "Artículo 53. Reuniones del Consejo."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-122",
+      "Artículo 122. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title11",
+      "art-84",
+      "Artículo 84. Graduación."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-56",
+      "Artículo 56. Graduación."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividad inspectora."
     ]
   ],
   "guardar": [
@@ -13393,6 +13417,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-54",
       "Artículo 54. Vigilancia de la caza."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de apoyo a la mujer embarazad"
     ]
   ],
   "gubernamental": [
@@ -13575,6 +13605,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-15",
       "Artículo 15. Secreto."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "guipuzcoa": [
@@ -15619,6 +15655,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios de conducta individual."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-119",
+      "Artículo 119. Medidas cautelares."
     ]
   ],
   "guiara": [
@@ -15765,6 +15807,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-87",
       "Artículo 87. Red Extremeña de Atención a las Víctimas d"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-48",
+      "Artículo 48. Infraestructuras científico-tecnológicas."
     ]
   ],
   "guiada": [
@@ -16285,6 +16339,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan sectorial de sensibilización, protecci"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-8",
+      "Artículo 8. Directrices, planes y programas al servicio"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-22",
+      "Artículo 22. Estructura y contenido."
     ]
   ],
   "guardas": [
@@ -16797,6 +16875,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title7",
+      "art-74",
+      "Artículo 74. Personal que ejerce funciones de vigilanci"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title9",
+      "art-54",
+      "Artículo 54. Guardas de Pesca."
     ]
   ],
   "guinovart": [
@@ -18625,6 +18715,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-32",
       "Artículo 32. El Consejo Asesor de la Red de Bibliotecas"
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title3",
+      "art-11",
+      "Artículo 11. Enseñanza universitaria."
     ]
   ],
   "guardado": [
@@ -19851,6 +19947,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "guadiamar": [
@@ -20193,6 +20313,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-65",
       "Artículo 65. Los Espacios Naturales de la Montaña Cantá"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-137",
+      "Artículo 137. Los proyectos."
     ]
   ],
   "guardada": [
@@ -21217,6 +21343,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-56",
+      "Artículo 56. Materias y ámbitos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-63",
+      "Artículo 63. Materias."
     ]
   ],
   "guardamuelles": [
@@ -21771,6 +21909,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ]
+  ],
+  "guijar": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

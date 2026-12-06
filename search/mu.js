@@ -11729,6 +11729,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-19",
       "Artículo 19. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho de información."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-43",
+      "Artículo 43. Procedimiento previo de adecuación a la le"
     ]
   ],
   "multidisciplinar": [
@@ -13729,6 +13741,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-35",
       "Articulo 35. Puntos de encuentro familiar."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title9",
+      "art-105",
+      "Artículo 105. Entidades colaboradoras de adopción inter"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title3",
+      "art-30",
+      "Artículo 30. Niveles organizativos funcionales."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title3",
+      "art-32",
+      "Artículo 32. Los Equipos Multidisciplinares Específicos"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title11",
+      "art-110",
+      "Artículo 110. Financiación compartida."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-19",
+      "Artículo 19. Equipos de Salud Pública."
     ]
   ],
   "mundial": [
@@ -15473,6 +15521,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-33",
       "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-57",
+      "Artículo 57. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-64",
+      "Artículo 64. Respuesta a la diversidad."
     ]
   ],
   "mutuo": [
@@ -25457,6 +25523,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-25",
       "Artículo 25. Vedados de caza."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-24",
+      "Artículo 24. Zonas de Caza Limitada."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-25",
+      "Artículo 25. Enclaves."
     ]
   ],
   "multilaterales": [
@@ -28061,6 +28145,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-15",
       "Artículo 15. Colaboración."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title8",
+      "art-83",
+      "Artículo 83. El ámbito material de atención integrada d"
     ]
   ],
   "mutua": [
@@ -31355,6 +31445,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Cuota íntegra corregida en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "mutual": [
@@ -33941,6 +34037,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-2",
+      "Artículo 2. Función de servicio público."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-146",
+      "Artículo 146. La biblioteca escolar."
     ]
   ],
   "murales": [
@@ -33985,6 +34093,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-16",
+      "Artículo 16. Tipología de equipamientos comerciales."
     ]
   ],
   "multiplicando": [
@@ -37843,6 +37957,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Programas e itinerarios."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenidos educativos y organizativos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-81",
+      "Artículo 81. Las enseñanzas elementales de música y dan"
     ]
   ],
   "municipalizacion": [
@@ -38957,6 +39083,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios del ECTIB."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de las mujeres víctimas de violen"
     ]
   ],
   "museisticas": [
@@ -42901,6 +43033,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
     ]
   ],
   "mueran": [
@@ -49747,6 +49885,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Objetivo de las medidas y campañas de sens"
+    ],
+    [
+      "BOE-A-2011-554",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-9",
+      "Artículo 9. Sensibilización."
     ]
   ],
   "multiplicaran": [
@@ -51619,6 +51775,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-60",
       "Artículo 60. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-63",
+      "Artículo 63. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-65",
+      "Artículo 65. Comercialización y transporte de piezas de"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-66",
+      "Artículo 66. Importación y exportación de piezas de caz"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-91",
+      "Artículo 91. Decomiso."
     ]
   ],
   "multidivisa": [
@@ -53981,6 +54167,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-61",
       "Artículo 61. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-129",
+      "Artículo 129. Actas de inspección."
     ]
   ],
   "mudas": [
@@ -54399,6 +54591,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-36",
       "Artículo 36. Municiones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "mutacion": [
@@ -55215,6 +55419,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de los terrenos."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "multipunto": [
@@ -57155,6 +57377,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-62",
+      "Artículo 62. Decomisos."
     ]
   ],
   "muda": [
@@ -60353,6 +60587,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-97",
       "Artículo 97. Políticas de apoyo."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices Sectoriales de Equipamiento Co"
     ]
   ],
   "multirriesgo": [
@@ -61739,6 +61979,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-12",
       "Artículo 12. El Consejo de participación."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición, naturaleza y aplicación."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-23",
+      "Artículo 23. Consejo Rector."
     ]
   ],
   "multidosis": [
@@ -63341,6 +63593,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-26",
       "Artículo 26. Clases y alcance de las cartas ciudadanas."
+    ]
+  ],
+  "multiempresarial": [
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ]
 };

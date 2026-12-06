@@ -4497,6 +4497,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-82",
       "Artículo 82. Actividades turísticas alternativas."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-44",
+      "Artículo 44. Especialidades."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-79",
+      "Artículo 79. Estructura."
     ]
   ],
   "ofrecer": [
@@ -5515,6 +5527,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento de concesión de autorizacione"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
     ]
   ],
   "oficinas": [
@@ -14375,6 +14393,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-42",
       "Artículo 42. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title5",
+      "art-24",
+      "Artículo 24. Servicio de información y asesoramiento in"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-35",
+      "Artículo 35. Prohibiciones."
     ]
   ],
   "ofertadas": [
@@ -15651,6 +15681,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-43",
       "Artículo 43. Modificación del artículo 19 de la Ley 20/"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-38",
+      "Artículo 38. Información relativa al sistema sanitario "
     ]
   ],
   "ofertar": [
@@ -16451,6 +16487,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-75",
       "Artículo 75. Actividades turísticas complementarias."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-40",
+      "Artículo 40. Concepto."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-53",
+      "Artículo 53. Negativa a recibir un tratamiento sanitari"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-95",
+      "Artículo 95. Centros docentes."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-22",
+      "Artículo 22. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "ofrecido": [
@@ -20507,6 +20573,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. El precio en los productos y servicios."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-10",
+      "Artículo 10. El precio de los productos y servicios."
     ]
   ],
   "ofrecera": [
@@ -22949,6 +23021,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-32",
       "Artículo 32. Oficina de Atención a la Víctima del Delit"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de la Ley."
     ]
   ],
   "ofreciera": [
@@ -25691,6 +25769,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-4",
       "Artículo 4. De los usuarios."
+    ],
+    [
+      "BOE-A-2010-20015",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos del personal docente."
     ]
   ],
   "ofertarse": [
@@ -26745,6 +26829,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-22",
       "Artículo 22. Escalas y categorías."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-22",
+      "Artículo 22. Ayudas en materia de empleo."
     ]
   ],
   "ofimaticos": [
@@ -27567,6 +27657,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-12",
       "Artículo 12. Derecho de información."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos."
     ]
   ],
   "ofreciese": [
@@ -28407,6 +28503,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-32",
       "Artículo 32. Oficina de Atención a la Víctima del Delit"
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social y actuaciones."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-50",
+      "Artículo 50. Impulso de la I+D+i empresarial."
     ]
   ],
   "ofrecerla": [
@@ -28801,6 +28909,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-71",
+      "Artículo 71. Pruebas de acceso."
     ]
   ],
   "ofrecerles": [
@@ -29501,6 +29615,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title4",
+      "art-53",
+      "Artículo 53. Del acoso sexual y por razón de sexo."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
     ]
   ],
   "off": [
@@ -30879,6 +31005,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-135",
+      "Artículo 135. Colaboración con otras entidades."
     ]
   ],
   "ofreciesen": [
@@ -31419,6 +31551,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-32",
       "Artículo 32. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-23",
+      "Artículo 23. La Administración pública inversora."
     ]
   ],
   "oficialias": [

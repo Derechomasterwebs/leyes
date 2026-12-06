@@ -980,5 +980,13 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
     ]
+  ],
+  "ebt": [
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-31",
+      "Artículo 31. Las empresas de base tecnológica (EBT) y l"
+    ]
   ]
 };

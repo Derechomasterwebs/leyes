@@ -4739,6 +4739,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-166",
       "Artículo 166. Modificación del artículo 67 de la Ley 4/"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos de los enfermos mentales."
     ]
   ],
   "niegue": [
@@ -5035,6 +5041,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-71",
       "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-53",
+      "Artículo 53. Negativa a recibir un tratamiento sanitari"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-22",
+      "Artículo 22. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "ninos": [
@@ -9141,6 +9165,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-5",
       "Artículo 5. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para intervenir en un "
     ]
   ],
   "ninas": [
@@ -11917,6 +11947,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
     ]
   ],
   "nicotina": [
@@ -14049,6 +14085,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "nitrico": [
@@ -14273,6 +14315,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
     ]
   ],
   "nieblas": [
@@ -15821,6 +15869,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-5",
       "Artículo 5. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para intervenir en un "
     ]
   ],
   "nitaria": [

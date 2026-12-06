@@ -2985,6 +2985,36 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantía de la prestación de servicios en e"
+    ],
+    [
+      "BOE-A-2011-554",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de coordinación."
+    ],
+    [
+      "BOE-A-2011-554",
+      "title3",
+      "art-12",
+      "Artículo 12. Evaluación y seguimiento de la actuación i"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-37",
+      "Artículo 37. Zonas de protección acústica especial."
     ]
   ],
   "zonificacion": [
@@ -4353,6 +4383,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title7",
       "art-82",
       "Artículo 82. Fondos de garantía y compensación."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-37",
+      "Artículo 37. Zonas de protección acústica especial."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-38",
+      "Artículo 38. Zonas de situación acústica especial."
     ]
   ],
   "zoonosis": [
@@ -4799,6 +4841,36 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-39",
+      "Artículo 39. Actuaciones de intervención en relación a "
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-33",
+      "Artículo 33. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-5",
+      "Artículo 5. Profesionales de la prestación de salud púb"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias de la Consejería competente e"
     ]
   ],
   "zootecnica": [
@@ -6323,6 +6395,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title8",
+      "art-50",
+      "Artículo 50. Condiciones de producción y comercio."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "zoosanitario": [
@@ -7827,6 +7911,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "zonifican": [
@@ -7873,6 +7963,14 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "zonificando": [
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ]
 };

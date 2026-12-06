@@ -22697,6 +22697,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-23",
       "Artículo 23. Calidad en la gestión."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de los Jefes de Servicios Asisten"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-54",
+      "Artículo 54. Relación con el Espacio Europeo de Investi"
     ]
   ],
   "ligados": [
@@ -24039,6 +24057,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-38",
       "Artículo 38. Otras obligaciones económicas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
     ]
   ],
   "limitada": [
@@ -33127,6 +33151,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-52",
       "Artículo 52. Modificación del artículo 86 de la Ley 18/"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-119",
+      "Artículo 119. Extinción."
     ]
   ],
   "liquidables": [
@@ -36431,6 +36461,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-22",
       "Artículo 22. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quater",
+      "Artículo 49 quater. Adopción de medidas preventivas en "
     ]
   ],
   "liquidar": [
@@ -42735,6 +42783,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido de los Planes de fomento de la le"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios generales de la programación."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos lingüísticos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-63",
+      "Artículo 63. Materias."
     ]
   ],
   "litoral": [
@@ -54667,6 +54739,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-59",
       "Artículo 59. Fomento del arbitraje y la mediación en el"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-127",
+      "Artículo 127. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title5",
+      "art-166",
+      "Artículo 166. Consejo Regional de Economía Social de Ca"
     ]
   ],
   "licitadoras": [
@@ -55417,6 +55501,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-60",
       "Artículo 60. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-76",
+      "Artículo 76. Obligación de aportación al capital social"
     ]
   ],
   "listados": [
@@ -56201,6 +56291,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-79",
       "Artículo 79. Concursos."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title4",
+      "art-21",
+      "Artículo 21. Criterios de adjudicación de contratos púb"
     ]
   ],
   "licitadora": [
@@ -57055,6 +57151,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-23",
       "Artículo 23. Pago en especie de los justiprecios exprop"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "libradas": [
@@ -57637,6 +57739,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-52",
       "Artículo 52. Modificación del artículo 86 de la Ley 18/"
+    ],
+    [
+      "BOE-A-2011-2213",
+      "title1",
+      "art-2",
+      "Artículo 2. Del inventario de bienes."
     ]
   ],
   "liberales": [
@@ -64047,6 +64155,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-97",
       "Artículo 97. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-78",
+      "Artículo 78. Participaciones voluntarias."
     ]
   ],
   "literatura": [
@@ -64669,6 +64783,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido y principios generales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-33",
+      "Artículo 33. Obligaciones de los socios."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-57",
+      "Artículo 57. Derechos sobre los tejidos o muestras biol"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-37",
+      "Artículo 37. Derecho sobre los tejidos o muestras bioló"
     ]
   ],
   "liquidadoras": [
@@ -65363,6 +65495,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Integración de Cámaras."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-112",
+      "Artículo 112. Modificación de entidades locales menores"
     ]
   ],
   "limitados": [
@@ -66837,6 +66975,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-14",
       "Artículo 14. Medidas limitativas."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quater",
+      "Artículo 49 quater. Adopción de medidas preventivas en "
     ]
   ],
   "liquidatorios": [
@@ -67303,6 +67447,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-74",
       "Artículo 74. Actividades acuáticas (B)."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-7",
+      "Artículo 7. Capital social y responsabilidad."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title3",
+      "art-14",
+      "Artículo 14. Subvenciones."
     ]
   ],
   "litigar": [
@@ -67979,6 +68135,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
     ]
   ],
   "liberacion": [
@@ -71193,6 +71355,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-105",
       "Artículo 105. Autorización de costes de personal."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-24",
+      "Artículo 24. Transmisión de la titularidad de la autori"
     ]
   ],
   "libramientos": [
@@ -75949,6 +76117,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-20",
+      "Artículo 20. Reglas de funcionamiento."
     ]
   ],
   "liquidan": [
@@ -78899,6 +79073,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-65",
       "Artículo 65. El Programa Carné Joven."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-16",
+      "Artículo 16. Las Administraciones públicas, la responsa"
     ]
   ],
   "lindan": [
@@ -79709,6 +79889,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-97",
       "Artículo 97. General."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-65",
+      "Artículo 65. Apoderamientos generales. Gerentes y Direc"
     ]
   ],
   "liberalizadoras": [
@@ -85119,6 +85305,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-64",
+      "Artículo 64. Procedimiento de licencia de actividad."
     ]
   ],
   "limitadores": [
@@ -85671,6 +85863,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-29",
       "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias del Gobierno."
     ]
   ],
   "listo": [
@@ -86365,6 +86563,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de control."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-72",
+      "Artículo 72. Declaración responsable en el caso de acti"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-152",
+      "Artículo 152. Infracciones y sanciones en materia de li"
     ]
   ],
   "liberaliza": [
@@ -90883,6 +91093,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-146",
       "Artículo 146. Infracciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "listadas": [
@@ -94997,6 +95213,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-99",
       "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
     ]
   ],
   "lisimetricas": [
@@ -95651,6 +95873,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 8/1997, de 23 de dic"
     ]
   ],
   "ligamento": [
@@ -96783,6 +97011,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-25",
+      "Artículo 25. Socio colaborador."
     ]
   ],
   "librare": [
@@ -98007,6 +98241,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "liderando": [
@@ -98073,6 +98313,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-190",
       "Artículo 190. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
     ]
   ],
   "limpiadores": [
@@ -98327,6 +98573,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-19",
+      "Artículo 19. Cotos Regionales de Caza."
     ]
   ],
   "lietor": [
@@ -99477,6 +99729,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-63",
       "Artículo 63. Permutas sin modificación de lindes."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-15",
+      "Artículo 15. Concentración parcelaria de carácter priva"
     ]
   ],
   "lires": [
@@ -99765,6 +100023,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-67",
       "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ]
+  ],
+  "libertatis": [
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-3",
+      "Artículo 3. Principio in dubio pro apertura o favor lib"
     ]
   ]
 };

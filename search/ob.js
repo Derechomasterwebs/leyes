@@ -21035,6 +21035,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de conducta."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "obtendra": [
@@ -33275,6 +33281,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-98",
       "Artículo 98. Actas de Infracción."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title5",
+      "art-165",
+      "Artículo 165. Normas comunes."
     ]
   ],
   "obrantes": [
@@ -37329,6 +37341,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-37",
       "Artículo 37. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "objetividad": [
@@ -43933,6 +43951,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-31",
+      "Artículo 31. Transmisión de la condición de socio."
     ]
   ],
   "objetiva": [
@@ -46519,6 +46543,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-54",
       "Artículo 54. Constitución y acuerdos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-42",
+      "Artículo 42. Concepto."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones de la oferta."
     ]
   ],
   "observado": [
@@ -47163,6 +47199,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Constitución y acreditación."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title3",
+      "art-12",
+      "Artículo 12. Composición."
     ]
   ],
   "obren": [
@@ -48739,6 +48781,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-24",
       "Artículo 24. Plazos."
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de objeción de conciencia."
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de objetores de conciencia a reali"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title9",
+      "art-75",
+      "Artículo 75. Derechos de los profesionales de los centr"
     ]
   ],
   "obligarse": [
@@ -49185,6 +49251,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-13",
       "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-5",
+      "Artículo 5. Prerrogativas, competencias y potestades de"
     ]
   ],
   "objeciones": [
@@ -51501,6 +51573,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-13",
       "Artículo 13. Concepto."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-90",
+      "Artículo 90. Constitución de la Comisión Gestora de ent"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-91",
+      "Artículo 91. Procedimiento de elección del Alcalde Pedá"
     ]
   ],
   "obtenerla": [
@@ -52331,6 +52415,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-37",
       "Artículo 37. Guías de Turismo."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-157",
+      "Artículo 157. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-87",
+      "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "obtuviese": [
@@ -52591,6 +52711,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-27",
+      "Artículo 27. Adscripción provisional por reingreso al s"
     ]
   ],
   "obtiene": [
@@ -55523,6 +55649,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-19",
       "Artículo 19. Contratación pública."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "observen": [
@@ -59881,6 +60013,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-29",
       "Artículo 29. Infracciones."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-20",
+      "Artículo 20. Menores."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "obrase": [
@@ -60903,6 +61065,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-60",
       "Artículo 60. Reparación del daño causado y decomiso."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-29",
+      "Artículo 29. Información."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-58",
+      "Artículo 58. Efectos de la separación."
     ]
   ],
   "obstaculizada": [
@@ -61831,6 +62005,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-24",
+      "Artículo 24. Red de Alertas Farmacéuticas de Castilla y"
     ]
   ],
   "observaren": [
@@ -61905,6 +62085,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-166",
       "Artículo 166. Contratación conjunta de proyecto y obra."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-54",
+      "Artículo 54. Impugnación de acuerdos de la asamblea gen"
     ]
   ],
   "obligo": [
@@ -62181,6 +62367,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-31",
       "Artículo 31. Oferta de premios o regalos mediante sorte"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-27",
+      "Artículo 27. Concepto."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-40",
+      "Artículo 40. Condiciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "obligandose": [
@@ -62929,6 +63133,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-38",
+      "Artículo 38. Información."
     ]
   ],
   "obliterados": [
@@ -63703,6 +63913,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-25",
+      "Artículo 25. Socio colaborador."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title9",
+      "art-94-bis",
+      "Artículo 94 bis. Finalización del concierto social."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
     ]
   ],
   "obstaculicen": [
@@ -64041,6 +64269,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-31",
       "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "obtuvo": [
@@ -65357,6 +65591,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
     ]
   ],
   "obtuviere": [
@@ -65557,6 +65797,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-81",
+      "Artículo 81. Transmisión de las participaciones."
     ]
   ],
   "obtuvieren": [
@@ -66223,6 +66469,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-46",
       "Artículo 46. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-16",
+      "Artículo 16. Inscripción registral. Sociedad irregular."
     ]
   ],
   "obstaculizado": [
@@ -66321,6 +66573,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
     ]
   ],
   "obsoletas": [
@@ -66685,6 +66943,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
     ]
   ],
   "obrado": [
@@ -66879,6 +67143,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-49",
       "Artículo 49. Naturaleza y competencias."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-56",
+      "Artículo 56. Competencia de gestión y poder de represen"
     ]
   ],
   "observa": [
@@ -67043,6 +67313,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-50",
       "Artículo 50. Votación por medios electrónicos de forma "
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-44",
+      "Artículo 44. Medidas cautelares."
     ]
   ],
   "obligacionistas": [
@@ -67447,6 +67723,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-121",
       "Artículo 121. Intervención de la liquidación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-83",
+      "Artículo 83. Modalidades de financiación no integrantes"
     ]
   ],
   "obraran": [
@@ -67607,6 +67889,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-104",
       "Artículo 104. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-30",
+      "Artículo 30. Presupuesto."
     ]
   ],
   "obtenciones": [
@@ -68247,6 +68535,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-35",
       "Artículo 35. Transparencia en la acción de gobierno y r"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-9",
+      "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-123",
+      "Artículo 123. Trabajadores/as de la cooperativa."
     ]
   ],
   "obtienen": [
@@ -69947,6 +70247,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title7",
+      "art-119",
+      "Artículo 119. Generación de conocimiento para impulsar "
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title2",
+      "art-5",
+      "Artículo 5. Entidades miembro."
     ]
   ],
   "obste": [
@@ -70845,6 +71157,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-97",
       "Artículo 97. Actas de constancia de hechos."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quater",
+      "Artículo 49 quater. Adopción de medidas preventivas en "
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "obtendria": [
@@ -71321,6 +71645,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-31",
       "Artículo 31. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-31",
+      "Artículo 31. Transmisión de la condición de socio."
     ]
   ],
   "obviar": [
@@ -72399,6 +72729,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-91",
       "Artículo 91. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones y sanciones en actividades s"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-152",
+      "Artículo 152. Infracciones y sanciones en materia de li"
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title7",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-117",
+      "Artículo 117. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title4",
+      "art-22",
+      "Artículo 22. Tipificación y prescripción de infraccione"
     ]
   ],
   "observadora": [
@@ -72633,6 +72999,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de elección de facultativo y centr"
     ]
   ],
   "obstetrica": [
@@ -73429,6 +73801,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-24",
       "Artículo 24. Barómetro de la calidad."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title2",
+      "art-7",
+      "Artículo 7. Sensibilización, divulgación y participació"
     ]
   ],
   "obteniendose": [
@@ -73685,6 +74069,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Finalidades del Registro."
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de objetores de conciencia a reali"
     ]
   ],
   "objetora": [
@@ -76283,6 +76679,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-24",
       "Artículo 24. Modernización y profesionalización del sec"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-35",
+      "Artículo 35. Prohibiciones."
     ]
   ],
   "obvio": [
@@ -77475,6 +77877,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "obstaculizadas": [
@@ -78497,6 +78905,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
     ]
   ],
   "obligasen": [
@@ -79059,6 +79473,22 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ]
+  ],
+  "obstaculizados": [
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-38",
+      "Artículo 38. Mujeres con discapacidad."
+    ]
+  ],
+  "objetan": [
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de objeción de conciencia."
     ]
   ]
 };

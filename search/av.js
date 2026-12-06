@@ -4081,6 +4081,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento oficial de la condición de m"
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-17",
+      "Artículo 17. Suelo rústico protegido."
     ]
   ],
   "avocacion": [
@@ -5115,6 +5121,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-72",
       "Artículo 72. Declaración responsable."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a obtener medicamentos y productos"
     ]
   ],
   "avalados": [
@@ -6081,6 +6093,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-18",
       "Artículo 18. Derechos reconocidos."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-53",
+      "Artículo 53. Operaciones de crédito."
     ]
   ],
   "avalar": [
@@ -11253,6 +11271,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-18",
       "Artículo 18. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-86",
+      "Artículo 86. Estructura."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-88",
+      "Artículo 88. Niveles intermedio y avanzado."
     ]
   ],
   "avanzar": [
@@ -12919,6 +12949,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-61",
       "Artículo 61. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
     ]
   ],
   "avenidas": [
@@ -14923,6 +14959,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-34",
       "Artículo 34. Red de Bibliotecas Especializadas y Centro"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title6",
+      "art-66",
+      "Artículo 66. Calidad y evaluación del Sistema Extremeño"
     ]
   ],
   "avisar": [
@@ -15189,6 +15231,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title8",
+      "art-72",
+      "Artículo 72. Utilización adecuada de los recursos y las"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title3",
+      "art-45",
+      "Artículo 45. Deberes en relación con el adecuado uso de"
     ]
   ],
   "avenencia": [
@@ -15781,6 +15835,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-79",
       "Artículo 79. Forma de las medidas especiales y cautelar"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-63",
+      "Artículo 63. Colaboración de terceras personas."
     ]
   ],
   "averiguar": [
@@ -16415,6 +16475,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-53",
+      "Artículo 53. Operaciones de crédito."
     ]
   ],
   "averiguados": [
@@ -20413,6 +20479,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "averiguando": [
@@ -22129,6 +22207,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-78",
       "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-45",
+      "Artículo 45. Concepto."
     ]
   ],
   "avalan": [
@@ -22185,6 +22269,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-78",
       "Artículo 78. Procedimiento de creación y disolución."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-39",
+      "Artículo 39. Derecho a conocer el nivel de calidad de l"
     ]
   ],
   "avancen": [
@@ -23759,6 +23849,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la empresa pública Extremadura "
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social y actuaciones."
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones."
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-6",
+      "Artículo 6. Administradores."
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-8",
+      "Artículo 8. Tratamiento fiscal de las operaciones socie"
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-9",
+      "Artículo 9. Empresas socialmente responsables."
     ]
   ],
   "avalis": [

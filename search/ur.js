@@ -12677,6 +12677,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-74",
+      "Artículo 74. Requisitos para la creación de entidades l"
     ]
   ],
   "url": [
@@ -17149,6 +17161,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-17",
       "Artículo 17. Modificaciones en la Ley 4/2010, de 16 de "
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-24",
+      "Artículo 24. Planificación y ordenación territorial."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "urbanisticamente": [
@@ -17519,6 +17543,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-11",
       "Artículo 11. Planeamiento urbanístico y prevención de r"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-28",
+      "Artículo 28. Los parques científico-tecnológicos."
     ]
   ],
   "urbanizada": [
@@ -18051,6 +18081,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-114",
       "Artículo 114. Régimen general."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-135",
+      "Artículo 135. Objeto y ámbito."
     ]
   ],
   "urbanizador": [

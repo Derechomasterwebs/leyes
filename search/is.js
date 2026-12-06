@@ -5225,6 +5225,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-12",
       "Artículo 12. El Centro de Inteligencia de las Fuerzas A"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-16",
+      "Artículo 16. Las Administraciones públicas, la responsa"
     ]
   ],
   "isotermicos": [

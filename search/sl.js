@@ -114,5 +114,43 @@ window.BOE_SEARCH_SHARDS["sl"] = {
       "art-4",
       "Artículo 4. Finalidad de la prestación."
     ]
+  ],
+  "slu": [
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la empresa pública Extremadura "
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social y actuaciones."
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones."
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-6",
+      "Artículo 6. Administradores."
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-8",
+      "Artículo 8. Tratamiento fiscal de las operaciones socie"
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-9",
+      "Artículo 9. Empresas socialmente responsables."
+    ]
   ]
 };

@@ -1035,6 +1035,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title2",
       "art-21",
       "Artículo 21. Información y publicidad."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-9",
+      "Artículo 9. Declaraciones responsables."
     ]
   ],
   "htm": [

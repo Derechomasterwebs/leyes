@@ -36719,6 +36719,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-5",
+      "Artículo 5. La participación y representación equilibra"
     ]
   ],
   "parlamento": [
@@ -44071,6 +44077,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-48",
       "Artículo 48. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-5",
+      "Artículo 5. Planificación de las políticas de salud."
     ]
   ],
   "pasara": [
@@ -49437,6 +49449,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
     ]
   ],
   "parientes": [
@@ -64125,6 +64143,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-9",
       "Artículo 9. Régimen sucesorio."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de los Jefes de Servicios Asisten"
     ]
   ],
   "paliativos": [
@@ -64715,6 +64739,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-34",
       "Artículo 34. Gastos y ayudas."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-26",
+      "Artículo 26. Enfermos en procesos terminales."
     ]
   ],
   "pareja": [
@@ -81281,6 +81311,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-22",
       "Artículo 22. Derecho al medio ambiente y la sostenibili"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-59",
+      "Artículo 59. Actividades feriales."
     ]
   ],
   "pasajero": [
@@ -86037,6 +86073,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-39",
       "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-86",
+      "Artículo 86. Procedimiento electoral."
     ]
   ],
   "participa": [
@@ -91895,6 +91937,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-53",
+      "Artículo 53. Negativa a recibir un tratamiento sanitari"
     ]
   ],
   "paisaje": [
@@ -97843,6 +97891,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-80",
       "Artículo 80. Normas generales."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "pasan": [
@@ -100575,6 +100629,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-10",
       "Artículo 10. Denominación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-15",
+      "Artículo 15. La cooperativa en constitución."
     ]
   ],
   "pasado": [
@@ -103117,6 +103177,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-29",
       "Artículo 29. Prescripción."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-65",
+      "Artículo 65. Procedimiento ordinario."
     ]
   ],
   "paraiso": [
@@ -105359,6 +105425,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-19",
       "Artículo 19. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-64",
+      "Artículo 64. Acción social e individual de responsabili"
     ]
   ],
   "participada": [
@@ -107941,6 +108013,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-32",
       "Artículo 32. Integración de redes de energía (B)."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Formato de la documentación de los plan"
     ]
   ],
   "padecidos": [
@@ -111135,6 +111213,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Colaboración entre órganos de contratación."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-48",
+      "Artículo 48. Intervención sobre las personas."
     ]
   ],
   "parir": [
@@ -113169,6 +113259,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-60",
       "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos con libertad de horario."
     ]
   ],
   "partituras": [
@@ -114685,6 +114781,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-9",
       "Artículo 9. Fusión con disolución."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-15",
+      "Artículo 15. Comisión de Igualdad."
     ]
   ],
   "pasaron": [
@@ -117817,6 +117919,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-19",
+      "Artículo 19. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-25",
+      "Artículo 25. Personas con enfermedades crónicas."
     ]
   ],
   "parada": [
@@ -120561,6 +120675,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Reglas generales."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-10",
+      "Artículo 10. Consejería competente."
     ]
   ],
   "paternofiliales": [
@@ -121589,6 +121709,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-16",
+      "Artículo 16. Planes de seguridad vial."
     ]
   ],
   "paternidad": [
@@ -124507,6 +124645,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-138",
+      "Artículo 138. Disposiciones especificas sobre el órgano"
     ]
   ],
   "paralizados": [
@@ -126117,6 +126261,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-70",
       "Artículo 70. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-39",
+      "Artículo 39. Suspensión de derechos."
     ]
   ],
   "paseos": [
@@ -128687,6 +128837,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-15",
       "Artículo 15. Elaboración del Programa Individual de Ate"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "padecido": [
@@ -128863,6 +129025,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-19",
       "Artículo 19. Actuaciones administrativas de protección."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-9",
+      "Artículo 9. Sensibilización."
     ]
   ],
   "padecer": [
@@ -136739,6 +136907,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-48",
       "Artículo 48. La salud laboral."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-41",
+      "Artículo 41. Autoridad sanitaria."
     ]
   ],
   "paralimpicas": [
@@ -137869,6 +138043,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones."
     ]
   ],
   "pagada": [
@@ -138929,6 +139109,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-40",
       "Artículo 40. Notificación de enfermedades y procesos pa"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
     ]
   ],
   "paralisis": [
@@ -140033,6 +140219,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-18",
       "Artículo 18. Contenido."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-75",
+      "Artículo 75. Modificación del capital social."
     ]
   ],
   "pagando": [
@@ -141059,6 +141251,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Eficacia."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-13",
+      "Artículo 13. Promoción y protección de la salud laboral"
     ]
   ],
   "pagara": [
@@ -143131,6 +143329,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-20",
       "Artículo 20. Afectación."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pala": [
@@ -145439,6 +145643,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "partirse": [
@@ -147887,6 +148097,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-38",
       "Artículo 38. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-54",
+      "Artículo 54. Voluntades anticipadas."
     ]
   ],
   "page": [
@@ -150275,6 +150491,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-31",
+      "Artículo 31. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
     ]
   ],
   "paneles": [
@@ -151351,6 +151585,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-53",
       "Artículo 53. Encuestas."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title6",
+      "art-66",
+      "Artículo 66. Calidad y evaluación del Sistema Extremeño"
     ]
   ],
   "paisajistica": [
@@ -153125,6 +153365,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-60",
       "Artículo 60. Actuaciones de apoyo a la familia."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-41",
+      "Artículo 41. Responsabilidades del Sistema Público de S"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title9",
+      "art-104",
+      "Artículo 104. Entidades colaboradoras de protección a l"
     ]
   ],
   "paut": [
@@ -154627,6 +154885,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-25",
       "Artículo 25. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-31",
+      "Artículo 31. Igualdad de trato y de oportunidades en la"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title6",
+      "art-28",
+      "Artículo 28. Régimen de otorgamiento."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-46",
+      "Artículo 46. Orientaciones metodológicas."
     ]
   ],
   "pacificamente": [
@@ -154701,6 +154983,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-66",
       "Artículo 66. El derecho y el deber de convivencia."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el sistema educativo."
     ]
   ],
   "paraje": [
@@ -155251,6 +155539,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-75",
       "Artículo 75. Actividades deportivas de ciclismo (B)."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "parcelaciones": [
@@ -156887,6 +157181,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de las provincias."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de las comarcas."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title2",
+      "art-7",
+      "Artículo 7. Consorcios o Patronatos de Turismo."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-69",
+      "Artículo 69. Red de Oficinas de Turismo de Castilla y L"
     ]
   ],
   "patologica": [
@@ -156967,6 +157285,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido de la historia clínica."
     ]
   ],
   "papiloma": [
@@ -161497,6 +161827,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-11",
+      "Artículo 11. Características fotométricas de los pavime"
     ]
   ],
   "parece": [
@@ -165057,6 +165393,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-14",
       "Artículo 14. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-16",
+      "Artículo 16. Las Administraciones públicas, la responsa"
     ]
   ],
   "pae": [
@@ -166259,6 +166601,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-33",
       "Artículo 33. Infracciones de particulares."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-57",
+      "Artículo 57. Nombramiento e incompatibilidades."
     ]
   ],
   "paperia": [
@@ -166637,6 +166985,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-37",
       "Artículo 37. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "pastar": [
@@ -167657,6 +168011,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "pasaia": [
@@ -168787,6 +169147,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "patogeno": [
@@ -169901,6 +170267,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "paramagnetica": [
@@ -170001,6 +170385,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-27",
       "Artículo 27. Horarios de apertura y servicios de guardi"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-38",
+      "Artículo 38. Información relativa al sistema sanitario "
     ]
   ],
   "pancartas": [
@@ -171209,6 +171599,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-87",
       "Artículo 87. Red de corredores verdes (B)."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "padecerla": [
@@ -171289,6 +171685,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-78",
       "Artículo 78. Derecho a la atención efectiva."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title2",
+      "art-19",
+      "Artículo 19. Prestaciones esenciales."
     ]
   ],
   "parcelarias": [
@@ -173591,6 +173993,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-54",
       "Artículo 54. Acciones sobre sectores."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades turísticas complementarias y c"
     ]
   ],
   "palacete": [
@@ -173823,6 +174231,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "pagarle": [
@@ -174309,6 +174723,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos con libertad de horario."
     ]
   ],
   "panaderia": [
@@ -175337,6 +175757,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-48",
       "Artículo 48. Definición de las unidades (B)."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-17",
+      "Artículo 17. Suelo rústico protegido."
     ]
   ],
   "patrocino": [
@@ -176061,6 +176487,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-120",
       "Artículo 120. Objeto y actividades."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-135",
+      "Artículo 135. Objeto y ámbito."
     ]
   ],
   "pandeo": [
@@ -177029,6 +177461,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-18",
       "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title1",
+      "art-2",
+      "Artículo 2. Cursos y masas de agua."
     ]
   ],
   "pay": [
@@ -177789,6 +178227,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-32",
       "Artículo 32. Ayudas en el ámbito de la vivienda."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-23",
+      "Artículo 23. Acceso a las actuaciones protegidas en mat"
     ]
   ],
   "patogenica": [
@@ -179737,6 +180181,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "pastoriza": [
@@ -181165,6 +181615,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-7",
       "Artículo 7. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección."
     ]
   ],
   "pactan": [
@@ -181287,6 +181743,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
     ]
   ],
   "parvovirosis": [
@@ -181465,6 +181927,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "parafarmacia": [
@@ -182033,6 +182507,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "papila": [
@@ -182157,6 +182637,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito aplicación."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-7",
+      "Artículo 7. Acreditación de la situación de violencia."
     ]
   ],
   "pag": [
@@ -182249,6 +182735,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "paraolimpico": [

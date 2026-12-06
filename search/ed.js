@@ -3097,6 +3097,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-7",
       "Artículo 7. Procedimiento de concurso."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-105",
+      "Artículo 105. Consultas previas a las administraciones "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-107",
+      "Artículo 107. Información pública, informes sectoriales"
     ]
   ],
   "editar": [
@@ -3285,6 +3297,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-61",
       "Artículo 61. Funciones de la Escuela Riojana del Deport"
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "educacion": [
@@ -20023,6 +20041,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "educador": [
@@ -20747,6 +20771,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración general de"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title6",
+      "art-52",
+      "Artículo 52. Principios de actuación de los profesional"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-23",
+      "Artículo 23. La participación de las familias en el pro"
     ]
   ],
   "ede": [
@@ -21823,6 +21859,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-86",
       "Artículo 86. Igualdad de género en la publicidad."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-51",
+      "Artículo 51. Imagen de las mujeres en la publicidad."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-6",
+      "Artículo 6. De la publicación del BORM."
     ]
   ],
   "edim": [
@@ -24615,6 +24663,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-54",
+      "Artículo 54. Finalidad."
     ]
   ],
   "educarlo": [
@@ -25289,6 +25343,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración general de"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-133",
+      "Artículo 133. Cooperación con las corporaciones locales"
     ]
   ],
   "edic": [
@@ -25795,6 +25855,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-91",
       "Artículo 91. Medidas de medio abierto."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-75",
+      "Artículo 75. Servicio de acogimiento familiar."
     ]
   ],
   "edulcorado": [
@@ -26369,6 +26435,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-121",
       "Artículo 121. Normas básicas de la promoción."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-141",
+      "Artículo 141. Garantías especiales."
     ]
   ],
   "edificara": [

@@ -673,6 +673,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-19",
       "Artículo 19. Contratación pública."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-62",
+      "Artículo 62. Deberes de diligencia, lealtad y secreto."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones del mediador o la mediadora."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title8",
+      "art-74",
+      "Artículo 74. Lealtad y veracidad en la aportación de lo"
     ]
   ],
   "lecho": [
@@ -1047,6 +1071,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "les": [
@@ -14481,6 +14511,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-60",
       "Artículo 60. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-52",
+      "Artículo 52. Acta de la asamblea."
     ]
   ],
   "lenguaje": [
@@ -15889,6 +15925,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-29",
       "Artículo 29. Adopción de medidas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-136",
+      "Artículo 136. Integración de los aspectos formales y no"
     ]
   ],
   "lectiva": [
@@ -16299,6 +16341,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación de la Ley 6/2011, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras medidas de apoyo profesional."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-133",
+      "Artículo 133. Cooperación con las corporaciones locales"
     ]
   ],
   "legitimada": [
@@ -20855,6 +20909,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-58",
       "Artículo 58. Determinación de los sujetos responsables "
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-5",
+      "Artículo 5. Prerrogativas, competencias y potestades de"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-31",
+      "Artículo 31. Derecho a la confidencialidad de la inform"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de protección."
     ]
   ],
   "legitimacion": [
@@ -27971,6 +28043,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-31",
       "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen jurídico de sus actos."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title3",
+      "art-18",
+      "Artículo 18. Régimen jurídico de sus actos."
     ]
   ],
   "legados": [
@@ -33309,6 +33393,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-34",
       "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-20",
+      "Artículo 20. Finalidades."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-70",
+      "Artículo 70. Presentación de la declaración responsable"
     ]
   ],
   "leve": [
@@ -35475,6 +35571,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-23",
       "Artículo 23. Obligaciones documentales y contables."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-94",
+      "Artículo 94. Documentación social."
     ]
   ],
   "lege": [
@@ -35767,6 +35869,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-39",
       "Artículo 39. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-47",
+      "Artículo 47. Inmovilización y comiso de productos."
     ]
   ],
   "levantarse": [
@@ -37575,6 +37683,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-52",
+      "Artículo 52. Publicidad discriminatoria."
     ]
   ],
   "leyendas": [
@@ -39809,6 +39923,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-20",
       "Artículo 20. Infrautilización del suelo agrario."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-42",
+      "Artículo 42. Ejercicio de la actividad de inspección."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
     ]
   ],
   "letrada": [
@@ -44909,6 +45035,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-54",
+      "Artículo 54. Impugnación de acuerdos de la asamblea gen"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-64",
+      "Artículo 64. Acción social e individual de responsabili"
     ]
   ],
   "legitime": [
@@ -46637,6 +46775,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-29",
       "Artículo 29. Adopción de medidas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-103",
+      "Artículo 103. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-138",
+      "Artículo 138. Finalidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-142",
+      "Artículo 142. Servicio de comedor escolar."
     ]
   ],
   "lesionan": [
@@ -48631,6 +48787,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-121",
       "Artículo 121. Medida provisional de suspensión y cese d"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-48",
+      "Artículo 48. Intervención cautelar de medios materiales"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-50",
+      "Artículo 50. Intervención de medios materiales."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-51",
+      "Artículo 51. Inmovilización de productos."
     ]
   ],
   "legatarios": [
@@ -49131,6 +49305,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-54",
       "Artículo 54. Creación del artículo 19 quinquies de la L"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-137",
+      "Artículo 137. Disposiciones específicas sobre los socio"
     ]
   ],
   "leasing": [
@@ -49999,6 +50179,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-23",
       "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title4",
+      "art-40",
+      "Artículo 40. Formación del personal de investigación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-29",
+      "Artículo 29. La colaboración de las familias."
     ]
   ],
   "lechos": [
@@ -52427,6 +52619,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-105",
       "Artículo 105. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones del mediador o la mediadora."
     ]
   ],
   "lento": [
@@ -53051,6 +53249,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Daños en viviendas."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-9",
+      "Artículo 9. Reparación por daños materiales."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-10",
+      "Artículo 10. Daños en las viviendas."
     ]
   ],
   "legitiman": [
@@ -53215,6 +53431,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title11",
+      "art-80",
+      "Artículo 80. Infracciones."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "lesbianas": [
@@ -56127,6 +56355,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Publicidad de las limitaciones de acceso en"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-58",
+      "Artículo 58. Definición y tratamiento de la historia cl"
     ]
   ],
   "lenguajes": [
@@ -56781,6 +57015,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-56",
       "Artículo 56. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-63",
+      "Artículo 63. Responsabilidad de los miembros del órgano"
     ]
   ],
   "lecciones": [
@@ -56965,6 +57205,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-100",
       "Artículo 100. Concurrencia de la normativa de actividad"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-18",
+      "Artículo 18. Distribución competencial."
     ]
   ],
   "legalizado": [
@@ -57141,6 +57387,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-25",
       "Artículo 25. Comercio de bienes muebles."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-139",
+      "Artículo 139. Construcciones por fases o promociones."
     ]
   ],
   "lex": [
@@ -57817,6 +58069,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-58",
       "Artículo 58. De la secretaría del Consejo."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-42",
+      "Artículo 42. Ejercicio de la actividad de inspección."
     ]
   ],
   "leader": [
@@ -58343,6 +58601,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-23",
       "Artículo 23. Autorización de usos provisionales."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-46",
+      "Artículo 46. Cierre de instalaciones, establecimientos,"
     ]
   ],
   "leyendo": [
@@ -58437,6 +58701,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. De la propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
     ]
   ],
   "lena": [
@@ -58607,6 +58877,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "ley38": [
@@ -58919,6 +59195,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-10",
       "Artículo 10. Inscripciones registrales y declaraciones "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-141",
+      "Artículo 141. Cese de actividades no legalizables."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-43",
+      "Artículo 43. Procedimiento previo de adecuación a la le"
     ]
   ],
   "legalizables": [
@@ -59137,6 +59425,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. Modificaciones en la Ley 10/1990, de 23 de"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-141",
+      "Artículo 141. Cese de actividades no legalizables."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-142",
+      "Artículo 142. Competencia para ordenar el cese de activ"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-43",
+      "Artículo 43. Procedimiento previo de adecuación a la le"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones y sus clases."
     ]
   ],
   "legalizarse": [
@@ -59663,6 +59975,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-49",
       "Artículo 49. Modificación del artículo 70 de la Ley 18/"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-43",
+      "Artículo 43. Procedimiento previo de adecuación a la le"
     ]
   ],
   "lejona": [
@@ -59697,6 +60015,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-109",
       "Artículo 109. Clausura de actividades."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-143",
+      "Artículo 143. Suspensión de actividades y otras medidas"
     ]
   ],
   "lerida": [
@@ -59903,6 +60227,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-51",
       "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
     ]
   ],
   "letristas": [
@@ -60437,6 +60767,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
     ]
   ],
   "lema": [
@@ -65025,6 +65361,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-28",
       "Artículo 28. Extremadura como marca turística."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "lesionada": [
@@ -65371,6 +65713,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-11",
       "Artículo 11. Educación Primaria."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-49",
+      "Artículo 49. Áreas."
     ]
   ],
   "legion": [
@@ -65667,6 +66015,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-70",
+      "Artículo 70. Señalización turística."
     ]
   ],
   "leoneses": [
@@ -65837,6 +66191,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-21",
       "Artículo 21. Acceso a la cultura y al patrimonio cultur"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-52",
+      "Artículo 52. Desarrollo turístico sostenible."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-14",
+      "Artículo 14. Investigación biosanitaria y biotecnológic"
     ]
   ],
   "leonesa": [
@@ -66081,6 +66447,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "leonor": [
@@ -68483,6 +68855,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title2",
+      "art-9",
+      "Artículo 9. Comunidades Castellanas y Leonesas en el ex"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas de promoción turística."
     ]
   ],
   "lease": [
@@ -68789,6 +69173,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones higiénico-sanitarias."
+    ]
+  ],
+  "lexico": [
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-87",
+      "Artículo 87. Nivel básico."
     ]
   ]
 };

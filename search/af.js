@@ -18817,6 +18817,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-42",
       "Artículo 42. Derechos de información y colaboración de "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-13",
+      "Artículo 13. Escritura de constitución."
     ]
   ],
   "afronta": [
@@ -21323,6 +21329,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-10",
       "Artículo 10. Deberes del mediador familiar."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
     ]
   ],
   "afloren": [
@@ -24013,6 +24025,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-65",
       "Artículo 65. Acampada Provisional para eventos."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
     ]
   ],
   "afirmada": [
@@ -25137,6 +25161,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-85",
       "Artículo 85. Escrutinio provisional."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-31",
+      "Artículo 31. Quórum de adopción de acuerdos."
     ]
   ],
   "aforo": [
@@ -27301,6 +27331,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-83",
       "Artículo 83. Modificación del artículo 24 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-37",
+      "Artículo 37. Actuaciones de defensa de las carreteras."
     ]
   ],
   "afecciones": [
@@ -28277,6 +28325,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Derecho de la ciudadanía."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-5",
+      "Artículo 5. Planificación de las políticas de salud."
     ]
   ],
   "afectaren": [
@@ -30301,6 +30355,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Sobre auditorios y teatros donde se realiza"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-47",
+      "Artículo 47. Finalidad."
     ]
   ],
   "afinidades": [
@@ -33363,6 +33423,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-74",
       "Artículo 74. Derechos de las personas menores de edad c"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-37",
+      "Artículo 37. Criterios generales para la aplicación de "
     ]
   ],
   "afrontando": [
@@ -34673,6 +34739,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-34",
       "Artículo 34. Modificación del artículo 14 del texto úni"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title4",
+      "art-39",
+      "Artículo 39. Entidades juveniles."
     ]
   ],
   "afeitado": [

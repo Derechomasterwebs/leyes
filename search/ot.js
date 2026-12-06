@@ -4591,6 +4591,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-23",
       "Artículo 23. Procedimiento de actuación."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-5",
+      "Artículo 5. Instituciones y administraciones públicas e"
     ]
   ],
   "otorgados": [
@@ -11829,6 +11835,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-22",
       "Artículo 22. Régimen de ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-55",
+      "Artículo 55. Formalización y registro de las voluntades"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentos públicos y privados."
     ]
   ],
   "otorgandole": [
@@ -12889,6 +12907,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-25",
       "Artículo 25. Consejeros elegidos por las corporaciones "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-13",
+      "Artículo 13. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-119-bis",
+      "Artículo 119 bis. Disolución, liquidación y extinción s"
     ]
   ],
   "otorgaran": [
@@ -15907,6 +15937,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10. Participación de empresas, cámaras de come"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-7",
+      "Artículo 7. Acreditación de la situación de violencia."
     ]
   ],
   "otorgaren": [
@@ -16199,6 +16235,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-31",
+      "Artículo 31. Solicitud de autorización ambiental integr"
     ]
   ],
   "otorgandose": [
@@ -16643,6 +16685,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-135",
       "Artículo 135. Actos de disposición de bienes."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-20",
+      "Artículo 20. Otorgamiento del consentimiento por repres"
     ]
   ],
   "otorgarsele": [
@@ -17051,6 +17099,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-4",
       "Artículo 4. Constitución de la comunidad de gestión del"
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-23",
+      "Artículo 23. Acceso a las actuaciones protegidas en mat"
     ]
   ],
   "otorgaba": [
@@ -17467,6 +17521,28 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-36",
       "Artículo 36. Instrumentos para la innovación y el I+D+i"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-29",
+      "Artículo 29. Las fundaciones y otras organizaciones de "
+    ]
+  ],
+  "otero": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "otri": [
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

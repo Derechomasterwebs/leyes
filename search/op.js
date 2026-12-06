@@ -14135,6 +14135,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones de los titulares de los estab"
     ]
   ],
   "opciones": [
@@ -16193,6 +16199,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-41",
       "Artículo 41. Derechos básicos."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title3",
+      "art-11",
+      "Artículo 11. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-56",
+      "Artículo 56. Materias y ámbitos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-63",
+      "Artículo 63. Materias."
     ]
   ],
   "oportuna": [
@@ -19395,6 +19419,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-39",
       "Artículo 39. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-37",
+      "Artículo 37. Criterios generales para la aplicación de "
     ]
   ],
   "optar": [
@@ -22985,6 +23015,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-59",
       "Artículo 59. Censo electoral de las cámaras."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-101",
+      "Artículo 101. La escolarización en centros públicos y p"
     ]
   ],
   "opte": [
@@ -32279,6 +32315,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "optarse": [
@@ -33117,6 +33159,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title4",
+      "art-34",
+      "Artículo 34. Deberes de documentación."
     ]
   ],
   "operarse": [
@@ -33675,6 +33723,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-38",
       "Artículo 38. Archivos centrales."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-22",
+      "Artículo 22. Cotos Privados de Caza."
     ]
   ],
   "oponer": [
@@ -34067,6 +34121,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-64",
+      "Artículo 64. Derechos de acceso a la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-29",
+      "Artículo 29. Acceso por el paciente."
     ]
   ],
   "oportunamente": [
@@ -35731,6 +35797,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "opalo": [
@@ -38583,6 +38655,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad de miembros del consejo re"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-64",
+      "Artículo 64. Acción social e individual de responsabili"
     ]
   ],
   "optimizar": [
@@ -44457,6 +44535,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-23",
       "Artículo 23. Control del impacto de los desarrollos urb"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-78",
+      "Artículo 78. Servicio de adopción."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-65",
+      "Artículo 65. Explotación comercial de los resultados."
     ]
   ],
   "opusieron": [
@@ -44585,6 +44681,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-67",
       "Artículo 67. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-63",
+      "Artículo 63. Responsabilidad de los miembros del órgano"
     ]
   ],
   "optasen": [
@@ -44829,6 +44931,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-18",
       "Artículo 18. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-10",
+      "Artículo 10. Personalidad jurídica."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-19",
+      "Artículo 19. Eficacia."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-56",
+      "Artículo 56. Competencia de gestión y poder de represen"
     ]
   ],
   "opusiera": [
@@ -45047,6 +45167,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-98",
       "Artículo 98. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-106",
+      "Artículo 106. Derecho de oposición de los acreedores."
     ]
   ],
   "opuesto": [
@@ -45577,6 +45703,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-24",
       "Artículo 24. Resolución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-19",
+      "Artículo 19. Eficacia."
     ]
   ],
   "opuestas": [
@@ -46931,6 +47063,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-32",
       "Artículo 32. El bachillerato."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-57",
+      "Artículo 57. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-64",
+      "Artículo 64. Respuesta a la diversidad."
     ]
   ],
   "optativos": [
@@ -47879,6 +48023,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-36",
       "Artículo 36. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-9",
+      "Artículo 9. Secciones."
     ]
   ],
   "oponente": [
@@ -48363,6 +48513,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-51",
       "Artículo 51. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-57",
+      "Artículo 57. Nombramiento e incompatibilidades."
     ]
   ],
   "opi": [
@@ -49427,6 +49583,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "optimistas": [
@@ -50453,6 +50615,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-10",
       "Artículo 10. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
     ]
   ],
   "operatorias": [
@@ -51091,6 +51259,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "opcionalidad": [
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-57",
+      "Artículo 57. Respuesta a la diversidad."
     ]
   ]
 };

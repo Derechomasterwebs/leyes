@@ -2859,6 +2859,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-11",
       "Artículo 11. Intrusismo y otras actuaciones profesional"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-35",
+      "Artículo 35. Excepciones al derecho a la confidencialid"
     ]
   ],
   "vulneracion": [
@@ -7817,6 +7823,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-35",
       "Artículo 35. El Gobierno de La Rioja."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-67",
+      "Artículo 67. Procedimiento para la adopción de acuerdos"
     ]
   ],
   "vulnerabilidad": [
@@ -9683,6 +9695,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-64",
       "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title7",
+      "art-20",
+      "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación de las infracciones."
     ]
   ],
   "vuelvan": [
@@ -12663,6 +12687,14 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "vulneradores": [
+    [
+      "BOE-A-2010-20074",
+      "title4",
+      "art-20",
+      "Artículo 20. Corrección de deficiencias y medidas provi"
     ]
   ]
 };

@@ -625,6 +625,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y principios."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-34",
+      "Artículo 34. Fines y contenido de los planes."
     ]
   ],
   "globales": [
@@ -4475,6 +4493,14 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "globalizadora": [
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-49",
+      "Artículo 49. Áreas."
     ]
   ]
 };

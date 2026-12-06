@@ -19813,6 +19813,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-15",
       "Artículo 15. Acciones formativas."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-49",
+      "Artículo 49. Contribuciones especiales."
     ]
   ],
   "autonomo": [
@@ -36575,6 +36581,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Transmisión de datos, interoperabilidad, c"
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-7",
+      "Artículo 7. Validez de los medios telemáticos, ventanil"
     ]
   ],
   "aulas": [
@@ -37255,6 +37267,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Reservas en el entorno urbano, espacios púb"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-87",
+      "Artículo 87. Nivel básico."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-95",
+      "Artículo 95. Centros docentes."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-96",
+      "Artículo 96. Zonas de educación de personas adultas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-124",
+      "Artículo 124. Modalidades de respuesta específica."
     ]
   ],
   "audiovisuales": [
@@ -38777,6 +38813,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-8",
       "Artículo 8. Protección y reconocimiento."
+    ],
+    [
+      "BOE-A-2010-20015",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-21",
+      "Artículo 21. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-36",
+      "Artículo 36. La educación en valores."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-46",
+      "Artículo 46. Orientaciones metodológicas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-50",
+      "Artículo 50. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-142",
+      "Artículo 142. Servicio de comedor escolar."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-153",
+      "Artículo 153. Principios y objetivos de la formación pe"
     ]
   ],
   "automaticas": [
@@ -39325,6 +39403,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-41",
+      "Artículo 41. Modalidades."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
     ]
   ],
   "auxiliar": [
@@ -40859,6 +40949,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Programa de control del absentismo laboral."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-31",
+      "Artículo 31. Derechos de las empleadas públicas de las "
     ]
   ],
   "ausentarse": [
@@ -45157,6 +45253,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Adecuación de procedimientos."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-25",
+      "Artículo 25. La Administración pública prestadora de se"
     ]
   ],
   "auditadas": [
@@ -47979,6 +48081,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Control de asistencia y rendimientos."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-38",
+      "Artículo 38. Otras limitaciones."
     ]
   ],
   "autobuses": [
@@ -52457,6 +52565,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-4",
       "Artículo 4. Creación de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-76",
+      "Artículo 76. Obligación de aportación al capital social"
     ]
   ],
   "auditados": [
@@ -55255,6 +55369,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligación de información y control."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-96",
+      "Artículo 96. Auditoría de cuentas."
     ]
   ],
   "automoviles": [
@@ -56855,6 +56975,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-75",
       "Artículo 75. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-75",
+      "Artículo 75. Modificación del capital social."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "auditores": [
@@ -61517,6 +61649,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-12",
+      "Artículo 12. Daños en vehículos."
     ]
   ],
   "audio": [
@@ -63775,6 +63913,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2010-15028",
+      "title1",
+      "art-4",
+      "Artículo 4. Función docente."
     ]
   ],
   "autorizarla": [
@@ -63971,6 +64115,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-63",
+      "Artículo 63. Granjas cinegéticas."
     ]
   ],
   "autenticada": [
@@ -64231,6 +64381,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-16",
       "Artículo 16. Aceptación y renuncia de los miembros del "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-76",
+      "Artículo 76. Obligación de aportación al capital social"
     ]
   ],
   "autorizase": [
@@ -64359,6 +64515,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-45",
+      "Artículo 45. Medidas preventivas."
     ]
   ],
   "autorizaran": [
@@ -66773,6 +66935,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-55",
       "Artículo 55. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-13",
+      "Artículo 13. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-17",
+      "Artículo 17. Características, estructura y objeto."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-18",
+      "Artículo 18. Distribución competencial."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-51",
+      "Artículo 51. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-6",
+      "Artículo 6. Verificación de la responsabilidad social."
     ]
   ],
   "autocar": [
@@ -68765,6 +68957,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "autorizare": [
@@ -69333,6 +69531,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de conducta."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las campañas institucionales."
     ]
   ],
   "autoctona": [
@@ -70879,6 +71083,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Zonas de adiestramiento de perros de caza "
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title7",
+      "art-43",
+      "Artículo 43. Permisos de pesca en cotos."
     ]
   ],
   "auditada": [
@@ -72479,6 +72689,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Evaluación de la calidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-170",
+      "Artículo 170. Evaluación de los centros docentes."
     ]
   ],
   "autosuficiencia": [
@@ -73507,6 +73723,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-24",
       "Artículo 24. Garantía de información."
+    ],
+    [
+      "BOE-A-2011-2908",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para el establecimiento de las co"
     ]
   ],
   "auditora": [
@@ -76099,6 +76321,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-16",
       "Artículo 16. Adición del título III bis al texto refund"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "aumentarse": [
@@ -77807,6 +78035,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-66-bis",
       "Artículo 66 bis. Áreas de autocaravanas."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-38",
+      "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades turísticas complementarias y c"
     ]
   ],
   "autoliquidadas": [
@@ -79329,6 +79569,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-91",
       "Artículo 91. Procedimiento aplicable a las visitas de i"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-30",
+      "Artículo 30. Prohibición del derecho de baja voluntaria"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-42",
+      "Artículo 42. Concepto."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-54",
+      "Artículo 54. Impugnación de acuerdos de la asamblea gen"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-68",
+      "Artículo 68. Impugnación de acuerdos del Consejo rector"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-97",
+      "Artículo 97. Requisitos y modalidades de la modificació"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión promotora."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-13",
+      "Artículo 13. Asamblea de aprobación provisional de los "
     ]
   ],
   "autoproductores": [
@@ -79531,6 +79819,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-41",
       "Artículo 41. Cambio de ubicación, tipos y limitaciones."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title4",
+      "art-42",
+      "Artículo 42. Registro único de personas usuarias."
     ]
   ],
   "auditable": [
@@ -79575,6 +79869,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-46",
       "Artículo 46. Garantías del sistema de voto electrónico."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-5",
+      "Artículo 5. Evaluación de la responsabilidad social."
     ]
   ],
   "autogenerada": [
@@ -80379,6 +80679,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos y libertades."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantía de autenticidad."
     ]
   ],
   "austria": [
@@ -81477,6 +81783,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-26",
+      "Artículo 26. Pisos tutelados."
     ]
   ],
   "autoproteccion": [
@@ -82681,6 +82993,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-25",
       "Artículo 25. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-7",
+      "Artículo 7. Prevención de las enfermedades y de las def"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-153",
+      "Artículo 153. Principios y objetivos de la formación pe"
     ]
   ],
   "autoaprendizaje": [
@@ -82791,6 +83115,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-57",
       "Artículo 57. Funciones del Consejo Escolar de Euskadi."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-93",
+      "Artículo 93. Principios generales y organizativos."
     ]
   ],
   "automatizado": [
@@ -83459,6 +83789,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2010-19959",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos del registro y confidencialidad."
     ]
   ],
   "autocontratacion": [
@@ -84245,6 +84581,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Tratamiento de la información en los medio"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-39",
+      "Artículo 39. Actuaciones de intervención en relación a "
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Convenios de autorregulación."
     ]
   ],
   "autoctonos": [
@@ -84715,6 +85069,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-37",
       "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-53",
+      "Artículo 53. Del fomento de la actividad comercial."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "automocion": [
@@ -86251,6 +86617,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-92",
+      "Artículo 92. Moción de censura."
     ]
   ],
   "autoliquidado": [
@@ -86613,6 +86985,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-72",
       "Artículo 72. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "autoliquidando": [
@@ -87455,6 +87833,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-88",
       "Artículo 88. Funciones de la Comisión de Gobiernos Loca"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title4",
+      "art-34",
+      "Artículo 34. Organización integrada del sistema."
     ]
   ],
   "autocontroles": [
@@ -87679,6 +88063,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificación del título IV del texto refun"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-17",
+      "Artículo 17. Control analítico en laboratorios."
     ]
   ],
   "autenticado": [
@@ -88831,6 +89221,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-69",
       "Artículo 69. Responsabilidad por daños producidos por e"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos del Plan de Carreteras."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-31",
+      "Artículo 31. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-13",
+      "Artículo 13. Vías públicas."
     ]
   ],
   "autopromocion": [
@@ -89341,6 +89773,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title13",
       "art-40",
       "Artículo 40. Comisión de Adquisición e Inventario de Ve"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "autoctono": [
@@ -89973,6 +90411,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de carretera y clasificación técni"
     ]
   ],
   "autopista": [
@@ -90107,6 +90551,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de carretera y clasificación técni"
     ]
   ],
   "audiciones": [
@@ -90665,6 +91115,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-46",
       "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-143",
+      "Artículo 143. Residencias escolares públicas."
     ]
   ],
   "autoocupacion": [
@@ -92159,6 +92615,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-17",
+      "Artículo 17. Suelo rústico protegido."
     ]
   ],
   "autentificacion": [
@@ -92233,6 +92695,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-19",
       "Artículo 19. Ejercicio del voto."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-7",
+      "Artículo 7. Validez de los medios telemáticos, ventanil"
     ]
   ],
   "auditivos": [
@@ -93923,6 +94391,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso al BORM."
     ]
   ],
   "autocaravana": [
@@ -95043,6 +95517,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-29",
       "Artículo 29. Responsables."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-49",
+      "Artículo 49. Prevención de la discriminación por razón "
     ]
   ],
   "autosostenida": [
@@ -95157,6 +95637,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-129",
       "Artículo 129. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-152",
+      "Artículo 152. Objeto y normas aplicables."
     ]
   ],
   "autorreactivas": [
@@ -95619,6 +96105,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-84",
       "Artículo 84. Modificación del Decreto ley 1/2009."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "autodesplegables": [
@@ -97523,6 +98015,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-71",
       "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-9",
+      "Artículo 9. Encomienda de gestión u otras fórmulas de c"
     ]
   ],
   "autentificados": [
@@ -99059,6 +99557,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-162",
       "Artículo 162. Principios que rigen en la ejecución de l"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title5",
+      "art-86",
+      "Artículo 86. Actuación administrativa."
     ]
   ],
   "autofinanciados": [
@@ -100345,6 +100849,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ]
+  ],
+  "auxiliarles": [
+    [
+      "BOE-A-2011-399",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración de la Com"
+    ]
+  ],
+  "autoestablecidos": [
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-6",
+      "Artículo 6. Verificación de la responsabilidad social."
     ]
   ]
 };

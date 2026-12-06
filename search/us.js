@@ -2321,6 +2321,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-14",
       "Artículo 14. Obligaciones de las personas usuarias."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-8",
+      "Artículo 8. Calificación de la actividad comercial."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes de los turistas."
     ]
   ],
   "uso": [
@@ -12883,6 +12895,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-50",
       "Artículo 50. La identificación de los productos agrario"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-134",
+      "Artículo 134. Régimen económico."
     ]
   ],
   "usura": [
@@ -14193,6 +14211,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-23",
       "Artículo 23. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos lingüísticos."
     ]
   ],
   "usateguia": [
@@ -14563,6 +14587,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-112",
       "Artículo 112. Aseguramiento."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-36",
+      "Artículo 36. Accesos."
     ]
   ],
   "usufructuarias": [

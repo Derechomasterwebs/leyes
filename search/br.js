@@ -6905,6 +6905,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-9",
       "Artículo 9. Características, límites y actualización de"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-37",
+      "Artículo 37. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-52",
+      "Artículo 52. Contenido del documento de consentimiento "
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido del documento de consentimiento "
     ]
   ],
   "brillo": [
@@ -6937,6 +6955,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "brechas": [
@@ -8893,6 +8929,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-40",
       "Artículo 40. Notificación de enfermedades y procesos pa"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-17",
+      "Artículo 17. Control analítico en laboratorios."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-23",
+      "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
     ]
   ],
   "bromo": [
@@ -10159,6 +10213,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-54",
       "Artículo 54. Informes y actas de inspección."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-6",
+      "Artículo 6. Verificación de la responsabilidad social."
     ]
   ],
   "brp": [

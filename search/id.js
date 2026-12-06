@@ -15195,6 +15195,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo de Seguridad Pública de Euskadi."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la libertad de pensamiento, conc"
     ]
   ],
   "identificarse": [
@@ -23977,6 +23989,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-38",
       "Artículo 38. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title6",
+      "art-61",
+      "Artículo 61. De los centros del sistema de servicios so"
     ]
   ],
   "idiomas": [
@@ -25229,6 +25247,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-65",
+      "Artículo 65. Explotación comercial de los resultados."
     ]
   ],
   "identidades": [
@@ -26193,6 +26217,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-89",
       "Artículo 89. La señalización como medida de difusión de"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-102",
+      "Artículo 102. Proyecto de fusión."
     ]
   ],
   "identificador": [
@@ -31699,6 +31735,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Previsión."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-120",
+      "Artículo 120. Principios de equidad."
     ]
   ],
   "identification": [
@@ -32239,6 +32281,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios informadores."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la libertad ideológica, religios"
     ]
   ],
   "ideologia": [
@@ -33015,6 +33063,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos generales en el ámbito de la asist"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-34",
+      "Artículo 34. Confidencialidad de otros datos especialme"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-7",
+      "Artículo 7. Confidencialidad de otros datos especialmen"
     ]
   ],
   "identificarlas": [
@@ -34981,6 +35059,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-8",
       "Artículo 8. Índice de documentación de entrega precepti"
+    ]
+  ],
+  "iderm": [
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-5",
+      "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
     ]
   ]
 };

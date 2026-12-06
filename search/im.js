@@ -9477,6 +9477,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas sancionadoras en materia de industri"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "importe": [
@@ -18103,6 +18109,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
     ]
   ],
   "impuesta": [
@@ -33747,6 +33759,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-52",
       "Artículo 52. Observatorio sobre Drogas y adicción a las"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-39",
+      "Artículo 39. Derecho a conocer el nivel de calidad de l"
     ]
   ],
   "implementadas": [
@@ -33935,6 +33953,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-22",
       "Artículo 22. De las instancias encargadas del seguimien"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title9",
+      "art-92",
+      "Artículo 92. Requisitos de las entidades."
     ]
   ],
   "implemente": [
@@ -38159,6 +38183,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-14",
       "Artículo 14. Formación en el ámbito judicial."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos de los mediadores."
     ]
   ],
   "impartirse": [
@@ -42671,6 +42701,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-61",
       "Artículo 61. Disposición general."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-34",
+      "Artículo 34. Escala de agentes facultativos medioambien"
     ]
   ],
   "implican": [
@@ -44605,6 +44641,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-95",
       "Artículo 95. Formación de profesionales e investigación"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-10",
+      "Artículo 10. Elaboración."
     ]
   ],
   "impulsado": [
@@ -51427,6 +51469,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-105",
       "Artículo 105. Actas de inspección y de infracción."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-68",
+      "Artículo 68. Tutela."
     ]
   ],
   "imposibilite": [
@@ -52185,6 +52233,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title11",
       "art-106-bis",
       "Artículo 106 bis. Infracciones leves en materia aliment"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-57",
+      "Artículo 57. Nombramiento e incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-125",
+      "Artículo 125. Suspensión y excedencia."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-38",
+      "Artículo 38. Funciones del Vicepresidente de la mancomu"
     ]
   ],
   "impugnarla": [
@@ -60651,6 +60717,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-180",
       "Artículo 180. Revisión administrativa especial con fórm"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-53",
+      "Artículo 53. Asambleas generales de Delegados y Delegad"
     ]
   ],
   "imparcialidad": [
@@ -62163,6 +62235,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-62",
       "Artículo 62. Funciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-119",
+      "Artículo 119. Extinción."
     ]
   ],
   "imponerse": [
@@ -65985,6 +66063,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-77",
       "Artículo 77. Escuela Aragonesa del Deporte."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title3",
+      "art-9",
+      "Artículo 9. Educación infantil, educación básica y otra"
     ]
   ],
   "impute": [
@@ -66491,6 +66575,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-26",
       "Artículo 26. Órganos competentes."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title7",
+      "art-21",
+      "Artículo 21. Responsabilidad por infracciones."
     ]
   ],
   "imparta": [
@@ -67381,6 +67471,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho a la enseñanza y a la igualdad de o"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-35",
+      "Artículo 35. Las competencias básicas."
     ]
   ],
   "impulsara": [
@@ -71795,6 +71891,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-28",
       "Artículo 28. Participación en redes de cooperación terr"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-22",
+      "Artículo 22. Estructura y contenido."
     ]
   ],
   "impugnables": [
@@ -72415,6 +72517,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-84",
       "Artículo 84. Acuerdos del consejo social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-9",
+      "Artículo 9. Secciones."
     ]
   ],
   "imperativo": [
@@ -73149,6 +73257,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Desarrollo normativo."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-83",
+      "Artículo 83. Modalidades de financiación no integrantes"
     ]
   ],
   "implicito": [
@@ -74245,6 +74365,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-31",
       "Artículo 31. Servicio de mediación."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-2",
+      "Artículo 2. Función de servicio público."
     ]
   ],
   "implicacion": [
@@ -78575,6 +78701,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-38",
       "Artículo 38. Imputación de gastos de ejercicios anterio"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-118",
+      "Artículo 118. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-160",
+      "Artículo 160. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-80",
+      "Artículo 80. Personas responsables."
     ]
   ],
   "imposible": [
@@ -82971,6 +83115,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-45",
       "Artículo 45. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-164",
+      "Artículo 164. Procedimiento sancionador."
     ]
   ],
   "imputadas": [
@@ -83825,6 +83975,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-72",
       "Artículo 72. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-82",
+      "Artículo 82. Liquidación y reembolso de las participaci"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-89",
+      "Artículo 89. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-164",
+      "Artículo 164. Procedimiento sancionador."
     ]
   ],
   "imprescindibles": [
@@ -85759,6 +85933,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-77",
       "Artículo 77. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-89",
+      "Artículo 89. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-93",
+      "Artículo 93. Fondo de Reembolso."
     ]
   ],
   "imputados": [
@@ -87661,6 +87847,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-57",
       "Artículo 57. Aparcamientos reservados."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
     ]
   ],
   "impugnadas": [
@@ -88119,6 +88311,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-15",
       "Artículo 15. Bajas deportivas."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-39",
+      "Artículo 39. Contenido y publicidad de la resolución."
     ]
   ],
   "impugnaran": [
@@ -89243,6 +89441,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-95",
+      "Artículo 95. Contabilidad."
     ]
   ],
   "impuso": [
@@ -91065,6 +91269,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-50",
       "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices Sectoriales de Equipamiento Co"
     ]
   ],
   "impago": [
@@ -92281,6 +92491,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-11",
+      "Artículo 11. Garantía y custodia de los productos."
     ]
   ],
   "implicase": [
@@ -93197,6 +93413,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Principio de responsabilidad."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-48",
+      "Artículo 48. Infraestructuras científico-tecnológicas."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-43",
+      "Artículo 43. Derecho a la calidad y seguridad."
     ]
   ],
   "imponen": [
@@ -93985,6 +94213,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-47",
       "Artículo 47. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title4",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "impresa": [
@@ -94569,6 +94809,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-7",
       "Artículo 7. Medios electrónicos, informáticos y telemát"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la libertad de pensamiento, conc"
     ]
   ],
   "importaciones": [
@@ -96693,6 +96939,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-115",
       "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title4",
+      "art-35",
+      "Artículo 35. Retirada de alimentos y deberes de comunic"
     ]
   ],
   "importador": [
@@ -105705,6 +105957,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9. Carácter preferente y de urgencia de los pr"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones de otros departamentos."
     ]
   ],
   "implantadas": [
@@ -106355,6 +106613,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-51",
       "Artículo 51. Representantes de intereses colectivos."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-18",
+      "Artículo 18. Zonas de servidumbre acústica."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-39",
+      "Artículo 39. Zonas saturadas."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-24",
+      "Artículo 24. Universidad de Extremadura y otras institu"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-52",
+      "Artículo 52. Proyección nacional e internacional del Si"
     ]
   ],
   "implicitas": [
@@ -106537,6 +106825,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Alcance de la delegación."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title3",
+      "art-17",
+      "Artículo 17. Atribuciones de la Gerencia."
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-19",
+      "Artículo 19. Proyectos sectoriales de parcelación urban"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "imprevistas": [
@@ -107829,6 +108135,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-37",
       "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-42",
+      "Artículo 42. Ejercicio de la actividad de inspección."
     ]
   ],
   "imposibilitare": [
@@ -108405,6 +108717,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-15",
       "Artículo 15. Representatividad de las asociaciones prof"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-114",
+      "Artículo 114. Liquidación."
     ]
   ],
   "imputa": [
@@ -109619,6 +109937,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la «Universidad Internaci"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-76",
+      "Artículo 76. Centros integrados y centros de referencia"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-87",
+      "Artículo 87. Nivel básico."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-95",
+      "Artículo 95. Centros docentes."
     ]
   ],
   "implicado": [
@@ -111673,6 +112009,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-66",
       "Artículo 66. Liquidación y reembolso de las aportacione"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-82",
+      "Artículo 82. Liquidación y reembolso de las participaci"
     ]
   ],
   "impulsan": [
@@ -111843,6 +112185,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-74",
       "Artículo 74. Naturaleza del consejo social."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-28",
+      "Artículo 28. Los parques científico-tecnológicos."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-25",
+      "Artículo 25. La proyección exterior de la lengua occita"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-22",
+      "Artículo 22. Estructura y contenido."
     ]
   ],
   "imprescriptibles": [
@@ -113109,6 +113469,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-42",
       "Artículo 42. Deberes básicos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-129",
+      "Artículo 129. Concepto y caracteres."
     ]
   ],
   "imperiosas": [
@@ -113783,6 +114149,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-60",
+      "Artículo 60. Acciones cinegéticas que requieren autoriz"
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-3",
+      "Artículo 3. Principio in dubio pro apertura o favor lib"
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-8",
+      "Artículo 8. Registros y autorizaciones."
     ]
   ],
   "impidiendo": [
@@ -114553,6 +114937,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-61",
       "Artículo 61. Políticas de salud."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-73",
+      "Artículo 73. Servicio de intervención familiar especial"
     ]
   ],
   "impulsados": [
@@ -114891,6 +115281,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-149",
+      "Artículo 149. Los programas internacionales."
     ]
   ],
   "implanten": [
@@ -115349,6 +115751,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-96",
       "Artículo 96. Prevención de accidentes industriales grav"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
     ]
   ],
   "implicitos": [
@@ -115683,6 +116091,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-6",
+      "Artículo 6. Simplificación, legalidad y transparencia."
     ]
   ],
   "impulsadas": [
@@ -116129,6 +116549,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-28",
       "Artículo 28. Extremadura como marca turística."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-18",
+      "Artículo 18. Responsabilidad, diálogo y cooperación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-128",
+      "Artículo 128. Atención específica a la escuela rural."
     ]
   ],
   "imdg": [
@@ -116483,6 +116921,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-16",
+      "Artículo 16. Las Administraciones públicas, la responsa"
     ]
   ],
   "imperantes": [
@@ -117139,6 +117583,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-13",
       "Artículo 13. Formación de profesionales y del personal "
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-81",
+      "Artículo 81. Las enseñanzas elementales de música y dan"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-82",
+      "Artículo 82. Las enseñanzas profesionales de música y d"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-88",
+      "Artículo 88. Niveles intermedio y avanzado."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-89",
+      "Artículo 89. Otras enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-147",
+      "Artículo 147. Las secciones bilingües."
     ]
   ],
   "implementado": [
@@ -119525,6 +119999,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-22",
       "Artículo 22. Subsectores productivos."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-18",
+      "Artículo 18. Zonas de servidumbre acústica."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-24",
+      "Artículo 24. Universidad de Extremadura y otras institu"
     ]
   ],
   "impositora": [
@@ -119763,6 +120249,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-33",
       "Artículo 33. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-68",
+      "Artículo 68. Impugnación de acuerdos del Consejo rector"
     ]
   ],
   "imposibiliten": [
@@ -120215,6 +120707,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title12",
       "art-54",
       "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los sujetos de la parte fam"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones complementarias."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-22",
+      "Artículo 22. Ayudas en materia de empleo."
     ]
   ],
   "imprevistos": [
@@ -121253,6 +121763,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-78",
+      "Artículo 78. Concurso de infracciones."
     ]
   ],
   "impugnaren": [
@@ -121613,6 +122129,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-82",
+      "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-83",
+      "Artículo 83. Infracciones muy graves."
     ]
   ],
   "imposibilitaren": [
@@ -122441,6 +122969,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-68",
       "Artículo 68. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-49",
+      "Artículo 49. Multas coercitivas."
     ]
   ],
   "imperativos": [
@@ -124807,6 +125341,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-20",
+      "Artículo 20. Reconocimiento al profesorado."
     ]
   ],
   "imprimiran": [
@@ -126453,6 +126993,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y contenido."
     ]
   ],
   "imposibilidades": [
@@ -127135,6 +127681,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-31",
       "Artículo 31. Plazo de ingreso de los tributos sobre jue"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "imponiendoles": [
@@ -128989,6 +129541,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-133",
       "Artículo 133. Hechos constitutivos de infracción penal."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-49",
+      "Artículo 49. Multas coercitivas."
     ]
   ],
   "imposibilitante": [
@@ -129337,6 +129895,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-28",
       "Artículo 28. Tasa por la expedición de productos de car"
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "impulsarlo": [
@@ -130247,6 +130811,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-127",
       "Artículo 127. Cuotas."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-64",
+      "Artículo 64. Derechos de acceso a la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-29",
+      "Artículo 29. Acceso por el paciente."
     ]
   ],
   "imperativa": [
@@ -133585,6 +134161,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-3",
       "Artículo 3. Justicia."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-158",
+      "Artículo 158. Graduación de las sanciones."
     ]
   ],
   "impermeabilidad": [
@@ -133879,6 +134461,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-312-12",
       "Artículo 312-12. Plazos de impugnación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-68",
+      "Artículo 68. Impugnación de acuerdos del Consejo rector"
     ]
   ],
   "imprimido": [
@@ -134045,6 +134633,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-70",
       "Artículo 70. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-87",
+      "Artículo 87. Determinación de los resultados del ejerci"
     ]
   ],
   "imputarlas": [
@@ -134095,6 +134689,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-72",
       "Artículo 72. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-89",
+      "Artículo 89. Imputación de pérdidas."
     ]
   ],
   "impugnadores": [
@@ -134709,6 +135309,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-25",
       "Artículo 25. Órganos colegiados de gobierno y uniperson"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-5",
+      "Artículo 5. La participación y representación equilibra"
     ]
   ],
   "impracticables": [

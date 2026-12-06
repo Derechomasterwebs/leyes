@@ -528,5 +528,13 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "art-5",
       "Artículo 5. Composición."
     ]
+  ],
+  "zubieta": [
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ]
   ]
 };

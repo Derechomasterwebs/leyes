@@ -23771,6 +23771,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "jugadores": [
@@ -24649,6 +24655,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-26",
       "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "jugada": [
@@ -28243,6 +28255,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-21",
       "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras medidas de apoyo profesional."
     ]
   ],
   "justifique": [
@@ -35359,6 +35377,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-78",
       "Artículo 78. Selección de las personas adoptantes y pro"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-115",
+      "Artículo 115. Intervención de la liquidación."
     ]
   ],
   "justa": [
@@ -39257,6 +39281,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-18",
       "Artículo 18. Vehículos."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-40",
+      "Artículo 40. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-78",
+      "Artículo 78. Servicio de adopción."
     ]
   ],
   "jueces": [
@@ -44525,6 +44561,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-15",
       "Artículo 15. Carácter del personal estadístico."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección."
     ]
   ],
   "juventud": [
@@ -48745,6 +48787,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-75",
       "Artículo 75. Procedimiento y formas de enajenación."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-26",
+      "Artículo 26. El Centro de Investigaciones Científicas y"
     ]
   ],
   "justificarlo": [
@@ -49415,6 +49463,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación de servicios públicos de mediación"
     ]
   ],
   "justificante": [
@@ -56805,6 +56859,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-34",
       "Artículo 34. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quater",
+      "Artículo 49 quater. Adopción de medidas preventivas en "
     ]
   ],
   "juezas": [
@@ -60127,6 +60187,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-46",
       "Artículo 46. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-37",
+      "Artículo 37. Criterios generales para la aplicación de "
     ]
   ],
   "juzgar": [
@@ -61563,6 +61629,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-82",
       "Artículo 82. Órganos colegiados."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-13",
+      "Artículo 13. Escritura de constitución."
     ]
   ],
   "jurados": [
@@ -62323,6 +62395,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "jubilaciones": [
@@ -63625,6 +63703,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos con libertad de horario."
     ]
   ],
   "justos": [
@@ -63735,6 +63819,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "justificarlos": [
@@ -67849,6 +67939,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-21",
       "Artículo 21. Información y publicidad."
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-9",
+      "Artículo 9. Declaraciones responsables."
     ]
   ],
   "junoniae": [

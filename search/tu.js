@@ -7549,6 +7549,48 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-25",
       "Artículo 25. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-17",
+      "Artículo 17. Ingreso y promoción en los cuerpos de la f"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-58",
+      "Artículo 58. Orientación y acción tutorial."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-118",
+      "Artículo 118. Órganos de coordinación docente y régimen"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-119",
+      "Artículo 119. Principios generales."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-120",
+      "Artículo 120. Principios de equidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-160",
+      "Artículo 160. Características básicas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-161",
+      "Artículo 161. Organización."
     ]
   ],
   "tutora": [
@@ -8187,6 +8229,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-63",
       "Artículo 63. Promoción de la tutela ordinaria."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-40",
+      "Artículo 40. Contenidos educativos y requisitos de los "
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenidos educativos y organizativos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-122",
+      "Artículo 122. Detección y planificación de la respuesta"
     ]
   ],
   "tutor": [
@@ -16841,6 +16901,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-72",
       "Artículo 72. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-57",
+      "Artículo 57. Caza deportiva."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title7",
+      "art-72",
+      "Artículo 72. Organizaciones Profesionales de Caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "tudela": [
@@ -16879,6 +16957,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-88",
       "Artículo 88. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "tutelados": [
@@ -17613,6 +17697,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-95",
       "Artículo 95. Dificultades específicas y actuaciones en "
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-23",
+      "Artículo 23. Concepto y tipos."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-26",
+      "Artículo 26. Pisos tutelados."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-87",
+      "Artículo 87. Infracciones muy graves y sus sanciones."
     ]
   ],
   "turistico": [
@@ -19203,6 +19317,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title11",
       "art-134",
       "Artículo 134. Paneles informativos e iluminación de tún"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-30",
+      "Artículo 30. Zona de dominio público."
     ]
   ],
   "turisticas": [
@@ -21229,6 +21349,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-16",
       "Artículo 16. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title6",
+      "art-95",
+      "Artículo 95. Programas de estancias temporales."
     ]
   ],
   "tuteladas": [
@@ -26125,6 +26251,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-25",
       "Artículo 25. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-20",
+      "Artículo 20. Reconocimiento al profesorado."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-51",
+      "Artículo 51. Orientación y acción tutorial."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-58",
+      "Artículo 58. Orientación y acción tutorial."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-103",
+      "Artículo 103. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-153",
+      "Artículo 153. Principios y objetivos de la formación pe"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-154",
+      "Artículo 154. Organización de la formación permanente."
     ]
   ],
   "tutoras": [
@@ -27947,6 +28109,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-23",
+      "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
     ]
   ],
   "tuberosum": [
@@ -28457,6 +28625,84 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-37",
       "Artículo 37. Guías de Turismo."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos de los turistas."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes de los turistas."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title3",
+      "art-14",
+      "Artículo 14. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-49",
+      "Artículo 49. Clasificación."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-50",
+      "Artículo 50. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-68",
+      "Artículo 68. Información turística."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-69",
+      "Artículo 69. Red de Oficinas de Turismo de Castilla y L"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-70",
+      "Artículo 70. Señalización turística."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-72",
+      "Artículo 72. Funciones de la inspección de turismo."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-81",
+      "Artículo 81. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-87",
+      "Artículo 87. Criterios para la graduación de las sancio"
     ]
   ],
   "tundido": [
@@ -28995,6 +29241,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "tupinambo": [
@@ -29065,6 +29317,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "turbar": [
@@ -29103,6 +29361,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-35",
+      "Artículo 35. Prohibición de procedimientos masivos o no"
     ]
   ],
   "turista": [
@@ -29249,6 +29513,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-53",
       "Artículo 53. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title3",
+      "art-17",
+      "Artículo 17. Precios."
     ]
   ],
   "turia": [
@@ -31259,6 +31529,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-34",
       "Artículo 34. Espacios Protegidos (P)."
+    ]
+  ],
+  "turegano": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

@@ -2633,6 +2633,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-61",
       "Artículo 61. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-140",
+      "Artículo 140. Auditoría."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto."
     ]
   ],
   "bloqueada": [

@@ -14397,6 +14397,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-33",
+      "Artículo 33. Requisitos."
     ]
   ],
   "llevanza": [
@@ -15811,6 +15817,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Fondos museísticos, bibliográficos, archiví"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-86",
+      "Artículo 86. Procedimiento electoral."
     ]
   ],
   "llegado": [
@@ -18651,6 +18663,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title12",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title3",
+      "art-6",
+      "Artículo 6. Comunicación previa."
     ]
   ],
   "llamada": [
@@ -21539,6 +21557,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Acción pública en materia de protección civ"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-73",
+      "Artículo 73. El comité social. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
     ]
   ],
   "llamando": [
@@ -23087,6 +23117,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-81",
       "Artículo 81. Organizadores Profesionales de Congresos."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-102",
+      "Artículo 102. Administración competente y órgano ambien"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-33",
+      "Artículo 33. Carácter prioritario de la prevención."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-47",
+      "Artículo 47. Organización de actividades de turismo act"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-51",
+      "Artículo 51. Organización de actividades de información"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "llevare": [
@@ -23693,6 +23753,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-67",
       "Artículo 67. Principios de calidad."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-160",
+      "Artículo 160. Infracciones administrativas."
     ]
   ],
   "llenado": [
@@ -27295,6 +27361,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-43",
       "Artículo 43. Estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-16",
+      "Artículo 16. Educación permanente de personas adultas y"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción de las políticas de juventud."
     ]
   ],
   "lleida": [
@@ -28219,6 +28297,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
     ]
   ],
   "llevandolas": [
@@ -28239,6 +28323,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-72",
+      "Artículo 72. Funciones de la inspección de turismo."
     ]
   ],
   "llanos": [

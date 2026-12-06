@@ -23953,6 +23953,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-32",
       "Artículo 32. Clases de actas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-39",
+      "Artículo 39. Suspensión de derechos."
     ]
   ],
   "haciendose": [
@@ -27845,6 +27851,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-11",
+      "Artículo 11. Zonas habitadas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-12",
+      "Artículo 12. Núcleos rurales y áreas industriales."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-26",
+      "Artículo 26. Zonas de Seguridad."
     ]
   ],
   "habilitantes": [
@@ -32809,6 +32833,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-4",
+      "Artículo 4. Ley 10/2002, de 21 de diciembre, por la que"
     ]
   ],
   "habilita": [
@@ -34453,6 +34483,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-115",
+      "Artículo 115. Infracciones leves."
     ]
   ],
   "habil": [
@@ -42767,6 +42803,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-99",
       "Artículo 99. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones y sus clases."
     ]
   ],
   "hallados": [
@@ -45807,6 +45849,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-62",
       "Artículo 62. Albergues turísticos."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-40",
+      "Artículo 40. Concepto."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la asistencia sanitaria de calid"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-30",
+      "Artículo 30. Habitaciones individuales."
     ]
   ],
   "haciendas": [
@@ -51617,6 +51683,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title5",
+      "art-86",
+      "Artículo 86. Actuación administrativa."
     ]
   ],
   "habersela": [
@@ -53383,6 +53455,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-55",
       "Artículo 55. Adición de un artículo a la Ley 18/2002."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de oficio de la autorización."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de oficio de la licencia de a"
     ]
   ],
   "habida": [
@@ -55293,6 +55377,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-38",
+      "Artículo 38. Concepto."
     ]
   ],
   "harinas": [
@@ -58191,6 +58281,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-33",
+      "Artículo 33. Compensación por razón de servicio público"
     ]
   ],
   "hallada": [
@@ -58301,6 +58397,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Propiedad de las piezas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
     ]
   ],
   "hallase": [
@@ -58827,6 +58929,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-4",
+      "Artículo 4. Misión del servicio público."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción de las políticas de juventud."
     ]
   ],
   "hallaran": [
@@ -59243,6 +59357,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-30",
       "Artículo 30. Voto por correo."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title5",
+      "art-28",
+      "Artículo 28. Ayudas compensatorias."
     ]
   ],
   "habitan": [
@@ -60003,6 +60123,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias de la Administración Pública "
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "habilitaran": [
@@ -62205,6 +62337,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Potestad de control e intervención de la a"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-62",
+      "Artículo 62. Decomisos."
     ]
   ],
   "habilitarlos": [
@@ -63341,6 +63479,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-66",
       "Artículo 66. Presentación de autoliquidación complement"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "habiten": [
@@ -63637,6 +63781,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-76",
       "Artículo 76. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-28",
+      "Artículo 28. Concepto."
     ]
   ],
   "hacerla": [
@@ -64503,6 +64653,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-9",
+      "Artículo 9. Secciones."
     ]
   ],
   "hablantes": [
@@ -67961,6 +68117,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones de las bibliotecas de la Red de "
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title2",
+      "art-4",
+      "Artículo 4. Campañas públicas de sensibilización."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-49",
+      "Artículo 49. Áreas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-56",
+      "Artículo 56. Materias y ámbitos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-63",
+      "Artículo 63. Materias."
     ]
   ],
   "hacerle": [
@@ -68769,6 +68949,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-41",
+      "Artículo 41. Anillamiento y marcado de especies cinegét"
     ]
   ],
   "hablen": [
@@ -69009,6 +69195,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title3",
+      "art-18",
+      "Artículo 18. Especies amenazadas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title3",
+      "art-20",
+      "Artículo 20. Especies objeto de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "hallaba": [
@@ -72799,6 +73003,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-19",
       "Artículo 19. Destino del Factor de Insularidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-160",
+      "Artículo 160. Características básicas."
     ]
   ],
   "hazardous": [
@@ -72943,6 +73153,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido mínimo."
     ]
   ],
   "halladas": [
@@ -72987,6 +73203,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
     ]
   ],
   "hable": [

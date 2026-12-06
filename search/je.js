@@ -9053,6 +9053,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-43",
       "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del Plan de Carreteras."
     ]
   ],
   "jerarquizaran": [

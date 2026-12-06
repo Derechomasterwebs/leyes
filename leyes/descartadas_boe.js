@@ -3779,5 +3779,13 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2011-4950": {
     "fechaAct": "20251219T130536Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-16090": {
+    "fechaAct": "20251219T123823Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-16092": {
+    "fechaAct": "20251219T123823Z",
+    "motivo": "sin fecha informada"
   }
 };

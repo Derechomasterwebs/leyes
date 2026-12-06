@@ -17079,6 +17079,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-67",
       "Artículo 67. Alojamientos de turismo rural."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-37",
+      "Artículo 37. Tipicidad y prescripción."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-34",
+      "Artículo 34. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-44",
+      "Artículo 44. Especialidades."
     ]
   ],
   "tipificar": [
@@ -17447,6 +17465,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-31",
       "Artículo 31. Graduación."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-48",
+      "Artículo 48. Tratamiento de las infracciones en las ord"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-56",
+      "Artículo 56. Graduación."
     ]
   ],
   "tir": [
@@ -18797,6 +18827,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-66",
       "Artículo 66. Otras modalidades de acampada."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-38",
+      "Artículo 38. Concepto."
     ]
   ],
   "tiendan": [
@@ -21531,6 +21579,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-99",
       "Artículo 99. Responsabilidades."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-11",
+      "Artículo 11. Número mínimo de socios."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-24",
+      "Artículo 24. Socio de trabajo."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-25",
+      "Artículo 25. Socio colaborador."
     ]
   ],
   "titulizaciones": [
@@ -28885,6 +28951,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title6",
+      "art-94",
+      "Artículo 94. Programas de cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "tipologicas": [
@@ -29735,6 +29819,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-42",
       "Artículo 42. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-153",
+      "Artículo 153. Infracciones y sanciones en materia verti"
     ]
   ],
   "titularidades": [
@@ -33691,6 +33781,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-30",
       "Artículo 30. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-157",
+      "Artículo 157. Sanciones accesorias."
     ]
   ],
   "tirfaa": [
@@ -33735,6 +33831,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-19",
+      "Artículo 19. Requisitos para la calificación como integ"
     ]
   ],
   "titulen": [

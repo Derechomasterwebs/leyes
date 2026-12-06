@@ -4693,6 +4693,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-27",
       "Artículo 27. Lenguaje e imagen no sexista."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho de los municipios y de las entidade"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
     ]
   ],
   "iglesia": [
@@ -5609,6 +5633,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-29",
       "Artículo 29. Responsabilidad por el cálculo alzado o al"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-19",
+      "Artículo 19. Eficacia."
     ]
   ],
   "igualitaria": [
@@ -6289,6 +6319,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-75",
       "Artículo 75. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública de la"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-48",
+      "Artículo 48. Medios de comunicación de titularidad públ"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-51",
+      "Artículo 51. Imagen de las mujeres en la publicidad."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title4",
+      "art-57",
+      "Artículo 57. Cláusula igualitaria en contrataciones adm"
     ]
   ],
   "igc": [
@@ -7333,6 +7393,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title13",
       "art-42",
       "Artículo 42. Contratación administrativa y subvenciones"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-48",
+      "Artículo 48. Sanciones."
     ]
   ],
   "igualen": [
@@ -7449,6 +7515,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-30",
       "Artículo 30. Contratación pública."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-38",
+      "Artículo 38. Contratación pública."
     ]
   ],
   "igd": [
@@ -7585,6 +7657,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-50",
       "Artículo 50. Alfabetización y formación mediática y cin"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
     ]
   ],
   "igualitarias": [
@@ -8975,6 +9053,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-31",
+      "Artículo 31. Modificación de la disposición adicional d"
     ]
   ],
   "igualara": [

@@ -14333,6 +14333,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-5",
       "Artículo 5. Gastos subvencionables e intensidad de la a"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "aeepp": [
@@ -19343,6 +19349,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-14",
       "Artículo 14. Agrupaciones empresariales innovadoras y o"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras agrupaciones o asociaciones empresar"
     ]
   ],
   "aerotransportado": [

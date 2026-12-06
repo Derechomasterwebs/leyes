@@ -9475,6 +9475,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-47",
       "Artículo 47. Acciones y medidas de prevención."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
     ]
   ],
   "anteriormente": [
@@ -18115,6 +18121,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-6",
+      "Artículo 6. Perspectiva de género e informe de impacto "
     ]
   ],
   "animo": [
@@ -23239,6 +23251,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Encargado del Registro."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-139",
+      "Artículo 139. Construcciones por fases o promociones."
     ]
   ],
   "anomalias": [
@@ -26433,6 +26451,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title14",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-19",
+      "Artículo 19. Eficacia."
     ]
   ],
   "anotadas": [
@@ -52577,6 +52601,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-96",
       "Artículo 96. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-121",
+      "Artículo 121. Clasificación y régimen jurídico aplicabl"
     ]
   ],
   "anticipo": [
@@ -54755,6 +54785,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-30",
       "Artículo 30. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicio turístico de restauración."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "anotaciones": [
@@ -57537,6 +57579,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-52",
       "Artículo 52. Conflicto de intereses con la cooperativa."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-54",
+      "Artículo 54. Impugnación de acuerdos de la asamblea gen"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-68",
+      "Artículo 68. Impugnación de acuerdos del Consejo rector"
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title3",
+      "art-18",
+      "Artículo 18. Régimen jurídico de sus actos."
     ]
   ],
   "anormalmente": [
@@ -61611,6 +61671,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-36",
       "Artículo 36. Acceso y permanencia en los establecimient"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-35",
+      "Artículo 35. Prohibiciones."
     ]
   ],
   "anunciado": [
@@ -62129,6 +62195,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-10",
+      "Artículo 10. El precio de los productos y servicios."
     ]
   ],
   "antecedente": [
@@ -63153,6 +63225,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-32",
       "Artículo 32. Comunicación de datos."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-40",
+      "Artículo 40. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-67",
+      "Artículo 67. Otros accesos."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-30",
+      "Artículo 30. Otros accesos."
     ]
   ],
   "anualizado": [
@@ -63835,6 +63925,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-26",
       "Artículo 26. Formación en igualdad."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title4",
+      "art-21",
+      "Artículo 21. Plan General Piscícola de Extremadura."
     ]
   ],
   "antiguedades": [
@@ -66069,6 +66165,48 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-28",
       "Artículo 28. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos generales en el ámbito de la asist"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-26",
+      "Artículo 26. Enfermos en procesos terminales."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-54",
+      "Artículo 54. Voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-55",
+      "Artículo 55. Formalización y registro de las voluntades"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-24",
+      "Artículo 24. Voluntades Anticipadas."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido de la historia clínica."
     ]
   ],
   "anomalo": [
@@ -66673,6 +66811,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-44",
       "Artículo 44. Análisis."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-34",
+      "Artículo 34. Informe del ayuntamiento."
+    ],
+    [
+      "BOE-A-2011-1648",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de modificación del catálogo."
     ]
   ],
   "anadidos": [
@@ -66999,6 +67149,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-48",
       "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección ante la victimización secundari"
     ]
   ],
   "anticonceptivos": [
@@ -67965,6 +68121,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido de la historia clínica."
     ]
   ],
   "anadira": [
@@ -70007,6 +70175,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "andorra": [
@@ -72209,6 +72383,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas en materia de conservación y reprod"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-119",
+      "Artículo 119. Extinción."
     ]
   ],
   "andalucia": [
@@ -74167,6 +74347,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18. Emisión de votos particulares."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-46",
+      "Artículo 46. Forma de convocatoria."
     ]
   ],
   "anexion": [
@@ -76345,6 +76531,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-9",
+      "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-92",
+      "Artículo 92. Registro de infractores en materia de turi"
     ]
   ],
   "anular": [
@@ -77175,6 +77373,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-35",
       "Artículo 35. Armas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
     ]
   ],
   "ancianidad": [
@@ -78453,6 +78657,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Mapa de la red de lectura pública de Euska"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "anticipen": [
@@ -80355,6 +80565,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-54",
       "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-19",
+      "Artículo 19. Eficacia."
     ]
   ],
   "antecesor": [
@@ -83745,6 +83961,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-37",
       "Artículo 37. Límite."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title7",
+      "art-42",
+      "Artículo 42. Anulación o suspensión de la licencia de p"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "andamios": [
@@ -87437,6 +87665,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las campañas institucionales."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-29",
+      "Artículo 29. Información."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-39",
+      "Artículo 39. Información."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes de las empresas turísticas."
     ]
   ],
   "anunciadores": [
@@ -87827,6 +88085,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-170",
       "Artículo 170. Modificación del artículo 52 del texto re"
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-8",
+      "Artículo 8. Garantías."
     ]
   ],
   "anexas": [
@@ -88189,6 +88453,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-70",
       "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "antivertido": [
@@ -88937,6 +89207,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. El Plan Estratégico del Trabajo Autónomo."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-33",
+      "Artículo 33. Comisión Especial de Cuentas."
     ]
   ],
   "anticompetitivas": [
@@ -89151,6 +89427,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-41",
+      "Artículo 41. Anillamiento y marcado de especies cinegét"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-67",
+      "Artículo 67. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
     ]
   ],
   "anadidas": [
@@ -90127,6 +90421,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-44",
       "Artículo 44. Análisis."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-17",
+      "Artículo 17. Control analítico en laboratorios."
     ]
   ],
   "anestesia": [
@@ -90273,6 +90573,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Esterilización y mutilación."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-61",
+      "Artículo 61. La conservación de la documentación clínic"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido de la historia clínica."
     ]
   ],
   "analizandolos": [
@@ -90941,6 +91259,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-44",
       "Artículo 44. Análisis."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-3",
+      "Artículo 3. La prestación de salud pública."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-17",
+      "Artículo 17. Control analítico en laboratorios."
     ]
   ],
   "antropologico": [
@@ -91661,6 +91991,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-41",
+      "Artículo 41. Anillamiento y marcado de especies cinegét"
     ]
   ],
   "anunciaran": [
@@ -91841,6 +92177,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido de la historia clínica."
     ]
   ],
   "antidiscriminatorio": [
@@ -93305,6 +93647,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para su concesión."
     ]
   ],
   "andaluza": [
@@ -97459,6 +97807,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-60",
       "Artículo 60. Constitución del capital social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "anulase": [
@@ -99729,6 +100083,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-88",
       "Artículo 88. Organizaciones profesionales agrarias más "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-59",
+      "Artículo 59. Aceptación e inscripción del cargo."
     ]
   ],
   "analogias": [
@@ -100771,6 +101131,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-46",
+      "Artículo 46. Salud y Género."
     ]
   ],
   "analitos": [
@@ -100811,6 +101177,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-177",
       "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto de desprotección moderada."
     ]
   ],
   "anunciando": [
@@ -101609,6 +101981,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-41",
+      "Artículo 41. Anillamiento y marcado de especies cinegét"
     ]
   ],
   "anualizada": [
@@ -103383,6 +103761,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-100",
       "Artículo 100. Actuaciones socioeducativas dirigidas a l"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title5",
+      "art-92",
+      "Artículo 92. Servicio de internamiento."
     ]
   ],
   "anticipare": [
@@ -103449,6 +103833,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-45",
       "Artículo 45. Derecho de voto."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
     ]
   ],
   "antirreflectantes": [
@@ -106483,6 +106873,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "antirradar": [
@@ -107301,6 +107697,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
     ]
   ],
   "angular": [
@@ -109663,6 +110065,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-35",
       "Artículo 35. Armas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
     ]
   ],
   "antzuola": [
@@ -109959,6 +110367,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
     ]
   ],
   "anion": [
@@ -110321,6 +110735,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-48",
       "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-27",
+      "Artículo 27. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-65",
+      "Artículo 65. Apoderamientos generales. Gerentes y Direc"
     ]
   ],
   "antracita": [
@@ -110361,6 +110787,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-23",
       "Artículo 23. Antroponimia."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title3",
+      "art-12",
+      "Artículo 12. Antroponimia."
     ]
   ],
   "anna": [

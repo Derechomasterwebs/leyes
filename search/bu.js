@@ -12295,6 +12295,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-16",
       "Artículo 16. Límites al derecho de acceso a la informac"
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "burunduky": [
@@ -12773,6 +12779,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-14",
+      "Artículo 14. Investigación biosanitaria y biotecnológic"
     ]
   ],
   "burgos": [
@@ -15985,6 +15997,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "bustarviejo": [
@@ -16205,6 +16223,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-46",
+      "Artículo 46. Salud y Género."
     ]
   ],
   "built": [
@@ -16337,6 +16361,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "burundiky": [
@@ -16423,6 +16453,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación de lugares públicos o de uso "
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto."
     ]
   ],
   "bufes": [
@@ -16541,6 +16577,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "butanol": [
@@ -16775,6 +16817,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-46",
       "Artículo 46. Campamentos de turismo o campings."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-38",
+      "Artículo 38. Concepto."
     ]
   ],
   "buscandose": [

@@ -493,6 +493,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-49",
       "Artículo 49. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto de desprotección moderada."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-25",
+      "Artículo 25. Historia clínica."
     ]
   ],
   "epoca": [
@@ -4889,6 +4907,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-54",
       "Artículo 54. Servicios contra incendios forestales y de"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-44",
+      "Artículo 44. Orden General de Vedas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-29",
+      "Artículo 29. Orden General de Vedas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-32",
+      "Artículo 32. Prohibiciones en épocas de veda."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "epidemiologicas": [
@@ -5161,6 +5209,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-56",
       "Artículo 56. Datos e historias, obtención y seguridad."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-60",
+      "Artículo 60. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-61",
+      "Artículo 61. La conservación de la documentación clínic"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-23",
+      "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
     ]
   ],
   "epidemiologicos": [
@@ -5607,6 +5673,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-41",
       "Artículo 41. Declaración oficial de enfermedad."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title4",
+      "art-10",
+      "Artículo 10. Funciones del Sistema de información en sa"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-17",
+      "Artículo 17. Control analítico en laboratorios."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-18",
+      "Artículo 18. Organización administrativa y territorial."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-28",
+      "Artículo 28. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-31",
+      "Artículo 31. Conservación."
     ]
   ],
   "epizootias": [
@@ -6251,6 +6347,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-33",
+      "Artículo 33. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Formación y profesionalización del caz"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "episiotomia": [
@@ -6593,6 +6707,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-49",
       "Artículo 49. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto de desprotección moderada."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la segunda opinión médica."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-49",
+      "Artículo 49. Consentimiento informado."
     ]
   ],
   "epidemiologia": [
@@ -6951,6 +7083,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-53",
       "Artículo 53. Sistema de información en salud pública de"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "epresa": [
@@ -7767,6 +7905,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-83",
       "Artículo 83. Declaración de zona catastrófica."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-ter",
+      "Artículo 49 ter. Intervención de centros de servicios s"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-sexies",
+      "Artículo 49 sexies. Cooperación y colaboración administ"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-41",
+      "Artículo 41. Autoridad sanitaria."
     ]
   ],
   "epitome": [
@@ -7861,6 +8017,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-5",
       "Artículo 5. Puesta a disposición del Departamento de Sa"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-48",
+      "Artículo 48. Intervención sobre las personas."
     ]
   ],
   "epep102": [
@@ -8307,6 +8475,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-38-quater",
       "Artículo 38 quater. Protección de la salud pública a tr"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quinquies",
+      "Artículo 49 quinquies. Protección de la salud pública a"
     ]
   ],
   "epidermales": [
@@ -8429,6 +8603,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-32",
       "Artículo 32. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-17",
+      "Artículo 17. Control analítico en laboratorios."
     ]
   ],
   "epidemica": [
@@ -8913,6 +9093,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-7",
       "Artículo 7. Corporación de Reservas Estratégicas de Mat"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-23",
+      "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
     ]
   ],
   "epgasa": [
@@ -8967,6 +9153,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-10",
       "Artículo 10. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
     ]
   ],
   "epistemologico": [

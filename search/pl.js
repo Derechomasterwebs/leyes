@@ -17487,6 +17487,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-11",
       "Artículo 11. Plan General del Turismo."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "planteadas": [
@@ -21729,6 +21735,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Acceso a las tecnologías de la comunicación"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-16",
+      "Artículo 16. Aprobación definitiva de los estatutos y c"
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title4",
+      "art-43",
+      "Artículo 43. Instrumento de planificación contra la vio"
     ]
   ],
   "plantearse": [
@@ -24351,6 +24369,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-30",
       "Artículo 30. Movilidad."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-27",
+      "Artículo 27. Concepto."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-29",
+      "Artículo 29. Composición y competencias."
     ]
   ],
   "pluralidad": [
@@ -26399,6 +26429,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-168",
+      "Artículo 168. Evaluación del sistema educativo."
     ]
   ],
   "plenipotenciario": [
@@ -27385,6 +27421,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. El Instituto de la Mujer de Extremadura."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-125",
+      "Artículo 125. Suspensión y excedencia."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos de las mujeres que viven en el me"
     ]
   ],
   "plenaria": [
@@ -29719,6 +29773,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title12",
       "art-42",
       "Artículo 42. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-2",
+      "Artículo 2. Función de servicio público."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-28",
+      "Artículo 28. Acceso social."
     ]
   ],
   "plen": [
@@ -32539,6 +32605,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title4",
+      "art-35",
+      "Artículo 35. Sistema unificado de información."
     ]
   ],
   "planteado": [
@@ -33225,6 +33303,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-20",
+      "Artículo 20. Estudios y proyectos de carreteras."
     ]
   ],
   "planos": [
@@ -38219,6 +38303,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "plantacion": [
@@ -43317,6 +43407,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 8/1997, de 23 de dic"
     ]
   ],
   "pluripatologias": [
@@ -46395,6 +46503,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-37",
       "Artículo 37. Reunión inicial e información."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title7",
+      "art-121",
+      "Artículo 121. Fomento de la capacidad de absorción de c"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-16",
+      "Artículo 16. Planes de seguridad vial."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la asistencia sanitaria de calid"
     ]
   ],
   "plenario": [
@@ -47111,6 +47237,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-20",
       "Artículo 20. Municipios y Zonas Singulares."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-33",
+      "Artículo 33. Compensación por razón de servicio público"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-66",
+      "Artículo 66. Procedimiento de modificación."
     ]
   ],
   "plural": [
@@ -50491,6 +50629,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-25",
+      "Artículo 25. Vigencia, modificación, revisión y evaluac"
     ]
   ],
   "pluviales": [
@@ -53259,6 +53403,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title4",
+      "art-54",
+      "Artículo 54. Prevención del acoso sexual y del acoso po"
     ]
   ],
   "plantar": [
@@ -53601,6 +53751,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Los convenios de colaboración."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones y medidas principales."
     ]
   ],
   "ploidia": [
@@ -54291,6 +54447,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-75",
       "Artículo 75. Educación plurilingüe."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "plateadas": [
@@ -54799,6 +54961,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-73",
       "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "plantada": [
@@ -55915,6 +56083,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-27",
       "Artículo 27. Depuración de aguas residuales (B)."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "pleamar": [
@@ -56109,6 +56283,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-75",
       "Artículo 75. Funciones del consejo social."
+    ],
+    [
+      "BOE-A-2011-2620",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las campañas institucionales."
     ]
   ],
   "pliegue": [
@@ -57737,6 +57917,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-45",
       "Artículo 45. Formación y divulgación."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-4",
+      "Artículo 4. Elementos configuradores de la «Empresa Soc"
     ]
   ],
   "planificado": [
@@ -58087,6 +58273,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Concepto y ámbito."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "plasencia": [
@@ -58715,6 +58907,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "pluridisciplinares": [
@@ -60131,6 +60335,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios rectores de la gestión de los m"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-4",
+      "Artículo 4. Los principios rectores del sistema educati"
     ]
   ],
   "planificadoras": [
@@ -60377,6 +60587,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-28",
       "Artículo 28. El plurilingüismo en los procesos de forma"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-5",
+      "Artículo 5. Los ejes básicos del sistema educativo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-147",
+      "Artículo 147. Las secciones bilingües."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-150",
+      "Artículo 150. Los intercambios educativos."
     ]
   ],
   "plateada": [
@@ -60757,6 +60985,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-67",
       "Artículo 67. Planeamiento urbanístico y vivienda."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del Plan de Carreteras."
     ]
   ],
   "plantearen": [
@@ -60861,6 +61095,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-128",
       "Artículo 128. Exhibiciones o subastas ocasionales."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title6",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "plastificada": [
@@ -61883,6 +62123,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-62",
       "Artículo 62. Ingreso de documentos privados en archivos"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-2",
+      "Artículo 2. Función de servicio público."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios generales de la programación."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title3",
+      "art-20",
+      "Artículo 20. Organización y funcionamiento."
     ]
   ],
   "plurimunicipal": [
@@ -62443,6 +62701,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-33",
+      "Artículo 33. Compensación por razón de servicio público"
     ]
   ],
   "plentzia": [
@@ -62879,6 +63143,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-13",
       "Artículo 13. Plan Territorial de Protección Civil de La"
+    ]
+  ],
+  "plantearlos": [
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-71",
+      "Artículo 71. Comisión o comité de recursos."
     ]
   ]
 };

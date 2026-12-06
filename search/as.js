@@ -7095,6 +7095,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-92",
       "Artículo 92. Los contratos-programa."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-44",
+      "Artículo 44. Garantías del derecho a la información asi"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantía de la información asistencial."
     ]
   ],
   "asistencia": [
@@ -41929,6 +41941,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-25",
       "Artículo 25. Asesoramiento técnico."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-88",
+      "Artículo 88. Aplicación de los excedentes. El retorno c"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-123",
+      "Artículo 123. Trabajadores/as de la cooperativa."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-160",
+      "Artículo 160. Infracciones administrativas."
     ]
   ],
   "asumiendo": [
@@ -64153,6 +64183,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-13",
       "Artículo 13. Concepto."
+    ],
+    [
+      "BOE-A-2011-2213",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen del personal."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-37",
+      "Artículo 37. Información sobre programas y planes sanit"
     ]
   ],
   "ascensores": [
@@ -65031,6 +65073,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-62",
       "Artículo 62. Pensiones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-35",
+      "Artículo 35. Clasificación y categorías."
     ]
   ],
   "asesorara": [
@@ -65585,6 +65639,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-22",
       "Artículo 22. Comisiones del Taxi."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
     ]
   ],
   "asesoria": [
@@ -73115,6 +73175,60 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title13",
       "art-47",
       "Artículo 47. Uniones de asociaciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title5",
+      "art-163",
+      "Artículo 163. Principios generales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title5",
+      "art-164",
+      "Artículo 164. Uniones, federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title5",
+      "art-165",
+      "Artículo 165. Normas comunes."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho de los municipios y de las entidade"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-8",
+      "Artículo 8. Acuerdo expresivo de la voluntad inicial de"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión promotora."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-12",
+      "Artículo 12. Asociaciones del alumnado."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-23",
+      "Artículo 23. La participación de las familias en el pro"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-26",
+      "Artículo 26. Asociaciones de madres y padres del alumna"
     ]
   ],
   "asume": [
@@ -76653,6 +76767,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-40",
       "Artículo 40. Del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y adscripción."
     ]
   ],
   "asamblearios": [
@@ -81557,6 +81677,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-50",
       "Artículo 50. Representantes de las corporaciones munici"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las entidades locales."
     ]
   ],
   "aseguradores": [
@@ -84701,6 +84827,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-41",
       "Artículo 41. Derechos básicos."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-25",
+      "Artículo 25. Gobierno de la mancomunidad."
     ]
   ],
   "asegurables": [
@@ -85233,6 +85365,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-15",
       "Artículo 15. Concepto."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title3",
+      "art-11",
+      "Artículo 11. Tipos de áreas acústicas."
     ]
   ],
   "asimiladas": [
@@ -94763,6 +94901,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-32",
       "Artículo 32. Programa de capacitación y actualización p"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-81",
+      "Artículo 81. Transmisión de las participaciones."
     ]
   ],
   "aspirante": [
@@ -96851,6 +96995,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de cooperativa."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-6",
+      "Artículo 6. Perspectiva de género e informe de impacto "
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-7",
+      "Artículo 7. Perspectiva de género en las estadísticas y"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-27",
+      "Artículo 27. Derecho a la integración social."
     ]
   ],
   "asumiendolas": [
@@ -97293,6 +97461,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios programáticos de organización y "
+    ],
+    [
+      "BOE-A-2011-554",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asequible": [
@@ -98265,6 +98439,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "asienta": [
@@ -102403,6 +102583,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-80",
       "Artículo 80. Riesgos laborales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-160",
+      "Artículo 160. Infracciones administrativas."
     ]
   ],
   "aseguraba": [
@@ -104409,6 +104595,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-5",
       "Artículo 5. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title4",
+      "art-35",
+      "Artículo 35. Retirada de alimentos y deberes de comunic"
     ]
   ],
   "asumieran": [
@@ -104875,6 +105067,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-96",
       "Artículo 96. Edificios administrativos."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-79",
+      "Artículo 79. Estructura."
     ]
   ],
   "asistent": [
@@ -105135,6 +105333,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-153",
       "Artículo 153. Normas comunes."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title5",
+      "art-164",
+      "Artículo 164. Uniones, federaciones y confederaciones."
     ]
   ],
   "asociase": [
@@ -105607,6 +105811,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "asincrono": [
@@ -107341,6 +107551,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-97",
       "Artículo 97. Procedimiento abreviado y resolución inmed"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-31",
+      "Artículo 31. Transmisión de la condición de socio."
     ]
   ],
   "asentara": [
@@ -108843,6 +109059,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a la información pública."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-11",
+      "Artículo 11. Sesión informativa y designación del media"
     ]
   ],
   "ascenderan": [
@@ -109905,6 +110127,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-45",
       "Artículo 45. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "asistiesen": [
@@ -111591,6 +111819,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-92",
       "Artículo 92. Actuaciones de sensibilización, prevención"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title4",
+      "art-39",
+      "Artículo 39. Entidades juveniles."
     ]
   ],
   "aspiracion": [
@@ -111921,6 +112155,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-147",
+      "Artículo 147. Concepto y caracteres."
     ]
   ],
   "asilvestrado": [
@@ -112341,6 +112581,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title15",
       "art-75",
       "Artículo 75. Federaciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title5",
+      "art-165",
+      "Artículo 165. Normas comunes."
     ]
   ],
   "asesoraran": [
@@ -113487,6 +113733,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-12",
       "Artículo 12. Composición."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-13",
+      "Artículo 13. Consejo Asesor de Comercio del Principado "
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-57",
+      "Artículo 57. Planes sectoriales de orientación comercia"
     ]
   ],
   "asturianos": [
@@ -113837,6 +114095,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la disposición adicional pr"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-53",
+      "Artículo 53. Del fomento de la actividad comercial."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-59",
+      "Artículo 59. Actividades feriales."
     ]
   ],
   "asturianas": [
@@ -115183,6 +115453,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-74",
+      "Artículo 74. El capital social."
     ]
   ],
   "asociara": [
@@ -116471,6 +116747,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-153",
       "Artículo 153. Normas comunes."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-128",
+      "Artículo 128. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-129",
+      "Artículo 129. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-130",
+      "Artículo 130. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-131",
+      "Artículo 131. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title5",
+      "art-164",
+      "Artículo 164. Uniones, federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-quater",
+      "Artículo 49 quater. Adopción de medidas preventivas en "
     ]
   ],
   "asesorias": [
@@ -119083,6 +119395,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-123",
       "Artículo 123. Finalidad."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "astronomico": [
@@ -119109,6 +119427,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "assistance": [
@@ -120107,6 +120431,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-58",
+      "Artículo 58. Servicio de centro de día."
     ]
   ],
   "aspas": [
@@ -120483,6 +120813,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantía de acceso en circunstancias de es"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title11",
+      "art-111",
+      "Artículo 111. Aportación económica de la persona usuari"
     ]
   ],
   "asbestosis": [
@@ -120749,6 +121091,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-103",
       "Artículo 103. Trabajo asalariado y trabajo societario."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-52",
+      "Artículo 52. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-56",
+      "Artículo 56. Competencia de gestión y poder de represen"
     ]
   ],
   "asexual": [
@@ -120811,6 +121165,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-116",
       "Artículo 116. Deber de asistencia."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-30",
+      "Artículo 30. Prohibición del derecho de baja voluntaria"
     ]
   ],
   "astilla": [
@@ -121063,6 +121423,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Asamblea general."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-25",
+      "Artículo 25. Socio colaborador."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-43",
+      "Artículo 43. Competencias de la asamblea."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-51",
+      "Artículo 51. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-61",
+      "Artículo 61. Duración, cese y vacantes."
     ]
   ],
   "asignase": [
@@ -121201,6 +121585,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones y medidas principales."
     ]
   ],
   "asge": [
@@ -121325,6 +121715,22 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Las cuencas hidrográficas de Euskadi."
+    ]
+  ],
+  "asados": [
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-44",
+      "Artículo 44. Especialidades."
+    ]
+  ],
+  "asador": [
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-44",
+      "Artículo 44. Especialidades."
     ]
   ]
 };

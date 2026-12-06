@@ -15989,6 +15989,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-25",
       "Artículo 25. Vedados de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-24",
+      "Artículo 24. Zonas de Caza Limitada."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-25",
+      "Artículo 25. Enclaves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalación de cerramientos cinegéticos en"
     ]
   ],
   "valores": [
@@ -29745,6 +29763,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos generales para la creación o re"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-78",
+      "Artículo 78. Servicio de adopción."
     ]
   ],
   "vasco": [
@@ -32417,6 +32441,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title7",
+      "art-115",
+      "Artículo 115. Fomento de la responsabilidad ambiental d"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-79",
+      "Artículo 79. Personal del CICYTEX."
     ]
   ],
   "variar": [
@@ -36727,6 +36763,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-21",
       "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-5",
+      "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-21",
+      "Artículo 21. Carreteras y ordenación urbanística y terr"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-36",
+      "Artículo 36. Accesos."
     ]
   ],
   "variaran": [
@@ -39659,6 +39719,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-66",
       "Artículo 66. Liquidaciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-33",
+      "Artículo 33. Disminución crítica de aguas y vaciados."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "vacio": [
@@ -46197,6 +46275,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentos públicos y privados."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-9",
+      "Artículo 9. Administración de justicia."
     ]
   ],
   "vacacional": [
@@ -47725,6 +47815,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-33",
+      "Artículo 33. Disminución crítica de aguas y vaciados."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "varie": [
@@ -50467,6 +50569,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
     ]
   ],
   "variante": [
@@ -50745,6 +50853,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-21",
+      "Artículo 21. Carreteras y ordenación urbanística y terr"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-34",
+      "Artículo 34. Línea límite de edificación."
     ]
   ],
   "vaselina": [
@@ -52015,6 +52135,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-28",
       "Artículo 28. Vallados y cercados de terrenos."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-87",
+      "Artículo 87. Infracciones muy graves y sus sanciones."
     ]
   ],
   "valorizar": [
@@ -57073,6 +57199,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title8",
+      "art-71",
+      "Artículo 71. Respeto a las prescripciones y medidas san"
     ]
   ],
   "varsovia": [
@@ -61907,6 +62057,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de apoyo a la mujer embarazad"
     ]
   ],
   "vab": [
@@ -62527,6 +62683,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-55",
+      "Artículo 55. Utilización de perros y de otros medios au"
     ]
   ],
   "vasos": [
@@ -65003,6 +65165,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-13",
+      "Artículo 13. Vías públicas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-26",
+      "Artículo 26. Zonas de Seguridad."
     ]
   ],
   "valiosa": [
@@ -65035,6 +65209,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-12",
       "Artículo 12. El profesional de referencia."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-147",
+      "Artículo 147. Las secciones bilingües."
     ]
   ],
   "val": [
@@ -65325,6 +65505,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title28",
       "art-90",
       "Artículo 90. Creación de la Autoridad de Transporte Met"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "vacas": [
@@ -66183,6 +66369,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-70",
       "Artículo 70. Responsabilidad en accidentes de tráfico o"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title6",
+      "art-68",
+      "Artículo 68. Responsabilidad patrimonial por daños prod"
     ]
   ],
   "valdecanas": [
@@ -67017,6 +67209,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-12",
+      "Artículo 12. Plan estratégico para la igualdad de oport"
     ]
   ],
   "vajilla": [
@@ -70281,6 +70479,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-108",
       "Artículo 108. Contenido de la convocatoria."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-64",
+      "Artículo 64. Intervención de los Servicios Sociales de "
     ]
   ],
   "vagabundo": [
@@ -70373,6 +70577,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-55",
+      "Artículo 55. Utilización de perros y de otros medios au"
     ]
   ],
   "vascofona": [
@@ -70869,6 +71079,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Deberes del personal valorador en el ejerci"
+    ]
+  ],
+  "valdevacas": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

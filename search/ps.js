@@ -1563,6 +1563,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección ante la victimización secundari"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-46",
+      "Artículo 46. Acción popular."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-19",
+      "Artículo 19. Asistencia psicosocial de secuelas."
     ]
   ],
   "psicologica": [
@@ -3737,6 +3755,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-34",
       "Artículo 34. Servicio de atención psicológica inmediata"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title3",
+      "art-16",
+      "Artículo 16. La Junta Técnico-Asistencial."
     ]
   ],
   "psicologico": [
@@ -5403,6 +5433,54 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-31",
       "Artículo 31. Graduación."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title5",
+      "art-25",
+      "Artículo 25. Asistencia psicológica."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la información."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-43",
+      "Artículo 43. Destinatarios del derecho a la información"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-51",
+      "Artículo 51. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-10",
+      "Artículo 10. El titular del derecho a la información as"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-20",
+      "Artículo 20. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-29",
+      "Artículo 29. Acceso por el paciente."
     ]
   ],
   "psiquicamente": [
@@ -7547,6 +7625,54 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-23",
       "Artículo 23. Acompañamiento asistencial."
+    ],
+    [
+      "BOE-A-2011-2909",
+      "title2",
+      "art-7",
+      "Artículo 7. Información obligatoria."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de medidas."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-7",
+      "Artículo 7. Límite de las indemnizaciones por daños fís"
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-8",
+      "Artículo 8. Daños físicos o psíquicos."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido de las indemnizaciones."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantías."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "psicotecnicas": [
@@ -8237,6 +8363,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-83",
       "Artículo 83. Principios de actuación."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-20",
+      "Artículo 20. Asistencia psicopedagógica."
     ]
   ],
   "psicofisica": [
@@ -10211,6 +10343,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-99",
       "Artículo 99. Otros recursos de atención a la infancia y"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title5",
+      "art-89",
+      "Artículo 89. Servicio de intervención en medio abierto."
     ]
   ],
   "psicosocial": [
@@ -12303,6 +12441,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos generales en el ámbito de la salud"
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title5",
+      "art-27",
+      "Artículo 27. Empleados públicos."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-34",
+      "Artículo 34. Derecho a la asistencia sanitaria."
     ]
   ],
   "psicopedagogia": [
@@ -13041,6 +13197,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Acceso."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-28",
+      "Artículo 28. Concepto."
     ]
   ],
   "psicofarmacos": [
@@ -13329,6 +13491,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-12",
       "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "psiquiatria": [
@@ -13457,6 +13625,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16 Comisiones Técnicas Consultivas."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
     ]
   ],
   "psicopedagogico": [
@@ -13579,6 +13753,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-21",
+      "Artículo 21. Becas y ayudas al estudio."
     ]
   ],
   "psicoterapia": [
@@ -15063,6 +15243,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la libre elección de médico y cen"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de elección de facultativo y centr"
     ]
   ],
   "psicoterapeutico": [
@@ -15301,6 +15487,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-12",
       "Artículo 12. Composición y funciones de las unidades de"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenidos educativos y organizativos."
     ]
   ],
   "pss": [
@@ -15373,6 +15565,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-19",
       "Artículo 19. Unidad de Intersexualidad y Transexualidad"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title3",
+      "art-16",
+      "Artículo 16. La Junta Técnico-Asistencial."
     ]
   ],
   "psicologas": [
@@ -15725,6 +15929,34 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-30",
       "Artículo 30. Actuaciones de asistencia sanitaria ante e"
+    ]
+  ],
+  "psicomotricistas": [
+    [
+      "BOE-A-2011-402",
+      "title6",
+      "art-52",
+      "Artículo 52. Principios de actuación de los profesional"
+    ]
+  ],
+  "psicogeriatrico": [
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura de la Dirección de Salud Mental."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ]
 };

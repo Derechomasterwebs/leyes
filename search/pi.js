@@ -3717,6 +3717,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-48",
       "Artículo 48. Causas de cese."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-73",
+      "Artículo 73. Supuestos de creación de entidades locales"
     ]
   ],
   "pierdan": [
@@ -4199,6 +4205,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Autorizaciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-27",
+      "Artículo 27. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-27",
+      "Artículo 27. Miembros de los órganos colegiados."
     ]
   ],
   "piden": [
@@ -4965,6 +4983,78 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-77",
       "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title1",
+      "art-2",
+      "Artículo 2. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-10",
+      "Artículo 10. Vedados de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-11",
+      "Artículo 11. Cotos de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-12",
+      "Artículo 12. Tramos de pesca sin muerte."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-13",
+      "Artículo 13. Escenarios para concursos de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title5",
+      "art-23",
+      "Artículo 23. Medio acuático."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-29",
+      "Artículo 29. Orden General de Vedas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-35",
+      "Artículo 35. Estudio y conservación del medio y de las "
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title11",
+      "art-71",
+      "Artículo 71. Guías de Pesca."
     ]
   ],
   "pisos": [
@@ -5615,6 +5705,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-56",
       "Artículo 56. Fórmulas de colaboración financiera entre "
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-23",
+      "Artículo 23. Concepto y tipos."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title3",
+      "art-26",
+      "Artículo 26. Pisos tutelados."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto."
     ]
   ],
   "pignoraticios": [
@@ -6719,6 +6827,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-102",
       "Artículo 102. Modificación del artículo 4 de la Ley 25/"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-37",
+      "Artículo 37. Vicepresidente de la mancomunidad."
     ]
   ],
   "pignoracion": [
@@ -8461,6 +8575,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "pinos": [
@@ -9187,6 +9319,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-115",
       "Artículo 115. Modificación del artículo 97 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-67",
+      "Artículo 67. Procedimiento para la adopción de acuerdos"
     ]
   ],
   "pidieren": [
@@ -10327,6 +10465,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-77",
       "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title4",
+      "art-21",
+      "Artículo 21. Plan General Piscícola de Extremadura."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title4",
+      "art-22",
+      "Artículo 22. Planes Técnicos de Gestión."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-35",
+      "Artículo 35. Estudio y conservación del medio y de las "
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title9",
+      "art-53",
+      "Artículo 53. Vigilancia en la actividad de pesca."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-61",
+      "Artículo 61. Criterios para la graduación de las sancio"
     ]
   ],
   "piedra": [
@@ -15397,6 +15571,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-74",
       "Artículo 74. Fondo de Formación y Promoción."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-91",
+      "Artículo 91. Fondo de Promoción y Formación Cooperativa"
     ]
   ],
   "pidiere": [
@@ -17697,6 +17877,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-78",
       "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades turísticas complementarias y c"
     ]
   ],
   "pignorado": [
@@ -23767,6 +23959,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title11",
+      "art-69",
+      "Artículo 69. Consejo Extremeño de Pesca."
     ]
   ],
   "pizarra": [
@@ -24711,6 +24909,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-30",
       "Artículo 30. Venta en cadena o en pirámide."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "picos": [
@@ -24921,6 +25125,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "pigmentacion": [
@@ -25251,6 +25461,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "pinsapares": [
@@ -27313,6 +27529,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ]
+  ],
+  "piron": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

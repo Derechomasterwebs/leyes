@@ -241,6 +241,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-65",
       "Artículo 65. Acampada Provisional para eventos."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación funcional: la red regional de"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-57",
+      "Artículo 57. Servicio de intervención familiar."
     ]
   ],
   "doce": [
@@ -1379,6 +1391,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-141",
+      "Artículo 141. Garantías especiales."
     ]
   ],
   "dominio": [
@@ -8777,6 +8795,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-54",
+      "Artículo 54. Voluntades anticipadas."
     ]
   ],
   "donaciones": [
@@ -24491,6 +24515,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-23",
+      "Artículo 23. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-25",
+      "Artículo 25. Otros supuestos."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title2",
+      "art-6",
+      "Artículo 6. De la publicación del BORM."
     ]
   ],
   "domingo": [
@@ -24811,6 +24853,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-23",
+      "Artículo 23. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "domiciliario": [
@@ -25449,6 +25509,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-70",
       "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicio turístico de restauración."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-41",
+      "Artículo 41. Autoridad sanitaria."
     ]
   ],
   "dotados": [
@@ -29299,6 +29371,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-23",
       "Artículo 23. Acompañamiento asistencial."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-26",
+      "Artículo 26. Enfermos en procesos terminales."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "domestico": [
@@ -32801,6 +32885,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-15",
       "Artículo 15. Equipamientos culturales y deportivos (B)."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-79",
+      "Artículo 79. Órganos de gobierno y administración de la"
     ]
   ],
   "documentar": [
@@ -35787,6 +35877,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-21",
       "Artículo 21. Medidas específicas de apoyo a las familia"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title7",
+      "art-75",
+      "Artículo 75. Agentes de la autoridad de la Consejería c"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title9",
+      "art-53",
+      "Artículo 53. Vigilancia en la actividad de pesca."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-126",
+      "Artículo 126. La atención educativa hospitalaria y domi"
     ]
   ],
   "domiciliada": [
@@ -39771,6 +39879,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-62",
       "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title4",
+      "art-33",
+      "Artículo 33. Trazabilidad."
     ]
   ],
   "dotar": [
@@ -41431,6 +41545,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-37",
+      "Artículo 37. Zonas de protección acústica especial."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-38",
+      "Artículo 38. Zonas de situación acústica especial."
     ]
   ],
   "documentada": [
@@ -42297,6 +42423,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-105",
       "Artículo 105. Actas de inspección y de infracción."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-50",
+      "Artículo 50. Excepciones a la exigencia del consentimie"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-53",
+      "Artículo 53. Negativa a recibir un tratamiento sanitari"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-22",
+      "Artículo 22. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "dolosa": [
@@ -51267,6 +51411,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-61",
       "Artículo 61. Cooperación para el desarrollo profesional"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-35",
+      "Artículo 35. Igualdad de trato y de oportunidades en la"
     ]
   ],
   "doctores": [
@@ -55613,6 +55763,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la identidad."
     ]
   ],
   "dolosas": [
@@ -56017,6 +56173,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones de los museos y colecc"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
     ]
   ],
   "domiciliarias": [
@@ -56139,6 +56301,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-124",
       "Artículo 124. Obligaciones posadoptivas de las personas"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-41",
+      "Artículo 41. Modalidades."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-42",
+      "Artículo 42. Concepto."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-41",
+      "Artículo 41. Inspección."
     ]
   ],
   "domina": [
@@ -58055,6 +58235,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-59",
       "Artículo 59. Conciliación en el empleo público."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la corresponsabilidad familiar y"
+    ],
+    [
+      "BOE-A-2011-399",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-48",
+      "Artículo 48. Tratamiento de las infracciones en las ord"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-39",
+      "Artículo 39. Excepciones."
     ]
   ],
   "donantes": [
@@ -60633,6 +60843,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
     ]
   ],
   "doctoradas": [
@@ -66503,6 +66719,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-27",
       "Artículo 27. Programa de reeducación a hombres con prob"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-135",
+      "Artículo 135. Representación de los trabajadores."
     ]
   ],
   "domesticadas": [
@@ -70555,6 +70777,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes de las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-81",
+      "Artículo 81. Servicio de apoyo a la emancipación."
     ]
   ],
   "donacions": [

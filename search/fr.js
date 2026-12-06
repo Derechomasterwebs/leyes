@@ -9453,6 +9453,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos con libertad de horario."
     ]
   ],
   "fraudulentas": [
@@ -11303,6 +11309,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-10",
       "Artículo 10. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-41",
+      "Artículo 41. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-5",
+      "Artículo 5. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-87",
+      "Artículo 87. Nivel básico."
     ]
   ],
   "fraccionadas": [
@@ -12377,6 +12407,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-28",
       "Artículo 28. Información de los contratos."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-49",
+      "Artículo 49. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-16",
+      "Artículo 16. Características de la información previa a"
     ]
   ],
   "francesa": [
@@ -13321,6 +13363,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-53",
       "Artículo 53. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "frio": [
@@ -15893,6 +15941,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-29",
+      "Artículo 29. Estadísticas y estudios de la Administraci"
     ]
   ],
   "frutas": [
@@ -17569,6 +17623,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-26",
       "Artículo 26. Contenido del plan de actuación integral."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-24",
+      "Artículo 24. Colaboración con otros territorios de leng"
     ]
   ],
   "fronteras": [
@@ -19299,6 +19359,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-40",
       "Artículo 40. Participación en redes europeas de coopera"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-57",
+      "Artículo 57. Planificación turística."
     ]
   ],
   "fraudulenta": [
@@ -22049,6 +22115,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-30",
       "Artículo 30. Tarifas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
     ]
   ],
   "franjas": [
@@ -22765,6 +22837,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-19",
       "Artículo 19. Del transporte a la demanda."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-31",
+      "Artículo 31. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title6",
+      "art-68",
+      "Artículo 68. Responsabilidad patrimonial por daños prod"
     ]
   ],
   "frustrar": [
@@ -22887,6 +22989,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-48",
       "Artículo 48. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-30",
+      "Artículo 30. Ejercicio de sus derechos."
     ]
   ],
   "fraccionamiento": [
@@ -23839,6 +23947,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura de la Dirección de Salud Mental."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "fraccionara": [
@@ -23889,6 +24009,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-15",
       "Artículo 15. Fraccionamiento, suspensión, reducción o s"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "fraccionables": [
@@ -25075,6 +25201,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-47",
       "Artículo 47. Acciones y medidas de prevención."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-35",
+      "Artículo 35. Las competencias básicas."
     ]
   ],
   "framework": [
@@ -28741,6 +28879,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-33",
       "Artículo 33. Protección y reparación del daño."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-35",
+      "Artículo 35. Las competencias básicas."
     ]
   ],
   "fracasado": [
@@ -29159,6 +29303,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-78",
       "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas especialmente protegidas."
     ]
   ],
   "franquicias": [
@@ -29345,6 +29495,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-10",
       "Artículo 10. Tipos únicos para contingencias comunes y "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
     ]
   ],
   "franqueo": [
@@ -32357,6 +32513,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title14",
       "art-147",
       "Artículo 147. Mejora de la conectividad del hábitat."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-30",
+      "Artículo 30. Condiciones de franqueabilidad de peces."
     ]
   ],
   "franqueables": [
@@ -35381,6 +35543,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-24",
       "Artículo 24. Obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho a un medio ambiente saludable."
     ]
   ],
   "fruticultura": [
@@ -35499,6 +35667,22 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones."
+    ]
+  ],
+  "franquiciadores": [
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ]
+  ],
+  "fresnedas": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

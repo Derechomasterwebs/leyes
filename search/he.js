@@ -3969,6 +3969,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "herramientas": [
@@ -6465,6 +6471,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title2",
+      "art-10",
+      "Artículo 10. Autorización y excepciones."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto y contenidos."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipificación de las infracciones."
     ]
   ],
   "hemerotecas": [
@@ -16551,6 +16587,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-74",
       "Artículo 74. Derechos de las personas menores de edad c"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-37",
+      "Artículo 37. Criterios generales para la aplicación de "
     ]
   ],
   "heterogenea": [
@@ -17773,6 +17815,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-119",
       "Artículo 119. Autorización administrativa de helipuerto"
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento sancionador y medidas provis"
     ]
   ],
   "helicopteros": [
@@ -17955,6 +18003,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-6",
       "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title2",
+      "art-10",
+      "Artículo 10. Autorización y excepciones."
     ]
   ],
   "hemoterapia": [
@@ -19847,6 +19907,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Propiedad de las piezas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-61",
+      "Artículo 61. Adquisición mediante la ocupación."
     ]
   ],
   "herido": [
@@ -22563,6 +22629,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-9",
       "Artículo 9. Contenido de los Programas de Actuación Edi"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-50",
+      "Artículo 50. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-120",
+      "Artículo 120. Principios de equidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-123",
+      "Artículo 123. Recursos materiales y personales de apoyo"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-147",
+      "Artículo 147. Las secciones bilingües."
     ]
   ],
   "heterosexual": [
@@ -22749,6 +22839,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-169",
       "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-13",
+      "Artículo 13. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title4",
+      "art-22",
+      "Artículo 22. Tipificación y prescripción de infraccione"
     ]
   ],
   "henos": [
@@ -22965,6 +23079,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-10",
+      "Artículo 10. Características de las instalaciones y de "
     ]
   ],
   "herir": [
@@ -24527,6 +24653,22 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ]
+  ],
+  "herreros": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "hermoso": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

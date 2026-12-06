@@ -7237,6 +7237,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-11",
       "Artículo 11. Reglas generales."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-7",
+      "Artículo 7. Límite de las indemnizaciones por daños fís"
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title2",
+      "art-9",
+      "Artículo 9. Reparación por daños materiales."
     ]
   ],
   "dato": [
@@ -11717,6 +11729,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-108",
       "Artículo 108. Concurrencia de sanciones y vinculaciones"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-78",
+      "Artículo 78. Servicio de adopción."
     ]
   ],
   "dada": [
@@ -13265,6 +13283,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title6",
+      "art-68",
+      "Artículo 68. Responsabilidad patrimonial por daños prod"
     ]
   ],
   "danza": [
@@ -14551,6 +14575,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "dandosele": [
@@ -14753,6 +14783,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la información."
     ]
   ],
   "dados": [
@@ -16173,6 +16209,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de la caza."
+    ],
+    [
+      "BOE-A-2011-2213",
+      "title1",
+      "art-3",
+      "Artículo 3. Cesión de los bienes."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-81",
+      "Artículo 81. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title1",
+      "art-2",
+      "Artículo 2. La acción de cazar."
     ]
   ],
   "dacion": [
@@ -17803,6 +17857,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "danando": [
@@ -19823,6 +19895,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-55",
+      "Artículo 55. Utilización de perros y de otros medios au"
     ]
   ],
   "danada": [
@@ -19927,6 +20005,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-128",
       "Artículo 128. Restauración del medio natural dañado."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-24",
+      "Artículo 24. Alojamiento provisional."
     ]
   ],
   "danado": [
@@ -20765,6 +20849,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-76",
+      "Artículo 76. Consecuencias del incumplimiento de los pr"
     ]
   ],
   "data": [
@@ -23621,6 +23711,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-9",
       "Artículo 9. Promoción."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "damnificada": [
@@ -23853,6 +23949,26 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-18",
       "Artículo 18. Objeto y datos del Registro."
+    ]
+  ],
+  "datada": [
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-104",
+      "Artículo 104. Inicio del procedimiento. Solicitud de in"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-107",
+      "Artículo 107. Información pública, informes sectoriales"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-58",
+      "Artículo 58. Definición y tratamiento de la historia cl"
     ]
   ]
 };

@@ -19589,6 +19589,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-49",
       "Artículo 49. Delegación de facultades del consejo recto"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-56",
+      "Artículo 56. Competencia de gestión y poder de represen"
     ]
   ],
   "maniobras": [
@@ -26645,6 +26651,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-63",
       "Artículo 63. Comisión de Seguridad Vial de Euskadi."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-77",
+      "Artículo 77. Servicio de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-65",
+      "Artículo 65. Comercialización y transporte de piezas de"
     ]
   ],
   "matricula": [
@@ -45543,6 +45561,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-40",
       "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title5",
+      "art-85",
+      "Artículo 85. Órgano ambiental y órgano sustantivo."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 8/1997, de 23 de dic"
     ]
   ],
   "mantendran": [
@@ -51447,6 +51477,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-21",
+      "Artículo 21. Becas y ayudas al estudio."
     ]
   ],
   "maximos": [
@@ -59129,6 +59165,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-26",
       "Artículo 26. Modificación del complemento de atención c"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-142",
+      "Artículo 142. Servicio de comedor escolar."
     ]
   ],
   "matrimonio": [
@@ -61731,6 +61773,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-92",
       "Artículo 92. Consejo Agrario, Alimentario y de Desarrol"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-152",
+      "Artículo 152. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title7",
+      "art-71",
+      "Artículo 71. Sociedades Locales de Cazadores y otras en"
     ]
   ],
   "mandatarios": [
@@ -78139,6 +78193,48 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-30",
+      "Artículo 30. Derechos de las mujeres prostituidas."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias susceptibles de mediación."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title4",
+      "art-45",
+      "Artículo 45. Protocolos de Intervención."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-34",
+      "Artículo 34. Confidencialidad de otros datos especialme"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-64",
+      "Artículo 64. Derechos de acceso a la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-7",
+      "Artículo 7. Confidencialidad de otros datos especialmen"
     ]
   ],
   "madres": [
@@ -81941,6 +82037,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-26",
       "Artículo 26. Abastecimiento de agua (P)."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-5",
+      "Artículo 5. Prerrogativas, competencias y potestades de"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-25",
+      "Artículo 25. Gobierno de la mancomunidad."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-50",
+      "Artículo 50. Aportaciones económicas de los miembros de"
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title1",
+      "art-14",
+      "Artículo 14. Asistencia y cooperación de los entes loca"
     ]
   ],
   "manteniendose": [
@@ -82747,6 +82867,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-28",
       "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento de tasación conjunta."
     ]
   ],
   "mantenidos": [
@@ -90729,6 +90855,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-91",
+      "Artículo 91. Fondo de Promoción y Formación Cooperativa"
     ]
   ],
   "marcan": [
@@ -91839,6 +91971,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title4",
+      "art-11",
+      "Artículo 11. Tratamiento de la información."
     ]
   ],
   "maestranzas": [
@@ -93417,6 +93555,78 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-50",
       "Artículo 50. Reforma de las estructuras comerciales."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-52",
+      "Artículo 52. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-55",
+      "Artículo 55. Modos de organizar la administración."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-27",
+      "Artículo 27. Miembros de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-29",
+      "Artículo 29. Composición y competencias."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-32",
+      "Artículo 32. Composición y competencias."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-33",
+      "Artículo 33. Comisión Especial de Cuentas."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-35",
+      "Artículo 35. Del Presidente de la mancomunidad."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-37",
+      "Artículo 37. Vicepresidente de la mancomunidad."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-54",
+      "Artículo 54. Adhesión posterior de municipios y entidad"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-66",
+      "Artículo 66. Procedimiento de modificación."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-68",
+      "Artículo 68. Procedimiento de disolución."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-17",
+      "Artículo 17. Fomento de la responsabilidad social empre"
     ]
   ],
   "manifestados": [
@@ -93749,6 +93959,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-94",
       "Artículo 94. Actas de Inspección."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title6",
+      "art-51",
+      "Artículo 51. Evaluación de calidad."
     ]
   ],
   "mandamientos": [
@@ -98331,6 +98547,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-30",
       "Artículo 30. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-68",
+      "Artículo 68. Procedimiento de disolución."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-71",
+      "Artículo 71. Potestades de las entidades locales menore"
     ]
   ],
   "maquetas": [
@@ -102787,6 +103015,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
     ]
   ],
   "maltratadas": [
@@ -102813,6 +103047,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-47",
       "Artículo 47. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-30",
+      "Artículo 30. Derechos de las mujeres prostituidas."
     ]
   ],
   "maria": [
@@ -104897,6 +105137,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "masiva": [
@@ -105289,6 +105535,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "materializar": [
@@ -108461,6 +108713,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-61",
       "Artículo 61. Descatalogación de espacios de la Red Natu"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-76",
+      "Artículo 76. Medidas de carácter provisional."
     ]
   ],
   "mandar": [
@@ -109731,6 +109989,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de las partes."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-30",
+      "Artículo 30. Gradación de las sanciones al mediador o l"
     ]
   ],
   "mancomunen": [
@@ -110715,6 +110979,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-54",
       "Artículo 54. Procedimiento de aprobación de los estatut"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho de los municipios y de las entidade"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-8",
+      "Artículo 8. Acuerdo expresivo de la voluntad inicial de"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-13",
+      "Artículo 13. Asamblea de aprobación provisional de los "
     ]
   ],
   "manuscrita": [
@@ -112235,6 +112517,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-16137",
+      "title2",
+      "art-22",
+      "Artículo 22. Estructura y contenido."
     ]
   ],
   "mayoritarios": [
@@ -112369,6 +112657,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title11",
+      "art-69",
+      "Artículo 69. Consejo Extremeño de Pesca."
     ]
   ],
   "marcaran": [
@@ -112467,6 +112761,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-14",
       "Artículo 14. Oferta vinculante."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title5",
+      "art-67",
+      "Artículo 67. Talleres de taxidermia."
     ]
   ],
   "masas": [
@@ -114069,6 +114369,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-21",
       "Artículo 21. Aseos."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública de la"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la corresponsabilidad familiar y"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
     ]
   ],
   "machismo": [
@@ -115035,6 +115353,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-18",
       "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title1",
+      "art-2",
+      "Artículo 2. Cursos y masas de agua."
     ]
   ],
   "mantenerlo": [
@@ -117259,6 +117583,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones y sanciones en actividades s"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-152",
+      "Artículo 152. Infracciones y sanciones en materia de li"
     ]
   ],
   "matrimoniales": [
@@ -118621,6 +118957,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-26",
       "Artículo 26. Abastecimiento de agua (P)."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones del Presidente de la mancomunida"
     ]
   ],
   "materializaciones": [
@@ -119607,6 +119949,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-95",
       "Artículo 95. Precios públicos."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
     ]
   ],
   "marquesinas": [
@@ -121727,6 +122081,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-60",
       "Artículo 60. La ordenación del sistema agrario en la Mo"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-143",
+      "Artículo 143. Suspensión de actividades y otras medidas"
     ]
   ],
   "matriculadas": [
@@ -123751,6 +124111,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-81",
+      "Artículo 81. Transmisión de las participaciones."
     ]
   ],
   "manifestarlo": [
@@ -125137,6 +125503,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividad comercial."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-7",
+      "Artículo 7. Actividad comercial mayorista."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-8",
+      "Artículo 8. Calificación de la actividad comercial."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-14",
+      "Artículo 14. Concepto y clases de establecimientos come"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "manejen": [
@@ -126345,6 +126741,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-31",
       "Artículo 31. Premios o distinciones a la artesanía de l"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-41",
+      "Artículo 41. La atención educativa."
     ]
   ],
   "maestros": [
@@ -128409,6 +128811,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "manipular": [
@@ -129125,6 +129545,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "marquista": [
@@ -131603,6 +132035,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-93",
       "Artículo 93. Celebración de las mesas de contratación."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-6",
+      "Artículo 6. Los objetivos del sistema educativo."
     ]
   ],
   "maderas": [
@@ -131797,6 +132235,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "matriculada": [
@@ -131913,6 +132357,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "masivo": [
@@ -134205,6 +134655,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-61",
       "Artículo 61. Obligaciones de los propietarios y poseedo"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-153",
+      "Artículo 153. Infracciones y sanciones en materia verti"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "manuscritos": [
@@ -135631,6 +136099,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-20",
       "Artículo 20. Estrategias de las medidas de sensibilizac"
+    ],
+    [
+      "BOE-A-2011-2213",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen del personal."
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y formas de violencia de género."
     ]
   ],
   "matroneria": [
@@ -137221,6 +137701,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento como museo de Euskadi."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-54",
+      "Artículo 54. Relación con el Espacio Europeo de Investi"
     ]
   ],
   "masivos": [
@@ -137481,6 +137967,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-34",
       "Artículo 34. Medios de caza."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices Sectoriales de Equipamiento Co"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-35",
+      "Artículo 35. Prohibición de procedimientos masivos o no"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-87",
+      "Artículo 87. Infracciones muy graves y sus sanciones."
     ]
   ],
   "macroeconomicos": [
@@ -137957,6 +138467,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-89",
       "Artículo 89. Reestructuración del patrimonio empresaria"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "manipulen": [
@@ -141595,6 +142117,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-26",
       "Artículo 26. La Asamblea General."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-85",
+      "Artículo 85. Infracciones leves y sus sanciones."
     ]
   ],
   "manto": [
@@ -142751,6 +143279,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-24",
       "Artículo 24. Funciones de la Biblioteca de Castilla-La "
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-11",
+      "Artículo 11. Coordinación entre la Administración Auton"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title1",
+      "art-7",
+      "Artículo 7. El servicio educativo público de Castilla-L"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-69",
+      "Artículo 69. Estructura y oferta."
     ]
   ],
   "maquinista": [
@@ -144195,6 +144741,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Documentos de titularidad pública y patrimo"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
     ]
   ],
   "manufacturadas": [
@@ -144975,6 +145527,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública de la"
     ]
   ],
   "manteniendolos": [
@@ -145465,6 +146023,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-55",
+      "Artículo 55. Utilización de perros y de otros medios au"
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
     ]
   ],
   "masticar": [
@@ -145761,6 +146331,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Régimen sucesorio."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-69",
+      "Artículo 69. Delegación de facultades."
     ]
   ],
   "maltratarlos": [
@@ -145905,6 +146481,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title6",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "machista": [
@@ -146945,6 +147527,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
     ]
   ],
   "maquinistas": [
@@ -149555,6 +150143,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-43",
       "Artículo 43. Toma de muestras."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title5",
+      "art-49",
+      "Artículo 49. Potestad sancionadora."
     ]
   ],
   "manuscrito": [
@@ -150795,6 +151395,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-17",
       "Artículo 17. Bonificaciones."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la instalación o actividad"
     ]
   ],
   "may": [
@@ -151993,6 +152599,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Adscripciones compartidas."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "magistral": [
@@ -154209,6 +154821,42 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-19",
       "Artículo 19. Creación y composición."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title2",
+      "art-6",
+      "Artículo 6. de los medios de comunicación social."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-31",
+      "Artículo 31. Igualdad de trato y de oportunidades en la"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title4",
+      "art-56",
+      "Artículo 56. Código de buenas prácticas para combatir l"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-89",
+      "Artículo 89. Otras enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-95",
+      "Artículo 95. Centros docentes."
     ]
   ],
   "marchena": [
@@ -156845,6 +157493,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-59",
+      "Artículo 59. Acciones cinegéticas que requieren comunic"
     ]
   ],
   "machacadas": [
@@ -156955,6 +157609,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-27",
       "Artículo 27. Presidencia de la mancomunidad."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-35",
+      "Artículo 35. Del Presidente de la mancomunidad."
     ]
   ],
   "mandaren": [
@@ -157429,6 +158089,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "marcaciones": [
@@ -157603,6 +158269,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Sanciones."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
     ]
   ],
   "mancillen": [
@@ -158889,6 +159561,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-130",
       "Artículo 130. Atención educativa."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-21",
+      "Artículo 21. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-142",
+      "Artículo 142. Servicio de comedor escolar."
     ]
   ],
   "madrugada": [
@@ -161317,6 +162001,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-119",
       "Artículo 119. Modificación del artículo 8 de la Ley 19/"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-46",
+      "Artículo 46. Acción popular."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-48",
+      "Artículo 48. Tratamiento de la información sobre maltra"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-35",
+      "Artículo 35. Excepciones al derecho a la confidencialid"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-7",
+      "Artículo 7. Confidencialidad de otros datos especialmen"
     ]
   ],
   "mainstreaming": [
@@ -161777,6 +162485,42 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación de la Ley 3/2003, de 13 de fe"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-136",
+      "Artículo 136. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-7",
+      "Artículo 7. Perspectiva de género en las estadísticas y"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos de las mujeres que viven en el me"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title4",
+      "art-55",
+      "Artículo 55. Prevención de la discriminación retributiv"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title5",
+      "art-59",
+      "Artículo 59. El Defensor del Pueblo de Castilla-La Manc"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title6",
+      "art-63",
+      "Artículo 63. La interlocución entre las administracione"
     ]
   ],
   "magnetofonos": [
@@ -161823,6 +162567,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-23",
       "Artículo 23. Deber de conservación y uso."
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title2",
+      "art-3",
+      "Artículo 3. Promoción y divulgación de valores relativo"
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title3",
+      "art-7",
+      "Artículo 7. Fomento de la formación en materia de segur"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-77",
+      "Artículo 77. Colaboración con empresas y universidades."
     ]
   ],
   "mafias": [
@@ -163359,6 +164121,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones en materia de salud pública."
     ]
   ],
   "masificacion": [
@@ -163459,6 +164227,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "maximizarlo": [
@@ -164261,6 +165035,14 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-93",
       "Artículo 93. Sobre la atención de emergencia y especial"
+    ]
+  ],
+  "matabuena": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

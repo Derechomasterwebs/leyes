@@ -811,6 +811,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-98",
       "Artículo 98. Rutas de transporte de sustancias peligros"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-59",
+      "Artículo 59. Concepto de desprotección grave."
+    ],
+    [
+      "BOE-A-2011-399",
+      "title4",
+      "art-39",
+      "Artículo 39. Zonas saturadas."
     ]
   ],
   "clasificacion": [
@@ -21379,6 +21391,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-72",
+      "Artículo 72. Competencias de las entidades locales meno"
     ]
   ],
   "claras": [
@@ -25203,6 +25221,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-44",
       "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglamentación técnica."
     ]
   ],
   "claros": [
@@ -26093,6 +26123,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-13",
       "Artículo 13. Mejora de la regulación."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices Sectoriales de Equipamiento Co"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-48",
+      "Artículo 48. Ordenanzas municipales."
     ]
   ],
   "claro": [
@@ -28463,6 +28505,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-45",
       "Artículo 45. Dispensa."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-145",
+      "Artículo 145. Otros supuestos de restablecimiento de la"
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title3",
+      "art-22",
+      "Artículo 22. La Administración pública consumidora."
     ]
   ],
   "clinicas": [
@@ -33981,6 +34035,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-103",
+      "Artículo 103. El proyecto educativo."
     ]
   ],
   "clasico": [
@@ -34603,6 +34663,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-11",
       "Artículo 11. Categorías de familias numerosas."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de los terrenos."
     ]
   ],
   "clasifiquen": [
@@ -34953,6 +35019,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-61",
       "Artículo 61. Modificación del artículo 120 de la Ley 5/"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-43",
+      "Artículo 43. Planes Técnicos de Caza."
     ]
   ],
   "clasifique": [
@@ -36073,6 +36145,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "cloro": [
@@ -38077,6 +38155,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-52-bis",
       "Artículo 52 bis. Publicidad y comercialización de activ"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-147",
+      "Artículo 147. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title4",
+      "art-20",
+      "Artículo 20. Actividad clandestina."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-50",
+      "Artículo 50. Concepto."
     ]
   ],
   "clausurar": [
@@ -38649,6 +38751,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-28",
       "Artículo 28. Actuaciones del personal inspector de la c"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title7",
+      "art-72",
+      "Artículo 72. Funciones de la inspección de turismo."
     ]
   ],
   "clasificandolas": [
@@ -38693,6 +38801,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-27",
       "Artículo 27. Comprobación e información."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-5",
+      "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
     ]
   ],
   "climas": [

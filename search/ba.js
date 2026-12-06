@@ -4991,6 +4991,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title3",
+      "art-25",
+      "Artículo 25. Ejecución de las obras."
     ]
   ],
   "bancarios": [
@@ -7723,6 +7729,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-45",
+      "Artículo 45. Concepto."
     ]
   ],
   "bano": [
@@ -23441,6 +23453,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-72",
       "Artículo 72. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "bancaria": [
@@ -25451,6 +25475,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-16",
       "Artículo 16. Etiquetado obligatorio de los productos ar"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicio turístico de restauración."
     ]
   ],
   "barcelona": [
@@ -37043,6 +37073,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-59",
       "Artículo 59. Hotel Balneario."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-33",
+      "Artículo 33. Especialización."
     ]
   ],
   "bachiller": [
@@ -37897,6 +37933,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-19",
       "Artículo 19. Creación del Fondo de Capital Semilla Mixt"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-94",
+      "Artículo 94. Oferta."
     ]
   ],
   "bachillerato": [
@@ -42379,6 +42421,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "barcas": [
@@ -43111,6 +43159,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-20",
       "Artículo 20. Condiciones y efectos de la integración de"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title6",
+      "art-55",
+      "Artículo 55. Planes de orientación comercial."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-45",
+      "Artículo 45. Concepto."
     ]
   ],
   "baile": [
@@ -43859,6 +43919,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "bateas": [
@@ -44617,6 +44683,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-37",
+      "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-56",
+      "Artículo 56. Modalidades de caza."
     ]
   ],
   "bastando": [
@@ -45039,6 +45117,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-186",
       "Artículo 186. Sanciones."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-68",
+      "Artículo 68. Procedimiento de disolución."
     ]
   ],
   "baterias": [
@@ -46701,6 +46785,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves y sus sanciones."
     ]
   ],
   "barata": [
@@ -48179,6 +48281,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-80",
       "Artículo 80. Bares."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "ballenera": [
@@ -48835,6 +48943,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-2491",
+      "title6",
+      "art-19",
+      "Artículo 19. Ejercicio de la función inspectora."
     ]
   ],
   "baremada": [
@@ -49669,6 +49783,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "bastare": [
@@ -50383,6 +50509,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-93",
       "Artículo 93. Sobre la atención de emergencia y especial"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title2",
+      "art-59",
+      "Artículo 59. Convenios de cooperación."
     ]
   ],
   "ballesteros": [
@@ -53229,6 +53361,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-47",
       "Artículo 47. Recuperación de zonas ambientalmente degra"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title1",
+      "art-2",
+      "Artículo 2. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title2",
+      "art-8",
+      "Artículo 8. Aguas sometidas a régimen especial."
     ]
   ],
   "banistas": [
@@ -55025,6 +55169,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-80",
       "Artículo 80. Bares."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
     ]
   ],
   "banderines": [
@@ -56627,6 +56777,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-36",
       "Artículo 36. Municiones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "balmis": [
@@ -57999,6 +58155,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-48",
+      "Artículo 48. El cazador y el personal auxiliar."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-53",
+      "Artículo 53. Permisos de caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-59",
+      "Artículo 59. Acciones cinegéticas que requieren comunic"
     ]
   ],
   "bario": [
@@ -58173,6 +58353,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title4",
+      "art-48",
+      "Artículo 48. El cazador y el personal auxiliar."
     ]
   ],
   "bagaje": [
@@ -59117,6 +59303,28 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-72",
       "Artículo 72. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y categorías."
+    ]
+  ],
+  "bantegal": [
+    [
+      "BOE-A-2011-2546",
+      "title2",
+      "art-16",
+      "Artículo 16. Reorganización de los instrumentos de gest"
+    ]
+  ],
+  "basardilla": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

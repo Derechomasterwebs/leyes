@@ -1547,6 +1547,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-24",
       "Artículo 24. Composición."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-13",
+      "Artículo 13. Consejo Asesor de Comercio del Principado "
     ]
   ],
   "overa": [
@@ -1859,6 +1865,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-16",
       "Artículo 16. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-46",
+      "Artículo 46. Salud y Género."
     ]
   ],
   "ovocitos": [

@@ -52321,6 +52321,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-42",
       "Artículo 42. Derechos de especial protección de la infa"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-33",
+      "Artículo 33. Especialización."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "estibadora": [
@@ -69685,6 +69697,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title13",
       "art-77",
       "Artículo 77. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "establece": [
@@ -83145,6 +83163,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-48",
       "Artículo 48. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
     ]
   ],
   "escalamiento": [
@@ -88939,6 +88963,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-38",
+      "Artículo 38. Principios generales."
     ]
   ],
   "estudiantil": [
@@ -107511,6 +107541,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-73",
       "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-124",
+      "Artículo 124. Régimen de prestación del trabajo."
     ]
   ],
   "especificadas": [
@@ -125243,6 +125279,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-54",
       "Artículo 54. Carácter de las dotaciones y recursos."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title7",
+      "art-87",
+      "Artículo 87. Presupuesto."
     ]
   ],
   "estatutaria": [
@@ -128951,6 +128993,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-33",
+      "Artículo 33. Enfermedades y epizootias."
     ]
   ],
   "estaba": [
@@ -130271,6 +130319,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-62",
       "Artículo 62. Pensiones."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-32",
+      "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-35",
+      "Artículo 35. Clasificación y categorías."
     ]
   ],
   "estarlo": [
@@ -130893,6 +130953,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "eslabones": [
@@ -132003,6 +132069,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18",
       "Artículo 18. Uniformidad."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "estrellas": [
@@ -142365,6 +142437,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-64",
       "Artículo 64. Requisitos de acceso al régimen de concier"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-7",
+      "Artículo 7. Capital social y responsabilidad."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title8",
+      "art-49",
+      "Artículo 49. Revocación de la autorización en las explo"
     ]
   ],
   "estipulados": [
@@ -142955,6 +143039,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-63",
       "Artículo 63. Efectos de los conciertos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-15",
+      "Artículo 15. La cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title9",
+      "art-91",
+      "Artículo 91. Efectos del concierto social."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title2",
+      "art-7",
+      "Artículo 7. Adquisición y pérdida de la condición de mi"
     ]
   ],
   "estipulado": [
@@ -144159,6 +144261,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-9",
       "Artículo 9. Servicios integrales de apoyo a la creación"
+    ],
+    [
+      "BOE-A-2011-402",
+      "title8",
+      "art-84",
+      "Artículo 84. Acceso a las prestaciones y servicios."
     ]
   ],
   "escritura": [
@@ -147353,6 +147461,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-22",
       "Artículo 22. Plan de organización turística de Galicia."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title3",
+      "art-153",
+      "Artículo 153. Cooperativas integrales."
     ]
   ],
   "estimarse": [
@@ -148057,6 +148171,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-30",
       "Artículo 30. Concesiones y autorizaciones."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-51",
+      "Artículo 51. Responsabilidad penal."
     ]
   ],
   "estipulada": [
@@ -150799,6 +150919,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Bibliotecas digitales."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-77",
+      "Artículo 77. Servicio de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title5",
+      "art-90",
+      "Artículo 90. Servicio de centro de día."
     ]
   ],
   "estimar": [
@@ -154115,6 +154247,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-88",
       "Artículo 88. Clases y procedimiento."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-109",
+      "Artículo 109. Escisión."
     ]
   ],
   "estuvieren": [
@@ -159847,6 +159985,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones de los museos y colecc"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-12",
+      "Artículo 12. Ordenación e inspección farmacéutica."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title3",
+      "art-24",
+      "Artículo 24. Red de Alertas Farmacéuticas de Castilla y"
     ]
   ],
   "estacionamientos": [
@@ -160385,6 +160535,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-102",
       "Artículo 102. Pacto sucesorio y donación mortis causa."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-58",
+      "Artículo 58. Conflictos de intereses con la cooperativa"
     ]
   ],
   "esperados": [
@@ -160957,6 +161113,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-30",
       "Artículo 30. Evaluación externa de políticas públicas."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title7",
+      "art-20",
+      "Artículo 20. Relaciones con la consejería competente en"
     ]
   ],
   "estimulando": [
@@ -161217,6 +161379,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-19215",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "escape": [
@@ -166323,6 +166497,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-53",
       "Artículo 53. Instrumentos de consulta popular."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para intervenir en un "
     ]
   ],
   "escorias": [
@@ -167815,6 +167995,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-22",
       "Artículo 22. Acompañamiento de los pacientes."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la libertad ideológica, religios"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la intimidad."
     ]
   ],
   "estimuladores": [
@@ -167823,6 +168015,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title6",
+      "art-52",
+      "Artículo 52. Principios de actuación de los profesional"
     ]
   ],
   "estancias": [
@@ -170347,6 +170545,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-57",
       "Artículo 57. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-39",
+      "Artículo 39. Escolarización en el primer ciclo de educa"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-127",
+      "Artículo 127. La atención educativa en los centros de r"
     ]
   ],
   "especificidades": [
@@ -173025,6 +173235,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-69",
       "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title3",
+      "art-39",
+      "Artículo 39. Contenido y publicidad de la resolución."
+    ],
+    [
+      "BOE-A-2010-19852",
+      "title2",
+      "art-5",
+      "Artículo 5. Evaluación de la responsabilidad social."
     ]
   ],
   "estampilla": [
@@ -174039,6 +174261,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-62",
       "Artículo 62. Especialización."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-33",
+      "Artículo 33. Especialización."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-44",
+      "Artículo 44. Especialidades."
     ]
   ],
   "estudiar": [
@@ -175587,6 +175821,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-65",
+      "Artículo 65. Apoderamientos generales. Gerentes y Direc"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-53",
+      "Artículo 53. Multas coercitivas."
     ]
   ],
   "estimaren": [
@@ -177589,6 +177835,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-27",
       "Artículo 27. Organización y estructura del Sistema Vasc"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title1",
+      "art-2",
+      "Artículo 2. Función de servicio público."
     ]
   ],
   "estructuralmente": [
@@ -178049,6 +178301,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a la educación."
     ]
   ],
   "esperas": [
@@ -181585,6 +181843,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-28",
       "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2010-20072",
+      "title4",
+      "art-45",
+      "Artículo 45. Protocolos de Intervención."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-14",
+      "Artículo 14. Investigación biosanitaria y biotecnológic"
     ]
   ],
   "estamental": [
@@ -183981,6 +184251,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Directrices de actuación."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title3",
+      "art-23",
+      "Artículo 23. Organización territorial del sistema."
     ]
   ],
   "esperarian": [
@@ -186817,6 +187093,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-49",
       "Artículo 49. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-44",
+      "Artículo 44. Clases de asambleas."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title9",
+      "art-158",
+      "Artículo 158. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-30",
+      "Artículo 30. Gradación de las sanciones al mediador o l"
     ]
   ],
   "estribo": [
@@ -187201,6 +187495,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "espontaneamente": [
@@ -187865,6 +188165,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-48",
       "Artículo 48. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-68",
+      "Artículo 68. Impugnación de acuerdos del Consejo rector"
     ]
   ],
   "escena": [
@@ -187993,6 +188299,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18",
       "Artículo 18. Proyectos de actuación paisajística."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "especifican": [
@@ -189149,6 +189461,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-9",
       "Artículo 9. El precio en los productos y servicios."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title1",
+      "art-10",
+      "Artículo 10. El precio de los productos y servicios."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title3",
+      "art-26",
+      "Artículo 26. Información sobre los horarios comerciales"
     ]
   ],
   "estacionado": [
@@ -191015,6 +191339,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-27",
       "Artículo 27. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title4",
+      "art-30",
+      "Artículo 30. Gradación de las sanciones al mediador o l"
     ]
   ],
   "estimarla": [
@@ -191325,6 +191655,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-27",
       "Artículo 27. Naturaleza de las prestaciones."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-30",
+      "Artículo 30. Otros accesos."
     ]
   ],
   "escalonada": [
@@ -192123,6 +192459,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Organización."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-51",
+      "Artículo 51. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-20",
+      "Artículo 20. Otorgamiento del consentimiento por repres"
     ]
   ],
   "estimo": [
@@ -192977,6 +193325,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-108",
       "Artículo 108. Escisión de sociedades cooperativas en ot"
+    ],
+    [
+      "BOE-A-2011-1145",
+      "title1",
+      "art-3",
+      "Artículo 3. Controles."
     ]
   ],
   "escoger": [
@@ -193357,6 +193711,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos de las personas usuarias de los se"
+    ],
+    [
+      "BOE-A-2011-976",
+      "title2",
+      "art-11",
+      "Artículo 11. Sesión informativa y designación del media"
     ]
   ],
   "escojan": [
@@ -193563,6 +193923,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-55",
       "Artículo 55. Información juvenil."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "estrictas": [
@@ -194305,6 +194671,48 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-10",
       "Artículo 10. Formación preventiva y promoción de la sal"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-41",
+      "Artículo 41. Responsabilidades del Sistema Público de S"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-6",
+      "Artículo 6. La protección de la salud y la promoción de"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title2",
+      "art-7",
+      "Artículo 7. Prevención de las enfermedades y de las def"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-46",
+      "Artículo 46. Orientaciones metodológicas."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-51",
+      "Artículo 51. Orientación y acción tutorial."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-57",
+      "Artículo 57. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-121",
+      "Artículo 121. Las necesidades educativas del alumnado."
     ]
   ],
   "esfuercen": [
@@ -194517,6 +194925,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-11",
       "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title3",
+      "art-41",
+      "Artículo 41. La atención educativa."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-142",
+      "Artículo 142. Servicio de comedor escolar."
     ]
   ],
   "estandarizacion": [
@@ -195773,6 +196193,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-48",
+      "Artículo 48. Tratamiento de la información sobre maltra"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información epidemiológica."
     ]
   ],
   "escapes": [
@@ -196407,6 +196851,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-16",
+      "Artículo 16. Tipología de equipamientos comerciales."
     ]
   ],
   "esir": [
@@ -197465,6 +197915,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-11",
       "Artículo 11. Plan General del Turismo."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-57",
+      "Artículo 57. Planificación turística."
     ]
   ],
   "esterilizadoras": [
@@ -198833,6 +199289,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-123",
+      "Artículo 123. Recursos materiales y personales de apoyo"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-126",
+      "Artículo 126. La atención educativa hospitalaria y domi"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-141",
+      "Artículo 141. Servicio de transporte escolar."
     ]
   ],
   "estetico": [
@@ -199125,6 +199599,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-17",
       "Artículo 17. Escolarización en centros de educación esp"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-124",
+      "Artículo 124. Modalidades de respuesta específica."
     ]
   ],
   "estimularan": [
@@ -199259,6 +199739,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-15",
       "Artículo 15. Objetivos generales de la Administración."
+    ],
+    [
+      "BOE-A-2011-2547",
+      "title7",
+      "art-114",
+      "Artículo 114. Responsabilidad social corporativa."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-15",
+      "Artículo 15. La colaboración del alumnado."
     ]
   ],
   "escolarizar": [
@@ -199427,6 +199919,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-42",
       "Artículo 42. La Escuela inclusiva."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-102",
+      "Artículo 102. Principios generales."
     ]
   ],
   "escalonado": [
@@ -200015,6 +200513,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen horario del alumbrado exterior."
     ]
   ],
   "estudiados": [
@@ -200779,6 +201283,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-74",
       "Artículo 74. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública de la"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-48",
+      "Artículo 48. Medios de comunicación de titularidad públ"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-51",
+      "Artículo 51. Imagen de las mujeres en la publicidad."
     ]
   ],
   "estigmatizantes": [
@@ -201483,6 +202005,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-33",
       "Artículo 33. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
     ]
   ],
   "escoja": [
@@ -202257,6 +202785,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-20",
+      "Artículo 20. Menores."
     ]
   ],
   "estimatorios": [
@@ -202415,6 +202949,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Período transitorio."
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-71",
+      "Artículo 71. Potestades de las entidades locales menore"
+    ],
+    [
+      "BOE-A-2010-19049",
+      "title2",
+      "art-5",
+      "Artículo 5. Carácter de urgencia y silencio positivo."
     ]
   ],
   "estandarizar": [
@@ -204951,6 +205497,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
     ]
   ],
   "escayola": [
@@ -205417,6 +205969,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-29",
       "Artículo 29. Expulsión de los socios."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-32",
+      "Artículo 32. Exclusión de socios."
     ]
   ],
   "esmero": [
@@ -206081,6 +206639,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-21",
       "Artículo 21. División territorial."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores."
     ]
   ],
   "estanques": [
@@ -206215,6 +206779,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-25",
       "Artículo 25. Aguas de pesca privada."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title1",
+      "art-2",
+      "Artículo 2. Cursos y masas de agua."
     ]
   ],
   "estacionadas": [
@@ -206621,6 +207191,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-60",
       "Artículo 60. Constitución del capital social."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-90",
+      "Artículo 90. Fondo de Reserva Obligatorio."
     ]
   ],
   "especulativo": [
@@ -207831,6 +208407,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-78",
       "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2011-2108",
+      "title8",
+      "art-49-bis",
+      "Artículo 49 bis. Adopción de medidas preventivas en sit"
     ]
   ],
   "escombreras": [
@@ -208045,6 +208627,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-21",
       "Artículo 21. Análisis de la demanda y del grado de sati"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-49",
+      "Artículo 49. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-16",
+      "Artículo 16. Características de la información previa a"
     ]
   ],
   "estimarlo": [
@@ -209349,6 +209943,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente Ley Foral."
     ]
   ],
   "estudie": [
@@ -209405,6 +210005,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-20",
       "Artículo 20. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title4",
+      "art-15",
+      "Artículo 15. Universidades."
     ]
   ],
   "escudos": [
@@ -209857,6 +210463,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title3",
+      "art-17",
+      "Artículo 17. Iluminación artística y comercial."
     ]
   ],
   "escenica": [
@@ -211623,6 +212235,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-139",
       "Artículo 139. Calificación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-71",
+      "Artículo 71. Comisión o comité de recursos."
     ]
   ],
   "escrupulosamente": [
@@ -212489,6 +213107,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "esponjas": [
@@ -213295,6 +213919,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-36",
+      "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "escaseen": [
@@ -214219,6 +214855,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title12",
       "art-42",
       "Artículo 42. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-128",
+      "Artículo 128. Atención específica a la escuela rural."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title6",
+      "art-141",
+      "Artículo 141. Servicio de transporte escolar."
     ]
   ],
   "especulativos": [
@@ -215453,6 +216101,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-23",
       "Artículo 23. Tratamiento de la información en los medio"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title1",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública de la"
+    ],
+    [
+      "BOE-A-2011-2708",
+      "title3",
+      "art-49",
+      "Artículo 49. Prevención de la discriminación por razón "
     ]
   ],
   "esoterismo": [
@@ -216223,6 +216883,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-51",
+      "Artículo 51. Otorgamiento del consentimiento por repres"
     ]
   ],
   "estacionados": [
@@ -216387,6 +217053,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title5",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "escenicos": [
@@ -216977,6 +217649,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-28",
+      "Artículo 28. Los parques científico-tecnológicos."
     ]
   ],
   "espirado": [
@@ -217239,6 +217917,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title5",
+      "art-86",
+      "Artículo 86. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-58",
+      "Artículo 58. Calidad turística."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title7",
+      "art-154",
+      "Artículo 154. Organización de la formación permanente."
     ]
   ],
   "estimulados": [
@@ -217603,6 +218299,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de calidad institucional."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos del alumnado."
     ]
   ],
   "espesantes": [
@@ -218831,6 +219533,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-73",
       "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades turísticas complementarias y c"
     ]
   ],
   "escombrera": [
@@ -220189,6 +220897,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title5",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "estiaje": [
@@ -220443,6 +221157,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos de los hijos e hijas de las vícti"
+    ],
+    [
+      "BOE-A-2011-2706",
+      "title5",
+      "art-29",
+      "Artículo 29. Ayudas escolares."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title5",
+      "art-47",
+      "Artículo 47. Modalidades."
     ]
   ],
   "estivella": [
@@ -222021,6 +222747,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "estriadas": [
@@ -223165,6 +223897,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-88",
       "Artículo 88. Clases y procedimiento."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-109",
+      "Artículo 109. Escisión."
     ]
   ],
   "estabilizarse": [
@@ -227535,6 +228273,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-111",
       "Artículo 111. Escolarización del alumnado con necesidad"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-125",
+      "Artículo 125. Los centros de educación especial."
     ]
   ],
   "escherichia": [
@@ -229219,6 +229963,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "estereorradian": [
@@ -230769,6 +231519,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación funcional: la red regional de"
     ]
   ],
   "estratificado": [
@@ -231241,6 +231997,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de los pacientes menores de edad."
+    ],
+    [
+      "BOE-A-2010-17710",
+      "title7",
+      "art-24",
+      "Artículo 24. Colaboración con otros territorios de leng"
     ]
   ],
   "escuche": [
@@ -231529,6 +232291,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "estandarice": [
@@ -232331,6 +233099,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "espantadas": [
@@ -233495,6 +234281,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "estatuillas": [
@@ -234057,6 +234849,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20074",
+      "title2",
+      "art-11",
+      "Artículo 11. Características fotométricas de los pavime"
     ]
   ],
   "espeleismo": [
@@ -234245,6 +235049,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Reparto vinculado a Centros de Educación I"
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title5",
+      "art-122",
+      "Artículo 122. Detección y planificación de la respuesta"
     ]
   ],
   "estigmatizado": [
@@ -235279,6 +236089,38 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-26",
       "Artículo 26. Dirección operativa."
+    ]
+  ],
+  "estipulare": [
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-76",
+      "Artículo 76. Obligación de aportación al capital social"
+    ]
+  ],
+  "esquematico": [
+    [
+      "BOE-A-2011-2547",
+      "title6",
+      "art-104",
+      "Artículo 104. Inicio del procedimiento. Solicitud de in"
+    ]
+  ],
+  "espinar": [
+    [
+      "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "estacados": [
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ]
 };

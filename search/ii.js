@@ -2001,6 +2001,12 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title4",
       "art-55",
       "Artículo 55. Aplicación de lodos de depuración en los s"
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "iia": [
@@ -2081,6 +2087,12 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2011-401",
+      "title1",
+      "art-3",
+      "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
   ],
   "iiib": [

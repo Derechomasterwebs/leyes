@@ -6597,6 +6597,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalación de cerramientos cinegéticos en"
     ]
   ],
   "quedara": [
@@ -9091,6 +9097,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title4",
+      "art-38",
+      "Artículo 38. Información."
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-61",
+      "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2010-15624",
+      "title4",
+      "art-103",
+      "Artículo 103. El proyecto educativo."
     ]
   ],
   "quality": [
@@ -9605,6 +9629,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-24",
       "Artículo 24. Contingencias personales."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-49",
+      "Artículo 49. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-59",
+      "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-18",
+      "Artículo 18. El consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido de la historia clínica."
     ]
   ],
   "quinientos": [
@@ -10171,6 +10219,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-35",
       "Artículo 35. Forma y contenido de convocatoria de la as"
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho de información."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-53",
+      "Artículo 53. Asambleas generales de Delegados y Delegad"
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-53",
+      "Artículo 53. Multas coercitivas."
     ]
   ],
   "quorum": [
@@ -14815,6 +14881,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-14",
+      "Artículo 14. Concepto y clases de establecimientos come"
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicio turístico de restauración."
     ]
   ],
   "quintas": [
@@ -15387,6 +15465,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-15",
       "Artículo 15. Elección."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección."
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title2",
+      "art-24",
+      "Artículo 24. El Consejo Asesor de Contenidos y de Progr"
+    ],
+    [
+      "BOE-A-2011-2107",
+      "title4",
+      "art-33",
+      "Artículo 33. Compensación por razón de servicio público"
     ]
   ],
   "queja": [
@@ -20981,6 +21077,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido de la historia clínica."
     ]
   ],
   "quimicamente": [
@@ -29523,6 +29625,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-65",
       "Artículo 65. Sanciones."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title6",
+      "art-59",
+      "Artículo 59. Sanciones."
     ]
   ],
   "quincena": [
@@ -30271,6 +30379,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title4",
+      "art-29",
+      "Artículo 29. Derecho a la intimidad."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title5",
+      "art-40",
+      "Artículo 40. Información sobre listas de espera."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title7",
+      "art-61",
+      "Artículo 61. La conservación de la documentación clínic"
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la intimidad."
     ]
   ],
   "quirurgicas": [
@@ -30723,6 +30855,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-61",
       "Artículo 61. Políticas de salud."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-49",
+      "Artículo 49. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-18688",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia sanitaria."
     ]
   ],
   "queriendo": [
@@ -30967,6 +31111,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-66",
       "Artículo 66. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2010-19850",
+      "title1",
+      "art-1",
+      "Artículo 1. Texto Refundido de las disposiciones dictad"
     ]
   ],
   "querosenos": [
@@ -31647,6 +31797,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento de aprobación del gasto y de"
+    ],
+    [
+      "BOE-A-2011-555",
+      "title3",
+      "art-81",
+      "Artículo 81. Atribuciones de la Junta Vecinal."
     ]
   ],
   "quebrantare": [
@@ -32403,6 +32559,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-11",
       "Artículo 11. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2011-1141",
+      "title4",
+      "art-41",
+      "Artículo 41. Responsabilidades del Sistema Público de S"
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2010-16139",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "quemador": [
@@ -34341,6 +34515,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-101",
       "Artículo 101. No realización de proyectos."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-89",
+      "Artículo 89. Imputación de pérdidas."
     ]
   ],
   "queso": [
@@ -35563,6 +35743,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title10",
+      "art-57",
+      "Artículo 57. Infracciones menos graves."
     ]
   ],
   "queserias": [
@@ -36155,6 +36341,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-39",
       "Artículo 39. Derecho de voto."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-49",
+      "Artículo 49. Derecho de voto."
     ]
   ],
   "quijote": [
@@ -37459,6 +37651,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title3",
+      "art-38",
+      "Artículo 38. Otras prohibiciones."
     ]
   ],
   "quilometros": [

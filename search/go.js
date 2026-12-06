@@ -3091,6 +3091,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2010-17980",
+      "title5",
+      "art-41",
+      "Artículo 41. Autoridad sanitaria."
     ]
   ],
   "gozar": [
@@ -8473,6 +8479,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2011-2549",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen económico, financiero, presupuesta"
+    ],
+    [
+      "BOE-A-2011-554",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gocen": [
@@ -13367,6 +13385,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-94",
       "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2010-20073",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades turísticas complementarias y c"
     ]
   ],
   "gonzalo": [
@@ -14083,6 +14107,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-30",
       "Artículo 30. Superficie útil de exposición y venta al p"
+    ],
+    [
+      "BOE-A-2011-2621",
+      "title2",
+      "art-16",
+      "Artículo 16. Tipología de equipamientos comerciales."
     ]
   ],
   "goverment": [
@@ -14351,6 +14381,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2010-19048",
+      "title6",
+      "art-39",
+      "Artículo 39. Prohibiciones en todas las aguas."
     ]
   ],
   "gobernarlos": [

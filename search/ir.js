@@ -643,6 +643,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-68",
       "Artículo 68. Imposición de sanciones accesorias, correl"
+    ],
+    [
+      "BOE-A-2011-2210",
+      "title4",
+      "art-44",
+      "Artículo 44. Daños al dominio público viario."
+    ],
+    [
+      "BOE-A-2010-15029",
+      "title3",
+      "art-17",
+      "Artículo 17. Otras medidas."
     ]
   ],
   "iran": [
@@ -9273,6 +9285,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-976",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para intervenir en un "
     ]
   ],
   "irrogarian": [
@@ -9693,6 +9711,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title11",
       "art-85",
       "Artículo 85. De las circunstancias modificativas de la "
+    ],
+    [
+      "BOE-A-2010-19851",
+      "title8",
+      "art-88",
+      "Artículo 88. Criterios de graduación de las sanciones."
     ]
   ],
   "irrenunciables": [
@@ -10993,6 +11017,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-27",
       "Artículo 27. Tipo de infracciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-50",
+      "Artículo 50. Excepciones a la exigencia del consentimie"
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-54",
+      "Artículo 54. Voluntades anticipadas."
     ]
   ],
   "irrecuperable": [
@@ -11901,6 +11937,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title41",
       "art-1896",
       "Artículo 1896."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-16",
+      "Artículo 16. Inscripción registral. Sociedad irregular."
     ]
   ],
   "irrefutable": [
@@ -12213,6 +12255,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-87",
       "Artículo 87. Fusión especial."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-90",
+      "Artículo 90. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-91",
+      "Artículo 91. Fondo de Promoción y Formación Cooperativa"
     ]
   ],
   "iris": [
@@ -12365,6 +12419,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title11",
+      "art-80",
+      "Artículo 80. Infracciones."
+    ],
+    [
+      "BOE-A-2010-15622",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "irrepartibles": [
@@ -12439,6 +12505,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-16",
       "Artículo 16. Destino de los fondos y reservas."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title4",
+      "art-160",
+      "Artículo 160. Infracciones administrativas."
     ]
   ],
   "irreemplazable": [
@@ -12623,6 +12695,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-21",
       "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-19960",
+      "title3",
+      "art-23",
+      "Artículo 23. Derecho a comunicaciones y visitas de los "
     ]
   ],
   "irion": [
@@ -12917,6 +12995,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-45",
       "Artículo 45. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-402",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
     ]
   ],
   "irrepartibilidad": [
@@ -12925,6 +13009,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-78",
       "Artículo 78. Transformación."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-90",
+      "Artículo 90. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2011-2707",
+      "title2",
+      "art-92",
+      "Artículo 92. Fondo de Reserva Voluntario."
     ]
   ],
   "irrazonada": [
@@ -13365,6 +13461,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-70",
       "Artículo 70. Responsabilidad en accidentes de tráfico o"
+    ]
+  ],
+  "irracionalmente": [
+    [
+      "BOE-A-2010-19960",
+      "title6",
+      "art-54",
+      "Artículo 54. Voluntades anticipadas."
     ]
   ]
 };

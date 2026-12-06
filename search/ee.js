@@ -219,6 +219,12 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title6",
       "art-22",
       "Artículo 22. Facultades de actuación de los inspectores"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title3",
+      "art-24",
+      "Artículo 24. Universidad de Extremadura y otras institu"
     ]
   ],
   "eei": [
@@ -227,6 +233,12 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title7",
       "art-44",
       "Artículo 44. Estrategias para la calidad, el reconocimi"
+    ],
+    [
+      "BOE-A-2010-19047",
+      "title5",
+      "art-54",
+      "Artículo 54. Relación con el Espacio Europeo de Investi"
     ]
   ],
   "eee": [
