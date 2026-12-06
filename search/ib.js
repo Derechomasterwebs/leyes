@@ -1295,6 +1295,72 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-30",
       "Artículo 30. Competiciones de ámbito de las Illes Balea"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-22",
+      "Artículo 22. Conferencia interinsular en materia de juv"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-72",
+      "Artículo 72. Reconocimiento."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-74",
+      "Artículo 74. Representación de los consejos de la juven"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-24",
+      "Artículo 24. Estructura."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-35",
+      "Artículo 35. Definición y funciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-39",
+      "Artículo 39. Administraciones municipales."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-30",
+      "Artículo 30. Hecho insular."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza de los consejos insulares."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "ibc": [
@@ -2799,6 +2865,78 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-15",
+      "Artículo 15. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-18",
+      "Artículo 18. Coordinación de acciones entre consejerías"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisión interdepartamental de políticas d"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-20",
+      "Artículo 20. Otras formas de coordinación."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-22",
+      "Artículo 22. Conferencia interinsular en materia de juv"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-37",
+      "Artículo 37. Plan estratégico de políticas de juventud "
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-39",
+      "Artículo 39. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-41",
+      "Artículo 41. Evaluación del impacto."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-44",
+      "Artículo 44. Estadísticas y estudios de la comunidad au"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-105",
+      "Artículo 105. Órganos competentes."
     ]
   ],
   "ibarrangelua": [

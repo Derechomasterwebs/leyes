@@ -6051,6 +6051,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-54",
       "Artículo 54. Promoción de la innovación."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title4",
+      "art-26",
+      "Artículo 26. Protocolos de coordinación entre ámbitos s"
     ]
   ],
   "ultimacion": [

@@ -6537,6 +6537,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
     ]
   ],
   "elaborando": [
@@ -7091,6 +7097,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-55",
       "Artículo 55. Atención comunitaria."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-13",
+      "Artículo 13. Planificación y participación y colaboraci"
     ]
   ],
   "elaboracion": [
@@ -17479,6 +17491,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-42",
       "Artículo 42. Municipios."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-18",
+      "Artículo 18. Ejercicio profesional a través de platafor"
     ]
   ],
   "eliminar": [
@@ -28833,6 +28851,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-128",
       "Artículo 128. Órganos de representación."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de flexibilización."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-74",
+      "Artículo 74. Representación de los consejos de la juven"
     ]
   ],
   "electorales": [
@@ -30619,6 +30649,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-37",
       "Artículo 37. Planificación estratégica y contrato progr"
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-4",
+      "Artículo 4. Calidad."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-48",
+      "Artículo 48. Condiciones de accesibilidad de las activi"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-48",
+      "Artículo 48. Censo de entidades juveniles."
     ]
   ],
   "electoral": [
@@ -42715,6 +42763,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-60",
       "Artículo 60. Planificación de medidas de circularidad e"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-25",
+      "Artículo 25. La Junta Interinsular de Archivos."
     ]
   ],
   "elegible": [
@@ -44285,6 +44339,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-75",
       "Artículo 75. Decretos legislativos."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title4",
+      "art-16",
+      "Artículo 16. Comisiones Técnicas Provinciales de Atenci"
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-8",
+      "Artículo 8. Contribuyentes."
     ]
   ],
   "elevado": [
@@ -45785,6 +45851,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title14",
       "art-136",
       "Artículo 136. Personas habilitadas."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title4",
+      "art-30",
+      "Artículo 30. Finalidad."
     ]
   ],
   "electivos": [
@@ -50431,6 +50503,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-14",
+      "Artículo 14. Miembros."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-60",
+      "Artículo 60. Miembros."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo Asesor de Ciencia, Tecnología e "
     ]
   ],
   "elevados": [
@@ -52185,6 +52275,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-92",
       "Artículo 92. Composición de las mesas de contratación."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-19",
+      "Artículo 19. Junta de portavoces."
     ]
   ],
   "eliminatorias": [
@@ -52235,6 +52331,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-44",
       "Artículo 44. Procedimiento de acceso a empleos."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
     ]
   ],
   "electrificacion": [
@@ -54655,6 +54757,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-131",
       "Artículo 131. Anotación de sanciones."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-27",
+      "Artículo 27. Resolución de actuaciones previas y proyec"
     ]
   ],
   "elevaciones": [
@@ -54705,6 +54813,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-21",
+      "Artículo 21. Naturaleza y composición."
     ]
   ],
   "eliminen": [
@@ -54917,6 +55037,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Acción pública en materia de protección civ"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-8",
+      "Artículo 8. Mujeres con discapacidad."
     ]
   ],
   "eliminando": [
@@ -55357,6 +55483,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-24",
       "Artículo 24. Inclusión social."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-40",
+      "Artículo 40. Derecho a la educación inclusiva."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-28",
+      "Artículo 28. Impulso y promoción de carreras científica"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento simplificado de elaboración "
     ]
   ],
   "elegibilidad": [
@@ -56827,6 +56977,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-101",
       "Artículo 101. Autonomía de gestión de los centros públi"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-28",
+      "Artículo 28. Informe previo de viabilidad y declaración"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-28",
+      "Artículo 28. Atenciones sanitarias específicas."
     ]
   ],
   "eliminarse": [
@@ -56997,6 +57165,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-65",
       "Artículo 65. Funciones de la gestión documental."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-63",
+      "Artículo 63. Calificación de los documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-65",
+      "Artículo 65. Eliminación de los documentos."
     ]
   ],
   "elevandose": [
@@ -57345,6 +57525,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-86",
+      "Artículo 86. Sujetos responsables."
     ]
   ],
   "electroliticos": [
@@ -58045,6 +58231,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-42",
       "Artículo 42. Criterios para la aprobación del plan."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-12",
+      "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
     ]
   ],
   "elevarla": [
@@ -58149,6 +58341,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-10",
       "Artículo 10. Plan de Acción para la Movilidad Sostenibl"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-17",
+      "Artículo 17. La Dirección Ejecutiva."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisión interdepartamental de políticas d"
     ]
   ],
   "elevarlas": [
@@ -58697,6 +58901,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eliminado": [
@@ -59719,6 +59929,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-57",
       "Artículo 57. Procedimiento de modificación no sustancia"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-53",
+      "Artículo 53. El Comité Regional Vitivinícola."
     ]
   ],
   "elimine": [
@@ -62151,6 +62367,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-114",
       "Artículo 114. Efectos de la pérdida del régimen de cons"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-70",
+      "Artículo 70. Información relativa a los instrumentos ar"
     ]
   ],
   "elaboradoras": [
@@ -62841,6 +63063,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-56",
       "Artículo 56. Función interventora."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "electoras": [
@@ -64545,6 +64773,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15. Identificación de amenazas y adopción de m"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-42",
+      "Artículo 42. Prácticas educativas inclusivas."
     ]
   ],
   "eliminara": [
@@ -65333,6 +65567,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-22",
       "Artículo 22. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-49",
+      "Artículo 49. Prescripción de infracciones y sanciones."
     ]
   ],
   "eligiese": [
@@ -65453,6 +65693,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-23",
       "Artículo 23. Fase de oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
     ]
   ],
   "electrificada": [
@@ -66329,6 +66575,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas y entidades beneficiarias del mece"
+    ]
+  ],
+  "elije": [
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ]
 };

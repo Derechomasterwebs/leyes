@@ -4461,6 +4461,48 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-73",
       "Artículo 73. Finalización."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-41",
+      "Artículo 41. Cultura y estrategia para una educación in"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo y ámbito de las medidas de prevenc"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-24",
+      "Artículo 24. Responsabilidad institucional en la detecc"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-43",
+      "Artículo 43. Competencia de los municipios."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-35",
+      "Artículo 35. Garantía de los derechos de las personas j"
     ]
   ],
   "eran": [
@@ -4745,6 +4787,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-54",
       "Artículo 54. Desafectación."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-121",
+      "Artículo 121. Liquidación de concesiones y autorizacion"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-122",
+      "Artículo 122. Derecho de adquisición preferente."
     ]
   ],
   "erupciones": [
@@ -5509,6 +5563,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-6",
+      "Artículo 6. Contribuyentes, sujetos pasivos y responsab"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "eruptivos": [
@@ -6131,6 +6197,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto de proyecto o actividad cultural."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-12",
+      "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
     ]
   ],
   "erasmus": [
@@ -8599,6 +8671,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eringii": [
@@ -9223,6 +9301,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-52",
       "Artículo 52. Acceso a la información de las personas jó"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ]
 };

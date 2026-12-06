@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "title3",
       "art-83-bis",
       "Artículo 83 bis. Clases, competencia y ordenación."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
     ]
   ],
   "windsurfing": [

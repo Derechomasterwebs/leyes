@@ -3755,6 +3755,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "chos": [
@@ -4839,6 +4845,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-29",
       "Artículo 29. Actuaciones en memoria y dignidad de las v"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-28",
+      "Artículo 28. Impulso y promoción de carreras científica"
     ]
   ],
   "chabolistas": [

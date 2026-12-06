@@ -4251,6 +4251,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-53",
       "Artículo 53. Provisión universal y pública de cuidados."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho general de información sobre los r"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-41",
+      "Artículo 41. Manifestaciones de la responsabilidad."
     ]
   ],
   "ofrecer": [
@@ -13461,6 +13473,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-14",
       "Artículo 14. Derechos de las personas usuarias turístic"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-18",
+      "Artículo 18. Presupuesto."
     ]
   ],
   "ofrecerse": [
@@ -13991,6 +14015,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-47",
       "Artículo 47. Información sobre precios."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
     ]
   ],
   "ofertadas": [
@@ -15219,6 +15249,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-70",
       "Artículo 70. Redistribución forzosa."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "ofertar": [
@@ -15779,6 +15815,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-89",
       "Artículo 89. Funciones básicas y ámbito de aplicación d"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-35",
+      "Artículo 35. Garantías para la realización de obras de "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "ofrecido": [
@@ -18679,6 +18739,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-82",
       "Artículo 82. Medidas de apoyo a la conciliación de la v"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-26",
+      "Artículo 26. Comunicación horizontal."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas encaminadas a garantizar la autono"
     ]
   ],
   "ofrecen": [
@@ -19727,6 +19799,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-138",
       "Artículo 138. Infracciones en materia de información pr"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-84",
+      "Artículo 84. Sesiones informativas."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-86",
+      "Artículo 86. Requisitos previos para la valoración técn"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-88",
+      "Artículo 88. Efectos de la declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-89",
+      "Artículo 89. Revocación de la declaración de la idoneid"
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "ofrecera": [
@@ -21905,6 +22007,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-12",
+      "Artículo 12. Registro y simplificación administrativa."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
     ]
   ],
   "ofreciera": [
@@ -24449,6 +24563,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title14",
       "art-197",
       "Artículo 197. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "ofertarse": [
@@ -24661,6 +24781,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-125",
       "Artículo 125. Modalidades."
+    ],
+    [
+      "BOE-A-2023-7338",
+      "title3",
+      "art-8",
+      "Artículo 8. Libre iniciativa económica."
     ]
   ],
   "oficios": [
@@ -26793,6 +26919,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las mujeres."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación, coordinación y criterios de"
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-7",
+      "Artículo 7. Equidad social."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-7",
+      "Artículo 7. Fomento de los canales cortos de comerciali"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-12",
+      "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-28",
+      "Artículo 28. Impulso y promoción de carreras científica"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-29",
+      "Artículo 29. Carrera y actividad científica de las muje"
     ]
   ],
   "ofrecerla": [
@@ -27085,6 +27253,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-72",
       "Artículo 72. Formación del personal docente en la enseñ"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-59",
+      "Artículo 59. Formación y sensibilización."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-60",
+      "Artículo 60. Colaboración en la formación de la fiscalí"
     ]
   ],
   "ofrecerles": [
@@ -27255,6 +27435,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "ofenda": [
@@ -27521,6 +27707,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-47",
       "Artículo 47. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "off": [
@@ -28341,6 +28539,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-34",
       "Artículo 34. Colaboración con otras entidades territori"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-62",
+      "Artículo 62. Modalidades."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-20",
+      "Artículo 20. Base de datos de personas individuales y f"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para la declaración de adecu"
     ]
   ],
   "ofrecerlos": [
@@ -29583,6 +29799,20 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-72",
       "Artículo 72. Derecho de baja justificada."
+    ]
+  ],
+  "ofensoras": [
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-12",
+      "Artículo 12. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-17",
+      "Artículo 17. Formación de las personas facilitadoras de"
     ]
   ]
 };

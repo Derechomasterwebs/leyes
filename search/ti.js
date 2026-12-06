@@ -14377,6 +14377,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-9",
       "Artículo 9. Responsabilidad conjunta, por omisión o por"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-178",
+      "Artículo 178. Concurrencia de sanciones."
     ]
   ],
   "titulados": [
@@ -15593,6 +15599,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-152",
       "Artículo 152. Seguro de responsabilidad profesional."
+    ],
+    [
+      "BOE-A-2022-18556",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesión de entrenador o entrenadora."
     ]
   ],
   "tipificacion": [
@@ -16779,6 +16797,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-4",
       "Artículo 4. Tipicidad."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-26",
+      "Artículo 26. Tipicidad."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title5",
+      "art-46",
+      "Artículo 46. Tipicidad."
     ]
   ],
   "tipificar": [
@@ -17069,6 +17099,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-4",
       "Artículo 4. Tipicidad."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-34",
+      "Artículo 34. Potestad sancionadora de los entes locales"
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title5",
+      "art-43",
+      "Artículo 43. Ámbito de aplicación."
     ]
   ],
   "tir": [
@@ -18233,6 +18275,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-71",
       "Artículo 71. Áreas especiales de acogida para autocarav"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tiendan": [
@@ -21189,6 +21237,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-78",
       "Artículo 78. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-25",
+      "Artículo 25. Negocios jurídicos de adquisición."
     ]
   ],
   "tic": [
@@ -21683,6 +21737,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-27",
+      "Artículo 27. Educación y formación."
     ]
   ],
   "tipifique": [
@@ -25511,6 +25571,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
     ]
   ],
   "tipificarse": [
@@ -28349,6 +28415,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-142",
       "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-79",
+      "Artículo 79. Responsabilidad de las infracciones."
     ]
   ],
   "titularidades": [
@@ -28951,6 +29023,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-140",
       "Artículo 140. Características generales."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title4",
+      "art-17",
+      "Artículo 17. Gestión cooperativa y sostenible del ciclo"
     ]
   ],
   "tireostatico": [
@@ -29271,6 +29349,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-65",
       "Artículo 65. Modos de aprovechamiento."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-44",
+      "Artículo 44. Negocios jurídicos de transmisión."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-132",
+      "Artículo 132. Contratos."
     ]
   ],
   "tipifi": [
@@ -30355,6 +30445,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-2-5",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "tirteafuera": [
@@ -31243,6 +31339,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-16",
       "Artículo 16. Concurso de normas."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Municipios."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "tiflotecnico": [
@@ -32605,6 +32713,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-34",
       "Artículo 34. Tarifas."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-84",
+      "Artículo 84. Información, señalización y seguridad."
     ]
   ],
   "titulari": [

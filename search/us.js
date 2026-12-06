@@ -5503,6 +5503,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Municipios."
     ]
   ],
   "usados": [
@@ -9069,6 +9081,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-30",
       "Artículo 30. Uso general."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-97",
+      "Artículo 97. Condiciones de accesibilidad en los servic"
     ]
   ],
   "usaran": [
@@ -11613,6 +11637,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usado": [
@@ -12137,6 +12167,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-36",
       "Artículo 36. Fin de la condición de residuo."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-114",
+      "Artículo 114. Contenido del acuerdo de autorización de "
     ]
   ],
   "usual": [
@@ -12475,6 +12511,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-45",
       "Artículo 45. Información del etiquetado y presentación "
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-45",
+      "Artículo 45. Aplazamiento de pago."
     ]
   ],
   "usura": [
@@ -13221,6 +13263,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-73",
       "Artículo 73. Sistemas de licitación electrónica."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title4",
+      "art-41",
+      "Artículo 41. Presencia en internet del sector público a"
     ]
   ],
   "usada": [
@@ -13559,6 +13607,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-66",
       "Artículo 66. La recuperación de los bienes."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title4",
+      "art-84",
+      "Artículo 84. Procedimiento de recuperación posesoria."
     ]
   ],
   "usarlas": [
@@ -14505,6 +14559,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title13",
       "art-123",
       "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title4",
+      "art-84",
+      "Artículo 84. Procedimiento de recuperación posesoria."
     ]
   ],
   "usurpados": [
@@ -14525,6 +14585,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-177",
       "Artículo 177. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title4",
+      "art-84",
+      "Artículo 84. Procedimiento de recuperación posesoria."
     ]
   ],
   "usucapion": [
@@ -14719,6 +14785,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencia para alterar la calificación de"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-87",
+      "Artículo 87. Forma."
     ]
   ],
   "usuj": [

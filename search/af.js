@@ -17403,6 +17403,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-21",
       "Artículo 21. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-93",
+      "Artículo 93. Concepto y forma."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title4",
+      "art-41",
+      "Artículo 41. Presencia en internet del sector público a"
     ]
   ],
   "afiliados": [
@@ -19351,6 +19363,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-84",
       "Artículo 84. Régimen concertado."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición del modelo de agricultura social"
     ]
   ],
   "afectaran": [
@@ -20699,6 +20717,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-83",
       "Artículo 83. Medidas de apoyo a la juventud."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de la violencia de género."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-27",
+      "Artículo 27. Educación y formación."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-32",
+      "Artículo 32. Salud."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-35",
+      "Artículo 35. Garantía de los derechos de las personas j"
     ]
   ],
   "afloren": [
@@ -21021,6 +21063,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-29",
       "Artículo 29. Proceso y criterios de acceso a las plazas"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title4",
+      "art-69",
+      "Artículo 69. Dominio público."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-88",
+      "Artículo 88. Afectaciones concurrentes."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-128",
+      "Artículo 128. Planes de optimización."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias ejercidas por los ayuntamiento"
     ]
   ],
   "afectarlo": [
@@ -23035,6 +23107,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-137",
       "Artículo 137. Infracciones en materia de información, c"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-37",
+      "Artículo 37. Normas generales."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
     ]
   ],
   "afirmada": [
@@ -29531,6 +29615,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-37",
+      "Artículo 37. Actuaciones específicas en materia de incl"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-71",
+      "Artículo 71. Del acogimiento residencial."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-72",
+      "Artículo 72. Criterios de actuación en acogimiento resi"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de prevención en el ámbito educativ"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-10",
+      "Artículo 10. Coeducación."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "afectivas": [
@@ -29815,6 +29935,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-107",
       "Artículo 107. Familias colaboradoras."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-12",
+      "Artículo 12. Currículos educativos."
     ]
   ],
   "afianzando": [
@@ -31323,6 +31461,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-11",
       "Artículo 11. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-83",
+      "Artículo 83. Derechos de la persona menor de edad con r"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "afrontando": [
@@ -31421,6 +31577,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-138",
       "Artículo 138. Contenido del acuerdo escrito del deposit"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-99",
+      "Artículo 99. Procedimiento de evaluación."
     ]
   ],
   "afrontarlo": [
@@ -32643,6 +32805,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-24",
       "Artículo 24. Ámbito educativo y universitario."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-41",
+      "Artículo 41. Procedimiento de actuación en las situacio"
     ]
   ],
   "afectandolas": [

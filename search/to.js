@@ -15029,6 +15029,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-30",
       "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-34",
+      "Artículo 34. Unidad geográfica menor y unidad geográfic"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y alcance."
     ]
   ],
   "tomarse": [
@@ -16131,6 +16143,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-124",
       "Artículo 124. Controles antidopaje."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del riesgo sanitario."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tomadora": [
@@ -22845,6 +22869,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-22",
       "Artículo 22. Bienes inmateriales de interés cultural."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-8",
+      "Artículo 8. Organización del Sistema Cartográfico de Ar"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y alcance."
     ]
   ],
   "topografico": [
@@ -25605,6 +25641,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
     ]
   ],
   "tomarlo": [
@@ -26523,6 +26571,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-122",
       "Artículo 122. Facultades de la inspección de consumo."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-164",
+      "Artículo 164. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title3",
+      "art-8",
+      "Artículo 8. Personal."
     ]
   ],
   "tolerancias": [
@@ -27345,6 +27405,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-36",
       "Artículo 36. Cuerpos especiales."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y alcance."
     ]
   ],
   "topograficamente": [
@@ -27583,6 +27655,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "torre": [
@@ -27831,6 +27909,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "tomarlos": [
@@ -32251,6 +32335,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-20",
       "Artículo 20. Impactos principales del cambio climático."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "toxicocinetica": [
@@ -32707,6 +32797,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-32",
       "Artículo 32. Disposiciones específicas en el ámbito del"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-53",
+      "Artículo 53. Régimen general de usos."
     ]
   ],
   "toleradas": [
@@ -33279,6 +33375,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-23",
       "Artículo 23. Suelo de núcleo rural."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-34",
+      "Artículo 34. Unidad geográfica menor y unidad geográfic"
     ]
   ],
   "torrasa": [
@@ -34189,6 +34291,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-32",
       "Artículo 32. Detección precoz y deber de comunicación d"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
     ]
   ],
   "tomelloso": [

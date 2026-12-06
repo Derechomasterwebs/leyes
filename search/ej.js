@@ -9617,6 +9617,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Determinación de las sanciones y decomiso."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-142",
+      "Artículo 142. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-185",
+      "Artículo 185. Prescripción."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-76",
+      "Artículo 76. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-84",
+      "Artículo 84. Prescripción de las infracciones y sancion"
     ]
   ],
   "ejercitar": [
@@ -14141,6 +14165,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-22",
       "Artículo 22. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-84",
+      "Artículo 84. Ejecutividad de la sanción."
     ]
   ],
   "ejes": [
@@ -14977,6 +15007,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para la declaración de adecu"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-44",
+      "Artículo 44. Estadísticas y estudios de la comunidad au"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-57",
+      "Artículo 57. Educación en la participación."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-39",
+      "Artículo 39. Administraciones municipales."
     ]
   ],
   "eje": [
@@ -25751,6 +25817,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-26",
+      "Artículo 26. Inmuebles."
+    ],
+    [
+      "BOE-A-2023-7338",
+      "title3",
+      "art-9",
+      "Artículo 9. Eficacia en la Comunidad de Madrid de las a"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-115",
+      "Artículo 115. Encomiendas de gestión."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-116",
+      "Artículo 116. Delegación de competencias a otras admini"
     ]
   ],
   "ejecutarse": [
@@ -36923,6 +37019,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-74",
       "Artículo 74. Procedimiento de actuación."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ejecutando": [
@@ -37183,6 +37285,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-58",
       "Artículo 58. Órganos de gobierno, de representación y d"
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "ejecutase": [
@@ -41233,6 +41341,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-37",
+      "Artículo 37. Órganos competentes."
     ]
   ],
   "ejerciten": [
@@ -42179,6 +42293,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-75",
       "Artículo 75. Zonas de marisqueo, especies permitidas y "
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-8",
+      "Artículo 8. Políticas públicas y objetivos."
     ]
   ],
   "ejecutables": [
@@ -43005,6 +43125,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-98",
       "Artículo 98. Derechos individuales y derechos individua"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-115",
+      "Artículo 115. Excepciones a las prohibiciones."
     ]
   ],
   "ejemplaridad": [
@@ -44071,6 +44203,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-152",
       "Artículo 152. Seguro de responsabilidad profesional."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-30",
+      "Artículo 30. Acreditación y registro."
     ]
   ],
   "ejerciente": [
@@ -44849,6 +44987,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-47",
       "Artículo 47. Política de prevención."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-33",
+      "Artículo 33. Adquisición derivada del ejercicio de la p"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-106",
+      "Artículo 106. Necesidad de título habilitante."
     ]
   ],
   "ejercitasen": [
@@ -45521,6 +45671,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-83",
       "Artículo 83. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title8",
+      "art-161",
+      "Artículo 161. Procedimiento."
     ]
   ],
   "ejecutaba": [
@@ -47729,6 +47885,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-25",
       "Artículo 25. Adscripción."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-58",
+      "Artículo 58. Potestades del personal inspector."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-78",
+      "Artículo 78. Profesionales de las políticas y del ámbit"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-106",
+      "Artículo 106. Procedimiento para la delegación de compe"
     ]
   ],
   "ejecutor": [
@@ -47851,6 +48025,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "ejecutores": [
@@ -47979,6 +48159,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-30",
       "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido."
     ]
   ],
   "ejerciere": [
@@ -50623,6 +50809,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "ejercitarlos": [
@@ -51033,6 +51225,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-50",
       "Artículo 50. Efectos de los planes especiales y de los "
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-36",
+      "Artículo 36. Definición y criterios para la planificaci"
     ]
   ],
   "ejercitan": [
@@ -51101,6 +51299,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-136",
       "Artículo 136. Bonificaciones."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-33",
+      "Artículo 33. Atribuciones."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ejeme": [

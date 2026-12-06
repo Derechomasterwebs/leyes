@@ -5121,6 +5121,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-118",
       "Artículo 118. Responsabilidad."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-41",
+      "Artículo 41. Procedimiento de actuación en las situacio"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-57",
+      "Artículo 57. Disposiciones comunes al ejercicio de la g"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-145",
+      "Artículo 145. Relaciones con la Jurisdicción civil y pe"
     ]
   ],
   "guardadores": [
@@ -5813,6 +5831,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-9",
       "Artículo 9. Responsabilidad conjunta, por omisión o por"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-51",
+      "Artículo 51. El Plan Individualizado de Protección."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-54",
+      "Artículo 54. Promoción de la tutela ordinaria."
     ]
   ],
   "guardador": [
@@ -6707,6 +6743,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-111",
       "Artículo 111. Solicitud de información pública."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-22",
+      "Artículo 22. Centros de adiestramiento de animales."
     ]
   ],
   "guardar": [
@@ -9625,6 +9667,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-7",
       "Artículo 7. Circunstancias modificativas de la responsa"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación y participación en otras entidades"
     ]
   ],
   "guie": [
@@ -12529,6 +12577,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-125",
       "Artículo 125. Medidas de conciliación en las actividade"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-33",
+      "Artículo 33. Denuncias."
     ]
   ],
   "gubernamental": [
@@ -15253,6 +15307,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title5",
+      "art-48",
+      "Artículo 48. Buen gobierno."
     ]
   ],
   "guardas": [
@@ -15681,6 +15747,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-78",
       "Artículo 78. Presunción de veracidad y deber de colabor"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones de los Equipos Interdisciplinare"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-60",
+      "Artículo 60. Guarda por resolución judicial."
     ]
   ],
   "guinovart": [
@@ -16123,6 +16201,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-122",
       "Artículo 122. Garantías informativas y de participación"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-172",
+      "Artículo 172. Criterios para la graduación de las sanci"
     ]
   ],
   "guardadas": [
@@ -17139,6 +17223,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-74",
       "Artículo 74. Decretos leyes."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas de seguridad de los documentos ele"
     ]
   ],
   "guiarse": [
@@ -17249,6 +17345,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-83",
       "Artículo 83. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-82",
+      "Artículo 82. Graduación de las sanciones."
     ]
   ],
   "guadalajara": [
@@ -18051,6 +18153,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principio general de protección de las pers"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-104",
+      "Artículo 104. Criterios específicos."
     ]
   ],
   "guardados": [
@@ -19147,6 +19255,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
     ]
   ],
   "gules": [
@@ -19579,6 +19699,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "guarroman": [
@@ -20019,6 +20145,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "guadalperales": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ]
 };

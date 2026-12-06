@@ -3431,5 +3431,17 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2023-10880": {
     "fechaAct": "20251220T163959Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2023-7420": {
+    "fechaAct": "20251220T163942Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2023-4379": {
+    "fechaAct": "20251220T163933Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2022-18898": {
+    "fechaAct": "20251220T151414Z",
+    "motivo": "sin fecha informada"
   }
 };

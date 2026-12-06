@@ -1389,6 +1389,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-34",
+      "Artículo 34. Actuaciones específicas en materia de sani"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-48",
+      "Artículo 48. Detección y valoración del desamparo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-134",
+      "Artículo 134. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulares de los derechos."
     ]
   ],
   "psicologica": [
@@ -4959,6 +4983,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-104",
       "Artículo 104. Principios de actuación de los centros."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-25",
+      "Artículo 25. Gestión del alta y finalización de la pres"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "psiquicamente": [
@@ -5431,6 +5479,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-64",
       "Artículo 64. Acceso a la justicia."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-59",
+      "Artículo 59. Especialización del personal funcionario y"
     ]
   ],
   "psiquicas": [
@@ -6123,6 +6177,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Perspectiva de género transversal e interse"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-33",
+      "Artículo 33. Deporte."
     ]
   ],
   "psiquicos": [
@@ -6671,6 +6737,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-116",
       "Artículo 116. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "psicotecnicas": [
@@ -6859,6 +6931,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-52",
       "Artículo 52. Principios."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
     ]
   ],
   "ps40": [
@@ -9595,6 +9673,90 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-9",
       "Artículo 9. Actuaciones de protección social."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-37",
+      "Artículo 37. Actuaciones específicas en materia de incl"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-64",
+      "Artículo 64. Acceso de las personas y familias al progr"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-87",
+      "Artículo 87. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-50",
+      "Artículo 50. Accesibilidad a la Administración de Justi"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-11",
+      "Artículo 11. Atención Temprana."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-39",
+      "Artículo 39. Línea telefónica de información y emergenc"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-45",
+      "Artículo 45. Atención y recuperación psicosocial integr"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-13",
+      "Artículo 13. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos de adecuación."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para la declaración de adecu"
     ]
   ],
   "psicofisico": [
@@ -10515,6 +10677,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-64",
       "Artículo 64. Acceso a la justicia."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title3",
+      "art-36",
+      "Artículo 36. Comediación."
     ]
   ],
   "psicopedagogia": [
@@ -11115,6 +11283,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-91",
       "Artículo 91. Funciones en materia de medicina del depor"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-22",
+      "Artículo 22. Equipos Interdisciplinares de Protección a"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-21",
+      "Artículo 21. Composición y funciones de los Centros de "
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title5",
+      "art-32",
+      "Artículo 32. Estrategia de formación."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title9",
+      "art-75",
+      "Artículo 75. Coordinación."
     ]
   ],
   "psicofarmacos": [
@@ -12247,6 +12451,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-17",
       "Artículo 17. Composición y constitución."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-44",
+      "Artículo 44. Centros municipales de apoyo a la mujer."
     ]
   ],
   "psicometricas": [
@@ -12473,6 +12683,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Prolongación de estancias en los centros de"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para la declaración de adecu"
     ]
   ],
   "psicotecnico": [
@@ -12647,6 +12863,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-17",
       "Artículo 17. Composición y constitución."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-44",
+      "Artículo 44. Centros municipales de apoyo a la mujer."
     ]
   ],
   "psicoactivos": [
@@ -12839,6 +13061,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-154",
       "Artículo 154. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-34",
+      "Artículo 34. Actuaciones específicas en materia de sani"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-74",
+      "Artículo 74. La atención especializada en acogimiento r"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-98",
+      "Artículo 98. Derechos específicos y trato preferente de"
     ]
   ],
   "psyche": [
@@ -12911,6 +13151,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-116",
       "Artículo 116. Medidas de atención social y educativa an"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-31",
+      "Artículo 31. Salud Mental."
     ]
   ],
   "pseudonimizacion": [
@@ -12991,6 +13237,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-75",
       "Artículo 75. Programas y actividades de actividad físic"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
     ]
   ],
   "pss": [
@@ -13101,6 +13353,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-26",
       "Artículo 26. Prestaciones de servicio garantizadas y co"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-46",
+      "Artículo 46. Atención psicológica y psicoeducativa para"
     ]
   ],
   "psicopedagogicas": [
@@ -13115,6 +13373,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-35",
       "Artículo 35. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-42",
+      "Artículo 42. Prácticas educativas inclusivas."
     ]
   ],
   "psicomedicas": [
@@ -13209,6 +13473,28 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-19",
       "Artículo 19. Modelo de atención de salud mental y adicc"
+    ]
+  ],
+  "psiconeurosensorial": [
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento para el acceso a la atención"
+    ]
+  ],
+  "psicomotores": [
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ]
 };

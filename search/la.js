@@ -7825,6 +7825,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-142",
       "Artículo 142. Otras infracciones."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "laudos": [
@@ -15065,6 +15071,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Función social y valores de la actividad fí"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "lamina": [
@@ -17903,6 +17921,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-47",
       "Artículo 47. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-180",
+      "Artículo 180. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -18197,6 +18221,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lazo": [
@@ -19131,6 +19167,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-31",
       "Artículo 31. Ecodesarrollo industrial de los espacios p"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-78",
+      "Artículo 78. Comunicación horizontal y vertical."
     ]
   ],
   "latentes": [
@@ -20085,6 +20127,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-14",
+      "Artículo 14. Implantación de estructuras de red fog com"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos."
     ]
   ],
   "largometrajes": [
@@ -20801,6 +20855,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
     ]
   ],
   "lazaretos": [
@@ -21633,6 +21693,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title12",
       "art-119",
       "Artículo 119. Modalidades y técnicas de pesca."
+    ],
+    [
+      "BOE-A-2023-8795",
+      "title2",
+      "art-7",
+      "Artículo 7. Espacios controlados de pruebas para la int"
     ]
   ],
   "lada": [
@@ -22045,6 +22111,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title14",
       "art-196",
       "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "laude": [
@@ -22659,6 +22731,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación, delimitación y extensión de l"
     ]
   ],
   "lavables": [
@@ -23247,6 +23331,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesibilidad de los sistemas de comunicac"
     ]
   ],
   "largometraje": [
@@ -26555,6 +26645,28 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios y derechos."
+    ]
+  ],
+  "landing": [
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-38",
+      "Artículo 38. Marco de la gobernanza de las tecnologías "
+    ]
+  ],
+  "lanzaran": [
+    [
+      "BOE-A-2022-15291",
+      "title5",
+      "art-33",
+      "Artículo 33. Transferencia de resultados e investigació"
     ]
   ]
 };

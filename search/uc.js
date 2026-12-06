@@ -739,6 +739,108 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title4",
       "art-11",
       "Artículo 11. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-4",
+      "Artículo 4. Especialidades en la acreditación de alguno"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-5",
+      "Artículo 5. Exención del requisito de antigüedad en el "
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de la condición de víctima de "
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-9",
+      "Artículo 9. Marco legal específico de la Protección Tem"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-10",
+      "Artículo 10. Deber de cooperación interinstitucional: i"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-13",
+      "Artículo 13. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-18",
+      "Artículo 18. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-20",
+      "Artículo 20. Base de datos de personas individuales y f"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-24",
+      "Artículo 24. Resoluciones de formalización del acogimie"
     ]
   ],
   "ucranianas": [
@@ -747,6 +849,18 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title1",
       "art-11-bis",
       "Artículo 11 bis. Oficina española para la Reconstrucció"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-20",
+      "Artículo 20. Base de datos de personas individuales y f"
     ]
   ],
   "ucits": [
@@ -769,6 +883,18 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title3",
       "art-17",
       "Artículo 17. Tripulantes ucranianos."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-10",
+      "Artículo 10. Deber de cooperación interinstitucional: i"
     ]
   ],
   "ucraniana": [
@@ -785,6 +911,30 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title4",
       "art-48",
       "Artículo 48. Asimilación de las personas solicitantes d"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-9",
+      "Artículo 9. Marco legal específico de la Protección Tem"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-10",
+      "Artículo 10. Deber de cooperación interinstitucional: i"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-24",
+      "Artículo 24. Resoluciones de formalización del acogimie"
     ]
   ],
   "uc0272": [

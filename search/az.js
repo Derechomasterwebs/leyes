@@ -381,6 +381,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-40",
       "Artículo 40. Ayudas que no se integran en la base impon"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-21",
+      "Artículo 21. Medidas dirigidas a la producción y su des"
     ]
   ],
   "azar": [
@@ -1687,6 +1693,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-18",
       "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "azul": [
@@ -2313,6 +2331,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-9",
       "Artículo 9. Uso de los símbolos."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-43",
+      "Artículo 43. Símbolo de accesibilidad para la movilidad"
     ]
   ],
   "azudes": [
@@ -3037,6 +3061,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "azur": [

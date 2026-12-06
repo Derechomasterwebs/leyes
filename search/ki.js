@@ -181,6 +181,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "kilogramos": [

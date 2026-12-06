@@ -12707,6 +12707,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-29",
       "Artículo 29. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-142",
+      "Artículo 142. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-44",
+      "Artículo 44. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-76",
+      "Artículo 76. Prescripción de infracciones y sanciones."
     ]
   ],
   "votado": [
@@ -13961,6 +13979,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-33",
       "Artículo 33. Estatuto de la oposición."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-20",
+      "Artículo 20. Carácter y elección."
     ]
   ],
   "voluntariado": [
@@ -16567,6 +16591,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios reguladores de la información ge"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-4",
+      "Artículo 4. Cómputo de las plazas a incluir en la ofert"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "volcanicas": [
@@ -17339,6 +17387,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-102",
+      "Artículo 102. Seguimiento de las medidas."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-104",
+      "Artículo 104. Criterios específicos."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de los procesos."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title3",
+      "art-46",
+      "Artículo 46. Atributos peculiares de la mediación de co"
     ]
   ],
   "volado": [
@@ -19997,6 +20069,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-33",
       "Artículo 33. Derecho de voto: atribución y ejercicio."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-20",
+      "Artículo 20. Funcionamiento."
     ]
   ],
   "votarse": [
@@ -20223,6 +20307,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-59",
+      "Artículo 59. Debates sobre la actuación de política gen"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-61",
+      "Artículo 61. Comisiones de investigación."
     ]
   ],
   "votara": [
@@ -20351,6 +20447,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-39",
       "Artículo 39. Moción de censura."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-59",
+      "Artículo 59. Debates sobre la actuación de política gen"
     ]
   ],
   "votaron": [
@@ -22505,6 +22607,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title5",
+      "art-38",
+      "Artículo 38. Ciencia, tecnología e innovación con y par"
     ]
   ],
   "voladizas": [
@@ -22809,6 +22917,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de arranque."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title4",
+      "art-26",
+      "Artículo 26. Autorización excepcional. Supervisión de p"
     ]
   ],
   "vocalia": [
@@ -25731,6 +25851,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-37",
+      "Artículo 37. Derecho a la información."
     ]
   ],
   "volviere": [

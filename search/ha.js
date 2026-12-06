@@ -24699,6 +24699,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-64",
       "Artículo 64. Actas de inspección."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-134",
+      "Artículo 134. Frutos y rentas."
     ]
   ],
   "habilitadas": [
@@ -29615,6 +29621,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-60",
       "Artículo 60. Gastos subvencionables y no subvencionable"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "habilitados": [
@@ -33551,6 +33563,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-76",
       "Artículo 76. Responsabilidad."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidades de los titulares de docu"
     ]
   ],
   "haberla": [
@@ -34051,6 +34069,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-18",
       "Artículo 18. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-26",
+      "Artículo 26. Quejas, reclamaciones y denuncias."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "habil": [
@@ -44605,6 +44635,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-97",
       "Artículo 97. Estatutos de las federaciones deportivas d"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-37",
+      "Artículo 37. Concentración parcelaria por el sistema de"
     ]
   ],
   "habitaciones": [
@@ -46783,6 +46819,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición de las AMIC."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-16",
+      "Artículo 16. Sesión constitutiva."
     ]
   ],
   "hallarse": [
@@ -50385,6 +50433,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title14",
       "art-201",
       "Artículo 201. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-75",
+      "Artículo 75. Los centros de primera acogida y valoració"
     ]
   ],
   "hacerlas": [
@@ -50693,6 +50747,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-31",
       "Artículo 31. Requisitos específicos de las plataformas "
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-53",
+      "Artículo 53. Ejecución de los acuerdos."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-28",
+      "Artículo 28. Atenciones sanitarias específicas."
     ]
   ],
   "habersela": [
@@ -52405,6 +52471,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-33",
       "Artículo 33. La revocación de la concesión."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title3",
+      "art-17",
+      "Artículo 17. Extinción, revocación, anulación y suspens"
     ]
   ],
   "habida": [
@@ -53879,6 +53951,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-10",
       "Artículo 10. Intervención municipal en materia de activ"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-21",
+      "Artículo 21. Campañas de información."
     ]
   ],
   "hayanse": [
@@ -54799,6 +54877,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-143",
       "Artículo 143. Calificación y graduación de las infracci"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "habiendolos": [
@@ -56805,6 +56889,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-105",
       "Artículo 105. Límites de las modificaciones y revisione"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title8",
+      "art-71",
+      "Artículo 71. Recogida de información y encuestas."
     ]
   ],
   "hallada": [
@@ -57369,6 +57459,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-19",
+      "Artículo 19. Teleasistencia."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-28",
+      "Artículo 28. Atenciones sanitarias específicas."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "hallaran": [
@@ -58299,6 +58413,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-44",
       "Artículo 44. Discriminación retributiva."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-100",
+      "Artículo 100. Evaluación."
     ]
   ],
   "habilitaran": [
@@ -59153,6 +59279,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas para grupos de atención especial."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-48",
+      "Artículo 48. Detección y valoración del desamparo."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-7",
+      "Artículo 7. Equidad social."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-45",
+      "Artículo 45. Medidas en el ámbito de la educación unive"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title5",
+      "art-53",
+      "Artículo 53. Ayudas de emergencia."
     ]
   ],
   "habilitaba": [
@@ -63013,6 +63163,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos en materia de emergencias y protec"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "haberlas": [
@@ -65363,6 +65519,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-58",
+      "Artículo 58. Difusión y fomento de la creación artístic"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios rectores del ejercicio profesio"
     ]
   ],
   "hacerle": [
@@ -66027,6 +66195,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title12",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-58",
+      "Artículo 58. Ingreso de documentos."
     ]
   ],
   "hablen": [
@@ -66231,6 +66405,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-13",
       "Artículo 13. Seguridad ciudadana."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-8",
+      "Artículo 8. Criterios de distribución de la dotación mí"
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-10",
+      "Artículo 10. Fuentes de los criterios de distribución."
     ]
   ],
   "hallaba": [
@@ -66871,6 +67057,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-87",
       "Artículo 87. Medidas de apoyo a la inclusión social en "
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title5",
+      "art-56",
+      "Artículo 56. Medidas para el acceso a la vivienda y res"
     ]
   ],
   "hacerlos": [
@@ -67185,6 +67377,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de la entidad titular de las vivi"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-63",
+      "Artículo 63. Contenido y finalidad del derecho."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "habilitarla": [
@@ -68529,6 +68745,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-25",
       "Artículo 25. Capacidad."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte de animales."
     ]
   ],
   "halar": [
@@ -69533,6 +69755,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-61",
       "Artículo 61. Innovación y difusión."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "habilitarian": [
@@ -70271,6 +70499,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos generales de las entidades desti"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "hacemos": [
@@ -70855,6 +71089,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-66",
+      "Artículo 66. Gestión de la accesibilidad universal y de"
     ]
   ],
   "hangares": [

@@ -21691,6 +21691,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Salones de juego."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-7",
+      "Artículo 7. Autorizaciones de replantación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-14",
+      "Artículo 14. Expropiaciones."
     ]
   ],
   "publicitarias": [
@@ -24485,6 +24497,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-9",
       "Artículo 9. Publicaciones en la web corporativa."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-97",
+      "Artículo 97. Decretos de traspasos."
     ]
   ],
   "publicacion": [
@@ -26115,6 +26133,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-71",
       "Artículo 71. El procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-39",
+      "Artículo 39. Línea telefónica de información y emergenc"
     ]
   ],
   "publicado": [
@@ -29519,6 +29543,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-34",
       "Artículo 34. El flamenco en los medios de comunicación "
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-81",
+      "Artículo 81. Sanciones."
     ]
   ],
   "pura": [
@@ -30013,6 +30043,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-64",
+      "Artículo 64. Vinculación."
     ]
   ],
   "puntual": [
@@ -36347,6 +36383,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-50",
+      "Artículo 50. Programas y técnicas de prácticas restaura"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-13",
+      "Artículo 13. Instrumentos de colaboración y de cooperac"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitaciones terminológicas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pueblo": [
@@ -38669,6 +38729,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-145",
       "Artículo 145. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de carácter específico a adoptar p"
     ]
   ],
   "publicarlo": [
@@ -40577,6 +40643,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-67",
       "Artículo 67. Concurrencia de infracciones y delitos."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-46",
+      "Artículo 46. Medidas provisionales."
     ]
   ],
   "publicandolos": [
@@ -40935,6 +41007,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title13",
       "art-131",
       "Artículo 131. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "puentes": [
@@ -42999,6 +43077,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-54",
       "Artículo 54. Selecciones vascas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "puros": [
@@ -48939,6 +49029,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title13",
       "art-126",
       "Artículo 126. Sanciones."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-22",
+      "Artículo 22. Accesibilidad en centros educativos, de fo"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-27",
+      "Artículo 27. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-79",
+      "Artículo 79. Movilidad vertical."
     ]
   ],
   "publicitadas": [
@@ -49013,6 +49121,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-152",
       "Artículo 152. Reglas generales."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-145",
+      "Artículo 145. Procedimiento de enajenación."
     ]
   ],
   "puerperio": [
@@ -49135,6 +49249,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-15",
+      "Artículo 15. Actuaciones del Sistema Sanitario Público "
     ]
   ],
   "puntales": [
@@ -49367,6 +49487,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-35",
       "Artículo 35. Convocatoria."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-28",
+      "Artículo 28. Impulso y promoción de carreras científica"
     ]
   ],
   "purificado": [
@@ -50375,6 +50501,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-22",
       "Artículo 22. Publicidad de las oficinas de farmacia, de"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios de no discriminación y accesibi"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "publicandolas": [
@@ -51331,6 +51469,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-19",
       "Artículo 19. Los municipios de Aragón."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title4",
+      "art-23",
+      "Artículo 23. El Programa de inspección ambiental integr"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-48",
+      "Artículo 48. Censo de entidades juveniles."
     ]
   ],
   "puntuaciones": [
@@ -51801,6 +51951,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-53",
       "Artículo 53. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
     ]
   ],
   "pulverulentos": [
@@ -53819,6 +53981,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades agrícolas, ganaderas, forestal"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas públicas en favor del modelo de a"
     ]
   ],
   "publicitarlos": [
@@ -54809,6 +54983,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Acción protectora en materia de vivienda."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-21",
+      "Artículo 21. Acción protectora en materia de vivienda."
     ]
   ],
   "pupilo": [
@@ -54889,6 +55069,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-16",
+      "Artículo 16. Señales y elementos verticales."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
     ]
   ],
   "pulsacion": [
@@ -55253,6 +55445,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "putos": [
@@ -56179,6 +56377,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-26",
       "Artículo 26. Formación profesional, universidades e inv"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-37",
+      "Artículo 37. Estructura."
     ]
   ],
   "pulgada": [
@@ -56681,6 +56885,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-20",
       "Artículo 20. Supuestos susceptibles de revocación y de "
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-13",
+      "Artículo 13. Ámbito de aplicación."
     ]
   ],
   "punicion": [
@@ -56689,6 +56899,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-18",
       "Artículo 18. Non bis in idem."
+    ]
+  ],
+  "pujante": [
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-21",
+      "Artículo 21. Registro de regadíos de Aragón."
     ]
   ]
 };

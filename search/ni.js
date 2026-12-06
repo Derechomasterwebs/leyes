@@ -8713,6 +8713,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-64",
       "Artículo 64. Documentación."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentación."
     ]
   ],
   "nietos": [
@@ -11533,6 +11539,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
     ]
   ],
   "nicotina": [
@@ -11963,6 +11975,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-116",
       "Artículo 116. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "niepi": [
@@ -13491,6 +13509,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
     ]
   ],
   "nitrico": [
@@ -13667,6 +13691,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nieblas": [
@@ -13933,6 +13963,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-101",
+      "Artículo 101. Información, difusión y estudios."
     ]
   ],
   "nicho": [
@@ -14303,6 +14339,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-56-quinquies",
       "Artículo 56 quinquies. Zonificación de la Red Natura 20"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-29",
+      "Artículo 29. Gestión de otras poblaciones urbanas de an"
     ]
   ],
   "nigra": [

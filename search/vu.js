@@ -1647,6 +1647,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-25",
       "Artículo 25. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-26",
+      "Artículo 26. Quejas, reclamaciones y denuncias."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "vulnerado": [
@@ -3775,6 +3787,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Informe de vulneraciones de derechos humano"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title6",
+      "art-72",
+      "Artículo 72. Infracciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title9",
+      "art-114",
+      "Artículo 114. Mediación."
     ]
   ],
   "vulnerables": [
@@ -5573,6 +5597,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-56",
       "Artículo 56. Ordenación urbanística pormenorizada."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-21",
+      "Artículo 21. Naturaleza y composición."
     ]
   ],
   "vuelo": [
@@ -8975,6 +9005,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-25",
       "Artículo 25. Deberes de las entidades definidas como ag"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "vuelvan": [
@@ -10073,6 +10109,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-21",
       "Artículo 21. Régimen jurídico de la revocación de sanci"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-117",
+      "Artículo 117. Catálogo Riojano de Especies Amenazadas."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-119",
+      "Artículo 119. Efectos de la inclusión en el Catálogo Ri"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitaciones terminológicas."
+    ],
+    [
+      "BOE-A-2022-13476",
+      "title1",
+      "articulo-cuarto-tipo-impositivo-del-impuesto-sobre-el-valor-",
+      "Artículo cuarto. Tipo impositivo del Impuesto sobre el "
     ]
   ],
   "vui": [
@@ -11015,6 +11075,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-621-37",
       "Artículo 621-38. Cumplimiento específico."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-4",
+      "Artículo 4. Cómputo de las plazas a incluir en la ofert"
     ]
   ],
   "vuelquen": [

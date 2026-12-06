@@ -2641,6 +2641,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-6",
       "Artículo 6. Sistema Riojano de Ciencia, Tecnología e In"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-8",
+      "Artículo 8. El equipo de atención temprana: composición"
     ]
   ],
   "glp": [
@@ -3901,6 +3919,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-1",
       "Artículo 1. Localización de los dispositivos de los usu"
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
     ]
   ],
   "glosarios": [

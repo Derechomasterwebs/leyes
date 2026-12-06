@@ -5011,6 +5011,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-31",
+      "Artículo 31. Criterios de actuación."
     ]
   ],
   "oiml": [

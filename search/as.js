@@ -7035,6 +7035,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-34",
       "Artículo 34. No discriminación en los precios en funció"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios de no discriminación y accesibi"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución."
     ]
   ],
   "asistencia": [
@@ -14661,6 +14673,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-14",
       "Artículo 14. Derechos."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asimilables": [
@@ -15425,6 +15443,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-69",
       "Artículo 69. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones específicas en materia de educ"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-27",
+      "Artículo 27. Espectáculos con animales."
     ]
   ],
   "asegurar": [
@@ -28085,6 +28115,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Informes de situación del suelo."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-22",
+      "Artículo 22. Efectos de la declaración de heredera lega"
     ]
   ],
   "asociacion": [
@@ -29787,6 +29823,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-119",
       "Artículo 119. Adopción con contacto."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-155",
+      "Artículo 155. Inventario Riojano de Patrimonio Natural "
     ]
   ],
   "aspecto": [
@@ -37417,6 +37459,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de prevención en el ámbito educativ"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-10",
+      "Artículo 10. Coeducación."
     ]
   ],
   "asignaturas": [
@@ -64323,6 +64377,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-27",
+      "Artículo 27. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-79",
+      "Artículo 79. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-83",
+      "Artículo 83. Accesibilidad en edificios de titularidad "
     ]
   ],
   "asesorara": [
@@ -64745,6 +64829,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones de educación y formación para l"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-70",
+      "Artículo 70. Información relativa a los instrumentos ar"
     ]
   ],
   "asesoria": [
@@ -72083,6 +72173,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-81",
       "Artículo 81. Derecho a asociarse."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-47",
+      "Artículo 47. Funciones de la gestión documental."
     ]
   ],
   "asume": [
@@ -73979,6 +74075,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-128",
       "Artículo 128. Cooperativas de enseñanza."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto de desamparo."
     ]
   ],
   "asimilada": [
@@ -75561,6 +75663,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-100",
       "Artículo 100. Funciones."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title4",
+      "art-45",
+      "Artículo 45. Estatutos."
     ]
   ],
   "asamblearios": [
@@ -80653,6 +80761,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-60",
       "Artículo 60. Daños y perjuicios causados al dominio púb"
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "asesor": [
@@ -85083,6 +85197,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-5",
+      "Artículo 5. Única persona responsable de la unidad fami"
     ]
   ],
   "ascendera": [
@@ -85745,6 +85865,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-62",
       "Artículo 62. Titularidad y carácter patrimonial de los "
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-8",
+      "Artículo 8. Criterios de distribución de la dotación mí"
     ]
   ],
   "astillado": [
@@ -88669,6 +88795,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-9",
       "Artículo 9. Actuaciones de protección social."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-37",
+      "Artículo 37. Actuaciones específicas en materia de incl"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal y territorial de aplicación"
     ]
   ],
   "ascendiente": [
@@ -89349,6 +89487,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones y requisitos de la familia mono"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentación."
     ]
   ],
   "asegurarles": [
@@ -91207,6 +91357,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-33",
       "Artículo 33. Derecho de voto: atribución y ejercicio."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-64",
+      "Artículo 64. Reunión Plenaria ejecutiva de entidades mi"
     ]
   ],
   "asistieren": [
@@ -96053,6 +96209,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-49",
       "Artículo 49. Inclusión social."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asociativo": [
@@ -97721,6 +97889,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title13",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-19",
+      "Artículo 19. Funcionamiento."
     ]
   ],
   "asemejaran": [
@@ -98025,6 +98199,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Abogacía General de la Generalitat."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de las oficinas de información a "
     ]
   ],
   "asegurandose": [
@@ -99161,6 +99341,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-98",
       "Artículo 98. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-10",
+      "Artículo 10. Fuentes de los criterios de distribución."
     ]
   ],
   "asalariado": [
@@ -99923,6 +100109,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-128",
       "Artículo 128. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-34",
+      "Artículo 34. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-85",
+      "Artículo 85. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title4",
+      "art-34",
+      "Artículo 34. Derechos de acceso y uso de la información"
     ]
   ],
   "asignandoseles": [
@@ -100081,6 +100285,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-44",
       "Artículo 44. Efectos de la separación."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title4",
+      "art-36",
+      "Artículo 36. Deberes relativos a la producción de infor"
     ]
   ],
   "asentimiento": [
@@ -100487,6 +100697,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-41",
       "Artículo 41. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-28",
+      "Artículo 28. Aseos."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-80",
+      "Artículo 80. Aseos."
     ]
   ],
   "asesoras": [
@@ -100951,6 +101173,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-65",
       "Artículo 65. Integridad de las competiciones deportivas"
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-9",
+      "Artículo 9. Vocalías."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title3",
+      "art-13",
+      "Artículo 13. Órganos."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title3",
+      "art-14",
+      "Artículo 14. El pleno."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title3",
+      "art-15",
+      "Artículo 15. Comisiones asesoras."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title3",
+      "art-24",
+      "Artículo 24. Funcionamiento de las comisiones asesoras."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad de las actas."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title3",
+      "art-27",
+      "Artículo 27. Memoria anual."
     ]
   ],
   "asumirse": [
@@ -101455,6 +101725,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-28",
       "Artículo 28. Asentamientos de carácter rural a efectos "
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-125",
+      "Artículo 125. Concepto."
     ]
   ],
   "asistent": [
@@ -103125,6 +103401,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-53",
       "Artículo 53. Provisión universal y pública de cuidados."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-45",
+      "Artículo 45. Formación del personal de atención al públ"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-84",
+      "Artículo 84. Cartera de servicios juveniles del Gobiern"
     ]
   ],
   "asesoren": [
@@ -104557,6 +104845,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-43",
       "Artículo 43. Parcelario."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-22",
+      "Artículo 22. Accesibilidad en centros educativos, de fo"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-27",
+      "Artículo 27. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-31",
+      "Artículo 31. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-33",
+      "Artículo 33. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-34",
+      "Artículo 34. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-79",
+      "Artículo 79. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-83",
+      "Artículo 83. Accesibilidad en edificios de titularidad "
     ]
   ],
   "asalariada": [
@@ -104949,6 +105279,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title4",
+      "art-34",
+      "Artículo 34. Derechos de acceso y uso de la información"
     ]
   ],
   "ascenderan": [
@@ -105309,6 +105645,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "asimetrica": [
@@ -106177,6 +106519,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-77",
       "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-12",
+      "Artículo 12. Parques, jardines y espacios libres públic"
     ]
   ],
   "aspiradoras": [
@@ -106683,6 +107031,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title2",
+      "art-6",
+      "Artículo 6. Dotación inicial mínima y dotación máxima."
     ]
   ],
   "asimilar": [
@@ -107325,6 +107679,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-49",
+      "Artículo 49. Tipología de entidades que se pueden inscr"
     ]
   ],
   "aspiracion": [
@@ -107991,6 +108351,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-30",
       "Artículo 30. Patrimonio inmaterial."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-21",
+      "Artículo 21. Denominación y marca."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones."
     ]
   ],
   "asesoraran": [
@@ -108065,6 +108437,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-121",
       "Artículo 121. Elaboración, aprobación y difusión del PE"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes, protocolos de actuación y coordina"
     ]
   ],
   "asignandose": [
@@ -108819,6 +109197,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-46",
       "Artículo 46. Cooperación interadministrativa."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-14",
+      "Artículo 14. Miembros."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-17",
+      "Artículo 17. La Dirección Ejecutiva."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-18",
+      "Artículo 18. Naturaleza y composición."
     ]
   ],
   "asturianos": [
@@ -109219,6 +109627,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-60",
       "Artículo 60. Valorización y transferencia del conocimie"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "asturiania": [
@@ -109571,6 +109985,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-59",
       "Artículo 59. Promoción de la transferencia de resultado"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-10",
+      "Artículo 10. Órganos de la Agencia."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-18",
+      "Artículo 18. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-19",
+      "Artículo 19. Funcionamiento."
     ]
   ],
   "asumiere": [
@@ -110725,6 +111163,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-211",
       "Artículo 211. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-9",
+      "Artículo 9. Fomento de la economía social."
     ]
   ],
   "asegurarle": [
@@ -111201,6 +111645,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-82",
+      "Artículo 82. La adopción como medida de protección. Cri"
     ]
   ],
   "asignare": [
@@ -111391,6 +111841,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-58",
+      "Artículo 58. Personación en los procedimientos penales "
     ]
   ],
   "ascension": [
@@ -111501,6 +111963,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de cooperativa."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aserraderos": [
@@ -112095,6 +112563,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-24",
       "Artículo 24. Ámbito y plazo."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Balear de Ética y de Integridad"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-11",
+      "Artículo 11. La consejería o las consejerías competente"
     ]
   ],
   "aseverara": [
@@ -113969,6 +114449,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "asociadamente": [
@@ -114105,6 +114591,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-94",
       "Artículo 94. Cooperativas de interés social."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-4",
+      "Artículo 4. Especialidades en la acreditación de alguno"
     ]
   ],
   "asbestosis": [
@@ -114631,6 +115123,28 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-62",
       "Artículo 62. Vivienda, inserción sociolaboral y ámbito "
+    ]
+  ],
+  "asertiva": [
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación, coordinación y criterios de"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-41",
+      "Artículo 41. Cultura y estrategia para una educación in"
+    ]
+  ],
+  "asociarla": [
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones."
     ]
   ]
 };

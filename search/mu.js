@@ -9621,6 +9621,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-73",
       "Artículo 73. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "muladares": [
@@ -11531,6 +11543,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "multidisciplinar": [
@@ -12899,6 +12917,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-45",
       "Artículo 45. Obligaciones del Sistema de Salud Pública "
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarjetas de estacionamiento."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido."
     ]
   ],
   "multidisciplinares": [
@@ -13303,6 +13339,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-16",
       "Artículo 16. Grupos de investigación reconocidos por el"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesión de entrenador o entrenadora."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-10",
+      "Artículo 10. Profesión de director o directora deportiv"
     ]
   ],
   "mundial": [
@@ -27371,6 +27419,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-22",
       "Artículo 22. Distancias."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-5",
+      "Artículo 5. Mecanismos de cooperación."
     ]
   ],
   "mutua": [
@@ -34733,6 +34787,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-49",
+      "Artículo 49. Detección y atención en materia de mutilac"
     ]
   ],
   "mutualismo": [
@@ -37817,6 +37895,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-44",
+      "Artículo 44. Centros municipales de apoyo a la mujer."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios del ECTIB."
     ]
   ],
   "museisticas": [
@@ -38943,6 +39033,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-29",
       "Artículo 29. Patrimonio mueble."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mutualista": [
@@ -40197,6 +40299,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en igualdad del personal del sec"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "muface": [
@@ -41245,6 +41353,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-127",
       "Artículo 127. Cuota."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mueran": [
@@ -44125,6 +44239,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-78",
       "Artículo 78. Cuota del canon de gestión de abastecimien"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-18",
+      "Artículo 18. Portainjertos."
     ]
   ],
   "multiplicados": [
@@ -46579,6 +46699,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
     ]
   ],
   "multiplicaran": [
@@ -48343,6 +48469,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-20",
       "Artículo 20. Recuperación de personas desaparecidas dur"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-17",
+      "Artículo 17. Variedades de vid."
     ]
   ],
   "multidivisa": [
@@ -48425,6 +48557,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Instrumentos de la cooperación para la tra"
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-47",
+      "Artículo 47. Fomento de las prácticas restaurativas com"
     ]
   ],
   "multidonantes": [
@@ -50059,6 +50197,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-42",
       "Artículo 42. Instrumentos de planeamiento en los munici"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-53",
+      "Artículo 53. Conocimiento y planificación."
     ]
   ],
   "multicultural": [
@@ -51251,6 +51395,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Permuta y mutación demanial."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-33",
+      "Artículo 33. Adquisición derivada del ejercicio de la p"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-93",
+      "Artículo 93. Concepto y forma."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-94",
+      "Artículo 94. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-104",
+      "Artículo 104. Constancia inventarial."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-105",
+      "Artículo 105. Publicidad registral."
     ]
   ],
   "mutilado": [
@@ -51879,6 +52053,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarjetas de estacionamiento."
     ]
   ],
   "mutagenos": [
@@ -52193,6 +52373,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-116",
+      "Artículo 116. Medidas de seguimiento."
     ]
   ],
   "muere": [
@@ -53119,6 +53305,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-42",
       "Artículo 42. De los espacios protegidos Red Natura 2000"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-93",
+      "Artículo 93. Zonas de especial protección para las aves"
     ]
   ],
   "mutilarlas": [
@@ -53261,6 +53453,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Permuta y mutación demanial."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-93",
+      "Artículo 93. Concepto y forma."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-94",
+      "Artículo 94. Competencia y procedimiento."
     ]
   ],
   "musicas": [
@@ -53847,6 +54051,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "multiprofesional": [
@@ -53927,6 +54137,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Artículo 14. Ratios mínimas de profesionales de la salu"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para la declaración de adecu"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-24",
+      "Artículo 24. Resoluciones de formalización del acogimie"
     ]
   ],
   "muestreado": [
@@ -54615,6 +54837,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Museo del Flamenco de Andalucía."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-55",
+      "Artículo 55. Acceso en igualdad a la cultura."
     ]
   ],
   "muera": [
@@ -56393,6 +56621,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-80",
       "Artículo 80. Ámbitos de los procesos de evaluación educ"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley de actuación "
     ]
   ],
   "multirrepresentacion": [
@@ -56444,6 +56678,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
   "multifacetica": [
     [
       "BOE-A-2020-12355",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2023-3351",
       "title1",
       "art-4",
       "Artículo 4. Conceptos y definiciones."
@@ -57721,6 +57961,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-20",
+      "Artículo 20. Campañas de sensibilización."
     ]
   ],
   "municipalizaciones": [
@@ -57767,6 +58013,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-93",
       "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
     ]
   ],
   "multiservicio": [
@@ -57987,6 +58239,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ]
+  ],
+  "multicuenta": [
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-39",
+      "Artículo 39. Objetivos de la gobernanza de las tecnolog"
+    ]
+  ],
+  "mustela": [
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-137",
+      "Artículo 137. Cría en cautividad de especies exóticas i"
+    ]
+  ],
+  "mueven": [
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-38",
+      "Artículo 38. Coordinación."
+    ]
+  ],
+  "multideportivo": [
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesión de entrenador o entrenadora."
+    ]
+  ],
+  "multideportivos": [
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-10",
+      "Artículo 10. Profesión de director o directora deportiv"
+    ]
+  ],
+  "mutilar": [
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ]
 };

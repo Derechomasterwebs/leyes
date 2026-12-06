@@ -739,6 +739,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Tipicidad."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Reserva de denominaciones."
     ]
   ],
   "clasificacion": [
@@ -20881,6 +20887,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-62",
       "Artículo 62. Resiliencia costera."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-115",
+      "Artículo 115. Concesiones demaniales."
     ]
   ],
   "claras": [
@@ -24567,6 +24579,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-40",
       "Artículo 40. Clasificación del personal laboral."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-21",
+      "Artículo 21. Registro de regadíos de Aragón."
     ]
   ],
   "claros": [
@@ -25325,6 +25343,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-100",
+      "Artículo 100. Actuaciones socioeducativas dirigidas a l"
     ]
   ],
   "claro": [
@@ -32165,6 +32189,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades agrícolas, ganaderas, forestal"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificaciones."
     ]
   ],
   "climaticamente": [
@@ -34909,6 +34945,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-8",
       "Artículo 8. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas públicas en favor del modelo de a"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-134",
+      "Artículo 134. Catálogo Riojano de Especies Exóticas Inv"
     ]
   ],
   "cloro": [
@@ -36327,6 +36375,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14. Agrupaciones empresariales innovadoras y o"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-32",
+      "Artículo 32. Medidas de impulso y fomento dirigidas al "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-33",
+      "Artículo 33. Medidas de impulso relacionadas con la cap"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios del ECTIB."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-11",
+      "Artículo 11. La consejería o las consejerías competente"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title3",
+      "art-24",
+      "Artículo 24. Estructura del Registro."
     ]
   ],
   "clinometrico": [
@@ -37213,6 +37291,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-91",
       "Artículo 91. Catálogo de hábitats y elementos geomorfol"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-134",
+      "Artículo 134. Catálogo Riojano de Especies Exóticas Inv"
     ]
   ],
   "clausurada": [
@@ -37417,6 +37507,222 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-5",
+      "Artículo 5. La Política cloud del sector público autonó"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de la Política cloud d"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios y objetivos de la Política cloud"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de la Política cloud del sector p"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-9",
+      "Artículo 9. Usos de las tecnologías cloud en el sector "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-10",
+      "Artículo 10. Condiciones de uso de las tecnologías clou"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición del modelo cloud en el sector p"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de apoyo al uso de infraestructura"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-15",
+      "Artículo 15. Plan de adaptación de las infraestructuras"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido del Plan de adaptación de las in"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices técnicas sobre la implantación"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-19",
+      "Artículo 19. Concepto."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-20",
+      "Artículo 20. Finalidad."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-21",
+      "Artículo 21. Denominación y marca."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-23",
+      "Artículo 23. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-24",
+      "Artículo 24. Resolución."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-25",
+      "Artículo 25. Validez."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-26",
+      "Artículo 26. Efectos."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-28",
+      "Artículo 28. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-29",
+      "Artículo 29. Registro electrónico de proveedores de la "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title4",
+      "art-30",
+      "Artículo 30. Finalidad."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title4",
+      "art-31",
+      "Artículo 31. Compra pública de innovación de tecnología"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-32",
+      "Artículo 32. Medidas de impulso y fomento dirigidas al "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-33",
+      "Artículo 33. Medidas de impulso relacionadas con la cap"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-34",
+      "Artículo 34. Medidas de impulso relacionadas con la for"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas relacionadas con el fomento de la "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-38",
+      "Artículo 38. Marco de la gobernanza de las tecnologías "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-39",
+      "Artículo 39. Objetivos de la gobernanza de las tecnolog"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-40",
+      "Artículo 40. Etiquetado."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-41",
+      "Artículo 41. Comisión para las tecnologías cloud."
     ]
   ],
   "clorofila": [
@@ -38591,6 +38897,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-65",
       "Artículo 65. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-61",
+      "Artículo 61. Depósito de documentos."
     ]
   ],
   "climate": [
@@ -38933,6 +39245,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title4",
+      "art-42",
+      "Artículo 42. Proximidad a la ciudadanía."
     ]
   ],
   "cl2008m": [
@@ -39241,6 +39559,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ]
+  ],
+  "cld": [
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

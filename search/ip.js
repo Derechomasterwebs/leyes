@@ -1227,6 +1227,42 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-7",
       "Artículo 7. Familias monoparentales."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones y requisitos de la familia mono"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-6",
+      "Artículo 6. Categoría de las familias monoparentales."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentación."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-6",
+      "Artículo 6. Personas dependientes económicamente y sus "
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorías de familia monoparental."
     ]
   ],
   "ipeem": [

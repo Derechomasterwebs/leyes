@@ -33421,6 +33421,48 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-128",
       "Artículo 128. Adjudicación directa de equipos electróni"
+    ],
+    [
+      "BOE-A-2023-8795",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios y objetivos de la Política cloud"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios reguladores de la información ge"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión y mantenimiento."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title4",
+      "art-36",
+      "Artículo 36. Deberes relativos a la producción de infor"
     ]
   ],
   "soporta": [
@@ -35223,6 +35265,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-12",
       "Artículo 12. Deberes de las personas usuarias."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
     ]
   ],
   "solvencia": [
@@ -38303,6 +38363,54 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title5",
+      "art-52",
+      "Artículo 52. Fomento de la inserción en el empleo."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-20",
+      "Artículo 20. Base de datos de personas individuales y f"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-21",
+      "Artículo 21. Características del acogimiento temporal s"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos de adecuación."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para la declaración de adecu"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-24",
+      "Artículo 24. Resoluciones de formalización del acogimie"
     ]
   ],
   "solidez": [
@@ -46135,6 +46243,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-22",
       "Artículo 22. Contenido del Banco de Tierras."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title4",
+      "art-83",
+      "Artículo 83. Terrenos sobrantes."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-5",
+      "Artículo 5. Extinción y liquidación."
     ]
   ],
   "sola": [
@@ -54113,6 +54233,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-84",
       "Artículo 84. Capital social."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación de la fundación Institución para "
     ]
   ],
   "sobreseimiento": [
@@ -62261,6 +62387,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-39",
+      "Artículo 39. Atención sanitaria a personas en centros r"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-107",
+      "Artículo 107. Participación en órganos relacionados con"
     ]
   ],
   "sonido": [
@@ -64891,6 +65029,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title11",
       "art-153",
       "Artículo 153. Ejercicio a través de sociedades profesio"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-156",
+      "Artículo 156. Efectos."
     ]
   ],
   "soportaran": [
@@ -65801,6 +65945,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-50",
       "Artículo 50. Medio ambiente, ordenación del territorio,"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitaciones terminológicas."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-58",
+      "Artículo 58. Difusión y fomento de la creación artístic"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title3",
+      "art-13",
+      "Artículo 13. Impulso de la responsabilidad social empre"
     ]
   ],
   "solida": [
@@ -66283,6 +66445,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-32",
       "Artículo 32. Competiciones profesionalizadas."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-21",
+      "Artículo 21. Colaboración, asistencia, administración y"
     ]
   ],
   "socavar": [
@@ -68267,6 +68435,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-50",
       "Artículo 50. Personal funcionario en prácticas."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-30",
+      "Artículo 30. Acreditación y registro."
     ]
   ],
   "sobrevaloracion": [
@@ -72873,6 +73047,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-34",
       "Artículo 34. Colaboración con otras entidades territori"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-60",
+      "Artículo 60. Miembros."
     ]
   ],
   "societarios": [
@@ -73289,6 +73469,54 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-107",
       "Artículo 107. Cooperativas de explotación comunitaria."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-137",
+      "Artículo 137. Contenido."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-139",
+      "Artículo 139. Atribuciones del Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-143",
+      "Artículo 143. Competencias."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-144",
+      "Artículo 144. Importe de las adquisiciones."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-145",
+      "Artículo 145. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-153",
+      "Artículo 153. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-154",
+      "Artículo 154. Adquisición."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-155",
+      "Artículo 155. Continuidad."
     ]
   ],
   "solucionar": [
@@ -73783,6 +74011,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-80",
       "Artículo 80. Procedimiento de elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title4",
+      "art-21",
+      "Artículo 21. Rendimiento en las redes de abastecimiento"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "solicitarlos": [
@@ -76849,6 +77089,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen jurídico de las obras e infraestru"
     ]
   ],
   "solicitase": [
@@ -77645,6 +77891,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-22",
       "Artículo 22. Solicitud de información."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-60",
+      "Artículo 60. Salida de documentos."
     ]
   ],
   "solar": [
@@ -82903,6 +83155,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2023-8795",
+      "title4",
+      "art-12",
+      "Artículo 12. Garantías para la utilización de la inteli"
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-28",
+      "Artículo 28. Comprobación automatizada."
     ]
   ],
   "sobraron": [
@@ -83115,6 +83379,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-24",
       "Artículo 24. Directrices en energías renovables."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-53",
+      "Artículo 53. Conocimiento y planificación."
     ]
   ],
   "socioformativo": [
@@ -83211,6 +83481,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-21",
       "Artículo 21. Reagrupación familiar."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
     ]
   ],
   "sostenida": [
@@ -84727,6 +85003,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-60",
       "Artículo 60. Procedimiento para la aprobación del plan "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "sostuvieren": [
@@ -86041,6 +86323,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-74",
       "Artículo 74. Mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesibilidad de los sistemas de comunicac"
     ]
   ],
   "sobrevengan": [
@@ -86753,6 +87041,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-32",
       "Artículo 32. Currículo."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-42",
+      "Artículo 42. Prácticas educativas inclusivas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
     ]
   ],
   "societario": [
@@ -87729,6 +88035,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-64",
       "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-26",
+      "Artículo 26. Transmisión de datos y reutilización de la"
     ]
   ],
   "socioambiental": [
@@ -88793,6 +89105,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-36",
       "Artículo 36. Las administraciones de los países y terri"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias de los consejos insulares."
     ]
   ],
   "sobrepresiones": [
@@ -91183,6 +91501,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación en el ámbito de la economía soci"
     ]
   ],
   "sobreexplotados": [
@@ -94177,6 +94501,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesibilidad de los sistemas de comunicac"
     ]
   ],
   "sostuviere": [
@@ -95483,6 +95813,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-117",
       "Artículo 117. Régimen de las cooperativas de viviendas."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-49",
+      "Artículo 49. Tipología de entidades que se pueden inscr"
     ]
   ],
   "solapa": [
@@ -96445,6 +96781,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-101",
       "Artículo 101. Deber de tutelar la salud pública y de co"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-91",
+      "Artículo 91. Propuesta de lugares de importancia comuni"
     ]
   ],
   "sospechas": [
@@ -97367,6 +97709,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-75",
       "Artículo 75. Decretos legislativos."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-12",
+      "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
     ]
   ],
   "sobresaliente": [
@@ -97901,6 +98249,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-123",
       "Artículo 123. Apoyo a los jóvenes que salen del sistema"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title6",
+      "art-80",
+      "Artículo 80. Programas y medidas de apoyo para la prepa"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title6",
+      "art-81",
+      "Artículo 81. Programa de Autonomía Personal."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación del profesorado y del personal s"
     ]
   ],
   "socioprofesionales": [
@@ -98259,6 +98631,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-60",
       "Artículo 60. Atención social."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title9",
+      "art-120",
+      "Artículo 120. Constitución de los registros."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title9",
+      "art-126",
+      "Artículo 126. Registro de Entidades de Protección y Ate"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title5",
+      "art-54",
+      "Artículo 54. Ayudas escolares."
     ]
   ],
   "sofia": [
@@ -98673,6 +99069,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-78",
       "Artículo 78. Medidas incluidas en el proyecto de interv"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
     ]
   ],
   "sociocultural": [
@@ -98963,6 +99365,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-83",
       "Artículo 83. Medidas de apoyo a la juventud."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-93",
+      "Artículo 93. Definición."
     ]
   ],
   "socioeducativas": [
@@ -99139,6 +99547,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-56",
       "Artículo 56. Recursos y equipamientos juveniles."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-96",
+      "Artículo 96. Principios orientadores."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-100",
+      "Artículo 100. Actuaciones socioeducativas dirigidas a l"
     ]
   ],
   "socia": [
@@ -100783,6 +101203,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-20",
       "Artículo 20. Información pública."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-37",
+      "Artículo 37. Normas generales."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sostenido": [
@@ -101525,6 +101957,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title4",
+      "art-59",
+      "Artículo 59. Medidas de promoción, fomento y sensibiliz"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-13",
+      "Artículo 13. Prevención sociosanitaria de discapacidad."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-38",
+      "Artículo 38. Coordinación."
     ]
   ],
   "sociosanitarias": [
@@ -102709,6 +103159,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-111",
       "Artículo 111. Medidas de intervención sobre las persona"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de carácter general."
     ]
   ],
   "solicitandole": [
@@ -103753,6 +104209,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Museo del Flamenco de Andalucía."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-75",
+      "Artículo 75. Señalización e información accesibles."
     ]
   ],
   "soportarlos": [
@@ -104087,6 +104555,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-58",
       "Artículo 58. Finalidad del Depósito Legal."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-37",
+      "Artículo 37. Normas generales."
     ]
   ],
   "socioculturales": [
@@ -104611,6 +105085,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones de educación y formación para l"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo y ámbito de las medidas de prevenc"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-82",
+      "Artículo 82. Los servicios juveniles de información y d"
     ]
   ],
   "solados": [
@@ -105919,6 +106405,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-95",
       "Artículo 95. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-28",
+      "Artículo 28. Atribuciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-10",
+      "Artículo 10. Internamiento o aislamiento de animales."
     ]
   ],
   "solventes": [
@@ -108541,6 +109051,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title11",
       "art-104",
       "Artículo 104. Destino del decomiso de los artes, aparej"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-135",
+      "Artículo 135. Efectos de la inclusión de una especie o "
     ]
   ],
   "solipedos": [
@@ -108831,6 +109353,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-19",
       "Artículo 19. Modelo de atención de salud mental y adicc"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-19",
+      "Artículo 19. Teleasistencia."
     ]
   ],
   "sofritos": [
@@ -109259,6 +109787,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-59",
       "Artículo 59. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-23",
+      "Artículo 23. Accesibilidad en centros de salud e instal"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "sobrepeso": [
@@ -111135,6 +111675,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Colaboración con el Centro de Coordinación "
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "someramente": [
@@ -111455,6 +112001,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-70",
       "Artículo 70. Concepto de prevención."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-12",
+      "Artículo 12. Modalidades de las actuaciones de interven"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
     ]
   ],
   "sometiera": [
@@ -112029,6 +112599,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-12",
       "Artículo 12. Convenios para la prestación de servicios."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-34",
+      "Artículo 34. Cuidados."
     ]
   ],
   "sobreprecios": [
@@ -112463,6 +113039,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes en el ejercicio profesional."
     ]
   ],
   "sordoceguera": [
@@ -112531,6 +113113,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-32",
       "Artículo 32. Condiciones de accesibilidad en la comunic"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesibilidad de los sistemas de comunicac"
     ]
   ],
   "sobreimpresa": [
@@ -113453,6 +114041,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-17",
+      "Artículo 17. Variedades de vid."
     ]
   ],
   "sostuvieran": [
@@ -117639,6 +118233,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-22",
       "Artículo 22. Empoderamiento financiero y digital de las"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-30",
+      "Artículo 30. Empoderamiento financiero y digital."
     ]
   ],
   "soxhlet": [
@@ -117877,6 +118477,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-64",
+      "Artículo 64. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "sociorecreativa": [
@@ -118137,6 +118749,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Formación necesaria para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
     ]
   ],
   "sobrevenirles": [
@@ -118891,6 +119509,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-26",
       "Artículo 26. Servicio Público Vasco de Educación."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos lingüísticos y normalización del e"
     ]
   ],
   "sobreofertas": [
@@ -118953,6 +119577,48 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-60",
       "Artículo 60. Atención social."
+    ]
+  ],
+  "sobreenvejecimiento": [
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios de distribución de los incremento"
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-10",
+      "Artículo 10. Fuentes de los criterios de distribución."
+    ]
+  ],
+  "solventaran": [
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-10",
+      "Artículo 10. Regulación aplicable a los concursos de tr"
+    ]
+  ],
+  "sociables": [
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
     ]
   ]
 };

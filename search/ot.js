@@ -10619,6 +10619,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de los titulares de proyectos "
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-119",
+      "Artículo 119. Extinción de las autorizaciones y concesi"
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-37",
+      "Artículo 37. Órganos competentes."
     ]
   ],
   "otorgaron": [
@@ -11633,6 +11645,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-184",
       "Artículo 184. Expropiación en los casos de incumplimien"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-22",
+      "Artículo 22. Seguimiento ambiental de las actuaciones d"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title6",
+      "art-84",
+      "Artículo 84. Procedimiento sancionador."
     ]
   ],
   "otorgantes": [
@@ -15193,6 +15217,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-19",
       "Artículo 19. Plan Territorial de Protección Civil de la"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-135",
+      "Artículo 135. Efectos de la inclusión de una especie o "
     ]
   ],
   "otorgaren": [
@@ -15655,6 +15685,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-7",
       "Artículo 7. Consecuencias de la declaración de PIER."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
     ]
   ],
   "otc": [
@@ -16243,6 +16285,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-230",
       "Artículo 230. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title4",
+      "art-85",
+      "Artículo 85. Procedimiento de desahucio administrativo."
     ]
   ],
   "otor": [

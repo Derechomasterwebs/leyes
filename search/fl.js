@@ -3253,6 +3253,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-81",
       "Artículo 81. Comité de igualdad."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "flexibilidad": [
@@ -7133,6 +7139,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas de fomento de la actividad pesquer"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-135",
+      "Artículo 135. Efectos de la inclusión de una especie o "
     ]
   ],
   "flujo": [
@@ -8637,6 +8649,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Consejería."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-104",
+      "Artículo 104. Concepto."
     ]
   ],
   "fletamento": [
@@ -9467,6 +9491,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos vinculados a actividades comerci"
     ]
   ],
   "fletadores": [
@@ -10477,6 +10507,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-64",
       "Artículo 64. Acceso a la justicia."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-24",
+      "Artículo 24. Procedimiento para el acceso a los Centros"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-42",
+      "Artículo 42. Prácticas educativas inclusivas."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-51",
+      "Artículo 51. Empleo caso de discapacidad sobrevenida."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de flexibilización."
     ]
   ],
   "flexibles": [
@@ -10989,6 +11043,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-53",
       "Artículo 53. Provisión universal y pública de cuidados."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-42",
+      "Artículo 42. Prácticas educativas inclusivas."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de transversalidad organizativa."
     ]
   ],
   "fluye": [
@@ -12145,6 +12211,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-44",
       "Artículo 44. Mejora de la gestión de residuos de vehícu"
+    ],
+    [
+      "BOE-A-2022-13476",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-foral-11-2015-de-18-",
+      "Artículo primero. Modificación de la Ley Foral 11/2015,"
     ]
   ],
   "fluorado": [
@@ -12927,6 +12999,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-31",
       "Artículo 31. Concertación en la vía pública."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title4",
+      "art-30",
+      "Artículo 30. Sistema de Información de Atención Tempran"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title4",
+      "art-14",
+      "Artículo 14. Coordinación interadministrativa."
     ]
   ],
   "flamenco": [
@@ -13403,6 +13487,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-25",
+      "Artículo 25. Protocolos de actuación."
     ]
   ],
   "flexibilizada": [
@@ -14777,6 +14867,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-44",
       "Artículo 44. Necesidades específicas de apoyo educativo"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-42",
+      "Artículo 42. Prácticas educativas inclusivas."
     ]
   ],
   "flamearan": [

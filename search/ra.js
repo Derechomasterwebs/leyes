@@ -6881,6 +6881,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-55",
       "Artículo 55. Vedados de pesca."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-30",
+      "Artículo 30. La protección de las razas autóctonas vasc"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "raza": [
@@ -10111,6 +10147,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title12",
       "art-179",
       "Artículo 179. Elección de la presidencia y de la vicepr"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-55",
+      "Artículo 55. Reglas de funcionamiento del consejo ejecu"
     ]
   ],
   "razonables": [
@@ -11897,6 +11939,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-36",
       "Artículo 36. Sistema Universitario Vasco."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "razonable": [
@@ -20331,6 +20379,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-127",
       "Artículo 127. Pactos y acuerdos."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-50",
+      "Artículo 50. Procedimiento de urgencia."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-37",
+      "Artículo 37. Plan estratégico de políticas de juventud "
     ]
   ],
   "rastrojeras": [
@@ -24121,6 +24187,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title13",
       "art-123",
       "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios rectores del ejercicio profesio"
     ]
   ],
   "racional": [
@@ -27931,6 +28015,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-124",
       "Artículo 124. Convocatoria y nombramiento."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-8",
+      "Artículo 8. Secretaría."
     ]
   ],
   "razonadamente": [
@@ -28527,6 +28617,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title12",
       "art-172",
       "Artículo 172. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones de los Equipos Interdisciplinare"
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title2",
+      "art-13",
+      "Artículo 13. Comunicación."
     ]
   ],
   "ratio": [
@@ -29935,6 +30037,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-14",
       "Artículo 14. Ratios mínimas de profesionales de la salu"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-78",
+      "Artículo 78. Profesionales de las políticas y del ámbit"
     ]
   ],
   "rangos": [
@@ -30213,6 +30321,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-58",
       "Artículo 58. Oferta educativa y formativa."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-81",
+      "Artículo 81. Sanciones."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-10",
+      "Artículo 10. Fuentes de los criterios de distribución."
     ]
   ],
   "raiz": [
@@ -30965,6 +31085,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios de funcionamiento del Servicio d"
     ]
   ],
   "racionalizar": [
@@ -31483,6 +31609,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-27",
       "Artículo 27. Instrumentos de ordenación de los puestos "
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-25",
+      "Artículo 25. Competencias del Consejo Rector de Augas d"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-45",
+      "Artículo 45. Finalidades de la gestión administrativa."
     ]
   ],
   "ramos": [
@@ -37363,6 +37519,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-52",
       "Artículo 52. Principios."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-8",
+      "Artículo 8. Corresponsabilidad y solidaridad interadmin"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-17",
+      "Artículo 17. Transparencia informativa."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-27",
+      "Artículo 27. Consumo responsable y sostenible."
     ]
   ],
   "radica": [
@@ -38599,6 +38779,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-31",
       "Artículo 31. Régimen jurídico e inscripción en el Regis"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-10",
+      "Artículo 10. Definición."
     ]
   ],
   "radicara": [
@@ -41253,6 +41439,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-103",
       "Artículo 103. Funciones de la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "racionalmente": [
@@ -43541,6 +43733,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-14",
       "Artículo 14. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley de actuación "
     ]
   ],
   "radiactivos": [
@@ -46567,6 +46765,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "rastrojos": [
@@ -46901,6 +47105,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Accesibilidad en las edificaciones existen"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-11",
+      "Artículo 11. Itinerarios."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-22",
+      "Artículo 22. Accesibilidad en centros educativos, de fo"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-27",
+      "Artículo 27. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-79",
+      "Artículo 79. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-83",
+      "Artículo 83. Accesibilidad en edificios de titularidad "
     ]
   ],
   "radios": [
@@ -47205,6 +47439,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-59",
       "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-27",
+      "Artículo 27. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-31",
+      "Artículo 31. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-34",
+      "Artículo 34. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-79",
+      "Artículo 79. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-83",
+      "Artículo 83. Accesibilidad en edificios de titularidad "
     ]
   ],
   "radiofarmaceuticas": [
@@ -47761,6 +48025,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-33",
       "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-107",
+      "Artículo 107. Áreas naturales protegidas o reconocidas "
     ]
   ],
   "racista": [
@@ -47841,6 +48111,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-21",
       "Artículo 21. Medidas en el ámbito del deporte, ocio y t"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "radicalizacion": [
@@ -48633,6 +48909,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-12",
       "Artículo 12. El Consejo de las Illes Balears en el Exte"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-15",
+      "Artículo 15. Definición."
     ]
   ],
   "radioavisos": [
@@ -53507,6 +53789,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ratificandola": [
@@ -55533,6 +55821,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-73",
+      "Artículo 73. Definición de reserva natural."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-81",
+      "Artículo 81. Definición de monumentos naturales."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-112",
+      "Artículo 112. Registro Riojano de Especies Silvestres e"
     ]
   ],
   "radicase": [
@@ -56115,6 +56421,84 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-141",
       "Artículo 141. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines Generales."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-4",
+      "Artículo 4. Adscripción y sede."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión compartida de servicios comunes."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen Patrimonial y financiación."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen presupuestario, de contabilidad y d"
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title3",
+      "art-8",
+      "Artículo 8. Personal."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title3",
+      "art-9",
+      "Artículo 9. Docencia."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title3",
+      "art-10",
+      "Artículo 10. Contratación."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title4",
+      "art-11",
+      "Artículo 11. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title4",
+      "art-12",
+      "Artículo 12. Revisión de oficio de actos y disposicione"
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title4",
+      "art-13",
+      "Artículo 13. Órganos competentes para resolver los proc"
     ]
   ],
   "rascanya": [
@@ -59771,6 +60155,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "ralentizar": [
@@ -62697,6 +63087,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas en el ámbito de la educación."
+    ]
+  ],
+  "ratificarlos": [
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-63",
+      "Artículo 63. Asamblea General."
     ]
   ]
 };

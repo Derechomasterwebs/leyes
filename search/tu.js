@@ -7399,6 +7399,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-73",
       "Artículo 73. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-10",
+      "Artículo 10. Coeducación."
     ]
   ],
   "tutora": [
@@ -7971,6 +7977,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-117",
       "Artículo 117. Periodo de prueba para nuevas personas so"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-6",
+      "Artículo 6. Categoría de las familias monoparentales."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-49",
+      "Artículo 49. Declaración de la situación de desamparo y"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-54",
+      "Artículo 54. Promoción de la tutela ordinaria."
     ]
   ],
   "tutor": [
@@ -16595,6 +16619,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-123",
       "Artículo 123. Apoyo a los jóvenes que salen del sistema"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-107",
+      "Artículo 107. Procedimiento."
     ]
   ],
   "tudela": [
@@ -17151,6 +17181,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-114",
       "Artículo 114. Recepción y tramitación de ofrecimientos "
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title6",
+      "art-80",
+      "Artículo 80. Programas y medidas de apoyo para la prepa"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-39",
+      "Artículo 39. Administraciones municipales."
     ]
   ],
   "turistico": [
@@ -21081,6 +21129,54 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-16",
       "Artículo 16. Concepto de viviendas colaborativas de int"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones específicas en materia de educ"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-34",
+      "Artículo 34. Actuaciones específicas en materia de sani"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-37",
+      "Artículo 37. Actuaciones específicas en materia de incl"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-55",
+      "Artículo 55. Asistencia letrada."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title6",
+      "art-80",
+      "Artículo 80. Programas y medidas de apoyo para la prepa"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title9",
+      "art-121",
+      "Artículo 121. Registro de Protección a la Infancia de C"
     ]
   ],
   "tutelando": [
@@ -23657,6 +23753,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones en el ámbito local."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento."
     ]
   ],
   "tutelante": [
@@ -24523,6 +24625,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-37",
       "Artículo 37. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes educativos."
     ]
   ],
   "tutoras": [
@@ -25077,6 +25185,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-99",
       "Artículo 99. Autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-41",
+      "Artículo 41. Procedimiento de actuación en las situacio"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-145",
+      "Artículo 145. Relaciones con la Jurisdicción civil y pe"
     ]
   ],
   "turbinacion": [
@@ -26771,6 +26891,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-16",
       "Artículo 16. Requisitos específicos para la modalidad d"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-35",
+      "Artículo 35. Actuaciones específicas en materia de aten"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-49",
+      "Artículo 49. Declaración de la situación de desamparo y"
     ]
   ],
   "turnada": [
@@ -28311,6 +28443,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-22",
       "Artículo 22. Actuaciones extraordinarias."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-97",
+      "Artículo 97. Derechos de especial protección."
     ]
   ],
   "tutorizadas": [

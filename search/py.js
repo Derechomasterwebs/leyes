@@ -1533,6 +1533,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title5",
       "art-50",
       "Artículo 50. Declaración de interés autonómico."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-32",
+      "Artículo 32. Medidas de impulso y fomento dirigidas al "
     ]
   ],
   "pygmaeus": [

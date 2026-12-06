@@ -439,6 +439,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-99",
       "Artículo 99. Criterios de valoración de los solicitante"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-5",
+      "Artículo 5. Plan de sequía de la Demarcación Hidrográfi"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-8",
+      "Artículo 8. Demarcaciones hidrográficas intercomunitari"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de emergencia ante situaciones de se"
     ]
   ],
   "epoca": [
@@ -1161,6 +1191,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-24",
       "Artículo 24. Hallazgo casual de restos humanos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-5",
+      "Artículo 5. Bienes integrantes del patrimonio documenta"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-64",
+      "Artículo 64. Valoración, selección y acceso a los docum"
     ]
   ],
   "epidemiologica": [
@@ -2003,6 +2045,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title5",
+      "art-34",
+      "Artículo 34. Promoción de proyectos de investigación e "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas de salud pública."
     ]
   ],
   "epigrafes": [
@@ -5801,6 +5855,114 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos relacionados con la documentación"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido del Plan de sequía de la Demarcac"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de los planes de emergencia ante"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de carácter específico a adoptar p"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas a adoptar por la Administración hi"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-15",
+      "Artículo 15. Consecuencias en caso de incumplimiento de"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen de ejecución y financiación de obr"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-21",
+      "Artículo 21. Obras e infraestructuras hidráulicas promo"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-22",
+      "Artículo 22. Obras e infraestructuras hidráulicas promo"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen jurídico de las obras e infraestru"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-25",
+      "Artículo 25. Competencias del Consejo Rector de Augas d"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas relacionadas con la aplicación del"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas relacionadas con la reutilización "
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas específicas en materia de garantía"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-30",
+      "Artículo 30. Tramitación de los procedimientos para la "
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-31",
+      "Artículo 31. Especialidades del régimen sancionador."
     ]
   ],
   "epidemiologia": [
@@ -7201,6 +7363,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-9",
       "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "epidemico": [
@@ -7897,6 +8065,38 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-20",
       "Artículo 20. Financiación y control."
+    ]
+  ],
+  "epat": [
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-14",
+      "Artículo 14. Red Integral de Atención Temprana."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-17",
+      "Artículo 17. Actuaciones correspondientes a la Consejer"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-19",
+      "Artículo 19. Equipos Provinciales de Atención Temprana."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-24",
+      "Artículo 24. Procedimiento para el acceso a los Centros"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title4",
+      "art-30",
+      "Artículo 30. Sistema de Información de Atención Tempran"
     ]
   ]
 };

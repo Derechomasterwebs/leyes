@@ -21587,6 +21587,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-32",
       "Artículo 32. Currículo."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-47",
+      "Artículo 47. Actuaciones en I+D+i en el sector vitiviní"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title4",
+      "art-17",
+      "Artículo 17. Composición."
     ]
   ],
   "paisajisticos": [
@@ -24459,6 +24471,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-26",
       "Artículo 26. Instalaciones y equipamientos docentes."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title4",
+      "art-19",
+      "Artículo 19. Declaración de inversión de interés autonó"
     ]
   ],
   "participar": [
@@ -43579,6 +43597,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-28",
       "Artículo 28. Financiación de las políticas de movilidad"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido del Plan de sequía de la Demarcac"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-10",
+      "Artículo 10. Regulación aplicable a los concursos de tr"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para la declaración de adecu"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-27",
+      "Artículo 27. Educación y formación."
     ]
   ],
   "pasara": [
@@ -48819,6 +48885,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento de integración de las escuel"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-45",
+      "Artículo 45. Medidas del Plan de Intervención Familiar."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-27",
+      "Artículo 27. Edificios en construcción."
     ]
   ],
   "parientes": [
@@ -50593,6 +50671,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-101",
       "Artículo 101. Fomento de la elaboración e implementació"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen especial para la contratación de p"
     ]
   ],
   "pactada": [
@@ -59457,6 +59541,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-174",
       "Artículo 174. Sistema de expropiación."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pagas": [
@@ -63461,6 +63551,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "pareja": [
@@ -65375,6 +65471,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-17",
+      "Artículo 17. Eutanasia de animales."
     ]
   ],
   "paralizara": [
@@ -66447,6 +66555,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-87",
+      "Artículo 87. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title5",
+      "art-32",
+      "Artículo 32. Estrategia de formación."
     ]
   ],
   "paso": [
@@ -71855,6 +71975,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-13",
       "Artículo 13. El pleno."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen Patrimonial y financiación."
     ]
   ],
   "patrocinio": [
@@ -91425,6 +91551,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-64",
       "Artículo 64. Concurso de provisión de los puestos de tr"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-12",
+      "Artículo 12. El Consejo de Comunidades Navarras."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-39",
+      "Artículo 39. Consejo Navarro de Consumo."
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-6",
+      "Artículo 6. Paridad en las profesiones de la actividad "
     ]
   ],
   "paisajistico": [
@@ -96153,6 +96303,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-102",
       "Artículo 102. Modalidades y efectos."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-77",
+      "Artículo 77. Programa de personas o familias referentes"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "paradores": [
@@ -100031,6 +100193,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-50",
       "Artículo 50. Actualización y revisión de tasas."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios de distribución de los incremento"
     ]
   ],
   "paralice": [
@@ -100243,6 +100411,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-120",
       "Artículo 120. Recepción y tramitación de ofrecimientos "
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title3",
+      "art-18",
+      "Artículo 18. Caducidad."
     ]
   ],
   "paraiso": [
@@ -104965,6 +105139,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-23",
       "Artículo 23. Contratación transparente y que fomente la"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-13",
+      "Artículo 13. Planificación y participación y colaboraci"
     ]
   ],
   "padecidos": [
@@ -105081,6 +105261,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-9",
+      "Artículo 9. Marco legal específico de la Protección Tem"
     ]
   ],
   "participativos": [
@@ -106233,6 +106419,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-49",
       "Artículo 49. Ámbito de aplicación de las normas del pre"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title2",
+      "art-7",
+      "Artículo 7. Departamento competente en materia de patri"
     ]
   ],
   "patriotica": [
@@ -106723,6 +106915,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-20",
       "Artículo 20. Asamblea general."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-47",
+      "Artículo 47. No discriminación y adopción de ajustes y "
     ]
   ],
   "paralimpico": [
@@ -110197,6 +110395,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-63",
       "Artículo 63. Autorización de intervenciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-82",
+      "Artículo 82. Inventario de Monumentos Naturales de La R"
     ]
   ],
   "pague": [
@@ -113875,6 +114079,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las mujeres."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "parada": [
@@ -121703,6 +121925,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "padron": [
@@ -123519,6 +123747,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-120",
       "Artículo 120. Recepción y tramitación de ofrecimientos "
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-5",
+      "Artículo 5. Única persona responsable de la unidad fami"
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-7",
+      "Artículo 7. Pérdida de la condición de familia monopare"
     ]
   ],
   "padezcan": [
@@ -123803,6 +124049,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-18",
       "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho a la atención sanitaria."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-29",
+      "Artículo 29. Atención psicológica."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-63",
+      "Artículo 63. Contenido y finalidad del derecho."
     ]
   ],
   "padecido": [
@@ -123937,6 +124201,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Fomento de las investigaciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-57",
+      "Artículo 57. Derecho a la asistencia jurídica especiali"
     ]
   ],
   "padecer": [
@@ -124275,6 +124545,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-97",
+      "Artículo 97. Derechos de especial protección."
     ]
   ],
   "particularidad": [
@@ -124529,6 +124805,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-13",
       "Artículo 13. Particularidad de la evaluación ambiental "
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-20",
+      "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-58",
+      "Artículo 58. Moción de censura y cuestión de confianza."
     ]
   ],
   "parque": [
@@ -125751,6 +126039,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-14",
+      "Artículo 14. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-26",
+      "Artículo 26. Comunicación horizontal."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-72",
+      "Artículo 72. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-78",
+      "Artículo 78. Comunicación horizontal y vertical."
     ]
   ],
   "pasando": [
@@ -129439,6 +129751,78 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-66",
+      "Artículo 66. Formación sobre acogimiento familiar."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-13",
+      "Artículo 13. Planificación y participación y colaboraci"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-13",
+      "Artículo 13. Plan Integral de Atención Temprana."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de las entidades de"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-8",
+      "Artículo 8. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-105",
+      "Artículo 105. Consejo para la Promoción de la Accesibil"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-34",
+      "Artículo 34. Corresponsabilidad, empoderamiento y parti"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-54",
+      "Artículo 54. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-71",
+      "Artículo 71. Naturaleza de los consejos de la juventud "
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-75",
+      "Artículo 75. Iniciativa."
     ]
   ],
   "particularizado": [
@@ -129549,6 +129933,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-21",
       "Artículo 21. Cuerpos y otros instrumentos para la agrup"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-49",
+      "Artículo 49. Expedientes electrónicos."
     ]
   ],
   "pagadora": [
@@ -131151,6 +131541,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas en materia de salud."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho a la atención sanitaria."
     ]
   ],
   "pandemias": [
@@ -132033,6 +132429,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-60",
       "Artículo 60. Atención social."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-56",
+      "Artículo 56. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-37",
+      "Artículo 37. Derechos de las asociaciones u organizacio"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-10",
+      "Artículo 10. Políticas activas en materia educativa."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-65",
+      "Artículo 65. Fomento, promoción y participación."
     ]
   ],
   "paralimpicos": [
@@ -134267,6 +134687,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-90",
       "Artículo 90. Apoyo administrativo al órgano de contrata"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title5",
+      "art-47",
+      "Artículo 47. Regulación de bienes que en origen formaro"
     ]
   ],
   "pagando": [
@@ -134667,6 +135093,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Constitución de un área municipal de impul"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title7",
+      "art-90",
+      "Artículo 90. Composición."
     ]
   ],
   "patologia": [
@@ -135155,6 +135587,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Asistencia a través de Osakidetza-Servicio"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento para el acceso a la atención"
     ]
   ],
   "pagara": [
@@ -136043,6 +136481,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-91",
       "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-11",
+      "Artículo 11. Itinerarios."
     ]
   ],
   "palomillas": [
@@ -139211,6 +139655,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "partirse": [
@@ -141497,6 +141947,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-22",
       "Artículo 22. Atención profesional a la persona con enfe"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-47",
+      "Artículo 47. Ejecución subsidiaria."
     ]
   ],
   "page": [
@@ -146399,6 +146855,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-125",
       "Artículo 125. Cooperativas de integración social."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-41",
+      "Artículo 41. Procedimiento de actuación en las situacio"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-52",
+      "Artículo 52. Cese de la tutela."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-85",
+      "Artículo 85. Formación de las personas que se ofrecen p"
     ]
   ],
   "paut": [
@@ -146889,6 +147381,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-81",
+      "Artículo 81. Definición de monumentos naturales."
     ]
   ],
   "parpadeo": [
@@ -147517,6 +148015,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Cooperación en compromisos internacionales."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-11",
+      "Artículo 11. Objetivos de las políticas de fomento de l"
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-49",
+      "Artículo 49. Medidas de fomento de la formación en prác"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-41",
+      "Artículo 41. Cultura y estrategia para una educación in"
     ]
   ],
   "pacificamente": [
@@ -147719,6 +148247,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-29",
       "Artículo 29. Lugares, espacios e itinerarios de memoria"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-34",
+      "Artículo 34. Unidad geográfica menor y unidad geográfic"
     ]
   ],
   "parajes": [
@@ -148009,6 +148543,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Lugares y documentos de la concordia."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-104",
+      "Artículo 104. Concepto."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y alcance."
     ]
   ],
   "parcelaciones": [
@@ -149569,6 +150115,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-12",
       "Artículo 12. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "papiloma": [
@@ -150377,6 +150929,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-78",
       "Artículo 78. Medidas incluidas en el proyecto de interv"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación, coordinación y criterios de"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-45",
+      "Artículo 45. Medidas del Plan de Intervención Familiar."
     ]
   ],
   "padecerlos": [
@@ -150475,6 +151045,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-13",
+      "Artículo 13. Prevención sociosanitaria de discapacidad."
     ]
   ],
   "pacificos": [
@@ -150513,6 +151089,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-26",
       "Artículo 26. Solicitantes."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "parapsicologicos": [
@@ -152659,6 +153241,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-25",
       "Artículo 25. Prohibiciones generales con respecto a los"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-11",
+      "Artículo 11. Animales en el espacio público."
     ]
   ],
   "pastoreo": [
@@ -153051,6 +153639,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-45",
       "Artículo 45. Sector forestal."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "pasten": [
@@ -158303,6 +158903,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-234",
       "Artículo 234. Efectos de la declaración de área de regu"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title2",
+      "art-7",
+      "Artículo 7. Instrucción."
     ]
   ],
   "paulatino": [
@@ -158919,6 +159531,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-42",
       "Artículo 42. Catálogos y estrategia de datos abiertos."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-131",
+      "Artículo 131. Reintroducción de especies extinguidas."
     ]
   ],
   "pasillo": [
@@ -159409,6 +160027,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-50",
       "Artículo 50. Régimen de los procedimientos registrales."
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title4",
+      "art-17",
+      "Artículo 17. Composición."
     ]
   ],
   "patrona": [
@@ -160081,6 +160705,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pasatiempo": [
@@ -160293,6 +160923,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-20",
       "Artículo 20. Ayudas por parto múltiple o adopción."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
     ]
   ],
   "pal": [
@@ -160461,6 +161097,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-29",
       "Artículo 29. Circunstancias, duración y efectos de la i"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-19",
+      "Artículo 19. Cierre de la situación de riesgo sanitario"
     ]
   ],
   "panes": [
@@ -161181,6 +161829,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido y principios."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "patronazgo": [
@@ -161643,6 +162297,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-17",
+      "Artículo 17. Eutanasia de animales."
     ]
   ],
   "pacifistas": [
@@ -161919,6 +162579,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-77",
       "Artículo 77. Límites a la edificabilidad urbanística."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas públicas en favor del modelo de a"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-36",
+      "Artículo 36. Apoyo público y financiación."
     ]
   ],
   "paneuropeo": [
@@ -165465,6 +166137,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-73",
       "Artículo 73. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "pastorean": [
@@ -168449,6 +169127,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-43",
+      "Artículo 43. Símbolo de accesibilidad para la movilidad"
     ]
   ],
   "panama": [
@@ -168937,6 +169621,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "paracaidista": [
@@ -169543,6 +170233,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-79",
       "Artículo 79. Patrimonio histórico y artístico."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "padeciera": [
@@ -170325,6 +171021,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-25",
       "Artículo 25. El Sistema de Salud Pública de Euskadi."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
     ]
   ],
   "parvovirosis": [
@@ -170479,6 +171181,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-22",
       "Artículo 22. Finalidad."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
     ]
   ],
   "patriarcal": [
@@ -171771,6 +172485,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-124",
       "Artículo 124. Cooperativas de edificios empresariales."
+    ]
+  ],
+  "palazuelo": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "partidaria": [
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
+    ]
+  ],
+  "paute": [
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Consejería."
     ]
   ]
 };

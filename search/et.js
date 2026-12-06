@@ -5841,6 +5841,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-35",
       "Artículo 35. Comité de ética."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios del ECTIB."
     ]
   ],
   "etnologico": [
@@ -6515,6 +6521,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-30",
       "Artículo 30. Patrimonio inmaterial."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-30",
+      "Artículo 30. La protección de las razas autóctonas vasc"
     ]
   ],
   "eticos": [
@@ -9559,6 +9571,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-30",
       "Artículo 30. Reconocimiento y participación de las asoc"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas encaminadas a garantizar la igualda"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-20",
+      "Artículo 20. Campañas de sensibilización."
     ]
   ],
   "etilico": [
@@ -10211,6 +10241,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-29",
       "Artículo 29. Lugares, espacios e itinerarios de memoria"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title6",
+      "art-143",
+      "Artículo 143. Promoción del patrimonio etnográfico."
     ]
   ],
   "etias": [
@@ -11477,6 +11513,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-30",
       "Artículo 30. Prevención de generación de residuos."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-62",
+      "Artículo 62. Toma de muestras."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-86",
+      "Artículo 86. Sujetos responsables."
     ]
   ],
   "etnica": [
@@ -11671,6 +11719,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "etnicidad": [
@@ -11975,6 +12035,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-118",
       "Artículo 118. Identificación de la persona inspectora."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-9",
+      "Artículo 9. Entes supramunicipales del agua."
     ]
   ],
   "etanol": [
@@ -12685,6 +12757,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-32",
+      "Artículo 32. Actuaciones específicas en materia de prot"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-21",
+      "Artículo 21. Campañas de información."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-56",
+      "Artículo 56. Funcionamiento de las estructuras de parti"
     ]
   ],
   "etnicos": [
@@ -13027,6 +13129,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Geodesia Activa de Aragón (ARAGEA)."
     ]
   ],
   "ett": [
@@ -13619,6 +13727,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "etologia": [
@@ -13945,6 +14083,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title6",
+      "art-142",
+      "Artículo 142. Promoción de los conocimientos tradiciona"
     ]
   ],
   "etiologia": [
@@ -13995,6 +14139,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-18",
       "Artículo 18. Red de Vigilancia Epidemiológica en Extrem"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "etileno": [
@@ -14295,6 +14445,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas menores y sus fami"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-15",
+      "Artículo 15. Actuaciones del Sistema Sanitario Público "
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
     ]
   ],
   "etilometros": [
@@ -14549,6 +14729,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-1",
       "Artículo 1. Localización de los dispositivos de los usu"
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
     ]
   ],
   "etiologica": [
@@ -15023,6 +15209,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-32",
       "Artículo 32. Objeto, ámbito y funciones de los planes t"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-45",
+      "Artículo 45. Identidad corporativa."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title9",
+      "art-162",
+      "Artículo 162. Prioridad en subvenciones y bonificacione"
     ]
   ],
   "etnografia": [
@@ -15179,6 +15377,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-104",
       "Artículo 104. Principios de actuación de los centros."
+    ]
+  ],
+  "etnoculturales": [
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-30",
+      "Artículo 30. La protección de las razas autóctonas vasc"
     ]
   ]
 };

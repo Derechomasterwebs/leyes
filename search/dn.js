@@ -703,6 +703,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title3",
       "art-64",
       "Artículo 64. Documentación."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentación."
     ]
   ],
   "dnsh": [

@@ -12311,6 +12311,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-8",
+      "Artículo 8. El equipo de atención temprana: composición"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-42",
+      "Artículo 42. Red de Recursos."
     ]
   ],
   "vinculado": [
@@ -15705,6 +15723,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-34",
       "Artículo 34. Participación en el ámbito deportivo."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-32",
+      "Artículo 32. Documentos Informativos Territoriales."
     ]
   ],
   "violencia": [
@@ -26023,6 +26059,78 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-42",
       "Artículo 42. Estímulo de la actividad científica e inno"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-9",
+      "Artículo 9. Reconocimiento oficial de las comunidades n"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-11",
+      "Artículo 11. Registro Oficial de Comunidades Navarras e"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-45",
+      "Artículo 45. Medidas en el ámbito de la educación unive"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-55",
+      "Artículo 55. Acceso en igualdad a la cultura."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-86",
+      "Artículo 86. Edificios de valor histórico-artístico."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title4",
+      "art-41",
+      "Artículo 41. Presencia en internet del sector público a"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-54",
+      "Artículo 54. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-18",
+      "Artículo 18. Ejercicio profesional a través de platafor"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title4",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "viabilidad": [
@@ -28387,6 +28495,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-104",
       "Artículo 104. Principios de actuación de los centros."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-9",
+      "Artículo 9. Garantía de derechos y deberes."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-119",
+      "Artículo 119. Efectos de la inclusión en el Catálogo Ri"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley de actuación "
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-29",
+      "Artículo 29. Atención psicológica."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "viceversa": [
@@ -29181,6 +29319,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-37",
+      "Artículo 37. Normas generales."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-72",
+      "Artículo 72. Actuaciones u omisiones infractoras."
     ]
   ],
   "vinculos": [
@@ -43409,6 +43559,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-121",
       "Artículo 121. Integración de la igualdad en la intermed"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-101",
+      "Artículo 101. Comunicación del cumplimiento de las obli"
     ]
   ],
   "vinieran": [
@@ -45913,6 +46069,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-13",
+      "Artículo 13. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-18",
+      "Artículo 18. Procedimiento en caso de menores de 18 año"
     ]
   ],
   "visiblemente": [
@@ -49633,6 +49819,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-25",
       "Artículo 25. Concurrencia con proceso penal."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-74",
+      "Artículo 74. Concurrencia de procedimientos."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-43",
+      "Artículo 43. Integración de la perspectiva de juventud "
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-36",
+      "Artículo 36. Definición."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-86",
+      "Artículo 86. Trascendencia penal de los hechos."
     ]
   ],
   "viviendas": [
@@ -50975,6 +51185,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-56",
       "Artículo 56. Organización y recursos humanos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-38",
+      "Artículo 38. Definición y funciones."
     ]
   ],
   "vicepresidencia": [
@@ -53501,6 +53717,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-50",
       "Artículo 50. Plan de viabilidad."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-18",
+      "Artículo 18. Presupuesto."
     ]
   ],
   "viniendo": [
@@ -54733,6 +54955,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-35",
       "Artículo 35. Necesidad del procedimiento e iniciación."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vital": [
@@ -59065,6 +59293,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-142",
+      "Artículo 142. Departamento de tutela."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "violentamente": [
@@ -62493,6 +62733,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-52",
       "Artículo 52. Contratos mixtos de investigación sanitari"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title5",
+      "art-32",
+      "Artículo 32. Estrategia de formación."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación."
     ]
   ],
   "vivas": [
@@ -66345,6 +66597,78 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-29",
+      "Artículo 29. Titularidad y protección."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-33",
+      "Artículo 33. Indicaciones facultativas."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-35",
+      "Artículo 35. Vinos de explotación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-39",
+      "Artículo 39. Controles oficiales y otros sistemas de co"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-45",
+      "Artículo 45. Registro de embotelladores y envasadores d"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-46",
+      "Artículo 46. Inscripción."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-49",
+      "Artículo 49. Actuaciones en materia de fomento vinícola"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones muy graves."
     ]
   ],
   "vino": [
@@ -68095,6 +68419,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-47",
       "Artículo 47. Turismo en el medio rural."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-63",
+      "Artículo 63. Definición de parque."
     ]
   ],
   "visuales": [
@@ -68763,6 +69093,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-32",
+      "Artículo 32. Información y señalización."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-84",
+      "Artículo 84. Información, señalización y seguridad."
     ]
   ],
   "vistos": [
@@ -69019,6 +69361,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-29",
       "Artículo 29. Medios de comunicación social, publicidad "
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "vidrio": [
@@ -72219,6 +72567,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-21",
       "Artículo 21. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "viajen": [
@@ -72789,6 +73143,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-56",
       "Artículo 56. Sensibilización y prevención."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-12",
+      "Artículo 12. Currículos educativos."
     ]
   ],
   "viven": [
@@ -73580,6 +73946,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
     ],
     [
       "BOE-A-2023-10346",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación, coordinación y criterios de"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title5",
+      "art-52",
+      "Artículo 52. Fomento de la inserción en el empleo."
+    ],
+    [
+      "BOE-A-2022-14086",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -74383,6 +74797,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-59",
       "Artículo 59. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-10",
+      "Artículo 10. Coeducación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación del profesorado y del personal s"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-29",
+      "Artículo 29. Atención psicológica."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-35",
+      "Artículo 35. Garantía de los derechos de las personas j"
     ]
   ],
   "vizcaya": [
@@ -78257,6 +78707,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Fomento del trabajo en red."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-110",
+      "Artículo 110. Garantía de conservación de especies autó"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "violentos": [
@@ -78829,6 +79291,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-56",
       "Artículo 56. Sensibilización y prevención."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-46",
+      "Artículo 46. Atención psicológica y psicoeducativa para"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "virus": [
@@ -83247,6 +83727,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-5",
+      "Artículo 5. Exención del requisito de antigüedad en el "
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-27",
+      "Artículo 27. Educación y formación."
     ]
   ],
   "videos": [
@@ -83813,6 +84317,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-27",
+      "Artículo 27. Inspección."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "victimizacion": [
@@ -84157,6 +84685,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-63",
       "Artículo 63. Atención policial."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-104",
+      "Artículo 104. Criterios específicos."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios de funcionamiento del Servicio d"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley de actuación "
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-42",
+      "Artículo 42. Red de Recursos."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-47",
+      "Artículo 47. Recuperación para víctimas de violencia se"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-63",
+      "Artículo 63. Contenido y finalidad del derecho."
     ]
   ],
   "visibilizando": [
@@ -84629,6 +85193,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Actuaciones de protección social."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-10",
+      "Artículo 10. Deber de cooperación interinstitucional: i"
     ]
   ],
   "viera": [
@@ -84811,6 +85387,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Efectos de la no superación de los procesos"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-12",
+      "Artículo 12. Compensación económica derivada de la no s"
     ]
   ],
   "vieran": [
@@ -86827,6 +87409,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-109",
       "Artículo 109. Cese y revocación de la tutela."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
     ]
   ],
   "viviendo": [
@@ -86895,6 +87483,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipología de centros de carácter residencia"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-15",
+      "Artículo 15. Vigencia de los títulos."
     ]
   ],
   "vitrinas": [
@@ -87145,6 +87739,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-53",
+      "Artículo 53. El Comité Regional Vitivinícola."
     ]
   ],
   "visada": [
@@ -88495,6 +89095,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-5",
+      "Artículo 5. Única persona responsable de la unidad fami"
     ]
   ],
   "visibles": [
@@ -91961,6 +92573,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-66",
       "Artículo 66. Cuotas."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-19",
+      "Artículo 19. Material vegetal para plantaciones de vid."
     ]
   ],
   "vid": [
@@ -92275,6 +92893,72 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de autorizaciones para plantar vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-7",
+      "Artículo 7. Autorizaciones de replantación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de arranque."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-17",
+      "Artículo 17. Variedades de vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-18",
+      "Artículo 18. Portainjertos."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-19",
+      "Artículo 19. Material vegetal para plantaciones de vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "visitados": [
@@ -93049,6 +93733,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-79",
       "Artículo 79. Medidas de apoyo para el acceso de las muj"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-18",
+      "Artículo 18. Portainjertos."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "visitan": [
@@ -94641,6 +95337,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones en el ámbito local."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-7",
+      "Artículo 7. Fomento de los canales cortos de comerciali"
     ]
   ],
   "viesen": [
@@ -95099,6 +95801,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Investigación para la paz."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-6",
+      "Artículo 6. Concepto de víctima de violencia de género "
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "visitara": [
@@ -95533,6 +96259,72 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-56",
       "Artículo 56. Tasas por servicios de los Consejos Regula"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de autorizaciones para plantar vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-12",
+      "Artículo 12. Plantaciones para experimentación y viñas "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-15",
+      "Artículo 15. El registro vitícola de Castilla-La Mancha"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-16",
+      "Artículo 16. Inscripción."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-18",
+      "Artículo 18. Portainjertos."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-50",
+      "Artículo 50. Actuaciones en materia de regulación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "vitivinicola": [
@@ -96075,6 +96867,114 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-61",
       "Artículo 61. Cuotas."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-15",
+      "Artículo 15. El registro vitícola de Castilla-La Mancha"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-21",
+      "Artículo 21. Medidas dirigidas a la producción y su des"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title4",
+      "art-25",
+      "Artículo 25. Prácticas enológicas de los productos vití"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-28",
+      "Artículo 28. Objetivos de las indicaciones geográficas "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-35",
+      "Artículo 35. Vinos de explotación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-39",
+      "Artículo 39. Controles oficiales y otros sistemas de co"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-40",
+      "Artículo 40. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-41",
+      "Artículo 41. Registros de entradas y salidas."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-47",
+      "Artículo 47. Actuaciones en I+D+i en el sector vitiviní"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-49",
+      "Artículo 49. Actuaciones en materia de fomento vinícola"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-50",
+      "Artículo 50. Actuaciones en materia de regulación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-51",
+      "Artículo 51. Actuaciones para el fortalecimiento de la "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-52",
+      "Artículo 52. Vertebración del sector."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-53",
+      "Artículo 53. El Comité Regional Vitivinícola."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-59",
+      "Artículo 59. Requisito para el acceso a las subvencione"
     ]
   ],
   "vinedos": [
@@ -96287,6 +97187,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-49",
+      "Artículo 49. Actuaciones en materia de fomento vinícola"
     ]
   ],
   "viticola": [
@@ -96571,6 +97483,78 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-97",
       "Artículo 97. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-14",
+      "Artículo 14. Expropiaciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-15",
+      "Artículo 15. El registro vitícola de Castilla-La Mancha"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-16",
+      "Artículo 16. Inscripción."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-17",
+      "Artículo 17. Variedades de vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title3",
+      "art-22",
+      "Artículo 22. Autoridad competente."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title3",
+      "art-23",
+      "Artículo 23. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-34",
+      "Artículo 34. Unidad geográfica menor y unidad geográfic"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-35",
+      "Artículo 35. Vinos de explotación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "viticolas": [
@@ -96669,6 +97653,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-15",
+      "Artículo 15. El registro vitícola de Castilla-La Mancha"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title3",
+      "art-23",
+      "Artículo 23. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title4",
+      "art-25",
+      "Artículo 25. Prácticas enológicas de los productos vití"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-50",
+      "Artículo 50. Actuaciones en materia de regulación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "vides": [
@@ -96773,6 +97811,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-17",
+      "Artículo 17. Variedades de vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-18",
+      "Artículo 18. Portainjertos."
     ]
   ],
   "vitivinicolas": [
@@ -97039,6 +98089,126 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-144",
       "Artículo 144. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de autorizaciones para plantar vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-12",
+      "Artículo 12. Plantaciones para experimentación y viñas "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-13",
+      "Artículo 13. Plantaciones para autoconsumo."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-28",
+      "Artículo 28. Objetivos de las indicaciones geográficas "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-29",
+      "Artículo 29. Titularidad y protección."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-33",
+      "Artículo 33. Indicaciones facultativas."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-34",
+      "Artículo 34. Unidad geográfica menor y unidad geográfic"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-35",
+      "Artículo 35. Vinos de explotación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-39",
+      "Artículo 39. Controles oficiales y otros sistemas de co"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-40",
+      "Artículo 40. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-42",
+      "Artículo 42. Análisis para el control de los productos "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-43",
+      "Artículo 43. Control de los productos vitivinícolas con"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-44",
+      "Artículo 44. Productos vitivinícolas sin indicación geo"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-47",
+      "Artículo 47. Actuaciones en I+D+i en el sector vitiviní"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-49",
+      "Artículo 49. Actuaciones en materia de fomento vinícola"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "vigiladas": [
@@ -97705,6 +98875,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de los canales cortos de comercial"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-20",
+      "Artículo 20. Finalidad."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-34",
+      "Artículo 34. Cuidados."
     ]
   ],
   "vitoria": [
@@ -98371,6 +99565,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-43",
       "Artículo 43. Ocupación de espacios en edificios destina"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-130",
+      "Artículo 130. Ocupación de espacios."
     ]
   ],
   "viceconsejeria": [
@@ -99215,6 +100415,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-57",
       "Artículo 57. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de autorizaciones para plantar vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-16",
+      "Artículo 16. Inscripción."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-35",
+      "Artículo 35. Vinos de explotación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-40",
+      "Artículo 40. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-44",
+      "Artículo 44. Productos vitivinícolas sin indicación geo"
     ]
   ],
   "viticultora": [
@@ -99223,6 +100465,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-14",
+      "Artículo 14. Expropiaciones."
     ]
   ],
   "viticultor": [
@@ -99363,6 +100611,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-13",
+      "Artículo 13. Plantaciones para autoconsumo."
     ]
   ],
   "vinicola": [
@@ -99401,6 +100661,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-61",
       "Artículo 61. Competencia y procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-49",
+      "Artículo 49. Actuaciones en materia de fomento vinícola"
     ]
   ],
   "vinas": [
@@ -99535,6 +100801,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-136",
       "Artículo 136. Concepto y desarrollo de la industria de "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de autorizaciones para plantar vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-12",
+      "Artículo 12. Plantaciones para experimentación y viñas "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-15",
+      "Artículo 15. El registro vitícola de Castilla-La Mancha"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-18",
+      "Artículo 18. Portainjertos."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-35",
+      "Artículo 35. Vinos de explotación."
     ]
   ],
   "vinilos": [
@@ -99955,6 +101257,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicaciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-16",
+      "Artículo 16. Inscripción."
     ]
   ],
   "viticultores": [
@@ -100077,6 +101385,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-75",
       "Artículo 75. Formación y fomento de la transferencia te"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-15",
+      "Artículo 15. El registro vitícola de Castilla-La Mancha"
     ]
   ],
   "vitivinicultura": [
@@ -100295,6 +101609,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-46",
       "Artículo 46. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "viejas": [
@@ -102847,6 +104173,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Información y comunicación accesibles."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
     ]
   ],
   "vigencias": [
@@ -103713,6 +105045,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones de educación y formación para l"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-12",
+      "Artículo 12. Currículos educativos."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "violando": [
@@ -103811,6 +105155,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de la violencia de género."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "vibracion": [
@@ -104025,6 +105387,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-26",
       "Artículo 26. Medidas específicas para las competiciones"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
     ]
   ],
   "viviere": [
@@ -104719,6 +106087,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "virginales": [
@@ -105155,6 +106529,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-99",
       "Artículo 99. Agrocultura en explotaciones agrarias pref"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de arranque."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "victorias": [
@@ -107989,6 +109375,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-72",
       "Artículo 72. Informe de la junta de personal, delegados"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
     ]
   ],
   "visiten": [
@@ -109069,6 +110467,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-34",
+      "Artículo 34. Actuaciones específicas en materia de sani"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-98",
+      "Artículo 98. Derechos específicos y trato preferente de"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-23",
+      "Artículo 23. Principios generales."
     ]
   ],
   "violoncello": [
@@ -109517,6 +110933,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-11",
       "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-39",
+      "Artículo 39. Controles oficiales y otros sistemas de co"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-50",
+      "Artículo 50. Actuaciones en materia de regulación."
     ]
   ],
   "violaceo": [
@@ -109669,6 +111097,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-137",
+      "Artículo 137. Cría en cautividad de especies exóticas i"
     ]
   ],
   "virtualizar": [
@@ -109797,6 +111231,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-48",
+      "Artículo 48. Acceso a servicios de empleo."
     ]
   ],
   "visibilice": [
@@ -110675,6 +112115,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-65",
       "Artículo 65. Funciones del Instituto Catalán de la Viña"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-20",
+      "Artículo 20. Obligatoriedad de presentar la declaración"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-42",
+      "Artículo 42. Análisis para el control de los productos "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
     ]
   ],
   "visbreaking": [
@@ -111145,6 +112603,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-4",
+      "Artículo 4. Adscripción y sede."
     ]
   ],
   "villacarriedo": [
@@ -111691,6 +113155,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Contratación y subvenciones públicas."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "visibilizara": [
@@ -111989,6 +113459,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-81",
       "Artículo 81. Medidas de apoyo a las familias."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-37",
+      "Artículo 37. Normas generales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-43",
+      "Artículo 43. Símbolo de accesibilidad para la movilidad"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-54",
+      "Artículo 54. Mantenimiento de los medios de transporte "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-87",
+      "Artículo 87. Condiciones de accesibilidad en el transpo"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-88",
+      "Artículo 88. Plan de implantación de la accesibilidad e"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-90",
+      "Artículo 90. Medidas en el transporte."
     ]
   ],
   "vincularlos": [
@@ -112261,6 +113767,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-121",
       "Artículo 121. Apoyo post adoptivo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones específicas en materia de educ"
     ]
   ],
   "viceconsejera": [
@@ -112921,6 +114433,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17. Régimen de acceso a los puertos."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-75",
+      "Artículo 75. Señalización e información accesibles."
     ]
   ],
   "videodiscos": [
@@ -112975,6 +114493,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-63",
       "Artículo 63. Atención policial."
+    ]
+  ],
+  "victimarias": [
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-21",
+      "Artículo 21. Mediación penal."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-22",
+      "Artículo 22. Conferencias restaurativas."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-23",
+      "Artículo 23. Círculos restaurativos."
+    ]
+  ],
+  "videocomunicacion": [
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ]
+  ],
+  "virginidad": [
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ]
 };

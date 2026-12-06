@@ -46183,6 +46183,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la información."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-56",
+      "Artículo 56. Características y garantías esenciales de "
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-57",
+      "Artículo 57. Funciones específicas de los sistemas de g"
     ]
   ],
   "fiel": [
@@ -53093,6 +53105,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Comité Científico en materia de Transición "
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistema alternativo de financiación y ejec"
     ]
   ],
   "fijo": [
@@ -58267,6 +58285,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Instrumentos de la cooperación para la tra"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto."
     ]
   ],
   "finalizadas": [
@@ -60121,6 +60145,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-19",
       "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "finalizo": [
@@ -60519,6 +60549,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-22",
       "Artículo 22. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-138",
+      "Artículo 138. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-185",
+      "Artículo 185. Prescripción."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-76",
+      "Artículo 76. Prescripción de infracciones y sanciones."
     ]
   ],
   "firmas": [
@@ -62095,6 +62143,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title12",
       "art-180",
       "Artículo 180. Duración del mandato y causas de suspensi"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y mandato de los consejeros."
     ]
   ],
   "fijando": [
@@ -65867,6 +65921,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-30",
       "Artículo 30. Régimen contable."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-26",
+      "Artículo 26. Efectos."
     ]
   ],
   "financieramente": [
@@ -66927,6 +66987,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-26",
       "Artículo 26. Procedimiento para la asunción por parte d"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-105",
+      "Artículo 105. Publicidad registral."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fiscalizacion": [
@@ -68721,6 +68793,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-27",
       "Artículo 27. Instrumentos de ordenación de los puestos "
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-31",
+      "Artículo 31. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title9",
+      "art-160",
+      "Artículo 160. Régimen económico."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-17",
+      "Artículo 17. Asistencia personal y oficina de vida inde"
     ]
   ],
   "financie": [
@@ -69775,6 +69865,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-25",
       "Artículo 25. Tesorería."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-165",
+      "Artículo 165. Actuación inspectora."
     ]
   ],
   "fiscalizador": [
@@ -70815,6 +70917,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-98",
       "Artículo 98. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-8",
+      "Artículo 8. Contribuyentes."
     ]
   ],
   "figuras": [
@@ -76207,6 +76315,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-19",
       "Artículo 19. Disposiciones comunes a los catálogos de c"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-34",
+      "Artículo 34. Proyecto de concentración parcelaria."
     ]
   ],
   "finalizados": [
@@ -76845,6 +76959,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-28",
       "Artículo 28. Obligaciones del heredero legal que curse "
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen jurídico de las obras e infraestru"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-33",
+      "Artículo 33. Archivo del Gobierno de las Illes Balears."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-69",
+      "Artículo 69. Derecho de acceso a los documentos."
     ]
   ],
   "fiabilidad": [
@@ -80845,6 +80977,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-4",
+      "Artículo 4. Cómputo de las plazas a incluir en la ofert"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para la declaración de adecu"
     ]
   ],
   "fidelizacion": [
@@ -83091,6 +83235,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-54",
       "Artículo 54. Constitución y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title4",
+      "art-24",
+      "Artículo 24. Inspecciones documentales."
     ]
   ],
   "financien": [
@@ -85307,6 +85463,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-107",
       "Artículo 107. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-22",
+      "Artículo 22. Efectos de la declaración de heredera lega"
     ]
   ],
   "figurado": [
@@ -88399,6 +88561,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-120",
       "Artículo 120. Voto plural."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
     ]
   ],
   "ficcion": [
@@ -95053,6 +95221,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-37",
       "Artículo 37. Estatuto personal."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-54",
+      "Artículo 54. Copia electrónica de documentos en soporte"
     ]
   ],
   "ficticios": [
@@ -96425,6 +96599,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-155",
       "Artículo 155. Del procedimiento de control financiero d"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-11",
+      "Artículo 11. Finalización de la intervención en los ser"
     ]
   ],
   "fijase": [
@@ -98497,6 +98677,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-45",
       "Artículo 45. Objeto."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-95",
+      "Artículo 95. Apoyo público a los servicios y equipamien"
     ]
   ],
   "finalizando": [
@@ -100197,6 +100383,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "filmaciones": [
@@ -101195,6 +101387,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para la declaración de adecu"
     ]
   ],
   "filtrado": [
@@ -101655,6 +101853,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-47",
       "Artículo 47. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-27",
+      "Artículo 27. Espectáculos con animales."
     ]
   ],
   "fitogeneticos": [
@@ -102083,6 +102305,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-33",
       "Artículo 33. Semillas y material de reproducción vegeta"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-127",
+      "Artículo 127. Acceso y utilización de los recursos gené"
     ]
   ],
   "fitopatologia": [
@@ -102735,6 +102963,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-43",
       "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title2",
+      "art-7",
+      "Artículo 7. Incremento de la dotación inicial mínima."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title4",
+      "art-14",
+      "Artículo 14. Informe preceptivo."
     ]
   ],
   "fisionables": [
@@ -106017,6 +106257,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-66",
       "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
     ]
   ],
   "financial": [
@@ -106913,6 +107159,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-21",
       "Artículo 21. Finalidades del Banco de Tierras."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-124",
+      "Artículo 124. Disposiciones específicas en relación con"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificaciones."
     ]
   ],
   "ficticia": [
@@ -108215,6 +108473,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-58",
       "Artículo 58. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-165",
+      "Artículo 165. Actuación inspectora."
     ]
   ],
   "firmando": [
@@ -109071,6 +109335,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-13",
+      "Artículo 13. Planificación y participación y colaboraci"
     ]
   ],
   "fir": [
@@ -110093,6 +110363,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-94",
       "Artículo 94. Recuperación de documentos integrantes del"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-129",
+      "Artículo 129. Listado de Especies Extinguidas de La Rio"
     ]
   ],
   "fid": [
@@ -110341,6 +110617,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-91",
       "Artículo 91. Funciones en materia de medicina del depor"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-21",
+      "Artículo 21. Composición y funciones de los Centros de "
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title5",
+      "art-32",
+      "Artículo 32. Estrategia de formación."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-14",
+      "Artículo 14. Envejecimiento activo y prematuro."
     ]
   ],
   "firmarlas": [
@@ -111365,6 +111671,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes en el ejercicio profesional."
     ]
   ],
   "filantropicas": [
@@ -113805,6 +114117,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-136",
       "Artículo 136. Órgano responsable de la gestión y admini"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-169",
+      "Artículo 169. Infracciones graves."
     ]
   ],
   "filio": [
@@ -114247,6 +114565,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en igualdad del personal del sec"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-30",
+      "Artículo 30. Inclusión en las estrategias."
     ]
   ],
   "finada": [
@@ -114271,6 +114595,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Museo del Flamenco de Andalucía."
+    ]
+  ],
+  "filmar": [
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ]
 };

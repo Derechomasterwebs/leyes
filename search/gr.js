@@ -11985,6 +11985,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-98",
       "Artículo 98. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-43",
+      "Artículo 43. Símbolo de accesibilidad para la movilidad"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-40",
+      "Artículo 40. Derecho a la educación inclusiva."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-64",
+      "Artículo 64. Condiciones básicas de accesibilidad y no "
     ]
   ],
   "grafica": [
@@ -13227,6 +13245,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-23",
       "Artículo 23. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-58",
+      "Artículo 58. Potestades del personal inspector."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "grabacion": [
@@ -15525,6 +15555,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "grados": [
@@ -20793,6 +20829,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Concurrencia con procedimiento sancionador"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title6",
+      "art-77",
+      "Artículo 77. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-74",
+      "Artículo 74. Concurrencia de procedimientos."
     ]
   ],
   "graduaran": [
@@ -21431,6 +21479,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-73",
       "Artículo 73. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-82",
+      "Artículo 82. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-83",
+      "Artículo 83. Criterios de gradación."
     ]
   ],
   "grandes": [
@@ -25779,6 +25839,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-65",
       "Artículo 65. Objeto y naturaleza del canon."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title5",
+      "art-25",
+      "Artículo 25. Canon de Saneamiento."
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza, objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
     ]
   ],
   "gratuitas": [
@@ -27109,6 +27187,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-45",
+      "Artículo 45. Identidad corporativa."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-31",
+      "Artículo 31. Composición del Sistema de Indicadores Ter"
     ]
   ],
   "gratuitos": [
@@ -27957,6 +28047,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-53",
       "Artículo 53. De los servicios de información juvenil."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-45",
+      "Artículo 45. Formación del personal de atención al públ"
     ]
   ],
   "gramos": [
@@ -32255,6 +32351,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-53",
       "Artículo 53. Devengo."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-9",
+      "Artículo 9. Devengo."
     ]
   ],
   "gravado": [
@@ -32629,6 +32731,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-65",
       "Artículo 65. Objeto y naturaleza del canon."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones formales."
     ]
   ],
   "graven": [
@@ -37161,6 +37269,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-26",
       "Artículo 26. Financiación."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-9",
+      "Artículo 9. Accesibilidad en espacios públicos urbaniza"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-69",
+      "Artículo 69. Accesibilidad en los espacios urbanos de u"
     ]
   ],
   "granjas": [
@@ -40869,6 +40995,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
     ]
   ],
   "grua": [
@@ -43091,6 +43223,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-82",
       "Artículo 82. Sanciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-83",
+      "Artículo 83. Criterios de gradación."
     ]
   ],
   "grifos": [
@@ -43423,6 +43561,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-59",
       "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-34",
+      "Artículo 34. Sanciones."
     ]
   ],
   "grabo": [
@@ -43591,6 +43735,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-15",
       "Artículo 15. Funciones de la Atención Social Primaria."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-65",
+      "Artículo 65. Información sobre acogimiento familiar."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title6",
+      "art-81",
+      "Artículo 81. Programa de Autonomía Personal."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-14",
+      "Artículo 14. Envejecimiento activo y prematuro."
     ]
   ],
   "grupaje": [
@@ -44079,6 +44247,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-58",
       "Artículo 58. Medidas generales para la detección, atenc"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-21",
+      "Artículo 21. Composición y funciones de los Centros de "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-58",
+      "Artículo 58. Difusión y fomento de la creación artístic"
     ]
   ],
   "grafes": [
@@ -44251,6 +44437,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-59",
       "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gravasen": [
@@ -45249,6 +45441,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-142",
       "Artículo 142. Otras infracciones."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de carácter general."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-14",
+      "Artículo 14. Acceso al agua destinada al consumo humano"
     ]
   ],
   "griferias": [
@@ -45363,6 +45567,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-64",
       "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-42",
+      "Artículo 42. Graduación de las sanciones."
     ]
   ],
   "grgs": [
@@ -45633,6 +45843,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-120",
       "Artículo 120. Transiciones de entorno de convivencia."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-40",
+      "Artículo 40. Derecho a la educación inclusiva."
     ]
   ],
   "gravas": [
@@ -49225,6 +49441,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-55",
       "Artículo 55. Investigación y recogida, comunicación y d"
+    ]
+  ],
+  "gravitatorio": [
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

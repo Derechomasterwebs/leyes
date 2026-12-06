@@ -554,5 +554,19 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "eeia": [
+    [
+      "BOE-A-2023-8795",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8795",
+      "title2",
+      "art-5",
+      "Artículo 5. Alfabetización y formación en materia de in"
+    ]
   ]
 };

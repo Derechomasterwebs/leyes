@@ -1673,6 +1673,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-58",
       "Artículo 58. Oferta educativa y formativa."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-34",
+      "Artículo 34. Medidas de impulso relacionadas con la for"
     ]
   ],
   "duelo": [
@@ -2945,6 +2951,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-63",
       "Artículo 63. Atención policial."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-63",
+      "Artículo 63. Contenido y finalidad del derecho."
     ]
   ],
   "duplicidad": [
@@ -3571,6 +3583,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido, procedimiento y efectos de la i"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
     ]
   ],
   "duplicidades": [
@@ -4275,6 +4299,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo Vasco de la Actividad Física y del "
+    ],
+    [
+      "BOE-A-2023-496",
+      "title4",
+      "art-18",
+      "Artículo 18. Principio general."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de plazas en los procedimient"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-22",
+      "Artículo 22. Conferencia interinsular en materia de juv"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title9",
+      "art-122",
+      "Artículo 122. Requisitos generales de los convenios y l"
     ]
   ],
   "duplo": [
@@ -7537,6 +7585,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-200",
       "Artículo 200. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title4",
+      "art-13",
+      "Artículo 13. Control oficial."
     ]
   ],
   "duda": [
@@ -8391,6 +8445,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-131",
       "Artículo 131. Objeto y características."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "duren": [
@@ -11031,6 +11091,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-46",
+      "Artículo 46. Medidas cautelares."
     ]
   ],
   "duodecima": [
@@ -12383,6 +12449,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Investigación para la paz."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones graves."
     ]
   ],
   "dudar": [
@@ -16827,6 +16899,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos instrumentales."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "duraste": [
@@ -17421,6 +17499,20 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores e informadores."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de transversalidad organizativa."
+    ]
+  ],
+  "dulceacuicolas": [
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

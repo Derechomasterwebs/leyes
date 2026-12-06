@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión y mantenimiento."
     ]
   ],
   "symbols": [

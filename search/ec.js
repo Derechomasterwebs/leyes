@@ -7165,6 +7165,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias en materia de medio ambiente."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-35",
+      "Artículo 35. Garantía de los derechos de las personas j"
     ]
   ],
   "ecosistemas": [
@@ -9369,6 +9375,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-56",
       "Artículo 56. Red de sendas litorales."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-95",
+      "Artículo 95. Medidas de conservación de la Red Natura 2"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title7",
+      "art-146",
+      "Artículo 146. Estrategia de Infraestructura Verde y de "
     ]
   ],
   "ecologicos": [
@@ -10383,6 +10407,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-74",
       "Artículo 74. Colaboración entre asociaciones de persona"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eclesiasticas": [
@@ -12011,6 +12041,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-10",
+      "Artículo 10. Designación y nombramiento."
     ]
   ],
   "ecodiseno": [
@@ -12235,6 +12277,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-10",
       "Artículo 10. Profesionalización."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-8",
+      "Artículo 8. Corresponsabilidad y solidaridad interadmin"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-41",
+      "Artículo 41. Manifestaciones de la responsabilidad."
     ]
   ],
   "eci": [
@@ -12821,6 +12875,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-69",
       "Artículo 69. Cultura litoral y oceánica y patrimonio cu"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ecoinnovacion": [
@@ -17855,6 +17921,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-101",
       "Artículo 101. Asociaciones cuyo objeto sea la conservac"
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-10",
+      "Artículo 10. Designación y nombramiento."
     ]
   ],
   "eclipsados": [
@@ -18415,6 +18487,146 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Enfoques."
+    ]
+  ],
+  "ectib": [
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-5",
+      "Artículo 5. El Ecosistema de Ciencia, Tecnología e Inno"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios del ECTIB."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo Asesor de Ciencia, Tecnología e "
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-11",
+      "Artículo 11. La consejería o las consejerías competente"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-12",
+      "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación de la fundación Institución para "
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-15",
+      "Artículo 15. Agentes de ejecución del ECTIB."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-18",
+      "Artículo 18. Criterios de actuación de los agentes del "
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-20",
+      "Artículo 20. Movilidad."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-21",
+      "Artículo 21. Colaboración, asistencia, administración y"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-22",
+      "Artículo 22. Colaboradores científicos."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title3",
+      "art-23",
+      "Artículo 23. Registro de Ciencia, Tecnología e Innovaci"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title3",
+      "art-24",
+      "Artículo 24. Estructura del Registro."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-28",
+      "Artículo 28. Impulso y promoción de carreras científica"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-29",
+      "Artículo 29. Carrera y actividad científica de las muje"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-31",
+      "Artículo 31. Sector empresarial."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title5",
+      "art-33",
+      "Artículo 33. Transferencia de resultados e investigació"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title5",
+      "art-34",
+      "Artículo 34. Contratos patrimoniales relativos a la tra"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title5",
+      "art-35",
+      "Artículo 35. Participación en los beneficios por la exp"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title5",
+      "art-37",
+      "Artículo 37. Difusión del conocimiento."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title5",
+      "art-38",
+      "Artículo 38. Ciencia, tecnología e innovación con y par"
     ]
   ]
 };

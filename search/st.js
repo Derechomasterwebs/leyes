@@ -53,6 +53,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-11",
       "Artículo 11. Entidades singulares: agentes de dinamizac"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-47",
+      "Artículo 47. No discriminación y adopción de ajustes y "
     ]
   ],
   "sts": [
@@ -1051,6 +1057,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title6",
       "art-90",
       "Artículo 90. La iniciativa emblemática «Espacios produc"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-32",
+      "Artículo 32. Medidas de impulso y fomento dirigidas al "
     ]
   ],
   "station": [

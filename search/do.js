@@ -8567,6 +8567,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Coherencia de políticas para el desarrollo"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-26",
+      "Artículo 26. Refugios de animales."
     ]
   ],
   "donaciones": [
@@ -15531,6 +15537,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas en materia de acceso a equipamient"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title6",
+      "art-77",
+      "Artículo 77. Actividad inspectora."
     ]
   ],
   "doctorado": [
@@ -23595,6 +23607,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-66",
       "Artículo 66. Carta Arqueológica de Asturias."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-101",
+      "Artículo 101. Recepción."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-103",
+      "Artículo 103. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-61",
+      "Artículo 61. Documentación de las actuaciones inspector"
     ]
   ],
   "domingos": [
@@ -24843,6 +24873,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title4",
+      "art-30",
+      "Artículo 30. Sistema de Información de Atención Tempran"
     ]
   ],
   "dotados": [
@@ -28417,6 +28453,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-14",
+      "Artículo 14. Recogida de animales domésticos en vía púb"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-17",
+      "Artículo 17. Eutanasia de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-22",
+      "Artículo 22. Centros de adiestramiento de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "domestico": [
@@ -31679,6 +31751,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-18",
       "Artículo 18. Órgano Coordinador de Políticas en Materia"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-22",
+      "Artículo 22. Accesibilidad en centros educativos, de fo"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-69",
+      "Artículo 69. Derecho de acceso a los documentos."
     ]
   ],
   "documentar": [
@@ -33901,6 +33991,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-17",
+      "Artículo 17. Eutanasia de animales."
     ]
   ],
   "domiciliaria": [
@@ -34527,6 +34623,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-23",
+      "Artículo 23. Apoyo en materia de servicios sociales."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
     ]
   ],
   "domiciliada": [
@@ -39961,6 +40069,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-13",
       "Artículo 13. Atención libre de restricciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "documentada": [
@@ -41485,6 +41605,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-168",
       "Artículo 168. Principio general."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title3",
+      "art-49",
+      "Artículo 49. Promoción y procedencia del arbitraje cons"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
     ]
   ],
   "documentarios": [
@@ -45441,6 +45573,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-55",
       "Artículo 55. Investigación y recogida, comunicación y d"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-6",
+      "Artículo 6. Categoría de las familias monoparentales."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-15",
+      "Artículo 15. Vigencia de los títulos."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-31",
+      "Artículo 31. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "domicilios": [
@@ -46319,6 +46481,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-20",
+      "Artículo 20. Centros de Atención e Intervención Tempran"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-42",
+      "Artículo 42. Prácticas educativas inclusivas."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-4",
+      "Artículo 4. Especialidades en la acreditación de alguno"
     ]
   ],
   "doctrinal": [
@@ -52443,6 +52623,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-63",
       "Artículo 63. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-17",
+      "Artículo 17. Eutanasia de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "dominicales": [
@@ -56763,6 +56955,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "dor": [
@@ -58937,6 +59135,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-23",
       "Artículo 23. Cadena de valor del envase y del embalaje."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de carácter general."
     ]
   ],
   "docup": [
@@ -59309,6 +59513,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-28",
       "Artículo 28. Deber de conservación y uso."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title4",
+      "art-30",
+      "Artículo 30. Sistema de Información de Atención Tempran"
     ]
   ],
   "dops": [
@@ -60951,6 +61161,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Investigación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title8",
+      "art-70",
+      "Artículo 70. Investigación."
     ]
   ],
   "dominios": [
@@ -61655,6 +61871,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios de funcionamiento del Servicio d"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title8",
+      "art-69",
+      "Artículo 69. Objeto."
     ]
   ],
   "dozava": [
@@ -62999,6 +63233,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-96",
       "Artículo 96. Formación en salud pública."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación en el ámbito de los servicios so"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-29",
+      "Artículo 29. Empleo."
     ]
   ],
   "domesticadas": [
@@ -64615,6 +64861,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-25",
       "Artículo 25. Identificación genética y banco de ADN de "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "donador": [
@@ -65431,6 +65683,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de los propietarios o criadore"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "documentarla": [
@@ -65695,6 +65953,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-25",
       "Artículo 25. Identificación genética y banco de ADN de "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title5",
+      "art-35",
+      "Artículo 35. Registro General de Identificación de Anim"
     ]
   ],
   "dosimetro": [
@@ -66491,6 +66755,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Art. 14. Consejo Rector: composición y funciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dotandolo": [
@@ -66787,6 +67057,14 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-33",
       "Artículo 33. Contratación o reserva previa."
+    ]
+  ],
+  "docilidad": [
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ]
 };

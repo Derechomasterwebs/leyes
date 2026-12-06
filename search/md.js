@@ -95,6 +95,12 @@ window.BOE_SEARCH_SHARDS["md"] = {
       "title11",
       "art-75",
       "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-21",
+      "Artículo 21. Naturaleza y composición."
     ]
   ],
   "mda": [
@@ -137,6 +143,22 @@ window.BOE_SEARCH_SHARDS["md"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "mde": [
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-21",
+      "Artículo 21. Naturaleza y composición."
+    ]
+  ],
+  "mds": [
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-21",
+      "Artículo 21. Naturaleza y composición."
     ]
   ]
 };

@@ -5803,6 +5803,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-33",
       "Artículo 33. Fomento de la alimentación sostenible."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "libremente": [
@@ -17705,6 +17711,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-24",
       "Artículo 24. Autorización de nuevas oficinas de farmaci"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios de la capacidad jurídica y capa"
     ]
   ],
   "libertades": [
@@ -22187,6 +22199,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen especial para la contratación de p"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title3",
+      "art-11",
+      "Artículo 11. Planificación y ejecución de las actividad"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-18",
+      "Artículo 18. Criterios de actuación de los agentes del "
     ]
   ],
   "ligados": [
@@ -38005,6 +38041,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-77",
       "Artículo 77. Medidas en materia de patrimonio cultural."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-95",
+      "Artículo 95. Apoyo público a los servicios y equipamien"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-11",
+      "Artículo 11. La consejería o las consejerías competente"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-53",
+      "Artículo 53. Régimen lingüístico."
     ]
   ],
   "linguistica": [
@@ -39623,6 +39683,60 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones específicas en materia de educ"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-98",
+      "Artículo 98. Derechos específicos y trato preferente de"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-35",
+      "Artículo 35. Garantía de los derechos de las personas j"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-82",
+      "Artículo 82. Los servicios juveniles de información y d"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-93",
+      "Artículo 93. Definición."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos lingüísticos y normalización del e"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes en el ejercicio profesional."
     ]
   ],
   "libres": [
@@ -46111,6 +46225,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-41",
       "Artículo 41. Acceso y condiciones de empleo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "licitacion": [
@@ -50923,6 +51043,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-84",
       "Artículo 84. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-58",
+      "Artículo 58. Derechos de propiedad incorporal."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-15",
+      "Artículo 15. Apoyo a la internacionalización de entidad"
     ]
   ],
   "licitadores": [
@@ -52223,6 +52361,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-69",
+      "Artículo 69. Instrumentos de gestión de los parques nat"
     ]
   ],
   "litigiosas": [
@@ -53775,6 +53919,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-59",
       "Artículo 59. Cuota."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesiones vinculadas a la actividad físic"
     ]
   ],
   "licitante": [
@@ -53971,6 +54121,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-132",
       "Artículo 132. Temeridad o mala fe en la interposición d"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-50",
+      "Artículo 50. Formas de adjudicación."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-51",
+      "Artículo 51. Enajenación con el precio como único crite"
     ]
   ],
   "liberatorios": [
@@ -64637,6 +64799,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-106",
       "Artículo 106. Bienes y derechos litigiosos."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-55",
+      "Artículo 55. Inmuebles litigiosos."
     ]
   ],
   "litispendencia": [
@@ -66357,6 +66525,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-117",
       "Artículo 117. Régimen de las cooperativas de viviendas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte de animales."
     ]
   ],
   "librara": [
@@ -70017,6 +70191,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-107",
+      "Artículo 107. Tipos de uso de los bienes de dominio púb"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento simplificado de elaboración "
     ]
   ],
   "limpias": [
@@ -71807,6 +71999,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-34",
       "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-4",
+      "Artículo 4. Niveles de las actividades."
     ]
   ],
   "licenciatura": [
@@ -74229,6 +74427,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-45",
       "Artículo 45. Devengo de retribuciones."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title4",
+      "art-12",
+      "Artículo 12. Liquidación."
     ]
   ],
   "litigiosos": [
@@ -74429,6 +74633,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-102",
       "Artículo 102. Cooperativas de trabajo."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-55",
+      "Artículo 55. Inmuebles litigiosos."
     ]
   ],
   "librador": [
@@ -75471,6 +75681,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-23",
       "Artículo 23. Alcance de la inscripción en el Banco de T"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-15",
+      "Artículo 15. El registro vitícola de Castilla-La Mancha"
     ]
   ],
   "limitativos": [
@@ -78371,6 +78587,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-43",
       "Artículo 43. Concepto."
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "liar": [
@@ -79099,6 +79321,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-17",
       "Artículo 17. Ejercicio del derecho de acceso en los med"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-13",
+      "Artículo 13. Aparcamientos."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarjetas de estacionamiento."
     ]
   ],
   "licuado": [
@@ -81243,6 +81477,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-100",
       "Artículo 100. Comité para el fomento de la innovación e"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-39",
+      "Artículo 39. Procedimiento de elaboración."
     ]
   ],
   "listo": [
@@ -82921,6 +83161,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-17",
       "Artículo 17. Gestión de bienes no vendidos."
+    ],
+    [
+      "BOE-A-2023-7338",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones que limitan la libertad de esta"
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-29",
+      "Artículo 29. Gobierno en funciones."
     ]
   ],
   "licenciatario": [
@@ -83309,6 +83579,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "licenciaturas": [
@@ -84293,6 +84569,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-16",
       "Artículo 16. Concepto y clases."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-13",
+      "Artículo 13. Planificación y participación y colaboraci"
     ]
   ],
   "liderados": [
@@ -84397,6 +84679,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-36",
       "Artículo 36. Sistema Universitario Vasco."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-12",
+      "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
     ]
   ],
   "libera": [
@@ -85975,6 +86263,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-35",
+      "Artículo 35. Saldos y depósitos abandonados."
     ]
   ],
   "listadas": [
@@ -87747,6 +88041,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-22",
       "Artículo 22. Tecores de carácter societario."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-27",
+      "Artículo 27. Resolución de actuaciones previas y proyec"
     ]
   ],
   "liso": [
@@ -88975,6 +89275,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-28",
       "Artículo 28. Tasa por la expedición de productos de car"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-90",
+      "Artículo 90. Espacios protegidos de la Red Natura 2000."
     ]
   ],
   "limitadamente": [
@@ -89027,6 +89333,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-63",
       "Artículo 63. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-122",
+      "Artículo 122. Derecho de adquisición preferente."
     ]
   ],
   "ligadura": [
@@ -90491,6 +90803,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-95",
       "Artículo 95. Objetivos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-18",
+      "Artículo 18. Restauración de documentos."
     ]
   ],
   "licuables": [
@@ -91933,6 +92251,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-47",
       "Artículo 47. Transmisión de la oficina de farmacia."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "liebres": [
@@ -92171,6 +92495,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-24",
       "Artículo 24. Cadena de valor textil."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title4",
+      "art-36",
+      "Artículo 36. Deberes relativos a la producción de infor"
     ]
   ],
   "linterna": [
@@ -92467,6 +92797,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-21",
       "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "limitables": [
@@ -93663,6 +93999,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-131",
+      "Artículo 131. Reintroducción de especies extinguidas."
     ]
   ],
   "limitadora": [
@@ -93943,6 +94285,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-61",
       "Artículo 61. Evaluación de la calidad."
+    ]
+  ],
+  "liderada": [
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-17",
+      "Artículo 17. Asistencia personal y oficina de vida inde"
     ]
   ]
 };

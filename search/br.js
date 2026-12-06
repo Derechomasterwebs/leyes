@@ -2065,6 +2065,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-78",
       "Artículo 78. Medidas para favorecer la calidad de vida "
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones específicas en materia de educ"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-48",
+      "Artículo 48. Acceso a servicios de empleo."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-49",
+      "Artículo 49. Formación para el empleo."
     ]
   ],
   "breve": [
@@ -5567,6 +5591,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-66",
       "Artículo 66. Incentivación de la explotación de los res"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bruta": [
@@ -6641,6 +6671,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-166",
       "Artículo 166. Criterios del concurso público para la ad"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-77",
+      "Artículo 77. Programa de personas o familias referentes"
     ]
   ],
   "brillo": [
@@ -6975,6 +7011,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones."
     ]
   ],
   "brinden": [
@@ -7761,6 +7803,90 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-20",
       "Artículo 20. Deber general de seguridad."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesibilidad universal."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-12",
+      "Artículo 12. Parques, jardines y espacios libres públic"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-32",
+      "Artículo 32. Información y señalización."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-50",
+      "Artículo 50. Accesibilidad a la Administración de Justi"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-65",
+      "Artículo 65. Fomento, promoción y participación."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-75",
+      "Artículo 75. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-84",
+      "Artículo 84. Información, señalización y seguridad."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-93",
+      "Artículo 93. Condiciones de accesibilidad en la comunic"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-97",
+      "Artículo 97. Condiciones de accesibilidad en los servic"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-98",
+      "Artículo 98. Condiciones de accesibilidad en la Adminis"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title9",
+      "art-114",
+      "Artículo 114. Mediación."
     ]
   ],
   "brea": [
@@ -7941,6 +8067,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title15",
       "art-14-6",
       "Artículo 14. Reserva de potencial hidroeléctrico."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "brena": [
@@ -10319,6 +10451,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ]
+  ],
+  "brozas": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ]
 };

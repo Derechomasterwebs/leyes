@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2022-18556 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2022-18556"] = {
+  "idBoe": "BOE-A-2022-18556",
+  "titulo": "Ley 4/2022, de 6 de octubre, de creación del Colegio Profesional de Higienistas Dentales de Aragón.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20221006",
+  "fechaPublicacion": "20221112",
+  "fechaVigencia": "20221026",
+  "fechaActualizacionBoe": "20251220T151413Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ar/l/2022/10/06/4",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Creación y naturaleza jurídica.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-18556/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito territorial.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-18556/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Ámbito personal.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-18556/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Ejercicio profesional y colegiación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-18556/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Normativa reguladora.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-18556/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Relaciones con la Administración.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-18556/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

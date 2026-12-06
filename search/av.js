@@ -4585,6 +4585,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-55",
       "Artículo 55. La Intervención General."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title2",
+      "art-6",
+      "Artículo 6. Gobierno de Aragón."
     ]
   ],
   "avalada": [
@@ -6511,6 +6517,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-81",
       "Artículo 81. Finalidades de la evaluación."
+    ],
+    [
+      "BOE-A-2023-8795",
+      "title2",
+      "art-7",
+      "Artículo 7. Espacios controlados de pruebas para la int"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "avalista": [
@@ -10761,6 +10779,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-10",
       "Artículo 10. Profesionalización."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "avanzar": [
@@ -14391,6 +14415,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-23",
+      "Artículo 23. Centros para el alojamiento temporal de an"
     ]
   ],
   "avenencia": [
@@ -20547,6 +20577,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title13",
       "art-231",
       "Artículo 231. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-5",
+      "Artículo 5. Aves de presa en cautividad."
     ]
   ],
   "avena": [
@@ -22305,6 +22341,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-38",
       "Artículo 38. Sello para establecimientos amigables con "
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title3",
+      "art-39",
+      "Artículo 39. Sello de Calidad."
     ]
   ],
   "avocante": [

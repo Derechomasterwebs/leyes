@@ -853,6 +853,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title6",
       "art-72",
       "Artículo 72. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eolicas": [

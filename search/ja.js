@@ -2031,6 +2031,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-66",
       "Artículo 66. Cuotas."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-14",
+      "Artículo 14. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-72",
+      "Artículo 72. Elementos de urbanización."
     ]
   ],
   "jaen": [
@@ -3531,6 +3543,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "jarandilla": [

@@ -5863,6 +5863,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias de los órganos de la comunidad"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-17",
+      "Artículo 17. Atribuciones."
     ]
   ],
   "movimientos": [
@@ -12033,6 +12039,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-76",
       "Artículo 76. Provisión de puestos de trabajo por person"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-30",
+      "Artículo 30. Tramitación de los procedimientos para la "
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-15",
+      "Artículo 15. Principio de mínima intervención administr"
     ]
   ],
   "motivo": [
@@ -22435,6 +22453,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-106",
       "Artículo 106. Protocolos de legalidad para las empresas"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
     ]
   ],
   "modulos": [
@@ -33749,6 +33779,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-26",
       "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-16",
+      "Artículo 16. Promoción de la desinstitucionalización y "
     ]
   ],
   "motivadoras": [
@@ -34223,6 +34259,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de familia monoparental."
     ]
   ],
   "movil": [
@@ -39083,6 +39125,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-71",
       "Artículo 71. Iniciación."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title5",
+      "art-66",
+      "Artículo 66. Contratos administrativos."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-101",
+      "Artículo 101. Comunicación del cumplimiento de las obli"
     ]
   ],
   "montante": [
@@ -41755,6 +41809,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-21",
       "Artículo 21. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones de los Equipos Interdisciplinare"
     ]
   ],
   "montego": [
@@ -44407,6 +44467,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-61",
       "Artículo 61. Comparecencia e información."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-57",
+      "Artículo 57. Medios de control y fiscalización."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-60",
+      "Artículo 60. Preguntas, mociones e interpelaciones."
     ]
   ],
   "monumental": [
@@ -44685,6 +44757,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-238",
       "Artículo 238. Infracciones en materia de medio ambiente"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "montana": [
@@ -52187,6 +52265,66 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-21",
       "Artículo 21. Funciones de la dirección de la Agencia Ma"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title2",
+      "art-5",
+      "Artículo 5. Bienes y derechos de dominio privado."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-43",
+      "Artículo 43. Bienes y derechos transmisibles."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title4",
+      "art-72",
+      "Artículo 72. Obligación."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title4",
+      "art-73",
+      "Artículo 73. Estructura y organización."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-136",
+      "Artículo 136. Ámbito."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-139",
+      "Artículo 139. Atribuciones del Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-140",
+      "Artículo 140. Departamento o entidad de gestión."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-141",
+      "Artículo 141. Sociedad matriz."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-142",
+      "Artículo 142. Departamento de tutela."
     ]
   ],
   "motivados": [
@@ -53727,6 +53865,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-44",
       "Artículo 44. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-69",
+      "Artículo 69. Accesibilidad en los espacios urbanos de u"
     ]
   ],
   "movilizarlo": [
@@ -55451,6 +55595,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-92",
       "Artículo 92. Flujos financieros."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mostrando": [
@@ -55687,6 +55837,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-63",
       "Artículo 63. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-20",
+      "Artículo 20. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-97",
+      "Artículo 97. Facultades del personal inspector."
     ]
   ],
   "montadas": [
@@ -62821,6 +62983,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de transporte, carreter"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-11",
+      "Artículo 11. Itinerarios."
     ]
   ],
   "moldes": [
@@ -65411,6 +65579,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-31",
       "Artículo 31. Expedición de diplomas en materia de forma"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-78",
+      "Artículo 78. Profesionales de las políticas y del ámbit"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-18",
+      "Artículo 18. Ejercicio profesional a través de platafor"
     ]
   ],
   "monitor": [
@@ -65713,6 +65893,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-38",
       "Artículo 38. Medidas específicas para el ámbito deporti"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesiones vinculadas a la actividad físic"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Reserva de denominaciones."
     ]
   ],
   "monitoras": [
@@ -65769,6 +65973,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-31",
       "Artículo 31. Expedición de diplomas en materia de forma"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-78",
+      "Artículo 78. Profesionales de las políticas y del ámbit"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-18",
+      "Artículo 18. Ejercicio profesional a través de platafor"
     ]
   ],
   "monitora": [
@@ -65879,6 +66095,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "articulos-55-infracciones-especificas-en-materia-de-activida",
       "Artículos 55. Infracciones específicas en materia de ac"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesiones vinculadas a la actividad físic"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Reserva de denominaciones."
     ]
   ],
   "montreal": [
@@ -66647,6 +66887,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas provisionales o cautelares."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y contenido."
     ]
   ],
   "motivaciones": [
@@ -70105,6 +70351,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Consideración preferente de las jóvenes ge"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas públicas en favor del modelo de a"
     ]
   ],
   "moratorias": [
@@ -71575,6 +71827,114 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-49",
       "Artículo 49. Inclusión social."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-6",
+      "Artículo 6. Categoría de las familias monoparentales."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitud y fecha de efectos."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorías de familia monoparental."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title3",
+      "art-10",
+      "Artículo 10. Solicitud y fecha de efectos."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-17",
+      "Artículo 17. Medidas de apoyo en materia tributaria."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-18",
+      "Artículo 18. Apoyo en materia de educación no universit"
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-19",
+      "Artículo 19. Apoyo en materia de educación universitari"
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo en materia de transporte."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-21",
+      "Artículo 21. Acción protectora en materia de vivienda."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-22",
+      "Artículo 22. Medidas de apoyo en el ámbito cultural, de"
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-23",
+      "Artículo 23. Apoyo en materia de servicios sociales."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-25",
+      "Artículo 25. Apoyo en materia de integración laboral."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-26",
+      "Artículo 26. Acceso a medidas, beneficios o ventajas pr"
     ]
   ],
   "morbilidad": [
@@ -72623,6 +72983,114 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones y requisitos de la familia mono"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de familia monopare"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-7",
+      "Artículo 7. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-9",
+      "Artículo 9. Lugar de presentación."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-13",
+      "Artículo 13. Expedición del título y del carné individu"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitud y fecha de efectos."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-15",
+      "Artículo 15. Vigencia de los títulos."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-16",
+      "Artículo 16. Renovación de los títulos."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-17",
+      "Artículo 17. Solicitudes de renovación."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones de comunicación y presentació"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-20",
+      "Artículo 20. Facultades de comprobación."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de compatibilidad de títulos."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-5",
+      "Artículo 5. Única persona responsable de la unidad fami"
     ]
   ],
   "montacargas": [
@@ -72967,6 +73435,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-47",
       "Artículo 47. Derechos de tanteo y de retracto."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-83",
+      "Artículo 83. Declaración de monumento natural."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-84",
+      "Artículo 84. Normas de conservación de monumentos natur"
     ]
   ],
   "modularse": [
@@ -73399,6 +73879,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-53",
+      "Artículo 53. El Comité Regional Vitivinícola."
     ]
   ],
   "molturados": [
@@ -76527,6 +77013,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22. Responsabilidad por daños."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-11",
+      "Artículo 11. Animales en el espacio público."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-23",
+      "Artículo 23. Centros para el alojamiento temporal de an"
     ]
   ],
   "mostrar": [
@@ -78845,6 +79355,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-36",
       "Artículo 36. Tasa por expedición de títulos y otros con"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title5",
+      "art-24",
+      "Artículo 24. Aplicación autonómica del canon de regulac"
     ]
   ],
   "monitorizar": [
@@ -78997,6 +79513,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-38",
       "Artículo 38. La salud pública en la Administración gene"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "monitorizados": [
@@ -79663,6 +80185,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas específicas de Investigación, Desa"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "motivaria": [
@@ -80961,6 +81489,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-30",
       "Artículo 30. Derechos de los profesionales."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios de funcionamiento del Servicio d"
     ]
   ],
   "modifico": [
@@ -81221,6 +81755,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Circunstancias modificativas de la responsa"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-82",
+      "Artículo 82. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title4",
+      "art-22",
+      "Artículo 22. Remisión legal."
     ]
   ],
   "moluscos": [
@@ -82293,6 +82839,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-61",
       "Artículo 61. Movimientos de animales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title2",
+      "art-8",
+      "Artículo 8. Disposición común: principio de la «cadena "
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido."
     ]
   ],
   "morro": [
@@ -82727,6 +83285,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas en el ámbito de la comunicación y "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de apoyo al uso de infraestructura"
     ]
   ],
   "modems": [
@@ -83407,6 +83971,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-60",
       "Artículo 60. Instrumentos de protección de Áreas Patrim"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "modificarlas": [
@@ -83589,6 +84159,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-131",
       "Artículo 131. Contenido y desarrollo de la actividad ad"
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones muy graves."
     ]
   ],
   "motorizadas": [
@@ -85285,6 +85861,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "monta": [
@@ -85969,6 +86551,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-17",
       "Artículo 17. Principio de consumo responsable."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-8",
+      "Artículo 8. Corresponsabilidad y solidaridad interadmin"
     ]
   ],
   "motociclismo": [
@@ -86645,6 +87233,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Responsabilidad conjunta, por omisión o por"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-21",
+      "Artículo 21. Registro de regadíos de Aragón."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitaciones terminológicas."
     ]
   ],
   "monitorizada": [
@@ -87741,6 +88341,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-77",
+      "Artículo 77. Programa de personas o familias referentes"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "monumentales": [
@@ -88023,6 +88641,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-93",
       "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
     ]
   ],
   "monosexo": [
@@ -88135,6 +88759,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-84",
       "Artículo 84. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-20",
+      "Artículo 20. Adquisiciones hereditarias."
     ]
   ],
   "modelizando": [
@@ -90683,6 +91313,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title4",
+      "art-26",
+      "Artículo 26. Autorización excepcional. Supervisión de p"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-39",
+      "Artículo 39. Controles oficiales y otros sistemas de co"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-50",
+      "Artículo 50. Actuaciones en materia de regulación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "monetizarse": [
@@ -95693,6 +96353,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-10",
+      "Artículo 10. Internamiento o aislamiento de animales."
     ]
   ],
   "motobomba": [
@@ -95823,6 +96495,22 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Fraccionamiento, suspensión, reducción o s"
+    ]
+  ],
+  "monroy": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "moheda": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ]
 };

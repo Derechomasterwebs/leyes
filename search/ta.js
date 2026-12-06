@@ -4559,6 +4559,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-26",
       "Artículo 26. Fomento del sistema tarifario único."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen competencial."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title2",
+      "art-14",
+      "Artículo 14. Proyecto de explotación del servicio y de "
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "tasa": [
@@ -6989,6 +7007,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-16",
       "Artículo 16. Concurso de normas."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas en el ámbito de la publicidad."
     ]
   ],
   "tareas": [
@@ -8903,6 +8927,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-20",
       "Artículo 20. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-87",
+      "Artículo 87. Condiciones de accesibilidad en el transpo"
     ]
   ],
   "tarde": [
@@ -10587,6 +10617,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-139",
       "Artículo 139. Infracciones en materia de contratos con "
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Junta de Extremadura."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title6",
+      "art-83",
+      "Artículo 83. Personas interesadas."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "tablon": [
@@ -11857,6 +11905,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-87",
       "Artículo 87. Notificación de los actos administrativos "
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento para la declaración de la Ad"
     ]
   ],
   "tasacion": [
@@ -15339,6 +15393,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de carácter general."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-12",
+      "Artículo 12. Transparencia en el ciclo urbano del agua."
     ]
   ],
   "tardar": [
@@ -17715,6 +17781,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-86",
       "Artículo 86. Valoraciones."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-17",
+      "Artículo 17. Tasaciones."
     ]
   ],
   "tarifa": [
@@ -18961,6 +19033,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-39",
       "Artículo 39. Vigencia y renovación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "tasador": [
@@ -27319,6 +27397,78 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-62",
       "Artículo 62. Fomento del deporte en el medio rural."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen especial para la contratación de p"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-10",
+      "Artículo 10. Políticas activas en materia educativa."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-27",
+      "Artículo 27. Educación y formación."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-12",
+      "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-14",
+      "Artículo 14. Finalidades de la fundación Institución pa"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-17",
+      "Artículo 17. Políticas públicas."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-18",
+      "Artículo 18. Criterios de actuación de los agentes del "
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-28",
+      "Artículo 28. Impulso y promoción de carreras científica"
     ]
   ],
   "tamanos": [
@@ -30785,6 +30935,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-21",
       "Artículo 21. Tipos de vivienda de protección pública."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title2",
+      "art-8",
+      "Artículo 8. Calificaciones integrales."
     ]
   ],
   "tactico": [
@@ -31415,6 +31571,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "tasan": [
@@ -32075,6 +32237,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-78",
       "Artículo 78. Declaración, liquidación y pago."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Consejo de Gobierno."
     ]
   ],
   "tarifarios": [
@@ -34745,6 +34913,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Junta de Extremadura."
     ]
   ],
   "tasarse": [
@@ -37435,6 +37609,48 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-106",
       "Artículo 106. Acceso y utilización de los recursos gené"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-112",
+      "Artículo 112. Registro Riojano de Especies Silvestres e"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-113",
+      "Artículo 113. Procedimiento de inclusión o exclusión de"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-117",
+      "Artículo 117. Catálogo Riojano de Especies Amenazadas."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-119",
+      "Artículo 119. Efectos de la inclusión en el Catálogo Ri"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-126",
+      "Artículo 126. Conservación ex situ de material biológic"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-127",
+      "Artículo 127. Acceso y utilización de los recursos gené"
     ]
   ],
   "tariamente": [
@@ -38045,6 +38261,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-112",
+      "Artículo 112. Registro Riojano de Especies Silvestres e"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-118",
+      "Artículo 118. Procedimiento de inclusión, cambio de cat"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-119",
+      "Artículo 119. Efectos de la inclusión en el Catálogo Ri"
     ]
   ],
   "tando": [
@@ -38215,6 +38455,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-30",
       "Artículo 30. Información a disposición del público."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesibilidad universal."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-33",
+      "Artículo 33. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title9",
+      "art-114",
+      "Artículo 114. Mediación."
     ]
   ],
   "tactica": [
@@ -38333,6 +38591,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-95",
       "Artículo 95. Programas de apoyo."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-30",
+      "Artículo 30. Programa de fomento del emprendimiento ent"
     ]
   ],
   "tacticas": [
@@ -39077,6 +39341,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-41",
       "Artículo 41. Información de los bienes, productos y ser"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-32",
+      "Artículo 32. Información y señalización."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-84",
+      "Artículo 84. Información, señalización y seguridad."
     ]
   ],
   "tanatopraxis": [
@@ -40497,6 +40773,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-40",
+      "Artículo 40. Etiquetado."
     ]
   ],
   "tajos": [
@@ -42023,6 +42311,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "talavan": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "tabulares": [
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-31",
+      "Artículo 31. Composición del Sistema de Indicadores Ter"
+    ]
+  ],
+  "tabular": [
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-32",
+      "Artículo 32. Documentos Informativos Territoriales."
     ]
   ]
 };

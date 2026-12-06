@@ -33959,6 +33959,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-29",
       "Artículo 29. Contratación accesible a las pymes y empre"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-53",
+      "Artículo 53. Procedimiento."
     ]
   ],
   "jueza": [
@@ -35849,6 +35855,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-25",
+      "Artículo 25. Resultados de los procesos del Servicio de"
     ]
   ],
   "justificando": [
@@ -38381,6 +38393,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-161",
       "Artículo 161. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-6",
+      "Artículo 6. Concepto de víctima de violencia de género "
     ]
   ],
   "jueces": [
@@ -43601,6 +43619,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Elección y nombramiento."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-16",
+      "Artículo 16. Sesión constitutiva."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-20",
+      "Artículo 20. Carácter y elección."
     ]
   ],
   "juventud": [
@@ -47889,6 +47919,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-23",
       "Artículo 23. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones de los Equipos Interdisciplinare"
     ]
   ],
   "jurada": [
@@ -53909,6 +53945,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-119",
       "Artículo 119. Deducciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-66",
+      "Artículo 66. Planes de ordenación de los recursos natur"
     ]
   ],
   "justificadores": [
@@ -56595,6 +56637,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de interpretación."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "juicios": [
@@ -58597,6 +58645,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-63",
+      "Artículo 63. Del acogimiento especializado."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
     ]
   ],
   "juzgar": [
@@ -59407,6 +59473,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-36",
       "Artículo 36. Régimen financiero."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-22",
+      "Artículo 22. Seguimiento ambiental de las actuaciones d"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title5",
+      "art-48",
+      "Artículo 48. Enajenación, arrendamiento, segregación y "
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-15",
+      "Artículo 15. Naturaleza jurídica."
     ]
   ],
   "juzguen": [
@@ -59865,6 +59955,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-46",
       "Artículo 46. Otros instrumentos."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-58",
+      "Artículo 58. Potestades del personal inspector."
     ]
   ],
   "jurados": [
@@ -61773,6 +61869,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-17",
       "Artículo 17. Apoyo económico y financiación pública."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "justificarlos": [
@@ -61887,6 +61989,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-43",
       "Artículo 43. Base imponible."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "jucar": [
@@ -62245,6 +62353,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-57",
       "Artículo 57. Formación."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-50",
+      "Artículo 50. Accesibilidad a la Administración de Justi"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-60",
+      "Artículo 60. Colaboración en la formación de la fiscalí"
     ]
   ],
   "justificable": [
@@ -62743,6 +62863,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "jugo": [
@@ -62851,6 +62977,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-6",
+      "Artículo 6. Personas dependientes económicamente y sus "
     ]
   ],
   "justificandola": [
@@ -63205,6 +63337,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas en materia de urbanismo."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
     ]
   ],
   "jugados": [
@@ -65335,6 +65473,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-99",
       "Artículo 99. Obligaciones de las beneficiarias."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title4",
+      "art-41",
+      "Artículo 41. Presencia en internet del sector público a"
     ]
   ],
   "junoniae": [
@@ -65457,6 +65601,28 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de las personas jugadoras."
+    ]
+  ],
+  "judicializados": [
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-44",
+      "Artículo 44. Definición."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-50",
+      "Artículo 50. Programas y técnicas de prácticas restaura"
+    ]
+  ],
+  "justizia": [
+    [
+      "BOE-A-2023-8479",
+      "title5",
+      "art-52",
+      "Artículo 52. De la coordinación de las actuaciones."
     ]
   ]
 };

@@ -769,6 +769,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-74",
       "Artículo 74. Bases y principios generales."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-15",
+      "Artículo 15. Plan de adaptación de las infraestructuras"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido del Plan de adaptación de las in"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-15",
+      "Artículo 15. La cartografía oficial."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-22",
+      "Artículo 22. Conferencia interinsular en materia de juv"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidades de los titulares de docu"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-25",
+      "Artículo 25. La Junta Interinsular de Archivos."
     ]
   ],
   "horizonte": [
@@ -17905,6 +17941,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos de las personas mayores y de la po"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-34",
+      "Artículo 34. Actuaciones específicas en materia de sani"
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title3",
+      "art-15",
+      "Artículo 15. Vigencia de los títulos."
     ]
   ],
   "hospitalizados": [
@@ -21373,6 +21421,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-34",
       "Artículo 34. Sistema de Información de Servicios Social"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios y objetivos de la Política cloud"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-44",
+      "Artículo 44. Centros municipales de apoyo a la mujer."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-26",
+      "Artículo 26. La Comisión Técnica Interinsular de Archiv"
     ]
   ],
   "hoteles": [
@@ -22971,6 +23037,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-26",
       "Artículo 26. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios rectores del ejercicio profesio"
     ]
   ],
   "hogares": [
@@ -23753,6 +23825,66 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-72",
+      "Artículo 72. Criterios de actuación en acogimiento resi"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-73",
+      "Artículo 73. Tipología de recursos de acogimiento resid"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-76",
+      "Artículo 76. Los centros especializados."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-134",
+      "Artículo 134. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-99",
+      "Artículo 99. Diagnóstico y planificación."
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimientos o centros de recogida de "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-25",
+      "Artículo 25. Hogares de acogida de animales de compañía"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones de las asociaciones."
     ]
   ],
   "honorabilidad": [
@@ -25551,6 +25683,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-14",
       "Artículo 14. Devoluciones."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de familia monoparental."
     ]
   ],
   "honorables": [
@@ -29541,6 +29679,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-8",
       "Artículo 8. De la homologación de las entidades."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-23",
+      "Artículo 23. Tratamiento archivístico de la documentaci"
     ]
   ],
   "homologada": [
@@ -31367,6 +31511,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Fomento del consumo."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro de personas que ejercen actividad"
     ]
   ],
   "hospedaje": [
@@ -32217,6 +32367,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-5",
+      "Artículo 5. Única persona responsable de la unidad fami"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-58",
+      "Artículo 58. Personación en los procedimientos penales "
     ]
   ],
   "honores": [
@@ -33101,6 +33275,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-12",
       "Artículo 12. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-6",
+      "Artículo 6. Disposición general."
     ]
   ],
   "horarias": [
@@ -35329,6 +35509,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-21",
       "Artículo 21. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-5",
+      "Artículo 5. Mecanismos de cooperación."
     ]
   ],
   "homologuen": [
@@ -37997,6 +38183,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-27",
+      "Artículo 27. Gobierno de los datos."
     ]
   ],
   "hormigon": [
@@ -39401,6 +39593,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-47",
       "Artículo 47. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "hostiles": [
@@ -39811,6 +40015,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-36",
       "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-38",
+      "Artículo 38. Coordinación."
     ]
   ],
   "homologando": [
@@ -40115,6 +40325,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de cooperativa."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de las entidades de"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
     ]
   ],
   "hollin": [
@@ -40471,6 +40693,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso de animales a locales y medios de t"
     ]
   ],
   "homogeneizados": [
@@ -41281,6 +41509,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "hongo": [
@@ -41391,6 +41625,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración y finalidad."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-129",
+      "Artículo 129. Listado de Especies Extinguidas de La Rio"
     ]
   ],
   "homenajes": [
@@ -41477,6 +41717,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title7",
+      "art-68",
+      "Artículo 68. Dimensión colectiva del derecho a la repar"
     ]
   ],
   "hongos": [
@@ -41701,6 +41947,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
     ]
   ],
   "homologandolo": [
@@ -43269,6 +43527,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-23",
       "Artículo 23. Igualdad."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "hostilizar": [
@@ -44437,6 +44701,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-29",
+      "Artículo 29. Titularidad y protección."
     ]
   ],
   "homologador": [
@@ -44627,6 +44897,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-58",
       "Artículo 58. Derechos en situación de vulnerabilidad."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de familia monoparental."
     ]
   ],
   "holandes": [
@@ -44649,6 +44925,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de los Ingresos Tributarios d"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices técnicas sobre la implantación"
     ]
   ],
   "holgadamente": [
@@ -44683,6 +44965,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "house": [
@@ -44901,6 +45189,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-41",
       "Artículo 41. Limitaciones a la publicidad dirigida a lo"
+    ]
+  ],
+  "hospedados": [
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

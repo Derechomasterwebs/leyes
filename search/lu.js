@@ -6173,6 +6173,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-20",
       "Artículo 20. Programas de prevención en salud mental y "
+    ],
+    [
+      "BOE-A-2023-496",
+      "title6",
+      "art-23",
+      "Artículo 23. Plan Aragonés de Impulso de la Economía So"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "lugano": [
@@ -6909,6 +6921,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-16",
       "Artículo 16. Concepto de viviendas colaborativas de int"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "lubricantes": [
@@ -8719,6 +8737,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-37",
       "Artículo 37. El consejo rector y los administradores. C"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-136",
+      "Artículo 136. Infracciones muy graves."
     ]
   ],
   "luminica": [
@@ -9871,6 +9895,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-73",
       "Artículo 73. Funciones y características."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-82",
+      "Artículo 82. Los servicios juveniles de información y d"
     ]
   ],
   "ludicas": [
@@ -10047,6 +10077,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas especiales aplicables a todas las c"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-7",
+      "Artículo 7. Retorno."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-27",
+      "Artículo 27. Educación y formación."
     ]
   ],
   "lujo": [
@@ -10447,6 +10489,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-23",
       "Artículo 23. Derecho a jugar, al ocio, al esparcimiento"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de los navarros y navarras en el e"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lusitania": [
@@ -10769,6 +10823,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-21",
       "Artículo 21. Identificación y señalización de las ofici"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-84",
+      "Artículo 84. Información, señalización y seguridad."
     ]
   ],
   "luna": [
@@ -11085,6 +11145,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-73",
       "Artículo 73. Funciones y características."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title4",
+      "art-22",
+      "Artículo 22. Medidas de apoyo en el ámbito cultural, de"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de carácter específico a adoptar p"
     ]
   ],
   "lumbreras": [
@@ -12499,6 +12571,20 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-83",
       "Artículo 83. Mujeres en situación de trata con fines de"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-10",
+      "Artículo 10. Toma de conciencia."
+    ]
+  ],
+  "lupus": [
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-30",
+      "Artículo 30. Inclusión en las estrategias."
     ]
   ]
 };

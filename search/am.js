@@ -13349,6 +13349,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-84",
       "Artículo 84. Vigencia de la declaración de impacto ambi"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-33",
+      "Artículo 33. Deporte."
     ]
   ],
   "amistad": [
@@ -13627,6 +13633,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ampliables": [
@@ -16555,6 +16567,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-13",
+      "Artículo 13. Instrumentos de colaboración y de cooperac"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "amplien": [
@@ -16761,6 +16785,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-78",
       "Artículo 78. Medidas para favorecer la calidad de vida "
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
     ]
   ],
   "amarillo": [
@@ -25371,6 +25401,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-121",
       "Artículo 121. Normas básicas de la promoción."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-17",
+      "Artículo 17. Tasaciones."
     ]
   ],
   "amortizada": [
@@ -26827,6 +26863,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-29",
       "Artículo 29. Objeto."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-108",
+      "Artículo 108. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-28",
+      "Artículo 28. Objetivos de las indicaciones geográficas "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-29",
+      "Artículo 29. Titularidad y protección."
     ]
   ],
   "amparara": [
@@ -28431,6 +28485,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-123",
+      "Artículo 123. Consideración de situación crítica de una"
     ]
   ],
   "amenazados": [
@@ -28793,6 +28853,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-114",
       "Artículo 114. Excedencia."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto y definición de espacio natural p"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-135",
+      "Artículo 135. Efectos de la inclusión de una especie o "
     ]
   ],
   "amojonamiento": [
@@ -29209,6 +29281,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-150",
       "Artículo 150. Cuotas."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-46",
+      "Artículo 46. Señalización de la Red."
     ]
   ],
   "amarres": [
@@ -30197,6 +30281,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-105",
       "Artículo 105. Cooperativas de comercio ambulante."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
     ]
   ],
   "amenazada": [
@@ -30505,6 +30601,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title12",
       "art-114",
       "Artículo 114. Protección integral de la infancia y adol"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-60",
+      "Artículo 60. Espacios naturales sometidos a régimen de "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-117",
+      "Artículo 117. Catálogo Riojano de Especies Amenazadas."
     ]
   ],
   "amplian": [
@@ -32747,6 +32855,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho a la intimidad, confidencialidad y"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-130",
+      "Artículo 130. Ocupación de espacios."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amortizadas": [
@@ -34247,6 +34367,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-53",
       "Artículo 53. Provisión universal y pública de cuidados."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-23",
+      "Artículo 23. Círculos restaurativos."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-64",
+      "Artículo 64. Vinculación."
     ]
   ],
   "ambulatorio": [
@@ -34835,6 +34967,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title3",
+      "art-43",
+      "Artículo 43. Principios comunes."
     ]
   ],
   "ambulantes": [
@@ -35565,6 +35703,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title14",
       "art-195",
       "Artículo 195. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-136",
+      "Artículo 136. Infracciones muy graves."
     ]
   ],
   "amenace": [
@@ -38821,6 +38965,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-17",
       "Artículo 17. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-34",
+      "Artículo 34. Unidad geográfica menor y unidad geográfic"
     ]
   ],
   "amistosas": [
@@ -40055,6 +40205,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Proceso de estabilización del empleo tempor"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title5",
+      "art-49",
+      "Artículo 49. Derechos de los ciudadanos."
     ]
   ],
   "amigable": [
@@ -41505,6 +41661,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas públicas en favor del modelo de a"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-4",
+      "Artículo 4. Deberes de conservación."
     ]
   ],
   "amplificacion": [
@@ -41773,6 +41941,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-64",
       "Artículo 64. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-41",
+      "Artículo 41. Comisión para las tecnologías cloud."
     ]
   ],
   "amarillas": [
@@ -42171,6 +42345,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-53",
       "Artículo 53. Funciones del Instituto Vasco de Salud Púb"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de los servicios de atención temp"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-6",
+      "Artículo 6. Niveles y modalidades de intervención en lo"
     ]
   ],
   "ambientacion": [
@@ -42531,6 +42723,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-12",
       "Artículo 12. Derechos de las personas consumidoras y us"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos básicos."
     ]
   ],
   "amarilla": [
@@ -43377,6 +43575,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-31",
       "Artículo 31. Disposiciones normativas y planificación s"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo Asesor de Ciencia, Tecnología e "
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-12",
+      "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
     ]
   ],
   "amnistiados": [
@@ -44007,6 +44217,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-61",
       "Artículo 61. Principio de legalidad y veracidad."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-34",
+      "Artículo 34. Unidad geográfica menor y unidad geográfic"
     ]
   ],
   "amc": [
@@ -44657,6 +44873,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-60",
       "Artículo 60. Atención social."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-33",
+      "Artículo 33. Acceso y características."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "amilaceos": [
@@ -44909,6 +45137,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-26",
       "Artículo 26. Menores."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-18",
+      "Artículo 18. Portainjertos."
     ]
   ],
   "amorebieta": [
@@ -45079,6 +45313,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-58",
       "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-107",
+      "Artículo 107. Participación en órganos relacionados con"
     ]
   ],
   "amojonados": [
@@ -45135,6 +45375,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-33",
       "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-137",
+      "Artículo 137. Cría en cautividad de especies exóticas i"
     ]
   ],
   "amics": [
@@ -46187,6 +46433,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-41",
       "Artículo 41. Liquidación."
+    ]
+  ],
+  "amenazadores": [
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ]
+  ],
+  "amortiguadora": [
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ]
+  ],
+  "amabilidad": [
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-64",
+      "Artículo 64. Condiciones básicas de accesibilidad y no "
     ]
   ]
 };

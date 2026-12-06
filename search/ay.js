@@ -3001,6 +3001,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-201",
       "Artículo 201. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ayudar": [
@@ -3837,6 +3843,66 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-91",
       "Artículo 91. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-93",
+      "Artículo 93. Apoyo posterior a la adopción."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-99",
+      "Artículo 99. Procedimiento de evaluación."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de las oficinas de información a "
+    ],
+    [
+      "BOE-A-2023-470",
+      "title3",
+      "art-45",
+      "Artículo 45. Caracterización."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title3",
+      "art-46",
+      "Artículo 46. Atributos peculiares de la mediación de co"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-94",
+      "Artículo 94. Censo de servicios y equipamientos juvenil"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-29",
+      "Artículo 29. Carrera y actividad científica de las muje"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes en el ejercicio profesional."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ayuntamiento": [
@@ -5853,6 +5919,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-43",
       "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de los canales cortos de comercial"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title5",
+      "art-32",
+      "Artículo 32. Estrategia de formación."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de los servicios de atención temp"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias de los ayuntamientos."
     ]
   ],
   "ayude": [
@@ -6159,6 +6249,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-40",
       "Artículo 40. Carné Joven Europeo."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la atención social integral."
     ]
   ],
   "ayudando": [
@@ -6489,6 +6585,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesión de entrenador o entrenadora."
     ]
   ],
   "ayegui": [

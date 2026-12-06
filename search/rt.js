@@ -568,5 +568,13 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "art-12",
       "Artículo 12. Del Programa de Comunicación y Participaci"
     ]
+  ],
+  "rtk": [
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión y mantenimiento."
+    ]
   ]
 };

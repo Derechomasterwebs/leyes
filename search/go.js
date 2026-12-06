@@ -3915,6 +3915,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-18",
       "Artículo 18. Las organizaciones no gubernamentales de d"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los usuarios del"
     ]
   ],
   "gobiernos": [
@@ -11881,6 +11887,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-76",
       "Artículo 76. Creación del Cuerpo Superior Facultativo d"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-35",
+      "Artículo 35. Definición y funciones."
     ]
   ],
   "gobernadores": [
@@ -13031,6 +13043,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-27",
+      "Artículo 27. Gobierno de los datos."
     ]
   ],
   "gotas": [
@@ -13973,6 +13991,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-6",
       "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-8",
+      "Artículo 8. Políticas públicas y objetivos."
     ]
   ],
   "gogora": [
@@ -14167,6 +14191,22 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title12",
       "art-51",
       "Artículo 51. Competencia sancionadora."
+    ]
+  ],
+  "golondrinos": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación, delimitación y extensión de l"
+    ]
+  ],
+  "goalball": [
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
     ]
   ]
 };

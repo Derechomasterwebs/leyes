@@ -19717,6 +19717,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas de preferencia o de apoyo específi"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencia en primeros auxilios."
     ]
   ],
   "autonomo": [
@@ -22899,6 +22905,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-50",
       "Artículo 50. Medio ambiente, ordenación del territorio,"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones específicas en materia de empl"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-48",
+      "Artículo 48. Acceso a servicios de empleo."
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title3",
+      "art-10",
+      "Artículo 10. Fomento, ordenación y difusión del sector "
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title5",
+      "art-52",
+      "Artículo 52. Fomento de la inserción en el empleo."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-30",
+      "Artículo 30. Programa de fomento del emprendimiento ent"
     ]
   ],
   "autonomicos": [
@@ -24517,6 +24559,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-11",
+      "Artículo 11. Protocolo de autocontrol y gestión del aba"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de carácter general."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del riesgo sanitario."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-39",
+      "Artículo 39. Controles oficiales y otros sistemas de co"
     ]
   ],
   "automatico": [
@@ -28667,6 +28733,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-64",
       "Artículo 64. Copias de documentos."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-145",
+      "Artículo 145. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-25",
+      "Artículo 25. Documentación en poder de la Administració"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-50",
+      "Artículo 50. Formatos de los documentos electrónicos."
     ]
   ],
   "autos": [
@@ -34051,6 +34135,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-130",
+      "Artículo 130. Ocupación de espacios."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
     ]
   ],
   "audiovisual": [
@@ -36145,6 +36247,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-42",
+      "Artículo 42. Prácticas educativas inclusivas."
     ]
   ],
   "audiovisuales": [
@@ -37523,6 +37637,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones específicas en materia de educ"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-98",
+      "Artículo 98. Derechos específicos y trato preferente de"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de las consejerías de la Admin"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-10",
+      "Artículo 10. Transición al sistema educativo."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-42",
+      "Artículo 42. Prácticas educativas inclusivas."
     ]
   ],
   "automaticas": [
@@ -41809,6 +41953,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-75",
       "Artículo 75. Tramitación electrónica del procedimiento."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-46",
+      "Artículo 46. Funciones de la información administrativa"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-66",
+      "Artículo 66. Personal de los archivos que integran el S"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-71",
+      "Artículo 71. Acceso a los documentos."
     ]
   ],
   "audioconferencias": [
@@ -43489,6 +43651,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-74",
       "Artículo 74. Utilización de registros distribuidos."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-26",
+      "Artículo 26. Transmisión de datos y reutilización de la"
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-27",
+      "Artículo 27. Gobierno de los datos."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-28",
+      "Artículo 28. Comprobación automatizada."
     ]
   ],
   "auditadas": [
@@ -47299,6 +47479,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-48",
       "Artículo 48. Requisitos comunes para la aplicación de l"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes educativos."
     ]
   ],
   "autentican": [
@@ -47357,6 +47543,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-63",
       "Artículo 63. Procedimiento de acceso y derecho de obten"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-57",
+      "Artículo 57. Funciones específicas de los sistemas de g"
     ]
   ],
   "autenticara": [
@@ -55869,6 +56061,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title6",
+      "art-77",
+      "Artículo 77. Criterios de graduación de las sanciones."
     ]
   ],
   "autores": [
@@ -60635,6 +60833,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-55",
+      "Artículo 55. Acceso en igualdad a la cultura."
     ]
   ],
   "aumenten": [
@@ -61063,6 +61267,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-71",
       "Artículo 71. Movilidad y transporte."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title6",
+      "art-30",
+      "Artículo 30. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-55",
+      "Artículo 55. Estudios y prospecciones de mercado."
     ]
   ],
   "autorizarla": [
@@ -61501,6 +61717,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-77",
       "Artículo 77. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "autorizase": [
@@ -64167,6 +64389,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-46",
       "Artículo 46. Facultad de inspección."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-31",
+      "Artículo 31. Comisiones locales de concentración parcel"
     ]
   ],
   "auditiva": [
@@ -64961,6 +65189,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-26",
+      "Artículo 26. Comunicación horizontal."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-29",
+      "Artículo 29. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-19",
+      "Artículo 19. Teleasistencia."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-28",
+      "Artículo 28. Atenciones sanitarias específicas."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-78",
+      "Artículo 78. Comunicación horizontal y vertical."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-81",
+      "Artículo 81. Reserva de espacios."
     ]
   ],
   "aumentandose": [
@@ -65139,6 +65415,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-40",
       "Artículo 40. Aplicación del canon."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-31",
+      "Artículo 31. Comisiones locales de concentración parcel"
     ]
   ],
   "ausente": [
@@ -65663,6 +65945,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-84",
       "Artículo 84. Capital social."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de familia monoparental."
     ]
   ],
   "autorizare": [
@@ -66647,6 +66935,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-76",
       "Artículo 76. Decomiso de artes y ejemplares pescados."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-128",
+      "Artículo 128. Centros de recuperación de fauna."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autorizan": [
@@ -68363,6 +68669,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-26",
       "Artículo 26. Financiación."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-42",
+      "Artículo 42. Red de Recursos."
     ]
   ],
   "autoliquidaran": [
@@ -69597,6 +69915,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de apoyo al uso de infraestructura"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-54",
+      "Artículo 54. Copia electrónica de documentos en soporte"
     ]
   ],
   "autofinanciacion": [
@@ -69713,6 +70049,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-31",
       "Artículo 31. Financiación."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title4",
+      "art-44",
+      "Artículo 44. Creación de los entes."
     ]
   ],
   "auditivas": [
@@ -71505,6 +71847,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-90",
       "Artículo 90. Causas de disolución."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-7",
+      "Artículo 7. Fomento de los canales cortos de comerciali"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-4",
+      "Artículo 4. Deberes de conservación."
     ]
   ],
   "auna": [
@@ -75493,6 +75853,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-86",
       "Artículo 86. Pastoreo."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "autoseguimiento": [
@@ -75957,6 +76323,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-82",
       "Artículo 82. Política de gestión documental electrónica"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-56",
+      "Artículo 56. Características y garantías esenciales de "
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-57",
+      "Artículo 57. Funciones específicas de los sistemas de g"
     ]
   ],
   "austria": [
@@ -77007,6 +77385,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-33",
       "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de las entidades de"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
     ]
   ],
   "autoproteccion": [
@@ -78121,6 +78511,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas en materia de servicios sociales."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-8",
+      "Artículo 8. Mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-10",
+      "Artículo 10. Coeducación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes educativos."
     ]
   ],
   "autoaprendizaje": [
@@ -79463,6 +79871,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-29",
       "Artículo 29. Medios de comunicación social, publicidad "
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitaciones terminológicas."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a disponer de bienes y servicios s"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-43",
+      "Artículo 43. Diseño universal de aprendizajes."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-50",
+      "Artículo 50. Actuaciones en materia de regulación."
     ]
   ],
   "autoctonos": [
@@ -79735,6 +80167,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-40",
       "Artículo 40. Deportes autóctonos."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-135",
+      "Artículo 135. Efectos de la inclusión de una especie o "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "automocion": [
@@ -80609,6 +81053,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-118",
       "Artículo 118. Normas reguladoras."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-47",
+      "Artículo 47. No discriminación y adopción de ajustes y "
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-28",
+      "Artículo 28. Comprobación automatizada."
     ]
   ],
   "autolesion": [
@@ -82461,6 +82917,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Inscripción de entidades creadas por una Ig"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "automatismo": [
@@ -83735,6 +84197,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Principio de universalidad en el acceso al"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-42",
+      "Artículo 42. Sociedad de la información y de las teleco"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-94",
+      "Artículo 94. Accesibilidad en los medios de comunicació"
     ]
   ],
   "audiodescritos": [
@@ -84051,6 +84537,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-82",
       "Artículo 82. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "auricular": [
@@ -84723,6 +85215,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de los servicios de ate"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-17",
+      "Artículo 17. Asistencia personal y oficina de vida inde"
     ]
   ],
   "autocuidado": [
@@ -84815,6 +85325,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-36",
       "Artículo 36. Actuaciones específicas en materia de salu"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-8",
+      "Artículo 8. Mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-34",
+      "Artículo 34. Cuidados."
     ]
   ],
   "autoocupacion": [
@@ -85375,6 +85897,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. El apoyo para la activación del proyecto de"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-50",
+      "Artículo 50. Accesibilidad a la Administración de Justi"
     ]
   ],
   "automovilistas": [
@@ -86093,6 +86621,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-53",
+      "Artículo 53. Régimen general de usos."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-56",
+      "Artículo 56. Usos autorizables."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-98",
+      "Artículo 98. Garantía de compatibilidad y clasificación"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-99",
+      "Artículo 99. Procedimiento de evaluación."
     ]
   ],
   "autentificacion": [
@@ -88719,6 +89271,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-37",
       "Artículo 37. Acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-40",
+      "Artículo 40. Responsabilidad."
     ]
   ],
   "autosostenida": [
@@ -91417,6 +91975,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-47",
       "Artículo 47. Requisitos de los sistemas de Inteligencia"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido del Plan de adaptación de las in"
     ]
   ],
   "auzalan": [
@@ -91595,6 +92159,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones de accesibilidad de los servic"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-94",
+      "Artículo 94. Accesibilidad en los medios de comunicació"
     ]
   ],
   "autoayuda": [
@@ -91677,6 +92247,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. El interés y la educación por la salud desd"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-33",
+      "Artículo 33. Acceso y características."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-34",
+      "Artículo 34. Cuidados."
     ]
   ],
   "automatizarse": [
@@ -92745,6 +93327,108 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Competencias de las entidades instrumental"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-4",
+      "Artículo 4. Inspección y control."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-7",
+      "Artículo 7. Seguimiento y revisión del Plan de sequía d"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de emergencia ante situaciones de se"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de carácter general."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas a adoptar por la Administración hi"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de carácter general."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-18",
+      "Artículo 18. Determinación de las medidas a adoptar en "
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen de ejecución y financiación de obr"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-21",
+      "Artículo 21. Obras e infraestructuras hidráulicas promo"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-22",
+      "Artículo 22. Obras e infraestructuras hidráulicas promo"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen jurídico de las obras e infraestru"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-25",
+      "Artículo 25. Competencias del Consejo Rector de Augas d"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas relacionadas con la aplicación del"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-28",
+      "Artículo 28. Redistribución de recursos procedentes de "
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas específicas en materia de garantía"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-30",
+      "Artículo 30. Tramitación de los procedimientos para la "
     ]
   ],
   "autobaremacion": [
@@ -92953,6 +93637,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "automatizaciones": [
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
+    ]
+  ],
+  "audiodescripciones": [
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-86",
+      "Artículo 86. Edificios de valor histórico-artístico."
     ]
   ]
 };

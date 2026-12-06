@@ -1119,6 +1119,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title12",
       "art-113",
       "Artículo 113. Objetivos y medidas en materia de prevenc"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-35",
+      "Artículo 35. Calidad."
     ]
   ],
   "lgtbifobica": [
@@ -1151,6 +1157,18 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title5",
       "art-63",
       "Artículo 63. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-10",
+      "Artículo 10. Toma de conciencia."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "lgp": [

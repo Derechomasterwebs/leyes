@@ -2585,6 +2585,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-12",
       "Artículo 12. El Consejo de Gobierno de las Illes Balear"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title2",
+      "art-8",
+      "Artículo 8. Disposición común: principio de la «cadena "
     ]
   ],
   "ruct": [
@@ -7147,6 +7153,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-9",
+      "Artículo 9. Marco legal específico de la Protección Tem"
     ]
   ],
   "ruinosas": [
@@ -11835,6 +11859,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-108",
       "Artículo 108. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-52",
+      "Artículo 52. Venta directa."
     ]
   ],
   "ruinas": [
@@ -12145,6 +12175,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-90",
       "Artículo 90. Situación de los fondos de las entidades p"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title4",
+      "art-72",
+      "Artículo 72. Obligación."
     ]
   ],
   "ruidos": [
@@ -12801,6 +12837,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-32",
       "Artículo 32. Protección contra ruidos y vibraciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-55",
+      "Artículo 55. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-170",
+      "Artículo 170. Infracciones leves."
     ]
   ],
   "rumania": [
@@ -14145,6 +14193,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title15",
       "art-14-6",
       "Artículo 14. Reserva de potencial hidroeléctrico."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "rubio": [
@@ -14773,6 +14827,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-26",
       "Artículo 26. Obligaciones de la entidad titular del cen"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-6",
+      "Artículo 6. Niveles y modalidades de intervención en lo"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-8",
+      "Artículo 8. El equipo de atención temprana: composición"
     ]
   ],
   "runitaria": [

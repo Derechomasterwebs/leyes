@@ -24711,6 +24711,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-18",
       "Artículo 18. Non bis in idem."
+    ],
+    [
+      "BOE-A-2023-7338",
+      "title3",
+      "art-9",
+      "Artículo 9. Eficacia en la Comunidad de Madrid de las a"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-97",
+      "Artículo 97. Contenido mínimo de los planes de gestión."
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "circunscrita": [
@@ -24857,6 +24881,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-13",
       "Artículo 13. De los teatros, salas, auditorios y otros "
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ciclica": [
@@ -32143,6 +32173,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-124",
       "Artículo 124. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-46",
+      "Artículo 46. Principios."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "cinegeticos": [
@@ -33885,6 +33927,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Aprobación y revisión de los planes de pens"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title4",
+      "art-59",
+      "Artículo 59. Medidas de promoción, fomento y sensibiliz"
     ]
   ],
   "citar": [
@@ -35463,6 +35511,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-18",
       "Artículo 18. Prohibición de la mutilación y modificació"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "circulares": [
@@ -40435,6 +40489,48 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-22",
       "Artículo 22. Colaboración con el Sistema Estadístico y "
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-19",
+      "Artículo 19. Equipos Provinciales de Atención Temprana."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de nueva generación."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-15",
+      "Artículo 15. Apoyo a la internacionalización de entidad"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-25",
+      "Artículo 25. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-30",
+      "Artículo 30. Atención social en el ámbito de la salud."
     ]
   ],
   "cigarrillos": [
@@ -46351,6 +46447,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-34",
       "Artículo 34. Fomento de la actividad física y el deport"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-93",
+      "Artículo 93. Definición."
     ]
   ],
   "circuito": [
@@ -48685,6 +48787,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-9",
       "Artículo 9. Uso de los símbolos."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "cinematografia": [
@@ -50985,6 +51093,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-20",
       "Artículo 20. Competencia sancionadora y procedimiento s"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-40",
+      "Artículo 40. Documentos de acompañamiento."
     ]
   ],
   "circenses": [
@@ -52645,6 +52759,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-32",
       "Artículo 32. Disposiciones específicas en el ámbito del"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circularan": [
@@ -54817,6 +54943,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. El Consejo Consultivo de la Autoridad Vasca"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios y objetivos de la Política cloud"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-20",
+      "Artículo 20. Finalidad."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-26",
+      "Artículo 26. Transmisión de datos y reutilización de la"
     ]
   ],
   "circulada": [
@@ -55465,6 +55615,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-102",
       "Artículo 102. Revisión de los planes de ordenación urba"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-30",
+      "Artículo 30. Solicitudes de protección: procedimiento p"
     ]
   ],
   "circulados": [
@@ -56289,6 +56445,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-57",
+      "Artículo 57. Modificación de la delimitación de un espa"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-58",
+      "Artículo 58. Pérdida de la categoría de espacio natural"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-94",
+      "Artículo 94. Propuesta de modificación del ámbito terri"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios reguladores de la información ge"
     ]
   ],
   "cin": [
@@ -56827,6 +57007,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-45",
       "Artículo 45. Deberes de los niños."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-27",
+      "Artículo 27. Educación y formación."
     ]
   ],
   "cinta": [
@@ -58423,6 +58627,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-67",
       "Artículo 67. Empleo y trabajo digital con perspectiva d"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "cisa": [
@@ -58759,6 +58969,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-42",
       "Artículo 42. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-55",
+      "Artículo 55. Acceso en igualdad a la cultura."
     ]
   ],
   "cibelina": [
@@ -61943,6 +62159,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-26",
       "Artículo 26. Modificación y revisión."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal y territorial de aplicación"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte de animales."
     ]
   ],
   "cinturones": [
@@ -64091,6 +64325,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-192",
       "Artículo 192. Actos sujetos a declaración responsable o"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Balear de Ética y de Integridad"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-11",
+      "Artículo 11. La consejería o las consejerías competente"
     ]
   ],
   "cito": [
@@ -65723,6 +65975,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-20",
+      "Artículo 20. Técnicas de justicia restaurativa."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-23",
+      "Artículo 23. Círculos restaurativos."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-24",
+      "Artículo 24. Talleres y programas restaurativos."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-50",
+      "Artículo 50. Programas y técnicas de prácticas restaura"
     ]
   ],
   "circense": [
@@ -65737,6 +66013,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-27",
+      "Artículo 27. Espectáculos con animales."
     ]
   ],
   "cion": [
@@ -67569,6 +67851,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "cimera": [
@@ -67955,6 +68243,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-39",
+      "Artículo 39. Administraciones municipales."
     ]
   ],
   "ciempozuelos": [
@@ -69181,6 +69475,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-58",
       "Artículo 58. Derechos de los propietarios en suelo urba"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-41",
+      "Artículo 41. Comisión para las tecnologías cloud."
     ]
   ],
   "cisexual": [
@@ -69297,6 +69597,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "cinen": [
@@ -69341,6 +69647,32 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ]
+  ],
+  "cicit": [
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-8",
+      "Artículo 8. La Comisión Interdepartamental de Ciencia, "
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo Asesor de Ciencia, Tecnología e "
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-14",
+      "Artículo 14. Finalidades de la fundación Institución pa"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-26",
+      "Artículo 26. Financiación pública."
     ]
   ]
 };

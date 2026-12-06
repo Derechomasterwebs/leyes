@@ -1011,6 +1011,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-84",
       "Artículo 84. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-23",
+      "Artículo 23. Aceptación."
     ]
   ],
   "oneroso": [
@@ -4481,6 +4487,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-22",
       "Artículo 22. Infraestructuras científico-tecnológicas."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-18",
+      "Artículo 18. Ejercicio profesional a través de platafor"
     ]
   ],
   "ondas": [

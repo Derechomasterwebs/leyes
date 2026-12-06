@@ -139,6 +139,18 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "title5",
       "art-49",
       "Artículo 49. Comisión Interdepartamental de Juventud de"
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title5",
+      "art-52",
+      "Artículo 52. De la coordinación de las actuaciones."
     ]
   ],
   "kontsumobide": [

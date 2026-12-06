@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2022-18556",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "odio": [
@@ -945,6 +951,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title5",
       "art-28",
       "Artículo 28. Actividades culturales."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-50",
+      "Artículo 50. Programas y técnicas de prácticas restaura"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-101",
+      "Artículo 101. Información, difusión y estudios."
     ]
   ],
   "odontologo": [
@@ -1431,6 +1449,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title4",
       "art-35",
       "Artículo 35. Objetivos en relación con el fomento y pro"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "odorizacion": [

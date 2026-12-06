@@ -2045,6 +2045,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-84",
       "Artículo 84. Accesibilidad y planes de retorno."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "italia": [
@@ -3673,6 +3679,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-30",
       "Artículo 30. Alumnado con dificultades de asistencia re"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación, coordinación y criterios de"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-27",
+      "Artículo 27. Espectáculos con animales."
     ]
   ],
   "ites": [

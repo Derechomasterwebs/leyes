@@ -963,6 +963,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de los servicios de atención temp"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la atención social integral."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-27",
+      "Artículo 27. Educación y formación."
     ]
   ],
   "rojo": [
@@ -2709,6 +2727,54 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-50",
       "Artículo 50. Medio ambiente, ordenación del territorio,"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-7",
+      "Artículo 7. Fomento de los canales cortos de comerciali"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-39",
+      "Artículo 39. Objetivos de la gobernanza de las tecnolog"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo y ámbito de las medidas de prevenc"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title8",
+      "art-69",
+      "Artículo 69. Objeto."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-27",
+      "Artículo 27. Gobierno de los datos."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-27",
+      "Artículo 27. Educación y formación."
     ]
   ],
   "rodeado": [
@@ -3075,6 +3141,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-9",
       "Artículo 9. El Consejo Consultivo de la Autoridad Vasca"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title7",
+      "art-90",
+      "Artículo 90. Composición."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title9",
+      "art-75",
+      "Artículo 75. Coordinación."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-25",
+      "Artículo 25. La Junta Interinsular de Archivos."
     ]
   ],
   "robos": [
@@ -3755,6 +3839,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rodio": [
@@ -4503,6 +4593,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-20",
       "Artículo 20. Significado de la transversalidad y criter"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-24",
+      "Artículo 24. Reserva de plazas de aparcamiento."
     ]
   ],
   "rollet": [
@@ -6679,6 +6775,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-80",
       "Artículo 80. Información sobre bienes y servicios."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-115",
+      "Artículo 115. Derechos de las personas menores de edad "
     ]
   ],
   "rodadura": [
@@ -8301,6 +8403,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-32",
       "Artículo 32. Requisitos básicos de los botiquines farma"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-19",
+      "Artículo 19. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-75",
+      "Artículo 75. Señalización e información accesibles."
     ]
   ],
   "rotaciones": [
@@ -8989,6 +9103,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "roj": [
@@ -9107,6 +9227,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-38",
       "Artículo 38. Beneficios."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title5",
+      "art-35",
+      "Artículo 35. Registro General de Identificación de Anim"
     ]
   ],
   "roma": [
@@ -9375,6 +9501,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la accesibilidad de los sit"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-66",
+      "Artículo 66. Gestión de la accesibilidad universal y de"
     ]
   ],
   "rom": [
@@ -9589,6 +9721,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-57",
       "Artículo 57. Red dotacional de sistemas locales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarjetas de estacionamiento."
     ]
   ],
   "rodantes": [
@@ -9931,6 +10069,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Familias monoparentales."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones y requisitos de la familia mono"
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-6",
+      "Artículo 6. Personas dependientes económicamente y sus "
     ]
   ],
   "ropciv": [
@@ -10923,6 +11073,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-55",
+      "Artículo 55. Usos prohibidos."
     ]
   ],
   "romfea": [
@@ -13873,6 +14029,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ]
+  ],
+  "rompiendo": [
+    [
+      "BOE-A-2022-16127",
+      "title8",
+      "art-69",
+      "Artículo 69. Objeto."
     ]
   ]
 };

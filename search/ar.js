@@ -367,6 +367,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-160",
       "Artículo 160. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "artificiales": [
@@ -13477,6 +13483,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-155",
       "Artículo 155. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-20",
+      "Artículo 20. Movilidad."
     ]
   ],
   "articule": [
@@ -17469,6 +17487,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. Modalidades de la cooperación al desarroll"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-49",
+      "Artículo 49. Actuaciones en materia de fomento vinícola"
     ]
   ],
   "articularan": [
@@ -18167,6 +18191,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-27",
       "Artículo 27. Asociaciones y organizaciones."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-21",
+      "Artículo 21. Obras e infraestructuras hidráulicas promo"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-8",
+      "Artículo 8. Corresponsabilidad y solidaridad interadmin"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title2",
+      "art-6",
+      "Artículo 6. Catálogo de entidades de la economía social"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title2",
+      "art-7",
+      "Artículo 7. Catálogo canario de entidades de la economí"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-26",
+      "Artículo 26. Respuesta ante emergencias sanitarias o de"
     ]
   ],
   "arbitral": [
@@ -21091,6 +21145,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-66",
       "Artículo 66. Cuotas."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-30",
+      "Artículo 30. Tramitación de los procedimientos para la "
     ]
   ],
   "artistas": [
@@ -26037,6 +26097,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-170",
       "Artículo 170. Normas específicas del procedimiento de u"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Balear de Ética y de Integridad"
     ]
   ],
   "articularse": [
@@ -29457,6 +29523,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-165",
       "Artículo 165. Aranceles aplicables por los registradore"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-16",
+      "Artículo 16. Formalización."
     ]
   ],
   "arriben": [
@@ -34843,6 +34915,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. El Consejo Asesor de Archivos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-25",
+      "Artículo 25. La Junta Interinsular de Archivos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-26",
+      "Artículo 26. La Comisión Técnica Interinsular de Archiv"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-27",
+      "Artículo 27. La Comisión Interinsular Calificadora de D"
     ]
   ],
   "arrendatario": [
@@ -35975,6 +36071,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title9",
+      "art-118",
+      "Artículo 118. Reglas generales."
     ]
   ],
   "aranceles": [
@@ -36433,6 +36535,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-165",
       "Artículo 165. Aranceles aplicables por los registradore"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-16",
+      "Artículo 16. Formalización."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-156",
+      "Artículo 156. Efectos."
     ]
   ],
   "arbitrarse": [
@@ -36597,6 +36711,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-161",
       "Artículo 161. Incentivos económicos y profesionales."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-64",
+      "Artículo 64. Vinculación."
     ]
   ],
   "arbitrara": [
@@ -40581,6 +40701,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-109",
+      "Artículo 109. Reconocimiento voluntario de la responsab"
     ]
   ],
   "armamento": [
@@ -41599,6 +41725,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-69",
       "Artículo 69. Pagos indebidos y demás reintegros."
+    ],
+    [
+      "BOE-A-2022-13476",
+      "title1",
+      "articulo-cuarto-tipo-impositivo-del-impuesto-sobre-el-valor-",
+      "Artículo cuarto. Tipo impositivo del Impuesto sobre el "
     ]
   ],
   "arbitraran": [
@@ -44481,6 +44613,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-74",
+      "Artículo 74. La atención especializada en acogimiento r"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-82",
+      "Artículo 82. La adopción como medida de protección. Cri"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title6",
+      "art-23",
+      "Artículo 23. Plan Aragonés de Impulso de la Economía So"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-36",
+      "Artículo 36. Regímenes especiales de acceso a prestacio"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-9",
+      "Artículo 9. Reposición de marras."
     ]
   ],
   "arte": [
@@ -45793,6 +45955,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-60",
       "Artículo 60. Instrumentos de protección de Áreas Patrim"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "arruina": [
@@ -53093,6 +53261,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title7",
+      "art-90",
+      "Artículo 90. Composición."
     ]
   ],
   "arrendatarios": [
@@ -55471,6 +55645,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-76",
       "Artículo 76. Presentación electrónica de ofertas."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema de información geográfica de Aragón"
     ]
   ],
   "armonia": [
@@ -56297,6 +56477,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "arbitren": [
@@ -56723,6 +56909,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-82",
       "Artículo 82. Registro de Licitadores de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title3",
+      "art-13",
+      "Artículo 13. Órgano competente para resolver."
     ]
   ],
   "archivarse": [
@@ -57735,6 +57927,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Investigación para la paz."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de la condición de víctima de "
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-9",
+      "Artículo 9. Marco legal específico de la Protección Tem"
     ]
   ],
   "archivado": [
@@ -58793,6 +59009,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-81",
       "Artículo 81. Presentación y etiquetado de bienes y serv"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "artesanas": [
@@ -59927,6 +60149,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-22",
       "Artículo 22. Sede del Gobierno."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-7",
+      "Artículo 7. Recuperación del patrimonio documental."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-30",
+      "Artículo 30. Hecho insular."
     ]
   ],
   "armonizar": [
@@ -60727,6 +60967,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-22",
+      "Artículo 22. Conferencia interinsular en materia de juv"
     ]
   ],
   "aragones": [
@@ -61275,6 +61527,264 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-31",
       "Artículo 31. Órganos competentes."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-21",
+      "Artículo 21. Registro de regadíos de Aragón."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de apoyo al uso de infraestructura"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-33",
+      "Artículo 33. Medidas de impulso relacionadas con la cap"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-37",
+      "Artículo 37. Medidas relacionadas con la participación."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-20",
+      "Artículo 20. Adquisiciones hereditarias."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-34",
+      "Artículo 34. Inmuebles vacantes."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de las entidades de"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title2",
+      "art-6",
+      "Artículo 6. Catálogo de entidades de la economía social"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title2",
+      "art-7",
+      "Artículo 7. Organización de las entidades de economía s"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-8",
+      "Artículo 8. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-9",
+      "Artículo 9. Fomento de la economía social."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-11",
+      "Artículo 11. Políticas activas en materia de empleo."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación en el ámbito de la economía soci"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-13",
+      "Artículo 13. Promoción de las entidades de economía soc"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-15",
+      "Artículo 15. Apoyo a la internacionalización de entidad"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title6",
+      "art-23",
+      "Artículo 23. Plan Aragonés de Impulso de la Economía So"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title6",
+      "art-24",
+      "Artículo 24. Procedimiento y aprobación del Plan."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-25",
+      "Artículo 25. Creación del Consejo Aragonés de la Econom"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-27",
+      "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-28",
+      "Artículo 28. Nombramientos y ceses."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-29",
+      "Artículo 29. Funcionamiento."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title8",
+      "art-30",
+      "Artículo 30. Divulgación de la información relativa a l"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-8",
+      "Artículo 8. Organización del Sistema Cartográfico de Ar"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-15",
+      "Artículo 15. La cartografía oficial."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-16",
+      "Artículo 16. La norma cartográfica de Aragón."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y alcance."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-30",
+      "Artículo 30. Creación, definición y alcance."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-31",
+      "Artículo 31. Composición del Sistema de Indicadores Ter"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title4",
+      "art-36",
+      "Artículo 36. Deberes relativos a la producción de infor"
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Fondo Aragonés de Financiación"
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title1",
+      "art-4",
+      "Artículo 4. Retención."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title2",
+      "art-6",
+      "Artículo 6. Dotación inicial mínima y dotación máxima."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios de distribución de los incremento"
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-10",
+      "Artículo 10. Fuentes de los criterios de distribución."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title4",
+      "art-11",
+      "Artículo 11. Cláusula de garantía e incrementos."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title4",
+      "art-12",
+      "Artículo 12. Liquidación."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title4",
+      "art-13",
+      "Artículo 13. Presupuestos de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title5",
+      "art-15",
+      "Artículo 15. Federación Aragonesa de Municipios, Comarc"
     ]
   ],
   "aragon": [
@@ -62443,6 +62953,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Investigación para la paz."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-10",
+      "Artículo 10. Fuentes de los criterios de distribución."
     ]
   ],
   "aragonesas": [
@@ -62805,6 +63321,78 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones en el ámbito local."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title4",
+      "art-30",
+      "Artículo 30. Finalidad."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title2",
+      "art-5",
+      "Artículo 5. Entidades de la economía social de Aragón."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-8",
+      "Artículo 8. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-15",
+      "Artículo 15. Apoyo a la internacionalización de entidad"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-17",
+      "Artículo 17. Reconocimiento social de las entidades de "
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-27",
+      "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios reguladores de la información ge"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-15",
+      "Artículo 15. La cartografía oficial."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-31",
+      "Artículo 31. Composición del Sistema de Indicadores Ter"
     ]
   ],
   "aragonesa": [
@@ -63107,6 +63695,198 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Investigación para la paz."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-5",
+      "Artículo 5. La Política cloud del sector público autonó"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de la Política cloud d"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición del modelo cloud en el sector p"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de apoyo al uso de infraestructura"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-14",
+      "Artículo 14. Implantación de estructuras de red fog com"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-15",
+      "Artículo 15. Plan de adaptación de las infraestructuras"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-17",
+      "Artículo 17. Directrices técnicas sobre la implantación"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-18",
+      "Artículo 18. Formalización de las adhesiones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-23",
+      "Artículo 23. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-24",
+      "Artículo 24. Resolución."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-28",
+      "Artículo 28. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-29",
+      "Artículo 29. Registro electrónico de proveedores de la "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title4",
+      "art-30",
+      "Artículo 30. Finalidad."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-36",
+      "Artículo 36. Medidas relacionadas con la transparencia "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-38",
+      "Artículo 38. Marco de la gobernanza de las tecnologías "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-40",
+      "Artículo 40. Etiquetado."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-41",
+      "Artículo 41. Comisión para las tecnologías cloud."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-8",
+      "Artículo 8. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title6",
+      "art-23",
+      "Artículo 23. Plan Aragonés de Impulso de la Economía So"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-25",
+      "Artículo 25. Creación del Consejo Aragonés de la Econom"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-27",
+      "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-7",
+      "Artículo 7. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-8",
+      "Artículo 8. Organización del Sistema Cartográfico de Ar"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen de uso."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión y mantenimiento."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title4",
+      "art-14",
+      "Artículo 14. Informe preceptivo."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title5",
+      "art-15",
+      "Artículo 15. Federación Aragonesa de Municipios, Comarc"
     ]
   ],
   "articu": [
@@ -63837,6 +64617,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido, procedimiento y efectos de la i"
     ]
   ],
   "articulen": [
@@ -64519,6 +65305,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-75",
       "Artículo 75. Programas y actividades de actividad físic"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios rectores del ejercicio profesio"
     ]
   ],
   "arroje": [
@@ -67823,6 +68615,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-148",
       "Artículo 148. Tarifas."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-7",
+      "Artículo 7. Autorizaciones de replantación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de arranque."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-15",
+      "Artículo 15. El registro vitícola de Castilla-La Mancha"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "armonizara": [
@@ -68849,6 +69677,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-19",
       "Artículo 19. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-28",
+      "Artículo 28. Responsabilidad."
     ]
   ],
   "arena": [
@@ -70587,6 +71421,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "arqueos": [
@@ -71231,6 +72071,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title5",
+      "art-48",
+      "Artículo 48. Enajenación, arrendamiento, segregación y "
     ]
   ],
   "artificiosos": [
@@ -72187,6 +73033,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-132",
       "Artículo 132. Temeridad o mala fe en la interposición d"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificaciones."
     ]
   ],
   "articulo134": [
@@ -72437,6 +73289,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-101",
       "Artículo 101. Reglas generales de los arrendamientos."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-40",
+      "Artículo 40. Utilización del bien arrendado."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-41",
+      "Artículo 41. Cambio de usuario."
     ]
   ],
   "arrendaticia": [
@@ -73499,6 +74363,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Deducción autonómica por cantidades invert"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-41",
+      "Artículo 41. Cambio de usuario."
     ]
   ],
   "arrojan": [
@@ -74199,6 +75069,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-41",
       "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aromatizante": [
@@ -76229,6 +77105,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-37",
       "Artículo 37. Cerramientos laterales de los caminos."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-10",
+      "Artículo 10. Toma de conciencia."
     ]
   ],
   "arquitecta": [
@@ -80443,6 +81325,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-36",
+      "Artículo 36. Arrendamiento de inmuebles por la Administ"
     ]
   ],
   "arrendando": [
@@ -82927,6 +83815,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-83",
       "Artículo 83. Asamblea general."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento para la declaración de la Ad"
     ]
   ],
   "archivistas": [
@@ -83607,6 +84501,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Cooperación en compromisos internacionales."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas encaminadas a garantizar la igualda"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "armazon": [
@@ -84291,6 +85203,252 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-35",
       "Artículo 35. Recuperación de fondos documentales."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y principios de actuación."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidades de los titulares de docu"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-18",
+      "Artículo 18. Restauración de documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-19",
+      "Artículo 19. Reproducciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-20",
+      "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-23",
+      "Artículo 23. Tratamiento archivístico de la documentaci"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-24",
+      "Artículo 24. Estructura."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-25",
+      "Artículo 25. La Junta Interinsular de Archivos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-26",
+      "Artículo 26. La Comisión Técnica Interinsular de Archiv"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-28",
+      "Artículo 28. Las comisiones técnicas insulares de archi"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-29",
+      "Artículo 29. Definición."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-30",
+      "Artículo 30. Estructura."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-31",
+      "Artículo 31. Archivo del Reino de Mallorca."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-33",
+      "Artículo 33. Archivo del Gobierno de las Illes Balears."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-34",
+      "Artículo 34. Archivos que integran el subsistema."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-36",
+      "Artículo 36. Definición."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-37",
+      "Artículo 37. Estructura."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-39",
+      "Artículo 39. Administraciones municipales."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-40",
+      "Artículo 40. Archivos que integran el subsistema."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-41",
+      "Artículo 41. Subsistema Archivístico de la Sindicatura "
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-42",
+      "Artículo 42. Subsistema Archivístico de la Oficina de P"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-48",
+      "Artículo 48. Aplicación de la gestión documental."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-55",
+      "Artículo 55. Archivo electrónico único de cada una de l"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-58",
+      "Artículo 58. Ingreso de documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-59",
+      "Artículo 59. Transferencia de documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-60",
+      "Artículo 60. Salida de documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-61",
+      "Artículo 61. Depósito de documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-62",
+      "Artículo 62. Ingreso de documentos privados en archivos"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-65",
+      "Artículo 65. Eliminación de los documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-66",
+      "Artículo 66. Personal de los archivos que integran el S"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-67",
+      "Artículo 67. Infraestructuras de los archivos que integ"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-69",
+      "Artículo 69. Derecho de acceso a los documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-70",
+      "Artículo 70. Información relativa a los instrumentos ar"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-71",
+      "Artículo 71. Acceso a los documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-75",
+      "Artículo 75. Acceso a los documentos conservados en arc"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title6",
+      "art-76",
+      "Artículo 76. Inspección y auditoría."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title6",
+      "art-77",
+      "Artículo 77. Actividad inspectora."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-80",
+      "Artículo 80. Clasificación y calificación de las infrac"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-82",
+      "Artículo 82. Sanciones accesorias."
     ]
   ],
   "arrecife": [
@@ -84533,6 +85691,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "arrancados": [
@@ -85763,6 +86933,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title3",
+      "art-11",
+      "Artículo 11. Identificación de los canales cortos de co"
     ]
   ],
   "arreglistas": [
@@ -86557,6 +87733,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento para la declaración de la Ad"
     ]
   ],
   "arti": [
@@ -86957,6 +88139,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "aracnidos": [
@@ -87755,6 +88943,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-111",
       "Artículo 111. Cooperativas de servicios empresariales y"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios de no discriminación y accesibi"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de la violencia de género."
     ]
   ],
   "archivisticas": [
@@ -87889,6 +89089,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-55",
       "Artículo 55. Aplicación de la gestión documental en los"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-33",
+      "Artículo 33. Archivo del Gobierno de las Illes Balears."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-47",
+      "Artículo 47. Funciones de la gestión documental."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-48",
+      "Artículo 48. Aplicación de la gestión documental."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-62",
+      "Artículo 62. Ingreso de documentos privados en archivos"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-69",
+      "Artículo 69. Derecho de acceso a los documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-70",
+      "Artículo 70. Información relativa a los instrumentos ar"
     ]
   ],
   "archivistica": [
@@ -88095,6 +89331,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12",
       "Artículo 12. Redacción del Catálogo municipal de camino"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-23",
+      "Artículo 23. Tratamiento archivístico de la documentaci"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-26",
+      "Artículo 26. La Comisión Técnica Interinsular de Archiv"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-47",
+      "Artículo 47. Funciones de la gestión documental."
     ]
   ],
   "archivisticos": [
@@ -88301,6 +89561,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-67",
       "Artículo 67. Derechos culturales en el medio rural."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y principios de actuación."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-20",
+      "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-24",
+      "Artículo 24. Estructura."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-28",
+      "Artículo 28. Las comisiones técnicas insulares de archi"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-36",
+      "Artículo 36. Definición."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-37",
+      "Artículo 37. Estructura."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-38",
+      "Artículo 38. Definición y funciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-55",
+      "Artículo 55. Archivo electrónico único de cada una de l"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-58",
+      "Artículo 58. Ingreso de documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-70",
+      "Artículo 70. Información relativa a los instrumentos ar"
     ]
   ],
   "arias": [
@@ -88377,6 +89697,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-36",
       "Artículo 36. Iniciación a instancia de parte."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title5",
+      "art-138",
+      "Artículo 138. Hábitats en peligro de desaparición."
     ]
   ],
   "armoniosa": [
@@ -88415,6 +89741,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-24",
       "Artículo 24. Funcionamiento de los centros."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-86",
+      "Artículo 86. Paisajes protegidos."
     ]
   ],
   "arrancarlas": [
@@ -89487,6 +90819,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title14",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "artificieros": [
@@ -89811,6 +91149,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-49",
       "Artículo 49. Tasa por ocupación temporal de vías pecuar"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "aromaticos": [
@@ -90003,6 +91347,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "arquitecturas": [
@@ -90559,6 +91909,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto de monte."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "arboreas": [
@@ -90951,6 +92307,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-54",
       "Artículo 54. Repoblación de montes de las entidades loc"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-169",
+      "Artículo 169. Infracciones graves."
     ]
   ],
   "arboreo": [
@@ -91221,6 +92583,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aries": [
@@ -92109,6 +93477,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Plantaciones no autorizadas."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de arranque."
     ]
   ],
   "arcen": [
@@ -93915,6 +95289,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección específica en determinados supu"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title5",
+      "art-49",
+      "Artículo 49. Derechos de los ciudadanos."
     ]
   ],
   "archivando": [
@@ -94251,6 +95631,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-91",
       "Artículo 91. Requisitos."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "artistes": [
@@ -94357,6 +95743,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-49",
       "Artículo 49. Otras entidades locales."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-66",
+      "Artículo 66. Personal de los archivos que integran el S"
     ]
   ],
   "arriesgados": [
@@ -94421,6 +95813,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "arrancadores": [
@@ -97325,6 +98723,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "armoniza": [
@@ -97777,6 +99181,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-37",
       "Artículo 37. Cohetes y otras formas de fuego."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
     ]
   ],
   "arraiguen": [
@@ -97793,6 +99203,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-36",
       "Artículo 36. Gobierno del dato."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-27",
+      "Artículo 27. Gobierno de los datos."
     ]
   ],
   "arpones": [
@@ -97951,6 +99367,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "argumentaran": [
@@ -98013,6 +99435,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de la ley."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "artekaria": [
@@ -98227,6 +99655,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-93",
       "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
     ]
   ],
   "aroche": [
@@ -98545,6 +99979,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-88",
       "Artículo 88. Plan individual de protección."
+    ]
+  ],
+  "arrocampo": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "aragea": [
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Geodesia Activa de Aragón (ARAGEA)."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión y mantenimiento."
+    ]
+  ],
+  "arbitradas": [
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-4",
+      "Artículo 4. Niveles de las actividades."
     ]
   ]
 };

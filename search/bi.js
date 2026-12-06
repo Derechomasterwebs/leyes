@@ -8707,6 +8707,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-17",
       "Artículo 17. Ejercicio del derecho de acceso en los med"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-37",
+      "Artículo 37. Normas generales."
     ]
   ],
   "billetes": [
@@ -10259,6 +10265,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-57",
       "Artículo 57. Funciones del Consejo Escolar de Euskadi."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-4",
+      "Artículo 4. Calidad."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-16",
+      "Artículo 16. Garantía de calidad."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title3",
+      "art-33",
+      "Artículo 33. Fomento de la formación."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title5",
+      "art-51",
+      "Artículo 51. De la actuación del Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-63",
+      "Artículo 63. Asamblea General."
     ]
   ],
   "biblioteca": [
@@ -14691,6 +14727,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-67",
       "Artículo 67. Derechos culturales en el medio rural."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-29",
+      "Artículo 29. Actividades de investigación y divulgación"
     ]
   ],
   "biometricos": [
@@ -14813,6 +14855,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-91",
       "Artículo 91. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de nueva generación."
     ]
   ],
   "biometricas": [
@@ -16453,6 +16501,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-60",
       "Artículo 60. Valorización y transferencia del conocimie"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-50",
+      "Artículo 50. Accesibilidad a la Administración de Justi"
     ]
   ],
   "biotecnologia": [
@@ -16575,6 +16629,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-31",
       "Artículo 31. Principios de la producción agraria."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bim": [
@@ -22679,6 +22739,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-25",
       "Artículo 25. Actividades investigadoras en los centros "
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-15",
+      "Artículo 15. Agentes de ejecución del ECTIB."
     ]
   ],
   "bilingue": [
@@ -23393,6 +23459,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-19",
       "Artículo 19. Modelo de atención de salud mental y adicc"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-67",
+      "Artículo 67. Valoración de la adecuación de la familia "
     ]
   ],
   "biopsicosociales": [
@@ -25969,6 +26041,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-19",
       "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-107",
+      "Artículo 107. Áreas naturales protegidas o reconocidas "
     ]
   ],
   "bilbao": [
@@ -26791,6 +26869,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-12",
       "Artículo 12. Análisis del sector del libro y los hábito"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-25",
+      "Artículo 25. La Junta Interinsular de Archivos."
     ]
   ],
   "bizkaia": [
@@ -27455,6 +27539,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-47",
       "Artículo 47. Cuota del canon de gestión de depuradoras "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bioticos": [
@@ -28723,6 +28813,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-24",
       "Artículo 24. Ámbito y plazo."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-21",
+      "Artículo 21. Registro de regadíos de Aragón."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title9",
+      "art-75",
+      "Artículo 75. Coordinación."
     ]
   ],
   "bisabuelo": [
@@ -29273,6 +29375,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-60",
       "Artículo 60. Planes Técnicos de Gestión Pesquera y Plan"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto y definición de espacio natural p"
     ]
   ],
   "bigamia": [
@@ -31467,6 +31581,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto y definición de espacio natural p"
     ]
   ],
   "bicheros": [

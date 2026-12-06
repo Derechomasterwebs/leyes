@@ -12251,6 +12251,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-33",
       "Artículo 33. Derecho de voto: atribución y ejercicio."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto de desamparo."
     ]
   ],
   "heligoland": [
@@ -13719,6 +13731,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-74",
       "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-20",
+      "Artículo 20. Adquisiciones hereditarias."
     ]
   ],
   "hereditaria": [
@@ -14689,6 +14707,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento para la declaración de la Ad"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-22",
+      "Artículo 22. Efectos de la declaración de heredera lega"
     ]
   ],
   "heredera": [
@@ -14883,6 +14913,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Reconocimiento de la antigüedad de las dist"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-20",
+      "Artículo 20. Adquisiciones hereditarias."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento para la declaración de la Ad"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-22",
+      "Artículo 22. Efectos de la declaración de heredera lega"
     ]
   ],
   "helvetica": [
@@ -15367,6 +15415,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-22",
+      "Artículo 22. Efectos de la declaración de heredera lega"
     ]
   ],
   "hermanas": [
@@ -15645,6 +15699,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-13",
       "Artículo 13. Iniciación."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-83",
+      "Artículo 83. Derechos de la persona menor de edad con r"
     ]
   ],
   "heterogenea": [
@@ -18775,6 +18835,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-35",
       "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "helio": [
@@ -19143,6 +19209,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento para la declaración de la Ad"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-22",
+      "Artículo 22. Efectos de la declaración de heredera lega"
     ]
   ],
   "hermetica": [
@@ -19355,6 +19433,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "heroes": [
@@ -20717,6 +20801,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-21",
+      "Artículo 21. Naturaleza y composición."
     ]
   ],
   "hemorragicas": [
@@ -20947,6 +21037,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-121",
       "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
     ]
   ],
   "heterogeneas": [

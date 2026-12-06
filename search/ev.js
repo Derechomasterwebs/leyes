@@ -5555,6 +5555,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-31",
       "Artículo 31. Protección."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "eventualmente": [
@@ -8117,6 +8123,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Tipicidad."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-172",
+      "Artículo 172. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas en el ámbito de la publicidad."
     ]
   ],
   "evaluara": [
@@ -15687,6 +15705,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-41",
+      "Artículo 41. Procedimiento de actuación en las situacio"
+    ],
+    [
+      "BOE-A-2023-7338",
+      "title3",
+      "art-11",
+      "Artículo 11. Promoción de la unidad de mercado."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title5",
+      "art-33",
+      "Artículo 33. Evaluación y calidad."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title5",
+      "art-21",
+      "Artículo 21. Apoyo económico de nuevas iniciativas de e"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-63",
+      "Artículo 63. Calificación de los documentos."
     ]
   ],
   "evaluaciones": [
@@ -18099,6 +18147,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-82",
       "Artículo 82. Sanciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-32",
+      "Artículo 32. Actuaciones específicas en materia de prot"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-65",
+      "Artículo 65. Eliminación de los documentos."
     ]
   ],
   "evita": [
@@ -18209,6 +18269,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley de actuación "
     ]
   ],
   "evidentes": [
@@ -18349,6 +18415,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evaluen": [
@@ -21869,6 +21941,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes en materia de protección civil."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto de desamparo."
     ]
   ],
   "evaporada": [
@@ -24349,6 +24433,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-158",
       "Artículo 158. Inspección cooperativa."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-67",
+      "Artículo 67. Infraestructuras de los archivos que integ"
     ]
   ],
   "evaluarle": [
@@ -24569,6 +24659,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto de desamparo."
     ]
   ],
   "evangelicas": [
@@ -26199,6 +26295,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-74",
       "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
     ]
   ],
   "evidencien": [
@@ -27143,6 +27245,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-148",
       "Artículo 148. Sanción accesoria de publicidad."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title5",
+      "art-24",
+      "Artículo 24. Aplicación autonómica del canon de regulac"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-135",
+      "Artículo 135. Efectos de la inclusión de una especie o "
     ]
   ],
   "evacuen": [
@@ -27281,6 +27401,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-29",
       "Artículo 29. Agencia Estatal de Evaluación de Políticas"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-100",
+      "Artículo 100. Evaluación."
     ]
   ],
   "evaluadora": [
@@ -28717,6 +28843,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-58",
       "Artículo 58. Planificación de actuaciones, recursos y e"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-56",
+      "Artículo 56. Usos autorizables."
     ]
   ],
   "evacue": [
@@ -30237,6 +30369,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-48",
       "Artículo 48. Salud."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios de no discriminación y accesibi"
     ]
   ],
   "eventualidad": [
@@ -30371,6 +30509,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-22",
       "Artículo 22. Garantía de los derechos de los pacientes."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-16",
+      "Artículo 16. Promoción de la desinstitucionalización y "
     ]
   ],
   "evacuarse": [
@@ -30555,6 +30699,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-18",
       "Artículo 18. Gestión del conocimiento y el aprendizaje."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title5",
+      "art-34",
+      "Artículo 34. Promoción de proyectos de investigación e "
     ]
   ],
   "evitarlos": [
@@ -30707,6 +30857,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-12",
+      "Artículo 12. Transparencia en el ciclo urbano del agua."
     ]
   ],
   "evacuada": [
@@ -31059,6 +31215,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Derechos."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Colaboración, coordinación y cooperación en"
     ]
   ],
   "evitada": [
@@ -31635,6 +31797,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-48",
       "Artículo 48. Concurso específico."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-100",
+      "Artículo 100. Evaluación."
     ]
   ],
   "evaporacion": [
@@ -31875,6 +32043,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-74",
       "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-170",
+      "Artículo 170. Infracciones leves."
     ]
   ],
   "evacuo": [
@@ -31959,6 +32133,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evaluan": [
@@ -32081,6 +32261,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-41",
+      "Artículo 41. Cultura y estrategia para una educación in"
     ]
   ],
   "evidenciales": [
@@ -32361,6 +32547,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-88",
       "Artículo 88. Plan individual de protección."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-17",
+      "Artículo 17. Actuaciones correspondientes a la Consejer"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-21",
+      "Artículo 21. Composición y funciones de los Centros de "
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title4",
+      "art-30",
+      "Artículo 30. Sistema de Información de Atención Tempran"
     ]
   ],
   "evolucionen": [
@@ -32759,6 +32969,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-160",
       "Artículo 160. Toma de posesión y tratamiento de los bie"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "evaporaciones": [
@@ -32909,6 +33125,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-21",
       "Artículo 21. Concepto de espacio natural protegido."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-68",
+      "Artículo 68. Derechos y deberes de las personas acogedo"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto y definición de espacio natural p"
     ]
   ],
   "evitase": [
@@ -33087,6 +33315,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-22",
       "Artículo 22. Derecho a la cultura."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-28",
+      "Artículo 28. El apoyo especializado."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-67",
+      "Artículo 67. Valoración de la adecuación de la familia "
     ]
   ],
   "evacua": [
@@ -33807,6 +34047,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-baremo-de-valoracion-de-los-grados-y-niveles-",
       "Artículo único. Baremo de valoración de los grados y ni"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-42",
+      "Artículo 42. Análisis para el control de los productos "
     ]
   ],
   "evolucionando": [

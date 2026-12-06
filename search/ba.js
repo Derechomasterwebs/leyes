@@ -19607,6 +19607,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-10",
+      "Artículo 10. Toma de conciencia."
     ]
   ],
   "bajas": [
@@ -22913,6 +22919,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos vinculados a actividades comerci"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
     ]
   ],
   "bancaria": [
@@ -24827,6 +24845,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2022-13476",
+      "title1",
+      "articulo-tercero-determinacion-de-la-base-imponible-y-del-im",
+      "Artículo tercero. Determinación de la base imponible y "
     ]
   ],
   "barcelona": [
@@ -31631,6 +31655,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-15",
+      "Artículo 15. Autorizaciones y órgano sustantivo en mate"
     ]
   ],
   "bastantes": [
@@ -39411,6 +39441,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas en materia de urbanismo."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-50",
+      "Artículo 50. Programas y técnicas de prácticas restaura"
     ]
   ],
   "barrio": [
@@ -40951,6 +40987,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-172",
       "Artículo 172. Sanciones."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-20",
+      "Artículo 20. Base de datos de personas individuales y f"
     ]
   ],
   "baste": [
@@ -41387,6 +41429,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Exigencias básicas de habitabilidad."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
     ]
   ],
   "basicamente": [
@@ -41755,6 +41803,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-76",
       "Artículo 76. Estructuración."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-81",
+      "Artículo 81. Definición de monumentos naturales."
     ]
   ],
   "baile": [
@@ -44715,6 +44769,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-34",
       "Artículo 34. Responsabilidad en casos de abandonos inco"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
     ]
   ],
   "basilea": [
@@ -45559,6 +45619,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-53",
       "Artículo 53. El Consejo Autonómico de Participación de "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-41",
+      "Artículo 41. Cultura y estrategia para una educación in"
     ]
   ],
   "basar": [
@@ -47521,6 +47587,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-37",
       "Artículo 37. Incentivos a la prevención y recogida de b"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-55",
+      "Artículo 55. Usos prohibidos."
     ]
   ],
   "bastare": [
@@ -48187,6 +48259,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "ballesteros": [
@@ -50829,6 +50907,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-73",
       "Artículo 73. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Consejería."
     ]
   ],
   "banistas": [
@@ -52745,6 +52829,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-97",
       "Artículo 97. Enseñanza y formación."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ballet": [
@@ -53299,6 +53389,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
     ]
   ],
   "balizaje": [
@@ -54871,6 +54967,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-33",
       "Artículo 33. Materiales didácticos."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas en el ámbito de la publicidad."
     ]
   ],
   "baserca": [

@@ -13075,6 +13075,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición del modelo de agricultura social"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-15",
+      "Artículo 15. Expediente patrimonial."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-37",
+      "Artículo 37. Normas generales."
     ]
   ],
   "mientras": [
@@ -15903,6 +15921,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-67",
       "Artículo 67. Mejora del saldo migratorio y de las tasas"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-93",
+      "Artículo 93. Zonas de especial protección para las aves"
     ]
   ],
   "migratoria": [
@@ -29817,6 +29841,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Modalidades de la cooperación al desarroll"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-56",
+      "Artículo 56. Características y garantías esenciales de "
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-4",
+      "Artículo 4. Niveles de las actividades."
     ]
   ],
   "minoraran": [
@@ -34583,6 +34625,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-30",
       "Artículo 30. Reconocimiento y participación de las asoc"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas encaminadas a garantizar la igualda"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-20",
+      "Artículo 20. Campañas de sensibilización."
     ]
   ],
   "microfilmes": [
@@ -39177,6 +39237,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-13",
       "Artículo 13. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-13476",
+      "title1",
+      "articulo-tercero-determinacion-de-la-base-imponible-y-del-im",
+      "Artículo tercero. Determinación de la base imponible y "
     ]
   ],
   "migracion": [
@@ -39773,6 +39839,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-37",
+      "Artículo 37. Actuaciones específicas en materia de incl"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de apoyo al uso de infraestructura"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido del Plan de adaptación de las in"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto y definición de espacio natural p"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-49",
+      "Artículo 49. Coherencia y conectividad de la Red."
     ]
   ],
   "minoria": [
@@ -40507,6 +40615,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-77",
+      "Artículo 77. Programa de personas o familias referentes"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-83",
+      "Artículo 83. Derechos de la persona menor de edad con r"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-91",
+      "Artículo 91. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-5",
+      "Artículo 5. Única persona responsable de la unidad fami"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley de actuación "
     ]
   ],
   "miras": [
@@ -40695,6 +40839,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas generales y especiales."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesión de entrenador o entrenadora."
     ]
   ],
   "ministras": [
@@ -48855,6 +49005,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-25",
       "Artículo 25. Monumento natural."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-81",
+      "Artículo 81. Definición de monumentos naturales."
     ]
   ],
   "minorar": [
@@ -49715,6 +49871,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-13",
       "Artículo 13. Deducciones."
+    ],
+    [
+      "BOE-A-2023-7342",
+      "title2",
+      "art-11",
+      "Artículo 11. Límites a la autonomía financiera en los i"
     ]
   ],
   "miercoles": [
@@ -50089,6 +50251,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "minimice": [
@@ -50959,6 +51127,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-47",
       "Artículo 47. Sector agroforestal, ganadero y pesquero."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-116",
+      "Artículo 116. Medidas de seguimiento."
     ]
   ],
   "minimizados": [
@@ -51657,6 +51831,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-96",
       "Artículo 96. Financiación y apoyo para el trabajo autón"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-32",
+      "Artículo 32. Medidas de impulso y fomento dirigidas al "
     ]
   ],
   "minoritarias": [
@@ -51821,6 +52001,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-75",
       "Artículo 75. Programas y actividades de actividad físic"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
     ]
   ],
   "minimizaran": [
@@ -52203,6 +52389,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8795",
+      "title2",
+      "art-7",
+      "Artículo 7. Espacios controlados de pruebas para la int"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
     ]
   ],
   "mimeticas": [
@@ -53069,6 +53267,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-96",
       "Artículo 96. Financiación y apoyo para el trabajo autón"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-37",
+      "Artículo 37. Actuaciones específicas en materia de incl"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-58",
+      "Artículo 58. Difusión y fomento de la creación artístic"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal y territorial de aplicación"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-21",
+      "Artículo 21. Campañas de información."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title5",
+      "art-52",
+      "Artículo 52. Fomento de la inserción en el empleo."
     ]
   ],
   "mitos": [
@@ -54363,6 +54591,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-33",
       "Artículo 33. Adopción excepcional de medidas cautelares"
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-33",
+      "Artículo 33. Medidas cautelares."
     ]
   ],
   "microcreditos": [
@@ -54497,6 +54731,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-96",
       "Artículo 96. Financiación y apoyo para el trabajo autón"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-30",
+      "Artículo 30. Empoderamiento financiero y digital."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title5",
+      "art-21",
+      "Artículo 21. Apoyo económico de nuevas iniciativas de e"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title3",
+      "art-12",
+      "Artículo 12. Nuevas iniciativas de economía social."
     ]
   ],
   "midan": [
@@ -56103,6 +56355,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-33",
       "Artículo 33. Litigios estratégicos."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-19",
+      "Artículo 19. Coordinación con otros servicios y entidad"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-90",
+      "Artículo 90. Espacios protegidos de la Red Natura 2000."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-93",
+      "Artículo 93. Zonas de especial protección para las aves"
     ]
   ],
   "minos": [
@@ -57061,6 +57337,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-87",
       "Artículo 87. Medidas de apoyo a la inclusión social en "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas encaminadas a garantizar la igualda"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley de actuación "
     ]
   ],
   "mintur": [
@@ -57217,6 +57511,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-5",
+      "Artículo 5. Aves de presa en cautividad."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
     ]
   ],
   "mimos": [
@@ -59639,6 +59945,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-46",
+      "Artículo 46. Principios."
     ]
   ],
   "microclima": [
@@ -61315,6 +61627,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación del profesorado y del personal s"
     ]
   ],
   "minusvalore": [
@@ -61529,6 +61847,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-37",
       "Artículo 37. Financiación privada, mecenazgo y micromec"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-30",
+      "Artículo 30. Empoderamiento financiero y digital."
     ]
   ],
   "misoginos": [
@@ -61621,6 +61945,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-73",
       "Artículo 73. Junta rectora."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-102",
+      "Artículo 102. Microrreservas."
     ]
   ],
   "mideste": [
@@ -62593,6 +62923,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-135",
+      "Artículo 135. Efectos de la inclusión de una especie o "
     ]
   ],
   "misms": [

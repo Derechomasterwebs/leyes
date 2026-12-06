@@ -9439,6 +9439,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-124",
       "Artículo 124. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo y ámbito de las medidas de prevenc"
     ]
   ],
   "anteriormente": [
@@ -20527,6 +20533,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Red Autonómica de Información sobre Protec"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de las consejerías de la Admin"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-61",
+      "Artículo 61. Financiación del Consejo de la Juventud de"
     ]
   ],
   "animales": [
@@ -26471,6 +26489,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-108",
       "Artículo 108. Naturaleza y objeto del Registro."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-14",
+      "Artículo 14. Contenido de los registros."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title4",
+      "art-27",
+      "Artículo 27. Autorización de prácticas enológicas exper"
     ]
   ],
   "anuncio": [
@@ -27585,6 +27621,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-88",
       "Artículo 88. Portal de Contratación de Navarra."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title3",
+      "art-17",
+      "Artículo 17. Extinción, revocación, anulación y suspens"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimientos selectivos."
     ]
   ],
   "anulados": [
@@ -28073,6 +28121,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-75",
       "Artículo 75. Deberes de los miembros del consejo rector"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-6",
+      "Artículo 6. Convalidación de títulos habilitantes, proy"
     ]
   ],
   "aneca": [
@@ -48233,6 +48287,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-109",
       "Artículo 109. Costes derivados de la toma de muestras y"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-84",
+      "Artículo 84. Cartera de servicios juveniles del Gobiern"
     ]
   ],
   "analogo": [
@@ -56271,6 +56331,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-27",
       "Artículo 27. Composición y competencias."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title7",
+      "art-33",
+      "Artículo 33. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title4",
+      "art-12",
+      "Artículo 12. Revisión de oficio de actos y disposicione"
     ]
   ],
   "anormalmente": [
@@ -58675,6 +58747,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Autorización de nuevas oficinas de farmaci"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de plazas en los procedimient"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-35",
+      "Artículo 35. Definición y funciones."
     ]
   ],
   "anormales": [
@@ -59067,6 +59151,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title6",
+      "art-51",
+      "Artículo 51. Objeto y beneficiarios."
     ]
   ],
   "anadirse": [
@@ -59653,6 +59743,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-139",
       "Artículo 139. Infracciones en materia de contratos con "
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "anunciarse": [
@@ -60455,6 +60551,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-47",
       "Artículo 47. Información sobre precios."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento para la declaración de la Ad"
     ]
   ],
   "antecedente": [
@@ -60943,6 +61045,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-36",
       "Artículo 36. Iniciación a instancia de parte."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anonimato": [
@@ -61353,6 +61461,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-92",
       "Artículo 92. Tratamiento, comunicación, seguridad y con"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title9",
+      "art-77",
+      "Artículo 77. Informe anual de seguimiento."
     ]
   ],
   "anualizado": [
@@ -61975,6 +62089,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-18",
       "Artículo 18. Capacitación del personal de los poderes p"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-34",
+      "Artículo 34. Medidas de impulso relacionadas con la for"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-8",
+      "Artículo 8. Mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-42",
+      "Artículo 42. Prácticas educativas inclusivas."
     ]
   ],
   "antiguedades": [
@@ -63295,6 +63427,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Devengo."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-9",
+      "Artículo 9. Devengo."
     ]
   ],
   "anticipadas": [
@@ -64399,6 +64537,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-18",
+      "Artículo 18. Determinación de las medidas a adoptar en "
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-63",
+      "Artículo 63. Pruebas analíticas."
     ]
   ],
   "anadidos": [
@@ -64763,6 +64913,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-47",
       "Artículo 47. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-29",
+      "Artículo 29. Gestión de otras poblaciones urbanas de an"
     ]
   ],
   "anadiran": [
@@ -66473,6 +66629,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-17",
       "Artículo 17. Organización de actividades formativas."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
     ]
   ],
   "anadirla": [
@@ -67287,6 +67449,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-52",
       "Artículo 52. Principios."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-19",
+      "Artículo 19. Cierre de la situación de riesgo sanitario"
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-27",
+      "Artículo 27. Gobierno de los datos."
     ]
   ],
   "angulo": [
@@ -69575,6 +69749,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-99",
       "Artículo 99. Extinción de la cooperativa."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-21",
+      "Artículo 21. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-39",
+      "Artículo 39. Administraciones municipales."
     ]
   ],
   "andalucia": [
@@ -72869,6 +73055,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-10",
+      "Artículo 10. Profesión de director o directora deportiv"
     ]
   ],
   "anule": [
@@ -73225,6 +73423,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-40",
       "Artículo 40. Sanciones correspondientes a las infraccio"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de consejero."
     ]
   ],
   "anular": [
@@ -75051,6 +75255,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-115",
       "Artículo 115. Informe de supervisión."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-53",
+      "Artículo 53. El Comité Regional Vitivinícola."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title9",
+      "art-75",
+      "Artículo 75. Coordinación."
     ]
   ],
   "anticipen": [
@@ -76361,6 +76577,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-88",
       "Artículo 88. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes en el ejercicio profesional."
     ]
   ],
   "anillos": [
@@ -77271,6 +77493,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "anomalas": [
@@ -77977,6 +78205,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-46",
       "Artículo 46. Régimen económico."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-115",
+      "Artículo 115. Concesiones demaniales."
     ]
   ],
   "ancianos": [
@@ -78315,6 +78549,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-150",
       "Artículo 150. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones para la consideración de comerc"
     ]
   ],
   "anonimizar": [
@@ -79127,6 +79367,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-aprobacion-del-texto-refundido-de-la-ley-para",
       "Artículo único. Aprobación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title2",
+      "art-16",
+      "Artículo 16. Inicio y ejercicio de la actividad."
     ]
   ],
   "anclados": [
@@ -80301,6 +80547,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-47",
       "Artículo 47. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "antieconomicos": [
@@ -81459,6 +81711,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-110",
       "Artículo 110. Efectos de los análisis practicados."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-34",
+      "Artículo 34. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-63",
+      "Artículo 63. Pruebas analíticas."
     ]
   ],
   "analcoholica": [
@@ -82437,6 +82701,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-34",
       "Artículo 34. Tarifas."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-14",
+      "Artículo 14. Implantación de estructuras de red fog com"
     ]
   ],
   "anclajes": [
@@ -83219,6 +83489,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-86",
       "Artículo 86. Desarrollo de la subasta electrónica."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias."
     ]
   ],
   "anunciadores": [
@@ -83495,6 +83771,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-62",
       "Artículo 62. Publicidad."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-86",
+      "Artículo 86. Sujetos responsables."
     ]
   ],
   "anexas": [
@@ -84451,6 +84733,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-10",
+      "Artículo 10. Interpretación favorable a la persona cons"
     ]
   ],
   "anillas": [
@@ -84737,6 +85025,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-45",
       "Artículo 45. Atención a colectivos especialmente vulner"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho a la atención sanitaria."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la atención social integral."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
     ]
   ],
   "analiticas": [
@@ -85345,6 +85657,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-112",
       "Artículo 112. Práctica de las pruebas analíticas."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-34",
+      "Artículo 34. Actuaciones específicas en materia de sani"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-62",
+      "Artículo 62. Toma de muestras."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-63",
+      "Artículo 63. Pruebas analíticas."
     ]
   ],
   "anestesia": [
@@ -85467,6 +85797,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-12",
       "Artículo 12. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-16",
+      "Artículo 16. Esterilización."
     ]
   ],
   "analizandolos": [
@@ -86033,6 +86375,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-47",
       "Artículo 47. Requisitos generales."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-19",
+      "Artículo 19. Cierre de la situación de riesgo sanitario"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-63",
+      "Artículo 63. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-65",
+      "Artículo 65. Análisis de una única muestra."
     ]
   ],
   "antropologico": [
@@ -86597,6 +86957,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-5",
+      "Artículo 5. Aves de presa en cautividad."
     ]
   ],
   "anunciaran": [
@@ -90855,6 +91221,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-145",
       "Artículo 145. De los derechos y las obligaciones de las"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-52",
+      "Artículo 52. Venta directa."
     ]
   ],
   "anada": [
@@ -91033,6 +91405,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-26",
       "Artículo 26. Difusión."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-16",
+      "Artículo 16. Garantía de calidad."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-58",
+      "Artículo 58. Potestades del personal inspector."
     ]
   ],
   "anglosajon": [
@@ -94359,6 +94743,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Fomento de la cultura de la transparencia."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "antropozoonosis": [
@@ -94767,6 +95157,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-27",
       "Artículo 27. Captura y acogida de animales abandonados "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-14",
+      "Artículo 14. Recogida de animales domésticos en vía púb"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-22",
+      "Artículo 22. Centros de adiestramiento de animales."
     ]
   ],
   "anfibios": [
@@ -94847,6 +95255,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "anteponiendo": [
@@ -95173,6 +95587,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "anota": [
@@ -95481,6 +95901,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-82",
       "Artículo 82. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-61",
+      "Artículo 61. Documentación de las actuaciones inspector"
     ]
   ],
   "antorcha": [
@@ -95809,6 +96235,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-133",
       "Artículo 133. Plan de sedes administrativas."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-128",
+      "Artículo 128. Planes de optimización."
     ]
   ],
   "anagrama": [
@@ -97413,6 +97845,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-100",
+      "Artículo 100. Actuaciones socioeducativas dirigidas a l"
     ]
   ],
   "anticipare": [
@@ -97805,6 +98243,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-46",
       "Artículo 46. Registro de entidades productoras de energ"
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-16",
+      "Artículo 16. Garantía de calidad."
     ]
   ],
   "antropica": [
@@ -98449,6 +98893,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title4",
+      "art-24",
+      "Artículo 24. Inspecciones documentales."
     ]
   ],
   "antiterrorista": [
@@ -98695,6 +99151,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-34",
       "Artículo 34. La expresión de la voluntad con carácter p"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "analgesicos": [
@@ -99217,6 +99679,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-30",
       "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-115",
+      "Artículo 115. Derechos de las personas menores de edad "
     ]
   ],
   "anularen": [
@@ -101527,6 +101995,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-20",
       "Artículo 20. Prohibiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "antropicos": [
@@ -101993,6 +102467,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Procesos de cambio en el ámbito laboral y e"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-21",
+      "Artículo 21. Colaboración, asistencia, administración y"
     ]
   ],
   "andrologica": [
@@ -103017,6 +103497,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-14",
+      "Artículo 14. Recogida de animales domésticos en vía púb"
     ]
   ],
   "anfiteatros": [
@@ -103307,6 +103793,14 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Concurso de normas."
+    ]
+  ],
+  "anestesias": [
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ]
 };

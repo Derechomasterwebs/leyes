@@ -12537,6 +12537,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-15",
       "Artículo 15. Donaciones."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistema alternativo de financiación y ejec"
     ]
   ],
   "efectuara": [
@@ -19323,6 +19329,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title10",
       "art-251",
       "Artículo 251. Pago en metálico de los costes de la actu"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title4",
+      "art-83",
+      "Artículo 83. Terrenos sobrantes."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "efectuadas": [
@@ -23191,6 +23209,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-114",
       "Artículo 114. Aplazamiento del pago y pago en especie."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-121",
+      "Artículo 121. Vigencia y revisión de los planes de recu"
     ]
   ],
   "efectuarla": [
@@ -23781,6 +23805,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-53",
       "Artículo 53. Convocatoria."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimientos o centros de recogida de "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-26",
+      "Artículo 26. Refugios de animales."
     ]
   ],
   "eficazmente": [
@@ -27149,6 +27191,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-60",
       "Artículo 60. Planificación de medidas de circularidad e"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-27",
+      "Artículo 27. Medidas relacionadas con la reutilización "
     ]
   ],
   "efluentes": [
@@ -27583,6 +27631,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-51",
       "Artículo 51. Coordinación en materia de bioeconomía cir"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Municipios."
     ]
   ],
   "efectuarle": [
@@ -27763,6 +27823,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la contratación públ"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-29",
+      "Artículo 29. Empleo."
     ]
   ],
   "efe": [
@@ -28303,6 +28369,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-114",
       "Artículo 114. Fomento de la innovación digital."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-15",
+      "Artículo 15. Autorizaciones y órgano sustantivo en mate"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title4",
+      "art-31",
+      "Artículo 31. Compra pública de innovación de tecnología"
     ]
   ],
   "efimeras": [

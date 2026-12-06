@@ -811,6 +811,60 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-9",
       "Artículo 9. Principios de las normas de diseño y calida"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-11",
+      "Artículo 11. Itinerarios."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-16",
+      "Artículo 16. Señales y elementos verticales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-20",
+      "Artículo 20. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-32",
+      "Artículo 32. Información y señalización."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-55",
+      "Artículo 55. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-75",
+      "Artículo 75. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-81",
+      "Artículo 81. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-84",
+      "Artículo 84. Información, señalización y seguridad."
     ]
   ],
   "ilicitas": [
@@ -4641,6 +4695,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-9",
+      "Artículo 9. Inscripción en el registro de los canales c"
     ]
   ],
   "ilegalidades": [
@@ -5691,6 +5751,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-33",
       "Artículo 33. Adopción excepcional de medidas cautelares"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "ilustrisima": [
@@ -8199,6 +8265,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-13",
       "Artículo 13. Protección contra los abusos contractuales"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-22",
+      "Artículo 22. Cláusulas contractuales."
     ]
   ],
   "ilicitamente": [
@@ -8501,6 +8573,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-7",
       "Artículo 7. Cooperación con la Administración General d"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-172",
+      "Artículo 172. Criterios para la graduación de las sanci"
     ]
   ],
   "ilustrada": [
@@ -9157,6 +9235,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title13",
       "art-123",
       "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidades de los titulares de docu"
     ]
   ],
   "ilmo": [
@@ -9471,6 +9555,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-31",
       "Artículo 31. Otorgamiento de licencias y documentación "
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "ilustres": [

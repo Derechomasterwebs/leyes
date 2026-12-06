@@ -11323,6 +11323,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-34",
+      "Artículo 34. Potestad sancionadora de los entes locales"
     ]
   ],
   "negarse": [
@@ -24783,6 +24789,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-102",
       "Artículo 102. Suscripción y transmisión."
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "negara": [
@@ -25043,6 +25055,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-64",
       "Artículo 64. Actas de inspección."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-165",
+      "Artículo 165. Actuación inspectora."
     ]
   ],
   "necesitados": [
@@ -25747,6 +25765,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de los procesos."
     ]
   ],
   "negocian": [
@@ -26393,6 +26417,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-65",
       "Artículo 65. Integridad de las competiciones deportivas"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-144",
+      "Artículo 144. Importe de las adquisiciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación en el ámbito de los servicios so"
     ]
   ],
   "neta": [
@@ -30345,6 +30381,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-74",
       "Artículo 74. Mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title10",
+      "art-131",
+      "Artículo 131. Competencias de la Comunidad Autónoma."
     ]
   ],
   "negase": [
@@ -32801,6 +32843,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-16",
       "Artículo 16. Concepto y clases."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-35",
+      "Artículo 35. Actuaciones específicas en materia de aten"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-98",
+      "Artículo 98. Derechos específicos y trato preferente de"
     ]
   ],
   "negar": [
@@ -33283,6 +33337,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-142",
       "Artículo 142. Otras infracciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -33635,6 +33695,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-139",
       "Artículo 139. Infracciones en materia de contratos con "
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-22",
+      "Artículo 22. Cláusulas contractuales."
     ]
   ],
   "neutralizacion": [
@@ -33775,6 +33841,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-72",
       "Artículo 72. Objetivo de la actuación administrativa en"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-179",
+      "Artículo 179. Medidas provisionales."
     ]
   ],
   "nes": [
@@ -34621,6 +34693,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-67",
       "Artículo 67. Lenguas oficiales y lenguas extranjeras."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-45",
+      "Artículo 45. Medidas en el ámbito de la educación unive"
     ]
   ],
   "negros": [
@@ -35353,6 +35431,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-41",
       "Artículo 41. Competencia en inspección y sancionadora."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-184",
+      "Artículo 184. Denuncias de los agentes de la autoridad."
     ]
   ],
   "negociada": [
@@ -35945,6 +36029,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-4",
       "Artículo 4. Igualdad de trato entre mujeres y hombres."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "neonatal": [
@@ -35995,6 +36085,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-16",
       "Artículo 16. Menores."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-13",
+      "Artículo 13. Prevención sociosanitaria de discapacidad."
     ]
   ],
   "neurodegenerativos": [
@@ -36989,6 +37091,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-23",
       "Artículo 23. Formación para los y las profesionales."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas menores y sus fami"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-14",
+      "Artículo 14. Red Integral de Atención Temprana."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-15",
+      "Artículo 15. Actuaciones del Sistema Sanitario Público "
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-16",
+      "Artículo 16. Actuaciones correspondientes a la Consejer"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-23",
+      "Artículo 23. Procedimiento de derivación a las Unidades"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-25",
+      "Artículo 25. Gestión del alta y finalización de la pres"
     ]
   ],
   "neos": [
@@ -37215,6 +37365,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-20",
       "Artículo 20. Evaluación previa del impacto en función d"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-174",
+      "Artículo 174. Indemnización por daños y perjuicios."
     ]
   ],
   "negandoles": [
@@ -37701,6 +37857,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-73",
       "Artículo 73. Inclusión de infraestructuras de soporte p"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-39",
+      "Artículo 39. Objetivos de la gobernanza de las tecnolog"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios reguladores de la información ge"
     ]
   ],
   "necesitado": [
@@ -38359,6 +38527,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nested": [
@@ -40473,6 +40647,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nefelometrica": [
@@ -41057,6 +41237,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-15",
+      "Artículo 15. Actuaciones del Sistema Sanitario Público "
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento para el acceso a la atención"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-23",
+      "Artículo 23. Procedimiento de derivación a las Unidades"
     ]
   ],
   "neu": [
@@ -41433,6 +41637,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ]
+  ],
+  "neuromadurativo": [
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "neovison": [
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-137",
+      "Artículo 137. Cría en cautividad de especies exóticas i"
+    ]
+  ],
+  "negarle": [
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios de la capacidad jurídica y capa"
     ]
   ]
 };

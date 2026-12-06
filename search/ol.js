@@ -1697,6 +1697,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title10",
       "art-116",
       "Artículo 116. Sanciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
     ]
   ],
   "olas": [

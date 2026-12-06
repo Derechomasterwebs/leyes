@@ -10197,6 +10197,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-12",
       "Artículo 12. Adquisición, custodia y conservación de me"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-67",
+      "Artículo 67. Infraestructuras de los archivos que integ"
     ]
   ],
   "huida": [
@@ -14243,6 +14249,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-29",
+      "Artículo 29. Gestión de otras poblaciones urbanas de an"
     ]
   ],
   "humanidades": [
@@ -15433,6 +15451,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-36",
       "Artículo 36. Sistema Universitario Vasco."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "humillen": [
@@ -15629,6 +15653,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-22",
       "Artículo 22. Asentamientos de carácter rural."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-8",
+      "Artículo 8. Criterios de distribución de la dotación mí"
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title4",
+      "art-14",
+      "Artículo 14. Informe preceptivo."
     ]
   ],
   "humedales": [
@@ -16117,6 +16153,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-107",
+      "Artículo 107. Áreas naturales protegidas o reconocidas "
     ]
   ],
   "huerfanos": [
@@ -16839,6 +16881,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-14",
       "Artículo 14. Deducción autonómica para familia numerosa"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title5",
+      "art-56",
+      "Artículo 56. Medidas para el acceso a la vivienda y res"
     ]
   ],
   "humanizacion": [
@@ -16943,6 +16991,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-31",
       "Artículo 31. Deberes de los profesionales."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-30",
+      "Artículo 30. Inclusión en las estrategias."
     ]
   ],
   "humanisticos": [
@@ -17651,6 +17705,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-37",
       "Artículo 37. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-93",
+      "Artículo 93. Zonas de especial protección para las aves"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-104",
+      "Artículo 104. Concepto."
     ]
   ],
   "huerfano": [
@@ -18237,6 +18303,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-61",
       "Artículo 61. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title5",
+      "art-56",
+      "Artículo 56. Medidas para el acceso a la vivienda y res"
     ]
   ],
   "huertos": [
@@ -20285,6 +20357,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-92",
       "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "hundimientos": [
@@ -20469,6 +20547,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-47",
       "Artículo 47. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "huertas": [
@@ -20651,6 +20741,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-14",
       "Artículo 14. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios del ECTIB."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title3",
+      "art-24",
+      "Artículo 24. Estructura del Registro."
     ]
   ],
   "hueco": [
@@ -21003,6 +21111,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-92",
       "Artículo 92. Cuotas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-9",
+      "Artículo 9. Identificación y registro de animales."
     ]
   ],
   "huron": [
@@ -21177,6 +21303,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7",
       "Artículo 7. Motivos de persecución."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de la condición de víctima de "
     ]
   ],
   "huracanes": [
@@ -22833,6 +22965,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "hunter": [
@@ -22951,6 +23089,20 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones sanitarias."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad."
+    ]
+  ],
+  "hurdes": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ]
 };

@@ -12263,6 +12263,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Servicios profesionales orientados a la cal"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-27",
+      "Artículo 27. Espectáculos con animales."
     ]
   ],
   "vayan": [
@@ -15253,6 +15259,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-64",
       "Artículo 64. Concurso de provisión de los puestos de tr"
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title3",
+      "art-19",
+      "Artículo 19. Asistencia de personas expertas al pleno."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-76",
+      "Artículo 76. Los centros especializados."
     ]
   ],
   "validaciones": [
@@ -15321,6 +15345,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-97",
       "Artículo 97. Intervención limitada."
+    ],
+    [
+      "BOE-A-2023-8795",
+      "title4",
+      "art-12",
+      "Artículo 12. Garantías para la utilización de la inteli"
     ]
   ],
   "vallas": [
@@ -16785,6 +16815,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-76",
       "Artículo 76. Estructuras para la innovación y mejora co"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad de la seguridad e higiene d"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de los servicios de ate"
     ]
   ],
   "validez": [
@@ -29445,6 +29487,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
     ]
   ],
   "vasco": [
@@ -32821,6 +32875,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-44",
       "Artículo 44. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-10",
+      "Artículo 10. Condiciones de uso de las tecnologías clou"
     ]
   ],
   "valorativas": [
@@ -32985,6 +33045,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-160",
       "Artículo 160. Reflejo contable y actualización de la va"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-154",
+      "Artículo 154. Adquisición."
     ]
   ],
   "valiendose": [
@@ -34461,6 +34527,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-25",
       "Artículo 25. Adaptación y revisión de los planes de pro"
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title3",
+      "art-16",
+      "Artículo 16. Renovación y cancelación de los títulos."
     ]
   ],
   "validas": [
@@ -37031,6 +37103,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-111",
       "Artículo 111. Procedimiento de promoción horizontal."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-112",
+      "Artículo 112. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Consejería."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title2",
+      "art-8",
+      "Artículo 8. Participación de las familias en atención t"
     ]
   ],
   "valorados": [
@@ -43741,6 +43831,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-83",
       "Artículo 83. Guarda temporal en casos de estancias temp"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-11",
+      "Artículo 11. Atención Temprana."
     ]
   ],
   "valorarlo": [
@@ -44643,6 +44739,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-99",
       "Artículo 99. Evaluación del desempeño y criterios para "
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-68",
+      "Artículo 68. Derechos y deberes de las personas acogedo"
     ]
   ],
   "vacacional": [
@@ -45217,6 +45319,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones y prohibiciones para las pers"
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-65",
+      "Artículo 65. Eliminación de los documentos."
     ]
   ],
   "variabilidad": [
@@ -46203,6 +46323,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-38",
       "Artículo 38. Base imponible."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-16",
+      "Artículo 16. Renovación de los títulos."
     ]
   ],
   "variara": [
@@ -49275,6 +49401,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "valle": [
@@ -49547,6 +49679,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-27",
       "Artículo 27. Valle de Cuelgamuros."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "vallado": [
@@ -50525,6 +50663,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-51",
       "Artículo 51. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-51",
+      "Artículo 51. Enajenación con el precio como único crite"
     ]
   ],
   "varian": [
@@ -50611,6 +50755,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-69",
       "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "valvulas": [
@@ -53179,6 +53329,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-18",
       "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-10",
+      "Artículo 10. Toma de conciencia."
     ]
   ],
   "valide": [
@@ -54379,6 +54535,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho a la promoción de la salud y la pr"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-13",
+      "Artículo 13. Prevención sociosanitaria de discapacidad."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas de salud pública."
     ]
   ],
   "varsovia": [
@@ -56617,6 +56785,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-122",
       "Artículo 122. Tributación de los socios en las operacio"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-56",
+      "Artículo 56. Asunción de la guarda."
     ]
   ],
   "varilla": [
@@ -59609,6 +59783,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
     ]
   ],
   "variada": [
@@ -60171,6 +60351,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-65",
       "Artículo 65. Derecho a la reparación."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title4",
+      "art-34",
+      "Artículo 34. Consejo Interinstitucional de Bienestar y "
     ]
   ],
   "valija": [
@@ -62455,6 +62641,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-23",
       "Artículo 23. Derechos de las personas titulares de la t"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-11",
+      "Artículo 11. Itinerarios."
     ]
   ],
   "valla": [
@@ -62555,6 +62747,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title25",
       "art-11-5",
       "Artículo 11. Normas complementarias para el mantenimien"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación, delimitación y extensión de l"
     ]
   ],
   "vado": [
@@ -63017,6 +63221,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
     ]
   ],
   "vacunado": [
@@ -63651,6 +63861,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento institucional."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-52",
+      "Artículo 52. Sensibilización."
     ]
   ],
   "valorase": [
@@ -65875,6 +66091,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-46",
       "Artículo 46. Carácter de la formación."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
     ]
   ],
   "valos": [
@@ -65907,6 +66135,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. De la formación para el empleo."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-4",
+      "Artículo 4. Calidad."
     ]
   ],
   "vacunos": [
@@ -65963,6 +66197,22 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-21",
       "Artículo 21. Cadena de valor de la construcción y edifi"
+    ]
+  ],
+  "valuengo": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "vague": [
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

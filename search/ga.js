@@ -21313,6 +21313,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Glosario."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-25",
+      "Artículo 25. Competencias del Consejo Rector de Augas d"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas específicas en materia de garantía"
     ]
   ],
   "ganaderia": [
@@ -26817,6 +26829,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-27",
       "Artículo 27. Información previa a la contratación de se"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title4",
+      "art-28",
+      "Artículo 28. Consejo de Atención Temprana."
     ]
   ],
   "garantes": [
@@ -28757,6 +28775,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-68",
       "Artículo 68. Ampliación del objeto de la Empresa Públic"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-34",
+      "Artículo 34. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-85",
+      "Artículo 85. Reserva de viviendas accesibles."
     ]
   ],
   "galvanicos": [
@@ -30127,6 +30157,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-222",
       "Artículo 222. Cuotas."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-83",
+      "Artículo 83. Accesibilidad en edificios de titularidad "
     ]
   ],
   "gaseosas": [
@@ -34263,6 +34299,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-68",
       "Artículo 68. Principios generales de la actividad admin"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "ganancia": [
@@ -35149,6 +35191,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Recogida de información y encuestas."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title8",
+      "art-71",
+      "Artículo 71. Recogida de información y encuestas."
     ]
   ],
   "gananciales": [
@@ -36381,6 +36429,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title4",
+      "art-42",
+      "Artículo 42. Proximidad a la ciudadanía."
     ]
   ],
   "gasolina": [
@@ -40071,6 +40125,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-44",
       "Artículo 44. Requisitos y tipología de los centros de a"
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las instalaciones."
     ]
   ],
   "gastar": [
@@ -41283,6 +41343,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-54",
       "Artículo 54. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-9",
+      "Artículo 9. Identificación y registro de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
     ]
   ],
   "gala": [
@@ -42507,6 +42603,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "garbanzo": [
@@ -42619,6 +42721,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "gaditana": [
@@ -42673,6 +42781,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Localización de los dispositivos de los usu"
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
     ]
   ],
   "garantizandosele": [
@@ -45023,6 +45137,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-49",
       "Artículo 49. Comisión Interdepartamental de Juventud de"
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
     ]
   ],
   "gazte": [
@@ -45445,6 +45565,38 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "gabriel": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "galan": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "gameto": [
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "gatera": [
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ]
 };

@@ -19529,6 +19529,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-128",
       "Artículo 128. Órganos de representación."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de emergencia ante situaciones de se"
     ]
   ],
   "maniobras": [
@@ -26435,6 +26441,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-95",
       "Artículo 95. Ayudas y subvenciones públicas."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-22",
+      "Artículo 22. Conferencias restaurativas."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-135",
+      "Artículo 135. Efectos de la inclusión de una especie o "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas encaminadas a garantizar la autono"
     ]
   ],
   "matricula": [
@@ -35157,6 +35181,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-34",
       "Artículo 34. Corresponsabilidad de las familias y agent"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones específicas en materia de educ"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "manejo": [
@@ -46383,6 +46425,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-47",
+      "Artículo 47. Actuaciones en I+D+i en el sector vitiviní"
     ]
   ],
   "manifestar": [
@@ -55605,6 +55653,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación y resolución de los contratos"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-44",
+      "Artículo 44. Plan de Intervención Familiar."
     ]
   ],
   "mantenga": [
@@ -62101,6 +62155,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-93",
       "Artículo 93. Definición, concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-16",
+      "Artículo 16. Funcionamiento."
     ]
   ],
   "mayoritariamente": [
@@ -72665,6 +72725,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
     ]
   ],
   "magistrados": [
@@ -73683,6 +73749,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. La edición institucional."
+    ],
+    [
+      "BOE-A-2023-7342",
+      "title2",
+      "art-10",
+      "Artículo 10. Principio de transparencia en los ingresos"
+    ],
+    [
+      "BOE-A-2023-7342",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de eficiencia, eficacia y econo"
     ]
   ],
   "madrid": [
@@ -74833,6 +74911,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-14",
       "Artículo 14. Sistemas personalizados de dosificación."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen jurídico de las obras e infraestru"
     ]
   ],
   "manifestado": [
@@ -76987,6 +77071,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Pérdida de la condición de perro de asisten"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-86",
+      "Artículo 86. Requisitos previos para la valoración técn"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-22",
+      "Artículo 22. Centros de adiestramiento de animales."
     ]
   ],
   "madres": [
@@ -80693,6 +80795,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-140",
       "Artículo 140. Características generales."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-82",
+      "Artículo 82. Los servicios juveniles de información y d"
     ]
   ],
   "manteniendose": [
@@ -83653,6 +83761,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-122",
       "Artículo 122. Integración de la perspectiva de género e"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-47",
+      "Artículo 47. No discriminación y adopción de ajustes y "
     ]
   ],
   "marginal": [
@@ -84971,6 +85085,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-38",
       "Artículo 38. Reconocimiento oficial y exclusividad. Fed"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-83",
+      "Artículo 83. Criterios de gradación."
     ]
   ],
   "materializado": [
@@ -100639,6 +100759,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-104",
       "Artículo 104. Cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-101",
+      "Artículo 101. Criterios generales de actuación en mater"
     ]
   ],
   "maltratadas": [
@@ -102385,6 +102511,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-73",
       "Artículo 73. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "marital": [
@@ -102997,6 +103129,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-44",
       "Artículo 44. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
     ]
   ],
   "materializar": [
@@ -103827,6 +103965,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Modalidades e instrumentos de la política d"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-58",
+      "Artículo 58. Potestades del personal inspector."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-72",
+      "Artículo 72. Formalización del acceso."
     ]
   ],
   "materialicen": [
@@ -104141,6 +104291,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-17",
       "Artículo 17. Potestad de investigación."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-14",
+      "Artículo 14. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-72",
+      "Artículo 72. Elementos de urbanización."
     ]
   ],
   "magistrado": [
@@ -106025,6 +106187,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-79",
       "Artículo 79. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "mandar": [
@@ -106277,6 +106445,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-5",
       "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-40",
+      "Artículo 40. Documentos de acompañamiento."
     ]
   ],
   "mantenidas": [
@@ -111303,6 +111477,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-132",
       "Artículo 132. Examen de la documentación."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-81",
+      "Artículo 81. Reserva de espacios."
     ]
   ],
   "mareografos": [
@@ -111429,6 +111615,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-16",
       "Artículo 16. Promoción de la igualdad efectiva en el de"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-28",
+      "Artículo 28. Aseos."
     ]
   ],
   "machismo": [
@@ -111473,6 +111665,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-43",
       "Artículo 43. Erradicación de prejuicios en los centros "
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios rectores del ejercicio profesio"
     ]
   ],
   "materializadas": [
@@ -111875,6 +112073,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-79",
       "Artículo 79. Definición de documento."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-87",
+      "Artículo 87. Condiciones de accesibilidad en el transpo"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-98",
+      "Artículo 98. Condiciones de accesibilidad en la Adminis"
     ]
   ],
   "macroprudencial": [
@@ -112775,6 +112985,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-18",
       "Artículo 18. Derecho de acceso de las personas usuarias"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "mayoracion": [
@@ -116541,6 +116757,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Conceptos."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-15",
+      "Artículo 15. Vigencia de los títulos."
     ]
   ],
   "marquesinas": [
@@ -122449,6 +122671,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "maestro": [
@@ -124977,6 +125205,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-41",
+      "Artículo 41. Registros de entradas y salidas."
     ]
   ],
   "manipular": [
@@ -125543,6 +125783,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "marquista": [
@@ -125581,6 +125845,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-97",
       "Artículo 97. Bienes identificados."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-62",
+      "Artículo 62. Toma de muestras."
     ]
   ],
   "marquistas": [
@@ -126663,6 +126933,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. La cohesión social y económica y la perspec"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-14",
+      "Artículo 14. Acceso al agua destinada al consumo humano"
     ]
   ],
   "manipuladora": [
@@ -127743,6 +128025,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-15",
       "Artículo 15. Mantenimiento preventivo de las instalacio"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los usuarios del"
     ]
   ],
   "matematico": [
@@ -128493,6 +128781,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. Reglamentación."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
     ]
   ],
   "maltrato": [
@@ -129469,6 +129769,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-29",
       "Artículo 29. Proceso y criterios de acceso a las plazas"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mantenerlos": [
@@ -130167,6 +130479,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidades de los titulares de docu"
     ]
   ],
   "manuscritos": [
@@ -131195,6 +131513,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-15",
       "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
     ]
   ],
   "manifestarse": [
@@ -132905,6 +133229,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-8",
+      "Artículo 8. El equipo de atención temprana: composición"
     ]
   ],
   "maestras": [
@@ -134465,6 +134795,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido de los contratos tipo."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
     ]
   ],
   "magnetica": [
@@ -134845,6 +135181,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento para la declaración de la Ad"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "manipuladas": [
@@ -135745,6 +136099,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-20",
       "Artículo 20. Registro turístico de plazas de alojamient"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "marroquineria": [
@@ -136079,6 +136439,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de actuación de las entidades de"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema de información geográfica de Aragón"
     ]
   ],
   "marea": [
@@ -136485,6 +136851,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-37",
       "Artículo 37. Cerramientos laterales de los caminos."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "malletas": [
@@ -137035,6 +137407,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mandibula": [
@@ -137055,6 +137433,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "maternal": [
@@ -138041,6 +138425,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación de la Ley 3/2003, de 13 de fe"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-49",
+      "Artículo 49. Actuaciones en materia de fomento vinícola"
     ]
   ],
   "maquinista": [
@@ -138273,6 +138663,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "marcacion": [
@@ -138551,6 +138947,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-81",
       "Artículo 81. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "marchamadores": [
@@ -138635,6 +139037,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-30",
+      "Artículo 30. Estructura."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-32",
+      "Artículo 32. Archivo Histórico de Mahón."
     ]
   ],
   "mamparos": [
@@ -139275,6 +139689,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-104",
       "Artículo 104. Tipos de medidas."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-69",
+      "Artículo 69. Tipos de medidas cautelares."
     ]
   ],
   "manufacturadas": [
@@ -139911,6 +140331,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-31",
       "Artículo 31. Definición del uso no sexista del lenguaje"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de los canales cortos de comercial"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes educativos."
     ]
   ],
   "manteniendolos": [
@@ -140623,6 +141055,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-19",
       "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas públicas en favor del modelo de a"
     ]
   ],
   "mantenedor": [
@@ -142287,6 +142725,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "macromoleculares": [
@@ -143773,6 +144217,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Institutos de investigación."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso y utilización de los bienes y servi"
     ]
   ],
   "matricularan": [
@@ -144113,6 +144569,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-62",
+      "Artículo 62. Toma de muestras."
     ]
   ],
   "manuscrito": [
@@ -144965,6 +145427,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "manifold": [
@@ -146269,6 +146737,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "maratones": [
@@ -147295,6 +147775,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-36",
       "Artículo 36. Educación universitaria e investigación."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación."
     ]
   ],
   "materializandose": [
@@ -148191,6 +148677,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-56",
       "Artículo 56. Sensibilización y prevención."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-35",
+      "Artículo 35. Garantía de los derechos de las personas j"
     ]
   ],
   "mantequilla": [
@@ -148371,6 +148863,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-23",
       "Artículo 23. Red de Recursos para víctimas de violencia"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
     ]
   ],
   "marchena": [
@@ -148401,6 +148899,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-108",
       "Artículo 108. Causas de caducidad."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-55",
+      "Artículo 55. Acceso en igualdad a la cultura."
     ]
   ],
   "mantuvo": [
@@ -149895,6 +150399,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-22",
       "Artículo 22. Finalidad."
+    ],
+    [
+      "BOE-A-2022-13476",
+      "title1",
+      "articulo-segundo-prorroga-de-medidas-tributarias",
+      "Artículo segundo. Prórroga de medidas tributarias."
     ]
   ],
   "manden": [
@@ -149909,6 +150419,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-22",
       "Artículo 22. Trámites especiales para la concesión de l"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-45",
+      "Artículo 45. Registro de embotelladores y envasadores d"
     ]
   ],
   "maltrate": [
@@ -150777,6 +151293,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-31",
       "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
     ]
   ],
   "mandare": [
@@ -150923,6 +151445,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-69",
       "Artículo 69. Consorcios y Convenios de reforestación y/"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-9",
+      "Artículo 9. Reposición de marras."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-17",
+      "Artículo 17. Variedades de vid."
     ]
   ],
   "maestres": [
@@ -151443,6 +151977,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades agrícolas, ganaderas, forestal"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-59",
+      "Artículo 59. Régimen de protección cautelar."
     ]
   ],
   "manchado": [
@@ -151819,6 +152359,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-21",
       "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "maderable": [
@@ -152667,6 +153219,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-24",
       "Artículo 24. Espacios educativos virtuales y nuevos ent"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-8",
+      "Artículo 8. El equipo de atención temprana: composición"
     ]
   ],
   "mandoles": [
@@ -154023,6 +154581,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-58",
       "Artículo 58. Finalidad del Depósito Legal."
+    ],
+    [
+      "BOE-A-2023-7342",
+      "title2",
+      "art-14",
+      "Artículo 14. Principio de estabilidad presupuestaria y "
     ]
   ],
   "masculinizadas": [
@@ -155309,6 +155873,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-35",
       "Artículo 35. Comité de ética."
+    ],
+    [
+      "BOE-A-2023-7338",
+      "title3",
+      "art-11",
+      "Artículo 11. Promoción de la unidad de mercado."
     ]
   ],
   "machacar": [
@@ -155621,6 +156191,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-56",
       "Artículo 56. Sensibilización y prevención."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo y ámbito de las medidas de prevenc"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-20",
+      "Artículo 20. Campañas de sensibilización."
     ]
   ],
   "maltratador": [
@@ -155781,6 +156363,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-12",
       "Artículo 12. Currículos educativos y materiales."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo y ámbito de las medidas de prevenc"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-12",
+      "Artículo 12. Currículos educativos."
     ]
   ],
   "matorralizacion": [
@@ -156109,6 +156703,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-81",
       "Artículo 81. Programas."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "mandados": [
@@ -156157,6 +156757,54 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-17",
       "Artículo 17. Medidas en el ámbito de la vivienda."
+    ]
+  ],
+  "magasca": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "machal": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "macromagnitudes": [
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "madurativos": [
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "macrocaracteres": [
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ]
+  ],
+  "marginada": [
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-22",
+      "Artículo 22. Accesibilidad en centros educativos, de fo"
     ]
   ]
 };

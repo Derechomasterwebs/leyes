@@ -193,6 +193,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-27",
+      "Artículo 27. Espectáculos con animales."
     ]
   ],
   "ferroviarias": [
@@ -4223,6 +4229,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-50",
       "Artículo 50. Medio ambiente, ordenación del territorio,"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fermentacion": [
@@ -4585,6 +4603,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title4",
+      "art-26",
+      "Artículo 26. Autorización excepcional. Supervisión de p"
     ]
   ],
   "febrero": [
@@ -8509,6 +8533,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-16",
+      "Artículo 16. Otros requisitos."
     ]
   ],
   "federacion": [
@@ -16845,6 +16875,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-30",
+      "Artículo 30. Inclusión en las estrategias."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-49",
+      "Artículo 49. Detección y atención en materia de mutilac"
     ]
   ],
   "fedatario": [
@@ -20473,6 +20533,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-16",
       "Artículo 16. Promoción de la igualdad efectiva en el de"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-28",
+      "Artículo 28. Aseos."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "federativa": [
@@ -20997,6 +21069,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-45",
       "Artículo 45. Publicidad de las normas federativas."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-16",
+      "Artículo 16. Otros requisitos."
     ]
   ],
   "federativos": [
@@ -21347,6 +21425,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title15",
       "art-155",
       "Artículo 155. Competencias."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-16",
+      "Artículo 16. Otros requisitos."
     ]
   ],
   "federada": [
@@ -22787,6 +22871,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de los canales cortos de comercial"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes educativos."
     ]
   ],
   "fehacientes": [
@@ -23047,6 +23143,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-67",
       "Artículo 67. Escritura pública e inscripción registral "
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-53",
+      "Artículo 53. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-184",
+      "Artículo 184. Denuncias de los agentes de la autoridad."
     ]
   ],
   "festivo": [
@@ -27651,6 +27759,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-26",
       "Artículo 26. Cadena de valor del agua."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas públicas en favor del modelo de a"
     ]
   ],
   "ferreteria": [
@@ -28867,6 +28981,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "felinas": [
@@ -28953,6 +29085,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-28",
       "Artículo 28. Control de poblaciones de animales en zona"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones de las asociaciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "feriados": [
@@ -30811,6 +30961,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "federico": [
@@ -31525,6 +31681,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en igualdad del personal del sec"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ferreos": [
@@ -32731,6 +32893,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ]
+  ],
+  "fenavin": [
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-49",
+      "Artículo 49. Actuaciones en materia de fomento vinícola"
     ]
   ]
 };

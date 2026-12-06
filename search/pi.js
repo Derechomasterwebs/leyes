@@ -4091,6 +4091,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas provisionales o cautelares."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-121",
+      "Artículo 121. Liquidación de concesiones y autorizacion"
     ]
   ],
   "piden": [
@@ -5255,6 +5261,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-61",
       "Artículo 61. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-42",
+      "Artículo 42. Red de Recursos."
     ]
   ],
   "pignoraticios": [
@@ -6251,6 +6263,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-50",
       "Artículo 50. Personal funcionario en prácticas."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de familia monopare"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-14",
+      "Artículo 14. Privatización de entidades públicas."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-24",
+      "Artículo 24. Nombramiento y cese."
     ]
   ],
   "pignoracion": [
@@ -6553,6 +6583,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "pinacotecas": [
@@ -8581,6 +8617,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-65",
       "Artículo 65. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-18",
+      "Artículo 18. Presupuesto."
     ]
   ],
   "pidieren": [
@@ -9577,6 +9619,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-83",
       "Artículo 83. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-55",
+      "Artículo 55. Usos prohibidos."
     ]
   ],
   "piedra": [
@@ -10563,6 +10611,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de carácter específico a adoptar p"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-31",
+      "Artículo 31. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-83",
+      "Artículo 83. Accesibilidad en edificios de titularidad "
     ]
   ],
   "pivat": [
@@ -13193,6 +13259,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-22",
       "Artículo 22. Cadena de valor del equipamiento eléctrico"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "pidan": [
@@ -13857,6 +13929,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-38",
       "Artículo 38. Determinación de los municipios turísticos"
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title2",
+      "art-9",
+      "Artículo 9. Inicio y ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-60",
+      "Artículo 60. Preguntas, mociones e interpelaciones."
     ]
   ],
   "pidiera": [
@@ -15035,6 +15119,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-118",
       "Artículo 118. Normas reguladoras."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "pipa": [
@@ -15233,6 +15323,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la información."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-11",
+      "Artículo 11. Itinerarios."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-16",
+      "Artículo 16. Señales y elementos verticales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-19",
+      "Artículo 19. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-75",
+      "Artículo 75. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-84",
+      "Artículo 84. Información, señalización y seguridad."
     ]
   ],
   "pictograma": [
@@ -20171,6 +20297,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-17",
       "Artículo 17. Ejercicio del derecho de acceso en los med"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "piezometrica": [
@@ -21591,6 +21723,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-22",
       "Artículo 22. Traslados."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de consejero."
     ]
   ],
   "piadosas": [
@@ -22471,6 +22609,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-28",
       "Artículo 28. Obligaciones de espectadores y asistentes."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "pilotaje": [
@@ -22633,6 +22777,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo de los órganos de psicología."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "pilot": [
@@ -22929,6 +23079,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "pigmentacion": [
@@ -23229,6 +23391,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "pinsapares": [
@@ -24243,6 +24411,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
     ]
   ],
   "pichon": [

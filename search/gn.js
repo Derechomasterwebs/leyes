@@ -407,6 +407,18 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title4",
       "art-30",
       "Artículo 30. Parámetros de clasificación de los vehícul"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Geodesia Activa de Aragón (ARAGEA)."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión y mantenimiento."
     ]
   ]
 };

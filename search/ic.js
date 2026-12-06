@@ -2089,6 +2089,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "icjce": [
@@ -2929,6 +2935,118 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-78",
       "Artículo 78. Reparación del daño causado e indemnizació"
+    ]
+  ],
+  "icap": [
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines Generales."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-4",
+      "Artículo 4. Adscripción y sede."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión compartida de servicios comunes."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen Patrimonial y financiación."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen presupuestario, de contabilidad y d"
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title3",
+      "art-8",
+      "Artículo 8. Personal."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title3",
+      "art-9",
+      "Artículo 9. Docencia."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title3",
+      "art-10",
+      "Artículo 10. Contratación."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title4",
+      "art-11",
+      "Artículo 11. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title4",
+      "art-12",
+      "Artículo 12. Revisión de oficio de actos y disposicione"
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title4",
+      "art-13",
+      "Artículo 13. Órganos competentes para resolver los proc"
+    ]
+  ],
+  "icearagon": [
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-9",
+      "Artículo 9. Instrumentos del Sistema Cartográfico de Ar"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-25",
+      "Artículo 25. Creación, gestión, mantenimiento y alcance"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-31",
+      "Artículo 31. Composición del Sistema de Indicadores Ter"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title4",
+      "art-36",
+      "Artículo 36. Deberes relativos a la producción de infor"
     ]
   ]
 };

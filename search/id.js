@@ -14395,6 +14395,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-56",
+      "Artículo 56. Personal inspector. Consideración de autor"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
     ]
   ],
   "ideas": [
@@ -14979,6 +14991,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-21",
       "Artículo 21. Programas de prevención del suicidio."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-25",
+      "Artículo 25. Resultados de los procesos del Servicio de"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-17",
+      "Artículo 17. Reconocimiento social de las entidades de "
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-10",
+      "Artículo 10. Coeducación."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "identificarse": [
@@ -19351,6 +19387,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-14",
       "Artículo 14. Derechos."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-24",
+      "Artículo 24. Servicios de atención a la clientela."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
     ]
   ],
   "idoneo": [
@@ -22023,6 +22077,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-34",
       "Artículo 34. Adquisición de productos textiles."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-89",
+      "Artículo 89. Revocación de la declaración de la idoneid"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title9",
+      "art-127",
+      "Artículo 127. Registro de Adopciones de Castilla-La Man"
     ]
   ],
   "identifique": [
@@ -24587,6 +24653,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-56",
       "Artículo 56. Sensibilización y prevención."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo y ámbito de las medidas de prevenc"
     ]
   ],
   "identidades": [
@@ -24901,6 +24973,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-39",
+      "Artículo 39. Objetivos de la gobernanza de las tecnolog"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-27",
+      "Artículo 27. Educación y formación."
     ]
   ],
   "identificadores": [
@@ -25949,6 +26033,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-97",
       "Artículo 97. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-9",
+      "Artículo 9. Inscripción en el registro de los canales c"
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "identificables": [
@@ -28653,6 +28749,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-69",
       "Artículo 69. Estatutos."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "identificandose": [
@@ -29541,6 +29649,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title15",
       "art-162",
       "Artículo 162. Promoción de la mediación."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-38",
+      "Artículo 38. Marco de la gobernanza de las tecnologías "
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines Generales."
     ]
   ],
   "ideales": [
@@ -30373,6 +30493,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-18",
       "Artículo 18. Modificación de la Ley 26/2010."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "idi": [
@@ -30565,6 +30691,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "ideologia": [
@@ -31119,6 +31251,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas menores y sus fami"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
     ]
   ],
   "identificarlas": [
@@ -31353,6 +31503,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-30",
       "Artículo 30. Reconstrucción de caseríos y su autorizaci"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-70",
+      "Artículo 70. Información relativa a los instrumentos ar"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
     ]
   ],
   "ideacion": [
@@ -32083,6 +32245,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-34",
       "Artículo 34. Fomento del asociacionismo juvenil."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "idiosincrasia": [
@@ -32307,6 +32475,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-126",
       "Artículo 126. Aprovechamiento urbanístico."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-43",
+      "Artículo 43. Graduación de las sanciones."
     ]
   ],
   "ideado": [
@@ -32413,6 +32587,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-48",
       "Artículo 48. Educación plurilingüe."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-9",
+      "Artículo 9. Marco legal específico de la Protección Tem"
     ]
   ],
   "identitarias": [

@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["nt"] = {
       "art-21-11",
       "Artículo 21. Sistema Júcar."
     ]
+  ],
+  "nti": [
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-51",
+      "Artículo 51. Metadatos de los documentos electrónicos."
+    ]
   ]
 };

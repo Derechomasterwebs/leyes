@@ -135,6 +135,24 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title2",
       "art-84",
       "Artículo 84. Evaluación de los planes, programas y proy"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación, delimitación y extensión de l"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-90",
+      "Artículo 90. Espacios protegidos de la Red Natura 2000."
     ]
   ],
   "zec": [
@@ -299,6 +317,18 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title5",
       "art-36",
       "Artículo 36. Zonas especiales de conservación."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación, delimitación y extensión de l"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-90",
+      "Artículo 90. Espacios protegidos de la Red Natura 2000."
     ]
   ],
   "zee": [

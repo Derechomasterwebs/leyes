@@ -7165,6 +7165,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-34",
       "Artículo 34. Adquisición de productos textiles."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title8",
+      "art-159",
+      "Artículo 159. Alcance de la reparación."
     ]
   ],
   "dato": [
@@ -11573,6 +11579,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-18",
       "Artículo 18. Non bis in idem."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title8",
+      "art-30",
+      "Artículo 30. Divulgación de la información relativa a l"
     ]
   ],
   "dada": [
@@ -15759,6 +15771,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-57",
       "Artículo 57. Funciones del consejo de administración."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-45",
+      "Artículo 45. Formación del personal de atención al públ"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-35",
+      "Artículo 35. Secretarios técnicos."
     ]
   ],
   "dacion": [
@@ -17095,6 +17131,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-145",
       "Artículo 145. De los derechos y las obligaciones de las"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "danando": [
@@ -18831,6 +18879,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title9",
+      "art-158",
+      "Artículo 158. Custodia del territorio."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-173",
+      "Artículo 173. Obligación de restaurar el medio natural "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-43",
+      "Artículo 43. Graduación de las sanciones."
     ]
   ],
   "damasquinados": [
@@ -19627,6 +19693,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-112",
       "Artículo 112. Acceso abierto a bases de datos."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-29",
+      "Artículo 29. Registro electrónico de proveedores de la "
     ]
   ],
   "daten": [
@@ -20131,6 +20203,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4. Sistema de Referencia Altimétrico."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Geodesia Activa de Aragón (ARAGEA)."
     ]
   ],
   "davpvmr": [
@@ -21881,6 +21965,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-56",
       "Artículo 56. Sensibilización y prevención."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios de funcionamiento del Servicio d"
     ]
   ],
   "dasometricas": [
@@ -22039,6 +22129,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-72",
       "Artículo 72. Obligación de realizar ajustes razonables "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-66",
+      "Artículo 66. Gestión de la accesibilidad universal y de"
     ]
   ],
   "dadoras": [

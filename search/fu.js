@@ -33521,6 +33521,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-17",
       "Artículo 17. Planes de protección civil."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title4",
+      "art-41",
+      "Artículo 41. Presencia en internet del sector público a"
     ]
   ],
   "funcionar": [
@@ -34369,6 +34375,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-82",
+      "Artículo 82. Los servicios juveniles de información y d"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-89",
+      "Artículo 89. Entidades prestadoras de servicios a la ju"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title6",
+      "art-93",
+      "Artículo 93. Definición."
     ]
   ],
   "fumando": [
@@ -35265,6 +35289,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fuero": [
@@ -37823,6 +37853,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-17",
+      "Artículo 17. Tasaciones."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title7",
+      "art-74",
+      "Artículo 74. Potestad reglamentaria y principios genera"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-97",
+      "Artículo 97. Decretos de traspasos."
     ]
   ],
   "funciona": [
@@ -38113,6 +38161,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-23",
       "Artículo 23. Funcionamiento."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones del pleno."
     ]
   ],
   "fundacional": [
@@ -41153,6 +41207,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-38",
       "Artículo 38. Medidas específicas para el ámbito deporti"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-48",
+      "Artículo 48. Detección y valoración del desamparo."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-175",
+      "Artículo 175. Principios de la potestad sancionadora y "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-8",
+      "Artículo 8. Mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-44",
+      "Artículo 44. Estadísticas y estudios de la comunidad au"
     ]
   ],
   "funde": [
@@ -42905,6 +42983,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-132",
       "Artículo 132. Temeridad o mala fe en la interposición d"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-37",
+      "Artículo 37. Derecho a la información."
     ]
   ],
   "fundacionales": [
@@ -45885,6 +45969,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-71",
       "Artículo 71. Procedimiento de elaboración de los proyec"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley de actuación "
     ]
   ],
   "funerales": [
@@ -48719,6 +48809,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-67",
       "Artículo 67. Composición."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-51",
+      "Artículo 51. El Plan Individualizado de Protección."
     ]
   ],
   "fundamentarlo": [
@@ -53923,6 +54019,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-137",
       "Artículo 137. Modalidades especiales de intercooperació"
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "funcionariado": [
@@ -54135,6 +54237,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-63",
       "Artículo 63. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title4",
+      "art-26",
+      "Artículo 26. Personal inspector."
     ]
   ],
   "fundo": [
@@ -55821,6 +55929,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-42",
       "Artículo 42. Solicitud de declaración de interés social"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-113",
+      "Artículo 113. Carácter regional de los recursos para la"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-137",
+      "Artículo 137. Cría en cautividad de especies exóticas i"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-19",
+      "Artículo 19. Selección."
     ]
   ],
   "funerarios": [
@@ -57233,6 +57365,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen patrimonial."
     ]
   ],
   "fumadoras": [
@@ -58553,6 +58691,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-60",
       "Artículo 60. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-23",
+      "Artículo 23. Centros para el alojamiento temporal de an"
     ]
   ],
   "fuerte": [
@@ -61467,6 +61611,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-176",
       "Artículo 176. Situación de riesgo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-38",
+      "Artículo 38. Concepto de situación de riesgo."
     ]
   ],
   "fundacio": [

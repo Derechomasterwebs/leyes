@@ -3103,6 +3103,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-81",
       "Artículo 81. Transparencia."
+    ],
+    [
+      "BOE-A-2023-7342",
+      "title1",
+      "art-3",
+      "Artículo 3. Autonomía financiera."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "velar": [
@@ -20775,6 +20787,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos y obligaciones de los consumidores"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los usuarios del"
     ]
   ],
   "veracidad": [
@@ -22429,6 +22447,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-65",
       "Artículo 65. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-21",
+      "Artículo 21. Obras e infraestructuras hidráulicas promo"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title2",
+      "art-8",
+      "Artículo 8. Pérdida de la condición de entidad de econo"
     ]
   ],
   "velaran": [
@@ -30979,6 +31009,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-22",
       "Artículo 22. Características básicas de las viviendas."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-13",
+      "Artículo 13. Aparcamientos."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-24",
+      "Artículo 24. Reserva de plazas de aparcamiento."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarjetas de estacionamiento."
     ]
   ],
   "veintidos": [
@@ -37619,6 +37673,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-158",
       "Artículo 158. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title5",
+      "art-35",
+      "Artículo 35. Registro General de Identificación de Anim"
     ]
   ],
   "veintisiete": [
@@ -46257,6 +46323,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-53",
       "Artículo 53. Acuerdos voluntarios de carácter social en"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los usuarios del"
     ]
   ],
   "vendedor": [
@@ -48663,6 +48735,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-91",
       "Artículo 91. Mesas de contratación. Concepto y funcione"
+    ],
+    [
+      "BOE-A-2023-7338",
+      "title3",
+      "art-11",
+      "Artículo 11. Promoción de la unidad de mercado."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "vencimientos": [
@@ -50427,6 +50511,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-66",
       "Artículo 66. Participación de clubes y agrupaciones en "
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-56",
+      "Artículo 56. Competencia."
     ]
   ],
   "versen": [
@@ -51173,6 +51263,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-19",
       "Artículo 19. La edición institucional."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title3",
+      "art-29",
+      "Artículo 29. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title2",
+      "art-7",
+      "Artículo 7. Organización de las entidades de economía s"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title8",
+      "art-70",
+      "Artículo 70. Investigación."
     ]
   ],
   "vendedores": [
@@ -52185,6 +52293,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-86",
       "Artículo 86. Desarrollo de la subasta electrónica."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-26",
+      "Artículo 26. Inmuebles."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-38",
+      "Artículo 38. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-50",
+      "Artículo 50. Formas de adjudicación."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-51",
+      "Artículo 51. Enajenación con el precio como único crite"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-53",
+      "Artículo 53. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-133",
+      "Artículo 133. Procedimiento."
     ]
   ],
   "venga": [
@@ -55577,6 +55721,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-98",
       "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
     ]
   ],
   "vencida": [
@@ -59305,6 +59455,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-63",
       "Artículo 63. Aguas regeneradas."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-43",
+      "Artículo 43. Símbolo de accesibilidad para la movilidad"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-30",
+      "Artículo 30. Solicitudes de protección: procedimiento p"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "ventajosas": [
@@ -62327,6 +62495,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-58",
       "Artículo 58. Liquidación de autorizaciones y concesione"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-121",
+      "Artículo 121. Liquidación de concesiones y autorizacion"
     ]
   ],
   "venderlos": [
@@ -62473,6 +62647,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-44",
       "Artículo 44. Tipo de gravamen reducido para la adquisic"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento."
     ]
   ],
   "vegetales": [
@@ -64989,6 +65169,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-47",
       "Artículo 47. Información sobre precios."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad de la seguridad e higiene d"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-26",
+      "Artículo 26. Refugios de animales."
     ]
   ],
   "veterinario": [
@@ -67287,6 +67491,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-19",
       "Artículo 19. La Universidad de Extremadura."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
     ]
   ],
   "versan": [
@@ -67991,6 +68201,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-35",
       "Artículo 35. Estándares urbanísticos."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "vecinas": [
@@ -68263,6 +68479,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-20",
       "Artículo 20. Asamblea general."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto y definición de espacio natural p"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-65",
+      "Artículo 65. Declaración de parque."
     ]
   ],
   "vertederos": [
@@ -69111,6 +69339,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-32",
       "Artículo 32. Economía circular."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title3",
+      "art-20",
+      "Artículo 20. Tramitación de los proyectos de clausura t"
     ]
   ],
   "veintinueve": [
@@ -71741,6 +71975,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-190",
       "Artículo 190. Incumplimiento del deber de edificar."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-60",
+      "Artículo 60. Preguntas, mociones e interpelaciones."
     ]
   ],
   "versado": [
@@ -76133,6 +76373,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-21",
       "Artículo 21. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title2",
+      "art-7",
+      "Artículo 7. Organización de las entidades de economía s"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-52",
+      "Artículo 52. Vertebración del sector."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-55",
+      "Artículo 55. Fomento del asociacionismo juvenil."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-59",
+      "Artículo 59. Finalidades y funciones."
     ]
   ],
   "velando": [
@@ -77615,6 +77885,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-39",
       "Artículo 39. Acceso a los cuerpos y escalas de personal"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-73",
+      "Artículo 73. Tipología de recursos de acogimiento resid"
     ]
   ],
   "veraces": [
@@ -78683,6 +78959,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-54",
       "Artículo 54. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-49",
+      "Artículo 49. Trámites previos."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-55",
+      "Artículo 55. Inmuebles litigiosos."
     ]
   ],
   "vegetacion": [
@@ -79863,6 +80151,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-11",
       "Artículo 11. Derechos y deberes de las personas destina"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-55",
+      "Artículo 55. Usos prohibidos."
     ]
   ],
   "vestirse": [
@@ -81941,6 +82235,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "verazmente": [
@@ -85159,6 +85459,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-53",
       "Artículo 53. Acuerdos voluntarios de carácter social en"
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title3",
+      "art-20",
+      "Artículo 20. Tramitación de los proyectos de clausura t"
     ]
   ],
   "veterinaria": [
@@ -86403,6 +86709,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-18",
+      "Artículo 18. Portainjertos."
     ]
   ],
   "vegetativos": [
@@ -86653,6 +86965,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación de la política."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-50",
+      "Artículo 50. Accesibilidad a la Administración de Justi"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la ley."
     ]
   ],
   "verificadas": [
@@ -87285,6 +87609,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-41",
       "Artículo 41. Recursos materiales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-16",
+      "Artículo 16. Señales y elementos verticales."
     ]
   ],
   "venideras": [
@@ -87323,6 +87653,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-4",
+      "Artículo 4. Deberes de conservación."
     ]
   ],
   "veterindustria": [
@@ -89015,6 +89357,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-7",
       "Artículo 7. Difusión en acceso abierto y cláusulas de c"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad de la seguridad e higiene d"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-7",
+      "Artículo 7. Fomento de los canales cortos de comerciali"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-9",
+      "Artículo 9. Inscripción en el registro de los canales c"
     ]
   ],
   "vetar": [
@@ -89401,6 +89761,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-12",
       "Artículo 12. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-16",
+      "Artículo 16. Promoción de la desinstitucionalización y "
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-42",
+      "Artículo 42. Planificación de ámbito insular y local."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-71",
+      "Artículo 71. Naturaleza de los consejos de la juventud "
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-26",
+      "Artículo 26. Financiación pública."
     ]
   ],
   "vertidas": [
@@ -91373,6 +91757,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-82",
       "Artículo 82. Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-14",
+      "Artículo 14. Implantación de estructuras de red fog com"
     ]
   ],
   "vease": [
@@ -92727,6 +93117,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "velez": [
@@ -92803,6 +93199,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-210",
       "Artículo 210."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen jurídico de las obras e infraestru"
     ]
   ],
   "verjas": [
@@ -93291,6 +93693,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title12",
       "art-48",
       "Artículo 48. Agravación de la calificación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "vector": [
@@ -94129,6 +94543,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad y medios de comunicación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas en el ámbito de los medios de comu"
     ]
   ],
   "vendedoras": [
@@ -94325,6 +94745,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos vinculados a actividades comerci"
     ]
   ],
   "vestira": [
@@ -94523,6 +94949,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-26",
       "Artículo 26. Las organizaciones no gubernamentales para"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-92",
+      "Artículo 92. Funciones de representación."
     ]
   ],
   "vestigio": [
@@ -94717,6 +95149,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas en el ámbito de la publicidad."
     ]
   ],
   "vertebrar": [
@@ -94773,6 +95211,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la ley."
     ]
   ],
   "vecina": [
@@ -95313,6 +95757,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-106",
       "Artículo 106. Declaración."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "verdaderamente": [
@@ -97111,6 +97561,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-80",
       "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "venturimetricos": [
@@ -97229,6 +97685,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-123",
       "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-168",
+      "Artículo 168. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "vein": [
@@ -99399,6 +99873,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-113",
       "Artículo 113. Entregas voluntarias para la adopción."
+    ]
+  ],
+  "vendor": [
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
     ]
   ]
 };

@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title3",
       "art-19",
       "Artículo 19. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarjetas de estacionamiento."
     ]
   ],
   "ojiva": [

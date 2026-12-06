@@ -303,6 +303,12 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "title3",
       "art-17",
       "Artículo 17. Gestión y plazos."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-37",
+      "Artículo 37. Reconocimiento de los órganos de gestión."
     ]
   ],
   "aox": [

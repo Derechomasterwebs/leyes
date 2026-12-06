@@ -480,5 +480,13 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "art-22",
       "Artículo 22. Deberes respecto a la aplicación de tratam"
     ]
+  ],
+  "cdiat": [
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

@@ -420,5 +420,13 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "art-19",
       "Artículo 19. Información sobre la gestión de subvencion"
     ]
+  ],
+  "bdbrioja": [
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-154",
+      "Artículo 154. Información."
+    ]
   ]
 };

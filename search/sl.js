@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["sl"] = {
       "title4",
       "art-13",
       "Artículo 13. Estructura de los ciclos de grado superior"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
     ]
   ],
   "sll": [

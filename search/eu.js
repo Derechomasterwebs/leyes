@@ -5037,6 +5037,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-18",
       "Artículo 18. Sacrificio y eutanasia de los animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-17",
+      "Artículo 17. Eutanasia de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones de las asociaciones."
     ]
   ],
   "euro": [
@@ -7603,6 +7621,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-55",
       "Artículo 55. Selección del profesorado contratado."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-14",
+      "Artículo 14. Finalidades de la fundación Institución pa"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-16",
+      "Artículo 16. Personal investigador y de apoyo a la inve"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-19",
+      "Artículo 19. Selección."
     ]
   ],
   "euda": [
@@ -9621,6 +9657,48 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-28",
       "Artículo 28. Actividades culturales."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos lingüísticos y normalización del e"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-12",
+      "Artículo 12. Colegiación y Registro de Profesionales de"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title3",
+      "art-18",
+      "Artículo 18. Ejercicio profesional a través de platafor"
     ]
   ],
   "euskaltzaindia": [
@@ -10387,6 +10465,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos lingüísticos y normalización del e"
     ]
   ],
   "euskaldun": [
@@ -10509,6 +10593,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-71",
       "Artículo 71. Formación para mejorar la capacitación lin"
+    ]
+  ],
+  "eupl": [
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
     ]
   ]
 };

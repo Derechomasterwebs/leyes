@@ -23259,6 +23259,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-86",
       "Artículo 86. Transversalidad."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-48",
+      "Artículo 48. Acceso a servicios de empleo."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley de actuación "
     ]
   ],
   "ordenadora": [
@@ -27833,6 +27845,66 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones de educación y formación para l"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-96",
+      "Artículo 96. Principios orientadores."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-19",
+      "Artículo 19. Equipos Provinciales de Atención Temprana."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title4",
+      "art-30",
+      "Artículo 30. Sistema de Información de Atención Tempran"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-67",
+      "Artículo 67. Contenido de los PORN."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-131",
+      "Artículo 131. Reintroducción de especies extinguidas."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de las entidades de"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title2",
+      "art-5",
+      "Artículo 5. Entidades de la economía social de Aragón."
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades de la economía social de la Comun"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title2",
+      "art-8",
+      "Artículo 8. Pérdida de la condición de entidad de econo"
     ]
   ],
   "ordenara": [
@@ -29601,6 +29673,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-65",
       "Artículo 65. Integridad de las competiciones deportivas"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "organizativas": [
@@ -32007,6 +32085,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-58",
       "Artículo 58. Derechos de las personas con licencia fede"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-12",
+      "Artículo 12. Transparencia en el ciclo urbano del agua."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-17",
+      "Artículo 17. La Dirección Ejecutiva."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title3",
+      "art-21",
+      "Artículo 21. Organización."
     ]
   ],
   "organizarse": [
@@ -32513,6 +32609,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-26",
       "Artículo 26. Servicios de guardia de las oficinas de fa"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "organizan": [
@@ -33169,6 +33271,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-14",
       "Artículo 14. Agrupaciones empresariales innovadoras y o"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ordenando": [
@@ -33963,6 +34071,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-23",
       "Artículo 23. Suspensión y finalización del procedimient"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-77",
+      "Artículo 77. Caducidad del procedimiento."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para la declaración de adecu"
     ]
   ],
   "ordenado": [
@@ -38359,6 +38479,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-102",
       "Artículo 102. Planificación."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-75",
+      "Artículo 75. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-23",
+      "Artículo 23. Principios generales."
     ]
   ],
   "originado": [
@@ -42909,6 +43041,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-44",
       "Artículo 44. Traslados forzosos."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-19",
+      "Artículo 19. Cierre de la situación de riesgo sanitario"
     ]
   ],
   "organiza": [
@@ -52859,6 +52997,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-29",
       "Artículo 29. El Plan de Salud de Euskadi."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "oralmente": [
@@ -60907,6 +61051,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación y contenido."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title2",
+      "art-8",
+      "Artículo 8. Disposición común: principio de la «cadena "
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-42",
+      "Artículo 42. Sociedad de la información y de las teleco"
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
     ]
   ],
   "ordenandose": [
@@ -61423,6 +61585,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-161",
       "Artículo 161. Descalificación de la cooperativa."
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligación de declaración e ingreso y oblig"
     ]
   ],
   "originariamente": [
@@ -62551,6 +62719,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos vinculados a actividades comerci"
     ]
   ],
   "origine": [
@@ -63983,6 +64157,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14-sexies",
       "Artículo 14 sexies. Deducción por gastos de transporte "
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "ortopedias": [
@@ -67217,6 +67403,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-107",
       "Artículo 107. Transformación de una sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "originadas": [
@@ -69711,6 +69903,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-36",
       "Artículo 36. Sostenibilidad y protección del medio ambi"
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "ordinal": [
@@ -71785,6 +71983,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-60",
       "Artículo 60. Naturaleza y efectos de la licencia de act"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-60",
+      "Artículo 60. Salida de documentos."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-27",
+      "Artículo 27. Espectáculos con animales."
     ]
   ],
   "organizada": [
@@ -73545,6 +73755,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-148",
       "Artículo 148. Derechos de las personas consumidoras o u"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-60",
+      "Artículo 60. Preguntas, mociones e interpelaciones."
     ]
   ],
   "originaron": [
@@ -74296,6 +74512,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2024-25455",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8480",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -76463,6 +76685,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-47",
       "Artículo 47. Turismo en el medio rural."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias de los ayuntamientos."
     ]
   ],
   "originando": [
@@ -78091,6 +78319,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Acuerdos marco."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-107",
+      "Artículo 107. Áreas naturales protegidas o reconocidas "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-149",
+      "Artículo 149. Plan de Acción de Educación Ambiental par"
     ]
   ],
   "ornamentales": [
@@ -78519,6 +78759,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-30",
       "Artículo 30. Exenciones."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de carácter específico a adoptar p"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas a adoptar por la Administración hi"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-25",
+      "Artículo 25. Competencias del Consejo Rector de Augas d"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-137",
+      "Artículo 137. Cría en cautividad de especies exóticas i"
     ]
   ],
   "orientarse": [
@@ -78815,6 +79085,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-29",
       "Artículo 29. Eficiencia energética de las edificaciones"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-15",
+      "Artículo 15. Autorizaciones y órgano sustantivo en mate"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-20",
+      "Artículo 20. Gobernanza y gestión del agua de riego a n"
     ]
   ],
   "ortogonal": [
@@ -80223,6 +80505,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-112",
       "Artículo 112. Enseñanzas elementales y profesionales de"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes educativos."
     ]
   ],
   "organigrama": [
@@ -81527,6 +81815,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Finalidad."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones de los Equipos Interdisciplinare"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-32",
+      "Artículo 32. Actuaciones específicas en materia de prot"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-67",
+      "Artículo 67. Valoración de la adecuación de la familia "
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-83",
+      "Artículo 83. Derechos de la persona menor de edad con r"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-91",
+      "Artículo 91. Tratamiento de la información."
     ]
   ],
   "orlada": [
@@ -81767,6 +82085,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-12",
       "Artículo 12. Atención a la salud mental."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-92",
+      "Artículo 92. Funciones de representación."
     ]
   ],
   "ortofotografias": [
@@ -81847,6 +82171,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-21",
+      "Artículo 21. Naturaleza y composición."
     ]
   ],
   "ortofotografia": [
@@ -82127,6 +82457,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-39",
       "Artículo 39. Objetivos en relación con el fomento de la"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "ordenamientos": [
@@ -82201,6 +82537,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-74",
       "Artículo 74. Ordenación general de los pagos."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto y definición de espacio natural p"
     ]
   ],
   "originador": [
@@ -82531,6 +82873,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-43",
       "Artículo 43. Usos autorizables en la zona de dominio pú"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y alcance."
     ]
   ],
   "originaren": [
@@ -84029,6 +84377,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-35",
       "Artículo 35. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-71",
+      "Artículo 71. Naturaleza de los consejos de la juventud "
     ]
   ],
   "orines": [
@@ -85177,6 +85531,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. Racionalización de la contratación pública"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-41",
+      "Artículo 41. Cultura y estrategia para una educación in"
     ]
   ],
   "ordenarlo": [
@@ -85401,6 +85767,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-55",
       "Artículo 55. Prestaciones ortoprotésicas."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-28",
+      "Artículo 28. Atenciones sanitarias específicas."
     ]
   ],
   "ortopedicas": [
@@ -85557,6 +85929,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación, delimitación y extensión de l"
     ]
   ],
   "oropesa": [
@@ -85629,6 +86007,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "organelepticos": [
@@ -86119,6 +86503,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-52",
       "Artículo 52. Adecuación de las estructuras del empleo y"
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-45",
+      "Artículo 45. Ámbito de aplicación."
     ]
   ],
   "ortografico": [
@@ -86891,6 +87281,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-60",
       "Artículo 60. Funciones del personal docente."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisión interdepartamental de políticas d"
     ]
   ],
   "ortiz": [
@@ -87265,6 +87661,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ordenarlas": [
@@ -87985,6 +88387,22 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-19",
       "Artículo 19. Derechos legales de tanteo y retracto de l"
+    ]
+  ],
+  "ortofotografica": [
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-34",
+      "Artículo 34. Proyecto de concentración parcelaria."
+    ]
+  ],
+  "ordinalidad": [
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios de distribución de los incremento"
     ]
   ]
 };

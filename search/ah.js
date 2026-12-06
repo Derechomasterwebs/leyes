@@ -1917,6 +1917,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title3",
       "art-103",
       "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ahogo": [

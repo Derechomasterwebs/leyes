@@ -367,6 +367,12 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title1",
       "art-27",
       "Artículo 27. Control de la energía para determinados co"
+    ],
+    [
+      "BOE-A-2022-13476",
+      "title1",
+      "articulo-cuarto-tipo-impositivo-del-impuesto-sobre-el-valor-",
+      "Artículo cuarto. Tipo impositivo del Impuesto sobre el "
     ]
   ],
   "mw2": [

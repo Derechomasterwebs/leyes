@@ -640,5 +640,13 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "art-34",
       "Artículo 34. Adquisición de productos textiles."
     ]
+  ],
+  "oeneges": [
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-32",
+      "Artículo 32. Medidas de impulso y fomento dirigidas al "
+    ]
   ]
 };

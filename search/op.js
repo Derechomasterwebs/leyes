@@ -3459,6 +3459,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas generales y especiales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-49",
+      "Artículo 49. Accesibilidad universal en el ámbito educa"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-17",
+      "Artículo 17. Digitalización."
     ]
   ],
   "optimizacion": [
@@ -18679,6 +18691,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Centro de Coordinación de Emergencias 112 d"
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-6",
+      "Artículo 6. Personas dependientes económicamente y sus "
+    ],
+    [
+      "BOE-A-2023-7338",
+      "title3",
+      "art-8",
+      "Artículo 8. Libre iniciativa económica."
     ]
   ],
   "optara": [
@@ -19047,6 +19071,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-62",
       "Artículo 62. El fondo de educación y promoción del coop"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title4",
+      "art-31",
+      "Artículo 31. Compra pública de innovación de tecnología"
     ]
   ],
   "optar": [
@@ -22595,6 +22625,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-53",
       "Artículo 53. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-22",
+      "Artículo 22. Seguimiento ambiental de las actuaciones d"
     ]
   ],
   "opte": [
@@ -31781,6 +31817,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-70",
       "Artículo 70. Sistema público de cuidados."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "optarse": [
@@ -34485,6 +34527,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-128",
       "Artículo 128. Interposición del recurso."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-22",
+      "Artículo 22. Seguimiento ambiental de las actuaciones d"
     ]
   ],
   "opticos": [
@@ -34877,6 +34925,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
     ]
   ],
   "optico": [
@@ -39723,6 +39807,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-119",
       "Artículo 119. Industrias forestales."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-8",
+      "Artículo 8. El equipo de atención temprana: composición"
     ]
   ],
   "operadoras": [
@@ -40379,6 +40469,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-73",
       "Artículo 73. Inclusión de infraestructuras de soporte p"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de los canales cortos de comercial"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de la inscripción en el regis"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title3",
+      "art-11",
+      "Artículo 11. Identificación de los canales cortos de co"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title3",
+      "art-12",
+      "Artículo 12. Normas de utilización del logotipo de los "
     ]
   ],
   "operadora": [
@@ -41035,6 +41149,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-23",
       "Artículo 23. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de los canales cortos de comercial"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-9",
+      "Artículo 9. Inscripción en el registro de los canales c"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title3",
+      "art-12",
+      "Artículo 12. Normas de utilización del logotipo de los "
     ]
   ],
   "optima": [
@@ -41805,6 +41937,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "oponible": [
@@ -42161,6 +42299,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de la inscripción en el regis"
     ]
   ],
   "opis": [
@@ -42921,6 +43065,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-53",
       "Artículo 53. Provisión universal y pública de cuidados."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-28",
+      "Artículo 28. El apoyo especializado."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-9",
+      "Artículo 9. Usos de las tecnologías cloud en el sector "
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title5",
+      "art-50",
+      "Artículo 50. Transparencia y administración electrónica"
     ]
   ],
   "opusieron": [
@@ -44957,6 +45125,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-86",
       "Artículo 86. Transversalidad."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-33",
+      "Artículo 33. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "opcionales": [
@@ -45593,6 +45773,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-54",
       "Artículo 54. Gestión y conservación de la historia clín"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-12",
+      "Artículo 12. Transparencia en el ciclo urbano del agua."
     ]
   ],
   "optoacoplador": [
@@ -45675,6 +45861,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-68",
       "Artículo 68. Promoción y dinamización cultural."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-54",
+      "Artículo 54. Coordinación y control."
     ]
   ],
   "operada": [
@@ -45909,6 +46101,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios y objetivos de la Política cloud"
     ]
   ],
   "oponibilidad": [
@@ -46487,6 +46685,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Integración de medios personales de los org"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-15",
+      "Artículo 15. Agentes de ejecución del ECTIB."
     ]
   ],
   "operculos": [
@@ -46741,6 +46945,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-29",
       "Artículo 29. Mapa de la Red de Servicios Públicos de Le"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-17",
+      "Artículo 17. Formación de personal de las Administracio"
     ]
   ],
   "opiaceos": [
@@ -47053,6 +47263,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-114",
       "Artículo 114. Adjudicación."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-53",
+      "Artículo 53. Procedimiento."
     ]
   ],
   "opusiesen": [
@@ -47455,6 +47671,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "optometristas": [
@@ -47577,6 +47799,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2023-495",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
     ]
   ],
   "opp": [
@@ -48039,6 +48297,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos de accesibilidad y usabilidad d"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-66",
+      "Artículo 66. Gestión de la accesibilidad universal y de"
     ]
   ],
   "oponentes": [
@@ -48103,6 +48367,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-112",
       "Artículo 112. Acceso abierto a bases de datos."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-29",
+      "Artículo 29. Registro electrónico de proveedores de la "
     ]
   ],
   "operator": [

@@ -13205,6 +13205,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-142",
       "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-86",
+      "Artículo 86. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-80",
+      "Artículo 80. Clasificación y calificación de las infrac"
     ]
   ],
   "salido": [
@@ -20575,6 +20587,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-24",
       "Artículo 24. Transporte de piezas de pesca."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-128",
+      "Artículo 128. Centros de recuperación de fauna."
     ]
   ],
   "sacrificio": [
@@ -38599,6 +38623,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-18",
       "Artículo 18. Non bis in idem."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-43",
+      "Artículo 43. Sanciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-85",
+      "Artículo 85. Régimen jurídico."
     ]
   ],
   "satisfactoria": [
@@ -39219,6 +39255,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-28",
+      "Artículo 28. El apoyo especializado."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-115",
+      "Artículo 115. Excepciones a las prohibiciones."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-24",
+      "Artículo 24. Servicios de atención a la clientela."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-17",
+      "Artículo 17. Variedades de vid."
     ]
   ],
   "sancionaran": [
@@ -43259,6 +43319,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-26",
+      "Artículo 26. Quejas, reclamaciones y denuncias."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title3",
+      "art-45",
+      "Artículo 45. Caracterización."
     ]
   ],
   "salvaguardando": [
@@ -43663,6 +43741,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-40",
       "Artículo 40. Acceso a publicaciones y contenidos audiov"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-10",
+      "Artículo 10. Condiciones de uso de las tecnologías clou"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
     ]
   ],
   "satisfacerla": [
@@ -46831,6 +46921,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-153",
       "Artículo 153. Reducción de sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-24",
+      "Artículo 24. Servicios de atención a la clientela."
     ]
   ],
   "satisface": [
@@ -49387,6 +49483,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-91",
       "Artículo 91. La iniciativa emblemática «Espacios produc"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-11",
+      "Artículo 11. Itinerarios."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-55",
+      "Artículo 55. Acceso en igualdad a la cultura."
     ]
   ],
   "salgan": [
@@ -50477,6 +50585,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-43",
       "Artículo 43. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-29",
+      "Artículo 29. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-81",
+      "Artículo 81. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2022-10519",
+      "title1",
+      "art-22",
+      "Artículo séptimo. Suspensión de la vigencia de los artí"
     ]
   ],
   "sabia": [
@@ -55633,6 +55759,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-20",
+      "Artículo 20. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
     ]
   ],
   "salvaguardia": [
@@ -57499,6 +57643,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-151",
       "Artículo 151. Licencia de actividad."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-21",
+      "Artículo 21. Autorizaciones, licencias y registros."
     ]
   ],
   "sancionables": [
@@ -59983,6 +60133,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-28",
       "Artículo 28. Cuenta satélite de producción doméstica."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-21",
+      "Artículo 21. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Geodesia Activa de Aragón (ARAGEA)."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión y mantenimiento."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title4",
+      "art-36",
+      "Artículo 36. Deberes relativos a la producción de infor"
     ]
   ],
   "saludables": [
@@ -63943,6 +64129,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-521-7",
       "Artículo 521-7. Posesión de buena y mala fe."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-35",
+      "Artículo 35. Garantía de los derechos de las personas j"
     ]
   ],
   "sacarla": [
@@ -64381,6 +64573,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. La ciencia, la tecnología y la innovación c"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios de la capacidad jurídica y capa"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-21",
+      "Artículo 21. Medidas voluntarias."
     ]
   ],
   "sabores": [
@@ -65949,6 +66153,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-63",
       "Artículo 63. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimientos o centros de recogida de "
     ]
   ],
   "satisfacen": [
@@ -70539,6 +70749,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-22",
+      "Artículo 22. Accesibilidad en centros educativos, de fo"
     ]
   ],
   "sahel": [
@@ -71193,6 +71409,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "salmo": [
@@ -73745,6 +73967,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-18",
+      "Artículo 18. Sacrificio de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "sacrifico": [
@@ -74005,6 +74245,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sacarificacion": [
@@ -75145,6 +75391,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-10",
+      "Artículo 10. Internamiento o aislamiento de animales."
     ]
   ],
   "sacando": [
@@ -75271,6 +75523,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-76",
       "Artículo 76. Comunicación a la persona investigada."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-25",
+      "Artículo 25. Gestión del alta y finalización de la pres"
     ]
   ],
   "sacados": [
@@ -77627,6 +77885,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Órganos asesores e consultivos."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "santuario": [
@@ -78207,6 +78471,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-129",
       "Artículo 129. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-177",
+      "Artículo 177. Sujetos responsables."
     ]
   ],
   "sava": [
@@ -78673,6 +78943,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-69",
       "Artículo 69. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-7",
+      "Artículo 7. Facultades."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-18",
+      "Artículo 18. Naturaleza y composición."
     ]
   ],
   "salmonicola": [
@@ -78727,6 +79015,28 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para el reconocimiento de explot"
+    ]
+  ],
+  "saucedilla": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "sandbox": [
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-38",
+      "Artículo 38. Marco de la gobernanza de las tecnologías "
     ]
   ]
 };

@@ -10357,6 +10357,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-14",
       "Artículo 14. Ratios mínimas de profesionales de la salu"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title5",
+      "art-32",
+      "Artículo 32. Estrategia de formación."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title4",
+      "art-63",
+      "Artículo 63. La accesibilidad en los planes de estudio."
     ]
   ],
   "ocupaciones": [
@@ -15187,6 +15211,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-74",
       "Artículo 74. Adscripción por razón de violencia terrori"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-27",
+      "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title4",
+      "art-17",
+      "Artículo 17. Composición."
     ]
   ],
   "ocupe": [
@@ -18309,6 +18345,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-76",
       "Artículo 76. Creación del Cuerpo Superior Facultativo d"
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución del pleno."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones y competencias."
     ]
   ],
   "ocurra": [
@@ -27289,6 +27349,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-86",
+      "Artículo 86. Requisitos previos para la valoración técn"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-36",
+      "Artículo 36. Arrendamiento de inmuebles por la Administ"
     ]
   ],
   "ocde": [
@@ -27735,6 +27807,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-8",
+      "Artículo 8. Contribuyentes."
     ]
   ],
   "ocurrencia": [
@@ -28055,6 +28133,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido del Plan de sequía de la Demarcac"
     ]
   ],
   "ocultas": [
@@ -28817,6 +28901,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-35",
       "Artículo 35. Necesidad del procedimiento e iniciación."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesión de entrenador o entrenadora."
     ]
   ],
   "octiesdecies": [
@@ -29657,6 +29747,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-68",
       "Artículo 68. Principios generales de la actividad admin"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "ocasionan": [
@@ -30373,6 +30469,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-120",
       "Artículo 120. Dedicación exclusiva, incompatibilidades "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-39",
+      "Artículo 39. Responsabilidad."
     ]
   ],
   "ocuparen": [
@@ -31591,6 +31693,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. Red Autonómica de Información sobre Protec"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "ocasionada": [
@@ -32427,6 +32535,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-39",
       "Artículo 39. Propuesta de instrucción, resolución direc"
+    ],
+    [
+      "BOE-A-2022-10519",
+      "title1",
+      "articulo-primero-modificacion-del-decreto-ley-11-2020-de-10-",
+      "Artículo primero. Modificación del Decreto ley 11/2020,"
     ]
   ],
   "ocultando": [
@@ -34579,6 +34693,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-18",
       "Artículo 18. Divulgación de la memoria histórica."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "octanaje": [
@@ -35227,6 +35347,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-174",
+      "Artículo 174. Indemnización por daños y perjuicios."
     ]
   ],
   "ocurriere": [
@@ -35857,6 +35983,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title11",
       "art-104",
       "Artículo 104. Políticas públicas en materia de equipami"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-4",
+      "Artículo 4. Cómputo de las plazas a incluir en la ofert"
     ]
   ],
   "ocvv": [
@@ -37729,6 +37861,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ocasionaran": [
@@ -37767,6 +37905,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-46",
       "Artículo 46. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-29",
+      "Artículo 29. Gestión de otras poblaciones urbanas de an"
     ]
   ],
   "ocasionarle": [
@@ -37941,6 +38085,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-37",
       "Artículo 37. Naturaleza y objeto del impuesto."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes, protocolos de actuación y coordina"
     ]
   ],
   "oct": [
@@ -38803,6 +38953,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-143",
       "Artículo 143. Infracciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "ocasionase": [

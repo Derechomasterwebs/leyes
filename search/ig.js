@@ -4035,6 +4035,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-25",
       "Artículo 25. Personas y entidades beneficiarias del mec"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "iguale": [
@@ -5145,6 +5151,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-25",
       "Artículo 25. Personas y entidades beneficiarias del mec"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-52",
+      "Artículo 52. Venta directa."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-5",
+      "Artículo 5. Bienes integrantes del patrimonio documenta"
     ]
   ],
   "ignorancia": [
@@ -5773,6 +5791,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-7",
+      "Artículo 7. Fomento de los canales cortos de comerciali"
     ]
   ],
   "igc": [
@@ -7143,6 +7167,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo y ámbito de las medidas de prevenc"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-12",
+      "Artículo 12. Currículos educativos."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-20",
+      "Artículo 20. Campañas de sensibilización."
     ]
   ],
   "igps": [
@@ -8575,6 +8617,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-42",
       "Artículo 42. Criterios sociales de desempate."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-10",
+      "Artículo 10. Regulación aplicable a los concursos de tr"
     ]
   ]
 };

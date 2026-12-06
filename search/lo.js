@@ -1683,6 +1683,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-65",
       "Artículo 65. Comercio, servicios de proximidad y multis"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lograr": [
@@ -3291,6 +3297,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Servicio de guardia."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-23",
+      "Artículo 23. Centros para el alojamiento temporal de an"
     ]
   ],
   "localizacion": [
@@ -6613,6 +6631,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-39",
       "Artículo 39. Procedimiento para la adhesión a la inicia"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de los canales cortos de comercial"
     ]
   ],
   "lotes": [
@@ -8197,6 +8221,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-69",
       "Artículo 69. Estatutos."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title3",
+      "art-11",
+      "Artículo 11. Identificación de los canales cortos de co"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title3",
+      "art-12",
+      "Artículo 12. Normas de utilización del logotipo de los "
     ]
   ],
   "localizara": [
@@ -8235,6 +8271,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-48",
+      "Artículo 48. Acceso a servicios de empleo."
     ]
   ],
   "logica": [
@@ -8817,6 +8859,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-31",
       "Artículo 31. Tramitación de las alertas por parte de la"
+    ],
+    [
+      "BOE-A-2023-8795",
+      "title4",
+      "art-12",
+      "Artículo 12. Garantías para la utilización de la inteli"
     ]
   ],
   "logicas": [
@@ -10117,6 +10165,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-88",
       "Artículo 88. Plan individual de protección."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title4",
+      "art-44",
+      "Artículo 44. Creación de los entes."
     ]
   ],
   "logro": [
@@ -11519,6 +11573,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-35",
       "Artículo 35. Cuerpos generales."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones y competencias."
     ]
   ],
   "localizarse": [
@@ -13051,6 +13111,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones de los Equipos Interdisciplinare"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen de contratación de obras, servicio"
     ]
   ],
   "logra": [
@@ -16111,6 +16183,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-28",
       "Artículo 28. Actividades culturales."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-28",
+      "Artículo 28. Estrategia de detección y atención sanitar"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-33",
+      "Artículo 33. Estrategia de detección y atención a la vi"
     ]
   ],
   "longitudinal": [
@@ -16461,6 +16545,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-11",
+      "Artículo 11. Itinerarios."
     ]
   ],
   "logros": [
@@ -16709,6 +16799,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-29",
       "Artículo 29. Programas de mentoría en las asociaciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-40",
+      "Artículo 40. Derecho a la educación inclusiva."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-42",
+      "Artículo 42. Prácticas educativas inclusivas."
     ]
   ],
   "locomocion": [
@@ -19395,6 +19497,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-18",
       "Artículo 18. Información sobre subvenciones y ayudas pú"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso y utilización de los bienes y servi"
     ]
   ],
   "longevidad": [
@@ -20145,6 +20253,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-79",
       "Artículo 79. Medidas de apoyo para el acceso de las muj"
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-15",
+      "Artículo 15. Contenido de la memoria descriptiva."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas, mecanismos o acuerdos para la lo"
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación en el ámbito de la economía soci"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title5",
+      "art-70",
+      "Artículo 70. Información relativa a los instrumentos ar"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "logo": [
@@ -21149,6 +21293,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-86",
       "Artículo 86. Entidades locales beneficiarias e iniciaci"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-37",
+      "Artículo 37. Normas generales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title7",
+      "art-90",
+      "Artículo 90. Composición."
     ]
   ],
   "longitudes": [
@@ -22501,6 +22657,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-10",
       "Artículo 10. Instrumentos de anticipación y prevención."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas generales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-16",
+      "Artículo 16. Señales y elementos verticales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
     ]
   ],
   "logias": [
@@ -22753,6 +22933,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-25",
+      "Artículo 25. Accesos al interior de los edificios."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-29",
+      "Artículo 29. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-77",
+      "Artículo 77. Accesos al interior de los edificios."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-81",
+      "Artículo 81. Reserva de espacios."
     ]
   ],
   "lobon": [
@@ -22883,6 +23087,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-21",
+      "Artículo 21. Composición y funciones de los Centros de "
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title5",
+      "art-32",
+      "Artículo 32. Estrategia de formación."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación."
     ]
   ],
   "lorenzo": [
@@ -22969,6 +23197,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-8",
       "Artículo 8. Número internacional de libros y publicacio"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-13",
+      "Artículo 13. Abandono de animales domésticos."
     ]
   ],
   "localizan": [
@@ -24599,6 +24833,22 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-41",
       "Artículo 41. Mapa de riesgos de Aragón."
+    ]
+  ],
+  "locking": [
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
+    ]
+  ],
+  "logs": [
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-39",
+      "Artículo 39. Objetivos de la gobernanza de las tecnolog"
     ]
   ]
 };

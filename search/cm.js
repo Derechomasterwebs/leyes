@@ -387,6 +387,66 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title3",
       "art-25-bis",
       "Artículo 25 bis. Modificaciones con motivo de la tramit"
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title2",
+      "art-7",
+      "Artículo 7. Instrucción."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title2",
+      "art-9",
+      "Artículo 9. Inicio y ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantía por responsabilidad ambiental."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrucción."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title2",
+      "art-16",
+      "Artículo 16. Inicio y ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title3",
+      "art-18",
+      "Artículo 18. Caducidad."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones de cierre y desmantelamiento."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title3",
+      "art-20",
+      "Artículo 20. Tramitación de los proyectos de clausura t"
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title4",
+      "art-22",
+      "Artículo 22. El Plan de inspección ambiental integrada."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title4",
+      "art-23",
+      "Artículo 23. El Programa de inspección ambiental integr"
     ]
   ],
   "cmd": [

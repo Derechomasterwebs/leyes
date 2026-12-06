@@ -2697,6 +2697,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-56",
+      "Artículo 56. Características y garantías esenciales de "
     ]
   ],
   "hibrida": [
@@ -3011,6 +3017,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-25",
       "Artículo 25. Impuesto complementario nacional."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios y objetivos de la Política cloud"
     ]
   ],
   "higher": [
@@ -8275,6 +8293,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-161",
       "Artículo 161. Salas de reposo y salas de lactancia."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones y requisitos de la familia mono"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-6",
+      "Artículo 6. Categoría de las familias monoparentales."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-15",
+      "Artículo 15. Vigencia de los títulos."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-87",
+      "Artículo 87. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-10",
+      "Artículo 10. Transición al sistema educativo."
     ]
   ],
   "historica": [
@@ -10819,6 +10879,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Perspectiva de género transversal e interse"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-31",
+      "Artículo 31. Archivo del Reino de Mallorca."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-32",
+      "Artículo 32. Archivo Histórico de Mahón."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-35",
+      "Artículo 35. Definición y funciones."
     ]
   ],
   "hidraulicos": [
@@ -13371,6 +13455,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-17",
+      "Artículo 17. Atribuciones."
     ]
   ],
   "historia": [
@@ -27511,6 +27601,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-62",
       "Artículo 62. Rescate de la concesión."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title5",
+      "art-48",
+      "Artículo 48. Enajenación, arrendamiento, segregación y "
     ]
   ],
   "hipotecado": [
@@ -30269,6 +30365,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8",
       "Artículo 8. Tasas."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-25",
+      "Artículo 25. Competencias del Consejo Rector de Augas d"
     ]
   ],
   "hiciese": [
@@ -31003,6 +31105,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación del expediente."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title3",
+      "art-12",
+      "Artículo 12. Subsanación de la solicitud."
     ]
   ],
   "hipocarbonicos": [
@@ -32097,6 +32211,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de carácter específico a adoptar p"
     ]
   ],
   "hidrologico": [
@@ -34689,6 +34809,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-22",
       "Artículo 22. Personalidad, adscripción, régimen jurídic"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title4",
+      "art-25",
+      "Artículo 25. Competencias del Consejo Rector de Augas d"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y ámbito."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Junta de Extremadura."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Consejería."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Municipios."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-30",
+      "Artículo 30. Sanciones."
     ]
   ],
   "hidrogeologicas": [
@@ -38403,6 +38565,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-49",
+      "Artículo 49. Expedientes electrónicos."
     ]
   ],
   "hibridaciones": [
@@ -40041,6 +40209,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-45",
       "Artículo 45. Conservación de la Historia Social Única."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-39",
+      "Artículo 39. Atención sanitaria a personas en centros r"
     ]
   ],
   "hincapie": [
@@ -40217,6 +40391,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-22",
       "Artículo 22. Atención a los trastornos relacionados con"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-30",
+      "Artículo 30. Empoderamiento financiero y digital."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-10",
+      "Artículo 10. Toma de conciencia."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-30",
+      "Artículo 30. Inclusión en las estrategias."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-34",
+      "Artículo 34. Cuidados."
     ]
   ],
   "hito": [
@@ -40623,6 +40821,96 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-10",
       "Artículo 10. Profesionalización."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Junta de Extremadura."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Consejería."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-9",
+      "Artículo 9. Entes supramunicipales del agua."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo Asesor del Agua de Extremadura."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-11",
+      "Artículo 11. Comisión Interdepartamental del Agua."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-13",
+      "Artículo 13. Planificación y participación y colaboraci"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title4",
+      "art-17",
+      "Artículo 17. Gestión cooperativa y sostenible del ciclo"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title4",
+      "art-18",
+      "Artículo 18. Obras de interés de la comunidad autónoma."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title4",
+      "art-19",
+      "Artículo 19. Convenios."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title4",
+      "art-20",
+      "Artículo 20. Sistemas de gestión supramunicipal del agu"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title4",
+      "art-21",
+      "Artículo 21. Rendimiento en las redes de abastecimiento"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantía de prestación de los servicios de"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-31",
+      "Artículo 31. Competencia sancionadora."
     ]
   ],
   "hidromorfologicas": [
@@ -41829,6 +42117,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-147",
       "Artículo 147. Cargas de urbanización. Concepto."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de carácter específico a adoptar p"
     ]
   ],
   "hilados": [
@@ -42961,6 +43255,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hijastros": [
@@ -43645,6 +43945,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-26",
       "Artículo 26. Cadena de valor del agua."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-15",
+      "Artículo 15. Autorizaciones y órgano sustantivo en mate"
     ]
   ],
   "hidronivel": [
@@ -45189,6 +45495,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-40",
       "Artículo 40. Elaboración, registro y difusión de la car"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y alcance."
     ]
   ],
   "hinchables": [
@@ -45799,6 +46111,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-55",
       "Artículo 55. Otros requisitos para la realización de la"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-13",
+      "Artículo 13. Prevención sociosanitaria de discapacidad."
     ]
   ],
   "hidrolizados": [
@@ -46431,6 +46749,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-14",
       "Artículo 14. Creación y regulación de la Oficina de Sal"
+    ],
+    [
+      "BOE-A-2022-18556",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2022-18556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2022-18556",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2022-18556",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio profesional y colegiación."
+    ],
+    [
+      "BOE-A-2022-18556",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2022-18556",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
     ]
   ],
   "hirio": [

@@ -397,6 +397,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-33",
+      "Artículo 33. Deporte."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso de animales a locales y medios de t"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-27",
+      "Artículo 27. Espectáculos con animales."
     ]
   ],
   "ceuta": [
@@ -16141,6 +16159,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "censo": [
@@ -27273,6 +27297,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-30",
       "Artículo 30. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-22",
+      "Artículo 22. Obras e infraestructuras hidráulicas promo"
     ]
   ],
   "celeridad": [
@@ -33115,6 +33145,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-13",
       "Artículo 13. El Consejo Extremeño de Cooperación."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-28",
+      "Artículo 28. Nombramientos y ceses."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title3",
+      "art-8",
+      "Artículo 8. Personal."
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title4",
+      "art-18",
+      "Artículo 18. Nombramientos y ceses."
     ]
   ],
   "cerradas": [
@@ -36159,6 +36207,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-146",
       "Artículo 146. La Dirección de los centros públicos."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-14",
+      "Artículo 14. Miembros."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-18",
+      "Artículo 18. Naturaleza y composición."
     ]
   ],
   "cesado": [
@@ -38549,6 +38609,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title13",
       "art-126",
       "Artículo 126. Sanciones."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-19",
+      "Artículo 19. Cierre de la situación de riesgo sanitario"
     ]
   ],
   "celebra": [
@@ -41387,6 +41453,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-137",
       "Artículo 137. Cesión del uso y del aprovechamiento de b"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-29",
+      "Artículo 29. Gobierno en funciones."
     ]
   ],
   "cesa": [
@@ -42187,6 +42259,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-47",
       "Artículo 47. Cese del Gobierno."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-22",
+      "Artículo 22. Cese."
     ]
   ],
   "cedido": [
@@ -49451,6 +49529,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. Adhesiones a la Central General de Compras"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-39",
+      "Artículo 39. Objetivos de la gobernanza de las tecnolog"
     ]
   ],
   "celebro": [
@@ -50097,6 +50181,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimientos o centros de recogida de "
     ]
   ],
   "cedulas": [
@@ -52401,6 +52491,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-12",
+      "Artículo 12. Cese."
     ]
   ],
   "cerramientos": [
@@ -55451,6 +55547,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-35",
       "Artículo 35. Logotipo ecológico europeo y marca de cali"
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title2",
+      "art-9",
+      "Artículo 9. Inicio y ejercicio de la actividad."
     ]
   ],
   "cesionarios": [
@@ -56005,6 +56107,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-80",
       "Artículo 80. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-61",
+      "Artículo 61. Concepto."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-64",
+      "Artículo 64. Vinculación."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-122",
+      "Artículo 122. Derecho de adquisición preferente."
     ]
   ],
   "cedan": [
@@ -56385,6 +56505,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-21",
       "Artículo 21. Colaboración de la entidad pública adscrit"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title5",
+      "art-35",
+      "Artículo 35. Registro General de Identificación de Anim"
     ]
   ],
   "cero": [
@@ -64129,6 +64255,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-32",
       "Artículo 32. De la necesidad de la investigación escéni"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-29",
+      "Artículo 29. Empleo."
     ]
   ],
   "cementerio": [
@@ -64577,6 +64709,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-56",
       "Artículo 56. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-32",
+      "Artículo 32. Cese."
     ]
   ],
   "centralizara": [
@@ -64675,6 +64813,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-23",
       "Artículo 23. Medidas."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title8",
+      "art-30",
+      "Artículo 30. Divulgación de la información relativa a l"
     ]
   ],
   "celulares": [
@@ -66305,6 +66449,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Principio de consumo responsable."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title2",
+      "art-9",
+      "Artículo 9. Garantías de la Administración de la Junta "
     ]
   ],
   "cederse": [
@@ -67179,6 +67347,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-25",
       "Artículo 25. Las entidades locales y las organizaciones"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-54",
+      "Artículo 54. Fomento de la participación juvenil."
     ]
   ],
   "centenario": [
@@ -69699,6 +69873,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-61",
       "Artículo 61. Distancias de explotaciones ganaderas porc"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-13",
+      "Artículo 13. Aparcamientos."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-71",
+      "Artículo 71. Aparcamientos."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-81",
+      "Artículo 81. Reserva de espacios."
     ]
   ],
   "cercarlo": [
@@ -70815,6 +71013,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Políticas públicas de promoción."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de los servicios de ate"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-16",
+      "Artículo 16. Promoción de la desinstitucionalización y "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-34",
+      "Artículo 34. Cuidados."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-35",
+      "Artículo 35. Calidad."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-106",
+      "Artículo 106. Representación en la Comisión de apoyo a "
     ]
   ],
   "cercanos": [
@@ -71165,6 +71393,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-57",
       "Artículo 57. Formación."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-75",
+      "Artículo 75. Iniciativa."
     ]
   ],
   "cerramiento": [
@@ -72633,6 +72873,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-16",
+      "Artículo 16. Actuaciones correspondientes a la Consejer"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-24",
+      "Artículo 24. Procedimiento para el acceso a los Centros"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title4",
+      "art-16",
+      "Artículo 16. Comisiones Técnicas Provinciales de Atenci"
     ]
   ],
   "certificable": [
@@ -73409,6 +73667,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-32",
       "Artículo 32. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-28",
+      "Artículo 28. Nombramientos y ceses."
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title4",
+      "art-18",
+      "Artículo 18. Nombramientos y ceses."
     ]
   ],
   "celebrase": [
@@ -74039,6 +74309,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Traslados de oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-24",
+      "Artículo 24. Reserva de plazas de aparcamiento."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-43",
+      "Artículo 43. Competencia de los municipios."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-27",
+      "Artículo 27. Gobierno de los datos."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-54",
+      "Artículo 54. Fomento de la participación juvenil."
     ]
   ],
   "cederlas": [
@@ -74929,6 +75223,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-9",
+      "Artículo 9. Reposición de marras."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-17",
+      "Artículo 17. Variedades de vid."
     ]
   ],
   "centra": [
@@ -75185,6 +75491,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-168",
+      "Artículo 168. Infracciones muy graves."
     ]
   ],
   "centralizadamente": [
@@ -75559,6 +75871,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-49",
       "Artículo 49. Inclusión social."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-32",
+      "Artículo 32. Medidas de impulso y fomento dirigidas al "
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-6",
+      "Artículo 6. Niveles y modalidades de intervención en lo"
     ]
   ],
   "centesimas": [
@@ -75947,6 +76277,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-180",
       "Artículo 180. Duración del mandato y causas de suspensi"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y mandato de los consejeros."
     ]
   ],
   "censados": [
@@ -76135,6 +76471,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-53",
       "Artículo 53. De los servicios de información juvenil."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "cerqueros": [
@@ -77961,6 +78303,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-66",
       "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cestones": [
@@ -78983,6 +79331,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "censado": [
@@ -79295,6 +79649,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-92",
       "Artículo 92. Cuotas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cer": [
@@ -79327,6 +79687,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-86",
       "Artículo 86. Normas de Coordinación del Planeamiento Ur"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
     ]
   ],
   "celebraciones": [
@@ -84317,6 +84683,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title7",
+      "art-90",
+      "Artículo 90. Composición."
     ]
   ],
   "cepco": [
@@ -84611,6 +84983,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Domicilio social."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-38",
+      "Artículo 38. Ventanilla única de violencia de género."
     ]
   ],
   "censurados": [
@@ -86859,6 +87237,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-42",
       "Artículo 42. Estímulo de la actividad científica e inno"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-5",
+      "Artículo 5. El Ecosistema de Ciencia, Tecnología e Inno"
     ]
   ],
   "cehopu": [
@@ -87363,6 +87747,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9-bis",
       "Artículo 9 bis. Régimen especial del gasóleo industrial"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
     ]
   ],
   "cercan": [
@@ -88053,6 +88443,38 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. La edición institucional."
+    ]
+  ],
+  "cernicalo": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "ceasna": [
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-109",
+      "Artículo 109. Actuaciones ante el Comité de Ética en la"
+    ]
+  ],
+  "cedisna": [
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-109",
+      "Artículo 109. Actuaciones ante el Comité de Ética en la"
+    ]
+  ],
+  "centrista": [
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
     ]
   ]
 };

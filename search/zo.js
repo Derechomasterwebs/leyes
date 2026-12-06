@@ -2435,6 +2435,60 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-125",
+      "Artículo 125. Propagación de las especies silvestres in"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-19",
+      "Artículo 19. Recogida y eliminación de cadáveres."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimientos o centros de recogida de "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-22",
+      "Artículo 22. Centros de adiestramiento de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-23",
+      "Artículo 23. Centros para el alojamiento temporal de an"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-44",
+      "Artículo 44. Incoación de expedientes."
     ]
   ],
   "zoologia": [
@@ -4307,6 +4361,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-53",
       "Artículo 53. Funciones del Instituto Vasco de Salud Púb"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "zootecnica": [
@@ -6207,6 +6267,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de actividad o datos registra"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimientos o centros de recogida de "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-23",
+      "Artículo 23. Centros para el alojamiento temporal de an"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
     ]
   ],
   "zoo": [
@@ -6691,6 +6775,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "zonificados": [
@@ -6845,6 +6935,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-47",
       "Artículo 47. Disposiciones comunes sobre procedimiento."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "zoologicas": [
@@ -7097,6 +7193,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-40",
       "Artículo 40. Zonificación de las aguas a efectos pesque"
+    ]
+  ],
+  "zones": [
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-38",
+      "Artículo 38. Marco de la gobernanza de las tecnologías "
+    ]
+  ],
+  "zoom": [
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido."
+    ]
+  ],
+  "zoonosicas": [
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas de salud pública."
     ]
   ]
 };

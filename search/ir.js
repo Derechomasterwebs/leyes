@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-62",
       "Artículo 62. Valoración de la incidencia sobre los bien"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-80",
+      "Artículo 80. Clasificación y calificación de las infrac"
     ]
   ],
   "iran": [
@@ -4179,6 +4185,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-142",
       "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de carácter general."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-38",
+      "Artículo 38. Deberes de las asociaciones u organizacion"
     ]
   ],
   "irregularidades": [
@@ -7279,6 +7297,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-80",
       "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "irrelevante": [
@@ -7527,6 +7551,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-46",
       "Artículo 46. Régimen económico."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-115",
+      "Artículo 115. Concesiones demaniales."
     ]
   ],
   "irroguen": [
@@ -8547,6 +8577,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-103",
       "Artículo 103. Presupuesto y gestión económica."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "irrogarian": [
@@ -8871,6 +8907,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-43",
       "Artículo 43. Sanciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-172",
+      "Artículo 172. Criterios para la graduación de las sanci"
     ]
   ],
   "irrenunciables": [
@@ -9335,6 +9377,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-53",
       "Artículo 53. Responsabilidad de las personas consumidor"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-41",
+      "Artículo 41. Manifestaciones de la responsabilidad."
     ]
   ],
   "irreivindicabilidad": [
@@ -11177,6 +11225,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicidad, promoción, patrocinio y comunic"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones graves."
     ]
   ],
   "irrepartibles": [
@@ -11645,6 +11699,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-77",
       "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones leves."
     ]
   ],
   "irrepartibilidad": [
@@ -11727,6 +11787,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración y finalidad."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-17",
+      "Artículo 17. Eutanasia de animales."
     ]
   ],
   "irreformable": [
@@ -11807,6 +11873,70 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-9",
       "Artículo 9. Pérdida de la condición de perro de asisten"
+    ]
+  ],
+  "iriaf": [
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-17",
+      "Artículo 17. Variedades de vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title4",
+      "art-27",
+      "Artículo 27. Autorización de prácticas enológicas exper"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title6",
+      "art-42",
+      "Artículo 42. Análisis para el control de los productos "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-47",
+      "Artículo 47. Actuaciones en I+D+i en el sector vitiviní"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-53",
+      "Artículo 53. El Comité Regional Vitivinícola."
+    ]
+  ],
+  "irib": [
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación de la fundación Institución para "
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-18",
+      "Artículo 18. Criterios de actuación de los agentes del "
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-19",
+      "Artículo 19. Selección."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-20",
+      "Artículo 20. Movilidad."
     ]
   ]
 };

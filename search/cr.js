@@ -10285,6 +10285,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-35",
       "Artículo 35. Juego de las apuestas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
     ]
   ],
   "cruces": [
@@ -12907,6 +12919,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho a la participación."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-6",
+      "Artículo 6. Adaptación de los requisitos de sanidad e h"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "criticos": [
@@ -13593,6 +13617,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-43",
       "Artículo 43. Sistemas de información y comunicaciones."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas relacionadas con el fomento de la "
     ]
   ],
   "creadas": [
@@ -17111,6 +17141,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title6",
+      "art-76",
+      "Artículo 76. Inspección y auditoría."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
     ]
   ],
   "crearse": [
@@ -21677,6 +21719,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-17",
+      "Artículo 17. Eutanasia de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-18",
+      "Artículo 18. Sacrificio de animales."
     ]
   ],
   "criminalmente": [
@@ -22083,6 +22143,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-68",
       "Artículo 68. Promoción y dinamización cultural."
+    ],
+    [
+      "BOE-A-2023-8795",
+      "title2",
+      "art-5",
+      "Artículo 5. Alfabetización y formación en materia de in"
     ]
   ],
   "crueldad": [
@@ -22199,6 +22265,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-43",
+      "Artículo 43. Graduación de las sanciones."
     ]
   ],
   "creencias": [
@@ -23889,6 +23973,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-44",
       "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-10",
+      "Artículo 10. Toma de conciencia."
     ]
   ],
   "crimen": [
@@ -26135,6 +26225,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-42",
       "Artículo 42. Infraestructuras críticas y sensibles."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-97",
+      "Artículo 97. Contenido mínimo de los planes de gestión."
     ]
   ],
   "criados": [
@@ -26425,6 +26527,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
     ]
   ],
   "crudos": [
@@ -26771,6 +26885,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-74",
       "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho a la atención sanitaria."
     ]
   ],
   "crisis": [
@@ -28341,6 +28461,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "criminales": [
@@ -28875,6 +29001,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-10",
       "Artículo 10. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-30",
+      "Artículo 30. Inclusión en las estrategias."
     ]
   ],
   "criminalidad": [
@@ -29761,6 +29893,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-63",
       "Artículo 63. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-97",
+      "Artículo 97. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-16",
+      "Artículo 16. Sesión constitutiva."
     ]
   ],
   "creaciones": [
@@ -30063,6 +30207,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-35",
       "Artículo 35. Difusión del flamenco mediante las tecnolo"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title5",
+      "art-35",
+      "Artículo 35. Participación en los beneficios por la exp"
     ]
   ],
   "creibles": [
@@ -30893,6 +31043,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "cruzadas": [
@@ -31111,6 +31273,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-45",
       "Artículo 45. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title5",
+      "art-24",
+      "Artículo 24. Aplicación autonómica del canon de regulac"
     ]
   ],
   "creadores": [
@@ -32207,6 +32375,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Universidad de La Rioja y otras institucion"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-117",
+      "Artículo 117. Catálogo Riojano de Especies Amenazadas."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-123",
+      "Artículo 123. Consideración de situación crítica de una"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-125",
+      "Artículo 125. Propagación de las especies silvestres in"
     ]
   ],
   "crecidas": [
@@ -32613,6 +32805,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-81",
       "Artículo 81. Facultades."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-37",
+      "Artículo 37. Concentración parcelaria por el sistema de"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-27",
+      "Artículo 27. Inspección."
     ]
   ],
   "crediticio": [
@@ -33033,6 +33237,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-63",
+      "Artículo 63. Del acogimiento especializado."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-90",
+      "Artículo 90. Personas menores de edad con necesidades e"
     ]
   ],
   "criaderos": [
@@ -33151,6 +33373,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-146",
       "Artículo 146. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "creosota": [
@@ -33713,6 +33941,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title11",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "croacia": [
@@ -34887,6 +35121,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-27",
       "Artículo 27. Asociaciones y organizaciones."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto y definición de espacio natural p"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-47",
+      "Artículo 47. Actuaciones en I+D+i en el sector vitiviní"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
     ]
   ],
   "creativa": [
@@ -35763,6 +36021,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-16",
       "Artículo 16. Apoyo a la creación y a la promoción de lo"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-57",
+      "Artículo 57. Potencial creativo de las personas con dis"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cruzamientos": [
@@ -35837,6 +36107,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-42",
       "Artículo 42. Usos autorizables entre la calzada y la lí"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-18",
+      "Artículo 18. Portainjertos."
     ]
   ],
   "crianza": [
@@ -36361,6 +36637,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-71",
       "Artículo 71. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación, coordinación y criterios de"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-41",
+      "Artículo 41. Procedimiento de actuación en las situacio"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de los servicios de atención temp"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
     ]
   ],
   "criminalizacion": [
@@ -36407,6 +36725,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-53",
       "Artículo 53. Fomento de la competitividad del comercio."
+    ],
+    [
+      "BOE-A-2023-7342",
+      "title2",
+      "art-15",
+      "Artículo 15. Límites a la autonomía del gasto público."
     ]
   ],
   "credo": [
@@ -37801,6 +38125,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
     ]
   ],
   "criadoras": [
@@ -37809,6 +38139,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-26",
       "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
     ]
   ],
   "crustaceos": [
@@ -38551,6 +38887,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
     ]
   ],
   "cronograma": [
@@ -38895,6 +39237,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-14",
       "Artículo 14. Plan de actuación."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title6",
+      "art-23",
+      "Artículo 23. Plan Aragonés de Impulso de la Economía So"
     ]
   ],
   "creador": [
@@ -39177,6 +39525,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. La lectura."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "crien": [
@@ -40093,6 +40447,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-28",
+      "Artículo 28. Colonias felinas urbanas."
     ]
   ],
   "criadora": [
@@ -40131,6 +40515,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
     ]
   ],
   "credulidad": [
@@ -40387,6 +40777,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-39",
       "Artículo 39. Derechos."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas menores y sus fami"
     ]
   ],
   "criador": [
@@ -41245,6 +41641,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title12",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "crearla": [
@@ -42445,6 +42847,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
     ]
   ],
   "crustacea": [

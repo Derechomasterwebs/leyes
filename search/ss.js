@@ -277,6 +277,36 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "title2",
       "art-22-quater",
       "Artículo 22 quater. Deducción para familias con enferme"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-14",
+      "Artículo 14. Red Integral de Atención Temprana."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-15",
+      "Artículo 15. Actuaciones del Sistema Sanitario Público "
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-19",
+      "Artículo 19. Equipos Provinciales de Atención Temprana."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title4",
+      "art-30",
+      "Artículo 30. Sistema de Información de Atención Tempran"
     ]
   ]
 };

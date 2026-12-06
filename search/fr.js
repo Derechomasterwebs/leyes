@@ -4797,6 +4797,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-33",
       "Artículo 33. Fomento de la alimentación sostenible."
+    ],
+    [
+      "BOE-A-2023-8480",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "frontera": [
@@ -8615,6 +8621,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-94",
       "Artículo 94. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "francas": [
@@ -10961,6 +10973,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-30",
       "Artículo 30. Información a disposición del público."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-93",
+      "Artículo 93. Condiciones de accesibilidad en la comunic"
     ]
   ],
   "fraccionadas": [
@@ -15251,6 +15269,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-44",
       "Artículo 44. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title4",
+      "art-14",
+      "Artículo 14. Coordinación interadministrativa."
     ]
   ],
   "frutas": [
@@ -16667,6 +16697,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-32",
       "Artículo 32. Faltas graves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-18",
+      "Artículo 18. Portainjertos."
     ]
   ],
   "frances": [
@@ -16861,6 +16897,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-73",
       "Artículo 73. Gestión del Sistema de Patrimonio Cultural"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
     ]
   ],
   "fronteras": [
@@ -19241,6 +19289,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-25",
       "Artículo 25. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-85",
+      "Artículo 85. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte de animales."
     ]
   ],
   "fraccionados": [
@@ -21625,6 +21685,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-75",
       "Artículo 75. Programas y actividades de actividad físic"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-57",
+      "Artículo 57. Potencial creativo de las personas con dis"
     ]
   ],
   "frustrar": [
@@ -21729,6 +21795,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-65",
       "Artículo 65. Actas de inspección."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-61",
+      "Artículo 61. Documentación de las actuaciones inspector"
     ]
   ],
   "fraccionamiento": [
@@ -23615,6 +23687,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title14",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title6",
+      "art-74",
+      "Artículo 74. Tipificación de las infracciones graves."
     ]
   ],
   "fracaso": [
@@ -23749,6 +23827,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-27",
+      "Artículo 27. Educación y formación."
     ]
   ],
   "framework": [
@@ -25647,6 +25731,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-45",
       "Artículo 45. Sector forestal."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de plazas en los procedimient"
     ]
   ],
   "fracturacion": [
@@ -27201,6 +27291,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-111",
       "Artículo 111. Promoción de la adopción."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-18",
+      "Artículo 18. Sacrificio de animales."
     ]
   ],
   "fragilidad": [
@@ -27467,6 +27563,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Competencias de la Administración general "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-73",
+      "Artículo 73. Definición de reserva natural."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-14",
+      "Artículo 14. Envejecimiento activo y prematuro."
     ]
   ],
   "franquicias": [
@@ -28575,6 +28683,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos vinculados a actividades comerci"
     ]
   ],
   "freir": [
@@ -29557,6 +29671,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "fragiles": [
@@ -29643,6 +29763,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-21",
       "Artículo 21. Concepto de espacio natural protegido."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto y definición de espacio natural p"
     ]
   ],
   "fragmentarios": [
@@ -30127,6 +30253,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "frutal": [
@@ -30623,6 +30755,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-99",
       "Artículo 99. Medidas especiales para integrar la perspe"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "franquearlas": [
@@ -32337,6 +32475,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-118",
       "Artículo 118. Identificación de la persona inspectora."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-56",
+      "Artículo 56. Personal inspector. Consideración de autor"
     ]
   ],
   "fracasadas": [
@@ -32709,6 +32853,20 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-9",
       "Artículo 9. Uso de los símbolos."
+    ]
+  ],
+  "fraternal": [
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-31",
+      "Artículo 31. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title7",
+      "art-83",
+      "Artículo 83. Derechos de la persona menor de edad con r"
     ]
   ]
 };

@@ -10787,6 +10787,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-21",
       "Artículo 21. Procesos selectivos y jurados."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-11",
+      "Artículo 11. Listas de aspirantes a la contratación tem"
     ]
   ],
   "llegue": [
@@ -14167,6 +14173,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-60",
       "Artículo 60. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-27",
+      "Artículo 27. Resolución de actuaciones previas y proyec"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-37",
+      "Artículo 37. Concentración parcelaria por el sistema de"
     ]
   ],
   "llegasen": [
@@ -17541,6 +17559,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-37",
       "Artículo 37. Adjudicación de los arrendamientos."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "llegara": [
@@ -17945,6 +17969,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-130",
       "Artículo 130. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimiento en caso de menores de 18 año"
     ]
   ],
   "llengua": [
@@ -18309,6 +18339,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-20",
       "Artículo 20. Planes Territoriales de Protección Civil d"
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramitación conjunta de proyectos."
     ]
   ],
   "llamada": [
@@ -19205,6 +19241,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-37",
       "Artículo 37. Servicios de atención a la clientela."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "llamamientos": [
@@ -20379,6 +20421,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-5",
       "Artículo 5. De los apoyos y su tipología."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-94",
+      "Artículo 94. Propuesta de modificación del ámbito terri"
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-28",
+      "Artículo 28. Responsabilidad."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-12",
+      "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
     ]
   ],
   "llamados": [
@@ -22523,6 +22583,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-26",
+      "Artículo 26. Carácter prioritario."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-21",
+      "Artículo 21. Colaboración, asistencia, administración y"
     ]
   ],
   "llevare": [
@@ -23033,6 +23117,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-14",
       "Artículo 14. Relaciones entre administraciones."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de los procesos."
     ]
   ],
   "llenado": [
@@ -25377,6 +25467,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-75",
       "Artículo 75. Extinción y reversión."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-66",
+      "Artículo 66. Resolución."
     ]
   ],
   "llegarse": [
@@ -25981,6 +26077,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-20",
       "Artículo 20. Impactos principales del cambio climático."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llego": [
@@ -26715,6 +26817,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "lliria": [
@@ -27239,6 +27347,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-9",
       "Artículo 9. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación, delimitación y extensión de l"
     ]
   ],
   "llenador": [
@@ -27369,6 +27489,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-74",
       "Artículo 74. Reducción voluntaria del complemento espec"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-10",
+      "Artículo 10. Deber de cooperación interinstitucional: i"
     ]
   ],
   "llevaba": [
@@ -28253,6 +28379,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción y sede."
     ]
   ],
   "llavaneres": [
@@ -28379,6 +28511,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y reconocimiento previos y "
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "lley": [

@@ -17409,6 +17409,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title4",
+      "art-15",
+      "Artículo 15. La Mesa de Atención Temprana. Composición "
     ]
   ],
   "planteadas": [
@@ -20531,6 +20537,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-44",
       "Artículo 44. Internacionalización del Sistema Riojano d"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido del Plan de adaptación de las in"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-58",
+      "Artículo 58. Moción de censura y cuestión de confianza."
     ]
   ],
   "planteara": [
@@ -21375,6 +21393,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. El plan operativo anual."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title6",
+      "art-23",
+      "Artículo 23. Plan Aragonés de Impulso de la Economía So"
     ]
   ],
   "plantearse": [
@@ -22181,6 +22205,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title15",
       "art-159",
       "Artículo 159. Previsiones estatutarias o reglamentarias"
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-104",
+      "Artículo 104. Funciones del Consejo Navarro de Discapac"
     ]
   ],
   "planteamiento": [
@@ -23793,6 +23829,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-64",
       "Artículo 64. Participación de la familia en la comunida"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-17",
+      "Artículo 17. Atribuciones."
     ]
   ],
   "pluralidad": [
@@ -27417,6 +27465,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-48",
       "Artículo 48. Mandato estratégico."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-62",
+      "Artículo 62. Órganos del Consejo de la Juventud de las "
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-63",
+      "Artículo 63. Asamblea General."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-64",
+      "Artículo 64. Reunión Plenaria ejecutiva de entidades mi"
     ]
   ],
   "plenas": [
@@ -27893,6 +27959,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-15",
+      "Artículo 15. Naturaleza jurídica."
     ]
   ],
   "pluralismo": [
@@ -34527,6 +34611,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2023-7342",
+      "title2",
+      "art-6",
+      "Artículo 6. Ejercicio de la autonomía financiera en los"
     ]
   ],
   "plasmaticas": [
@@ -40375,6 +40465,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-107",
       "Artículo 107. Transformación de una sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-17",
+      "Artículo 17. Trámites expropiatorios en actuaciones de "
     ]
   ],
   "planchas": [
@@ -41733,6 +41829,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-11",
+      "Artículo 11. Finalización de la intervención en los ser"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios reguladores de la información ge"
     ]
   ],
   "pluripatologias": [
@@ -44673,6 +44787,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-53",
       "Artículo 53. Disposiciones generales en materia de sani"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-21",
+      "Artículo 21. Composición y funciones de los Centros de "
     ]
   ],
   "plenario": [
@@ -45209,6 +45329,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-43",
       "Artículo 43. Principios y competencias en la selección."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-65",
+      "Artículo 65. Forma de los actos."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title10",
+      "art-135",
+      "Artículo 135. Renuncia a las competencias."
     ]
   ],
   "plural": [
@@ -45871,6 +46003,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-29",
       "Artículo 29. Medios de comunicación social, publicidad "
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "plenarias": [
@@ -46209,6 +46347,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-19",
       "Artículo 19. Funcionamiento."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-29",
+      "Artículo 29. Funcionamiento."
     ]
   ],
   "plenarios": [
@@ -46373,6 +46517,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-64",
       "Artículo 64. Federaciones de cofradías."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-8",
+      "Artículo 8. Retribuciones e indemnizaciones."
     ]
   ],
   "plurianualidad": [
@@ -48019,6 +48169,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-41",
       "Artículo 41. Financiación del plan."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-6",
+      "Artículo 6. Niveles y modalidades de intervención en lo"
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-40",
+      "Artículo 40. Revisión y modificación."
     ]
   ],
   "pluviales": [
@@ -48555,6 +48729,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Municipios."
     ]
   ],
   "planificaciones": [
@@ -49425,6 +49611,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title12",
       "art-169",
       "Artículo 169. Normas básicas de los procedimientos sanc"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-26",
+      "Artículo 26. Financiación pública."
     ]
   ],
   "plato": [
@@ -50633,6 +50825,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-192",
       "Artículo 192. Fomento de la reforestación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de autorizaciones para plantar vid."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-7",
+      "Artículo 7. Autorizaciones de replantación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la localización de la supe"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-14",
+      "Artículo 14. Expropiaciones."
     ]
   ],
   "placenta": [
@@ -51075,6 +51297,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-47",
       "Artículo 47. Turismo en el medio rural."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-53",
+      "Artículo 53. Plan anual de actuaciones."
     ]
   ],
   "plurinacionales": [
@@ -51519,6 +51747,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plenipotenciarios": [
@@ -51679,6 +51913,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-29",
       "Artículo 29. Contratación accesible a las pymes y empre"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de los servicios de ate"
     ]
   ],
   "plantada": [
@@ -51753,6 +51993,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-14",
+      "Artículo 14. Expropiaciones."
     ]
   ],
   "plus": [
@@ -52827,6 +53073,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-88",
       "Artículo 88. Utilización de medios electrónicos y telem"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "pliegue": [
@@ -52979,6 +53231,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-110",
       "Artículo 110. Venta de bienes y derechos litigiosos."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-55",
+      "Artículo 55. Inmuebles litigiosos."
     ]
   ],
   "plantadas": [
@@ -53071,6 +53329,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-192",
       "Artículo 192. Fomento de la reforestación."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de arranque."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title2",
+      "art-15",
+      "Artículo 15. El registro vitícola de Castilla-La Mancha"
     ]
   ],
   "plantados": [
@@ -53127,6 +53397,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
     ]
   ],
   "plaga": [
@@ -53573,6 +53849,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-18",
+      "Artículo 18. Sacrificio de animales."
     ]
   ],
   "plasmen": [
@@ -53869,6 +54157,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-40",
       "Artículo 40. Audiencia a las personas interesadas."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-47",
+      "Artículo 47. Actuaciones en I+D+i en el sector vitiviní"
     ]
   ],
   "platica": [
@@ -54559,6 +54853,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-76",
       "Artículo 76. La seguridad alimentaria."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-100",
+      "Artículo 100. Evaluación."
     ]
   ],
   "plasencia": [
@@ -55747,6 +56047,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-92",
       "Artículo 92. Fomento de la dimensión interna de la sost"
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-25",
+      "Artículo 25. Resultados de los procesos del Servicio de"
     ]
   ],
   "placebo": [
@@ -55833,6 +56139,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos de los las personas con discapaci"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas encaminadas a garantizar la igualda"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de acción positiva."
     ]
   ],
   "placentas": [
@@ -56211,6 +56529,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-25",
       "Artículo 25. Acreditación y registro de entidades colab"
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-30",
+      "Artículo 30. Acreditación y registro."
     ]
   ],
   "plurilingue": [
@@ -56457,6 +56781,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Accesibilidad en las edificaciones de nuev"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-31",
+      "Artículo 31. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-83",
+      "Artículo 83. Accesibilidad en edificios de titularidad "
     ]
   ],
   "plurilinguismo": [
@@ -57785,6 +58121,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-13",
       "Artículo 13. Competencias del Gobierno y de la Administ"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-13",
+      "Artículo 13. Traspaso de funciones entre administracion"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-14",
+      "Artículo 14. Privatización de entidades públicas."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidades de los titulares de docu"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-30",
+      "Artículo 30. Estructura."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-61",
+      "Artículo 61. Depósito de documentos."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-62",
+      "Artículo 62. Ingreso de documentos privados en archivos"
     ]
   ],
   "plurimunicipal": [
@@ -58431,6 +58803,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-38",
       "Artículo 38. Naturaleza del plan, definición y aplicaci"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-40",
+      "Artículo 40. Derecho a la educación inclusiva."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title4",
+      "art-41",
+      "Artículo 41. Cultura y estrategia para una educación in"
     ]
   ],
   "pladiga": [
@@ -58533,6 +58917,22 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ]
+  ],
+  "plasman": [
+    [
+      "BOE-A-2023-8795",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "pluripatologia": [
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-30",
+      "Artículo 30. Inclusión en las estrategias."
     ]
   ]
 };

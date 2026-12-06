@@ -24,5 +24,25 @@ window.BOE_SEARCH_SHARDS["hr"] = {
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
     ]
+  ],
+  "hrs4r": [
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-14",
+      "Artículo 14. Finalidades de la fundación Institución pa"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-16",
+      "Artículo 16. Personal investigador y de apoyo a la inve"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-19",
+      "Artículo 19. Selección."
+    ]
   ]
 };

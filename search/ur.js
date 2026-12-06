@@ -12455,6 +12455,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-44",
       "Artículo 44. Protección del medio acuático continental,"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación en materia de igualdad"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-9",
+      "Artículo 9. Accesibilidad en espacios públicos urbaniza"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "url": [
@@ -12511,6 +12529,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-30",
+      "Artículo 30. Solicitudes de protección: procedimiento p"
     ]
   ],
   "urbanizaciones": [
@@ -15189,6 +15213,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-63",
       "Artículo 63. Atención policial."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-28",
+      "Artículo 28. Estrategia de detección y atención sanitar"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-40",
+      "Artículo 40. Servicio de Urgencias Sociales de la Comun"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-43",
+      "Artículo 43. Competencia de los municipios."
     ]
   ],
   "urbanizado": [
@@ -15887,6 +15929,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-14",
+      "Artículo 14. Elementos de urbanización."
     ]
   ],
   "urbanizables": [
@@ -20231,6 +20279,20 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-41",
       "Artículo 41. Tasa por servicios sanitarios."
+    ]
+  ],
+  "urrats": [
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
     ]
   ]
 };

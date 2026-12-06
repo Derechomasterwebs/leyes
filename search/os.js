@@ -4581,6 +4581,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-7",
       "Artículo 7. Personal laboral."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
     ]
   ],
   "ostentada": [
@@ -7235,6 +7241,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-14",
       "Artículo 14. Devoluciones."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title5",
+      "art-40",
+      "Artículo 40. Gestión del Patrimonio Agrario de la Comun"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación. La ciudadan"
     ]
   ],
   "ostentaria": [
@@ -9971,6 +9989,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley Foral 11/1992, de 20"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-10",
+      "Artículo 10. Regulación aplicable a los concursos de tr"
     ]
   ],
   "oseas": [

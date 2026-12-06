@@ -8673,6 +8673,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de carácter específico a adoptar p"
     ]
   ],
   "utilizan": [
@@ -15959,6 +15965,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-12",
       "Artículo 12. Fomento de la accesibilidad a medios de tr"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-18",
+      "Artículo 18. Determinación de las medidas a adoptar en "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "utensilios": [
@@ -17027,6 +17045,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-43",
       "Artículo 43. Código de buena gobernanza."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-106",
+      "Artículo 106. Necesidad de título habilitante."
     ]
   ],
   "utiliza": [
@@ -18245,6 +18269,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-49",
       "Artículo 49. Requisitos."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-33",
+      "Artículo 33. Medidas de impulso relacionadas con la cap"
     ]
   ],
   "utilidades": [

@@ -1257,6 +1257,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-21",
+      "Artículo 21. Campañas de información."
     ]
   ],
   "gire": [
@@ -2071,6 +2077,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
     ]
   ],
   "ginecologie": [

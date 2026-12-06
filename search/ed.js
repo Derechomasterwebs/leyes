@@ -3225,6 +3225,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos de mecenazgo cultural, científico"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-35",
+      "Artículo 35. Secretarios técnicos."
     ]
   ],
   "educacion": [
@@ -14229,6 +14235,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-41",
       "Artículo 41. La Biblioteca Regional de Madrid."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "editor": [
@@ -15863,6 +15875,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-55",
       "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edictal": [
@@ -19357,6 +19375,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-43",
       "Artículo 43. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "educador": [
@@ -19539,6 +19563,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-25",
       "Artículo 25. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-44",
+      "Artículo 44. Centros municipales de apoyo a la mujer."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento excepcional de concurso de mé"
     ]
   ],
   "educadores": [
@@ -19751,6 +19793,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-59",
       "Artículo 59. Educadores sociales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title7",
+      "art-90",
+      "Artículo 90. Composición."
     ]
   ],
   "ede": [
@@ -21835,6 +21883,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-94",
       "Artículo 94. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-27",
+      "Artículo 27. Edificios en construcción."
     ]
   ],
   "edifico": [
@@ -22115,6 +22169,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-60",
       "Artículo 60. Los consejos educativos municipales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "edu": [
@@ -23633,6 +23693,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title7",
+      "art-90",
+      "Artículo 90. Composición."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-22",
+      "Artículo 22. Centros de adiestramiento de animales."
     ]
   ],
   "edic": [
@@ -23989,6 +24061,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-44",
+      "Artículo 44. Centros municipales de apoyo a la mujer."
     ]
   ],
   "edulcorado": [
@@ -24211,6 +24289,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-54",
+      "Artículo 54. Coordinación y control."
     ]
   ],
   "educacionales": [

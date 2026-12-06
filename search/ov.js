@@ -1361,6 +1361,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title8",
       "art-128",
       "Artículo 128. Órganos de representación."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title2",
+      "art-18",
+      "Artículo 18. Naturaleza y composición."
     ]
   ],
   "overa": [

@@ -11181,6 +11181,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-45",
       "Artículo 45. Objetivos de ordenación del área de reorde"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "naval": [
@@ -12531,6 +12537,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "naufragados": [
@@ -13357,6 +13375,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-34",
       "Artículo 34. Usos permitidos en el área de protección a"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido."
     ]
   ],
   "navegabilidad": [
@@ -16841,6 +16865,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-60",
       "Artículo 60. Derecho y pago de las prestaciones económi"
+    ],
+    [
+      "BOE-A-2022-12939",
+      "title1",
+      "art-3",
+      "Artículo 3. Compensación económica en caso de incumplim"
     ]
   ],
   "navidad": [
@@ -17201,6 +17231,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-92",
       "Artículo 92. Acuerdo de disolución."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-15",
+      "Artículo 15. Actuaciones del Sistema Sanitario Público "
     ]
   ],
   "nacido": [
@@ -22105,6 +22147,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-30",
       "Artículo 30. Planes navarros de servicios sociales y en"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación. La ciudadan"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de los navarros y navarras en el e"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-7",
+      "Artículo 7. Retorno."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-12",
+      "Artículo 12. El Consejo de Comunidades Navarras."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-13",
+      "Artículo 13. Instrumentos de colaboración y de cooperac"
     ]
   ],
   "navarro": [
@@ -24491,6 +24575,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-53",
       "Artículo 53. Reembolso de las aportaciones y responsabi"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "navegado": [
@@ -26023,6 +26113,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-9",
+      "Artículo 9. Identificación y registro de animales."
     ]
   ],
   "nacionalizado": [
@@ -26365,6 +26461,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
     ]
   ],
   "naturalmente": [
@@ -27009,6 +27111,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-101",
       "Artículo 101. Deber de tutelar la salud pública y de co"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios de la capacidad jurídica y capa"
     ]
   ],
   "narraran": [
@@ -27363,6 +27471,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-106",
       "Artículo 106. Acceso y utilización de los recursos gené"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-127",
+      "Artículo 127. Acceso y utilización de los recursos gené"
     ]
   ],
   "nacen": [
@@ -27969,6 +28083,90 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-40",
       "Artículo 40. Personas y entidades beneficiarias del mec"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación. La ciudadan"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de los navarros y navarras en el e"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-7",
+      "Artículo 7. Retorno."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-9",
+      "Artículo 9. Reconocimiento oficial de las comunidades n"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-10",
+      "Artículo 10. Federaciones de comunidades navarras en el"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-11",
+      "Artículo 11. Registro Oficial de Comunidades Navarras e"
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-12",
+      "Artículo 12. El Consejo de Comunidades Navarras."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-13",
+      "Artículo 13. Instrumentos de colaboración y de cooperac"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title3",
+      "art-46",
+      "Artículo 46. Atributos peculiares de la mediación de co"
     ]
   ],
   "nafo": [
@@ -28129,6 +28327,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-41",
       "Artículo 41. Infracciones administrativas respecto de l"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-168",
+      "Artículo 168. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-169",
+      "Artículo 169. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-170",
+      "Artículo 170. Infracciones leves."
     ]
   ],
   "navegantes": [
@@ -28893,6 +29109,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-124",
       "Artículo 124. Cooperativas de edificios empresariales."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-87",
+      "Artículo 87. Condiciones de accesibilidad en el transpo"
     ]
   ],
   "nazantini": [
@@ -29497,6 +29719,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "naturalizada": [
@@ -29520,6 +29748,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
     ],
     [
       "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -29561,6 +29795,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-93",
       "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
     ]
   ],
   "naturalizadas": [
@@ -30819,6 +31059,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-98",
       "Artículo 98. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-29",
+      "Artículo 29. Gestión de otras poblaciones urbanas de an"
     ]
   ],
   "naoh": [
@@ -30965,6 +31211,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "nanotecnologia": [
@@ -31385,6 +31637,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "navarcles": [
@@ -31617,6 +31875,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "naturalizados": [
@@ -31655,6 +31919,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-124",
+      "Artículo 124. Disposiciones específicas en relación con"
     ]
   ],
   "naturalesoalaexistencia": [
@@ -31935,6 +32205,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title5",
+      "art-52",
+      "Artículo 52. De la coordinación de las actuaciones."
     ]
   ],
   "nadas": [
@@ -32047,6 +32329,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-107",
       "Artículo 107. Colaboración interterritorial."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
     ]
   ],
   "nadando": [
@@ -32063,6 +32351,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-22",
       "Artículo 22. Limitaciones."
+    ]
+  ],
+  "navigation": [
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión y mantenimiento."
+    ]
+  ],
+  "nacieron": [
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
     ]
   ]
 };

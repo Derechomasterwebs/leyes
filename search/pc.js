@@ -649,6 +649,36 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title2",
       "art-3",
       "Artículo 3. Personas afectadas por el conflicto en Ucra"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-4",
+      "Artículo 4. Especialidades en la acreditación de alguno"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-5",
+      "Artículo 5. Exención del requisito de antigüedad en el "
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-9",
+      "Artículo 9. Marco legal específico de la Protección Tem"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-10",
+      "Artículo 10. Deber de cooperación interinstitucional: i"
     ]
   ],
   "pca": [

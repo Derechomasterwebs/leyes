@@ -655,6 +655,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-32",
       "Artículo 32. Espacios del área de protección ambiental."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "rias": [
@@ -5461,6 +5467,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-26",
       "Artículo 26. Reconocimiento de centros."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios reguladores de la información ge"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-15",
+      "Artículo 15. La cartografía oficial."
     ]
   ],
   "ritmo": [
@@ -5973,6 +5997,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-108",
       "Artículo 108. Control sanitario de actividades."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rigen": [
@@ -11375,6 +11405,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos de las personas mayores y de la po"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-20",
+      "Artículo 20. Obras e intervenciones en la vía pública."
     ]
   ],
   "riqueza": [
@@ -12867,6 +12903,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y objetivos fundamentales en materia "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-104",
+      "Artículo 104. Concepto."
     ]
   ],
   "rio": [
@@ -14875,6 +14917,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-47",
       "Artículo 47. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-30",
+      "Artículo 30. Inclusión en las estrategias."
     ]
   ],
   "ritmos": [
@@ -17563,6 +17611,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas extraordinarias en relación con la "
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-20",
+      "Artículo 20. Obras e intervenciones en la vía pública."
     ]
   ],
   "rifa": [
@@ -17619,6 +17673,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-16",
       "Artículo 16. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "rindio": [
@@ -18745,6 +18811,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes, protocolos de actuación y coordina"
     ]
   ],
   "riojanas": [
@@ -18993,6 +19065,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-46",
       "Artículo 46. Puesta en valor y transferencia del conoci"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-4",
+      "Artículo 4. Deberes de conservación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-151",
+      "Artículo 151. Campañas de sensibilización."
     ]
   ],
   "riojana": [
@@ -19313,6 +19397,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-7",
       "Artículo 7. Políticas públicas de promoción."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title6",
+      "art-78",
+      "Artículo 78. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title7",
+      "art-90",
+      "Artículo 90. Composición."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title9",
+      "art-158",
+      "Artículo 158. Custodia del territorio."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-25",
+      "Artículo 25. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-64",
+      "Artículo 64. Especialización y protocolos de actuación "
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title9",
+      "art-75",
+      "Artículo 75. Coordinación."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title9",
+      "art-76",
+      "Artículo 76. Comisión de Seguimiento contra la Violenci"
     ]
   ],
   "riojano": [
@@ -19771,6 +19897,180 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-13",
       "Artículo 13. Garantías de tiempo para la atención a la "
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-23",
+      "Artículo 23. Accesibilidad en centros de salud e instal"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-91",
+      "Artículo 91. Propuesta de lugares de importancia comuni"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-110",
+      "Artículo 110. Garantía de conservación de especies autó"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-112",
+      "Artículo 112. Registro Riojano de Especies Silvestres e"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-113",
+      "Artículo 113. Procedimiento de inclusión o exclusión de"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-116",
+      "Artículo 116. Medidas de seguimiento."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-117",
+      "Artículo 117. Catálogo Riojano de Especies Amenazadas."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-118",
+      "Artículo 118. Procedimiento de inclusión, cambio de cat"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-119",
+      "Artículo 119. Efectos de la inclusión en el Catálogo Ri"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-124",
+      "Artículo 124. Disposiciones específicas en relación con"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-125",
+      "Artículo 125. Propagación de las especies silvestres in"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-126",
+      "Artículo 126. Conservación ex situ de material biológic"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-130",
+      "Artículo 130. Procedimiento de inclusión o exclusión de"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-134",
+      "Artículo 134. Catálogo Riojano de Especies Exóticas Inv"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-135",
+      "Artículo 135. Efectos de la inclusión de una especie o "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title7",
+      "art-146",
+      "Artículo 146. Estrategia de Infraestructura Verde y de "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-153",
+      "Artículo 153. Participación pública."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-155",
+      "Artículo 155. Inventario Riojano de Patrimonio Natural "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title9",
+      "art-156",
+      "Artículo 156. Financiación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title9",
+      "art-157",
+      "Artículo 157. Ayudas."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-168",
+      "Artículo 168. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-169",
+      "Artículo 169. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-170",
+      "Artículo 170. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-14",
+      "Artículo 14. Informe del Consejo Escolar de La Rioja."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la atención social integral."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title3",
+      "art-34",
+      "Artículo 34. Planes de servicios sociales y encuestas."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title5",
+      "art-52",
+      "Artículo 52. Fomento de la inserción en el empleo."
     ]
   ],
   "rivadedeva": [
@@ -20637,6 +20937,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ]
+  ],
+  "riberos": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "riosequillo": [
+    [
+      "BOE-A-2022-20715",
+      "title1",
+      "art-4",
+      "Artículo 4. Adscripción y sede."
+    ]
+  ],
+  "rinex": [
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión y mantenimiento."
     ]
   ]
 };

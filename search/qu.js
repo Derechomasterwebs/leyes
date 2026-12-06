@@ -8965,6 +8965,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-146",
       "Artículo 146. Regulación específica de los derechos y d"
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-10",
+      "Artículo 10. Designación y nombramiento."
     ]
   ],
   "quality": [
@@ -14455,6 +14461,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-22",
       "Artículo 22. Concepto general de establecimiento comerc"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos vinculados a actividades comerci"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
     ]
   ],
   "quintas": [
@@ -14919,6 +14937,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-45",
       "Artículo 45. El consejo escolar del centro."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-22",
+      "Artículo 22. Cese."
     ]
   ],
   "queja": [
@@ -25713,6 +25737,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-21",
       "Artículo 21. Compensación de cuotas negativas."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-17",
+      "Artículo 17. Atribuciones."
     ]
   ],
   "quimica": [
@@ -29427,6 +29457,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-13476",
+      "title1",
+      "articulo-segundo-prorroga-de-medidas-tributarias",
+      "Artículo segundo. Prórroga de medidas tributarias."
     ]
   ],
   "queriendo": [
@@ -33639,6 +33681,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "quemados": [
@@ -35441,6 +35489,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "querencias": [
@@ -35599,6 +35653,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modelo de atención."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-33",
+      "Artículo 33. Acceso y características."
     ]
   ]
 };

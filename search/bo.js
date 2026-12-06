@@ -9125,6 +9125,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-19",
       "Artículo 19. Bienes Individuales de interés cultural."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-76",
+      "Artículo 76. Definición de área natural singular."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-125",
+      "Artículo 125. Propagación de las especies silvestres in"
     ]
   ],
   "botella": [
@@ -10573,6 +10585,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "borja": [
@@ -10879,6 +10897,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-38",
       "Artículo 38. Limitación del gasto público."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title7",
+      "art-81",
+      "Artículo 81. Inicio."
     ]
   ],
   "borrara": [
@@ -11777,6 +11801,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-68",
+      "Artículo 68. Procedimiento de aprobación de los PORN."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-120",
+      "Artículo 120. Procedimiento de aprobación de los planes"
     ]
   ],
   "bonificara": [
@@ -12477,6 +12513,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-76",
       "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-21",
+      "Artículo 21. Registro de regadíos de Aragón."
     ]
   ],
   "bonald": [
@@ -13179,6 +13221,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-53",
       "Artículo 53. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de carácter específico a adoptar p"
     ]
   ],
   "bonificada": [
@@ -13637,6 +13685,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-97",
       "Artículo 97. Bonificaciones para el acceso a determinad"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-45",
+      "Artículo 45. Formación del personal de atención al públ"
     ]
   ],
   "bomberos": [
@@ -16857,6 +16911,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bonn": [
@@ -17271,6 +17331,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-56",
       "Artículo 56. Tasas por servicios de los Consejos Regula"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-49",
+      "Artículo 49. Actuaciones en materia de fomento vinícola"
     ]
   ],
   "bolsos": [
@@ -17559,6 +17625,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-50",
+      "Artículo 50. Actuaciones en materia de regulación."
     ]
   ],
   "boyas": [
@@ -21097,6 +21169,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-128",
       "Artículo 128. Adjudicación directa de equipos electróni"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bovinas": [
@@ -21641,6 +21719,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "bombearse": [
@@ -23827,6 +23911,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-8",
       "Artículo 8. Terminología."
+    ]
+  ],
+  "boyar": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "boccia": [
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
     ]
   ]
 };

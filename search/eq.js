@@ -7263,6 +7263,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-138",
       "Artículo 138. Infracciones en materia de información pr"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-100",
+      "Artículo 100. Emisión de informes."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eqar": [
@@ -8835,6 +8847,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-34",
+      "Artículo 34. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-6",
+      "Artículo 6. Paridad en las profesiones de la actividad "
     ]
   ],
   "equivalentes": [
@@ -10129,6 +10153,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-26",
       "Artículo 26. Presentación y proclamación de candidatura"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title5",
+      "art-48",
+      "Artículo 48. Enajenación, arrendamiento, segregación y "
     ]
   ],
   "equipajes": [
@@ -13751,6 +13781,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-115",
       "Artículo 115. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones y requisitos de la familia mono"
     ]
   ],
   "equipararan": [
@@ -15153,6 +15189,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-58",
       "Artículo 58. Medidas generales para la detección, atenc"
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo y ámbito de las medidas de prevenc"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-35",
+      "Artículo 35. Garantía de los derechos de las personas j"
     ]
   ],
   "equiparada": [
@@ -15263,6 +15317,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-35",
       "Artículo 35. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2023-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de familia monoparental."
     ]
   ],
   "equipararse": [
@@ -16527,6 +16587,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-33",
       "Artículo 33. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equiparable": [
@@ -17689,6 +17755,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-13",
       "Artículo 13. Objeto, funciones, contenido, documentació"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-13",
+      "Artículo 13. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento en caso de menores de 18 año"
     ]
   ],
   "equilibrar": [
@@ -17961,6 +18051,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-16",
       "Artículo 16. Promoción de la igualdad efectiva en el de"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-12",
+      "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
     ]
   ],
   "equitativos": [
@@ -20733,6 +20829,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-7",
       "Artículo 7. Familias monoparentales."
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de familia monoparental."
     ]
   ],
   "equino": [
@@ -21121,6 +21223,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-27",
       "Artículo 27. Actividades sometidas a autorización admin"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-132",
+      "Artículo 132. Especies exóticas."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "equivalga": [
@@ -22025,6 +22139,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-69",
       "Artículo 69. Zonas de acampada de titularidad pública."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "equiparse": [
@@ -23467,6 +23587,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title11",
       "art-193",
       "Artículo 193. Régimen urbanístico de los inmuebles del "
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-90",
+      "Artículo 90. Régimen urbanístico de los inmuebles afect"
     ]
   ],
   "equitativamente": [
@@ -23733,6 +23859,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-45",
       "Artículo 45. Deberes de los niños."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title6",
+      "art-142",
+      "Artículo 142. Promoción de los conocimientos tradiciona"
     ]
   ],
   "equitacion": [
@@ -23945,6 +24077,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-68",
       "Artículo 68. Definiciones."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "equipaciones": [

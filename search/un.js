@@ -2363,6 +2363,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-112",
+      "Artículo 112. Autorizaciones demaniales."
     ]
   ],
   "uniformes": [
@@ -3001,6 +3007,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "unicamente": [
@@ -16267,6 +16279,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-32",
       "Artículo 32. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-107",
+      "Artículo 107. Plan insular de cooperación."
     ]
   ],
   "uniendose": [
@@ -21787,6 +21811,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de los servicios de ate"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title3",
+      "art-46",
+      "Artículo 46. Atributos peculiares de la mediación de co"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title8",
+      "art-99",
+      "Artículo 99. Diagnóstico y planificación."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios del ECTIB."
     ]
   ],
   "unificacion": [
@@ -22539,6 +22599,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-65",
       "Artículo 65. Integridad de las competiciones deportivas"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-18",
+      "Artículo 18. Creación de la Comisión Regional de Atenci"
+    ],
+    [
+      "BOE-A-2023-5960",
+      "title2",
+      "art-8",
+      "Artículo 8. El equipo de atención temprana: composición"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-47",
+      "Artículo 47. Categorías de espacios naturales protegido"
     ]
   ],
   "unitario": [
@@ -23773,6 +23851,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-31",
       "Artículo 31. Instrumentos de documentación y conocimien"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-107",
+      "Artículo 107. Áreas naturales protegidas o reconocidas "
     ]
   ],
   "univocamente": [
@@ -26181,6 +26265,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title3",
+      "art-17",
+      "Artículo 17. Trámites expropiatorios en actuaciones de "
+    ],
+    [
+      "BOE-A-2023-7504",
+      "title1",
+      "art-5",
+      "Artículo 5. Única persona responsable de la unidad fami"
     ]
   ],
   "unido": [
@@ -30571,6 +30667,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-176",
       "Artículo 176. Cuotas."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-31",
+      "Artículo 31. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-83",
+      "Artículo 83. Accesibilidad en edificios de titularidad "
     ]
   ],
   "unir": [
@@ -31763,6 +31871,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y obligaciones de los farmacéutico"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento en caso de menores de 18 año"
     ]
   ],
   "unit": [
@@ -35673,6 +35793,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-67",
       "Artículo 67. Ventanilla única de eventos deportivos."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-21",
+      "Artículo 21. Competencias."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "unira": [
@@ -39437,6 +39569,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, concepto y principios de actuación."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "unicliente": [
@@ -40151,6 +40289,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-45",
       "Artículo 45. Modelo de plan especial de protección."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-40",
+      "Artículo 40. Servicios jurídicos."
     ]
   ],
   "unidireccionales": [
@@ -41195,6 +41339,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-8",
+      "Artículo 8. Las administraciones públicas competentes e"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias de los consejos insulares."
     ]
   ],
   "uniformada": [
@@ -41275,6 +41431,22 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "unipersonalmente": [
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-60",
+      "Artículo 60. Miembros."
+    ]
+  ],
+  "unidisciplinar": [
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
     ]
   ]
 };

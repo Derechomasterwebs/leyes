@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title6",
       "art-59",
       "Artículo 59. Requisitos."
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho Imponible."
     ]
   ],
   "ehm": [

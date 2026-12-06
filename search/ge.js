@@ -19889,6 +19889,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en igualdad del personal del sec"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "genetico": [
@@ -20695,6 +20701,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-74",
       "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-49",
+      "Artículo 49. Coherencia y conectividad de la Red."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-126",
+      "Artículo 126. Conservación ex situ de material biológic"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-155",
+      "Artículo 155. Inventario Riojano de Patrimonio Natural "
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-48",
+      "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-30",
+      "Artículo 30. La protección de las razas autóctonas vasc"
     ]
   ],
   "genetica": [
@@ -24221,6 +24263,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-46",
       "Artículo 46. Agroindustria."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title3",
+      "art-11",
+      "Artículo 11. Políticas activas en materia de empleo."
     ]
   ],
   "generalista": [
@@ -24319,6 +24367,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Garantía de ingresos."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-10",
+      "Artículo 10. Ordenación general de la atención temprana"
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-20",
+      "Artículo 20. Centros de Atención e Intervención Tempran"
     ]
   ],
   "genericas": [
@@ -24921,6 +24981,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-114",
+      "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-134",
+      "Artículo 134. Catálogo Riojano de Especies Exóticas Inv"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para la declaración de adecu"
     ]
   ],
   "gestionado": [
@@ -26901,6 +26979,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-98",
       "Artículo 98. Derechos individuales y derechos individua"
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "generasen": [
@@ -29099,6 +29189,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-33",
       "Artículo 33. Colaboración socio-sanitaria."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-63",
+      "Artículo 63. Del acogimiento especializado."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "generalizada": [
@@ -30003,6 +30111,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Concepto y clases."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitaciones terminológicas."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos de protección especial."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "generada": [
@@ -31549,6 +31675,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Apoyo a la creación y a la promoción de lo"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "geotermicos": [
@@ -31677,6 +31809,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "generalitat": [
@@ -35621,6 +35759,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-7508",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisión interdepartamental de políticas d"
     ]
   ],
   "generado": [
@@ -37035,6 +37191,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-45",
       "Artículo 45. Sector forestal."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-35",
+      "Artículo 35. Garantía de los derechos de las personas j"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title3",
+      "art-24",
+      "Artículo 24. Estructura del Registro."
     ]
   ],
   "generadora": [
@@ -37361,6 +37535,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-17",
       "Artículo 17. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-68",
+      "Artículo 68. Responsabilidad patrimonial."
     ]
   ],
   "gestiones": [
@@ -42157,6 +42337,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-90",
       "Artículo 90. Prohibición de las ventas piramidales."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "generalizar": [
@@ -45765,6 +45951,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-19",
       "Artículo 19. Normativa y actividad administrativa."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-7",
+      "Artículo 7. Órganos competentes."
     ]
   ],
   "gestacion": [
@@ -46181,6 +46373,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-35",
+      "Artículo 35. Actuaciones específicas en materia de aten"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title8",
+      "art-98",
+      "Artículo 98. Derechos específicos y trato preferente de"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "gestiona": [
@@ -47053,6 +47263,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-39",
       "Artículo 39. Registro de Asociaciones de Consumidores y"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title5",
+      "art-73",
+      "Artículo 73. Tipología de recursos de acogimiento resid"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluación del riesgo sanitario."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-7",
+      "Artículo 7. Naturaleza y funciones."
     ]
   ],
   "geograficamente": [
@@ -47313,6 +47541,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-13",
       "Artículo 13. Autorización y constitución."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido del Plan de sequía de la Demarcac"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-17",
+      "Artículo 17. Digitalización."
     ]
   ],
   "genital": [
@@ -47627,6 +47867,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title4",
+      "art-49",
+      "Artículo 49. Detección y atención en materia de mutilac"
     ]
   ],
   "genocidio": [
@@ -49783,6 +50047,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-35",
       "Artículo 35. Gestión del cobro de cuotas."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-57",
+      "Artículo 57. Potencial creativo de las personas con dis"
     ]
   ],
   "gestoria": [
@@ -50261,6 +50531,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-40",
       "Artículo 40. Actuaciones en el ámbito de la actividad e"
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title1",
+      "art-11",
+      "Artículo 11. Objetivos de las políticas de fomento de l"
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-50",
+      "Artículo 50. Programas y técnicas de prácticas restaura"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-38",
+      "Artículo 38. Marco de la gobernanza de las tecnologías "
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios reguladores de la información ge"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-45",
+      "Artículo 45. Definición."
     ]
   ],
   "generaria": [
@@ -50655,6 +50955,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-34",
       "Artículo 34. Colaboración con otras entidades territori"
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "genericamente": [
@@ -51303,6 +51609,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Geodesia Activa de Aragón (ARAGEA)."
     ]
   ],
   "geografia": [
@@ -51521,6 +51839,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-30",
       "Artículo 30. Competiciones de ámbito de las Illes Balea"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title8",
+      "art-71",
+      "Artículo 71. Recogida de información y encuestas."
     ]
   ],
   "geofisicos": [
@@ -51693,6 +52017,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-40",
       "Artículo 40. Elaboración, registro y difusión de la car"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-9",
+      "Artículo 9. Instrumentos del Sistema Cartográfico de Ar"
     ]
   ],
   "geoinformacion": [
@@ -51951,6 +52287,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-12",
       "Artículo 12. El Centro de Inteligencia de las Fuerzas A"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "geodinamicos": [
@@ -52425,6 +52767,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-96",
       "Artículo 96. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-67",
+      "Artículo 67. Contenido de los PORN."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-81",
+      "Artículo 81. Definición de monumentos naturales."
     ]
   ],
   "geologicos": [
@@ -53177,6 +53537,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-27",
       "Artículo 27. Servicios operativos."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-76",
+      "Artículo 76. Definición de área natural singular."
     ]
   ],
   "geologico": [
@@ -53827,6 +54205,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-150",
       "Artículo 150. Cuotas."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto y definición de espacio natural p"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-47",
+      "Artículo 47. Categorías de espacios naturales protegido"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-73",
+      "Artículo 73. Definición de reserva natural."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-81",
+      "Artículo 81. Definición de monumentos naturales."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-82",
+      "Artículo 82. Inventario de Monumentos Naturales de La R"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-155",
+      "Artículo 155. Inventario Riojano de Patrimonio Natural "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-169",
+      "Artículo 169. Infracciones graves."
     ]
   ],
   "generaran": [
@@ -54659,6 +55085,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento para la declaración de PIER."
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de acción positiva."
     ]
   ],
   "generaron": [
@@ -56111,6 +56549,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-33",
       "Artículo 33. Obligaciones ante la Administración audiov"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "geometricos": [
@@ -57085,6 +57529,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-40",
       "Artículo 40. Redes de apoyo a la mujer embarazada."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Indicadores de riesgo."
     ]
   ],
   "generalistas": [
@@ -57123,6 +57573,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Impulso de la producción propia."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title3",
+      "art-20",
+      "Artículo 20. Centros de Atención e Intervención Tempran"
     ]
   ],
   "generalizacion": [
@@ -57485,6 +57941,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-38",
       "Artículo 38. Corresponsabilidad."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "generalizaran": [
@@ -58183,6 +58651,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-84",
       "Artículo 84. Actuaciones a desarrollar por el Laborator"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-125",
+      "Artículo 125. Propagación de las especies silvestres in"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-132",
+      "Artículo 132. Especies exóticas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-24",
+      "Artículo 24. Establecimientos para la cría y comercio d"
     ]
   ],
   "gerontologica": [
@@ -59771,6 +60269,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-43",
       "Artículo 43. Protección del territorio, de la estructur"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gespro": [
@@ -60125,6 +60629,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-40",
       "Artículo 40. Elaboración, registro y difusión de la car"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Geodesia Activa de Aragón (ARAGEA)."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido."
     ]
   ],
   "georreferenciado": [
@@ -60459,6 +60981,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-75",
       "Artículo 75. Ordenanzas municipales complementarias de "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto y definición de espacio natural p"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-59",
+      "Artículo 59. Régimen de protección cautelar."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-63",
+      "Artículo 63. Definición de parque."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gestcuotas": [
@@ -60897,6 +61455,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-14",
       "Artículo 14. Acto de deslinde."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y alcance."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-21",
+      "Artículo 21. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-32",
+      "Artículo 32. Documentos Informativos Territoriales."
     ]
   ],
   "geltru": [
@@ -61221,6 +61803,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-11",
+      "Artículo 11. La consejería o las consejerías competente"
     ]
   ],
   "gelificadas": [
@@ -61501,6 +62089,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-91",
       "Artículo 91. Parcelación urbanística."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "geodiversidad": [
@@ -61719,6 +62313,90 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-65",
       "Artículo 65. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-5",
+      "Artículo 5. Mecanismos de cooperación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-67",
+      "Artículo 67. Contenido de los PORN."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title6",
+      "art-142",
+      "Artículo 142. Promoción de los conocimientos tradiciona"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title7",
+      "art-144",
+      "Artículo 144. Estrategia de Patrimonio Natural y Biodiv"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-148",
+      "Artículo 148. Educación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-150",
+      "Artículo 150. Formación del personal al servicio de la "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-151",
+      "Artículo 151. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-154",
+      "Artículo 154. Información."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title9",
+      "art-156",
+      "Artículo 156. Financiación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title9",
+      "art-157",
+      "Artículo 157. Ayudas."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title9",
+      "art-158",
+      "Artículo 158. Custodia del territorio."
     ]
   ],
   "gea": [
@@ -61793,6 +62471,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Difusión de la información ambiental."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-81",
+      "Artículo 81. Definición de monumentos naturales."
     ]
   ],
   "geoparques": [
@@ -61837,6 +62521,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title13",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-107",
+      "Artículo 107. Áreas naturales protegidas o reconocidas "
     ]
   ],
   "georeferenciar": [
@@ -61943,6 +62633,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-24",
       "Artículo 24. Parque."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-63",
+      "Artículo 63. Definición de parque."
     ]
   ],
   "gerencial": [
@@ -62839,6 +63535,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title13",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
     ]
   ],
   "gel": [
@@ -63223,6 +63925,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-82",
+      "Artículo 82. Inventario de Monumentos Naturales de La R"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-104",
+      "Artículo 104. Concepto."
     ]
   ],
   "geriatricas": [
@@ -63517,6 +64231,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-89",
       "Artículo 89. Viveros forestales."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-126",
+      "Artículo 126. Conservación ex situ de material biológic"
     ]
   ],
   "generacional": [
@@ -63891,6 +64611,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-83",
       "Artículo 83. Medidas de apoyo a la juventud."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-52",
+      "Artículo 52. Vertebración del sector."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios del ECTIB."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Balear de Ética y de Integridad"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-12",
+      "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-17",
+      "Artículo 17. Políticas públicas."
     ]
   ],
   "genica": [
@@ -64271,6 +65033,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-69",
       "Artículo 69. Visibilización de las lesbianas."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-6",
+      "Artículo 6. Comercio, donación o cesión de animales."
     ]
   ],
   "genealogias": [
@@ -64479,6 +65247,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-82",
+      "Artículo 82. Inventario de Monumentos Naturales de La R"
     ]
   ],
   "georeferenciada": [
@@ -64615,6 +65389,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "german": [
@@ -65317,6 +66097,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "georreferenciales": [
@@ -65971,6 +66757,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones en materia de publicidad acti"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-12",
+      "Artículo 12. Transparencia en el ciclo urbano del agua."
     ]
   ],
   "gentileza": [
@@ -66331,6 +67123,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-99",
       "Artículo 99. Principios informadores de la intervención"
+    ]
+  ],
+  "gevora": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "geoposicion": [
+    [
+      "BOE-A-2023-7735",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas públicas en favor del modelo de a"
+    ]
+  ],
+  "geolocalizado": [
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ]
+  ],
+  "geociencias": [
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "geodatos": [
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "geoestadisticos": [
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-32",
+      "Artículo 32. Documentos Informativos Territoriales."
     ]
   ]
 };

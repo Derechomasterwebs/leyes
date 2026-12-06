@@ -13399,6 +13399,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-77",
       "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title3",
+      "art-30",
+      "Artículo 30. Estructura."
     ]
   ],
   "notorio": [
@@ -14615,6 +14621,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-35",
       "Artículo 35. Fase de recuperación."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido del Plan de sequía de la Demarcac"
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-18",
+      "Artículo 18. Determinación de las medidas a adoptar en "
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title3",
+      "art-19",
+      "Artículo 19. Cierre de la situación de riesgo sanitario"
     ]
   ],
   "notificado": [
@@ -19283,6 +19307,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-128",
       "Artículo 128. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-113",
+      "Artículo 113. Procedimiento de inclusión o exclusión de"
     ]
   ],
   "notificacion": [
@@ -25501,6 +25531,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-105",
       "Artículo 105. Enriquecimiento injusto."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-23",
+      "Artículo 23. Aceptación."
     ]
   ],
   "notaria": [
@@ -25941,6 +25977,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-84",
       "Artículo 84. Capital social."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-38",
+      "Artículo 38. Acta de reorganización de la propiedad."
     ]
   ],
   "notificar": [
@@ -29635,6 +29677,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "noche": [
@@ -39393,6 +39441,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias de las entidades locales y de "
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Reserva de denominaciones."
     ]
   ],
   "normativos": [
@@ -41911,6 +41965,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-63",
       "Artículo 63. Suministro de información a efectos tribut"
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title2",
+      "art-10",
+      "Artículo 10. Definición."
     ]
   ],
   "nombren": [
@@ -42057,6 +42117,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito subjetivo de aplicación."
     ]
   ],
   "nota": [
@@ -48425,6 +48491,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-36",
       "Artículo 36. Iniciación a instancia de parte."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a la información."
     ]
   ],
   "notifican": [
@@ -53679,6 +53751,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-35",
       "Artículo 35. De las colecciones en las bibliotecas inte"
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title5",
+      "art-51",
+      "Artículo 51. De la actuación del Gobierno de Navarra."
     ]
   ],
   "notorias": [
@@ -53929,6 +54007,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-61",
+      "Artículo 61. Financiación del Consejo de la Juventud de"
     ]
   ],
   "notoria": [
@@ -54759,6 +54843,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-87",
+      "Artículo 87. Forma."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-81",
+      "Artículo 81. Definición de monumentos naturales."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title6",
+      "art-77",
+      "Artículo 77. Actividad inspectora."
     ]
   ],
   "nombrarse": [
@@ -59407,6 +59509,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-28",
       "Artículo 28. Asentamientos de carácter rural a efectos "
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-8",
+      "Artículo 8. Organización del Sistema Cartográfico de Ar"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-9",
+      "Artículo 9. Instrumentos del Sistema Cartográfico de Ar"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido, procedimiento y efectos de la i"
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y alcance."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-10",
+      "Artículo 10. Fuentes de los criterios de distribución."
     ]
   ],
   "notificando": [
@@ -61617,6 +61749,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-23",
       "Artículo 23. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title4",
+      "art-18",
+      "Artículo 18. Obras de interés de la comunidad autónoma."
     ]
   ],
   "notificante": [
@@ -62715,6 +62853,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-19",
       "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-36",
+      "Artículo 36. Arrendamiento de inmuebles por la Administ"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-37",
+      "Artículo 37. Arrendamiento de inmuebles por organismos "
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-38",
+      "Artículo 38. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-41",
+      "Artículo 41. Cambio de usuario."
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "notoriedad": [
@@ -65859,6 +66027,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-38",
       "Artículo 38. Corresponsabilidad."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-10",
+      "Artículo 10. Toma de conciencia."
     ]
   ],
   "novedad": [
@@ -66461,6 +66641,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones de la Atención Social Especializ"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "notificarselo": [
@@ -67637,6 +67829,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-74",
       "Artículo 74. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title4",
+      "art-60",
+      "Artículo 60. Distintivo de calidad."
     ]
   ],
   "notificarselos": [
@@ -69193,6 +69391,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-16",
       "Artículo 16. Apoyo a la creación y a la promoción de lo"
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title4",
+      "art-28",
+      "Artículo 28. Impulso y promoción de carreras científica"
     ]
   ],
   "novarse": [
@@ -70965,6 +71169,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-93",
       "Artículo 93. Liquidación de concesiones y autorizacione"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title6",
+      "art-121",
+      "Artículo 121. Liquidación de concesiones y autorizacion"
     ]
   ],
   "novado": [
@@ -71453,6 +71663,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-72",
       "Artículo 72. Objetivo de la actuación administrativa en"
+    ]
+  ],
+  "normalizando": [
+    [
+      "BOE-A-2022-18151",
+      "title7",
+      "art-52",
+      "Artículo 52. Vertebración del sector."
     ]
   ]
 };

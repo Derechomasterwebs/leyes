@@ -267,6 +267,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2023-9222",
+      "title3",
+      "art-22",
+      "Artículo 22. Libre acceso a las reuniones del pleno."
     ]
   ],
   "oyentes": [

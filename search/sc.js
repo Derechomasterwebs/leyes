@@ -986,5 +986,19 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "art-8",
       "Artículo 8. Terminología."
     ]
+  ],
+  "scca": [
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición del modelo cloud en el sector p"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-19",
+      "Artículo 19. Concepto."
+    ]
   ]
 };

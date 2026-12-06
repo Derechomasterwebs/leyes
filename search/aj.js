@@ -4217,6 +4217,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-52",
       "Artículo 52. Duración."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-48",
+      "Artículo 48. Acceso a servicios de empleo."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-15291",
+      "title2",
+      "art-8",
+      "Artículo 8. La Comisión Interdepartamental de Ciencia, "
     ]
   ],
   "ajena": [
@@ -16519,6 +16537,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-59",
       "Artículo 59. Escuelas municipales de la Policía Local a"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title5",
+      "art-49",
+      "Artículo 49. Formación para el empleo."
     ]
   ],
   "ajustarla": [

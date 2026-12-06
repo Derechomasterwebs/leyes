@@ -435,6 +435,42 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title5",
       "art-85",
       "Artículo 85. Universidad."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title5",
+      "art-32",
+      "Artículo 32. Medidas de impulso y fomento dirigidas al "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-41",
+      "Artículo 41. Comisión para las tecnologías cloud."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title7",
+      "art-27",
+      "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2022-18555",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title3",
+      "art-8",
+      "Artículo 8. Criterios de distribución de la dotación mí"
+    ],
+    [
+      "BOE-A-2022-18557",
+      "title4",
+      "art-14",
+      "Artículo 14. Informe preceptivo."
     ]
   ],
   "zanjas": [
@@ -813,6 +849,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "zafados": [

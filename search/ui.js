@@ -281,6 +281,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title8",
+      "art-155",
+      "Artículo 155. Inventario Riojano de Patrimonio Natural "
     ]
   ],
   "uif": [

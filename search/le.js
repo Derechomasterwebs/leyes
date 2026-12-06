@@ -535,6 +535,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-109",
       "Artículo 109. Publicidad de la información en materia d"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title5",
+      "art-28",
+      "Artículo 28. Objetivos de las indicaciones geográficas "
     ]
   ],
   "lecho": [
@@ -14241,6 +14253,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-34",
       "Artículo 34. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-45",
+      "Artículo 45. Medidas provisionales."
     ]
   ],
   "lenguaje": [
@@ -15589,6 +15607,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-82",
       "Artículo 82. Medidas de apoyo a la conciliación de la v"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-33",
+      "Artículo 33. Deporte."
     ]
   ],
   "lectiva": [
@@ -20435,6 +20459,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title3",
+      "art-26",
+      "Artículo 26. Transmisión de datos y reutilización de la"
     ]
   ],
   "legitimacion": [
@@ -27269,6 +27299,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title7",
+      "art-33",
+      "Artículo 33. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2022-20715",
+      "title4",
+      "art-12",
+      "Artículo 12. Revisión de oficio de actos y disposicione"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title6",
+      "art-67",
+      "Artículo 67. Revisión de oficio y declaración de lesivi"
     ]
   ],
   "legados": [
@@ -28347,6 +28395,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-143",
       "Artículo 143. Calificación y graduación de las infracci"
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-150",
+      "Artículo 150. Instrucciones."
     ]
   ],
   "lenguas": [
@@ -30657,6 +30711,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-16",
       "Artículo 16. Planes para la igualdad de mujeres y hombr"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-37",
+      "Artículo 37. Plan estratégico de políticas de juventud "
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-99",
+      "Artículo 99. Simultaneidad y aceptación de la atribució"
     ]
   ],
   "legitimos": [
@@ -32259,6 +32331,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-39",
       "Artículo 39. Uso agrícola y forestal en la zona de prot"
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title5",
+      "art-47",
+      "Artículo 47. Regulación de bienes que en origen formaro"
     ]
   ],
   "leve": [
@@ -34383,6 +34461,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-63",
       "Artículo 63. Contabilidad y documentación social."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-7",
+      "Artículo 7. Usos del suelo y transformaciones urbanísti"
     ]
   ],
   "lege": [
@@ -34409,6 +34493,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-89",
       "Artículo 89. Derecho de garantía financiera por anticip"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title10",
+      "art-131",
+      "Artículo 131. Competencias de la Comunidad Autónoma."
     ]
   ],
   "levantado": [
@@ -35067,6 +35157,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-47",
       "Artículo 47. Suspensión cautelar de la prestación."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-59",
+      "Artículo 59. Transferencia de documentos."
     ]
   ],
   "levantandose": [
@@ -37787,6 +37883,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-19",
+      "Artículo 19. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-75",
+      "Artículo 75. Señalización e información accesibles."
     ]
   ],
   "lectora": [
@@ -37921,6 +38029,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. La lectura."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title2",
+      "art-12",
+      "Artículo 12. Valoración de discapacidad."
     ]
   ],
   "legalizadas": [
@@ -41903,6 +42017,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-64",
       "Artículo 64. Acceso a la justicia."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title6",
+      "art-60",
+      "Artículo 60. Colaboración en la formación de la fiscalí"
     ]
   ],
   "leera": [
@@ -44753,6 +44873,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-23",
       "Artículo 23. Presencia del flamenco en el sistema educa"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Profesión de monitor o monitora deportiva."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesión de entrenador o entrenadora."
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title2",
+      "art-10",
+      "Artículo 10. Profesión de director o directora deportiv"
     ]
   ],
   "lesionan": [
@@ -45573,6 +45711,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas provisionales o cautelares."
+    ],
+    [
+      "BOE-A-2023-5958",
+      "title6",
+      "art-46",
+      "Artículo 46. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-179",
+      "Artículo 179. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-70",
+      "Artículo 70. Procedimiento a seguir tras la adopción de"
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal inspector."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-97",
+      "Artículo 97. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-45",
+      "Artículo 45. Medidas provisionales."
     ]
   ],
   "legalizada": [
@@ -46471,6 +46645,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-64",
       "Artículo 64. Actas de inspección."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-92",
+      "Artículo 92. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-101",
+      "Artículo 101. Recepción."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title5",
+      "art-103",
+      "Artículo 103. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-165",
+      "Artículo 165. Actuación inspectora."
     ]
   ],
   "legatarios": [
@@ -50725,6 +50923,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-231",
       "Artículo 231. Graduación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "lesbianas": [
@@ -53483,6 +53687,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-28",
       "Artículo 28. Declaración de interés social a instancia "
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las políticas de juventud."
     ]
   ],
   "lecto": [
@@ -54811,6 +55027,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title15",
       "art-497",
       "Artículo 497. Derecho a conocer la identidad de los acc"
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "legamente": [
@@ -56543,6 +56765,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "letristas": [
@@ -57017,6 +57245,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-7342",
+      "title3",
+      "art-17",
+      "Artículo 17. Mecanismos de defensa de la autonomía fina"
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a la información."
     ]
   ],
   "lema": [
@@ -60981,6 +61227,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-23",
       "Artículo 23. Funciones de la Comunidad de Madrid."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title6",
+      "art-58",
+      "Artículo 58. Difusión y fomento de la creación artístic"
     ]
   ],
   "leishmaniosis": [
@@ -62711,6 +62963,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-102",
       "Artículo 102. Ámbito y supuestos."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-67",
+      "Artículo 67. Supuestos de adopción."
     ]
   ],
   "lesbofeministas": [
@@ -62791,6 +63049,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-104",
       "Artículo 104. Transparencia y buen gobierno."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-99",
+      "Artículo 99. Simultaneidad y aceptación de la atribució"
     ]
   ],
   "legatarias": [

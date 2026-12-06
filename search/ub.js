@@ -4233,6 +4233,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-34",
       "Artículo 34. Otros usos y aprovechamientos."
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title4",
+      "art-19",
+      "Artículo 19. Convenios."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-14",
+      "Artículo 14. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-72",
+      "Artículo 72. Elementos de urbanización."
     ]
   ],
   "ubicaciones": [
@@ -4655,6 +4673,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-36",
       "Artículo 36. Conservación de hábitats de las especies p"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title6",
+      "art-38",
+      "Artículo 38. Marco de la gobernanza de las tecnologías "
     ]
   ],
   "ubiquen": [
@@ -6309,6 +6333,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title4",
+      "art-28",
+      "Artículo 28. Informe previo de viabilidad y declaración"
     ]
   ],
   "ubicada": [
@@ -8695,6 +8725,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-29",
       "Artículo 29. Centro de Coordinación Operativa."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarjetas de estacionamiento."
     ]
   ],
   "ubicar": [

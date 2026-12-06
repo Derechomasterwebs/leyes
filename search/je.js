@@ -7121,6 +7121,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-33-quinquies",
       "Artículo 33 quinquies. Vicedirector."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-20",
+      "Artículo 20. Funcionamiento."
     ]
   ],
   "jergas": [
@@ -8029,6 +8041,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-65",
       "Artículo 65. Libre designación con convocatoria pública"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title2",
+      "art-19",
+      "Artículo 19. Composición."
     ]
   ],
   "jerez": [

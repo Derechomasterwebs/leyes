@@ -5723,6 +5723,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-113",
       "Artículo 113. Cooperativas de consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-156",
+      "Artículo 156. Efectos."
     ]
   ],
   "beneficioso": [
@@ -12727,6 +12733,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de beneficia"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title3",
+      "art-9",
+      "Artículo 9. Marco legal específico de la Protección Tem"
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-24",
+      "Artículo 24. Resoluciones de formalización del acogimie"
     ]
   ],
   "beneficia": [
@@ -12867,6 +12903,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-151",
       "Artículo 151. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "becada": [
@@ -13345,6 +13387,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-95",
       "Artículo 95. Programas de apoyo."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-33",
+      "Artículo 33. Deporte."
     ]
   ],
   "benefician": [
@@ -13581,6 +13629,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-35",
       "Artículo 35. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "beneficiara": [
@@ -13816,6 +13870,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
     ],
     [
       "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6662",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -16347,6 +16407,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-11",
       "Artículo 11. Determinación de las sanciones y decomiso."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-139",
+      "Artículo 139. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title1",
+      "art-10",
+      "Artículo 10. Interpretación favorable a la persona cons"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-82",
+      "Artículo 82. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title7",
+      "art-83",
+      "Artículo 83. Criterios de gradación."
     ]
   ],
   "beneficiosas": [
@@ -16879,6 +16963,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-29",
       "Artículo 29. Medios de comunicación social, publicidad "
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-63",
+      "Artículo 63. Definición de parque."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title3",
+      "art-81",
+      "Artículo 81. Definición de monumentos naturales."
     ]
   ],
   "becario": [
@@ -18989,6 +19091,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Localización de los dispositivos de los usu"
+    ],
+    [
+      "BOE-A-2023-3351",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
     ]
   ],
   "bebes": [
@@ -19098,6 +19206,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
   "beps": [
     [
       "BOE-A-2020-12355",
+      "title1",
+      "art-8",
+      "Artículo 8. Contribuyentes."
+    ],
+    [
+      "BOE-A-2023-3351",
       "title1",
       "art-8",
       "Artículo 8. Contribuyentes."
@@ -20309,6 +20423,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación, delimitación y extensión de l"
     ]
   ],
   "becado": [
@@ -20409,6 +20529,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ]
+  ],
+  "belvis": [
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ]
 };

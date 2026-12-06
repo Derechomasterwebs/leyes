@@ -5393,6 +5393,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-98",
       "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-38",
+      "Artículo 38. Clases de infracciones."
     ]
   ],
   "omitirlo": [

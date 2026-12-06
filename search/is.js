@@ -4243,6 +4243,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-44",
       "Artículo 44. Usos autorizables en la zona de servidumbr"
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-11",
+      "Artículo 11. Itinerarios."
     ]
   ],
   "isfg": [
@@ -5615,6 +5621,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-11",
       "Artículo 11. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias del Gobierno de las Illes Bale"
     ]
   ],
   "isdt": [

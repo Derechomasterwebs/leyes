@@ -359,6 +359,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2023-8306",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorios que se declaran Zonas de Especi"
     ]
   ],
   "zulla": [
@@ -477,6 +483,14 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title10",
       "art-87",
       "Artículo 87. Notificación de los actos administrativos "
+    ]
+  ],
+  "zurgaia": [
+    [
+      "BOE-A-2023-9222",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
     ]
   ]
 };

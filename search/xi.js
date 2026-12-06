@@ -2141,6 +2141,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title7",
       "art-69",
       "Artículo 69. Concepto."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de la condición de víctima de "
     ]
   ],
   "xiphias": [

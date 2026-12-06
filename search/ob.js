@@ -17823,6 +17823,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas provisionales o cautelares."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-169",
+      "Artículo 169. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-33",
+      "Artículo 33. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "obstaculizar": [
@@ -32759,6 +32783,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-147",
       "Artículo 147. Constitución, inscripción y régimen juríd"
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title6",
+      "art-45",
+      "Artículo 45. Medidas provisionales."
     ]
   ],
   "obrantes": [
@@ -43043,6 +43073,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-16",
       "Artículo 16. Concurso de normas."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title4",
+      "art-53",
+      "Artículo 53. Plan anual de actuaciones."
     ]
   ],
   "obsta": [
@@ -45763,6 +45799,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-37",
       "Artículo 37. Decisiones del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title4",
+      "art-24",
+      "Artículo 24. Inspecciones documentales."
     ]
   ],
   "observado": [
@@ -51215,6 +51257,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-29",
       "Artículo 29. Eficiencia energética de las edificaciones"
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones."
+    ],
+    [
+      "BOE-A-2022-13598",
+      "title5",
+      "art-59",
+      "Artículo 59. Competencias sancionadoras."
     ]
   ],
   "obtuviese": [
@@ -53413,6 +53467,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-94",
       "Artículo 94. Facultades de la inspección de Lanbide-Ser"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title6",
+      "art-27",
+      "Artículo 27. Inspección."
     ]
   ],
   "obli": [
@@ -54949,6 +55009,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-32",
       "Artículo 32. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-55",
+      "Artículo 55. Inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones y prohibiciones para las pers"
     ]
   ],
   "obre": [
@@ -58393,6 +58465,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-28",
       "Artículo 28. Actividades culturales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title6",
+      "art-74",
+      "Artículo 74. Tipificación de las infracciones graves."
     ]
   ],
   "obrase": [
@@ -60187,6 +60265,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title15",
       "art-160",
       "Artículo 160. Sumisión voluntaria."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title7",
+      "art-139",
+      "Artículo 139. Atribuciones del Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-83",
+      "Artículo 83. Accesibilidad en edificios de titularidad "
     ]
   ],
   "observaren": [
@@ -61153,6 +61243,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-47",
       "Artículo 47. Especiales medidas de preservación del pat"
+    ],
+    [
+      "BOE-A-2023-470",
+      "title2",
+      "art-41",
+      "Artículo 41. Manifestaciones de la responsabilidad."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15290",
+      "title4",
+      "art-50",
+      "Artículo 50. Formatos de los documentos electrónicos."
     ]
   ],
   "obliterados": [
@@ -62145,6 +62253,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-29",
       "Artículo 29. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-16",
+      "Artículo 16. Señales y elementos verticales."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2022-10518",
+      "title4",
+      "art-21",
+      "Artículo 21. Características del acogimiento temporal s"
     ]
   ],
   "obtuvo": [
@@ -66863,6 +66995,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-37",
       "Artículo 37. Presupuesto/generalidades."
+    ],
+    [
+      "BOE-A-2023-7338",
+      "title3",
+      "art-9",
+      "Artículo 9. Eficacia en la Comunidad de Madrid de las a"
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "obrante": [
@@ -67517,6 +67661,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-33",
       "Artículo 33. Miembros observadores."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-71",
+      "Artículo 71. Naturaleza de los consejos de la juventud "
     ]
   ],
   "obste": [
@@ -68349,6 +68499,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-109",
       "Artículo 109. Vigilancia."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimientos o centros de recogida de "
     ]
   ],
   "obtendria": [
@@ -69235,6 +69391,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la contratación públ"
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title4",
+      "art-53",
+      "Artículo 53. Ejecución de los acuerdos."
     ]
   ],
   "obstruir": [
@@ -69711,6 +69873,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-77",
       "Artículo 77. Infracciones."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title11",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-470",
+      "title5",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "observadora": [
@@ -69909,6 +70083,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-11",
       "Artículo 11. Comités hospitalarios de transfusión."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
     ]
   ],
   "obstetrica": [
@@ -70785,6 +70965,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title13",
       "art-169",
       "Artículo 169. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-7735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "obstativo": [
@@ -71131,6 +71317,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. El Pleno."
+    ],
+    [
+      "BOE-A-2023-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-60",
+      "Artículo 60. Miembros."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-64",
+      "Artículo 64. Reunión Plenaria ejecutiva de entidades mi"
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-66",
+      "Artículo 66. Comisiones especializadas."
     ]
   ],
   "obedezcan": [
@@ -71627,6 +71837,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-24",
       "Artículo 24. Permuta de bienes."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title10",
+      "art-165",
+      "Artículo 165. Actuación inspectora."
     ]
   ],
   "obtenerlo": [
@@ -71893,6 +72109,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title4",
+      "art-60",
+      "Artículo 60. Distintivo de calidad."
     ]
   ],
   "obligacionista": [
@@ -73151,6 +73373,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-129",
       "Artículo 129. Cesión gratuita de la titularidad."
+    ],
+    [
+      "BOE-A-2023-7736",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2023-7507",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento."
     ]
   ],
   "obvio": [
@@ -73977,6 +74211,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-15",
       "Artículo 15. Alianza Gallega por el Clima."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title4",
+      "art-34",
+      "Artículo 34. Corresponsabilidad, empoderamiento y parti"
     ]
   ],
   "obstaculizasen": [
@@ -74567,6 +74807,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-415",
       "Artículo 415. Seguro múltiple."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas titulares o re"
     ]
   ],
   "obstaculizare": [
@@ -74977,6 +75223,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-90",
       "Artículo 90. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-1403",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "obten": [
@@ -75407,6 +75665,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Adiestramiento de animales de compañía."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title3",
+      "art-22",
+      "Artículo 22. Centros de adiestramiento de animales."
     ]
   ],
   "obstaculizase": [

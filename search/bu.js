@@ -3693,6 +3693,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-65",
       "Artículo 65. Alcance de los proyectos tractores de la i"
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-44",
+      "Artículo 44. Definición."
     ]
   ],
   "buenas": [
@@ -7549,6 +7555,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-55",
       "Artículo 55. Usos de la cadena mar-industria alimentari"
+    ],
+    [
+      "BOE-A-2022-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bursatil": [
@@ -7887,6 +7899,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2023-3350",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho Imponible."
     ]
   ],
   "busquen": [
@@ -9245,6 +9263,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-25",
       "Artículo 25. Derecho al desarrollo de la competencia di"
+    ],
+    [
+      "BOE-A-2023-6662",
+      "title3",
+      "art-14",
+      "Artículo 14. Acceso al agua destinada al consumo humano"
     ]
   ],
   "butlleti": [
@@ -10051,6 +10075,90 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title12",
       "art-180",
       "Artículo 180. Duración del mandato y causas de suspensi"
+    ],
+    [
+      "BOE-A-2023-2978",
+      "title1",
+      "art-3",
+      "Artículo 3. Órgano competente."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-62",
+      "Artículo 62. Órganos del Consejo de la Juventud de las "
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-65",
+      "Artículo 65. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-67",
+      "Artículo 67. Funcionamiento del Consejo de la Juventud "
+    ],
+    [
+      "BOE-A-2022-15289",
+      "title5",
+      "art-74",
+      "Artículo 74. Representación de los consejos de la juven"
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title2",
+      "art-8",
+      "Artículo 8. Retribuciones e indemnizaciones."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-21",
+      "Artículo 21. Atribuciones."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-24",
+      "Artículo 24. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejeros ejecutivos."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title3",
+      "art-32",
+      "Artículo 32. Cese."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title7",
+      "art-78",
+      "Artículo 78. Publicidad y eficacia."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento simplificado de elaboración "
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-97",
+      "Artículo 97. Decretos de traspasos."
+    ],
+    [
+      "BOE-A-2022-13847",
+      "title8",
+      "art-111",
+      "Artículo 111. Renuncia a la delegación."
     ]
   ],
   "busquedas": [
@@ -10705,6 +10813,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-6",
+      "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2023-1605",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios de actuación."
     ]
   ],
   "bucodental": [
@@ -10917,6 +11037,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title3",
+      "art-28",
+      "Artículo 28. Atenciones sanitarias específicas."
+    ],
+    [
+      "BOE-A-2022-18556",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "buscando": [
@@ -11411,6 +11543,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-14",
       "Artículo 14. Régimen y aplicación de la sanción."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-6378",
+      "title1",
+      "art-4",
+      "Artículo 4. Inspección y control."
+    ],
+    [
+      "BOE-A-2022-16756",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
     ]
   ],
   "buscaran": [
@@ -11569,6 +11719,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-23",
       "Artículo 23. Formación para los y las profesionales."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title2",
+      "art-23",
+      "Artículo 23. Círculos restaurativos."
+    ],
+    [
+      "BOE-A-2023-8479",
+      "title4",
+      "art-46",
+      "Artículo 46. Principios."
     ]
   ],
   "burunduky": [
@@ -11627,6 +11789,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2023-4327",
+      "title4",
+      "art-119",
+      "Artículo 119. Efectos de la inclusión en el Catálogo Ri"
     ]
   ],
   "buger": [
@@ -12587,6 +12755,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-58",
       "Artículo 58. Museos."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-29",
+      "Artículo 29. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-81",
+      "Artículo 81. Reserva de espacios."
     ]
   ],
   "burocraticos": [
@@ -12687,6 +12873,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios del fomento del asociacionismo."
+    ],
+    [
+      "BOE-A-2023-496",
+      "title4",
+      "art-18",
+      "Artículo 18. Principio general."
     ]
   ],
   "bujias": [
@@ -12771,6 +12963,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-87",
+      "Artículo 87. Condiciones de accesibilidad en el transpo"
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-98",
+      "Artículo 98. Condiciones de accesibilidad en la Adminis"
     ]
   ],
   "buscara": [
@@ -13149,6 +13353,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios generales de publicación."
+    ],
+    [
+      "BOE-A-2022-14086",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bullying": [
@@ -14247,6 +14457,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-4326",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2022-22470",
+      "title7",
+      "art-73",
+      "Artículo 73. Mobiliario urbano y parques infantiles."
     ]
   ],
   "bubalus": [
@@ -14905,6 +15127,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2022-16127",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas y manifestaciones de la violencia de"
     ]
   ],
   "bukatzera": [
