@@ -33317,6 +33317,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-165",
       "Artículo 165. Normas comunes."
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas sin carácter sancionador."
     ]
   ],
   "obrantes": [
@@ -46591,6 +46597,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Condiciones de la oferta."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-51",
+      "Artículo 51. Obligaciones de la persona titular de la c"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-60",
+      "Artículo 60. Obligaciones de la persona titular de la c"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-68",
+      "Artículo 68. Obligaciones de la persona titular del per"
     ]
   ],
   "observado": [
@@ -52487,6 +52511,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-57",
+      "Artículo 57. Sanciones accesorias."
     ]
   ],
   "obtuviese": [
@@ -56527,6 +56557,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-33",
       "Artículo 33. Derecho a acudir al Procurador del Común."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-96",
+      "Artículo 96. Iniciación."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Com"
     ]
   ],
   "obre": [
@@ -62077,6 +62119,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-24",
       "Artículo 24. Red de Alertas Farmacéuticas de Castilla y"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-118",
+      "Artículo 118. Criterios de graduación de las sanciones."
     ]
   ],
   "observaren": [
@@ -63223,6 +63271,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-34",
       "Artículo 34. Venta de saldos."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios por los que se determinará el car"
     ]
   ],
   "obliterados": [
@@ -64015,6 +64069,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
     ]
   ],
   "obstaculicen": [
@@ -64359,6 +64419,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-63",
+      "Artículo 63. Responsabilidad penal."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "obtuvo": [
@@ -65233,6 +65305,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-66",
       "Artículo 66. Principios generales."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-39",
+      "Artículo 39. Circunstancias agravantes y atenuantes"
     ]
   ],
   "obedecieren": [
@@ -66681,6 +66759,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-61",
+      "Artículo 61. Falta de colaboración y obstaculización."
     ]
   ],
   "obsoletas": [
@@ -68655,6 +68739,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-123",
       "Artículo 123. Trabajadores/as de la cooperativa."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title8",
+      "art-62",
+      "Artículo 62. Disposiciones generales."
     ]
   ],
   "obtienen": [
@@ -70367,6 +70457,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Entidades miembro."
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-5",
+      "Artículo 5. Proceso de selección y requisitos de las co"
     ]
   ],
   "obste": [
@@ -71615,6 +71711,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-21",
       "Artículo 21. Autorización de nuevas oficinas de farmaci"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "obedeciere": [
@@ -71937,6 +72039,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-161",
       "Artículo 161. Administración y gestión."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
     ]
   ],
   "obstar": [
@@ -72891,6 +72999,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-9",
+      "Artículo 9. Línea roja"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-92",
+      "Artículo 92. Infracciones graves."
     ]
   ],
   "observadora": [
@@ -74117,6 +74249,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-46",
       "Artículo 46. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-63",
+      "Artículo 63. Competencia para el otorgamiento de los tí"
     ]
   ],
   "objetoras": [
@@ -75077,6 +75215,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-47",
+      "Artículo 47. Zonas de protección acústica especial (ZPA"
     ]
   ],
   "obtenerlo": [
@@ -75513,6 +75657,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-29",
       "Artículo 29. Servicio social de base."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios del Sistema Público Riojano de S"
     ]
   ],
   "obro": [
@@ -75717,6 +75867,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de actuación territorial y califi"
     ]
   ],
   "observo": [
@@ -76545,6 +76701,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos para la autorización de centros"
     ]
   ],
   "obligatario": [
@@ -77697,6 +77859,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-34",
       "Artículo 34. Corresponsabilidad, empoderamiento y parti"
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del presidente o presidenta."
     ]
   ],
   "obstaculizasen": [
@@ -78021,6 +78189,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "obstaculizadas": [
@@ -78539,6 +78713,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de calificación efectuado por"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-7",
+      "Artículo 7. Dotación, mantenimiento y uso del equipamie"
     ]
   ],
   "obligarlas": [
@@ -79663,6 +79843,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de objeción de conciencia."
+    ]
+  ],
+  "obertura": [
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
     ]
   ]
 };

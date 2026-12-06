@@ -49973,6 +49973,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-30",
       "Artículo 30. Salud y seguridad en el trabajo."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-14",
+      "Artículo 14. Transportes de viajeros por carretera."
     ]
   ],
   "secundarias": [
@@ -54015,6 +54027,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos generales para la creación o re"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-77",
+      "Artículo 77. Centros y modalidades de enseñanza."
     ]
   ],
   "sexta": [
@@ -61875,6 +61893,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración y vigencia de las mancomunidades."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-16",
+      "Artículo 16. Descripción."
     ]
   ],
   "sesgos": [
@@ -68615,6 +68639,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-135",
       "Artículo 135. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
     ]
   ],
   "secretos": [
@@ -88435,6 +88465,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-15",
+      "Artículo 15. Paradas de los transportes de viajeros por"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de Carreteras."
     ]
   ],
   "senalizada": [
@@ -88683,6 +88731,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-40",
+      "Artículo 40. Tasas para la pesca deportiva en aguas con"
     ]
   ],
   "separadas": [
@@ -99691,6 +99745,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
     ]
   ],
   "senalaran": [
@@ -100817,6 +100877,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-38",
+      "Artículo 38. Supuestos de inadmisión de quejas y solici"
     ]
   ],
   "segregacion": [
@@ -103261,6 +103327,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-85",
       "Artículo 85. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-15",
+      "Artículo 15. Segregación de fincas."
     ]
   ],
   "semestralmente": [
@@ -106265,6 +106337,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-35",
       "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-15",
+      "Artículo 15. Segregación de fincas."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "secretas": [
@@ -109525,6 +109615,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-109",
       "Artículo 109. Aprobación del plan o programa sometido a"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-103-bis",
+      "Artículo 103 bis. Entidades Selvícolas de Colaboración."
     ]
   ],
   "seleccionara": [
@@ -117893,6 +117989,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-104-ter",
+      "Artículo 104 ter. Tipos de establecimientos."
     ]
   ],
   "sensoriales": [
@@ -120615,6 +120717,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-65",
       "Artículo 65. Cartas de servicios."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-1",
+      "Artículo 1. Hecho imponible."
     ]
   ],
   "selladas": [
@@ -126321,6 +126429,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Otros terrenos no cinegéticos."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-30",
+      "Artículo 30. Señalización."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-35",
+      "Artículo 35. Señalización de los límites de la autoriza"
     ]
   ],
   "sendos": [
@@ -133255,6 +133381,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-65",
       "Artículo 65. Cultura."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-22",
+      "Artículo 22. Publicidad."
     ]
   ],
   "sedentarismo": [
@@ -137267,6 +137399,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas de integración paisajística y ambie"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "seco": [
@@ -142587,6 +142725,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Usos que favorecen el desarrollo rural sost"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación y categorización de suelos c"
     ]
   ],
   "sectorizados": [
@@ -142643,6 +142787,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-16",
       "Artículo 16. Área de exclusión temporal."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-8",
+      "Artículo 8. Suelo industrial y Planes Territoriales Esp"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-17",
+      "Artículo 17. Alternativas a los aprovechamientos urbaní"
     ]
   ],
   "separaran": [
@@ -144241,6 +144397,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-11",
       "Artículo 11. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-50",
+      "Artículo 50. Contenido de la concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-67",
+      "Artículo 67. Contenido del permiso."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "seleccionador": [
@@ -144385,6 +144559,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-43",
       "Artículo 43. Declaración de utilidad pública de líneas "
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "semiperiodo": [
@@ -146949,6 +147129,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-13",
       "Artículo 13. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidad."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-132",
+      "Artículo 132. Proyecto educativo."
     ]
   ],
   "semipresenciales": [
@@ -147297,6 +147489,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de Carreteras."
     ]
   ],
   "sepi": [
@@ -148847,6 +149045,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
     ]
   ],
   "semielaborado": [
@@ -150641,6 +150845,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-9",
+      "Artículo 9. Línea roja"
     ]
   ],
   "semirremolque": [
@@ -151477,6 +151687,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sebo": [
@@ -154105,6 +154321,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-89",
       "Artículo 89. La señalización como medida de difusión de"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "sedimentacion": [
@@ -154707,6 +154929,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-24",
       "Artículo 24. Zonas de Caza Limitada."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Terminales, estaciones, apeaderos de los t"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-20",
+      "Artículo 20. Otras terminales y estaciones."
     ]
   ],
   "semen": [
@@ -154817,6 +155051,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-50",
       "Artículo 50. Condiciones de producción y comercio."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "senalizarse": [
@@ -154909,6 +155149,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-11",
       "Artículo 11. Toponimia."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-30",
+      "Artículo 30. Señalización."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de productos fitosanitarios."
     ]
   ],
   "seminales": [
@@ -155635,6 +155893,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-10",
       "Artículo 10. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-21",
+      "Artículo 21. Estacionamientos."
     ]
   ],
   "semiautomatico": [
@@ -158947,6 +159211,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-15",
+      "Artículo 15. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "secuenciacio": [
@@ -161291,6 +161561,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de productos fitosanitarios."
     ]
   ],
   "segria": [
@@ -161491,6 +161767,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-43",
       "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-103-bis",
+      "Artículo 103 bis. Entidades Selvícolas de Colaboración."
     ]
   ],
   "selvicoias": [
@@ -161759,6 +162041,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-47",
       "Artículo 47. Incendios."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-41-bis",
+      "Artículo 41 bis. Modelos selvícolas."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-103-bis",
+      "Artículo 103 bis. Entidades Selvícolas de Colaboración."
     ]
   ],
   "selecta": [
@@ -162977,6 +163271,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "septuagenarias": [
@@ -165039,6 +165339,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-135",
       "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Artes."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "sensor": [
@@ -166879,6 +167191,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de las políticas de servicios soc"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de las políticas de servicios soc"
     ]
   ],
   "sepultados": [
@@ -170155,6 +170473,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-36",
       "Artículo 36. Régimen."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-32",
+      "Artículo 32. Objeto de las concesiones y autorizaciones"
     ]
   ],
   "servei": [
@@ -170645,6 +170975,42 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Lenguaje no sexista e imagen pública en me"
+    ]
+  ],
+  "sedano": [
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "serradilla": [
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "semiextensivo": [
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-32",
+      "Artículo 32. Objeto de las concesiones y autorizaciones"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-49",
+      "Artículo 49. Supuestos de concesión."
     ]
   ]
 };

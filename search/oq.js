@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["oq"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ]
 };

@@ -7825,6 +7825,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-130",
       "Artículo 130. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de los artículos 76 y 77 del "
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-157",
+      "Artículo 157. Destino de los productos y bienes incauta"
     ]
   ],
   "becas": [
@@ -13417,6 +13429,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-95",
       "Artículo 95. Programas de estancias temporales."
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayuda humanitaria y de emergencia."
     ]
   ],
   "beneficia": [
@@ -15287,6 +15311,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-30",
       "Artículo 30. Contribuyentes."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación."
     ]
   ],
   "benefactores": [
@@ -15543,6 +15573,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-4",
       "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-59",
+      "Artículo 59. Intervención de los ejemplares capturados "
     ]
   ],
   "beca": [
@@ -18325,6 +18361,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-82",
       "Artículo 82. Actividades turísticas alternativas."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-104-bis",
+      "Artículo 104 bis. Promoción de los servicios ecosistémi"
     ]
   ],
   "becario": [
@@ -20445,6 +20487,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-16",
       "Artículo 16. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-6",
+      "Artículo 6. Distribución del Fondo."
     ]
   ],
   "becerradas": [
@@ -20863,6 +20911,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-13",
       "Artículo 13. Centro Documental de la Memoria Histórica "
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
     ]
   ],
   "beps": [
@@ -21377,6 +21431,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "beniel": [
@@ -21671,6 +21731,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "benamaurel": [
@@ -22515,6 +22581,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "berrioplano": [
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ]
 };

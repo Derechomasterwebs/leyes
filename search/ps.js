@@ -3767,6 +3767,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16. La Junta Técnico-Asistencial."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos para la autorización de centros"
     ]
   ],
   "psicologico": [
@@ -5487,6 +5493,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title5",
+      "art-34",
+      "Artículo 34. Graduación."
     ]
   ],
   "psiquicamente": [
@@ -6049,6 +6067,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-32",
       "Artículo 32. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de los profesionales de los servic"
     ]
   ],
   "psiquicas": [
@@ -7691,6 +7715,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "psicotecnicas": [
@@ -8399,6 +8441,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-20",
       "Artículo 20. Asistencia psicopedagógica."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones en materia de Educación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-29",
+      "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-81",
+      "Artículo 81. Concepto."
     ]
   ],
   "psicofisica": [
@@ -12661,6 +12721,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Acceso al patrimonio cultural."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
     ]
   ],
   "psicologia": [
@@ -13251,6 +13317,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-95",
+      "Artículo 95. Niveles de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-98",
+      "Artículo 98. El asesoramiento específico."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-140",
+      "Artículo 140. El orientador en Educación infantil y Edu"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-141",
+      "Artículo 141. Departamentos de coordinación didáctica."
     ]
   ],
   "psicofarmacos": [
@@ -13807,6 +13897,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-21",
       "Artículo 21. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-95",
+      "Artículo 95. Niveles de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-97",
+      "Artículo 97. La intervención especializada."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-99",
+      "Artículo 99. Coordinación de las estructuras generales "
     ]
   ],
   "psicoterapia": [
@@ -14599,6 +14707,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-16",
+      "Artículo 16. Descripción."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos para la autorización de centros"
     ]
   ],
   "psicometricas": [
@@ -15101,6 +15221,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-30",
       "Artículo 30. Equipos profesionales de servicios sociale"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos para la autorización de centros"
     ]
   ],
   "psicoactivos": [
@@ -15679,6 +15805,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-21",
       "Artículo 21. Prestaciones económicas del sistema públic"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones de servicio."
     ]
   ],
   "psicoeducativa": [

@@ -23617,6 +23617,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-91",
       "Artículo 91. Medidas de medio abierto."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-46",
+      "Artículo 46. De las prescripciones técnico-facultativas"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-51",
+      "Artículo 51. Licencia de aprovechamiento."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. Aprovechamientos resineros."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-65",
+      "Artículo 65. Uso privativo. Régimen de la concesión dem"
     ]
   ],
   "fase": [
@@ -37353,6 +37377,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "falsa": [
@@ -46321,6 +46357,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-56",
       "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-55",
+      "Artículo 55. Suministro de información y documentación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-56",
+      "Artículo 56. Acceso a dependencias."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-30",
+      "Artículo 30. Inspección, vigilancia y control administr"
     ]
   ],
   "favoreceran": [
@@ -49765,6 +49819,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-100",
+      "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-92",
+      "Artículo 92. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -53339,6 +53411,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. El aprendizaje de la lengua de signos catal"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title8",
+      "art-64",
+      "Artículo 64. Naturaleza y funciones del registro de ent"
     ]
   ],
   "facilitadas": [
@@ -53965,6 +54043,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-16",
+      "Artículo 16. Adopción de la decisión previa de evaluaci"
     ]
   ],
   "favorecera": [
@@ -58933,6 +59017,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación."
     ]
   ],
   "fachada": [
@@ -69601,6 +69715,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-144",
       "Artículo 144. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-100",
+      "Artículo 100. Infracciones."
     ]
   ],
   "facultativos": [
@@ -72817,6 +72937,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-32",
       "Artículo 32. Bibliotecas de los centros públicos de ens"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-61",
+      "Artículo 61. Falta de colaboración y obstaculización."
     ]
   ],
   "favorecen": [
@@ -74635,6 +74761,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-46",
       "Artículo 46. Salud y Género."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas usuarias de servic"
     ]
   ],
   "falseen": [
@@ -79719,6 +79851,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-51",
       "Artículo 51. Modificación del artículo 19 bis de la Ley"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-65",
+      "Artículo 65. Uso privativo. Régimen de la concesión dem"
     ]
   ],
   "fallidos": [
@@ -84025,6 +84163,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-55",
       "Artículo 55. Formalización y registro de las voluntades"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-13",
+      "Artículo 13. Estudios de carreteras."
     ]
   ],
   "fabrique": [
@@ -89413,6 +89557,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-44",
       "Artículo 44. Garantías del derecho a la información asi"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-73",
+      "Artículo 73. Entrevistas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-115",
+      "Artículo 115. Finalidades."
     ]
   ],
   "facilitarlos": [
@@ -89843,6 +89999,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-77",
       "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-85",
+      "Artículo 85. Principios generales."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-63",
+      "Artículo 63. Transmisión de la concesión."
     ]
   ],
   "falsean": [
@@ -90211,6 +90379,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-19",
+      "Artículo 19. Permiso de pesca especial."
     ]
   ],
   "faenan": [
@@ -90907,6 +91081,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-63",
       "Artículo 63. Inspección."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title5",
+      "art-45",
+      "Artículo 45. Medidas tendentes a facilitar el retorno."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas usuarias de servic"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-10",
+      "Artículo 10. La propuesta de actuación."
     ]
   ],
   "facto": [
@@ -91837,6 +92029,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "facsimiles": [
@@ -92865,6 +93075,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-91",
       "Artículo 91. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
     ]
   ],
   "farmacologicas": [
@@ -95381,6 +95597,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-145",
       "Artículo 145. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-39",
+      "Artículo 39. Circunstancias agravantes y atenuantes"
     ]
   ],
   "facturae": [

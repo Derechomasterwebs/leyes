@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title3",
       "art-11",
       "Artículo 11. Documentación."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-40",
+      "Artículo 40. Licencia de marisqueo a pie."
     ]
   ],
   "dnsh": [
@@ -1157,6 +1163,14 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title4",
       "art-16",
       "Artículo 16. Declaración de Nueva Empresa."
+    ]
+  ],
+  "dnt": [
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
     ]
   ]
 };

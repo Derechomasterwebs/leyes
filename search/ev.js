@@ -3693,6 +3693,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Documentación para la autorización de un es"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los organizadore"
     ]
   ],
   "evaluar": [
@@ -5523,6 +5529,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-104-ter",
+      "Artículo 104 ter. Tipos de establecimientos."
     ]
   ],
   "evoquen": [
@@ -14237,6 +14249,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-11",
+      "Artículo 11. Derecho de acceso al entorno."
     ]
   ],
   "evidencia": [
@@ -18519,6 +18537,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Estrategia de igualdad de género."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
     ]
   ],
   "evita": [
@@ -18877,6 +18901,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-15",
+      "Artículo 15. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "evaluen": [
@@ -21027,6 +21057,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de participación en el ámbito de l"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los Proyectos de Ordenación."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-20",
+      "Artículo 20. Fines y contenido de los mapas."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de planes y programas someti"
     ]
   ],
   "evaluables": [
@@ -22027,6 +22075,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Miembros de las colectividades vascas."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del director general o directora "
     ]
   ],
   "evacuara": [
@@ -23075,6 +23129,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-77",
       "Artículo 77. Servicio de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-13",
+      "Artículo 13. Pastos provenientes de la actividad agríco"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-47",
+      "Artículo 47. Faltas muy graves."
     ]
   ],
   "evaporada": [
@@ -24089,6 +24155,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-21",
       "Artículo 21. Prevención de la violencia sobre la mujer."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-56",
+      "Artículo 56. Personas responsables."
     ]
   ],
   "evacuaran": [
@@ -25657,6 +25729,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-39",
       "Artículo 39. Procedimiento."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-14",
+      "Artículo 14. Tipos de procedimientos."
     ]
   ],
   "evaluarle": [
@@ -29185,6 +29263,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-66",
       "Artículo 66. Calidad y evaluación del Sistema Extremeño"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de los proyectos que se tien"
     ]
   ],
   "evaluadores": [
@@ -29649,6 +29733,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-170",
       "Artículo 170. Evaluación de los centros docentes."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-24",
+      "Artículo 24. Reglas de la evaluación ex ante."
     ]
   ],
   "evaluarlos": [
@@ -30463,6 +30553,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-11",
       "Artículo 11. Promoción y protección de la sanidad ambie"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Terminales, estaciones, apeaderos de los t"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-24",
+      "Artículo 24. Adaptación de los itinerarios peatonales."
     ]
   ],
   "evacue": [
@@ -32891,6 +32993,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-52",
+      "Artículo 52. Daños por retraso en la ejecución de aprov"
     ]
   ],
   "evacuada": [
@@ -33785,6 +33893,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-22",
       "Artículo 22. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evisceracion": [
@@ -36223,6 +36337,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-119",
       "Artículo 119. Modificación del artículo 8 de la Ley 19/"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-8",
+      "Artículo 8. Suspensión de la condición de perro de asis"
     ]
   ],
   "evaluandose": [

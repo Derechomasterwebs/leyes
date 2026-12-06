@@ -7411,6 +7411,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-20",
       "Artículo 20. Comisión especial de cuentas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-66",
+      "Artículo 66. Escuelas oficiales de idiomas."
     ]
   ],
   "nulo": [
@@ -17827,6 +17833,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-51",
+      "Artículo 51. Inspección."
     ]
   ],
   "numericas": [
@@ -18021,6 +18033,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-85",
       "Artículo 85. Aprendizajes."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
     ]
   ],
   "nupcias": [
@@ -27245,6 +27263,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 5/2002, de "
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "nubesara": [
@@ -27655,6 +27679,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2009-12211",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2009-12211",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2009-12211",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la administración."
     ]
   ],
   "nutrir": [
@@ -28155,6 +28197,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-43",
       "Artículo 43. Fondo para la gestión de la pesca."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo para la gestión de la pesca en aguas"
     ]
   ],
   "nucleido": [
@@ -28373,6 +28421,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración regional."
+    ],
+    [
+      "BOE-A-2009-12211",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "nutriendose": [
@@ -28447,6 +28501,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios rectores."
+    ]
+  ],
+  "nullius": [
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-6",
+      "Artículo 6. Propiedad de los ejemplares de especies obj"
     ]
   ]
 };

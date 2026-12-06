@@ -11741,6 +11741,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Aprobación del proyecto y declaración de u"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title6",
+      "art-46",
+      "Artículo 46. Competencias del departamento responsable "
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-124",
+      "Artículo 124. Obligación de restauración del monte daña"
     ]
   ],
   "ejecuta": [
@@ -14393,6 +14405,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-5",
       "Artículo 5. Prerrogativas, competencias y potestades de"
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejecutividad de las resoluciones."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones constitutivas de delito o fal"
     ]
   ],
   "ejes": [
@@ -26279,6 +26303,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-16",
       "Artículo 16. Declaración de Nueva Empresa."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-128",
+      "Artículo 128. Potestad sancionadora."
     ]
   ],
   "ejecutarse": [
@@ -32897,6 +32933,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-56",
       "Artículo 56. Sistema de evaluación."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-35",
+      "Artículo 35. Planes de Ordenación de los Recursos Fores"
     ]
   ],
   "ejercerse": [
@@ -37661,6 +37703,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-102",
       "Artículo 102. Ejecución subsidiaria de medidas preventi"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-124",
+      "Artículo 124. Obligación de restauración del monte daña"
     ]
   ],
   "ejecutando": [
@@ -42181,6 +42229,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-64",
       "Artículo 64. Acción social e individual de responsabili"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-26",
+      "Artículo 26. Deslinde y amojonamiento."
     ]
   ],
   "ejerciten": [
@@ -43387,6 +43441,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-24",
       "Artículo 24. Modificación del anexo 1 de la Ley 6/2009."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ejecutoria": [
@@ -44223,6 +44283,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-13",
       "Artículo 13. Auxiliares de Policía."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-51",
+      "Artículo 51. Licencia de aprovechamiento."
     ]
   ],
   "ejemplaridad": [
@@ -44585,6 +44651,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de conducta."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-53",
+      "Artículo 53. Publicidad de la conducta infractora."
     ]
   ],
   "ejercientes": [
@@ -49047,6 +49119,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-19",
       "Artículo 19. Promoción y protección de artistas, intérp"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los organizadore"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los artistas, in"
     ]
   ],
   "ejecutorio": [
@@ -49607,6 +49697,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-42",
       "Artículo 42. Requisitos."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title3",
+      "art-15",
+      "Artículo 15. Subrogación en el ejercicio de competencia"
     ]
   ],
   "ejecutor": [
@@ -52831,6 +52927,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias que las entidades locales ejer"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de abstención de los miembros del C"
     ]
   ],
   "ejecutabilidad": [

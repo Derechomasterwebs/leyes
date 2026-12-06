@@ -10273,6 +10273,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title6",
+      "art-75",
+      "Artículo 75. Puerto base."
     ]
   ],
   "mantiene": [
@@ -19601,6 +19607,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-56",
       "Artículo 56. Competencia de gestión y poder de represen"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title6",
+      "art-48",
+      "Artículo 48. Competencias de los municipios."
     ]
   ],
   "maniobras": [
@@ -35487,6 +35499,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-4",
       "Artículo 4. Sistema universitario vasco."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-29",
+      "Artículo 29. Principios generales."
     ]
   ],
   "manejo": [
@@ -61815,6 +61833,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-71",
       "Artículo 71. Sociedades Locales de Cazadores y otras en"
+    ],
+    [
+      "BOE-A-2010-597",
+      "title4",
+      "art-38",
+      "Artículo 38. Composición del Consejo de Comunidades Ext"
     ]
   ],
   "mandatarios": [
@@ -73299,6 +73323,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-10",
       "Artículo 10. Concepto de usuaria o usuario turísticos."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "manifestadas": [
@@ -78271,6 +78301,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Confidencialidad de otros datos especialmen"
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
     ]
   ],
   "madres": [
@@ -85207,6 +85243,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title13",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-32",
+      "Artículo 32. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-36",
+      "Artículo 36. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios pedagógicos."
     ]
   ],
   "marginal": [
@@ -86573,6 +86627,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesiones."
     ]
   ],
   "materializado": [
@@ -87611,6 +87671,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del capítulo I del título II d"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias básicas."
     ]
   ],
   "materializacion": [
@@ -103125,6 +103191,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-30",
       "Artículo 30. Derechos de las mujeres prostituidas."
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "maria": [
@@ -106883,6 +106955,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-108",
       "Artículo 108. Custodia de títulos."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title4",
+      "art-32",
+      "Artículo 32. Del Consejo de Participación."
     ]
   ],
   "magistrado": [
@@ -109639,6 +109717,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-151",
+      "Artículo 151. Suspensión condicional y remisión de la s"
     ]
   ],
   "mantenida": [
@@ -115991,6 +116075,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-22",
+      "Artículo 22. Inventario de fondos."
     ]
   ],
   "mayoracion": [
@@ -118445,6 +118535,84 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-147",
       "Artículo 147. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-28",
+      "Artículo 28. Objetivos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-29",
+      "Artículo 29. Clasificación de las zonas de explotación "
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-38",
+      "Artículo 38. Extinción de las autorizaciones de explota"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-39",
+      "Artículo 39. Licencia de marisqueo."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title6",
+      "art-76",
+      "Artículo 76. Autorización de construcción."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title6",
+      "art-77",
+      "Artículo 77. Modernización y reconversión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title11",
+      "art-117",
+      "Artículo 117. Actuaciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title12",
+      "art-123-bis",
+      "Artículo 123 bis. Colaboración en la vigilancia."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-136",
+      "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "mancomunada": [
@@ -122273,6 +122441,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-143",
       "Artículo 143. Suspensión de actividades y otras medidas"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title10",
+      "art-115-bis",
+      "Artículo 115 bis. Coordinación de las actuaciones de in"
     ]
   ],
   "matriculadas": [
@@ -127421,6 +127595,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-18",
       "Artículo 18. Formación y capacitación de los profesiona"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-139",
+      "Artículo 139. Equipos de ciclo."
     ]
   ],
   "mamparas": [
@@ -127763,6 +127943,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. Aprovechamientos resineros."
     ]
   ],
   "maquina": [
@@ -129797,6 +129983,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-144",
       "Artículo 144. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "marquista": [
@@ -130639,6 +130831,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-56",
       "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2009-11417",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos de gestión de Corporación Pública E"
     ]
   ],
   "marginales": [
@@ -132299,6 +132497,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
     ]
   ],
   "maderas": [
@@ -136375,6 +136579,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-115",
+      "Artículo 115. Régimen de prescripción de las infraccion"
     ]
   ],
   "matroneria": [
@@ -139165,6 +139375,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-106-ter",
       "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-104-bis",
+      "Artículo 104 bis. Las empresas de transformación."
     ]
   ],
   "macroprudenciales": [
@@ -142393,6 +142609,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-85",
       "Artículo 85. Infracciones leves y sus sanciones."
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "manto": [
@@ -145615,6 +145837,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Planificación de la política deportiva."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-13",
+      "Artículo 13. Pastos provenientes de la actividad agríco"
     ]
   ],
   "masculino": [
@@ -149153,6 +149381,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "matea": [
@@ -150519,6 +150771,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title9",
+      "art-112",
+      "Artículo 112. Definición."
     ]
   ],
   "marineras": [
@@ -150539,6 +150797,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title9",
+      "art-113",
+      "Artículo 113. Actividades."
     ]
   ],
   "manejando": [
@@ -150969,6 +151233,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-94",
       "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title9",
+      "art-112",
+      "Artículo 112. Definición."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title9",
+      "art-113",
+      "Artículo 113. Actividades."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title13",
+      "art-126",
+      "Artículo 126. Registros."
     ]
   ],
   "marineros": [
@@ -151051,6 +151333,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-20",
+      "Artículo 20. El juego y la apuesta en los Centros de Oc"
     ]
   ],
   "marchas": [
@@ -152827,6 +153115,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-100",
+      "Artículo 100. Infracciones."
     ]
   ],
   "maratones": [
@@ -152849,6 +153143,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "mantuviese": [
@@ -155667,6 +155967,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-42",
+      "Artículo 42. Definición de los aprovechamientos foresta"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-56",
+      "Artículo 56. Aprovechamientos maderables y leñosos en m"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-57",
+      "Artículo 57. Aprovechamientos maderables y leñosos en m"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-58",
+      "Artículo 58. Régimen de los aprovechamientos forestales"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-88",
+      "Artículo 88. Planificación para la prevención y defensa"
     ]
   ],
   "materializando": [
@@ -156299,6 +156629,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
     ]
   ],
   "matachispas": [
@@ -156749,6 +157085,54 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-153",
       "Artículo 153. Sanciones en materia de ordenación del se"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-13",
+      "Artículo 13. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-28",
+      "Artículo 28. Objetivos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title10",
+      "art-114",
+      "Artículo 114. Objetivos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title13",
+      "art-126",
+      "Artículo 126. Registros."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-136",
+      "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-139",
+      "Artículo 139. Clases de sanciones."
     ]
   ],
   "martillos": [
@@ -157329,6 +157713,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-3",
+      "Artículo 3. Tramitación de la solicitud."
     ]
   ],
   "mandarle": [
@@ -158497,6 +158887,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "marcaciones": [
@@ -159183,6 +159585,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-50",
       "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. Aprovechamientos resineros."
     ]
   ],
   "magenta": [
@@ -159399,6 +159807,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-59",
       "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-56",
+      "Artículo 56. Aprovechamientos maderables y leñosos en m"
     ]
   ],
   "marinus": [
@@ -160383,6 +160797,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Modelo catalán de administración electrónic"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "mandoles": [
@@ -162141,6 +162561,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-20659",
+      "title2",
+      "art-9",
+      "Artículo 9. Colaboración y cooperación entre empresas d"
     ]
   ],
   "masculinizadas": [
@@ -162445,6 +162871,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Confidencialidad de otros datos especialmen"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-8",
+      "Artículo 8. Suspensión de la condición de perro de asis"
     ]
   ],
   "mainstreaming": [
@@ -164063,6 +164507,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Las licencias y el permiso especial de pesc"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-12",
+      "Artículo 12. Reservas marinas."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title11",
+      "art-118",
+      "Artículo 118. Objetivos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "mariscador": [
@@ -164655,6 +165129,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-68",
       "Artículo 68. Prórroga extraordinaria de los títulos hab"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title2",
+      "art-6",
+      "Artículo 6. Planes y programas sometidos a evaluación a"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-56",
+      "Artículo 56. Concesiones experimentales."
     ]
   ],
   "maduren": [
@@ -164961,6 +165447,42 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-133",
       "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-13",
+      "Artículo 13. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title7",
+      "art-93",
+      "Artículo 93. Entidades asociativas."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title10",
+      "art-114-bis",
+      "Artículo 114 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title10",
+      "art-115-bis",
+      "Artículo 115 bis. Coordinación de las actuaciones de in"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "matriculaciones": [
@@ -165231,6 +165753,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-32",
       "Artículo 32. Suministro de información relativa al volu"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Agentes."
     ]
   ],
   "madex": [
@@ -165574,6 +166102,38 @@ window.BOE_SEARCH_SHARDS["ma"] = {
   "matabuena": [
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "magnificas": [
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "manzanedo": [
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "maillo": [
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "madronal": [
+    [
+      "BOE-A-2009-815",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."

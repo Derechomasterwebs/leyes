@@ -13347,6 +13347,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-26",
       "Artículo 26. Finalidad y contenido."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-156",
+      "Artículo 156. Medidas cautelares."
     ]
   ],
   "razonado": [
@@ -14195,6 +14201,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-27",
       "Artículo 27. Consejeros elegidos en representación de l"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido."
     ]
   ],
   "racionalizacion": [
@@ -21117,6 +21129,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-16",
       "Artículo 16. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-99",
+      "Artículo 99. Medidas cautelares en el procedimiento san"
     ]
   ],
   "rastrojeras": [
@@ -21377,6 +21395,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title14",
       "art-212",
       "Artículo 212. Infracciones en materia de ordenación de "
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de productos fitosanitarios."
     ]
   ],
   "radiodifusion": [
@@ -26435,6 +26465,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-49",
       "Artículo 49. Cierre de empresas o sus instalaciones y s"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-29",
+      "Artículo 29. Tramitación de los dictámenes relativos a "
     ]
   ],
   "ratifican": [
@@ -31345,6 +31381,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-50",
       "Artículo 50. Establecimiento de criterios de calidad."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title10",
+      "art-81",
+      "Artículo 81. Acreditación."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-87",
+      "Artículo 87. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-92",
+      "Artículo 92. Infracciones graves."
     ]
   ],
   "rangos": [
@@ -32507,6 +32567,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Otros supuestos especiales."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades y principios generales."
     ]
   ],
   "racionalizar": [
@@ -34705,6 +34771,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-28",
       "Artículo 28. Otras medidas de simplificación administra"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-21",
+      "Artículo 21. Estacionamientos."
     ]
   ],
   "razonamiento": [
@@ -44411,6 +44483,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Principios generales de actuación."
     ]
   ],
   "ratificando": [
@@ -45321,6 +45399,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de inclusión."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-30",
+      "Artículo 30. Derechos públicos de adquisición preferent"
     ]
   ],
   "razonamientos": [
@@ -45565,6 +45655,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-96",
       "Artículo 96. Medidas provisionales en procedimientos po"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-95",
+      "Artículo 95. Medidas provisionales."
     ]
   ],
   "razone": [
@@ -49533,6 +49629,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-13",
+      "Artículo 13. Pastos provenientes de la actividad agríco"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "rampas": [
@@ -49871,6 +49985,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-20",
       "Artículo 20. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-14",
+      "Artículo 14. Rejas y sistemas de protección de canales "
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
     ]
   ],
   "radios": [
@@ -53895,6 +54021,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-46",
       "Artículo 46. Medidas provisionales previas inmediatas."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-22",
+      "Artículo 22. Nombramiento."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-65",
+      "Artículo 65. Medidas provisionales inmediatas."
     ]
   ],
   "raspadura": [
@@ -58023,6 +58161,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "rastreos": [
@@ -58567,6 +58711,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-28",
+      "Artículo 28. Servicios a los miembros de las comunidade"
     ]
   ],
   "raciones": [
@@ -61537,6 +61687,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
     ]
   ],
   "radiooperador": [
@@ -67047,6 +67203,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-95",
       "Artículo 95. Programas de estancias temporales."
+    ]
+  ],
+  "ramoneo": [
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "ralo": [
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -14329,6 +14329,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-38",
       "Artículo 38. Licencias."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-52",
+      "Artículo 52. Auditorías e inspecciones internas."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-4",
+      "Artículo 4. Adquisición y reconocimiento de la condició"
     ]
   ],
   "llegasen": [
@@ -24433,6 +24445,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title21",
       "art-492",
       "Artículo 492."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-61",
+      "Artículo 61. Falta de colaboración y obstaculización."
     ]
   ],
   "llevasen": [
@@ -24489,6 +24507,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title13",
       "art-68",
       "Artículo 68. Infracciones."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title8",
+      "art-70",
+      "Artículo 70. Procedimiento y efectos."
     ]
   ],
   "llegare": [
@@ -27415,6 +27439,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Promoción de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Terminales, estaciones, apeaderos de los t"
     ]
   ],
   "lleida": [

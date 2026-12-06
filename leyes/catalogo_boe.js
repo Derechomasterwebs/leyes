@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-06T20:06:08.789575+00:00",
-  "totalNormas": 4930,
+  "actualizado": "2026-12-06T21:06:46.221269+00:00",
+  "totalNormas": 4980,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -653258,6 +653258,6958 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "6/2009"
+      ]
+    },
+    "BOE-A-2010-735": {
+      "idBoe": "BOE-A-2010-735",
+      "titulo": "Ley 24/2009, de 23 de diciembre, del Síndic de Greuges.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091223",
+      "fechaPublicacion": "20100118",
+      "fechaActualizacionBoe": "20251219T123618Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2009/12/23/24",
+      "indiceScript": "leyes/BOE-A-2010-735/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 89,
+      "totalBloques": 10,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 89,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Se declara la inconstitucionalidad y nulidad del apartado b) por Sentencia del TC 46/2015, de 5 de marzo. Ref. BOE-A-2015-3824.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y principios de actuación.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de actuación.",
+          "nota": "Se declara que no es inconstitucional el apartado 1, interpretado en los términos expresados en el fundamente jurídico 3, por Sentencia 46/2015, de 5 de marzo. Ref. BOE-A-2015-3824",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Carta de los derechos de los usuarios de los servicios del Síndic de Greuges.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Condiciones de elegibilidad.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Causas de incompatibilidad.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento de elección.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Toma de posesión.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Duración del mandato.",
+          "nota": "Se modifica por el art. único de la Ley 4/2022, de 6 de abril. Ref. BOE-A-2022-6400",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Declaración de intereses.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Prerrogativas y garantías.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tratamiento protocolario.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Causas de cese y suspensión.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Procedimientos de cese y suspensión.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ejercicio del cargo en funciones en caso de cese o suspensión.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Clases de adjuntos.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Adjunto o adjunta general.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Adjuntos sectoriales.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Adjunto o adjunta para la defensa de los derechos de los niños y de los adolescentes.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Condiciones de elegibilidad y causas de incompatibilidad.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Nombramiento.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Garantías.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Cese.",
+          "nota": "Ref. BOE-A-2010-735 (vigencia 2009-12-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "24/2009"
+      ]
+    },
+    "BOE-A-2010-739": {
+      "idBoe": "BOE-A-2010-739",
+      "titulo": "Ley 3/2009, de 27 de noviembre, de creación del Instituto Cántabro de Servicios Sociales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091127",
+      "fechaPublicacion": "20100118",
+      "fechaActualizacionBoe": "20251219T123618Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091224",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2009/11/27/3",
+      "indiceScript": "leyes/BOE-A-2010-739/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 38,
+      "totalBloques": 11,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 38,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación, naturaleza jurídica y adscripción.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines y funciones.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-2",
+          "titulo": "Artículo 1. Estatuto.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-2",
+          "titulo": "Artículo 2. Principios generales de actuación.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de personal.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Recursos económicos.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen presupuestario.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen patrimonial.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Peculiaridades en materia de responsabilidad patrimonial.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de conciertos y convenios.",
+          "nota": "Se modifica el apartado 2 por el art. 13 de la Ley 2/2017, de 24 de febrero. Ref. BOE-A-2017-3025",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-2",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-2",
+          "titulo": "Artículo 4. Potestades administrativas generales.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5-2",
+          "titulo": "Artículo 5. Órganos de gobierno.",
+          "nota": "Se modifica el apartado 1 por la disposición final 5.2 de la Ley 8/2010, de 23 de diciembre. Ref. BOE-A-2011-1141",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-2",
+          "titulo": "Artículo 6. Composición del Consejo General.",
+          "nota": "Se modifica el apartado 2.c) por el art. 18 de la Ley 6/2015, de 28 de diciembre. Ref. BOE-A-2016-478",
+          "derogado": false
+        },
+        {
+          "slug": "art-7-2",
+          "titulo": "Artículo 7. Funciones del Consejo General.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8-2",
+          "titulo": "Artículo 8. Funcionamiento del Consejo General.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9-2",
+          "titulo": "Artículo 9. Estatuto jurídico de la Dirección del Instituto.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10-2",
+          "titulo": "Artículo 10. Funciones de la Dirección.",
+          "nota": "Se deroga la letra h) por la disposición derogatoria 3.c) de la Ley 5/2011, de 29 de diciembre. Ref. BOE-A-2012-552",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Subdirecciones.",
+          "nota": "Se modifica el apartado 2 por el art. 21.2 de la Ley 5/2011, de 29 de diciembre. Ref. BOE-A-2012-552",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Estructura orgánica.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Relaciones de puestos de trabajo.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Selección de personal.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Provisión de puestos de trabajo.",
+          "nota": "Ref. BOE-A-2010-739 (vigencia 2009-12-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2009"
+      ]
+    },
+    "BOE-A-2010-597": {
+      "idBoe": "BOE-A-2010-597",
+      "titulo": "Ley 6/2009, de 17 de diciembre, del Estatuto de los extremeños en el exterior.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091217",
+      "fechaPublicacion": "20100115",
+      "fechaActualizacionBoe": "20251219T123617Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2009/12/17/6",
+      "indiceScript": "leyes/BOE-A-2010-597/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 47,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 47,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Información.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Compartir la vida social extremeña.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Participación en asuntos relacionados con la emigración.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Retorno.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acceso al patrimonio cultural de Extremadura.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Servicios, prestaciones y ayudas de la Junta de Extremadura.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Acceso a viviendas protegidas.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Participación de las personas mayores.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Participación de la juventud e infancia.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Igualdad entre géneros.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Participación en programas de la Junta de Extremadura relacionados con el empleo.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Acceso a los servicios de carácter social, lúdico y deportivo.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Educación.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Participación de los extremeños retornados en programas y convocatorias de la Junta de Extremadura.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Asesoramiento para la creación de empresas en Extremadura.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Carné de extremeño en el exterior.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Reconocimiento.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Requisitos para el reconocimiento.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Denominación de las comunidades extremeñas.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cancelación del reconocimiento.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Objeto del reconocimiento.",
+          "nota": "Ref. BOE-A-2010-597 (vigencia 2009-12-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2009"
+      ]
+    },
+    "BOE-A-2010-658": {
+      "idBoe": "BOE-A-2010-658",
+      "titulo": "Ley 7/2009, de 22 de diciembre, de Servicios Sociales de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091222",
+      "fechaPublicacion": "20100116",
+      "fechaActualizacionBoe": "20251219T123617Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100117",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2009/12/22/7",
+      "indiceScript": "leyes/BOE-A-2010-658/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 108,
+      "totalBloques": 10,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 108,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. El Sistema Riojano de Servicios Sociales.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sistema Público Riojano de Servicios Sociales.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derecho subjetivo a los servicios sociales.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Titulares del derecho a los servicios sociales.",
+          "nota": "Se modifica el apartado 1 por el art. 10.1 de la Ley 7/2021, de 27 de diciembre. Ref. BOE-A-2022-341",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principios del Sistema Público Riojano de Servicios Sociales.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos de las personas usuarias.",
+          "nota": "Se modifica por el art. 10.1 de la Ley 6/2025, de 21 de julio. Ref. BOE-A-2025-16835",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos de los profesionales de los servicios sociales.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deberes de las personas usuarias de los servicios sociales.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Deberes del personal profesional de los servicios sociales.",
+          "nota": "Se modifica por el art. 10.2 de la Ley 6/2025, de 21 de julio. Ref. BOE-A-2025-16835",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Objetivos del Sistema Público Riojano de Servicios Sociales.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Reserva de denominación.",
+          "nota": "Se modifica el apartado 1 por el art. 10.3 de la Ley 6/2025, de 21 de julio. Ref. BOE-A-2025-16835",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Estructura.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modalidades de atención.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Descripción.",
+          "nota": "Se modifica por el art. 13.1 de la Ley 17/2022, de 29 de diciembre. Ref. BOE-A-2023-1959",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funciones.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Descripción.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Recursos.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Servicios.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Prestaciones.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Definición del Catálogo de servicios y prestaciones.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Catálogo de servicios y prestaciones del Sistema Público Riojano de Servicios Sociales.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Cartera de servicios y prestaciones del Sistema Público Riojano de Servicios Sociales.",
+          "nota": "Ref. BOE-A-2010-658 (vigencia 2010-01-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2009"
+      ]
+    },
+    "BOE-A-2010-733": {
+      "idBoe": "BOE-A-2010-733",
+      "titulo": "Ley 22/2009, de 23 de diciembre, de ordenación sostenible de la pesca en aguas continentales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091223",
+      "fechaPublicacion": "20100118",
+      "fechaActualizacionBoe": "20251219T123617Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2009/12/23/22",
+      "indiceScript": "leyes/BOE-A-2010-733/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 62,
+      "totalBloques": 6,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 62,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica el apartado h) por el art. 54 de la Ley 9/2011,de 29 de diciembre. Ref. BOE-A-2012-546.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Gestión de la pesca y de los ecosistemas acuáticos continentales.",
+          "nota": "Se modifica el apartado 3 y se añade el apartado 4 por el art. 55.1 y 2 de la Ley 9/2011, de 29 de diciembre. Ref. BOE-A-2012-546.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derecho a pescar.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Propiedad de los ejemplares de especies objeto de pesca.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comercialización de los ejemplares de especies objeto de pesca.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comisión para la Conservación de las Especies Acuícolas.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Autorizaciones y concesiones sobre el dominio público hidráulico.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de caudales de mantenimiento.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Variación de caudales circulantes.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Alteración del volumen o el caudal de masas de agua.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Caudal mínimo para las aguas de reserva genética.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Rejas y sistemas de protección de canales de derivación de aguas.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Conectividad del curso.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Calidad de las aguas y del ecosistema acuático continental.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Conservación de las zonas de freza.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Clasificación de las especies de peces y de crustáceos a efectos de la pesca.",
+          "nota": "Se modifican los apartados 7 y 8 por el art. 56 de la Ley 9/2011, de 29 de diciembre. Ref. BOE-A-2012-546.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Tamaños de captura de peces y de crustáceos.",
+          "nota": "Se modifica el apartado 2 por el art. 57 de la Ley 9/2011, de 29 de diciembre. Ref. BOE-A-2012-546.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Pesca científica y control poblacional.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Control de especies.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Autorización de repoblaciones, reintroducciones y translocaciones.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Prohibición de introducciones, repoblaciones y translocaciones de especies alóctonas.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Clasificación de las aguas continentales en lo que se refiere a la gestión de la pesca.",
+          "nota": "Ref. BOE-A-2010-733 (vigencia 2010-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Clasificación de los tramos de cursos y las masas de agua continental en lo que se refiere a la pesca.",
+          "nota": "Se deroga el apartado 3 por el art. 58 de la Ley 9/2011, de 29 de diciembre. Ref. BOE-A-2012-546.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "22/2009"
+      ]
+    },
+    "BOE-A-2009-20659": {
+      "idBoe": "BOE-A-2009-20659",
+      "titulo": "Ley 5/2009, de 20 de octubre, de Ordenación del Transporte y la Movilidad por Carretera.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091020",
+      "fechaPublicacion": "20091222",
+      "fechaActualizacionBoe": "20251219T120510Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091022",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2009/10/20/5",
+      "indiceScript": "leyes/BOE-A-2009-20659/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios básicos y objetivos de la regulación del sector del transporte.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Conceptos.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Planificación.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Los servicios de transporte por carretera.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Gestión de servicios públicos en materia de transporte por carretera.",
+          "nota": "Se suprime el apartado 4 pasando el apartado 5 a ser apartado 4 por el art. 11 de la Ley 9/2010, de 23 de diciembre. Ref. BOE-A-2011-8629.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Colaboración y cooperación entre empresas de transporte y la Administración.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Normas aplicables a las distintas clases de servicios.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Coordinación de servicios urbanos e interurbanos.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Alcance del régimen sancionador en materia de transporte por carretera.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Infracciones, sanciones y procedimiento.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Órganos competentes para el ejercicio de la potestad sancionadora.",
+          "nota": "Ref. BOE-A-2009-20659 (vigencia 2009-10-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2009"
+      ]
+    },
+    "BOE-A-2009-20771": {
+      "idBoe": "BOE-A-2009-20771",
+      "titulo": "Ley 19/2009, de 26 de noviembre, del acceso al entorno de las personas acompañadas de perros de asistencia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091126",
+      "fechaPublicacion": "20091224",
+      "fechaActualizacionBoe": "20251219T120510Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100203",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2009/11/26/19",
+      "indiceScript": "leyes/BOE-A-2009-20771/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 32,
+      "totalBloques": 2,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 32,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación de los perros de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Adquisición y reconocimiento de la condición de perro de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acreditación e identificación de los perros de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Condiciones higiénicas y sanitarias de los perros de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Responsables del perro de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Suspensión de la condición de perro de asistencia.",
+          "nota": "Se modifica el apartado 1.d) por el art. 119 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2011-547.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Pérdida de la condición de perro de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Efectos de los acuerdos de suspensión y pérdida de la condición de perro de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derecho de acceso al entorno.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Determinación de los lugares, locales, establecimientos, alojamientos, transportes y espacios públicos o de uso público.",
+          "nota": "Se modifica la letra c) por la disposición adicional 2 de la Ley 13/2014, de 30 de octubre. Ref. BOE-A-2014-11992.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho de acceso de los usuarios al mundo laboral.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ejercicio de los derechos de los usuarios de perros de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Limitaciones del derecho de acceso al entorno de los usuarios de perros de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derecho de acceso al entorno de los adiestradores y agentes de socialización.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligaciones de usuarios, propietarios, adiestradores y agentes de socialización de perros de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requerimiento de documentación.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Responsabilidad de los usuarios.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Requisitos para la autorización de centros de adiestramiento de perros de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Obligaciones de los centros de adiestramiento.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Procedimiento de autorización de los centros de adiestramiento de perros de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Órganos competentes para la autorización de los centros de adiestramiento de perros de asistencia.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Infracciones.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Sujetos responsables.",
+          "nota": "Ref. BOE-A-2009-20771 (vigencia 2010-02-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2009"
+      ]
+    },
+    "BOE-A-2009-20654": {
+      "idBoe": "BOE-A-2009-20654",
+      "titulo": "Ley 5/2009, de 26 de noviembre, de medidas urgentes para la modernización del sector del transporte público de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091126",
+      "fechaPublicacion": "20091222",
+      "fechaActualizacionBoe": "20251219T120509Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091130",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2009/11/26/5",
+      "indiceScript": "leyes/BOE-A-2009-20654/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Servicios públicos de transporte regular permanente de uso general.",
+          "nota": "Se deroga por la disposición derogatoria única de Ley 10/2016, de 19 de julio. Ref. BOE-A-2016-8270#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Optimización de los recursos públicos en los servicios de transporte escolar.",
+          "nota": "Ref. BOE-A-2009-20654 (vigencia 2009-11-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2009"
+      ]
+    },
+    "BOE-A-2009-20657": {
+      "idBoe": "BOE-A-2009-20657",
+      "titulo": "Ley 5/2009, de 25 de noviembre, de medidas urgentes en materia de transporte público regular, permanente y de uso general de viajeros por carretera.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091125",
+      "fechaPublicacion": "20091222",
+      "fechaActualizacionBoe": "20251219T120509Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091202",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2009/11/25/5",
+      "indiceScript": "leyes/BOE-A-2009-20657/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Prórroga de las concesiones autonómicas.",
+          "nota": "Ref. BOE-A-2009-20657 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Derecho de preferencia en la contratación de servicios de transporte regular de uso especial.",
+          "nota": "Ref. BOE-A-2009-20657 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Servicios de transporte a la demanda.",
+          "nota": "Se deroga por la disposición derogatoria única.a) del Decreto-ley 4/2021, de 4 de junio. Ref. BOE-A-2021-12406#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2009"
+      ]
+    },
+    "BOE-A-2009-20073": {
+      "idBoe": "BOE-A-2009-20073",
+      "titulo": "Ley 10/2009, de 20 de noviembre, de creación del Comité Valenciano para los Asuntos Europeos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091120",
+      "fechaPublicacion": "20091215",
+      "fechaActualizacionBoe": "20251219T120505Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2009/11/20/10",
+      "indiceScript": "leyes/BOE-A-2009-20073/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación, naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2009-20073 (vigencia 2009-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sede.",
+          "nota": "Ref. BOE-A-2009-20073 (vigencia 2009-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos.",
+          "nota": "Ref. BOE-A-2009-20073 (vigencia 2009-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de actuación del Comité.",
+          "nota": "Ref. BOE-A-2009-20073 (vigencia 2009-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2009-20073 (vigencia 2009-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Materias.",
+          "nota": "Ref. BOE-A-2009-20073 (vigencia 2009-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición.",
+          "nota": "Se modifica por el art. 110 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-1859#a1-22",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Nombramiento, mandato y cese de las personas integrantes del Comité.",
+          "nota": "Se modifica por el art. 110 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-1859#a1-22",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Organización.",
+          "nota": "Ref. BOE-A-2009-20073 (vigencia 2009-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funcionamiento.",
+          "nota": "Se modifica por el art. 110 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-1859#a1-22",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El observatorio de políticas europeas.",
+          "nota": "Se modifica por el art. 110 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-1859#a1-22",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones del Observatorio.",
+          "nota": "Ref. BOE-A-2009-20073 (vigencia 2009-11-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2009"
+      ]
+    },
+    "BOE-A-2009-20072": {
+      "idBoe": "BOE-A-2009-20072",
+      "titulo": "Ley 9/2009, de 20 de noviembre, de accesibilidad universal al sistema de transportes de la Comunitat Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091120",
+      "fechaPublicacion": "20091215",
+      "fechaActualizacionBoe": "20251219T120504Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091215",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2009/11/20/9",
+      "indiceScript": "leyes/BOE-A-2009-20072/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 49,
+      "totalBloques": 5,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 49,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principio de coordinación entre las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Se modifica por la disposición final 1.1 de la Ley 8/2024, de 30 de diciembre. Ref. BOE-A-2025-717#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Accesibilidad universal del sistema de transporte.",
+          "nota": "Se modifican los apartados 1 y 3 por la disposición final 1.2 de la Ley 8/2024, de 30 de diciembre. Ref. BOE-A-2025-717#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios generales.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. De los itinerarios peatonales.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.3 de la Ley 8/2024, de 30 de diciembre. Ref. BOE-A-2025-717#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos de los viales destinados a los itinerarios peatonales.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Línea roja",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Principios generales.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Preferencia en los asientos y plazas reservadas.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Terminales, estaciones, apeaderos de los transportes terrestres.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Transporte ferroviario y tranviario.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Transportes de viajeros por carretera.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Paradas de los transportes de viajeros por carretera.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Líneas adaptadas.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Servicios de taxi.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Transportes regulares de uso especial y discrecional.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Vehículos de alquiler.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Otras terminales y estaciones.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Estacionamientos.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Principio general.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Medidas para la adaptación del sistema de transporte.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Adaptación de los itinerarios peatonales.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Adaptación de estaciones y terminales.",
+          "nota": "Ref. BOE-A-2009-20072 (vigencia 2009-12-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2009"
+      ]
+    },
+    "BOE-A-2009-17895": {
+      "idBoe": "BOE-A-2009-17895",
+      "titulo": "Ley 4/2009, de 20 de octubre, de aprovechamientos de recursos pastables.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091020",
+      "fechaPublicacion": "20091110",
+      "fechaActualizacionBoe": "20251219T120452Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091024",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2009/10/20/4",
+      "indiceScript": "leyes/BOE-A-2009-17895/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Exclusiones.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos competentes.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La comisión local de pastos.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Elaboración, aprobación y modificación de las ordenanzas de pastos.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contenido mínimo de las ordenanzas de pastos.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Formas de adjudicación.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Normas generales para la adjudicación.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Adjudicación directa.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Tipos de aprovechamientos.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Pastos provenientes de la actividad agrícola.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Pastos permanentes.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Segregación de fincas.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sanidad, identificación y bienestar animal.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Uso de productos fitosanitarios.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Actividad cinegética en pastos permanentes.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Mejora de las estructuras e infraestructuras ganaderas.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Vías pecuarias.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Actuaciones sobre pastos permanentes.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Fijación de precios.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Infracciones.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Responsables de las infracciones.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Sanciones.",
+          "nota": "Ref. BOE-A-2009-17895 (vigencia 2009-10-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2009"
+      ]
+    },
+    "BOE-A-2009-16733": {
+      "idBoe": "BOE-A-2009-16733",
+      "titulo": "Ley 3/2009, de 24 de septiembre, de Creación del Colegio Oficial de Profesionales en Ingeniería Química de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090924",
+      "fechaPublicacion": "20091021",
+      "fechaActualizacionBoe": "20251219T120444Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091003",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2009/09/24/3",
+      "indiceScript": "leyes/BOE-A-2009-16733/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2009-16733 (vigencia 2009-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2009-16733 (vigencia 2009-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines y funciones.",
+          "nota": "Ref. BOE-A-2009-16733 (vigencia 2009-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2009-16733 (vigencia 2009-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ámbito personal.",
+          "nota": "Ref. BOE-A-2009-16733 (vigencia 2009-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2009-16733 (vigencia 2009-10-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2009"
+      ]
+    },
+    "BOE-A-2009-13689": {
+      "idBoe": "BOE-A-2009-13689",
+      "titulo": "Ley 5/2009, de 30 de junio, de Servicios Sociales de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090630",
+      "fechaPublicacion": "20090820",
+      "fechaActualizacionBoe": "20251219T120426Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090711",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2009/06/30/5",
+      "indiceScript": "leyes/BOE-A-2009-13689/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 102,
+      "totalBloques": 11,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 102,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos de las políticas de servicios sociales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sistema de servicios sociales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Titulares de los derechos a los servicios sociales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios rectores del sistema de servicios sociales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos de las personas en cuanto destinatarias de los servicios sociales.",
+          "nota": "Redactada la letra b) conforme a la corrección de errores publicada en BOE núm. 283 de 24 de noviembre de 2009. Ref. BOE-A-2009-18737",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos de las personas usuarias de servicios sociales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Deberes en relación con los servicios sociales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Carta de derechos y deberes.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Sistema público de servicios sociales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Coordinación.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Estructura funcional.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Los servicios sociales generales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Centro de servicios sociales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones del centro de servicios sociales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Los servicios sociales especializados.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funciones de los servicios sociales especializados.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Estructura territorial del sistema público de servicios sociales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Áreas básicas de servicios sociales generales.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ámbito territorial de los servicios sociales especializados.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Formas de provisión de las prestaciones del Sistema Público de Servicios Sociales.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.1 de la Ley 11/2016, de 15 de diciembre. Ref. BOE-A-2017-491#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Gestión directa.",
+          "nota": "Ref. BOE-A-2009-13689 (vigencia 2009-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Concertación con entidades privadas de iniciativa social.",
+          "nota": "Se modifica por la disposición final 1.2 de la Ley 11/2016, de 15 de diciembre. Ref. BOE-A-2017-491#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Requisitos exigibles para el régimen de concierto.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.3 de la Ley 11/2016, de 15 de diciembre. Ref. BOE-A-2017-491#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Ámbito objetivo de la acción concertada.",
+          "nota": "Se modifica por la disposición final 1.4 de la Ley 11/2016, de 15 de diciembre. Ref. BOE-A-2017-491#df",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2009"
+      ]
+    },
+    "BOE-A-2009-13718": {
+      "idBoe": "BOE-A-2009-13718",
+      "titulo": "Ley 6/2009, de 6 de julio, de Centros de Ocio de Alta Capacidad de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090706",
+      "fechaPublicacion": "20090821",
+      "fechaActualizacionBoe": "20251219T120426Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090718",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2009/07/06/6",
+      "indiceScript": "leyes/BOE-A-2009-13718/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Centros de Ocio de Alta Capacidad.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Solicitud de aprobación.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Tramitación de la solicitud.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Resolución sobre la solicitud.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Efectos de la resolución.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ejecución del proyecto.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Proyectos de Ordenación de los Centros de Ocio de Alta Capacidad de Aragón.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Finalidad de los Proyectos de Ordenación.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contenido de los Proyectos de Ordenación.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tramitación de los Proyectos de Ordenación.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Aprobación de los Proyectos de Ordenación.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Efectos de la aprobación.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ejecución de la urbanización.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cesiones.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. El Consorcio.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Organización.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen de funcionamiento y financiero.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Competencias.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. El juego y la apuesta en los Centros de Ocio de Alta Capacidad.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Catálogo de juegos de azar autorizados en los Centros de Ocio de Alta Capacidad.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Material para la práctica de los juegos de azar en los Centros de Ocio de Alta Capacidad.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Registro de Juegos de Azar de los Centros de Ocio de Alta Capacidad.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Empresas de juegos de azar en los Centros de Ocio de Alta Capacidad.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Personal de las empresas de juego.",
+          "nota": "Ref. BOE-A-2009-13718 (vigencia 2009-07-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2009"
+      ]
+    },
+    "BOE-A-2009-13568": {
+      "idBoe": "BOE-A-2009-13568",
+      "titulo": "Ley 16/2009, de 22 de julio, de los centros de culto.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090722",
+      "fechaPublicacion": "20090817",
+      "fechaActualizacionBoe": "20251219T120422Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090819",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2009/07/22/16",
+      "indiceScript": "leyes/BOE-A-2009-13568/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2009-08-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2009-08-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definición de centro de culto",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2009-08-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fijación de usos religiosos en los planes de ordenación urbanística municipal.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2009-08-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Asignación de uso religioso y participación de las confesiones.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2009-08-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Uso esporádico de equipamientos o espacios de titularidad pública con finalidades religiosas.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2009-08-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Marco normativo de aplicación común.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones materiales y técnicas de obligado cumplimiento para los centros de culto.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Otorgamiento de la licencia municipal de apertura y uso de centros de culto.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Protección contra la contaminación acústica.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medidas sin carácter sancionador.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Licencias urbanísticas.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Otras autorizaciones.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Expediente único.",
+          "nota": "Ref. BOE-A-2009-13568 (vigencia 2010-07-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2009"
+      ]
+    },
+    "BOE-A-2009-13809": {
+      "idBoe": "BOE-A-2009-13809",
+      "titulo": "Ley 1/2009, de 15 de junio, para la creación de una Comisión Permanente no Legislativa para las Políticas Integrales de la Discapacidad.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090615",
+      "fechaPublicacion": "20090827",
+      "fechaActualizacionBoe": "20251219T120422Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090622",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2009/06/15/1",
+      "indiceScript": "leyes/BOE-A-2009-13809/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2009-13809 (vigencia 2009-06-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2009"
+      ]
+    },
+    "BOE-A-2009-13502": {
+      "idBoe": "BOE-A-2009-13502",
+      "titulo": "Ley Foral 10/2009, de 2 de julio, de Museos y Colecciones Museográficas Permanentes de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090702",
+      "fechaPublicacion": "20090815",
+      "fechaActualizacionBoe": "20251219T120419Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090718",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2009/07/02/10",
+      "indiceScript": "leyes/BOE-A-2009-13502/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de la Ley Foral.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de museo.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones de los museos.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto de colección museográfica permanente.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias de la Administración de la Comunidad Foral de Navarra.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias de las Entidades Locales de Navarra.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Diagnóstico y planificación.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Consejo Navarro de Cultura.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Principios de fomento y colaboración.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Definición.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Composición.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Objetivos.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Efectos de la integración en el Sistema de museos de Navarra.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos para el reconocimiento como museo.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Requisitos para el reconocimiento como colección museográfica permanente.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Reconocimiento de museos y colecciones museográficas permanentes.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Denominación.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Disolución de museos y colecciones museográficas.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Registro de Museos y Colecciones Museográficas Permanentes de Navarra.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Deberes generales de los titulares de museos y colecciones museográficas permanentes.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Libros de registro.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Inventario de fondos.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Inventario General de Fondos.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Depósitos de bienes del Patrimonio Cultural de Navarra de titularidad de la Administración de la Comunidad Foral de Navarra.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Depósitos de bienes del Patrimonio Cultural de Navarra de otros titulares.",
+          "nota": "Ref. BOE-A-2009-13502 (vigencia 2009-07-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2009"
+      ]
+    },
+    "BOE-A-2009-12856": {
+      "idBoe": "BOE-A-2009-12856",
+      "titulo": "Ley 11/2009, de 6 de julio, de regulación administrativa de los espectáculos públicos y las actividades recreativas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090706",
+      "fechaPublicacion": "20090803",
+      "fechaActualizacionBoe": "20251219T120411Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090802",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2009/07/06/11",
+      "indiceScript": "leyes/BOE-A-2009-12856/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 65,
+      "totalBloques": 5,
+      "articulosConHistorial": 24,
+      "modificadosUltimaPasada": 65,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidades y principios generales.",
+          "nota": "Se modifica el apartado 2 por el art. 173.1 de la Ley 5/2020, de 29 de abril. Ref. BOE-A-2020-5569",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se modifican las letras a) y b) del apartado 1 por el art. 218.1 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a2-30",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Se modifican los apartados 2, 3 y 5 y se deroga el 4 por el art. 218.2 a 4 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a2-30",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derechos y obligaciones de los espectadores y los usuarios.",
+          "nota": "Se modifica el art. 1.d) y 2.d) y 2.j) por el 173.2 a 4 de la Ley 5/2020, de 29 de abril . Ref. BOE-A-2020-5569",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos y obligaciones de los organizadores y de los titulares.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos y obligaciones de los artistas, intérpretes o ejecutantes y demás personal al servicio de los establecimientos abiertos al público, de los espectáculos públicos y de las actividades recreativas.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos de las personas interesadas.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Protección de los menores.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derecho de admisión.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Competencias de la Generalidad.",
+          "nota": "Se deroga el apartado 3 por el art. 126.1 de la Ley 5/2020, de 29 de abril. Ref. BOE-A-2020-5569",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Delegación de competencias de la Generalidad a los ayuntamientos.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Competencias municipales.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Relaciones de colaboración y cooperación.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Subrogación en el ejercicio de competencias municipales.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. La Comisión de Espectáculos Públicos y de Actividades Recreativas.",
+          "nota": "Se deroga por el art. 126.1 de la Ley 5/2020, de 29 de abril. Ref. BOE-A-2020-5569",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El Consejo Asesor de Espectáculos Públicos y de Actividades Recreativas.",
+          "nota": "Se modifica el apartado 1 por el art. 126.2 de la Ley 5/2020, de 29 de abril. Ref. BOE-A-2020-5569",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Entidades colaboradoras de la Administración.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Registros de establecimientos abiertos al público y de organizadores.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Horarios.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Venta y reventa de entradas.",
+          "nota": "Se modifica por el art. 218.5 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a2-30",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Publicidad.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Prevención de riesgos y seguros.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Control de acceso y de aforos.",
+          "nota": "Se modifica el apartado 2 por el art. 218.6 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a2-30",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Personal e instalaciones de vigilancia.",
+          "nota": "Ref. BOE-A-2009-12856 (vigencia 2009-08-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2009"
+      ]
+    },
+    "BOE-A-2009-12211": {
+      "idBoe": "BOE-A-2009-12211",
+      "titulo": "Ley 5/2009, de 30 de junio, de creación del Colegio Oficial de Dietistas y Nutricionistas de la Comunitat Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090630",
+      "fechaPublicacion": "20090723",
+      "fechaActualizacionBoe": "20251219T120410Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090704",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2009/06/30/5",
+      "indiceScript": "leyes/BOE-A-2009-12211/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2009-12211 (vigencia 2009-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2009-12211 (vigencia 2009-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2009-12211 (vigencia 2009-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2009-12211 (vigencia 2009-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la administración.",
+          "nota": "Ref. BOE-A-2009-12211 (vigencia 2009-07-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2009"
+      ]
+    },
+    "BOE-A-2009-11349": {
+      "idBoe": "BOE-A-2009-11349",
+      "titulo": "Ley 3/2009, de 22 de junio, de creación del Instituto de Estadística de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090622",
+      "fechaPublicacion": "20090709",
+      "fechaActualizacionBoe": "20251219T120407Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090624",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2009/06/22/3",
+      "indiceScript": "leyes/BOE-A-2009-11349/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sede.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El/la Director/a.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias del/de la Director/a.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estatutos.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Del régimen de personal.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Del régimen económico, patrimonial, presupuestario y contable.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Del régimen de contratación.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De la impugnación de actos dictados por los órganos del Instituto de Estadística de Extremadura.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Del régimen de responsabilidad patrimonial.",
+          "nota": "Ref. BOE-A-2009-11349 (vigencia 2009-06-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2009"
+      ]
+    },
+    "BOE-A-2009-11417": {
+      "idBoe": "BOE-A-2009-11417",
+      "titulo": "Ley Foral 8/2009, de 18 de junio, de creación de la sociedad Corporación Pública Empresarial de Navarra, S.L.U.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090618",
+      "fechaPublicacion": "20090710",
+      "fechaActualizacionBoe": "20251219T120407Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090901",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2009/06/18/8",
+      "indiceScript": "leyes/BOE-A-2009-11417/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 2,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación de la sociedad Corporación Pública Empresarial de Navarra, S.L.U.",
+          "nota": "Ref. BOE-A-2009-11417 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones de Corporación Pública Empresarial de Navarra, S.L.U.",
+          "nota": "Ref. BOE-A-2009-11417 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos de gestión de Corporación Pública Empresarial de Navarra, S.L.U.",
+          "nota": "Se modifica el apartado 4 y se añade el 5 por el art. único de la Ley Foral 6/2012, de 26 de abril. Ref. BOE-A-2012-6692.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Recursos económicos de Corporación Pública Empresarial de Navarra, S.L.U.",
+          "nota": "Ref. BOE-A-2009-11417 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen contable, presupuestario y fiscal de Corporación Pública Empresarial de Navarra, S.L.U.",
+          "nota": "Ref. BOE-A-2009-11417 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de personal de Corporación Pública Empresarial de Navarra, S.L.U.",
+          "nota": "Ref. BOE-A-2009-11417 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Deber de información.",
+          "nota": "Ref. BOE-A-2009-11417 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incorporación de acciones y participaciones sociales, representativas del capital de sociedades de titularidad directa de la Administración de la Comunidad Foral de Navarra.",
+          "nota": "Ref. BOE-A-2009-11417 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificaciones y reestructuraciones societarias.",
+          "nota": "Ref. BOE-A-2009-11417 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ordenación de sociedades participadas por Sectores de actividad.",
+          "nota": "Ref. BOE-A-2009-11417 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Sector Administración y Sector Competitividad.",
+          "nota": "Ref. BOE-A-2009-11417 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Control Parlamentario.",
+          "nota": "Se modifica por el art. único de la Ley Foral 28/2013, de 7 de agosto. Ref. BOE-A-2013-9386.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2009"
+      ]
+    },
+    "BOE-A-2009-11125": {
+      "idBoe": "BOE-A-2009-11125",
+      "titulo": "Ley 5/2009, de 4 de junio, del ruido de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090604",
+      "fechaPublicacion": "20090706",
+      "fechaActualizacionBoe": "20251219T120406Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090809",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2009/06/04/5",
+      "indiceScript": "leyes/BOE-A-2009-11125/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 60,
+      "totalBloques": 4,
+      "articulosConHistorial": 14,
+      "modificadosUltimaPasada": 60,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Atribuciones competenciales.",
+          "nota": "Se modifica el apartado 1.d) por el art. 9.1 del Decreto-ley 3/2009, de 23 de diciembre. Ref. BOCL-h-2009-90251.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Información.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ordenanzas municipales y normas subsidiarias.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Planeamiento territorial y urbanístico.",
+          "nota": "Se modifica el apartado 1 por el art. 29.1 de la Ley 7/2014, de 12 de septiembre. Ref. BOE-A-2014-9961.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos de áreas acústicas.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos de calidad acústica.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Suspensión provisional de los valores límite.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Zonas de servidumbre acústica.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Determinación de los índices acústicos y evaluación acústica.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Valores límite de inmisión y emisión.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Valores mínimos de aislamiento y acondicionamiento acústico.",
+          "nota": "Se modifica el apartado 1 por la disposición final 12.1 de la Ley 1/2021, de 22 de febrero. Ref. BOE-A-2021-4321",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Valores límite de emisión sonora de vehículos a motor y ciclomotores.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Valores límite de potencia sonora de maquinaria al aire libre.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Equipos de medida.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Evaluación acústica.",
+          "nota": "Se modifica por la disposición final 8.2 de la Ley 10/2014, de 22 de diciembre. Ref. BOE-A-2015-1117.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Realización de mapas de ruido.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Fines y contenido de los mapas.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Revisión de los mapas.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Intervención administrativa en la prevención y control de la contaminación acústica.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Tareas preventivas y de vigilancia.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Planificación territorial.",
+          "nota": "Ref. BOE-A-2009-11125 (vigencia 2009-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Intervención administrativa sobre los emisores acústicos.",
+          "nota": "Se modifican los apartados 1.a) a c) por la disposición final 8.3 de la Ley 10/2014, de 22 de diciembre. Ref. BOE-A-2015-1117.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2009"
+      ]
+    },
+    "BOE-A-2009-11189": {
+      "idBoe": "BOE-A-2009-11189",
+      "titulo": "Ley 8/2009, de 16 de junio, de transferencia de competencias entre la Comunidad Autónoma y las Entidades Locales de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090616",
+      "fechaPublicacion": "20090707",
+      "fechaActualizacionBoe": "20251219T120402Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090712",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2009/06/16/8",
+      "indiceScript": "leyes/BOE-A-2009-11189/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Articulo 1. Objeto de la ley y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales de la transferencia.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reglas sobre la transferencia de competencias.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Órganos de seguimiento.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones de información por las entidades locales.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Revocación de la transferencia.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Destinatarios.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Materias y competencias.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones en materia de Juventud.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones en materia de Educación.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones en materia de Servicios Sociales.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones en materia de Deportes.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones en materia de Medio Ambiente.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Traspaso de medios.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Valoración de los servicios traspasados.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Personal funcionario.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Personal laboral.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Gestión de los centros traspasados.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Entrega de bienes y documentación, y subrogación en derechos y obligaciones.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Revisión de los traspasos.",
+          "nota": "Ref. BOE-A-2009-11189 (vigencia 2009-07-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2009"
+      ]
+    },
+    "BOE-A-2009-10581": {
+      "idBoe": "BOE-A-2009-10581",
+      "titulo": "Ley Foral 6/2009, de 5 de junio, de medidas urgentes en materia de urbanismo y vivienda.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090605",
+      "fechaPublicacion": "20090627",
+      "fechaActualizacionBoe": "20251219T120353Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090615",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2009/06/05/6",
+      "indiceScript": "leyes/BOE-A-2009-10581/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley Foral 35/2002, de 20 de diciembre, de Ordenación del Territorio y Urbanismo.",
+          "nota": "Se deroga por la disposición derogatoria única.1.c) del Decreto Foral Legislativo 1/2017, de 26 de julio.. Ref. BOE-A-2017-12907#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se deroga por el art. 4 del Decreto-Ley Foral 1/2011, de 6 de octubre. Ref. BOE-A-2011-20377.",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se deroga por el art. 4 del Decreto-Ley Foral 1/2011, de 6 de octubre. Ref. BOE-A-2011-20377.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se deroga por el art. 4 del Decreto-Ley Foral 1/2011, de 6 de octubre. Ref. BOE-A-2011-20377.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se deroga por el art. 4 del Decreto-Ley Foral 1/2011, de 6 de octubre. Ref. BOE-A-2011-20377.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se deroga por el art. 4 del Decreto-Ley Foral 1/2011, de 6 de octubre. Ref. BOE-A-2011-20377.",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se deroga por el art. 4 del Decreto-Ley Foral 1/2011, de 6 de octubre. Ref. BOE-A-2011-20377.",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se deroga por el art. 4 del Decreto-Ley Foral 1/2011, de 6 de octubre. Ref. BOE-A-2011-20377.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Calificación de las viviendas libres como protegidas y modificación del tipo de vivienda protegida.",
+          "nota": "Se modifica por el art. 5 del Decreto-Ley Foral 1/2011, de 6 de octubre. Ref. BOE-A-2011-20377.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Vivienda libre de precio limitado.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación del destino de las viviendas protegidas.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Excepciones al cumplimiento de determinados requisitos mínimos de acceso a vivienda protegida.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Alquiler de habitación de vivienda protegida y/o de sus anejos.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cláusulas de penalización por renuncia a los contratos de adjudicación o compraventa de viviendas protegidas.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Aval a exigir en promociones para arrendamiento.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cambio de régimen en las promociones destinadas al arrendamiento",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Reconocimiento, a efectos de puntuación en el baremo, de la antigüedad de la cuenta vivienda.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Deducción por inversión en vivienda habitual para adquisición de viviendas de precio libre limitado.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ampliación del plazo de reinversión en los supuestos de transmisión de la vivienda habitual durante 2008 y siempre que esa transmisión se haya realizado con posterioridad a que se hayan satisfecho cantidades destinadas a la adquisición o rehabilitación de una nueva vivienda habitual.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Cantidades depositadas en cuentas vivienda que no han sido destinadas a la adquisición de la vivienda habitual por haberse producido la resolución del contrato con el vendedor o promotor de la vivienda.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ampliación del plazo de cuenta vivienda.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Deducción por inversión en vivienda habitual para adquisición de viviendas protegidas calificadas como de protección oficial o de precio tasado.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificación de la disposición adicional vigésima octava del Texto Refundido de la Ley Foral del Impuesto sobre la Renta de las Personas Físicas, aprobado por Decreto Foral Legislativo 4/2008, de 2 de junio.",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Viviendas de Navarra S.A. (VINSA).",
+          "nota": "Ref. BOE-A-2009-10581 (vigencia 2009-06-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2009"
+      ]
+    },
+    "BOE-A-2009-10582": {
+      "idBoe": "BOE-A-2009-10582",
+      "titulo": "Ley Foral 7/2009, de 5 de junio, por la que se regula la asignación tributaria del 0,7 por 100 que los contribuyentes de la Comunidad Foral destinan a otros fines de interés social.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090605",
+      "fechaPublicacion": "20090627",
+      "fechaActualizacionBoe": "20251219T120353Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090616",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2009/06/05/7",
+      "indiceScript": "leyes/BOE-A-2009-10582/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se modifica, con efectos para los periodos impositivos iniciados a partir del 1 de enero de 2021, por la disposición final 3.1 de la Ley Foral 19/2021, de 29 de diciembre. Ref. BOE-A-2022-2067",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se modifica por el art. único de la Ley Foral 29/2012, de 28 de diciembre. Ref. BOE-A-2013-509",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2009-10582 (vigencia 2009-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2009-10582 (vigencia 2009-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-bis",
+          "titulo": "Artículo 4 bis.",
+          "nota": "Se modifica el apartado 1, con efectos para los periodos impositivos iniciados a partir del 1 de enero de 2021, por la disposición final 3.2 de la Ley Foral 19/2021, de 29 de diciembre. Ref. BOE-A-2022-2067",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se añade un párrafo segundo por la disposicion adicional 29.2 de la Ley Foral 19/2011, de 28 de diciembre. Ref. BOE-A-2012-1545",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se modifica por el art. único.2 de la Ley Foral 26/2013, de 2 de julio. Ref. BOE-A-2013-8198",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se modifica el párrafo segundo, con efectos para los periodos impositivos iniciados a partir del 1 de enero de 2021, por la disposición final 3.3 de la Ley Foral 19/2021, de 29 de diciembre. Ref. BOE-A-2022-2067",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2009"
+      ]
+    },
+    "BOE-A-2009-9629": {
+      "idBoe": "BOE-A-2009-9629",
+      "titulo": "Ley 4/2009, de 28 de mayo, de publicidad institucional de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090528",
+      "fechaPublicacion": "20090610",
+      "fechaActualizacionBoe": "20251219T120351Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090530",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2009/05/28/4",
+      "indiceScript": "leyes/BOE-A-2009-9629/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-9629 (vigencia 2009-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición.",
+          "nota": "Se modifica por el art. único.1 de la Ley 1/2025, de 3 de julio. Ref. BOE-A-2025-15048",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios y valores.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 de la Ley 1/2025, de 3 de julio. Ref. BOE-A-2025-15048",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Finalidad.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 de la Ley 1/2025, de 3 de julio. Ref. BOE-A-2025-15048",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Soportes y formas de difusión.",
+          "nota": "Se añade el apartado 1 bis por el art. único.4 de la Ley 1/2025, de 3 de julio. Ref. BOE-A-2025-15048",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Accesibilidad.",
+          "nota": "Ref. BOE-A-2009-9629 (vigencia 2009-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Identidad corporativa.",
+          "nota": "Ref. BOE-A-2009-9629 (vigencia 2009-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Limitaciones.",
+          "nota": "Se añaden los apartados 3 bis, 6, 7, 8 y 9 por el art. único.5 a 9 de la Ley 1/2025, de 3 de julio. Ref. BOE-A-2025-15048",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Garantías.",
+          "nota": "Se modifica el apartado 2 por el art. único.10 de la Ley 1/2025, de 3 de julio. Ref. BOE-A-2025-15048",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contratación.",
+          "nota": "Se modifica el apartado 2 y se añade el apartado 3 por el art. único.11 y 12 de la Ley 1/2025, de 3 de julio. Ref. BOE-A-2025-15048",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Órgano de planificación y seguimiento.",
+          "nota": "Se modifica por el art. 18.2 de la Ley 5/2014, de 11 de septiembre. Ref. BOE-A-2014-9959",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Planificación.",
+          "nota": "Se modifica por el art. único.13 de la Ley 1/2025, de 3 de julio. Ref. BOE-A-2025-15048",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Evaluación.",
+          "nota": "Se añade por el art. único.14 de la Ley 1/2025, de 3 de julio. Ref. BOE-A-2025-15048",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Transparencia y rendición de cuentas.",
+          "nota": "Se añade por el art. único.15 de la Ley 1/2025, de 3 de julio. Ref. BOE-A-2025-15048",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2009"
+      ]
+    },
+    "BOE-A-2009-9045": {
+      "idBoe": "BOE-A-2009-9045",
+      "titulo": "Ley 4/2009, de 24 de abril, Canaria de Cooperación Internacional para el Desarrollo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090424",
+      "fechaPublicacion": "20090601",
+      "fechaActualizacionBoe": "20251219T120348Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090506",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2009/04/24/4",
+      "indiceScript": "leyes/BOE-A-2009-9045/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prioridades.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Prioridades geográficas.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prioridades sectoriales.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Planificación.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El plan director.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejecución del plan director.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modalidades de la cooperación para el desarrollo.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Instrumentos de la cooperación para el Desarrollo.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cooperación técnica y científica.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Cooperación económica y financiera.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Apoyo presupuestario.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ayuda humanitaria y de emergencia.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Educación para el desarrollo y sensibilización social.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Evaluación, seguimiento y control de las acciones y proyectos de la cooperación al desarrollo.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Coordinación entre los departamentos de la Administración autonómica.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Consejo Asesor de Cooperación al Desarrollo.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. La Comisión Gestora de Cooperación para el Desarrollo.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Recursos materiales.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Fondo Canario Local de Cooperación Internacional al Desarrollo.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Los agentes de la cooperación canaria.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Registro de Organizaciones no Gubernamentales de Desarrollo de la Comunidad Autónoma de Canarias.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Fomento de las iniciativas y actividades para la cooperación.",
+          "nota": "Ref. BOE-A-2009-9045 (vigencia 2009-05-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2009"
+      ]
+    },
+    "BOE-A-2009-9047": {
+      "idBoe": "BOE-A-2009-9047",
+      "titulo": "Ley 6/2009, de 6 de mayo, de medidas urgentes en materia de ordenación territorial para la dinamización sectorial y la ordenación del turismo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090506",
+      "fechaPublicacion": "20090601",
+      "fechaActualizacionBoe": "20251219T120348Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090513",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2009/05/06/6",
+      "indiceScript": "leyes/BOE-A-2009-9047/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 3,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Directrices de Ordenación Sectorial.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Proyectos de actuación territorial y calificaciones territoriales.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Implantación de equipamientos en suelo rústico.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen del suelo rústico.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Regularización y registro de explotaciones ganaderas.",
+          "nota": "Se deroga por la disposición derogatoria única.1.a) de la Ley 5/2021, de 21 de diciembre. Ref. BOE-A-2022-2543",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actuaciones de interés general.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reserva de terrenos para suelo industrial por el Plan General de Ordenación.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Suelo industrial y Planes Territoriales Especiales de Singular Interés Industrial.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Adaptación del planeamiento al texto refundido de las Leyes de Ordenación del Territorio de Canarias y de Espacios Naturales de Canarias.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Exoneración del Avance de planeamiento en la adaptación al texto refundido.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tramitación del planeamiento.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Clasificación y categorización de suelos con destino a las actividades turísticas.",
+          "nota": "Se añade el apartado d) por la disposición adicional 2 de la Ley 9/2015, de 27 de abril. Ref. BOE-A-2015-5801.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Convenios de sustitución.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley autonómica 2/2013, de 29 de mayo. Ref. BOE-A-2013-6584.",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Incremento de autorizaciones previas por rehabilitación y mejora.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley autonómica 2/2013, de 29 de mayo. Ref. BOE-A-2013-6584.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Proyectos de sustitución, rehabilitación y reforma.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley autonómica 2/2013, de 29 de mayo. Ref. BOE-A-2013-6584.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Límites al otorgamiento de autorizaciones previas.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley autonómica 2/2013, de 29 de mayo. Ref. BOE-A-2013-6584.",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Alternativas a los aprovechamientos urbanísticos de uso turístico.",
+          "nota": "Se deroga el apartado 1 por la disposición derogatoria única de la Ley autonómica 2/2013, de 29 de mayo. Ref. BOE-A-2013-6584.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Prohibiciones de cambio de uso.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley autonómica 2/2013, de 29 de mayo. Ref. BOE-A-2013-6584.",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Subrogación en las competencias de planeamiento.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificación de la Ley de Ordenación del Turismo de Canarias.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modificación de las Directrices de Ordenación del Turismo.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Modificación del artículo 27 de la Ley 2/2003, de Vivienda de Canarias, modificada por la Ley 1/2006, de 7 de febrero.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificación de los artículos 76 y 77 del texto refundido de las Leyes de Ordenación del Territorio de Canarias y de Espacios Naturales de Canarias.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Modificación del artículo 169 del texto refundido de las Leyes de Ordenación del Territorio de Canarias y de Espacios Naturales de Canarias, aprobado por el Decreto Legislativo 1/2000, de 8 de mayo.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Modificación de la Directriz 19 del texto normativo de las Directrices de Ordenación del Turismo de Canarias, aprobadas por la Ley 19/2003, de 14 de abril.",
+          "nota": "Ref. BOE-A-2009-9047 (vigencia 2009-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2009"
+      ]
+    },
+    "BOE-A-2009-8665": {
+      "idBoe": "BOE-A-2009-8665",
+      "titulo": "Ley 7/2008, de 13 de noviembre, de Regulación de Tasas en materia de Industria, Energía y Minas de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081113",
+      "fechaPublicacion": "20090526",
+      "fechaActualizacionBoe": "20251219T120346Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081227",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2008/11/13/7",
+      "indiceScript": "leyes/BOE-A-2009-8665/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 2,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Hecho imponible.",
+          "nota": "Se modifica la letra a) del apartado 1 por el art. 13.1 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sujetos pasivos.",
+          "nota": "Ref. BOE-A-2009-8665 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuotas y tarifas.",
+          "nota": "Se modifican los apartados 2 a 4 de la tarifa 3 por el art. 15 de la Ley 11/2019, de 20 de diciembre. Ref. BOE-A-2020-1997",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Coste de la publicidad de los procedimientos.",
+          "nota": "Ref. BOE-A-2009-8665 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Devengo.",
+          "nota": "Ref. BOE-A-2009-8665 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Hecho imponible.",
+          "nota": "Ref. BOE-A-2009-8665 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sujetos pasivos.",
+          "nota": "Ref. BOE-A-2009-8665 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cuotas y tarifas.",
+          "nota": "Se modifica, con efectos de 1 de mayo de 2012, por el art. 1.2 de la Ley 2/2012, de 19 de abril. Ref. BOE-A-2012-10757",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Coste de la publicidad de los procedimientos y de las demarcaciones de derechos.",
+          "nota": "Ref. BOE-A-2009-8665 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Devengo.",
+          "nota": "Ref. BOE-A-2009-8665 (vigencia 2008-12-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2008"
+      ]
+    },
+    "BOE-A-2009-8411": {
+      "idBoe": "BOE-A-2009-8411",
+      "titulo": "Ley 6/2009, de 28 de abril, de evaluación ambiental de planes y programas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090428",
+      "fechaPublicacion": "20090521",
+      "fechaActualizacionBoe": "20251219T120344Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090527",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2009/04/28/6",
+      "indiceScript": "leyes/BOE-A-2009-8411/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 5,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios rectores de la evaluación ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios que deben regir la actuación pública.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Planes y programas sometidos a evaluación ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Planes y programas sometidos a evaluación ambiental con determinados requisitos.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificaciones de planes y programas sometidos a evaluación ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Planes y programas sometidos a evaluación ambiental en función de una decisión previa de evaluación ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Planes y programas excluidos de evaluación ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Agentes que intervienen en la evaluación ambiental de planes y programas.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Promotor.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Órgano ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Banco de datos de evaluación ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Tipos de procedimientos.",
+          "nota": "Se modifica el apartado 4 por el art. 21 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Inicio del procedimiento de decisión previa de evaluación ambiental.",
+          "nota": "Se modifican los apartados 3 y 8 por el art. 22.1 y 2 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Adopción de la decisión previa de evaluación ambiental.",
+          "nota": "Se modifican los apartados 1 y 4.a) por el art. 23.1 y 2 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Inicio del procedimiento de evaluación ambiental de planes y programas.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Consultas sobre el alcance del informe de sostenibilidad ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Intervención del promotor en las consultas sobre el alcance del informe de sostenibilidad ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Documento de referencia del informe de sostenibilidad ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. El informe de sostenibilidad ambiental de planes y programas.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Planes y programas con incidencia exterior al territorio de Cataluña.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Consultas e información pública sobre el informe de sostenibilidad ambiental del plan o programa.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Elaboración de la memoria ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Acuerdo del órgano ambiental sobre la memoria ambiental.",
+          "nota": "Ref. BOE-A-2009-8411 (vigencia 2009-05-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2009"
+      ]
+    },
+    "BOE-A-2009-8274": {
+      "idBoe": "BOE-A-2009-8274",
+      "titulo": "Ley 4/2009, de 15 de abril, del Instituto de Investigación y Tecnología Agroalimentarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090415",
+      "fechaPublicacion": "20090519",
+      "fechaActualizacionBoe": "20251219T120343Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090424",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2009/04/15/4",
+      "indiceScript": "leyes/BOE-A-2009-8274/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica del Instituto de Investigación y Tecnología Agroalimentarias.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidad.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones generales.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formas de actuación.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos de gobierno.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Consejo de Administración.",
+          "nota": "Se modifica el apartado 3 por el art. 20 de la Ley 4/2009, de 15 de abril. Ref. BOE-A-2012-547.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones del Consejo de Administración.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funcionamiento del Consejo de Administración.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El presidente o presidenta.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El director o directora general.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. El Consejo Asesor.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones del Consejo Asesor.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Contrato-programa.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Control de carácter financiero y económico.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Recursos económicos.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Presupuesto.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen patrimonial.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ayudas y subvenciones.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Contratación.",
+          "nota": "Se modifica por el art. 121 de la Ley 5/2020, de 29 de abril. Ref. BOE-A-2020-5569",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Responsabilidad.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Recursos humanos.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Disolución y liquidación.",
+          "nota": "Ref. BOE-A-2009-8274 (vigencia 2009-04-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2009"
+      ]
+    },
+    "BOE-A-2009-8275": {
+      "idBoe": "BOE-A-2009-8275",
+      "titulo": "Ley 2/2009, de 19 de marzo, de rehabilitación y mejora de barrios de los municipios de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090319",
+      "fechaPublicacion": "20090519",
+      "fechaActualizacionBoe": "20251219T120343Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090327",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2009/03/19/2",
+      "indiceScript": "leyes/BOE-A-2009-8275/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios informadores.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Criterios por los que se determinará el carácter de atención especial de un barrio.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Medidas e instrumentos de intervención pública.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Destinatarios de las medidas de fomento.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Articulo 6. Criterios para determinar los proyectos que se deben financiar.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actuaciones susceptibles de ser financiadas.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contenido mínimo de los proyectos.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Análisis del estado actual.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. La propuesta de actuación.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Solicitud de asistencia técnica.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Determinación de los proyectos que se tienen que financiar.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Fijación de la cuantía de la financiación aplicable a los proyectos seleccionados.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Calificación de atención especial del barrio.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ejecución de los proyectos financiados.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Compatibilidad.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Pago de la subvención.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Información y difusión.",
+          "nota": "Ref. BOE-A-2009-8275 (vigencia 2009-03-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2009"
+      ]
+    },
+    "BOE-A-2009-8329": {
+      "idBoe": "BOE-A-2009-8329",
+      "titulo": "Ley 5/2009, de 28 de abril, de los recursos contra la calificación negativa de los títulos o las cláusulas concretas en materia de derecho catalán que deban inscribirse en un registro de la propiedad, mercantil o de bienes muebles de Cataluña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090428",
+      "fechaPublicacion": "20090520",
+      "fechaActualizacionBoe": "20251219T120343Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090527",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2009/04/28/5",
+      "indiceScript": "leyes/BOE-A-2009-8329/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-8329 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Recurso gubernativo.",
+          "nota": "Ref. BOE-A-2009-8329 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Procedimiento.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de los incisos destacados del apartado 4 por Sentencia del TC 4/2014, de 16 de enero. Ref. BOE-A-2014-1445.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Impugnación de las resoluciones de la Dirección General de Derecho y de Entidades Jurídicas.",
+          "nota": "Ref. BOE-A-2009-8329 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Publicidad.",
+          "nota": "Ref. BOE-A-2009-8329 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ejecutividad de las resoluciones.",
+          "nota": "Ref. BOE-A-2009-8329 (vigencia 2009-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Consultas.",
+          "nota": "Ref. BOE-A-2009-8329 (vigencia 2009-05-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2009"
+      ]
+    },
+    "BOE-A-2009-7698": {
+      "idBoe": "BOE-A-2009-7698",
+      "titulo": "Ley 3/2009, de 6 de abril, de montes de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090406",
+      "fechaPublicacion": "20090509",
+      "fechaActualizacionBoe": "20251219T120341Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090516",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2009/04/06/3",
+      "indiceScript": "leyes/BOE-A-2009-7698/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 133,
+      "totalBloques": 6,
+      "articulosConHistorial": 39,
+      "modificadosUltimaPasada": 133,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de monte.",
+          "nota": "Se deja sin efecto la modificación del apartado 2.b) y c) y 3.c) de este precepto por Acuerdo de las Cortes de Castilla y León, publicado por Resolución de 26 de noviembre de 2025. Ref. BOCL-h-2025-90282, por el que se deroga el Decreto-ley 2/2025, de 23 de octubre.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos de la Ley.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencia de la consejería competente en materia de montes.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órgano colegiado asesor.",
+          "nota": "Se modifica por el art. 29.1 de la Ley 5/2014, de 11 de septiembre. Ref. BOE-A-2014-9959.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Administración de los montes.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Clasificación por razón de la titularidad.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Montes de dominio público y montes patrimoniales.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Montes protectores y montes con otras figuras de especial protección.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Montes catalogados de utilidad pública.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Catálogo de Montes de Utilidad Pública.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Causas de utilidad pública.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Procedimiento de inclusión.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Efectos jurídicos de la inclusión en el Catálogo.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Impugnación de la titularidad asignada por el Catálogo.",
+          "nota": "Se modifica por el art. 12.1 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Inscripción en el Registro de la Propiedad.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. División de montes catalogados de utilidad pública en proindiviso.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Exclusión del Catálogo.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Permutas de montes catalogados de utilidad pública.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Concurrencia de declaraciones demaniales.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Potestades administrativas.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Ejercicio de las potestades.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento para su ejercicio y medidas provisionales.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Investigación.",
+          "nota": "Ref. BOE-A-2009-7698 (vigencia 2009-05-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2009"
+      ]
+    },
+    "BOE-A-2009-7515": {
+      "idBoe": "BOE-A-2009-7515",
+      "titulo": "Ley 2/2009, de 14 de abril, de coordinación del sistema valenciano de investigación científica y desarrollo tecnológico.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090414",
+      "fechaPublicacion": "20090506",
+      "fechaActualizacionBoe": "20251219T120339Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090417",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2009/04/14/2",
+      "indiceScript": "leyes/BOE-A-2009-7515/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Agentes.",
+          "nota": "Se añaden las letras j) y k) por el art. 26 de la Ley 21/2017, de 28 de diciembre. Ref. BOE-A-2018-1871",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Registro de los centros de investigación y del personal de investigación y desarrollo.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Recursos humanos de investigación.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Dotación, mantenimiento y uso del equipamiento e instrumentación científico-tecnológica.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Financiación pública de proyectos de investigación.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Plan General Estratégico de Ciencia y Tecnología de la Comunitat Valenciana (PGECYT).",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Fines.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ejecución.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Fomento de la investigación básica pública y privada.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Contenido.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Estructura.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Financiación.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. El marco plurianual de financiación de las actuaciones de investigación y desarrollo.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. La Conferencia General de Ciencia y Tecnología (CONCITEC).",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión técnica permanente.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones de la Conferencia General de Ciencia y Tecnología.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Participación de la comunidad científica y de los agentes económicos y sociales.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Funciones del Alto Consejo Consultivo en Investigación, Desarrollo e Innovación de la Presidencia de la Generalitat, en conjunción con la Conferencia General de Ciencia y Tecnología.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Evaluación del Plan General Estratégico de Ciencia y Tecnología de la Comunitat Valenciana (PGECYT).",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Evaluación de los proyectos.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Reglas de la evaluación ex ante.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Evaluación ex post de los resultados.",
+          "nota": "Ref. BOE-A-2009-7515 (vigencia 2009-04-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2009"
+      ]
+    },
+    "BOE-A-2009-5491": {
+      "idBoe": "BOE-A-2009-5491",
+      "titulo": "Ley 1/2009, de 27 de febrero, reguladora de la Mediación Familiar en la Comunidad Autónoma de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090227",
+      "fechaPublicacion": "20090402",
+      "fechaActualizacionBoe": "20251219T120331Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090913",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2009/02/27/1",
+      "indiceScript": "leyes/BOE-A-2009-5491/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 39,
+      "totalBloques": 5,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 39,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. De la mediación familiar y su finalidad.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Legitimación.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derechos de las partes en conflicto.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Deberes de las partes en conflicto.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Voluntariedad.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Interés de las personas menores de edad y de las personas en situación de dependencia.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Imparcialidad y neutralidad.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Confidencialidad de la mediación familiar y secreto profesional de la persona mediadora.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Carácter personalísimo.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Buena fe.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Flexibilidad.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La persona mediadora.",
+          "nota": "Se modifica por el art. 8.1 de la Ley 3/2014, de 1 de octubre. Ref. BOE-A-2014-10663",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Equipos de personas mediadoras.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. 8.2 y 3 de la Ley 3/2014, de 1 de octubre. Ref. BOE-A-2014-10663",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derechos de la persona mediadora.",
+          "nota": "Se modifica la letra e) por el art. 8.4 de la Ley 3/2014, de 1 de octubre. Ref. BOE-A-2014-10663",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Deberes de la persona mediadora.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Abstención y recusación.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Registro de Mediación Familiar de Andalucía.",
+          "nota": "Se modifica el apartado 2 y se suprime el 3 por el art. 8.5 y 6 de la Ley 3/2014, de 1 de octubre. Ref. BOE-A-2014-10663",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Actuaciones de mediación familiar.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Inicio.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Designación de la persona mediadora.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Reunión inicial.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Desarrollo del procedimiento.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Duración.",
+          "nota": "Se modifica el apartado 1 por el art. 8.7 de la Ley 3/2014, de 1 de octubre. Ref. BOE-A-2014-10663",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Finalización del procedimiento.",
+          "nota": "Ref. BOE-A-2009-5491 (vigencia 2009-09-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2009"
+      ]
+    },
+    "BOE-A-2009-5085": {
+      "idBoe": "BOE-A-2009-5085",
+      "titulo": "Ley 2/2009, de 12 de febrero, del Consejo de Garantías Estatutarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090212",
+      "fechaPublicacion": "20090327",
+      "fechaActualizacionBoe": "20251219T120327Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090310",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2009/02/12/2",
+      "indiceScript": "leyes/BOE-A-2009-5085/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 33,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 33,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y funciones del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición del Consejo y designación de los miembros.",
+          "nota": "Se modifican los apartados 4 y 5 por el art. 1 de la Ley 3/2022, de 6 de abril. Ref. BOE-A-2022-6399",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Pérdida de la condición de miembro del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Provisión de vacantes en el Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Suspensión de la condición de miembro del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La presidencia del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La vicepresidencia del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La secretaría del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actuación de los miembros del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Causas de abstención de los miembros del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen de incompatibilidades.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Reglamento de organización y funcionamiento del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Medios materiales y personales del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Presupuesto del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Materias objeto de dictamen.",
+          "nota": "Se modifica el apartado 1.b) por el art. 1 de la Ley 27/2010, de 3 de agosto. Ref. BOE-A-2010-13337.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Solicitud y emisión de dictámenes.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Dictámenes vinculantes.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ampliación y acumulación de procedimientos.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Conclusiones y votos particulares.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Adopción de acuerdos del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Publicidad de los dictámenes del Consejo.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Legitimación.",
+          "nota": "Se modifica el apartado e) por el art. 2 de la Ley 27/2010, de 3 de agosto. Ref. BOE-A-2010-13337.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Forma y contenido de las solicitudes de dictamen.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Tramitación de las solicitudes de dictamen.",
+          "nota": "Ref. BOE-A-2009-5085 (vigencia 2009-03-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2009"
+      ]
+    },
+    "BOE-A-2009-5084": {
+      "idBoe": "BOE-A-2009-5084",
+      "titulo": "Ley 1/2009, de 12 de febrero, de la Autoridad Catalana de la Competencia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090212",
+      "fechaPublicacion": "20090327",
+      "fechaActualizacionBoe": "20251219T120326Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090219",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2009/02/12/1",
+      "indiceScript": "leyes/BOE-A-2009-5084/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. La Autoridad Catalana de la Competencia.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos, competencias y funciones.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico de los actos dictados por los órganos de la Autoridad Catalana de la Competencia.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Los órganos.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El presidente o presidenta.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones del presidente o presidenta.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El director general o directora general.",
+          "nota": "Se modifica el apartado 1 por el art. único de la Ley 2/2011, de 11 de mayo. Ref. BOE-A-2011-9621.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones del director general o directora general.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Tribunal Catalán de Defensa de la Competencia.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones del Tribunal Catalán de Defensa de la Competencia.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funcionamiento del Tribunal Catalán de Defensa de la Competencia.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Otras tareas.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La Secretaría General.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Publicidad de las actuaciones.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Memoria de actividades.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Comparecencia ante el Parlamento.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El personal.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Los convenios.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Colaboración con entidades de otras administraciones públicas.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Deber de colaboración.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Deber de secreto.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Recursos económicos.",
+          "nota": "Se añade el apartado c bis) por el art. 46 de la Ley 3/2023, de 16 de marzo. Ref. BOE-A-2023-10344",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Presupuesto.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Patrimonio.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen contable.",
+          "nota": "Ref. BOE-A-2009-5084 (vigencia 2009-02-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2009"
+      ]
+    },
+    "BOE-A-2009-4632": {
+      "idBoe": "BOE-A-2009-4632",
+      "titulo": "Ley 2/2009, de 2 de marzo, para la puesta en marcha de un Plan Extraordinario de Apoyo al Empleo Local.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090302",
+      "fechaPublicacion": "20090319",
+      "fechaActualizacionBoe": "20251219T120325Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090307",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2009/03/02/2",
+      "indiceScript": "leyes/BOE-A-2009-4632/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-4632 (vigencia 2009-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Financiación.",
+          "nota": "Ref. BOE-A-2009-4632 (vigencia 2009-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actuaciones financiables.",
+          "nota": "Ref. BOE-A-2009-4632 (vigencia 2009-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Personas destinatarias del Plan.",
+          "nota": "Ref. BOE-A-2009-4632 (vigencia 2009-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Proceso de selección y requisitos de las contrataciones laborales.",
+          "nota": "Ref. BOE-A-2009-4632 (vigencia 2009-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Distribución del Fondo.",
+          "nota": "Ref. BOE-A-2009-4632 (vigencia 2009-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Solicitudes de financiación.",
+          "nota": "Ref. BOE-A-2009-4632 (vigencia 2009-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento para la aprobación de la financiación.",
+          "nota": "Ref. BOE-A-2009-4632 (vigencia 2009-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Abono de las ayudas.",
+          "nota": "Ref. BOE-A-2009-4632 (vigencia 2009-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Justificación de las ayudas",
+          "nota": "Ref. BOE-A-2009-4632 (vigencia 2009-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reintegro.",
+          "nota": "Ref. BOE-A-2009-4632 (vigencia 2009-03-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2009"
+      ]
+    },
+    "BOE-A-2009-4368": {
+      "idBoe": "BOE-A-2009-4368",
+      "titulo": "Ley 15/2008, de 19 de diciembre, del impuesto sobre el daño medioambiental causado por determinados usos y aprovechamientos del agua embalsada.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081219",
+      "fechaPublicacion": "20090316",
+      "fechaActualizacionBoe": "20251219T120324Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2008/12/19/15",
+      "indiceScript": "leyes/BOE-A-2009-4368/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 3,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad del impuesto.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y objeto.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Afectación de la recaudación.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativa de aplicación.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Hecho imponible.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Supuestos de no sujeción.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Periodo impositivo y devengo.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sujeto pasivo.",
+          "nota": "Se modifica por el art. 6 de la Ley 7/2019, de 23 de diciembre. Ref. BOE-A-2020-1849",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Base imponible.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cuota tributaria y tipo de gravamen.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Normas de aplicación.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Declaración inicial.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Autoliquidación.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Plazos y lugar de presentación.",
+          "nota": "Se modifica por el art. 67.1 de la Ley 2/2013, de 27 de febrero. Ref. BOE-A-2013-4088.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Utilización de tecnologías informáticas y telemáticas.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Liquidaciones provisionales.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Potestad sancionadora.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Revisión.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Órganos competentes.",
+          "nota": "Se modifica por el art. 67.2 de la Ley 2/2013, de 27 de febrero. Ref. BOE-A-2013-4088.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Órganos de colaboración.",
+          "nota": "Ref. BOE-A-2009-4368 (vigencia 2008-12-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2008"
+      ]
+    },
+    "BOE-A-2009-4370": {
+      "idBoe": "BOE-A-2009-4370",
+      "titulo": "Ley 17/2008, de 29 de diciembre, de participación institucional de las organizaciones sindicales y empresariales más representativas de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081229",
+      "fechaPublicacion": "20090316",
+      "fechaActualizacionBoe": "20251219T120324Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090120",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2008/12/29/17",
+      "indiceScript": "leyes/BOE-A-2009-4370/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-4370 (vigencia 2009-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Criterios de representatividad.",
+          "nota": "Ref. BOE-A-2009-4370 (vigencia 2009-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-4370 (vigencia 2009-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido de la participación institucional.",
+          "nota": "Ref. BOE-A-2009-4370 (vigencia 2009-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derechos y deberes en el ejercicio de la participación institucional.",
+          "nota": "Ref. BOE-A-2009-4370 (vigencia 2009-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Compensaciones económicas.",
+          "nota": "Ref. BOE-A-2009-4370 (vigencia 2009-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Justificación y control de las compensaciones económicas y obligaciones de colaboración.",
+          "nota": "Ref. BOE-A-2009-4370 (vigencia 2009-01-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2008"
+      ]
+    },
+    "BOE-A-2009-3856": {
+      "idBoe": "BOE-A-2009-3856",
+      "titulo": "Ley 1/2009, de 18 de febrero, de creación del Colegio Profesional de Educadoras y Educadores Sociales de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20090218",
+      "fechaPublicacion": "20090306",
+      "fechaActualizacionBoe": "20251219T120321Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090221",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2009/02/18/1",
+      "indiceScript": "leyes/BOE-A-2009-3856/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2009-3856 (vigencia 2009-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2009-3856 (vigencia 2009-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2009-3856 (vigencia 2009-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2009-3856 (vigencia 2009-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2009-3856 (vigencia 2009-02-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2009"
+      ]
+    },
+    "BOE-A-2009-1174": {
+      "idBoe": "BOE-A-2009-1174",
+      "titulo": "Ley 6/2008, de 26 de diciembre, de Educación de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081226",
+      "fechaPublicacion": "20090124",
+      "fechaActualizacionBoe": "20251219T120304Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2008/12/26/6",
+      "indiceScript": "leyes/BOE-A-2009-1174/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 157,
+      "totalBloques": 10,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 157,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Líneas prioritarias de actuación.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Las enseñanzas.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El aprendizaje a lo largo de la vida.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Zonas educativas.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El currículo.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principios que orientan el currículo.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias básicas.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cultura de Cantabria.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Colaboración con otras Administraciones, instituciones, asociaciones y entidades.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Marco de la cooperación.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Cooperación con las corporaciones locales.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Construcción de centros educativos.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Uso de centros educativos.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Colaboración en la implantación de enseñanzas artísticas.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Creación de centros educativos de titularidad municipal.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Cooperación en la prestación del servicio educativo y en la realización de actividades complementarias.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Cooperación con las universidades.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Concertación de políticas educativas.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Programas de cooperación territorial.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Oferta y recursos educativos.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Principios generales.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Objetivos y ordenación.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Principios pedagógicos.",
+          "nota": "Ref. BOE-A-2009-1174 (vigencia 2009-02-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2008"
+      ]
+    },
+    "BOE-A-2009-814": {
+      "idBoe": "BOE-A-2009-814",
+      "titulo": "Ley 15/2008, de 18 de diciembre, de declaración del Parque Natural Hoces del Alto Ebro y Rudrón (Burgos).",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081218",
+      "fechaPublicacion": "20090117",
+      "fechaActualizacionBoe": "20251219T120301Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081227",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2008/12/18/15",
+      "indiceScript": "leyes/BOE-A-2009-814/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2009-814 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2009-814 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2009-814 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de protección, uso y gestión.",
+          "nota": "Ref. BOE-A-2009-814 (vigencia 2008-12-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2008"
+      ]
+    },
+    "BOE-A-2009-815": {
+      "idBoe": "BOE-A-2009-815",
+      "titulo": "Ley 16/2008, de 18 de diciembre, por la que se amplía el Parque Natural de las Batuecas-Sierra de Francia (Salamanca).",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081218",
+      "fechaPublicacion": "20090117",
+      "fechaActualizacionBoe": "20251219T120301Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081227",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2008/12/18/16",
+      "indiceScript": "leyes/BOE-A-2009-815/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2009-815 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2009-815 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2009-815 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de protección, uso y gestión.",
+          "nota": "Ref. BOE-A-2009-815 (vigencia 2008-12-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2008"
+      ]
+    },
+    "BOE-A-2009-805": {
+      "idBoe": "BOE-A-2009-805",
+      "titulo": "Ley 11/2008, de 3 de diciembre, de pesca de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081203",
+      "fechaPublicacion": "20090117",
+      "fechaActualizacionBoe": "20251219T120300Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091216",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2008/12/03/11",
+      "indiceScript": "leyes/BOE-A-2009-805/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 175,
+      "totalBloques": 14,
+      "articulosConHistorial": 57,
+      "modificadosUltimaPasada": 175,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Se modifica el apartado 8 por el art. 22.1 de la Ley 4/2021, de 28 de enero. Ref. BOE-A-2021-4633",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Preferencia de las organizaciones de productores de base.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Objetivos.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Medidas de conservación y gestión.",
+          "nota": "Se modifican los apartados 1.a), 2.a) y 2.e) por el art. 14.3 a 5 de la Ley 9/2017, de 26 de diciembre. Ref. BOE-A-2018-1753",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Clasificación de las zonas de producción.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8-bis",
+          "titulo": "Artículo 8 bis. Inmersión, traslado y suelta de especies.",
+          "nota": "Se añade por el art. único.9 de la Ley 6/2009, de 11 de diciembre. Ref. BOE-A-2010-1706.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas de protección y regeneración.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Áreas de acondicionamiento marino.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Áreas de repoblación marina.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Reservas marinas.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Otras medidas de protección.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Definición.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Objetivos.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Buques de pesca autorizados.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Censos por modalidades.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Licencia de pesca profesional.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18-bis",
+          "titulo": "Artículo 18 bis. Expedición del permiso de explotación.",
+          "nota": "Se añade por el art. único.17 de la Ley 6/2009, de 11 de diciembre. Ref. BOE-A-2010-1706.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18-ter",
+          "titulo": "Artículo 18 ter. Obligaciones de las personas titulares de los permisos de explotación.",
+          "nota": "Se añade por el art. único.18 de la Ley 6/2009, de 11 de diciembre. Ref. BOE-A-2010-1706.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Permiso de pesca especial.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Acceso de buques de otras comunidades autónomas.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cambio temporal de modalidad.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Definición.",
+          "nota": "Ref. BOE-A-2009-805 (vigencia 2009-12-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2008"
+      ]
+    },
+    "BOE-A-2009-809": {
+      "idBoe": "BOE-A-2009-809",
+      "titulo": "Ley 10/2008, de 9 de diciembre, de carreteras de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081209",
+      "fechaPublicacion": "20090117",
+      "fechaActualizacionBoe": "20251219T120300Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090115",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2008/12/09/10",
+      "indiceScript": "leyes/BOE-A-2009-809/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 41,
+      "totalBloques": 5,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 41,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Titularidad.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La red de carreteras de titularidad de la Comunidad de Castilla y León.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Redes de carreteras de entidades locales.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cambios de titularidad.",
+          "nota": "Se modifica por el artículo 17.1 de la Ley 5/2014, de 11 de septiembre. Ref. BOE-A-2014-9959",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tipos de Carreteras.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Otras vías.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órgano de coordinación.",
+          "nota": "Se modifica por el artículo 17.2 de la Ley 5/2014, de 11 de septiembre. Ref. BOE-A-2014-9959",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Instrumentos de planificación.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Plan Regional de Carreteras.",
+          "nota": "Se modifica el apartado 3 por el artículo 17.3 de la Ley 5/2014, de 11 de septiembre. Ref. BOE-A-2014-9959",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Planes Provinciales de Carreteras.",
+          "nota": "Se modifica el apartado 3 por el artículo 17.4 de la Ley 5/2014, de 11 de septiembre. Ref. BOE-A-2014-9959",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Programación de actuaciones.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estudios de carreteras.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Aprobación de los estudios, anteproyectos y proyectos.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Nuevas carreteras y variantes.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Información oficial y pública.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Licencia municipal.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Financiación.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Explotación de la carretera.",
+          "nota": "Se deja sin efecto el apartado 5 por Acuerdo de las Cortes de Castilla y León, publicado por Resolución de 26 de noviembre de 2025 Ref. BOCL-h-2025-90282, por el que se deroga el Decreto-ley 2/2025, de 23 de octubre.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Áreas de servicio.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Áreas de servicio de titularidad pública.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Zonas de la carretera.",
+          "nota": "Ref. BOE-A-2009-809 (vigencia 2009-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Zona de dominio público.",
+          "nota": "Se deja sin efecto el apartado 4 por Acuerdo de las Cortes de Castilla y León, publicado por Resolución de 26 de noviembre de 2025 Ref. BOCL-h-2025-90282, por el que se deroga el Decreto-ley 2/2025, de 23 de octubre.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Zona de servidumbre.",
+          "nota": "Se deja sin efecto la modificación del apartado 2 por Acuerdo de las Cortes de Castilla y León, publicado por Resolución de 26 de noviembre de 2025 Ref. BOCL-h-2025-90282, por el que se deroga el Decreto-ley 2/2025, de 23 de octubre.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Zona de afección.",
+          "nota": "Se deja sin efecto la modificación del apartado 2 por Acuerdo de las Cortes de Castilla y León, publicado por Resolución de 26 de noviembre de 2025 Ref. BOCL-h-2025-90282, por el que se deroga el Decreto-ley 2/2025, de 23 de octubre.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2008"
+      ]
+    },
+    "BOE-A-2009-810": {
+      "idBoe": "BOE-A-2009-810",
+      "titulo": "Ley 11/2008, de 9 de diciembre, de declaración de la Reserva Natural \"Acebal de Garagüeta\" (Soria).",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081209",
+      "fechaPublicacion": "20090117",
+      "fechaActualizacionBoe": "20251219T120300Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081227",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2008/12/09/11",
+      "indiceScript": "leyes/BOE-A-2009-810/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2009-810 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2009-810 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2009-810 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de protección, uso y gestión.",
+          "nota": "Ref. BOE-A-2009-810 (vigencia 2008-12-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2008"
+      ]
+    },
+    "BOE-A-2009-811": {
+      "idBoe": "BOE-A-2009-811",
+      "titulo": "Ley 12/2008, de 9 de diciembre, de declaración del Parque Natural de \"Lagunas Glaciares de Neila\" (Burgos).",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081209",
+      "fechaPublicacion": "20090117",
+      "fechaActualizacionBoe": "20251219T120300Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081227",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2008/12/09/12",
+      "indiceScript": "leyes/BOE-A-2009-811/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2009-811 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2009-811 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2009-811 (vigencia 2008-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de protección, uso y gestión.",
+          "nota": "Ref. BOE-A-2009-811 (vigencia 2008-12-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2008"
       ]
     }
   }

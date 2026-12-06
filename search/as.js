@@ -30147,6 +30147,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-25",
       "Artículo 25. Consejeros elegidos por las corporaciones "
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-7",
+      "Artículo 7. Dotación, mantenimiento y uso del equipamie"
     ]
   ],
   "aspecto": [
@@ -65103,6 +65109,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "asesorara": [
@@ -65663,6 +65675,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-50",
       "Artículo 50. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2009-20073",
+      "title1",
+      "art-6",
+      "Artículo 6. Materias."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-140",
+      "Artículo 140. El orientador en Educación infantil y Edu"
     ]
   ],
   "asesoria": [
@@ -76803,6 +76827,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-118",
       "Artículo 118. Actuaciones inspectoras y de control."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title2",
+      "art-6",
+      "Artículo 6. La comisión local de pastos."
     ]
   ],
   "asamblearios": [
@@ -84303,6 +84333,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "asistidos": [
@@ -86625,6 +86661,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto y condiciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-56",
+      "Artículo 56. Aprovechamientos maderables y leñosos en m"
     ]
   ],
   "ascendera": [
@@ -88739,6 +88781,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-10",
       "Artículo 10. Prestaciones en favor de los miembros de l"
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos para el reconocimiento."
     ]
   ],
   "asta": [
@@ -97557,6 +97605,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura funcional."
     ]
   ],
   "asequible": [
@@ -101321,6 +101375,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-31",
       "Artículo 31. Ayuda externa."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Asesor de Cooperación al Desarroll"
     ]
   ],
   "aseis": [
@@ -105453,6 +105519,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-164",
       "Artículo 164. Uniones, federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-38",
+      "Artículo 38. Prestaciones tecnológicas."
     ]
   ],
   "asociase": [
@@ -105931,6 +106003,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-2",
+      "Artículo 2. Recurso gubernativo."
     ]
   ],
   "asincrono": [
@@ -110265,6 +110343,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "asistiesen": [
@@ -112859,6 +112955,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-113",
+      "Artículo 113. Incorporación a la docencia en centros pú"
     ]
   ],
   "asignandose": [
@@ -121923,6 +122025,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-44",
       "Artículo 44. Especialidades."
+    ]
+  ],
+  "asistiendola": [
+    [
+      "BOE-A-2010-597",
+      "title2",
+      "art-12",
+      "Artículo 12. Participación de la juventud e infancia."
     ]
   ]
 };

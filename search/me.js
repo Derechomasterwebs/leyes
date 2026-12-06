@@ -43989,6 +43989,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-46",
       "Artículo 46. Orientaciones metodológicas."
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios que orientan el currículo."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-73",
+      "Artículo 73. Organización."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-114",
+      "Artículo 114. Objeto y contenido."
     ]
   ],
   "memorias": [
@@ -57341,6 +57365,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-87",
       "Artículo 87. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-83",
+      "Artículo 83. Infracciones leves."
     ]
   ],
   "medirlos": [
@@ -65081,6 +65111,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "meteorologica": [
@@ -67153,6 +67189,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios para la catalogación, descataloga"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuota tributaria y tipo de gravamen."
     ]
   ],
   "metodologias": [
@@ -74759,6 +74813,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-5",
       "Artículo 5. Soportes."
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-5",
+      "Artículo 5. Soportes y formas de difusión."
     ]
   ],
   "mediciones": [
@@ -78241,6 +78301,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de reducción de plazos de ejecuci"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación."
     ]
   ],
   "merma": [
@@ -82917,6 +82983,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades turísticas complementarias y c"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "mentalmente": [
@@ -86109,6 +86181,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-29",
       "Artículo 29. Traslado de residuos dentro de la Comunida"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "medicinales": [
@@ -86651,6 +86729,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-28",
       "Artículo 28. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-42",
+      "Artículo 42. Definición de los aprovechamientos foresta"
     ]
   ],
   "metodologica": [
@@ -86995,6 +87079,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-20",
       "Artículo 20. Definición, naturaleza y aplicación."
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "medias": [
@@ -87627,6 +87717,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-20",
       "Artículo 20. Ámbito de la enseñanza."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-44",
+      "Artículo 44. Definición."
     ]
   ],
   "menguadas": [
@@ -88427,6 +88523,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-29",
       "Artículo 29. Constancia del doble precio."
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-5",
+      "Artículo 5. Soportes y formas de difusión."
     ]
   ],
   "mencione": [
@@ -97531,6 +97633,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-77",
       "Artículo 77. Colaboración con empresas y universidades."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title2",
+      "art-12",
+      "Artículo 12. Cooperación técnica y científica."
     ]
   ],
   "mejoraran": [
@@ -99145,6 +99253,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-11",
       "Artículo 11. Derechos de las personas en relación con l"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title5",
+      "art-39",
+      "Artículo 39. Planificación general."
     ]
   ],
   "mediatica": [
@@ -100367,6 +100487,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencias de las provincias."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-48",
+      "Artículo 48. Zonas de situación acústica especial (ZSAE"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines."
     ]
   ],
   "medien": [
@@ -101335,6 +101467,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "articulo-duodecimo",
       "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title10",
+      "art-153",
+      "Artículo 153. Funciones de la inspección educativa."
     ]
   ],
   "medicas": [
@@ -107953,6 +108091,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones acústicas."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-24",
+      "Artículo 24. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-25",
+      "Artículo 25. Zona de afección."
     ]
   ],
   "metodologico": [
@@ -109191,6 +109353,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
     ]
   ],
   "mec": [
@@ -109335,6 +109503,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-53",
       "Artículo 53. Del fomento de la actividad comercial."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-15",
+      "Artículo 15. Financiación."
     ]
   ],
   "mencionando": [
@@ -109645,6 +109819,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. La protección de la salud y la promoción de"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title9",
+      "art-149",
+      "Artículo 149. Evaluación de los centros y de los servic"
     ]
   ],
   "metalicas": [
@@ -110719,6 +110899,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-61",
       "Artículo 61. Contenido."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-119",
+      "Artículo 119. Reconocimiento y apoyo al profesorado."
     ]
   ],
   "mermado": [
@@ -111717,6 +111903,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la denominación y de los f"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "metrologica": [
@@ -111995,6 +112193,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-146",
       "Artículo 146. Cuotas."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "metabolicas": [
@@ -115157,6 +115361,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title13",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-18",
+      "Artículo 18. División de montes catalogados de utilidad"
     ]
   ],
   "megabit": [
@@ -117471,6 +117681,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-16",
       "Artículo 16. Financiación de la capitalidad."
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title1",
+      "art-3",
+      "Artículo 3. Sede."
     ]
   ],
   "medina": [
@@ -118767,6 +118983,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-28",
       "Artículo 28. Infracciones del mediador o la mediadora."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las partes en conflicto."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-14",
+      "Artículo 14. Equipos de personas mediadoras."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos de la persona mediadora."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-17",
+      "Artículo 17. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-18",
+      "Artículo 18. Registro de Mediación Familiar de Andalucí"
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title4",
+      "art-21",
+      "Artículo 21. Designación de la persona mediadora."
     ]
   ],
   "mecanicamente": [
@@ -121737,6 +121989,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-102",
+      "Artículo 102. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "mesofilos": [
@@ -122393,6 +122657,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Terminales, estaciones, apeaderos de los t"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-41",
+      "Artículo 41. Actuaciones en la vía pública."
     ]
   ],
   "menoscabos": [
@@ -123203,6 +123479,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title20",
       "art-593",
       "Artículo 593."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
     ]
   ],
   "medianero": [
@@ -123799,6 +124081,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-144",
       "Artículo 144. Hecho imponible."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-1",
+      "Artículo 1. Hecho imponible."
     ]
   ],
   "mecenazgos": [
@@ -124683,6 +124971,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "mediadas": [
@@ -125299,6 +125593,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. Reestructuración del cultivo del olivar."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "metafilaxis": [
@@ -126042,6 +126342,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -127381,6 +127687,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-59",
       "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-42",
+      "Artículo 42. Definición de los aprovechamientos foresta"
     ]
   ],
   "mercadillo": [
@@ -127891,6 +128203,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "menorquina": [
@@ -127941,6 +128271,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "medrar": [
@@ -128543,6 +128879,22 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "mercadable": [
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-13",
+      "Artículo 13. Pastos provenientes de la actividad agríco"
+    ]
+  ],
+  "mencionarlas": [
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-18",
+      "Artículo 18. Información y difusión."
     ]
   ]
 };

@@ -83,6 +83,12 @@ window.BOE_SEARCH_SHARDS["uh"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ]
 };

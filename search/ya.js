@@ -1305,6 +1305,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación."
     ]
   ],
   "yacente": [

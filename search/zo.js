@@ -3015,6 +3015,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-37",
       "Artículo 37. Zonas de protección acústica especial."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
     ]
   ],
   "zonificacion": [
@@ -4401,6 +4407,42 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-25",
       "Artículo 25. Fondos mínimos y vedas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de caudales de mantenimiento."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-47",
+      "Artículo 47. Zonas de protección acústica especial (ZPA"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-48",
+      "Artículo 48. Zonas de situación acústica especial (ZSAE"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title1",
+      "art-4",
+      "Artículo 4. Redes de carreteras de entidades locales."
     ]
   ],
   "zoonosis": [
@@ -6909,6 +6951,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos para la autorización de centros"
     ]
   ],
   "zoo": [
@@ -7713,6 +7767,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-7",
       "Artículo 7. Alojamientos dotacionales."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title3",
+      "art-36",
+      "Artículo 36. Organización territorial de los Servicios "
     ]
   ],
   "zooplancton": [

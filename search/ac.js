@@ -28329,6 +28329,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-21",
       "Artículo 21. El reglamento marco."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-40",
+      "Artículo 40. Efectos jurídicos de la ordenación."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-16",
+      "Artículo 16. Información oficial y pública."
     ]
   ],
   "accidente": [
@@ -36905,6 +36917,138 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-40",
       "Artículo 40. Las entidades de evaluación acústica."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-11",
+      "Artículo 11. Variación de caudales circulantes."
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title3",
+      "art-10",
+      "Artículo 10. Protección contra la contaminación acústic"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-7",
+      "Artículo 7. Planeamiento territorial y urbanístico."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-9",
+      "Artículo 9. Objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-10",
+      "Artículo 10. Suspensión provisional de los valores lími"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-11",
+      "Artículo 11. Zonas de servidumbre acústica."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-13",
+      "Artículo 13. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-15",
+      "Artículo 15. Valores límite de emisión sonora de vehícu"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-19",
+      "Artículo 19. Realización de mapas de ruido."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-20",
+      "Artículo 20. Fines y contenido de los mapas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-25",
+      "Artículo 25. Intervención administrativa sobre los emis"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-26",
+      "Artículo 26. Autocontrol de las emisiones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-27",
+      "Artículo 27. Reservas de sonidos de origen natural."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-32",
+      "Artículo 32. Infraestructuras."
     ]
   ],
   "aceptacion": [
@@ -69629,6 +69773,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-15",
+      "Artículo 15. Segregación de fincas."
     ]
   ],
   "accede": [
@@ -92239,6 +92389,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-64",
       "Artículo 64. Modificaciones a los estados de ingresos y"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
     ]
   ],
   "acumulables": [
@@ -92913,6 +93069,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-54",
       "Artículo 54. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-139",
+      "Artículo 139. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-158",
+      "Artículo 158. Reconocimiento de responsabilidad."
     ]
   ],
   "acogedoras": [
@@ -94665,6 +94833,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-13",
       "Artículo 13. Sesión constitutiva."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-40",
+      "Artículo 40. Acumulación de procedimientos."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación y acumulación de procedimientos"
     ]
   ],
   "acumularlo": [
@@ -95299,6 +95479,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-70",
       "Artículo 70. Acogimiento familiar."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "acudir": [
@@ -96793,6 +96979,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-41",
+      "Artículo 41. Licencia de pesca recreativa en aguas cont"
     ]
   ],
   "acogedor": [
@@ -104111,6 +104303,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-26",
       "Artículo 26. Contenido del plan de actuación integral."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-16",
+      "Artículo 16. Información oficial y pública."
     ]
   ],
   "actuara": [
@@ -106633,6 +106831,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-24",
       "Artículo 24. Oficinas de información al consumidor."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-24",
+      "Artículo 24. Forma y contenido de las solicitudes de di"
     ]
   ],
   "actuando": [
@@ -112301,6 +112505,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-25",
       "Artículo 25. Instituto Valenciano de la Exportación, SA"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-24",
+      "Artículo 24. Empresas de juegos de azar en los Centros "
     ]
   ],
   "actualicen": [
@@ -112971,6 +113181,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-24",
+      "Artículo 24. Adaptación de los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-36",
+      "Artículo 36. Autorizaciones."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-37",
+      "Artículo 37. Conservación."
     ]
   ],
   "acondicionamientos": [
@@ -113123,6 +113363,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-14",
+      "Artículo 14. Valores mínimos de aislamiento y acondicio"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-15",
+      "Artículo 15. Nuevas carreteras y variantes."
     ]
   ],
   "aclarar": [
@@ -113719,6 +113971,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento."
     ]
   ],
   "aceptaciones": [
@@ -118453,6 +118711,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-154",
       "Artículo 154. Sanciones en materia de actividades marít"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Agentes."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-129",
+      "Artículo 129. Responsabilidad."
     ]
   ],
   "acuatico": [
@@ -119199,6 +119469,48 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-111",
       "Artículo 111. Centros de actividades marítimas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-6",
+      "Artículo 6. Propiedad de los ejemplares de especies obj"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de caudales de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad de las aguas y del ecosistema acuá"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title5",
+      "art-48",
+      "Artículo 48. Participación ciudadana, formación y educa"
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-7",
+      "Artículo 7. Supuestos de no sujeción."
     ]
   ],
   "acompana": [
@@ -137163,6 +137475,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Presentación de candidaturas."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title8",
+      "art-69",
+      "Artículo 69. Requisitos mínimos para obtener la autoriz"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title8",
+      "art-72",
+      "Artículo 72. Requisitos mínimos para la acreditación ad"
     ]
   ],
   "aclaraciones": [
@@ -141279,6 +141603,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-139",
       "Artículo 139. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones constitutivas de delito o fal"
     ]
   ],
   "acuse": [
@@ -141887,6 +142217,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-76",
       "Artículo 76. Llamamiento previo a la enajenación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-37",
+      "Artículo 37. Registro y admisión a trámite de las queja"
     ]
   ],
   "acuda": [
@@ -142081,6 +142417,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-9",
       "Artículo 9. Derechos de los destinatarios de las activi"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-16",
+      "Artículo 16. Sanidad, identificación y bienestar animal"
     ]
   ],
   "aclaracion": [
@@ -143423,6 +143765,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-16",
       "Artículo 16. Autorización de funcionamiento en régimen "
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-14",
+      "Artículo 14. Transportes de viajeros por carretera."
     ]
   ],
   "acudira": [
@@ -150113,6 +150461,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-38",
       "Artículo 38. Licencias."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de los profesionales de los servic"
     ]
   ],
   "acondicionamiento": [
@@ -153909,6 +154263,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-77",
       "Artículo 77. Servicio de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-90",
+      "Artículo 90. Residencias escolares y escuelas-hogar."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title9",
+      "art-149",
+      "Artículo 149. Evaluación de los centros y de los servic"
     ]
   ],
   "acabe": [
@@ -154803,6 +155169,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-17",
       "Artículo 17. Limitaciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-158",
+      "Artículo 158. Reconocimiento de responsabilidad."
     ]
   ],
   "acreditarlo": [
@@ -155003,6 +155375,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-26",
       "Artículo 26. Secciones."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-64",
+      "Artículo 64. Procedimiento y resolución."
     ]
   ],
   "acreditasen": [
@@ -155889,6 +156267,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-89",
+      "Artículo 89. Sanciones complementarias."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-94",
+      "Artículo 94. Sanciones administrativas."
     ]
   ],
   "aceptandose": [
@@ -160353,6 +160743,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-57",
       "Artículo 57. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-50",
+      "Artículo 50. Sanciones por la comisión de faltas muy gr"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-51",
+      "Artículo 51. Sanciones por la comisión de faltas graves"
     ]
   ],
   "actualizaran": [
@@ -162261,6 +162663,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-59",
       "Artículo 59. Principios disciplinarios."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios por los que se determinará el car"
     ]
   ],
   "accediere": [
@@ -165497,6 +165905,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-48",
       "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento."
     ]
   ],
   "acreditaren": [
@@ -175013,6 +175427,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-24",
+      "Artículo 24. Empresas de juegos de azar en los Centros "
     ]
   ],
   "accedidos": [
@@ -177945,6 +178365,96 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-152",
       "Artículo 152. Sanciones en materia de acuicultura."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de caudales de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-11",
+      "Artículo 11. Variación de caudales circulantes."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-20",
+      "Artículo 20. Pesca científica y control poblacional."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-55",
+      "Artículo 55. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones generales."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title3",
+      "art-12",
+      "Artículo 12. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-51",
+      "Artículo 51. Obligaciones de la persona titular de la c"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-55",
+      "Artículo 55. Extinción de la concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-60",
+      "Artículo 60. Obligaciones de la persona titular de la c"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-64",
+      "Artículo 64. Extinción de la concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-68",
+      "Artículo 68. Obligaciones de la persona titular del per"
     ]
   ],
   "acuaticas": [
@@ -179019,6 +179529,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "acaecidos": [
@@ -180215,6 +180731,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-18",
       "Artículo 18. Auditoría interna, informe anual de activi"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-73",
+      "Artículo 73. Entrevistas."
     ]
   ],
   "acertada": [
@@ -180795,6 +181317,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-109",
       "Artículo 109. Aprobación del plan o programa sometido a"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-66",
+      "Artículo 66. Comparecencias ante el Parlamento."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-47",
+      "Artículo 47. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title3",
+      "art-20",
+      "Artículo 20. Conclusiones y votos particulares."
     ]
   ],
   "acabados": [
@@ -184117,6 +184657,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "actora": [
@@ -184815,6 +185361,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-54",
+      "Artículo 54. Del aprovechamiento de pastos."
     ]
   ],
   "acaecido": [
@@ -185467,6 +186019,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-34",
       "Artículo 34. Informes especiales y recomendaciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-122",
+      "Artículo 122. Decomiso."
     ]
   ],
   "acomode": [
@@ -188369,6 +188927,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
     ]
   ],
   "acometidas": [
@@ -189163,6 +189727,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-153",
       "Artículo 153. Infracciones y sanciones en materia verti"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "actitud": [
@@ -190175,6 +190745,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-26",
       "Artículo 26. Los planes especiales de ría."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title7",
+      "art-95-bis",
+      "Artículo 95 bis. Comité Científico Gallego de la Pesca."
     ]
   ],
   "acer": [
@@ -192831,6 +193407,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-17",
       "Artículo 17. Ámbitos de Coordinación urbanística."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-17",
+      "Artículo 17. Inicio del procedimiento de evaluación amb"
     ]
   ],
   "acuses": [
@@ -193167,6 +193749,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-12",
       "Artículo 12. Transparencia en el ciclo urbano del agua."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-58",
+      "Artículo 58. Colaboración con las empresas."
     ]
   ],
   "acreditable": [
@@ -194021,6 +194609,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-28",
       "Artículo 28. Medidas de sensibilización y formación par"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-50",
+      "Artículo 50. Requisitos y régimen aplicable."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title2",
+      "art-16",
+      "Artículo 16. Educación para el desarrollo y sensibiliza"
     ]
   ],
   "acepto": [
@@ -197623,6 +198223,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-26",
       "Artículo 26. Servicios sociales."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-11",
+      "Artículo 11. Variación de caudales circulantes."
     ]
   ],
   "activara": [
@@ -198567,6 +199173,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-43",
       "Artículo 43. De la iniciativa legislativa."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-42",
+      "Artículo 42. Apertura."
     ]
   ],
   "acompanarlas": [
@@ -199119,6 +199731,96 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-27",
       "Artículo 27. Información para la venta en primera trans"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-10",
+      "Artículo 10. Suspensión provisional de los valores lími"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-13",
+      "Artículo 13. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-14",
+      "Artículo 14. Valores mínimos de aislamiento y acondicio"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-25",
+      "Artículo 25. Intervención administrativa sobre los emis"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-30",
+      "Artículo 30. Actividades y proyectos sujetos a autoriza"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-33",
+      "Artículo 33. Locales en los que se produzcan ruidos de "
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-47",
+      "Artículo 47. Zonas de protección acústica especial (ZPA"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-50",
+      "Artículo 50. Medidas de restauración de la legalidad."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-51",
+      "Artículo 51. Inspección."
     ]
   ],
   "acusticos": [
@@ -199577,6 +200279,114 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-10",
+      "Artículo 10. Suspensión provisional de los valores lími"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-13",
+      "Artículo 13. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-14",
+      "Artículo 14. Valores mínimos de aislamiento y acondicio"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-18",
+      "Artículo 18. Evaluación acústica."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-20",
+      "Artículo 20. Fines y contenido de los mapas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-22",
+      "Artículo 22. Intervención administrativa en la prevenci"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-23",
+      "Artículo 23. Tareas preventivas y de vigilancia."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-25",
+      "Artículo 25. Intervención administrativa sobre los emis"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-26",
+      "Artículo 26. Autocontrol de las emisiones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-31",
+      "Artículo 31. Obras de construcción."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-47",
+      "Artículo 47. Zonas de protección acústica especial (ZPA"
     ]
   ],
   "aclaratorio": [
@@ -202459,6 +203269,108 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-146",
       "Artículo 146. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión para la Conservación de las Especi"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones y concesiones sobre el domin"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de caudales de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-12",
+      "Artículo 12. Alteración del volumen o el caudal de masa"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-15",
+      "Artículo 15. Conectividad del curso."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad de las aguas y del ecosistema acuá"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación de las zonas de freza."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-26",
+      "Artículo 26. Refugio de pesca."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-32",
+      "Artículo 32. Períodos hábiles para la pesca en aguas co"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-38",
+      "Artículo 38. Consejo Asesor de la Pesca en Aguas Contin"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-46",
+      "Artículo 46. Centros de recuperación de la fauna en agu"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-47",
+      "Artículo 47. Centros industriales de producción de faun"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-38",
+      "Artículo 38. Extinción de las autorizaciones de explota"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-49",
+      "Artículo 49. Supuestos de concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-55",
+      "Artículo 55. Extinción de la concesión."
     ]
   ],
   "aclarado": [
@@ -202551,6 +203463,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-108",
       "Artículo 108. Medidas de cumplimiento voluntario."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acidos": [
@@ -202971,6 +203889,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-26",
       "Artículo 26. Programas de fomento de la I+D+i."
+    ],
+    [
+      "BOE-A-2009-20073",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del Observatorio."
     ]
   ],
   "acondiciona": [
@@ -203935,6 +204859,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-10",
       "Artículo 10. Principio de transparencia en los ingresos"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-30-bis",
+      "Artículo 30 bis. Transparencia de costes de prestación "
     ]
   ],
   "acnur": [
@@ -204911,6 +205841,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title13",
       "art-169",
       "Artículo 169. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "actuandose": [
@@ -206073,6 +207015,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-69",
       "Artículo 69. Finalidades."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejecución del proyecto."
     ]
   ],
   "acatado": [
@@ -206277,6 +207225,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-41",
       "Artículo 41. Autorizaciones."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-36",
+      "Artículo 36. Autorizaciones."
     ]
   ],
   "acondicionara": [
@@ -208657,6 +209611,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios por los que se determinará el car"
     ]
   ],
   "acatara": [
@@ -215951,6 +216911,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Articulo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-9",
+      "Artículo 9. Análisis del estado actual."
     ]
   ],
   "activista": [
@@ -216537,6 +217503,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-74",
+      "Artículo 74. Obligación de regeneración en cortas a hec"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-113",
+      "Artículo 113. Tipificación de infracciones."
     ]
   ],
   "acrecentada": [
@@ -217021,6 +217999,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-86",
       "Artículo 86. Estándares de calidad en la enseñanza."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen de acceso y derechos económicos po"
     ]
   ],
   "acecho": [
@@ -217447,6 +218431,80 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-54",
       "Artículo 54. Protección de la estructura tradicional de"
+    ]
+  ],
+  "acostamiento": [
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-15",
+      "Artículo 15. Paradas de los transportes de viajeros por"
+    ]
+  ],
+  "achaparrado": [
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "acelerometros": [
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
+    ]
+  ],
+  "acca": [
+    [
+      "BOE-A-2009-8274",
+      "title3",
+      "art-12",
+      "Artículo 12. El Consejo Asesor."
+    ]
+  ],
+  "acaeciesen": [
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-69",
+      "Artículo 69. Régimen económico."
+    ]
+  ],
+  "acebal": [
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "acebo": [
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

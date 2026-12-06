@@ -25723,6 +25723,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-26",
       "Artículo 26. Combatir el acoso y favorecer la visibilid"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "identificadores": [
@@ -31753,6 +31765,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-120",
       "Artículo 120. Principios de equidad."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición del Catálogo de servicios y pre"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-50",
+      "Artículo 50. Sanciones por la comisión de faltas muy gr"
     ]
   ],
   "identification": [
@@ -32023,6 +32047,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-13",
       "Artículo 13. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-136",
+      "Artículo 136. Infracciones leves."
     ]
   ],
   "idi": [
@@ -33105,6 +33141,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Confidencialidad de otros datos especialmen"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las personas usuarias."
     ]
   ],
   "identificarlas": [
@@ -33763,6 +33805,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Reconocimiento e identificación."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación e identificación de los perros"
     ]
   ],
   "idem": [
@@ -35079,6 +35127,22 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
+    ]
+  ],
+  "ideograma": [
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
+    ]
+  ],
+  "idh": [
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
     ]
   ]
 };

@@ -2725,6 +2725,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-156",
       "Artículo 156. Procedimiento de otorgamiento de autoriza"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-62-bis",
+      "Artículo 62 bis. Otorgamiento de la concesión en el sup"
     ]
   ],
   "otorgamiento": [
@@ -7243,6 +7249,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias del Alcalde y de la Asamblea."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-47",
+      "Artículo 47. Títulos administrativos habilitantes."
     ]
   ],
   "otorgue": [
@@ -11883,6 +11901,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley de Cantabria 7/2002"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title7",
+      "art-61-ter",
+      "Artículo 61 ter. El concierto social."
     ]
   ],
   "otorgandole": [
@@ -12155,6 +12179,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-24",
       "Artículo 24. Suspensión."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-28",
+      "Artículo 28. Desahucio administrativo."
     ]
   ],
   "otorgantes": [
@@ -15985,6 +16015,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-7",
       "Artículo 7. Acreditación de la situación de violencia."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación de los Proyectos de Ordenación"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-37",
+      "Artículo 37. Condiciones y duración de las autorizacion"
     ]
   ],
   "otorgaren": [
@@ -16289,6 +16331,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-51",
       "Artículo 51. Contenido."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-36",
+      "Artículo 36. Transmisión."
     ]
   ],
   "otorgandose": [
@@ -16899,6 +16947,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-31",
+      "Artículo 31. Controles y revisiones."
     ]
   ],
   "otorgare": [
@@ -17203,6 +17257,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-125",
       "Artículo 125. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-28",
+      "Artículo 28. Desahucio administrativo."
     ]
   ],
   "otor": [

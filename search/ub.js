@@ -4383,6 +4383,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-11",
       "Artículo 11. Establecimientos habilitados."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-29",
+      "Artículo 29. Pesca controlada intensiva y escenarios de"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
     ]
   ],
   "ubicaciones": [
@@ -4901,6 +4919,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-17",
       "Artículo 17. Directrices Sectoriales de Equipamiento Co"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title8",
+      "art-67",
+      "Artículo 67. Clases de autorizaciones administrativas."
     ]
   ],
   "ubiquen": [
@@ -7977,6 +8001,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-23",
+      "Artículo 23. Órganos competentes para la autorización d"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-113",
+      "Artículo 113. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title10",
+      "art-155",
+      "Artículo 155. Planes de actuación."
     ]
   ],
   "ubicado": [
@@ -9163,6 +9211,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinaciones mínimas de los instrumentos"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-21",
+      "Artículo 21. Estacionamientos."
     ]
   ],
   "ubicar": [
@@ -9741,6 +9795,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-12",
       "Artículo 12. Ejecución de las obras de construcción de "
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-1",
+      "Artículo 1. Centros de Ocio de Alta Capacidad."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "ubicara": [
@@ -10013,6 +10079,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-47",
       "Artículo 47. Sede electrónica."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesiones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones acústicas."
     ]
   ],
   "ubicuidad": [

@@ -12407,6 +12407,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayuda humanitaria y de emergencia."
     ]
   ],
   "vinculado": [
@@ -15361,6 +15367,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-17",
       "Artículo 17. Inspección de aguas para la pesca."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-71",
+      "Artículo 71. Funciones."
     ]
   ],
   "visualizacion": [
@@ -15903,6 +15915,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-136",
+      "Artículo 136. Infracciones leves."
     ]
   ],
   "violencia": [
@@ -24355,6 +24373,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-26",
+      "Artículo 26. Autocontrol de las emisiones acústicas."
     ]
   ],
   "virtual": [
@@ -29179,6 +29203,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas usuarias de servic"
     ]
   ],
   "viceversa": [
@@ -50989,6 +51019,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-49",
       "Artículo 49. Selección."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-131",
+      "Artículo 131. Vinculación con el orden jurisdiccional p"
     ]
   ],
   "viviendas": [
@@ -56335,6 +56371,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-113",
       "Artículo 113. Personal para proyectos concretos de inve"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-96",
+      "Artículo 96. Iniciación."
     ]
   ],
   "vital": [
@@ -60799,6 +60841,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-85",
       "Artículo 85. Objetivos de las ayudas y subvenciones par"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "violentamente": [
@@ -61729,6 +61783,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 16/1999, de 29 de ab"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-9",
+      "Artículo 9. Línea roja"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de aprobación."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-5",
+      "Artículo 5. Información."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-19",
+      "Artículo 19. Realización de mapas de ruido."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-3",
+      "Artículo 3. Implantación de equipamientos en suelo rúst"
     ]
   ],
   "visitas": [
@@ -65281,6 +65377,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
     ]
   ],
   "viajes": [
@@ -71271,6 +71373,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinaciones mínimas de los instrumentos"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
     ]
   ],
   "vistos": [
@@ -72111,6 +72219,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-14",
       "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-37",
+      "Artículo 37. Contenedores."
     ]
   ],
   "videomagneticos": [
@@ -75747,6 +75861,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el sistema educativo."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones de los espectadores"
     ]
   ],
   "viven": [
@@ -79913,6 +80033,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-34",
       "Artículo 34. Escala de agentes facultativos medioambien"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-19",
+      "Artículo 19. Cooperación con las universidades."
     ]
   ],
   "vinculaciones": [
@@ -82663,6 +82789,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17. Currículo."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-2",
+      "Artículo 2. De la mediación familiar y su finalidad."
     ]
   ],
   "virus": [
@@ -85233,6 +85365,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-7",
+      "Artículo 7. De los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "vision": [
@@ -92643,6 +92787,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones específicas de admisión."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-16",
+      "Artículo 16. Derecho de acceso al entorno de los adiest"
     ]
   ],
   "viernes": [
@@ -95677,6 +95827,78 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias de las corporaciones locales."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-9",
+      "Artículo 9. Objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-13",
+      "Artículo 13. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-15",
+      "Artículo 15. Valores límite de emisión sonora de vehícu"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-18",
+      "Artículo 18. Evaluación acústica."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-30",
+      "Artículo 30. Actividades y proyectos sujetos a autoriza"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-38",
+      "Artículo 38. Fuentes sonoras domésticas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-51",
+      "Artículo 51. Inspección."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "vientos": [
@@ -96243,6 +96465,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-43",
+      "Artículo 43. Principios generales sobre los aprovechami"
     ]
   ],
   "vitaminas": [
@@ -97757,6 +97985,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "vid": [
@@ -99121,6 +99355,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-138",
       "Artículo 138. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-48",
+      "Artículo 48. Actuaciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-136",
+      "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "visitan": [
@@ -100407,6 +100659,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-18",
       "Artículo 18. Organización administrativa y territorial."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-19",
+      "Artículo 19. Realización de mapas de ruido."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-44",
+      "Artículo 44. Realización de los planes."
     ]
   ],
   "vigesimocuarta": [
@@ -101681,6 +101945,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-23",
       "Artículo 23. Tratamiento de la información en los medio"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
     ]
   ],
   "visitara": [
@@ -103295,6 +103565,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
     ]
   ],
   "viticola": [
@@ -103753,6 +104035,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-45",
       "Artículo 45. Definición."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "viticolas": [
@@ -104587,6 +104875,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-7",
       "Artículo 7. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "vigiladas": [
@@ -111225,6 +111519,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-7",
       "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "vilafranca": [
@@ -112867,6 +113167,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-42",
       "Artículo 42. Ejercicio de la actividad de inspección."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-51",
+      "Artículo 51. Inspección."
     ]
   ],
   "virolas": [
@@ -117255,6 +117561,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-25",
       "Artículo 25. Otros supuestos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title9",
+      "art-113",
+      "Artículo 113. Actividades."
     ]
   ],
   "virica": [
@@ -121141,6 +121453,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "villabona": [
@@ -123933,6 +124251,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-32",
       "Artículo 32. Calidad acústica en la edificación."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-13",
+      "Artículo 13. Valores límite de inmisión y emisión."
     ]
   ],
   "vibratorios": [
@@ -123949,6 +124273,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "vinsa": [
+    [
+      "BOE-A-2009-10581",
+      "title4",
+      "art-24",
+      "Artículo 24. Viviendas de Navarra S.A. (VINSA)."
+    ]
+  ],
+  "vivenciales": [
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
     ]
   ]
 };

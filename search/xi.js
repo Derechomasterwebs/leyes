@@ -1491,6 +1491,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title7",
       "art-69",
       "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-24",
+      "Artículo 24. Empresas de juegos de azar en los Centros "
     ]
   ],
   "xiii": [
@@ -2195,6 +2201,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-24",
+      "Artículo 24. Empresas de juegos de azar en los Centros "
     ]
   ],
   "xiphias": [
@@ -2433,6 +2445,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-37",
       "Artículo 37. Modificación del capítulo I del título XIX"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-24",
+      "Artículo 24. Empresas de juegos de azar en los Centros "
     ]
   ],
   "xinzo": [

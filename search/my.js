@@ -7,6 +7,24 @@ window.BOE_SEARCH_SHARDS["my"] = {
       "title4",
       "art-64-ter",
       "Artículo 64 ter. Especies catalogadas como exóticas inv"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de introducciones, repoblacion"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-29",
+      "Artículo 29. Pesca controlada intensiva y escenarios de"
     ]
   ],
   "mycobacterium": [

@@ -2139,6 +2139,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-38",
       "Artículo 38. Actuaciones de embalse, corrección y encau"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones y concesiones sobre el domin"
     ]
   ],
   "dramaticas": [
@@ -2599,6 +2605,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-79",
       "Artículo 79. Estructura."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-64",
+      "Artículo 64. Organización de las enseñanzas artísticas "
     ]
   ],
   "drenajes": [
@@ -4027,6 +4039,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de la Ley 5/2002, de 27 de ju"
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "droga": [
@@ -4173,6 +4191,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-41",
       "Artículo 41. Deberes."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-22",
+      "Artículo 22. Publicidad."
     ]
   ],
   "drv": [

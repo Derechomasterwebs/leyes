@@ -6923,6 +6923,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-21",
       "Artículo 21. Contenido del documento de consentimiento "
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-24",
+      "Artículo 24. Adaptación de los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-36",
+      "Artículo 36. Principios pedagógicos."
     ]
   ],
   "brillo": [
@@ -8337,6 +8349,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-17",
+      "Artículo 17. Servicios de taxi."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes generales de los titulares de muse"
     ]
   ],
   "brea": [
@@ -8985,6 +9009,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénicas y sanitarias de los"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
     ]
   ],
   "bromofenol": [
@@ -9355,6 +9385,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
     ]
   ],
   "brucella": [
@@ -10989,6 +11025,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "brettanomyces": [
@@ -11237,6 +11279,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ]
+  ],
+  "bricia": [
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

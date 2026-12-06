@@ -17477,6 +17477,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-56",
       "Artículo 56. Graduación."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title5",
+      "art-34",
+      "Artículo 34. Graduación."
     ]
   ],
   "tir": [
@@ -18201,6 +18207,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
     ]
   ],
   "tiendas": [
@@ -25187,6 +25199,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-25",
       "Artículo 25. De la Secretaría General."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-23",
+      "Artículo 23. Consultas e información pública sobre el i"
     ]
   ],
   "tiradas": [
@@ -31703,6 +31721,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tipicamente": [
@@ -33883,6 +33907,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-29",
       "Artículo 29. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-81",
+      "Artículo 81. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-83",
+      "Artículo 83. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-56",
+      "Artículo 56. Personas responsables."
     ]
   ],
   "tirfaa": [
@@ -34067,6 +34109,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tipo1": [

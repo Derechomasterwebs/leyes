@@ -6857,6 +6857,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Colectivos de especial protección en el acc"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-11",
+      "Artículo 11. Tramitación del planeamiento."
     ]
   ],
   "ruptura": [
@@ -12543,6 +12549,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-51-bis",
       "Artículo 51 bis. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación."
     ]
   ],
   "ruinas": [
@@ -13713,6 +13725,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-15",
+      "Artículo 15. Valores límite de emisión sonora de vehícu"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-30",
+      "Artículo 30. Actividades y proyectos sujetos a autoriza"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-33",
+      "Artículo 33. Locales en los que se produzcan ruidos de "
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-36",
+      "Artículo 36. Limpieza viaria y recogida de residuos."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-50",
+      "Artículo 50. Medidas de restauración de la legalidad."
     ]
   ],
   "rumania": [
@@ -15055,6 +15109,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-20",
       "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "rutina": [
@@ -16167,6 +16227,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-57",
       "Artículo 57. Sostenibilidad e integración paisajística."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-30",
+      "Artículo 30. Actividades y proyectos sujetos a autoriza"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "ruralidades": [
@@ -16263,6 +16335,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "ruidosa": [
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
+    ]
+  ],
+  "ruidosos": [
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-31",
+      "Artículo 31. Obras de construcción."
+    ]
+  ],
+  "rudron": [
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ]
 };

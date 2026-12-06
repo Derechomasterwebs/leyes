@@ -6395,6 +6395,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-52",
       "Artículo 52. Tráfico de personas."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-88-bis",
+      "Artículo 88 bis. Operativo de prevención y extinción de"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title12",
+      "art-119",
+      "Artículo 119. Objetivos."
     ]
   ],
   "lugano": [
@@ -7251,6 +7263,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-56",
       "Artículo 56. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-69",
+      "Artículo 69. Régimen económico."
     ]
   ],
   "lubricantes": [
@@ -9259,6 +9289,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-65",
       "Artículo 65. Obligación de presentar otros documentos a"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "luminica": [
@@ -9621,6 +9657,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-22",
       "Artículo 22. Tipificación y prescripción de infraccione"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
     ]
   ],
   "lucrativamente": [
@@ -10219,6 +10261,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-135",
       "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "lucernarios": [
@@ -10941,6 +10995,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-64",
       "Artículo 64. Participación en ámbitos sociales, polític"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-11",
+      "Artículo 11. Variación de caudales circulantes."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-28",
+      "Artículo 28. Régimen de publicidad."
     ]
   ],
   "lujo": [
@@ -11497,6 +11563,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-4",
       "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-102",
+      "Artículo 102. Sanciones."
     ]
   ],
   "lusitania": [
@@ -11891,6 +11963,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-11",
+      "Artículo 11. Variación de caudales circulantes."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "luna": [
@@ -12513,6 +12603,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title2",
+      "art-15",
+      "Artículo 15. Acceso a los servicios de carácter social,"
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-28",
+      "Artículo 28. Servicios a los miembros de las comunidade"
     ]
   ],
   "lumbreras": [
@@ -14453,6 +14555,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
     ]
   ],
   "luminotecnico": [
@@ -14461,6 +14569,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ]
+  ],
+  "lucius": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
     ]
   ]
 };

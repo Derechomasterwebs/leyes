@@ -4053,6 +4053,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de inclusión."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title2",
+      "art-5",
+      "Artículo 5. Asignación de uso religioso y participación"
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title2",
+      "art-6",
+      "Artículo 6. Uso esporádico de equipamientos o espacios "
     ]
   ],
   "iguale": [
@@ -4729,6 +4753,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-10",
       "Artículo 10. Lenguaje no sexista e imagen pública en me"
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title2",
+      "art-6",
+      "Artículo 6. Uso esporádico de equipamientos o espacios "
     ]
   ],
   "iglesia": [
@@ -5469,6 +5499,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-62",
       "Artículo 62. Facultades del departamento competente en "
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de centro de culto"
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title3",
+      "art-9",
+      "Artículo 9. Otorgamiento de la licencia municipal de ap"
     ]
   ],
   "ignorancia": [
@@ -6379,6 +6421,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-65",
       "Artículo 65. Imagen de las mujeres y de los hombres."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas prioritarias de actuación."
     ]
   ],
   "igc": [

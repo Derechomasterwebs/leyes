@@ -129,6 +129,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-19",
+      "Artículo 19. Tamaños de captura de peces y de crustáceo"
     ]
   ],
   "oja": [

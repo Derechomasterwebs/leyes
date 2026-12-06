@@ -577,6 +577,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-84",
       "Artículo 84. Condiciones de los puertos de desembarco."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title2",
+      "art-8",
+      "Artículo 8. Materias y competencias."
     ]
   ],
   "municipal": [
@@ -10267,6 +10273,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Reducción por seguros de vida."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "muestreo": [
@@ -11753,6 +11777,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-43",
       "Artículo 43. Procedimiento previo de adecuación a la le"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-11",
+      "Artículo 11. Aprobación de los Proyectos de Ordenación."
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-14",
+      "Artículo 14. Transparencia y rendición de cuentas."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-124",
+      "Artículo 124. Obligación de restauración del monte daña"
     ]
   ],
   "multidisciplinar": [
@@ -15563,6 +15605,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-64",
       "Artículo 64. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones de los espectadores"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-26",
+      "Artículo 26. Autocontrol de las emisiones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-40",
+      "Artículo 40. Espacios destinados a reuniones, espectácu"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-41",
+      "Artículo 41. Actuaciones en la vía pública."
     ]
   ],
   "mutuo": [
@@ -25571,6 +25643,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
     ]
   ],
   "multilaterales": [
@@ -28181,6 +28265,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-83",
       "Artículo 83. El ámbito material de atención integrada d"
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title2",
+      "art-8",
+      "Artículo 8. Imparcialidad y neutralidad."
     ]
   ],
   "mutua": [
@@ -33693,6 +33783,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-54",
       "Artículo 54. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2009-11417",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos de gestión de Corporación Pública E"
     ]
   ],
   "multimedia": [
@@ -38023,6 +38119,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-81",
       "Artículo 81. Las enseñanzas elementales de música y dan"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-26",
+      "Artículo 26. Autocontrol de las emisiones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-43",
+      "Artículo 43. Emisión musical desde vehículos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
     ]
   ],
   "municipalizacion": [
@@ -39889,6 +40003,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios de fomento y colaboración."
     ]
   ],
   "mueble": [
@@ -43099,6 +43219,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuota tributaria y tipo de gravamen."
     ]
   ],
   "mueran": [
@@ -47333,6 +47459,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones de los museos y colecc"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los museos."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para el reconocimiento como mus"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-30",
+      "Artículo 30. Plan museológico"
     ]
   ],
   "museologicos": [
@@ -47401,6 +47545,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-21",
       "Artículo 21. Plan Museológico."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los museos."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-30",
+      "Artículo 30. Plan museológico"
     ]
   ],
   "museologia": [
@@ -47511,6 +47667,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Director y administrador de los centros mu"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para el reconocimiento como mus"
     ]
   ],
   "museal": [
@@ -48177,6 +48339,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-15",
       "Artículo 15. Obligaciones y efectos de los museos y col"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-7",
+      "Artículo 7. Diagnóstico y planificación."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios de fomento y colaboración."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos de la integración en el Sistema de"
     ]
   ],
   "museisticos": [
@@ -49477,6 +49663,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-31",
       "Artículo 31. Consejo Asesor de Museos."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Com"
     ]
   ],
   "museograficos": [
@@ -49539,6 +49731,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Museos."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los museos."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-29",
+      "Artículo 29. El sistema de gestión documental."
     ]
   ],
   "muchos": [
@@ -51889,6 +52099,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-130",
       "Artículo 130. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-43",
+      "Artículo 43. Recogida de algas y argazos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-157",
+      "Artículo 157. Destino de los productos y bienes incauta"
     ]
   ],
   "multidivisa": [
@@ -58487,6 +58709,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title3",
+      "art-38",
+      "Artículo 38. Demarcación de servicios sociales."
     ]
   ],
   "muestreado": [
@@ -59373,6 +59601,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-19",
       "Artículo 19. Efectos."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la Ley Foral."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de colección museográfica permanen"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de las Entidades Locales de Na"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo Navarro de Cultura."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios de fomento y colaboración."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title2",
+      "art-10",
+      "Artículo 10. Definición."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title2",
+      "art-11",
+      "Artículo 11. Composición."
     ]
   ],
   "muera": [
@@ -60401,6 +60677,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-60",
       "Artículo 60. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de colección museográfica permanen"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos para el reconocimiento como col"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-16",
+      "Artículo 16. Reconocimiento de museos y colecciones mus"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-19",
+      "Artículo 19. Registro de Museos y Colecciones Museográf"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-25",
+      "Artículo 25. Depósitos de bienes del Patrimonio Cultura"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-26",
+      "Artículo 26. Copias, reproducciones y digitalización."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen de acceso y derechos económicos po"
     ]
   ],
   "mutualizar": [
@@ -61901,6 +62219,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-43",
       "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la Ley."
     ]
   ],
   "multilingue": [
@@ -63145,6 +63469,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios generales de la política de promo"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-30",
+      "Artículo 30. Plan museológico"
     ]
   ],
   "munidad": [
@@ -63739,6 +64069,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ]
+  ],
+  "muestreados": [
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
     ]
   ]
 };

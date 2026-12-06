@@ -7349,6 +7349,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones de servicio."
     ]
   ],
   "elaboracion": [
@@ -28651,6 +28657,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-31",
       "Artículo 31. Infracciones de los centros de mediación q"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
     ]
   ],
   "elegiran": [
@@ -35989,6 +36007,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. El presidente o presidenta y los vicepresi"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
     ]
   ],
   "electos": [
@@ -38455,6 +38479,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-42",
       "Artículo 42. Composición y elección."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-33",
+      "Artículo 33. Desarrollo del catálogo de servicios socia"
     ]
   ],
   "eluda": [
@@ -38797,6 +38827,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. Reglamentos sectoriales."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "elabora": [
@@ -39501,6 +39537,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-24",
       "Artículo 24. Memoria anual."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title10",
+      "art-87",
+      "Artículo 87. Presupuesto."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento de referencia del informe de sos"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-24",
+      "Artículo 24. Elaboración de la memoria ambiental."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title4",
+      "art-14",
+      "Artículo 14. Contrato-programa."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-49",
+      "Artículo 49. Plan Anual de Aprovechamientos."
     ]
   ],
   "elevada": [
@@ -41785,6 +41851,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Nombramiento del consejero secretario o co"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-7",
+      "Artículo 7. La presidencia del Consejo."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-8",
+      "Artículo 8. La vicepresidencia del Consejo."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-9",
+      "Artículo 9. La secretaría del Consejo."
     ]
   ],
   "electricidad": [
@@ -48091,6 +48175,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Inhabilitación para la organización y explo"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title4",
+      "art-27",
+      "Artículo 27. Sujetos legitimados."
     ]
   ],
   "elaborarlo": [
@@ -48607,6 +48697,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-81",
       "Artículo 81. Las enseñanzas elementales de música y dan"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-62",
+      "Artículo 62. Régimen jurídico de las enseñanzas artísti"
     ]
   ],
   "electrica": [
@@ -54273,6 +54375,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de incompatibilidad."
     ]
   ],
   "eliminatorias": [
@@ -57781,6 +57889,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos del Sistema Público Riojano de S"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes generales de los titulares de muse"
     ]
   ],
   "elegibilidad": [
@@ -58635,6 +58755,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Presentación de candidaturas."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones de elegibilidad y causas de in"
     ]
   ],
   "elusion": [
@@ -58817,6 +58949,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-51",
       "Artículo 51. Modificación del artículo 19 bis de la Ley"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-118",
+      "Artículo 118. Criterios de graduación de las sanciones."
     ]
   ],
   "elevadas": [
@@ -60883,6 +61021,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento."
     ]
   ],
   "elevarla": [
@@ -61613,6 +61757,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-39",
       "Artículo 39. Elementos conmemorativos y actos contrario"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-59",
+      "Artículo 59. Intervención de los ejemplares capturados "
     ]
   ],
   "eliminado": [
@@ -64285,6 +64441,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-44",
       "Artículo 44. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-156",
+      "Artículo 156. Medidas cautelares."
     ]
   ],
   "eludiendo": [
@@ -68653,6 +68815,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
     ]
   ],
   "elegancia": [
@@ -69163,6 +69331,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-165",
       "Artículo 165. Normas comunes."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-22",
+      "Artículo 22. Publicidad."
     ]
   ],
   "electrovalvulas": [
@@ -69825,6 +69999,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "eliana": [
@@ -69841,6 +70021,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "elizatea": [
@@ -70031,6 +70217,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "elec": [

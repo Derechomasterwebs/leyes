@@ -30255,6 +30255,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. La participación y representación equilibra"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-73",
+      "Artículo 73. Organización."
     ]
   ],
   "terrorismo": [
@@ -41273,6 +41279,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-41",
       "Artículo 41. Configuración."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title4",
+      "art-34",
+      "Artículo 34. Datos inscribibles en el Registro Oficial "
     ]
   ],
   "telematico": [
@@ -44699,6 +44711,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los museos."
     ]
   ],
   "tercio": [
@@ -54473,6 +54491,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-133",
       "Artículo 133. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-42",
+      "Artículo 42. Prescripción de las infracciones y sancion"
     ]
   ],
   "temas": [
@@ -57981,6 +58005,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-64",
       "Artículo 64. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-130",
+      "Artículo 130. Concurrencia de responsabilidades."
     ]
   ],
   "tecnologicos": [
@@ -69191,6 +69221,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Acceso a las tecnologías de la comunicación"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
     ]
   ],
   "tenerse": [
@@ -71045,6 +71081,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title4",
+      "art-30",
+      "Artículo 30. Reserva y protección de datos."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-20",
+      "Artículo 20. El juego y la apuesta en los Centros de Oc"
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title3",
+      "art-16",
+      "Artículo 16. Utilización de tecnologías informáticas y "
     ]
   ],
   "telematicamente": [
@@ -77829,6 +77883,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-136",
       "Artículo 136. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-13",
+      "Artículo 13. Reserva de denominación."
     ]
   ],
   "tecnicamente": [
@@ -79545,6 +79605,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-53",
       "Artículo 53. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-9",
+      "Artículo 9. Calificación de las viviendas libres como p"
     ]
   ],
   "tenedores": [
@@ -88235,6 +88301,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-48",
       "Artículo 48. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones del centro de servicios sociales"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title9",
+      "art-75",
+      "Artículo 75. Obligaciones de las Administraciones públi"
     ]
   ],
   "teatros": [
@@ -90429,6 +90513,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-14",
+      "Artículo 14. Ejercicio de los derechos de los usuarios "
     ]
   ],
   "terminal": [
@@ -92703,6 +92793,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-18",
       "Artículo 18. Requisitos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-62",
+      "Artículo 62. Criterios de otorgamiento de las concesion"
     ]
   ],
   "templo": [
@@ -96709,6 +96805,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-131",
       "Artículo 131. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-48",
+      "Artículo 48. Faltas graves."
     ]
   ],
   "ternas": [
@@ -97195,6 +97297,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen de adopción de acuerdos"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del Consejo y designación de lo"
     ]
   ],
   "teniente": [
@@ -103477,6 +103585,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades turísticas complementarias y c"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de los lugares, locales, est"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-17",
+      "Artículo 17. Alternativas a los aprovechamientos urbaní"
     ]
   ],
   "tensiones": [
@@ -104545,6 +104665,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-12",
       "Artículo 12. Participación pública por medios electróni"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-24",
+      "Artículo 24. Depósitos de bienes del Patrimonio Cultura"
     ]
   ],
   "tenian": [
@@ -116607,6 +116733,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
     ]
   ],
   "telemandado": [
@@ -117301,6 +117433,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "teleformacion": [
@@ -119939,6 +120077,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la «Universidad Europea d"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación y categorización de suelos c"
     ]
   ],
   "termia": [
@@ -122059,6 +122203,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Misión y visión del Plan gallego de invest"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-24",
+      "Artículo 24. Reglas de la evaluación ex ante."
     ]
   ],
   "telemedidas": [
@@ -122815,6 +122965,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-89",
       "Artículo 89. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-83",
+      "Artículo 83. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-91",
+      "Artículo 91. Infracciones leves."
     ]
   ],
   "teniendola": [
@@ -128567,6 +128729,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-28",
+      "Artículo 28. Servicios a los miembros de las comunidade"
     ]
   ],
   "tecleando": [
@@ -132677,6 +132845,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Responsabilidades del personal del entorno "
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas prioritarias de actuación."
     ]
   ],
   "techa": [
@@ -135793,6 +135967,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-130",
       "Artículo 130. Asunción de nuevas competencias."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación del artículo 169 del texto re"
     ]
   ],
   "testimoniarlo": [
@@ -136809,6 +136989,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos para la autorización de centros"
     ]
   ],
   "temporeras": [
@@ -137345,6 +137531,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "tentar": [
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-23",
+      "Artículo 23. Denominación de las comunidades extremeñas"
+    ]
+  ],
+  "tecnicojuridicos": [
+    [
+      "BOE-A-2009-5085",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y funciones del Consejo."
     ]
   ]
 };

@@ -19317,6 +19317,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-57",
       "Artículo 57. Organizaciones no gubernamentales."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayuda humanitaria y de emergencia."
     ]
   ],
   "solidos": [
@@ -34283,6 +34289,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-41",
       "Artículo 41. Prohibiciones y limitaciones."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
     ]
   ],
   "solicitada": [
@@ -35763,6 +35775,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Ámbito material."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación."
     ]
   ],
   "solvencia": [
@@ -38975,6 +38993,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-93",
       "Artículo 93. Concepto."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-56",
+      "Artículo 56. Personas responsables."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title2",
+      "art-16",
+      "Artículo 16. Educación para el desarrollo y sensibiliza"
     ]
   ],
   "solidez": [
@@ -40763,6 +40799,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-25",
       "Artículo 25. Disposiciones de carácter general."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "solicitaran": [
@@ -46939,6 +46981,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-37",
       "Artículo 37. Extinción y liquidación."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesiones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-53",
+      "Artículo 53. Aprovechamientos para uso propio de los ve"
     ]
   ],
   "sola": [
@@ -57163,6 +57217,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-33",
       "Artículo 33. Hacienda del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title4",
+      "art-27",
+      "Artículo 27. Sujetos legitimados."
     ]
   ],
   "solicitan": [
@@ -64273,6 +64333,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-7",
+      "Artículo 7. Planeamiento territorial y urbanístico."
     ]
   ],
   "someterla": [
@@ -69851,6 +69923,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-119",
       "Artículo 119. Extinción."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos para la autorización de centros"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-16",
+      "Artículo 16. Reconocimiento de museos y colecciones mus"
     ]
   ],
   "sobrevaloracion": [
@@ -74673,6 +74763,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-51",
       "Artículo 51. Inmovilización de productos."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-24",
+      "Artículo 24. Forma y contenido de las solicitudes de di"
     ]
   ],
   "societarios": [
@@ -75951,6 +76047,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-36",
       "Artículo 36. Régimen de usos."
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title3",
+      "art-14",
+      "Artículo 14. Expediente único."
     ]
   ],
   "sociolaboral": [
@@ -81801,6 +81903,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-160",
       "Artículo 160. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-9",
+      "Artículo 9. Formas de adjudicación."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-11",
+      "Artículo 11. Adjudicación directa."
     ]
   ],
   "soportaron": [
@@ -83231,6 +83345,96 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-9",
+      "Artículo 9. Objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-13",
+      "Artículo 13. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-18",
+      "Artículo 18. Evaluación acústica."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-20",
+      "Artículo 20. Fines y contenido de los mapas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-26",
+      "Artículo 26. Autocontrol de las emisiones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-31",
+      "Artículo 31. Obras de construcción."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-39",
+      "Artículo 39. Animales domésticos."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-43",
+      "Artículo 43. Emisión musical desde vehículos."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-50",
+      "Artículo 50. Medidas de restauración de la legalidad."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-60",
+      "Artículo 60. Del uso social y educativo en los montes."
     ]
   ],
   "soja": [
@@ -83769,6 +83973,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-25",
       "Artículo 25. Paisajes sonoros protegidos."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-27",
+      "Artículo 27. Reservas de sonidos de origen natural."
     ]
   ],
   "solidarios": [
@@ -85209,6 +85425,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "soporto": [
@@ -86513,6 +86735,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos de violencia."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title9",
+      "art-71",
+      "Artículo 71. Principios de la financiación."
     ]
   ],
   "solicitare": [
@@ -87763,6 +87991,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-67",
       "Artículo 67. Procedimiento para la adopción de acuerdos"
+    ],
+    [
+      "BOE-A-2009-20659",
+      "title2",
+      "art-7",
+      "Artículo 7. Los servicios de transporte por carretera."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-33",
+      "Artículo 33. Desarrollo del catálogo de servicios socia"
     ]
   ],
   "sostuvieren": [
@@ -88287,6 +88527,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos para ser designado administrador"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-11",
+      "Artículo 11. Adjudicación directa."
     ]
   ],
   "sostener": [
@@ -89365,6 +89611,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-9",
       "Artículo 9. Dirección, planificación y coordinación int"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Terminales, estaciones, apeaderos de los t"
     ]
   ],
   "sobrevengan": [
@@ -90365,6 +90617,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Principio de igualdad en la educación."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-16",
+      "Artículo 16. Derecho de acceso al entorno de los adiest"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-17",
+      "Artículo 17. Obligaciones de usuarios, propietarios, ad"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title2",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "societario": [
@@ -92305,6 +92581,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-56",
       "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-17",
+      "Artículo 17. Denominación."
     ]
   ],
   "sod": [
@@ -93755,6 +94037,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Límite de las indemnizaciones por daños fís"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-31",
+      "Artículo 31. Obras de construcción."
     ]
   ],
   "sospechosa": [
@@ -95337,6 +95625,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-14",
       "Artículo 14. Consejo del Agua del País Vasco."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sobreexplotacion": [
@@ -97011,6 +97305,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-32",
+      "Artículo 32. Períodos hábiles para la pesca en aguas co"
     ]
   ],
   "solemnidades": [
@@ -98249,6 +98549,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-34",
       "Artículo 34. Actuaciones susceptibles de afectar a los "
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-23",
+      "Artículo 23. Consultas e información pública sobre el i"
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-9",
+      "Artículo 9. El Tribunal Catalán de Defensa de la Compet"
     ]
   ],
   "sordociegas": [
@@ -99801,6 +100113,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-26",
       "Artículo 26. Abastecimiento de agua (P)."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-32",
+      "Artículo 32. Instalaciones de control."
     ]
   ],
   "sobrepasen": [
@@ -100337,6 +100655,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-49-sexies",
       "Artículo 49 sexies. Cooperación y colaboración administ"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "solapa": [
@@ -103115,6 +103445,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-90",
       "Artículo 90. Objeto de los conciertos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title7",
+      "art-124",
+      "Artículo 124. Los centros docentes como referente educa"
     ]
   ],
   "socioprofesionales": [
@@ -103659,6 +103995,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-21",
       "Artículo 21. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones del centro de servicios sociales"
     ]
   ],
   "sofia": [
@@ -104555,6 +104897,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-138",
       "Artículo 138. Finalidad."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-128",
+      "Artículo 128. Disposiciones generales."
     ]
   ],
   "socioeducativas": [
@@ -106495,6 +106843,84 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. de los medios de comunicación social."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-13",
+      "Artículo 13. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-14",
+      "Artículo 14. Valores mínimos de aislamiento y acondicio"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-15",
+      "Artículo 15. Valores límite de emisión sonora de vehícu"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-16",
+      "Artículo 16. Valores límite de potencia sonora de maqui"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-26",
+      "Artículo 26. Autocontrol de las emisiones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-30",
+      "Artículo 30. Actividades y proyectos sujetos a autoriza"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-31",
+      "Artículo 31. Obras de construcción."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-38",
+      "Artículo 38. Fuentes sonoras domésticas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-40",
+      "Artículo 40. Espacios destinados a reuniones, espectácu"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-41",
+      "Artículo 41. Actuaciones en la vía pública."
     ]
   ],
   "sostenido": [
@@ -106743,6 +107169,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-38",
       "Artículo 38. Igualdad de oportunidades en la enseñanza "
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-36",
+      "Artículo 36. Finalidad de la ordenación forestal."
     ]
   ],
   "sociosanitaria": [
@@ -107627,6 +108059,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de la Ley 5/2002, de 27 de ju"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "sociosanitarias": [
@@ -107905,6 +108343,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-24",
       "Artículo 24. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "soportando": [
@@ -109215,6 +109659,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-35",
       "Artículo 35. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-80",
+      "Artículo 80. Principio general."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-131",
+      "Artículo 131. Vinculación con el orden jurisdiccional p"
     ]
   ],
   "solapes": [
@@ -110215,6 +110671,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-33",
       "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-16",
+      "Artículo 16. Valores límite de potencia sonora de maqui"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades de carga, descarga y reparto."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-38",
+      "Artículo 38. Fuentes sonoras domésticas."
     ]
   ],
   "soportarlos": [
@@ -110597,6 +111083,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-27",
       "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-50",
+      "Artículo 50. Medidas de restauración de la legalidad."
     ]
   ],
   "socioculturales": [
@@ -111295,6 +111793,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-49",
       "Artículo 49. Mujeres mayores."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios que orientan el currículo."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-32",
+      "Artículo 32. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-36",
+      "Artículo 36. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios pedagógicos."
     ]
   ],
   "solados": [
@@ -112397,6 +112919,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-5",
+      "Artículo 5. Proceso de selección y requisitos de las co"
     ]
   ],
   "someterlos": [
@@ -112765,6 +113293,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-63",
       "Artículo 63. Comisión de Seguridad Vial de Euskadi."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title2",
+      "art-8",
+      "Artículo 8. Planes y programas sometidos a evaluación a"
     ]
   ],
   "solventes": [
@@ -114283,6 +114817,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "sobordo": [
@@ -115585,6 +116131,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-130",
       "Artículo 130. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-59",
+      "Artículo 59. Intervención de los ejemplares capturados "
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-157",
+      "Artículo 157. Destino de los productos y bienes incauta"
     ]
   ],
   "solipedos": [
@@ -115935,6 +116493,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-49",
       "Artículo 49. Mujeres mayores."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones de servicio."
     ]
   ],
   "sofritos": [
@@ -116645,6 +117209,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-16",
       "Artículo 16. La Junta Técnico-Asistencial."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de los artículos 76 y 77 del "
     ]
   ],
   "sobrepeso": [
@@ -119161,6 +119731,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-36",
       "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-11",
+      "Artículo 11. Aprobación de los Proyectos de Ordenación."
     ]
   ],
   "sobreelevaciones": [
@@ -119477,6 +120053,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "sobrepasarlos": [
@@ -119529,6 +120111,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "sobrecubiertas": [
@@ -120713,6 +121301,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-24",
       "Artículo 24. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "sordociegos": [
@@ -123297,6 +123891,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Autorizaciones."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-26",
+      "Artículo 26. Autorizaciones para la organización, explo"
     ]
   ],
   "sometiendole": [
@@ -124843,6 +125443,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinaciones mínimas de los instrumentos"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
     ]
   ],
   "soli": [
@@ -125307,6 +125913,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "sorban": [
@@ -125459,6 +126071,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-26",
       "Artículo 26. Servicios de guardia de las oficinas de fa"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title6",
+      "art-56",
+      "Artículo 56. Sistema Riojano de Información de Servicio"
     ]
   ],
   "sombreamientos": [
@@ -125859,6 +126477,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-182",
       "Artículo 182. Revocación y anulación de licencias."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-37",
+      "Artículo 37. Extinción de las licencias y autorizacione"
     ]
   ],
   "sobreviven": [
@@ -126235,6 +126859,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-27",
       "Artículo 27. Alumnado con altas capacidades intelectual"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los Proyectos de Ordenación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-29",
+      "Artículo 29. Principios generales."
     ]
   ],
   "socioambientalmente": [
@@ -128253,6 +128889,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "sondeara": [
@@ -128335,6 +128977,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
     ]
   ],
   "sorbia": [
@@ -128397,6 +129045,38 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "sortearse": [
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
+    ]
+  ],
+  "sonometros": [
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
+    ]
+  ],
+  "sonico": [
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistemas de alarma y vigilancia."
+    ]
+  ],
+  "sotoserrano": [
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

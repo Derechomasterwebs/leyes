@@ -469,6 +469,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-29",
+      "Artículo 29. Pesca controlada intensiva y escenarios de"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "artificiales": [
@@ -1739,6 +1751,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-15",
+      "Artículo 15. Conectividad del curso."
     ]
   ],
   "arsenales": [
@@ -10485,6 +10503,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title7",
+      "art-93",
+      "Artículo 93. Entidades asociativas."
     ]
   ],
   "armas": [
@@ -13903,6 +13927,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Estrategia de igualdad de género."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-34",
+      "Artículo 34. Tipos de prestaciones y sus elementos defi"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title7",
+      "art-55",
+      "Artículo 55. Garantía de la participación ciudadana."
     ]
   ],
   "articule": [
@@ -18099,6 +18135,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan sectorial de sensibilización, protecci"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-2",
+      "Artículo 2. El Sistema Riojano de Servicios Sociales."
     ]
   ],
   "articularan": [
@@ -27557,6 +27599,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-38",
       "Artículo 38. Definición y estructuras."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title5",
+      "art-40",
+      "Artículo 40. Plan estratégico de servicios sociales."
     ]
   ],
   "aras": [
@@ -38615,6 +38663,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-26",
       "Artículo 26. Desarrollo."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title4",
+      "art-14",
+      "Artículo 14. Contrato-programa."
     ]
   ],
   "aranceles": [
@@ -39345,6 +39399,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17",
       "Artículo 17. Terrenos Cinegéticos bajo Gestión Pública."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title5",
+      "art-40",
+      "Artículo 40. Plan estratégico de servicios sociales."
     ]
   ],
   "arbitrara": [
@@ -39857,6 +39917,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-56",
       "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-26",
+      "Artículo 26. Prestaciones a las comunidades extremeñas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-86",
+      "Artículo 86. Planes y programas específicos para el alu"
     ]
   ],
   "armonizadas": [
@@ -45399,6 +45471,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-33",
       "Artículo 33. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-36",
+      "Artículo 36. Principios pedagógicos."
     ]
   ],
   "arquitectura": [
@@ -50293,6 +50371,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-21",
       "Artículo 21. Cotos Sociales."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuotas y tarifas."
     ]
   ],
   "arrendador": [
@@ -60483,6 +60567,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "arco": [
@@ -60611,6 +60719,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Promoción de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de introducciones, repoblacion"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-29",
+      "Artículo 29. Pesca controlada intensiva y escenarios de"
     ]
   ],
   "arbitren": [
@@ -61255,6 +61381,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-75",
       "Artículo 75. Solicitudes."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas interesadas."
     ]
   ],
   "armado": [
@@ -63425,6 +63557,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-87",
       "Artículo 87. Objeto de las ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-26",
+      "Artículo 26. Modificación de la Directriz 63 del texto "
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-105",
+      "Artículo 105. Promoción."
     ]
   ],
   "artesanas": [
@@ -65545,6 +65689,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-21",
+      "Artículo 21. Concurrencia de declaraciones demaniales."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentos de planificación."
     ]
   ],
   "aragones": [
@@ -70853,6 +71009,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-59",
       "Artículo 59. Delegación en alianzas de Cajas de Ahorros"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-1",
+      "Artículo 1. Directrices de Ordenación Sectorial."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-18",
+      "Artículo 18. Cooperación en la prestación del servicio "
     ]
   ],
   "armonico": [
@@ -72137,6 +72305,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "arrastren": [
@@ -72825,6 +73011,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones y concesiones sobre el domin"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación de las zonas de freza."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-13",
+      "Artículo 13. Otras medidas de protección."
     ]
   ],
   "arborea": [
@@ -73013,6 +73217,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-73",
+      "Artículo 73. Modificación del suelo y de la cubierta ve"
     ]
   ],
   "arbustiva": [
@@ -76405,6 +76615,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-15",
+      "Artículo 15. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "arrastre": [
@@ -76809,6 +77025,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "arboladas": [
@@ -79663,6 +79885,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-54",
       "Artículo 54. Procesos de deliberación participativa par"
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-24",
+      "Artículo 24. Forma y contenido de las solicitudes de di"
     ]
   ],
   "articulo134": [
@@ -82549,6 +82783,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-24",
+      "Artículo 24. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-25",
+      "Artículo 25. Zona de afección."
     ]
   ],
   "arista": [
@@ -82911,6 +83157,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-46",
       "Artículo 46. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-25",
+      "Artículo 25. Zona de afección."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-26",
+      "Artículo 26. Línea límite de edificación."
     ]
   ],
   "armonizados": [
@@ -83725,6 +83989,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos de la edificación."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios por los que se determinará el car"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-10",
+      "Artículo 10. La propuesta de actuación."
     ]
   ],
   "armonica": [
@@ -85847,6 +86123,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-34",
       "Artículo 34. Principios para la planificación de los se"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title5",
+      "art-39",
+      "Artículo 39. Planificación general."
     ]
   ],
   "articuladas": [
@@ -87687,6 +87975,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-42",
       "Artículo 42. Principios de actuación de las haciendas l"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
     ]
   ],
   "arriba": [
@@ -88409,6 +88703,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-21",
       "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación."
     ]
   ],
   "arrendar": [
@@ -88981,6 +89281,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-138",
       "Artículo 138. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title4",
+      "art-7",
+      "Artículo 7. Régimen patrimonial."
     ]
   ],
   "arrendando": [
@@ -89189,6 +89495,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arada": [
@@ -89283,6 +89595,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arables": [
@@ -89797,6 +90115,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-42",
+      "Artículo 42. Definición de los aprovechamientos foresta"
     ]
   ],
   "armino": [
@@ -90213,6 +90537,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-53",
       "Artículo 53. T2: Tasa al pasaje."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-129",
+      "Artículo 129. Responsabilidad."
     ]
   ],
   "arrastreros": [
@@ -91855,6 +92185,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-10",
+      "Artículo 10. Áreas de acondicionamiento marino."
     ]
   ],
   "armados": [
@@ -92617,6 +92959,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "archivistico": [
@@ -94731,6 +95079,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-67",
       "Artículo 67. Contratos."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "artesanos": [
@@ -97719,6 +98073,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "arbitrarias": [
@@ -100509,6 +100869,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "arquitecturas": [
@@ -101131,6 +101497,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
     ]
   ],
   "arboreas": [
@@ -101571,6 +101943,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17",
       "Artículo 17. Suelo rústico protegido."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-54",
+      "Artículo 54. Del aprovechamiento de pastos."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-104-bis",
+      "Artículo 104 bis. Promoción de los servicios ecosistémi"
     ]
   ],
   "arboreo": [
@@ -101845,6 +102235,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-113",
+      "Artículo 113. Tipificación de infracciones."
     ]
   ],
   "arpsis": [
@@ -101911,6 +102307,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-10",
+      "Artículo 10. La propuesta de actuación."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-14",
+      "Artículo 14. Calificación de atención especial del barr"
     ]
   ],
   "arrastradas": [
@@ -103485,6 +103899,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-14",
       "Artículo 14. Conservación del hábitat cinegético y de s"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
     ]
   ],
   "arpcc": [
@@ -104361,6 +104787,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-44",
       "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-104-bis",
+      "Artículo 104 bis. Promoción de los servicios ecosistémi"
     ]
   ],
   "aridez": [
@@ -104771,6 +105209,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-43",
+      "Artículo 43. Recogida de algas y argazos."
     ]
   ],
   "arrendarlos": [
@@ -105701,6 +106145,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-49",
       "Artículo 49. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "arnes": [
@@ -108013,6 +108469,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-49",
       "Artículo 49. Áreas de rehabilitación integral."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-10",
+      "Artículo 10. La propuesta de actuación."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-14",
+      "Artículo 14. Calificación de atención especial del barr"
     ]
   ],
   "argano": [
@@ -108423,6 +108897,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "archidona": [
@@ -109225,6 +109705,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas específicas de apoyo a las familia"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-97",
+      "Artículo 97. Recursos genéticos forestales."
     ]
   ],
   "arcangel": [
@@ -109981,6 +110467,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Artes."
     ]
   ],
   "artificialidad": [
@@ -110033,6 +110525,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-20",
+      "Artículo 20. El juego y la apuesta en los Centros de Oc"
     ]
   ],
   "artificializacio": [
@@ -111439,6 +111937,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ]
+  ],
+  "arope": [
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-16",
+      "Artículo 16. Descripción."
+    ]
+  ],
+  "arleta": [
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
+    ]
+  ],
+  "arevalo": [
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

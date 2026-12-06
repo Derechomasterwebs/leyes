@@ -12153,6 +12153,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos del alumnado."
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-9",
+      "Artículo 9. Calificación de las viviendas libres como p"
     ]
   ],
   "motivo": [
@@ -65817,6 +65823,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-15",
+      "Artículo 15. Valores límite de emisión sonora de vehícu"
     ]
   ],
   "modificase": [
@@ -69775,6 +69787,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-121",
       "Artículo 121. Las necesidades educativas del alumnado."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-64",
+      "Artículo 64. Informe anual."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-79",
+      "Artículo 79. Concepto."
     ]
   ],
   "mojones": [
@@ -71135,6 +71159,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas para facilitar el pago del alquile"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-17",
+      "Artículo 17. Alternativas a los aprovechamientos urbaní"
     ]
   ],
   "modulo": [
@@ -77701,6 +77731,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-15",
+      "Artículo 15. Valores límite de emisión sonora de vehícu"
     ]
   ],
   "moto": [
@@ -79513,6 +79549,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-55",
+      "Artículo 55. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-60",
+      "Artículo 60. Medidas Provisionales."
     ]
   ],
   "molestias": [
@@ -82833,6 +82887,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-60",
       "Artículo 60. Informes y monografías sobre igualdad de g"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los museos."
     ]
   ],
   "modulares": [
@@ -85431,6 +85491,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-90",
+      "Artículo 90. Graduación de las sanciones."
     ]
   ],
   "modifico": [
@@ -86329,6 +86395,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-12",
+      "Artículo 12. Alteración del volumen o el caudal de masa"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las zonas de producción."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-27",
+      "Artículo 27. Definición."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-65-bis",
+      "Artículo 65 bis. Autorización para actividad de reparqu"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "molido": [
@@ -87155,6 +87257,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-19",
+      "Artículo 19. Tamaños de captura de peces y de crustáceo"
     ]
   ],
   "moderen": [
@@ -87405,6 +87513,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-60",
       "Artículo 60. Informes y monografías sobre igualdad de g"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-65",
+      "Artículo 65. Informes Monográficos."
     ]
   ],
   "moruha": [
@@ -88593,6 +88707,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-32",
       "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-65",
+      "Artículo 65. Medidas provisionales inmediatas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-7",
+      "Artículo 7. Planeamiento territorial y urbanístico."
     ]
   ],
   "motorizadas": [
@@ -90361,6 +90487,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-69",
       "Artículo 69. Distritos sanitarios."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "mondonedo": [
@@ -92111,6 +92243,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Cuantías."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
     ]
   ],
   "monitorizada": [
@@ -92261,6 +92399,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Financiación de carreteras a explotar en r"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación."
     ]
   ],
   "momentaneas": [
@@ -93498,6 +93642,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -96007,6 +96163,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Pacto social por la lectura."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title6",
+      "art-76",
+      "Artículo 76. Autorización de construcción."
     ]
   ],
   "monografia": [
@@ -98775,6 +98937,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
     ]
   ],
   "motoricas": [
@@ -101505,6 +101673,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "monetizaciones": [
@@ -102169,6 +102361,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-10-bis",
       "Artículo 10 bis. Actuaciones administrativas inmediatas"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "modulando": [
@@ -103037,6 +103235,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "monopatental": [
@@ -103221,6 +103425,28 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-48",
       "Artículo 48. Igualdad en las políticas de bienestar soc"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-125",
+      "Artículo 125. Obligación de indemnización de daños y pe"
+    ]
+  ],
+  "mogarraz": [
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "monsagro": [
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

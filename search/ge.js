@@ -11407,6 +11407,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-21",
       "Artículo 21. Nombramiento, retribuciones y régimen jurí"
+    ],
+    [
+      "BOE-A-2009-11417",
+      "title2",
+      "art-12",
+      "Artículo 12. Control Parlamentario."
     ]
   ],
   "geograficos": [
@@ -30283,6 +30289,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "generalizado": [
@@ -30999,6 +31011,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-46",
       "Artículo 46. Libre elección de canales, neutralidad y p"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-47",
+      "Artículo 47. Faltas muy graves."
     ]
   ],
   "generada": [
@@ -32623,6 +32641,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Bibliotecas centrales territoriales."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title2",
+      "art-13",
+      "Artículo 13. Igualdad entre géneros."
     ]
   ],
   "geotermicos": [
@@ -38813,6 +38837,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-53",
+      "Artículo 53. Aprovechamientos para uso propio de los ve"
     ]
   ],
   "gestiones": [
@@ -47373,6 +47403,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a obtener medicamentos y productos"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title4",
+      "art-27",
+      "Artículo 27. Sujetos legitimados."
     ]
   ],
   "gestacion": [
@@ -47921,6 +47957,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesibilidad universal del sistema de tran"
     ]
   ],
   "gestiona": [
@@ -49125,6 +49167,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Zona de atención especial."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-16",
+      "Artículo 16. Descripción."
     ]
   ],
   "genital": [
@@ -51991,6 +52039,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-14",
       "Artículo 14. Contenido de las indemnizaciones."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejecución del proyecto."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-21",
+      "Artículo 21. Áreas de servicio de titularidad pública."
     ]
   ],
   "gestoria": [
@@ -52619,6 +52679,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-129",
       "Artículo 129. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-13",
+      "Artículo 13. Los servicios sociales generales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title9",
+      "art-149",
+      "Artículo 149. Evaluación de los centros y de los servic"
     ]
   ],
   "generaria": [
@@ -54835,6 +54907,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-32",
       "Artículo 32. Promoción y comercialización."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del presidente o presidenta."
     ]
   ],
   "geologicas": [
@@ -57585,6 +57663,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-48",
       "Artículo 48. Viviendas colaborativas protegidas."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title9",
+      "art-77",
+      "Artículo 77. Exigibilidad de las aportaciones de las pe"
     ]
   ],
   "generarse": [
@@ -59725,6 +59809,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Estudios y proyectos de carreteras."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-13",
+      "Artículo 13. Estudios de carreteras."
     ]
   ],
   "gestionarlos": [
@@ -62101,6 +62191,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Confidencialidad de los datos genéticos."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gerontologica": [
@@ -66359,6 +66455,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "geoparques": [
@@ -69663,6 +69777,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "georeferenciada": [
@@ -69945,6 +70071,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Del reconocimiento de los centros vascos."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos para el reconocimiento."
     ]
   ],
   "generalizara": [
@@ -70177,6 +70309,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-24",
       "Artículo 24. La cartera de servicios sociales."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-32",
+      "Artículo 32. Catálogo de Servicios Sociales."
     ]
   ],
   "gemelas": [
@@ -71069,6 +71207,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-97",
+      "Artículo 97. Recursos genéticos forestales."
     ]
   ],
   "germinantes": [

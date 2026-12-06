@@ -4911,6 +4911,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-98",
+      "Artículo 98. Transporte anterior a la primera venta."
     ]
   ],
   "frontera": [
@@ -12449,6 +12461,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-16",
       "Artículo 16. Características de la información previa a"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-18",
+      "Artículo 18. Transportes regulares de uso especial y di"
     ]
   ],
   "francesa": [
@@ -12649,6 +12667,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "francia": [
@@ -12837,6 +12861,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-87",
       "Artículo 87. Relaciones de cooperación."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "franceses": [
@@ -14333,6 +14381,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-102",
+      "Artículo 102. Prohibiciones."
     ]
   ],
   "franca": [
@@ -22927,6 +22981,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-68",
       "Artículo 68. Responsabilidad patrimonial por daños prod"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-24",
+      "Artículo 24. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-25",
+      "Artículo 25. Zona de afección."
     ]
   ],
   "frustrar": [
@@ -24125,6 +24191,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-74",
       "Artículo 74. Devengo."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación."
     ]
   ],
   "fraccionar": [
@@ -25085,6 +25157,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "fracaso": [
@@ -25845,6 +25923,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-11",
       "Artículo 11. Reglamentos sectoriales."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "frenado": [
@@ -26533,6 +26617,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-99",
       "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
     ]
   ],
   "fructificaciones": [
@@ -27411,6 +27507,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones generales."
     ]
   ],
   "fracturacion": [
@@ -29381,6 +29483,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-60",
+      "Artículo 60. Del uso social y educativo en los montes."
     ]
   ],
   "franquicias": [
@@ -30817,6 +30925,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "franquista": [
@@ -32565,6 +32679,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-50",
       "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
     ]
   ],
   "franqueabilidad": [
@@ -35475,6 +35595,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación de las zonas de freza."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "frondosidades": [
@@ -35823,6 +35967,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-20",
       "Artículo 20. Juegos y apuestas."
+    ]
+  ],
+  "fraccionable": [
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. Aprovechamientos resineros."
     ]
   ]
 };

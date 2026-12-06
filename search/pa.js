@@ -24549,6 +24549,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Promoción del empleo."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
     ]
   ],
   "participar": [
@@ -31241,6 +31247,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title5",
+      "art-30",
+      "Artículo 30. Supervisión."
     ]
   ],
   "paleta": [
@@ -33727,6 +33739,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-43",
       "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "padre": [
@@ -44095,6 +44113,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-31",
       "Artículo 31. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-93",
+      "Artículo 93. Finalidad."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-116",
+      "Artículo 116. Principios básicos del modelo de formació"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías de la explotación."
     ]
   ],
   "pasara": [
@@ -85681,6 +85717,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
     ]
   ],
   "paralelo": [
@@ -88259,6 +88301,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Protocolo de exhumaciones."
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "parlamentarios": [
@@ -100713,6 +100761,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-51",
       "Artículo 51. Votación."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-17",
+      "Artículo 17. Denominación."
     ]
   ],
   "pasado": [
@@ -104039,6 +104093,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-46",
       "Artículo 46. Generaciones de crédito."
+    ],
+    [
+      "BOE-A-2009-11417",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de Corporación Pública Empresaria"
     ]
   ],
   "paginas": [
@@ -108115,6 +108175,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. Formato de la documentación de los plan"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-9",
+      "Artículo 9. Línea roja"
     ]
   ],
   "padecidos": [
@@ -110327,6 +110393,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-28",
+      "Artículo 28. Paralización de obras."
     ]
   ],
   "patios": [
@@ -114895,6 +114967,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-15",
       "Artículo 15. Comisión de Igualdad."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-110",
+      "Artículo 110. Comisión Territorial de Mejoras."
     ]
   ],
   "pasaron": [
@@ -118039,6 +118117,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-25",
       "Artículo 25. Personas con enfermedades crónicas."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayuda humanitaria y de emergencia."
     ]
   ],
   "parada": [
@@ -120097,6 +120199,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho del paciente a la administración d"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pair": [
@@ -128957,6 +129065,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas especialmente protegidas."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-17",
+      "Artículo 17. Servicios de taxi."
     ]
   ],
   "padecido": [
@@ -135973,6 +136087,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-84",
       "Artículo 84. Actuaciones a desarrollar por el Laborator"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-12",
+      "Artículo 12. Alteración del volumen o el caudal de masa"
     ]
   ],
   "patologias": [
@@ -138169,6 +138289,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Limitaciones."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de aprobación."
     ]
   ],
   "pagada": [
@@ -140345,6 +140471,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-75",
       "Artículo 75. Modificación del capital social."
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "pagando": [
@@ -142373,6 +142505,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Itinerarios."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades de carga, descarga y reparto."
     ]
   ],
   "palomillas": [
@@ -146565,6 +146703,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. Adopción de medidas cautelares en supuesto"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-38",
+      "Artículo 38. Supuestos de inadmisión de quejas y solici"
     ]
   ],
   "pactaren": [
@@ -150647,6 +150791,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-32",
       "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-24",
+      "Artículo 24. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-25",
+      "Artículo 25. Zona de afección."
     ]
   ],
   "paneles": [
@@ -151369,6 +151525,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-28",
       "Artículo 28. Derecho de participación en las políticas "
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-20",
+      "Artículo 20. Otras terminales y estaciones."
     ]
   ],
   "patines": [
@@ -155725,6 +155887,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
     ]
   ],
   "parcelaciones": [
@@ -157969,6 +158137,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-20",
       "Artículo 20. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los Proyectos de Ordenación."
     ]
   ],
   "palancas": [
@@ -158721,6 +158895,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos para el reconocimiento."
     ]
   ],
   "parapsicologicos": [
@@ -160949,6 +161129,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-58",
       "Artículo 58. Conservación y explotación de los sistemas"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-16",
+      "Artículo 16. Sanidad, identificación y bienestar animal"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "pastan": [
@@ -161445,6 +161649,60 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-15",
+      "Artículo 15. Segregación de fincas."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-20",
+      "Artículo 20. Vías pecuarias."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-54",
+      "Artículo 54. Del aprovechamiento de pastos."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-78",
+      "Artículo 78. Protección frente a daños por pastoreo."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-92",
+      "Artículo 92. Prohibiciones y limitaciones en montes inc"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-95",
+      "Artículo 95. Planes de actuación."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-122",
+      "Artículo 122. Decomiso."
     ]
   ],
   "pasten": [
@@ -162013,6 +162271,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Características fotométricas de los pavime"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-32",
+      "Artículo 32. Infraestructuras."
     ]
   ],
   "parece": [
@@ -162297,6 +162567,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-84",
       "Artículo 84. Caducidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title6",
+      "art-77-bis",
+      "Artículo 77 bis. Adecuación de la flota al estado de lo"
     ]
   ],
   "palangreros": [
@@ -163989,6 +164265,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "pano": [
@@ -165585,6 +165867,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Las Administraciones públicas, la responsa"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios de fomento y colaboración."
     ]
   ],
   "pae": [
@@ -167269,6 +167557,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "pastaje": [
@@ -167483,6 +167777,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación, supresión o fusión de mancom"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-10",
+      "Artículo 10. Exoneración del Avance de planeamiento en "
     ]
   ],
   "paulatino": [
@@ -167515,6 +167815,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-9",
       "Artículo 9. Concepto y tipos."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-15",
+      "Artículo 15. Financiación."
     ]
   ],
   "panuelos": [
@@ -168239,6 +168545,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-14",
+      "Artículo 14. Ejercicio de los derechos de los usuarios "
     ]
   ],
   "pasaia": [
@@ -168865,6 +169177,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-129",
+      "Artículo 129. Responsabilidad."
     ]
   ],
   "patrona": [
@@ -168981,6 +169299,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-73",
       "Artículo 73. Sanciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-156",
+      "Artículo 156. Medidas cautelares."
     ]
   ],
   "paraciencias": [
@@ -169378,6 +169702,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
     ],
     [
       "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-92",
+      "Artículo 92. Prohibiciones y limitaciones en montes inc"
+    ],
+    [
+      "BOE-A-2009-811",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -170337,6 +170685,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-124",
       "Artículo 124. Determinaciones."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-37",
+      "Artículo 37. Extinción de las licencias y autorizacione"
     ]
   ],
   "parasitos": [
@@ -170525,6 +170879,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-12",
+      "Artículo 12. Alteración del volumen o el caudal de masa"
     ]
   ],
   "paramagnetica": [
@@ -171087,6 +171447,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido y principios generales."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos para el reconocimiento."
     ]
   ],
   "patronazgo": [
@@ -171291,6 +171657,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-143",
       "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-57",
+      "Artículo 57. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-15",
+      "Artículo 15. Valores límite de emisión sonora de vehícu"
     ]
   ],
   "papelera": [
@@ -172707,6 +173085,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Proyectos de repotenciación que no requiere"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-15",
+      "Artículo 15. Paradas de los transportes de viajeros por"
     ]
   ],
   "pacheco": [
@@ -173711,6 +174095,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-16",
+      "Artículo 16. Sanidad, identificación y bienestar animal"
     ]
   ],
   "patronear": [
@@ -176033,6 +176423,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17. Suelo rústico protegido."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación activa."
     ]
   ],
   "patrocino": [
@@ -176151,6 +176547,72 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-104",
       "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-9",
+      "Artículo 9. Formas de adjudicación."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-12",
+      "Artículo 12. Tipos de aprovechamientos."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-13",
+      "Artículo 13. Pastos provenientes de la actividad agríco"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-14",
+      "Artículo 14. Pastos permanentes."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-21",
+      "Artículo 21. Actuaciones sobre pastos permanentes."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "pastorean": [
@@ -178599,6 +179061,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-111",
       "Artículo 111. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-47",
+      "Artículo 47. Información sobre las resoluciones."
     ]
   ],
   "parafernales": [
@@ -181921,6 +182389,66 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Elección."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-64",
+      "Artículo 64. Informe anual."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-65",
+      "Artículo 65. Informes Monográficos."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-77",
+      "Artículo 77. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title3",
+      "art-22",
+      "Artículo 22. Publicidad de los dictámenes del Consejo."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-26",
+      "Artículo 26. Tramitación de los dictámenes relativos a "
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Tramitación de los dictámenes relativo"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-28",
+      "Artículo 28. Tramitación de los dictámenes relativos a "
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-29",
+      "Artículo 29. Tramitación de los dictámenes relativos a "
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-30",
+      "Artículo 30. Tramitación de los dictámenes relativos a "
     ]
   ],
   "pactan": [
@@ -182117,6 +182645,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénicas y sanitarias de los"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
     ]
   ],
   "paralizantes": [
@@ -182251,6 +182785,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-136",
       "Artículo 136. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "parafarmacia": [
@@ -183059,6 +183611,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
     ]
   ],
   "paraolimpico": [
@@ -183273,6 +183831,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-66",
       "Artículo 66. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones acústicas."
     ]
   ],
   "pancaritats": [
@@ -183653,6 +184217,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-89",
       "Artículo 89. Viveros forestales."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
     ]
   ],
   "pautar": [
@@ -184695,6 +185265,66 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-38",
       "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ]
+  ],
+  "pastable": [
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-21",
+      "Artículo 21. Actuaciones sobre pastos permanentes."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-92",
+      "Artículo 92. Prohibiciones y limitaciones en montes inc"
+    ]
+  ],
+  "pastoreen": [
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de productos fitosanitarios."
+    ]
+  ],
+  "pasoy": [
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de productos fitosanitarios."
+    ]
+  ],
+  "patrimonializadas": [
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación y categorización de suelos c"
+    ]
+  ],
+  "pastaderos": [
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-54",
+      "Artículo 54. Del aprovechamiento de pastos."
+    ]
+  ],
+  "parameras": [
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

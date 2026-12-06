@@ -16325,6 +16325,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-28",
+      "Artículo 28. Paralización de obras."
     ]
   ],
   "ajustando": [
@@ -16663,6 +16669,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades de carga, descarga y reparto."
     ]
   ],
   "ajustarla": [

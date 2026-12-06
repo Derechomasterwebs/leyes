@@ -19009,6 +19009,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-7",
       "Artículo 7. Autorizaciones."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-9",
+      "Artículo 9. Adaptación del planeamiento al texto refund"
     ]
   ],
   "optara": [
@@ -19437,6 +19443,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-37",
       "Artículo 37. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2009-20657",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho de preferencia en la contratación d"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
     ]
   ],
   "optar": [
@@ -23033,6 +23051,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-101",
       "Artículo 101. La escolarización en centros públicos y p"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-17",
+      "Artículo 17. Alternativas a los aprovechamientos urbaní"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificación de la Directriz 19 del texto "
     ]
   ],
   "opte": [
@@ -32339,6 +32369,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "optarse": [
@@ -33189,6 +33231,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-34",
       "Artículo 34. Deberes de documentación."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title3",
+      "art-38",
+      "Artículo 38. Demarcación de servicios sociales."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
     ]
   ],
   "operarse": [
@@ -40647,6 +40701,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-25",
       "Artículo 25. Transporte de viajeros urbano y metropolit"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-78",
+      "Artículo 78. Redes de aprendizaje permanente."
     ]
   ],
   "operadoras": [
@@ -44619,6 +44679,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-65",
       "Artículo 65. Explotación comercial de los resultados."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de caudales de mantenimiento."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title4",
+      "art-33",
+      "Artículo 33. Otras formas de participación."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-45",
+      "Artículo 45. Objetivo."
     ]
   ],
   "opusieron": [
@@ -48445,6 +48529,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del artículo 67 del texto refu"
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento."
     ]
   ],
   "opuestos": [

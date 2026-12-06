@@ -32723,6 +32723,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-67",
       "Artículo 67. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-110",
+      "Artículo 110. Comisión Territorial de Mejoras."
     ]
   ],
   "juntas": [
@@ -34703,6 +34709,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-13",
       "Artículo 13. Jerarquía de residuos."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los Proyectos de Ordenación."
     ]
   ],
   "jueza": [
@@ -39359,6 +39371,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-31",
       "Artículo 31. Contenido de las peticiones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-41",
+      "Artículo 41. Licencia de pesca recreativa en aguas cont"
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title2",
+      "art-11",
+      "Artículo 11. El director o directora general."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-12",
+      "Artículo 12. Catálogo de Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title7",
+      "art-78",
+      "Artículo 78. Entidades representativas del sector pesqu"
     ]
   ],
   "jueces": [
@@ -46011,6 +46047,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Elección, designación y nombramiento de los"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del Consejo y designación de lo"
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-5",
+      "Artículo 5. El presidente o presidenta."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-7",
+      "Artículo 7. El director general o directora general."
     ]
   ],
   "jurisdiccionalmente": [
@@ -59917,6 +59971,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-41",
       "Artículo 41. Deberes."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-9",
+      "Artículo 9. Toma de posesión."
     ]
   ],
   "justificarla": [
@@ -61237,6 +61297,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-82",
       "Artículo 82. Ingresos susceptibles de habilitación."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-54",
+      "Artículo 54. Transmisión de la concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-63",
+      "Artículo 63. Transmisión de la concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-70",
+      "Artículo 70. Transmisión."
     ]
   ],
   "juzguen": [
@@ -61749,6 +61827,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación de los Proyectos de Ordenación"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-131",
+      "Artículo 131. Vinculación con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-151",
+      "Artículo 151. Suspensión condicional y remisión de la s"
     ]
   ],
   "jurados": [
@@ -63951,6 +64047,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-2",
+      "Artículo 2. De la mediación familiar y su finalidad."
     ]
   ],
   "justificarlos": [
@@ -65635,6 +65737,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-23",
       "Artículo 23. Regulación específica de los casinos en Ce"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de los menores."
     ]
   ],
   "jugados": [
@@ -67121,6 +67229,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-30",
       "Artículo 30. Régimen de acceso."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen de acceso y derechos económicos po"
     ]
   ],
   "jubilen": [

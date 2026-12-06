@@ -414,5 +414,13 @@ window.BOE_SEARCH_SHARDS["lr"] = {
       "art-12",
       "Artículo 12. Administraciones competentes."
     ]
+  ],
+  "lrpf": [
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ]
   ]
 };

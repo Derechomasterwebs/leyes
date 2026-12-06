@@ -5245,6 +5245,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-20",
       "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "chatelier": [

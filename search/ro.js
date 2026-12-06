@@ -583,6 +583,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-104-bis",
       "Artículo 104 bis. Órgano de participación de entidades "
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-9",
+      "Artículo 9. Línea roja"
     ]
   ],
   "rol": [
@@ -5547,6 +5553,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-17",
       "Artículo 17. Duración de la jornada anual."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title3",
+      "art-16",
+      "Artículo 16. Organización."
     ]
   ],
   "rotulacion": [
@@ -5885,6 +5897,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-23",
       "Artículo 23. La promoción en el ámbito socioeconómico."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-27",
+      "Artículo 27. Publicidad en las carreteras."
     ]
   ],
   "roca": [
@@ -7759,6 +7777,42 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-17",
       "Artículo 17. Iluminación artística y comercial."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de caudales de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones de los espectadores"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-49",
+      "Artículo 49. Faltas leves."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-27",
+      "Artículo 27. Publicidad en las carreteras."
     ]
   ],
   "rodadura": [
@@ -9103,6 +9157,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-9",
+      "Artículo 9. Línea roja"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los Proyectos de Ordenación."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rotulo": [
@@ -9889,6 +9961,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-47",
+      "Artículo 47. Faltas muy graves."
     ]
   ],
   "rodea": [
@@ -12447,6 +12525,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-55",
       "Artículo 55. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-75",
+      "Artículo 75. Roturaciones en montes catalogados de util"
     ]
   ],
   "romfea": [
@@ -14043,6 +14127,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
     ]
   ],
   "rosas": [
@@ -14265,6 +14355,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-104-bis",
+      "Artículo 104 bis. Promoción de los servicios ecosistémi"
     ]
   ],
   "rodeados": [
@@ -15119,6 +15215,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "romanones": [
@@ -15261,6 +15375,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-41",
       "Artículo 41. Directrices para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-75",
+      "Artículo 75. Roturaciones en montes catalogados de util"
     ]
   ],
   "romafobia": [

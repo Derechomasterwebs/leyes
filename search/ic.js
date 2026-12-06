@@ -3382,5 +3382,29 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "art-38-bis",
       "Artículo 38 bis. Evaluación de Impacto Patrimonial en b"
     ]
+  ],
+  "ictica": [
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación de las zonas de freza."
+    ]
+  ],
+  "icea": [
+    [
+      "BOE-A-2009-8274",
+      "title3",
+      "art-12",
+      "Artículo 12. El Consejo Asesor."
+    ]
+  ],
+  "ictiturismo": [
+    [
+      "BOE-A-2009-805",
+      "title9",
+      "art-113",
+      "Artículo 113. Actividades."
+    ]
   ]
 };

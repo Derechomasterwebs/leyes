@@ -18115,6 +18115,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title12",
       "art-116",
       "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-25",
+      "Artículo 25. Ámbito objetivo de la acción concertada."
     ]
   ],
   "impuesta": [
@@ -38213,6 +38219,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-54",
       "Artículo 54. De la formación de los Policías Locales."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-24",
+      "Artículo 24. Control de acceso y de aforos."
     ]
   ],
   "impartirse": [
@@ -38767,6 +38779,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-50",
       "Artículo 50. Educación superior a lo largo de la vida."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-67",
+      "Artículo 67. Impartición del Nivel Básico de las enseña"
     ]
   ],
   "implementara": [
@@ -44133,6 +44151,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-20",
       "Artículo 20. Consejos escolares."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades sectoriales."
     ]
   ],
   "implementarse": [
@@ -44871,6 +44895,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Plan de Fomento de la Lectura de la Comunit"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-64",
+      "Artículo 64. Informe anual."
     ]
   ],
   "impartan": [
@@ -47397,6 +47427,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-19",
       "Artículo 19. Ámbito de la asistencia psicológica."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-77",
+      "Artículo 77. Centros y modalidades de enseñanza."
     ]
   ],
   "implementen": [
@@ -50997,6 +51033,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-11",
+      "Artículo 11. Derecho de acceso al entorno."
     ]
   ],
   "impagados": [
@@ -52293,6 +52335,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-38",
       "Artículo 38. Funciones del Vicepresidente de la mancomu"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-14",
+      "Artículo 14. Causas de cese y suspensión."
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-11",
+      "Artículo 11. Reintegro."
     ]
   ],
   "impugnarla": [
@@ -56007,6 +56061,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-84",
       "Artículo 84. Acuerdos del consejo social."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title10",
+      "art-89",
+      "Artículo 89. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-4",
+      "Artículo 4. Impugnación de las resoluciones de la Direc"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-16",
+      "Artículo 16. Impugnación de la titularidad asignada por"
     ]
   ],
   "impugnar": [
@@ -66635,6 +66707,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-12",
       "Artículo 12. Normas en materia de endeudamiento y finan"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-37",
+      "Artículo 37. Supuestos de exclusión de responsabilidad."
     ]
   ],
   "imparta": [
@@ -67531,6 +67609,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-35",
       "Artículo 35. Las competencias básicas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-68",
+      "Artículo 68. Evaluación."
     ]
   ],
   "impulsara": [
@@ -69445,6 +69529,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-58",
       "Artículo 58. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-41",
+      "Artículo 41. De los responsables."
     ]
   ],
   "imprudencia": [
@@ -72601,6 +72691,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-12",
       "Artículo 12. Recursos."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los actos dictados por "
     ]
   ],
   "imperativo": [
@@ -73347,6 +73443,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-83",
       "Artículo 83. Modalidades de financiación no integrantes"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-12",
+      "Artículo 12. Prerrogativas y garantías."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title4",
+      "art-26",
+      "Artículo 26. Contenido de los acuerdos."
     ]
   ],
   "implicito": [
@@ -74455,6 +74563,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho a un tratamiento imparcial y objet"
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title2",
+      "art-8",
+      "Artículo 8. Imparcialidad y neutralidad."
     ]
   ],
   "implicacion": [
@@ -83217,6 +83331,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-121",
       "Artículo 121. Régimen de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-97",
+      "Artículo 97. Instrucción."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-58",
+      "Artículo 58. Decomiso de los materiales utilizados."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-41",
+      "Artículo 41. De los responsables."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-56",
+      "Artículo 56. Personas responsables."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-157",
+      "Artículo 157. Destino de los productos y bienes incauta"
     ]
   ],
   "imputadas": [
@@ -88431,6 +88575,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-39",
       "Artículo 39. Contenido y publicidad de la resolución."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad."
     ]
   ],
   "impugnaran": [
@@ -89989,6 +90145,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-26",
       "Artículo 26. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title5",
+      "art-36",
+      "Artículo 36. Prescripción de las sanciones."
     ]
   ],
   "imposibilitada": [
@@ -91389,6 +91551,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-17",
       "Artículo 17. Directrices Sectoriales de Equipamiento Co"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-29",
+      "Artículo 29. Actividades sometidas a licencia o autoriz"
     ]
   ],
   "impago": [
@@ -94935,6 +95103,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la libertad de pensamiento, conc"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-17",
+      "Artículo 17. Servicios de taxi."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes de la persona mediadora."
     ]
   ],
   "importaciones": [
@@ -106781,6 +106961,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones de interés general."
     ]
   ],
   "implicitas": [
@@ -111971,6 +112157,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-4",
+      "Artículo 4. Adquisición y reconocimiento de la condició"
     ]
   ],
   "impugnarlo": [
@@ -115105,6 +115297,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-133",
       "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "impulsados": [
@@ -115931,6 +116135,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-39",
       "Artículo 39. Marca de Excelencia Canaria en igualdad."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-7",
+      "Artículo 7. De los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-16",
+      "Artículo 16. Líneas adaptadas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-54",
+      "Artículo 54. Centros de referencia nacional."
     ]
   ],
   "implicitos": [
@@ -116741,6 +116963,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-128",
       "Artículo 128. Atención específica a la escuela rural."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Artes."
     ]
   ],
   "imdg": [
@@ -117787,6 +118015,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-147",
       "Artículo 147. Las secciones bilingües."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-67",
+      "Artículo 67. Impartición del Nivel Básico de las enseña"
     ]
   ],
   "implementado": [
@@ -117989,6 +118223,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidad y objetivos específicos de la ate"
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del director general o directora "
     ]
   ],
   "imperativas": [
@@ -119515,6 +119755,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Inalienabilidad, imprescriptibilidad e inem"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación por razón de la titularidad."
     ]
   ],
   "imprescriptible": [
@@ -119685,6 +119931,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Los bienes y derechos de dominio público o "
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-126",
+      "Artículo 126. Procedimiento, prescripción y ejecución."
     ]
   ],
   "implantarse": [
@@ -120197,6 +120449,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-33",
       "Artículo 33. Participación del Área Metropolitana de Ba"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-88",
+      "Artículo 88. Personal de inspección."
     ]
   ],
   "impositora": [
@@ -121285,6 +121543,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-9",
       "Artículo 9. Financiación y aplicación de las posibles d"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-69",
+      "Artículo 69. Régimen económico."
     ]
   ],
   "impropio": [
@@ -122599,6 +122863,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-125",
       "Artículo 125. Reparación del daño e indemnizaciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-56",
+      "Artículo 56. Reparación del daño e indemnizaciones."
     ]
   ],
   "impertinente": [
@@ -124791,6 +125061,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title8",
+      "art-69",
+      "Artículo 69. Investigación e innovación."
     ]
   ],
   "implementaran": [
@@ -125569,6 +125845,42 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-20",
       "Artículo 20. Reconocimiento al profesorado."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title5",
+      "art-48",
+      "Artículo 48. Participación ciudadana, formación y educa"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-46",
+      "Artículo 46. Finalidades de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-48",
+      "Artículo 48. Actuaciones."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-66",
+      "Artículo 66. Escuelas oficiales de idiomas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-137",
+      "Artículo 137. El tutor."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-141",
+      "Artículo 141. Departamentos de coordinación didáctica."
     ]
   ],
   "imprimiran": [
@@ -126077,6 +126389,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "imaginarias": [
@@ -127425,6 +127743,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto de activos no productivos."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
     ]
   ],
   "impagando": [
@@ -127775,6 +128105,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-13",
+      "Artículo 13. Valores límite de inmisión y emisión."
     ]
   ],
   "impagada": [
@@ -129523,6 +129865,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas interesadas."
     ]
   ],
   "imprimirlos": [
@@ -129593,6 +129941,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-54",
       "Artículo 54. Garantías de los adquirentes de viviendas "
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-155",
+      "Artículo 155. Actas de inspección."
     ]
   ],
   "impusiera": [
@@ -130017,6 +130371,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-107",
       "Artículo 107. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-130",
+      "Artículo 130. Concurrencia de responsabilidades."
     ]
   ],
   "imprimirles": [
@@ -130733,6 +131093,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-38",
       "Artículo 38. Suministro y venta de productos del tabaco"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "imprimiendose": [
@@ -137793,6 +138159,22 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. Organización interna del Consejo Audiovisu"
+    ]
+  ],
+  "impactantes": [
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ]
+  ],
+  "imperan": [
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

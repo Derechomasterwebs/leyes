@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["d2"] = {
       "art-11",
       "Artículo 11. Modificación de la Ley 7/2013, de 21 de no"
     ]
+  ],
+  "d2m": [
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ]
   ]
 };

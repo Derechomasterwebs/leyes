@@ -5439,6 +5439,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "guardadores": [
@@ -7385,6 +7391,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-14",
       "Artículo 14. Actividad inspectora."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones en materia de Educación."
     ]
   ],
   "guardar": [
@@ -12971,6 +12983,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los artistas, in"
     ]
   ],
   "guarderia": [
@@ -13423,6 +13441,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de apoyo a la mujer embarazad"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-120",
+      "Artículo 120. De la vigilancia."
     ]
   ],
   "gubernamental": [
@@ -14143,6 +14167,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-56",
       "Artículo 56. Medidas provisionales en supuestos de urge"
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-2",
+      "Artículo 2. Recurso gubernativo."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento."
     ]
   ],
   "gubernativos": [
@@ -16369,6 +16405,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-22",
       "Artículo 22. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "guardas": [
@@ -16899,6 +16941,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-13",
       "Artículo 13. Auxiliares de Policía."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-45",
+      "Artículo 45. Vigilancia."
     ]
   ],
   "guinovart": [
@@ -18459,6 +18507,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-13",
       "Artículo 13. Transporte escolar de la Cruz Roja y centr"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación y acumulación de procedimientos"
     ]
   ],
   "guiarse": [
@@ -18821,6 +18875,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-42",
       "Artículo 42. Modificación de la Ley 2/2015, de 29 de ab"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title12",
+      "art-123-bis",
+      "Artículo 123 bis. Colaboración en la vigilancia."
     ]
   ],
   "guinea": [
@@ -20355,6 +20415,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-137",
       "Artículo 137. Los proyectos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title9",
+      "art-113",
+      "Artículo 113. Actividades."
     ]
   ],
   "guardada": [
@@ -20751,6 +20817,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-34",
       "Artículo 34. Guardas rurales y sus especialidades."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title12",
+      "art-123-bis",
+      "Artículo 123 bis. Colaboración en la vigilancia."
     ]
   ],
   "guardapesca": [
@@ -21151,6 +21223,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-88",
       "Artículo 88. Objetivos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title10",
+      "art-114",
+      "Artículo 114. Objetivos."
     ]
   ],
   "guadalix": [
@@ -21577,6 +21655,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-13",
       "Artículo 13. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "guenes": [

@@ -3217,6 +3217,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-12",
       "Artículo 12. Recursos."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-24",
+      "Artículo 24. Reglas de la evaluación ex ante."
     ]
   ],
   "agrupar": [
@@ -3909,6 +3915,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title2",
+      "art-10",
+      "Artículo 10. Definición."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agente": [
@@ -9377,6 +9395,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-59",
       "Artículo 59. Control preventivo de las actividades."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones generales."
     ]
   ],
   "agricolas": [
@@ -10905,6 +10935,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-43",
       "Artículo 43. Planes Técnicos de Caza."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-14",
+      "Artículo 14. Equipos de personas mediadoras."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-141",
+      "Artículo 141. Departamentos de coordinación didáctica."
     ]
   ],
   "agroalimentaria": [
@@ -12235,6 +12277,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-17",
       "Artículo 17. Suelo rústico protegido."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "agregados": [
@@ -21457,6 +21505,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-26",
+      "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-157",
+      "Artículo 157. Destino de los productos y bienes incauta"
     ]
   ],
   "agrupacion": [
@@ -29137,6 +29197,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-41",
       "Artículo 41. Simplificación administrativa."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-47",
+      "Artículo 47. Agilización de los procedimientos de enaje"
     ]
   ],
   "agrupa": [
@@ -29532,6 +29598,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2010-4678",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2009-12211",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2009-3856",
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
@@ -36283,6 +36361,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-20",
       "Artículo 20. Ejecutoriedad."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-12",
+      "Artículo 12. Alteración del volumen o el caudal de masa"
     ]
   ],
   "agresion": [
@@ -38431,6 +38515,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-9",
+      "Artículo 9. Objetivos de calidad acústica."
     ]
   ],
   "agregar": [
@@ -43535,6 +43631,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-60",
       "Artículo 60. Estatutos."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los actos dictados por "
     ]
   ],
   "agruparan": [
@@ -44337,6 +44439,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-23",
       "Artículo 23. Agravación de la calificación."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "agotar": [
@@ -44879,6 +44987,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-12",
+      "Artículo 12. Alteración del volumen o el caudal de masa"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "agricultora": [
@@ -47465,6 +47591,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Contenido del Plan General."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "agilizarlos": [
@@ -48427,6 +48565,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-147",
       "Artículo 147. Las secciones bilingües."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-80",
+      "Artículo 80. Principios generales de actuación."
     ]
   ],
   "agilice": [
@@ -51173,6 +51317,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-26",
       "Artículo 26. Áreas de Acción Social."
+    ],
+    [
+      "BOE-A-2009-16733",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito personal."
     ]
   ],
   "age": [
@@ -53239,6 +53389,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Aguas sometidas a régimen especial."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
     ]
   ],
   "agotando": [
@@ -54065,6 +54227,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-21",
       "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-39",
+      "Artículo 39. Circunstancias agravantes y atenuantes"
     ]
   ],
   "aguilas": [
@@ -54623,6 +54791,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-61",
       "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aglomerado": [
@@ -54917,6 +55091,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones de la autorización ambiental i"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-93",
+      "Artículo 93. Finalidad."
     ]
   ],
   "agravara": [
@@ -56217,6 +56397,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Las piezas de caza."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title4",
+      "art-14",
+      "Artículo 14. Contrato-programa."
     ]
   ],
   "agresivas": [
@@ -59355,6 +59541,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-120",
       "Artículo 120. Planes de manejo de hábitats."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-75",
+      "Artículo 75. Roturaciones en montes catalogados de util"
     ]
   ],
   "agravando": [
@@ -61907,6 +62105,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ]
+  ],
+  "agostamiento": [
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "agosta": [
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

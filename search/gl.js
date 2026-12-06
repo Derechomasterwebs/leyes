@@ -649,6 +649,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-16",
       "Artículo 16. Impulso de la incorporación de los medios "
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-45",
+      "Artículo 45. Fines y contenido de los planes."
     ]
   ],
   "globales": [
@@ -2845,6 +2851,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-58",
       "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title8",
+      "art-67",
+      "Artículo 67. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-17",
+      "Artículo 17. Denominación."
     ]
   ],
   "glp": [
@@ -3513,6 +3537,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-7",
       "Artículo 7. Autonomía pedagógica de los centros."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
     ]
   ],
   "gloton": [
@@ -4121,6 +4151,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-8",
       "Artículo 8. Conocimiento sobre el fenómeno de la desloc"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines."
     ]
   ],
   "glonass": [
@@ -4180,6 +4216,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
     ],
     [
       "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -4445,6 +4487,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "globulus": [
@@ -4482,6 +4530,30 @@ window.BOE_SEARCH_SHARDS["gl"] = {
     ],
     [
       "BOE-A-2010-4679",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-811",
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."

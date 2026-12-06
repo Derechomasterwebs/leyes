@@ -9841,6 +9841,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-45",
       "Artículo 45. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-140",
+      "Artículo 140. Criterios de graduación."
     ]
   ],
   "atender": [
@@ -13383,6 +13389,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-61",
+      "Artículo 61. Falta de colaboración y obstaculización."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-11",
+      "Artículo 11. Deberes del personal profesional de los se"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-18",
+      "Artículo 18. Descripción."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-38",
+      "Artículo 38. Prestaciones tecnológicas."
     ]
   ],
   "atiendan": [
@@ -16727,6 +16763,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-87",
       "Artículo 87. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "atribuir": [
@@ -17703,6 +17745,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-56",
       "Artículo 56. Sociedades de concentración empresarial."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-9",
+      "Artículo 9. Adaptación del planeamiento al texto refund"
     ]
   ],
   "atribuiran": [
@@ -28213,6 +28261,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-29",
+      "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-96",
+      "Artículo 96. La acción tutorial."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title1",
+      "art-3",
+      "Artículo 3. La red de carreteras de titularidad de la C"
     ]
   ],
   "atribuibles": [
@@ -29741,6 +29807,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-158",
       "Artículo 158. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-39",
+      "Artículo 39. Circunstancias agravantes y atenuantes"
     ]
   ],
   "atribuible": [
@@ -30625,6 +30697,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-33",
+      "Artículo 33. Objeto de las quejas y solicitudes."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-41",
+      "Artículo 41. Actuaciones de oficio."
     ]
   ],
   "atribuyera": [
@@ -32409,6 +32493,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-91",
       "Artículo 91. Otras instalaciones vinculadas a los proce"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title5",
+      "art-40",
+      "Artículo 40. Plan estratégico de servicios sociales."
     ]
   ],
   "atribuyendola": [
@@ -37927,6 +38017,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de elección de facultativo y centr"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-19",
+      "Artículo 19. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-55",
+      "Artículo 55. Evaluación, títulos y convalidaciones."
     ]
   ],
   "atenuando": [
@@ -42707,6 +42809,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-18",
       "Artículo 18. Establecimientos hoteleros y buques de pas"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de los lugares, locales, est"
     ]
   ],
   "atarjeas": [
@@ -42969,6 +43077,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-44",
       "Artículo 44. Modificación del artículo 50 de la Ley 20/"
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-16",
+      "Artículo 16. Personal funcionario."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal laboral."
     ]
   ],
   "atipicas": [
@@ -43525,6 +43645,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-84",
       "Artículo 84. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-27",
+      "Artículo 27. Recuperación posesoria."
     ]
   ],
   "atendiera": [
@@ -43659,6 +43785,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-12",
       "Artículo 12. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-28",
+      "Artículo 28. Desahucio administrativo."
     ]
   ],
   "atrasadas": [
@@ -45343,6 +45475,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atenuacion": [
@@ -46065,6 +46203,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-78",
       "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-6",
+      "Artículo 6. Recursos humanos de investigación."
     ]
   ],
   "atributos": [
@@ -49223,6 +49367,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-15",
       "Artículo 15. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
     ]
   ],
   "atenga": [
@@ -49675,6 +49825,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-231",
       "Artículo 231. Graduación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-39",
+      "Artículo 39. Circunstancias agravantes y atenuantes"
     ]
   ],
   "atribuyo": [
@@ -52225,6 +52381,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
     ]
   ],
   "atenderle": [
@@ -55735,6 +55897,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "atenuaciones": [
@@ -55767,6 +55935,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "ataun": [
@@ -55957,6 +56131,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-67",
       "Artículo 67. Faltas leves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones de los espectadores"
     ]
   ],
   "atpc": [

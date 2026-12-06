@@ -41263,6 +41263,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Ampliación de plazos concesionales."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-22",
+      "Artículo 22. Planes y programas con incidencia exterior"
     ]
   ],
   "firmeza": [
@@ -46291,6 +46297,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-18",
       "Artículo 18. Competencia para la realización de los con"
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-10",
+      "Artículo 10. Contratación."
     ]
   ],
   "fiel": [
@@ -53285,6 +53297,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-18",
       "Artículo 18. Contenido."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title6",
+      "art-26",
+      "Artículo 26. Las organizaciones no gubernamentales para"
     ]
   ],
   "fijo": [
@@ -56491,6 +56509,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-33",
       "Artículo 33. Fiestas de interés turístico de Extremadur"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-40",
+      "Artículo 40. Espacios destinados a reuniones, espectácu"
     ]
   ],
   "finalizara": [
@@ -58699,6 +58723,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-109",
+      "Artículo 109. Plan Anual de Mejoras."
     ]
   ],
   "finalizadas": [
@@ -64133,6 +64169,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-52",
       "Artículo 52. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-24",
+      "Artículo 24. Licencias y autorizaciones de pesca de rec"
     ]
   ],
   "ficheros": [
@@ -72411,6 +72453,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-118",
       "Artículo 118. Fiscalidad ambiental."
+    ],
+    [
+      "BOE-A-2009-20073",
+      "title1",
+      "art-6",
+      "Artículo 6. Materias."
     ]
   ],
   "figuras": [
@@ -82681,6 +82729,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-19",
       "Artículo 19. Publicidad de la lista de sustancias y mét"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-11",
+      "Artículo 11. Montes catalogados de utilidad pública."
     ]
   ],
   "fidelizacion": [
@@ -97765,6 +97819,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-70",
       "Artículo 70. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-8",
+      "Artículo 8. Financiación pública de proyectos de invest"
     ]
   ],
   "fiscalice": [
@@ -99705,6 +99765,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-35",
       "Artículo 35. Aportación de fondos privados al desarroll"
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones financiables."
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-10",
+      "Artículo 10. Justificación de las ayudas"
     ]
   ],
   "figueres": [
@@ -106197,6 +106269,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title9",
+      "art-70",
+      "Artículo 70. Fuentes de financiación."
     ]
   ],
   "fisionables": [
@@ -109477,6 +109555,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-46",
       "Artículo 46. Sanidad forestal."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-101",
+      "Artículo 101. Convenios de gestión forestal suscritos p"
     ]
   ],
   "fiae": [
@@ -110525,6 +110609,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-80",
       "Artículo 80. Finalidades."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-83",
+      "Artículo 83. Competencias."
     ]
   ],
   "ficticia": [
@@ -111089,6 +111185,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-19",
       "Artículo 19. Finalización de la relación."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación de los Proyectos de Ordenación"
     ]
   ],
   "film": [
@@ -113097,6 +113199,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de los profesionales de los servic"
     ]
   ],
   "fideicomisaria": [
@@ -114345,6 +114453,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-47",
       "Artículo 47. Actas de inspección."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-34",
+      "Artículo 34. Forma de presentación de las quejas y soli"
     ]
   ],
   "finalizaciones": [
@@ -117379,6 +117493,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-10",
+      "Artículo 10. Deberes de las personas usuarias de los se"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes en relación con los servicios socia"
     ]
   ],
   "fitoplancton": [
@@ -119075,6 +119201,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-15",
       "Artículo 15. Universidades."
+    ]
+  ],
+  "fisicobiologico": [
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad de las aguas y del ecosistema acuá"
+    ]
+  ],
+  "fitoplanctonicas": [
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las zonas de producción."
+    ]
+  ],
+  "fisgas": [
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Artes."
     ]
   ]
 };

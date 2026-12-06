@@ -3849,6 +3849,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-152",
       "Artículo 152. Modificación del artículo 2 de la Ley 10/"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
     ]
   ],
   "nauticas": [
@@ -9301,6 +9307,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Designación de los consejeros y constitució"
+    ],
+    [
+      "BOE-A-2009-11417",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos de gestión de Corporación Pública E"
     ]
   ],
   "naviero": [
@@ -11505,6 +11517,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-145",
       "Artículo 145. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title7",
+      "art-78",
+      "Artículo 78. Entidades representativas del sector pesqu"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-139",
+      "Artículo 139. Clases de sanciones."
     ]
   ],
   "naval": [
@@ -17813,6 +17837,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-112",
       "Artículo 112. Acuerdo de disolución."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nacido": [
@@ -23059,6 +23089,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "navarro": [
@@ -24142,6 +24178,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
     ],
     [
       "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -29481,6 +29523,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-52",
       "Artículo 52. Derecho a la atención y a la asistencia ju"
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "nafo": [
@@ -29891,6 +29939,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-33",
+      "Artículo 33. Artes, modalidades y acciones de pesca en "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "naranja": [
@@ -30715,6 +30775,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "navines": [
@@ -31083,6 +31149,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-136",
       "Artículo 136. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "naeo": [
@@ -32297,6 +32375,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "najerilla": [
@@ -33409,6 +33493,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "navacerrada": [
@@ -34295,6 +34385,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "nabarniz": [

@@ -9075,6 +9075,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación de la Administració"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-10",
+      "Artículo 10. La propuesta de actuación."
     ]
   ],
   "equivalentes": [
@@ -15763,6 +15769,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-34",
       "Artículo 34. Objeto y finalidad de la rehabilitación."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title10",
+      "art-81",
+      "Artículo 81. Acreditación."
     ]
   ],
   "equipado": [
@@ -17001,6 +17013,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-18",
       "Artículo 18. Certificados y equivalencias."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equiparable": [
@@ -18833,6 +18851,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-26",
       "Artículo 26. Concesión."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-2",
+      "Artículo 2. De la mediación familiar y su finalidad."
     ]
   ],
   "equiparara": [
@@ -21505,6 +21529,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-22",
+      "Artículo 22. Publicidad."
     ]
   ],
   "equivoca": [
@@ -22537,6 +22567,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 9/1990, de 8 de novi"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-54",
+      "Artículo 54. Del aprovechamiento de pastos."
     ]
   ],
   "equivalen": [
@@ -22647,6 +22683,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-105",
       "Artículo 105. Régimen de la escisión."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equinoccial": [
@@ -23933,6 +23975,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación del título IV del texto refun"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equidistribucion": [
@@ -25065,6 +25113,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-42",
       "Artículo 42. Funciones propias."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de las políticas de servicios soc"
     ]
   ],
   "equitacion": [
@@ -26067,6 +26121,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-69",
+      "Artículo 69. Régimen económico."
     ]
   ],
   "equinodermos": [
@@ -26159,6 +26219,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-27",
+      "Artículo 27. Definición."
     ]
   ],
   "equipe": [

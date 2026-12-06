@@ -7445,6 +7445,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-61",
       "Artículo 61. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-14",
+      "Artículo 14. Traspaso de medios."
     ]
   ],
   "ostentaria": [
@@ -8725,6 +8731,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-36",
       "Artículo 36. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-57",
+      "Artículo 57. Sanciones accesorias."
     ]
   ],
   "ostentare": [
@@ -9701,6 +9713,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-63",
       "Artículo 63. Infracciones en materia de información y p"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-118",
+      "Artículo 118. Criterios de graduación de las sanciones."
     ]
   ],
   "osce": [

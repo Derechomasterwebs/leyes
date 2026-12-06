@@ -7011,6 +7011,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-60",
       "Artículo 60. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-47",
+      "Artículo 47. Información sobre las resoluciones."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-57",
+      "Artículo 57. Investigación de la conducta de personal d"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title9",
+      "art-75",
+      "Artículo 75. Carácter de la inspección."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-14",
+      "Artículo 14. Tipos de procedimientos."
     ]
   ],
   "jefa": [
@@ -7301,6 +7325,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-11",
       "Artículo 11. Consejo de veguería."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-57",
+      "Artículo 57. Investigación de la conducta de personal d"
     ]
   ],
   "jergas": [
@@ -7479,6 +7509,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-30",
       "Artículo 30. Escalas y categorías."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-17",
+      "Artículo 17. Inicio del procedimiento de evaluación amb"
     ]
   ],
   "jeep": [

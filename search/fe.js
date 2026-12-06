@@ -9403,6 +9403,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-49-bis",
       "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-38",
+      "Artículo 38. Consejo Asesor de la Pesca en Aguas Contin"
     ]
   ],
   "federacion": [
@@ -18653,6 +18659,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-9",
+      "Artículo 9. La secretaría del Consejo."
     ]
   ],
   "federal": [
@@ -25741,6 +25753,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-15",
       "Artículo 15. La secretaría."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-9",
+      "Artículo 9. La secretaría del Consejo."
     ]
   ],
   "festival": [
@@ -27423,6 +27441,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-18",
       "Artículo 18. Régimen de domingos y días festivos."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "ferreas": [
@@ -27919,6 +27943,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fecales": [
@@ -33667,6 +33697,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación del artículo 2 de la Ley 2/19"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "festividad": [
@@ -36463,6 +36499,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
     ]
   ],
   "felipe": [
@@ -36867,6 +36909,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-17",
       "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-6",
+      "Articulo 6. Criterios para determinar los proyectos que"
     ]
   ],
   "feminizados": [
@@ -37713,6 +37761,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-20",
       "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "feriantes": [

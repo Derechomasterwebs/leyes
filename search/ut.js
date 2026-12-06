@@ -16819,6 +16819,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title9",
       "art-144",
       "Artículo 144. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de conservación y gestión."
     ]
   ],
   "utilizo": [
@@ -17543,6 +17549,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title8",
       "art-49-ter",
       "Artículo 49 ter. Intervención de centros de servicios s"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias básicas."
     ]
   ],
   "utiliza": [
@@ -19147,6 +19165,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-21",
       "Artículo 21. Centro de Coordinación Operativa de La Rio"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-36",
+      "Artículo 36. Finalidad de la ordenación forestal."
     ]
   ],
   "utilizable": [

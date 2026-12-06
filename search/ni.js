@@ -9183,6 +9183,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-5",
       "Artículo 5. Personas legitimadas para intervenir en un "
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ninas": [
@@ -15153,6 +15159,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-83",
       "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "nitida": [
@@ -15887,6 +15911,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-5",
       "Artículo 5. Personas legitimadas para intervenir en un "
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "nitaria": [

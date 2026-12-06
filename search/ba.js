@@ -5003,6 +5003,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-27",
+      "Artículo 27. Publicidad en las carreteras."
     ]
   ],
   "bancarios": [
@@ -7747,6 +7759,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-45",
       "Artículo 45. Concepto."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-35",
+      "Artículo 35. Señalización de los límites de la autoriza"
     ]
   ],
   "bano": [
@@ -8561,6 +8579,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-112",
       "Artículo 112. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-136",
+      "Artículo 136. Infracciones leves."
     ]
   ],
   "bandera": [
@@ -23501,6 +23525,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-15",
+      "Artículo 15. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "bancaria": [
@@ -24987,6 +25017,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-20",
       "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "barras": [
@@ -32501,6 +32537,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-73",
+      "Artículo 73. Organización."
     ]
   ],
   "bastantes": [
@@ -34291,6 +34339,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-25",
       "Artículo 25. Reutilización de las aplicaciones y los se"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
     ]
   ],
   "bandas": [
@@ -38005,6 +38059,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-94",
       "Artículo 94. Oferta."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-75",
+      "Artículo 75. Enseñanzas postobligatorias."
     ]
   ],
   "bachillerato": [
@@ -40563,6 +40623,60 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title5",
+      "art-43",
+      "Artículo 43. Planes territoriales."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios por los que se determinará el car"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas e instrumentos de intervención públ"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-5",
+      "Artículo 5. Destinatarios de las medidas de fomento."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-14",
+      "Artículo 14. Calificación de atención especial del barr"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-18",
+      "Artículo 18. Información y difusión."
     ]
   ],
   "barrio": [
@@ -40889,6 +41003,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-11",
       "Artículo 11. Lugar de presentación de las solicitudes."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios por los que se determinará el car"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido mínimo de los proyectos."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-9",
+      "Artículo 9. Análisis del estado actual."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-10",
+      "Artículo 10. La propuesta de actuación."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-14",
+      "Artículo 14. Calificación de atención especial del barr"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-15",
+      "Artículo 15. Ejecución de los proyectos financiados."
     ]
   ],
   "balear": [
@@ -42797,6 +42953,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
     ]
   ],
   "basicamente": [
@@ -44059,6 +44221,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-58",
+      "Artículo 58. Objetivo."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-102",
+      "Artículo 102. Prohibiciones."
     ]
   ],
   "bacteriologicos": [
@@ -44299,6 +44473,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "balnearios": [
@@ -44577,6 +44757,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-69",
       "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de los lugares, locales, est"
     ]
   ],
   "barracas": [
@@ -45937,6 +46123,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-81",
       "Artículo 81. Condiciones de las estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-15",
+      "Artículo 15. Paradas de los transportes de viajeros por"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "bajados": [
@@ -48383,6 +48581,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-27",
+      "Artículo 27. Casinos de juego en los Centros de Ocio de"
     ]
   ],
   "ballenera": [
@@ -48471,6 +48675,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title14",
       "art-212",
       "Artículo 212. Infracciones en materia de ordenación de "
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "baggiolini": [
@@ -50617,6 +50827,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-59",
       "Artículo 59. Convenios de cooperación."
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ballesteros": [
@@ -52181,6 +52397,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
     ]
   ],
   "baylio": [
@@ -52873,6 +53095,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-14",
+      "Artículo 14. Rejas y sistemas de protección de canales "
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "balsas": [
@@ -53487,6 +53727,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuotas y tarifas."
     ]
   ],
   "banistas": [
@@ -53555,6 +53813,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-13",
       "Artículo 13. Información al público."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
     ]
   ],
   "basales": [
@@ -56215,6 +56479,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-135",
       "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-136",
+      "Artículo 136. Infracciones leves."
     ]
   ],
   "balizaje": [
@@ -57003,6 +57273,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-35",
       "Artículo 35. Armas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "balling": [
@@ -57297,6 +57579,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
     ]
   ],
   "barniz": [
@@ -57471,6 +57759,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "bages": [
@@ -57751,6 +58045,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "badanudos": [
@@ -58353,6 +58653,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-59",
       "Artículo 59. Acciones cinegéticas que requieren comunic"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-18",
+      "Artículo 18. Actividad cinegética en pastos permanentes"
     ]
   ],
   "bario": [
@@ -59117,6 +59423,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "bauhaus": [
@@ -59517,6 +59829,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "bass": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ]
+  ],
+  "basconcillos": [
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "batuecas": [
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ]
 };

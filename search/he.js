@@ -12353,6 +12353,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
     ]
   ],
   "hemofilia": [
@@ -18547,6 +18553,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-15",
+      "Artículo 15. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "heladas": [
@@ -20279,6 +20291,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-92",
+      "Artículo 92. Prohibiciones y limitaciones en montes inc"
     ]
   ],
   "hemicelulosa": [
@@ -20451,6 +20469,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-60",
       "Artículo 60. La ordenación del sistema agrario en la Mo"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title9",
+      "art-70",
+      "Artículo 70. Fuentes de financiación."
     ]
   ],
   "hermetica": [
@@ -20649,6 +20673,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-27",
       "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-75",
+      "Artículo 75. Roturaciones en montes catalogados de util"
     ]
   ],
   "heterogeneo": [
@@ -21901,6 +21931,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "herbaceas": [
@@ -21981,6 +22017,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-44",
       "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
     ]
   ],
   "henificado": [
@@ -24741,6 +24783,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ]
+  ],
+  "herguijuela": [
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

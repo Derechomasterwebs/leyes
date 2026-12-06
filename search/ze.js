@@ -622,5 +622,13 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "art-71",
       "Artículo 71. Cuotas."
     ]
+  ],
+  "zendea": [
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
+    ]
   ]
 };

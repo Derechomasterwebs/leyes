@@ -20735,6 +20735,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-14",
       "Artículo 14. Causas de abstención y recusación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-77",
+      "Artículo 77. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-11",
+      "Artículo 11. Órgano de planificación y seguimiento."
     ]
   ],
   "planteara": [
@@ -24399,6 +24411,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-25",
       "Artículo 25. Documentación que ha de acompañar a la con"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-64",
+      "Artículo 64. Procedimiento y resolución."
     ]
   ],
   "pluralidad": [
@@ -33363,6 +33381,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-20",
       "Artículo 20. Estudios y proyectos de carreteras."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title4",
+      "art-32",
+      "Artículo 32. Del Consejo de Participación."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-13",
+      "Artículo 13. Estudios de carreteras."
     ]
   ],
   "planos": [
@@ -35333,6 +35363,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-36",
       "Artículo 36. Municiones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
     ]
   ],
   "plasticos": [
@@ -46575,6 +46611,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a la asistencia sanitaria de calid"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title3",
+      "art-36",
+      "Artículo 36. Organización territorial de los Servicios "
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-22",
+      "Artículo 22. Gestión directa."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-39",
+      "Artículo 39. Programas de cualificación profesional ini"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-118",
+      "Artículo 118. La formación permanente en centros públic"
     ]
   ],
   "plenario": [
@@ -48863,6 +48923,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Constitución de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-29",
+      "Artículo 29. Tramitación de los dictámenes relativos a "
     ]
   ],
   "plurianualidad": [
@@ -53705,6 +53771,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Replantaciones."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-25",
+      "Artículo 25. Zona de afección."
     ]
   ],
   "placenta": [
@@ -54297,6 +54369,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-45",
       "Artículo 45. De la producción forestal."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-130",
+      "Artículo 130. Proyecto de gestión de los centros públic"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-131",
+      "Artículo 131. Organización y funcionamiento."
     ]
   ],
   "plurinacionales": [
@@ -54837,6 +54921,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-117",
+      "Artículo 117. Planificación de la formación permanente "
     ]
   ],
   "plenipotenciarios": [
@@ -55045,6 +55135,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-96",
+      "Artículo 96. La acción tutorial."
     ]
   ],
   "plantada": [
@@ -57209,6 +57305,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-131",
       "Artículo 131. Contratación urgente de personal."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-83",
+      "Artículo 83. Competencias."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-84",
+      "Artículo 84. Obligaciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-114",
+      "Artículo 114. Clasificación de las infracciones."
     ]
   ],
   "plasmen": [
@@ -57535,6 +57649,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-47",
       "Artículo 47. Información."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-11",
+      "Artículo 11. Funcionamiento del Tribunal Catalán de Def"
     ]
   ],
   "platica": [
@@ -58745,6 +58865,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-22",
       "Artículo 22. Del informador o informadora juvenil y del"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos de la integración en el Sistema de"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación y categorización de suelos c"
     ]
   ],
   "plaguicida": [
@@ -60109,6 +60241,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title20",
       "art-173",
       "Artículo 173. Obligación de representación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title9",
+      "art-78",
+      "Artículo 78. Relaciones de colaboración con el Defensor"
     ]
   ],
   "plasmados": [
@@ -60437,6 +60575,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Los principios rectores del sistema educati"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas prioritarias de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-32",
+      "Artículo 32. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-36",
+      "Artículo 36. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-66",
+      "Artículo 66. Escuelas oficiales de idiomas."
     ]
   ],
   "planificadoras": [
@@ -63297,6 +63471,52 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Accesos a la finca Planícia."
+    ]
+  ],
+  "plegables": [
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
+    ]
+  ],
+  "pluricultural": [
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas prioritarias de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-32",
+      "Artículo 32. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-36",
+      "Artículo 36. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-66",
+      "Artículo 66. Escuelas oficiales de idiomas."
     ]
   ]
 };

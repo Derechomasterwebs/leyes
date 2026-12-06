@@ -21853,6 +21853,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-277",
       "Artículo 277. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-104-ter",
+      "Artículo 104 ter. Tipos de establecimientos."
     ]
   ],
   "sangrado": [
@@ -27435,6 +27441,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y funciones de los museos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title7",
+      "art-126",
+      "Artículo 126. Bibliotecas escolares en los centros públ"
     ]
   ],
   "salariales": [
@@ -39205,6 +39217,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-28",
       "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-131",
+      "Artículo 131. Vinculación con el orden jurisdiccional p"
     ]
   ],
   "satisfactoria": [
@@ -39939,6 +39957,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-34",
       "Artículo 34. Medios de caza."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes de la persona mediadora."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias básicas."
     ]
   ],
   "sancionaran": [
@@ -44063,6 +44093,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Fines ambientales de las autorizaciones re"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-8",
+      "Artículo 8. Finalidad de los Proyectos de Ordenación."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de actuación territorial y califi"
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes de la persona mediadora."
     ]
   ],
   "salvaguardando": [
@@ -44605,6 +44653,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Autorizaciones y actuaciones concurrentes."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-28",
+      "Artículo 28. Régimen de publicidad."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-26",
+      "Artículo 26. Copias, reproducciones y digitalización."
     ]
   ],
   "satisfacerla": [
@@ -53559,6 +53619,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuaciones de información sensibilización"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "santa": [
@@ -59889,6 +59955,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-151",
       "Artículo 151. Infracciones y sanciones en actividades s"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-8",
+      "Artículo 8. Suspensión de la condición de perro de asis"
     ]
   ],
   "salvado": [
@@ -63511,6 +63583,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de las variedades de vid y co"
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title2",
+      "art-8",
+      "Artículo 8. Imparcialidad y neutralidad."
     ]
   ],
   "sancionarla": [
@@ -64185,6 +64263,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-39",
       "Artículo 39. Zonas saturadas."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-28",
+      "Artículo 28. Régimen de publicidad."
     ]
   ],
   "saca": [
@@ -67299,6 +67383,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-39",
       "Artículo 39. Zonas saturadas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "sandwich": [
@@ -67719,6 +67809,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-151",
       "Artículo 151. Sanciones en materia de pesca recreativa "
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title2",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "sanos": [
@@ -68045,6 +68141,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-36",
       "Artículo 36. Productos para la alimentación animal."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
     ]
   ],
   "sanas": [
@@ -69707,6 +69809,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-39",
       "Artículo 39. Zonas saturadas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "sargento": [
@@ -72145,6 +72259,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición y ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "satisfaciendose": [
@@ -72679,6 +72799,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "saliera": [
@@ -73021,6 +73153,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-56",
       "Artículo 56. Aportaciones voluntarias."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "saldaran": [
@@ -73203,6 +73341,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-20",
       "Artículo 20. Recursos."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones económicas."
     ]
   ],
   "sant": [
@@ -74481,6 +74625,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-39",
       "Artículo 39. Excepciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-12",
+      "Artículo 12. Alteración del volumen o el caudal de masa"
     ]
   ],
   "salmo": [
@@ -74495,6 +74645,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Especies de interés preferente."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "saler": [
@@ -75155,6 +75311,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-56",
       "Artículo 56. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuota tributaria y tipo de gravamen."
     ]
   ],
   "salarlo": [
@@ -75573,6 +75735,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-24",
+      "Artículo 24. Clasificación de las aguas continentales e"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-29",
+      "Artículo 29. Pesca controlada intensiva y escenarios de"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-30",
+      "Artículo 30. Señalización."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-33",
+      "Artículo 33. Artes, modalidades y acciones de pesca en "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-35",
+      "Artículo 35. Prohibiciones de pescar por razón del luga"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "salinizacion": [
@@ -76209,6 +76425,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salmueras": [
@@ -80355,6 +80583,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "sangradas": [
@@ -81787,6 +82021,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "sabiendolo": [
@@ -82551,6 +82791,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "salabre": [
@@ -83521,6 +83773,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "salmoides": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ]
+  ],
+  "salvelinus": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ]
+  ],
+  "sargentes": [
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

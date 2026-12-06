@@ -8425,6 +8425,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Aplicación del régimen de Concejo abierto."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-33",
+      "Artículo 33. Locales en los que se produzcan ruidos de "
     ]
   ],
   "funcionarios": [
@@ -24427,6 +24433,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales que informan la actuac"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-15",
+      "Artículo 15. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "fundamento": [
@@ -28907,6 +28919,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Aplicación del régimen de Concejo abierto."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas interesadas."
     ]
   ],
   "fundacion": [
@@ -36761,6 +36779,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-11",
       "Artículo 11. Reglas procesales."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-12",
+      "Artículo 12. Prerrogativas y garantías."
     ]
   ],
   "funcionara": [
@@ -39493,6 +39517,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-100",
       "Artículo 100. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-11",
+      "Artículo 11. Coordinación."
     ]
   ],
   "fundacional": [
@@ -43887,6 +43917,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-31",
       "Artículo 31. Aprobaciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-126",
+      "Artículo 126. Procedimiento, prescripción y ejecución."
     ]
   ],
   "fundamente": [
@@ -44615,6 +44651,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-78",
       "Artículo 78. El procedimiento de desahucio administrati"
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones constitutivas de delito o fal"
     ]
   ],
   "fundacionales": [
@@ -50191,6 +50233,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Consulta y carácter del dictamen."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title2",
+      "art-7",
+      "Artículo 7. Interés de las personas menores de edad y d"
     ]
   ],
   "fundamenten": [
@@ -50613,6 +50661,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Principio in dubio pro apertura o favor lib"
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fundamentadas": [
@@ -53673,6 +53727,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-25",
+      "Artículo 25. Zona de afección."
     ]
   ],
   "funcionado": [
@@ -54865,6 +54925,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-17",
       "Artículo 17. Autorización de funcionamiento con Ayuntam"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title7",
+      "art-126",
+      "Artículo 126. Bibliotecas escolares en los centros públ"
     ]
   ],
   "funerarias": [
@@ -58767,6 +58833,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de zonas de gran afluencia tur"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación del artículo 169 del texto re"
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de actuación."
     ]
   ],
   "funerarios": [
@@ -60341,6 +60425,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-22",
       "Artículo 22. Recursos patrimoniales."
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title3",
+      "art-11",
+      "Artículo 11. Del régimen económico, patrimonial, presup"
     ]
   ],
   "fumadoras": [
@@ -60929,6 +61019,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación y categorización de suelos c"
     ]
   ],
   "fundador": [
@@ -62191,6 +62287,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-70",
       "Artículo 70. Ferrocarriles en desuso (O)."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-21",
+      "Artículo 21. Control de especies."
     ]
   ],
   "fundadora": [
@@ -64823,6 +64931,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "fuertemente": [

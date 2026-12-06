@@ -1263,6 +1263,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-8",
+      "Artículo 8. Limitaciones."
     ]
   ],
   "odontologo": [

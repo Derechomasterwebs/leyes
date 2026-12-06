@@ -17455,6 +17455,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes respecto a la Declaración de Volun"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de actuación territorial y califi"
     ]
   ],
   "afectarse": [
@@ -18521,6 +18527,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-17",
       "Artículo 17. Control de las competiciones y concursos."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-21",
+      "Artículo 21. Obligaciones de los centros de adiestramie"
     ]
   ],
   "afectarles": [
@@ -24061,6 +24073,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de zonas de gran afluencia tur"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title6",
+      "art-44",
+      "Artículo 44. Régimen comercial y de horarios."
     ]
   ],
   "afirmada": [
@@ -26653,6 +26671,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-22",
+      "Artículo 22. Definición."
     ]
   ],
   "afiliarse": [
@@ -27385,6 +27409,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-37",
       "Artículo 37. Actuaciones de defensa de las carreteras."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-24",
+      "Artículo 24. Control de acceso y de aforos."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-32",
+      "Artículo 32. Instalaciones de control."
     ]
   ],
   "afecciones": [
@@ -28453,6 +28489,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-63",
       "Artículo 63. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-126",
+      "Artículo 126. Procedimiento, prescripción y ejecución."
     ]
   ],
   "afirmadas": [
@@ -30053,6 +30095,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title11",
       "art-106-ter",
       "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "afianzar": [
@@ -31827,6 +31881,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-36",
       "Artículo 36. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-41",
+      "Artículo 41. Principios generales, objetivos y organiza"
     ]
   ],
   "afrontarlos": [
@@ -33559,6 +33619,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-36",
       "Artículo 36. Clasificación de las empresas turísticas d"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios pedagógicos."
     ]
   ],
   "afianzaren": [
@@ -35075,6 +35141,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title2",
+      "art-6",
+      "Artículo 6. Hecho imponible."
     ]
   ],
   "af1": [

@@ -21607,6 +21607,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-33",
       "Artículo 33. Declaración de zona de protección pesquera"
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-16",
+      "Artículo 16. Personal funcionario."
     ]
   ],
   "perdure": [
@@ -21735,6 +21741,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsables del perro de asistencia."
     ]
   ],
   "percepcion": [
@@ -35837,6 +35849,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-15",
       "Artículo 15. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-38",
+      "Artículo 38. Supuestos de inadmisión de quejas y solici"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-100",
+      "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-27",
+      "Artículo 27. Reservas de sonidos de origen natural."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-60",
+      "Artículo 60. Del uso social y educativo en los montes."
     ]
   ],
   "perjuicios": [
@@ -54959,6 +54995,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-46",
       "Artículo 46. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "pesaje": [
@@ -55423,6 +55471,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-32",
+      "Artículo 32. Instalaciones de control."
     ]
   ],
   "perfectamente": [
@@ -56265,6 +56325,42 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Uniformidad e identificación."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Terminales, estaciones, apeaderos de los t"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los organizadore"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-34",
+      "Artículo 34. Información."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-40",
+      "Artículo 40. Espacios destinados a reuniones, espectácu"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-102",
+      "Artículo 102. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-26",
+      "Artículo 26. Línea límite de edificación."
     ]
   ],
   "pequenas": [
@@ -65970,6 +66066,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
     ],
     [
       "BOE-A-2010-6562",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos del Sistema Público Riojano de S"
+    ],
+    [
+      "BOE-A-2009-805",
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
@@ -86037,6 +86145,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-60",
       "Artículo 60. Embarazo, maternidad y paternidad."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-56",
+      "Artículo 56. Reparación del daño e indemnizaciones."
     ]
   ],
   "perpetuacion": [
@@ -87435,6 +87549,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación del número de Senadores o Sen"
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title1",
+      "art-6",
+      "Artículo 6. Revocación de la transferencia."
     ]
   ],
   "percibiendo": [
@@ -102597,6 +102717,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-76",
       "Artículo 76. Contrato de gestión."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-27",
+      "Artículo 27. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de las políticas de servicios soc"
     ]
   ],
   "percibe": [
@@ -152933,6 +153077,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-121",
       "Artículo 121. Tribunal Administrativo de Contratos Públ"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "penado": [
@@ -154153,6 +154303,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Replantaciones."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-16",
+      "Artículo 16. Personal funcionario."
     ]
   ],
   "perturbaren": [
@@ -157083,6 +157239,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-33",
       "Artículo 33. Concertación en la vía pública."
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title3",
+      "art-9",
+      "Artículo 9. Otorgamiento de la licencia municipal de ap"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-62-bis",
+      "Artículo 62 bis. Otorgamiento de la concesión en el sup"
     ]
   ],
   "permaneciera": [
@@ -159039,6 +159207,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Limitaciones."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales de la transferencia."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-43",
+      "Artículo 43. Principios generales sobre los aprovechami"
     ]
   ],
   "permutas": [
@@ -159821,6 +160001,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-20",
+      "Artículo 20. Permutas de montes catalogados de utilidad"
     ]
   ],
   "perciben": [
@@ -160297,6 +160483,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-74",
       "Artículo 74. Fraccionamiento de la liquidación por segu"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios por los que se determinará el car"
     ]
   ],
   "peores": [
@@ -161321,6 +161513,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-118",
       "Artículo 118. Premio por denuncia."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-31",
+      "Artículo 31. Refundición de dominios."
     ]
   ],
   "perteneciera": [
@@ -165997,6 +166195,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-124",
       "Artículo 124. Reconocimiento de responsabilidad y pago "
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-158",
+      "Artículo 158. Reconocimiento de responsabilidad."
     ]
   ],
   "peligrosos": [
@@ -172195,6 +172399,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones de los espectadores"
     ]
   ],
   "periferico": [
@@ -174719,6 +174929,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-60",
       "Artículo 60. Titularidad y carácter patrimonial de los "
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title2",
+      "art-10",
+      "Artículo 10. Carácter personalísimo."
     ]
   ],
   "pensionistas": [
@@ -177193,6 +177409,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-43",
       "Artículo 43. Valoración."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-57",
+      "Artículo 57. Prescripción y caducidad."
     ]
   ],
   "percebeiros": [
@@ -177661,6 +177883,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-121",
       "Artículo 121. Conciliación, reparación y rectificación."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "perdidos": [
@@ -180683,6 +180911,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-15",
       "Artículo 15. Criterios para la incorporación de los med"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-26",
+      "Artículo 26. Deslinde y amojonamiento."
     ]
   ],
   "pender": [
@@ -181089,6 +181323,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-34",
       "Artículo 34. Administración y cobro de los precios públ"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "perturbado": [
@@ -184347,6 +184587,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-55",
       "Artículo 55. Planes de orientación comercial."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-7",
+      "Artículo 7. De los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-9",
+      "Artículo 9. Línea roja"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-24",
+      "Artículo 24. Adaptación de los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "perimetral": [
@@ -184849,6 +185119,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-32",
       "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
     ]
   ],
   "permitirse": [
@@ -186141,6 +186417,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones en materia de Educación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-36",
+      "Artículo 36. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-79",
+      "Artículo 79. Concepto."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-115",
+      "Artículo 115. Finalidades."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-129",
+      "Artículo 129. Recursos."
     ]
   ],
   "pedagogicos": [
@@ -186809,6 +187115,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-134",
       "Artículo 134. Cooperación con las universidades."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-19",
+      "Artículo 19. Cooperación con las universidades."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-32",
+      "Artículo 32. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-36",
+      "Artículo 36. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios pedagógicos."
     ]
   ],
   "pedagogia": [
@@ -187063,6 +187399,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-123",
       "Artículo 123. Recursos materiales y personales de apoyo"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-95",
+      "Artículo 95. Niveles de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-98",
+      "Artículo 98. El asesoramiento específico."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-140",
+      "Artículo 140. El orientador en Educación infantil y Edu"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-141",
+      "Artículo 141. Departamentos de coordinación didáctica."
     ]
   ],
   "personalizacion": [
@@ -187651,6 +188011,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-85",
       "Artículo 85. Incentivos del programa de fomento del alq"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Terminales, estaciones, apeaderos de los t"
     ]
   ],
   "performativa": [
@@ -187735,6 +188101,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos específicos de las personas usuari"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas usuarias de servic"
     ]
   ],
   "pertenencias": [
@@ -189471,6 +189843,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. Funciones de supervisión."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes generales de los titulares de muse"
     ]
   ],
   "persuadirla": [
@@ -190467,6 +190845,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-21",
       "Artículo 21. Otras medidas de apoyo profesional."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-48",
+      "Artículo 48. Actuaciones."
     ]
   ],
   "periurbanas": [
@@ -190619,6 +191009,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-14",
+      "Artículo 14. Transportes de viajeros por carretera."
     ]
   ],
   "penalizados": [
@@ -190963,6 +191359,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación del Decreto 60/2009, de 26 de "
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "periodificados": [
@@ -192455,6 +192857,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-7",
+      "Artículo 7. Comercialización de los ejemplares de espec"
     ]
   ],
   "peritajes": [
@@ -193003,6 +193411,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "pekan": [
@@ -194709,6 +195129,48 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-55",
       "Artículo 55. Ejercicio de la actividad comercial."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-7",
+      "Artículo 7. De los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-9",
+      "Artículo 9. Línea roja"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-24",
+      "Artículo 24. Adaptación de los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades de carga, descarga y reparto."
     ]
   ],
   "peatones": [
@@ -195491,6 +195953,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-7",
+      "Artículo 7. De los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-24",
+      "Artículo 24. Adaptación de los itinerarios peatonales."
     ]
   ],
   "permeables": [
@@ -196729,6 +197209,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-27",
       "Artículo 27. Otras medidas destinadas a la conservación"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-17",
+      "Artículo 17. Censos por modalidades."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-19",
+      "Artículo 19. Permiso de pesca especial."
     ]
   ],
   "pelicula": [
@@ -198117,6 +198609,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición del Consejo Social de la Univer"
+    ],
+    [
+      "BOE-A-2010-597",
+      "title4",
+      "art-42",
+      "Artículo 42. Asistencia al Congreso Mundial de Comunida"
     ]
   ],
   "pelagicas": [
@@ -198385,6 +198883,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-60",
       "Artículo 60. Reglamento de pesca profesional en el Mar "
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-17",
+      "Artículo 17. Censos por modalidades."
     ]
   ],
   "pelagico": [
@@ -198493,6 +198997,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-40",
       "Artículo 40. Señuelos y cebado de las aguas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-7",
+      "Artículo 7. Comercialización de los ejemplares de espec"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "perpendicular": [
@@ -199325,6 +199859,120 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-12",
+      "Artículo 12. Alteración del volumen o el caudal de masa"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-13",
+      "Artículo 13. Caudal mínimo para las aguas de reserva ge"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-14",
+      "Artículo 14. Rejas y sistemas de protección de canales "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-15",
+      "Artículo 15. Conectividad del curso."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación de las zonas de freza."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-19",
+      "Artículo 19. Tamaños de captura de peces y de crustáceo"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-21",
+      "Artículo 21. Control de especies."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-29",
+      "Artículo 29. Pesca controlada intensiva y escenarios de"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-35",
+      "Artículo 35. Prohibiciones de pescar por razón del luga"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-56",
+      "Artículo 56. Reparación del daño e indemnizaciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-ter",
+      "Artículo 23 ter. Especies."
     ]
   ],
   "percibiria": [
@@ -200381,6 +201029,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-15",
       "Artículo 15. Acreditación e identificación de los perro"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación e identificación de los perros"
     ]
   ],
   "pesadas": [
@@ -203215,6 +203869,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-23",
       "Artículo 23. Extinción."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-33",
+      "Artículo 33. Artes, modalidades y acciones de pesca en "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-41",
+      "Artículo 41. Licencia de pesca recreativa en aguas cont"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-42",
+      "Artículo 42. Permiso de pesca."
     ]
   ],
   "personero": [
@@ -206485,6 +207157,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-94",
       "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-100",
+      "Artículo 100. Infracciones."
     ]
   ],
   "perdiera": [
@@ -208211,6 +208889,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-81",
       "Artículo 81. Requisitos y procedimiento para la permuta"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de los artículos 76 y 77 del "
     ]
   ],
   "pesan": [
@@ -208283,6 +208967,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-32",
       "Artículo 32. Permutas de montes catalogados de utilidad"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-20",
+      "Artículo 20. Permutas de montes catalogados de utilidad"
     ]
   ],
   "pepp": [
@@ -211271,6 +211961,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "penafort": [
@@ -212895,6 +213591,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-44",
       "Artículo 44. Patrimonio digital madrileño."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-61",
+      "Artículo 61. Compatibilidad y clases de usos."
     ]
   ],
   "penitenciaras": [
@@ -213135,6 +213837,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-36",
       "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-41",
+      "Artículo 41. Actuaciones en la vía pública."
     ]
   ],
   "perentorias": [
@@ -213519,6 +214227,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "persianas": [
@@ -214103,6 +214817,90 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a pescar."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-26",
+      "Artículo 26. Refugio de pesca."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-27",
+      "Artículo 27. Zona de pesca libre sin muerte."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-32",
+      "Artículo 32. Períodos hábiles para la pesca en aguas co"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-33",
+      "Artículo 33. Artes, modalidades y acciones de pesca en "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-35",
+      "Artículo 35. Prohibiciones de pescar por razón del luga"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-40",
+      "Artículo 40. Tasas para la pesca deportiva en aguas con"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-41",
+      "Artículo 41. Licencia de pesca recreativa en aguas cont"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-42",
+      "Artículo 42. Permiso de pesca."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "pescan": [
@@ -214989,6 +215787,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-46",
       "Artículo 46. Atributos peculiares de la mediación de co"
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-17",
+      "Artículo 17. Abstención y recusación."
     ]
   ],
   "personarlas": [
@@ -216557,6 +217361,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Declaración de urgencia."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulares de los derechos a los servicios s"
     ]
   ],
   "perboratos": [
@@ -219613,6 +220423,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-135",
       "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
     ]
   ],
   "pescable": [
@@ -219669,6 +220491,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-19",
       "Artículo 19. Clasificación de las masas de agua por sus"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "perreros": [
@@ -219921,6 +220749,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-44",
       "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-33",
+      "Artículo 33. Artes, modalidades y acciones de pesca en "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-41",
+      "Artículo 41. Licencia de pesca recreativa en aguas cont"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-42",
+      "Artículo 42. Permiso de pesca."
     ]
   ],
   "pescadoras": [
@@ -220957,6 +221803,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "percutaneos": [
@@ -221157,6 +222009,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-23",
       "Artículo 23. Currículos educativos."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-6",
+      "Artículo 6. Ordenanzas municipales y normas subsidiaria"
     ]
   ],
   "perfilando": [
@@ -221285,6 +222143,22 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación de la Ley 6/1990, de 10 de ma"
+    ]
+  ],
+  "perca": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ]
+  ],
+  "percutores": [
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ]
 };

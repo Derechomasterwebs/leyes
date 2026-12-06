@@ -8809,6 +8809,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-14",
+      "Artículo 14. Ejercicio de los derechos de los usuarios "
     ]
   ],
   "billetes": [
@@ -15759,6 +15765,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-146",
       "Artículo 146. La biblioteca escolar."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-29",
+      "Artículo 29. El sistema de gestión documental."
     ]
   ],
   "biometricos": [
@@ -17589,6 +17601,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-13",
       "Artículo 13. Adición de una nueva disposición adicional"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios por los que se determinará el car"
     ]
   ],
   "biomedicina": [
@@ -25891,6 +25909,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. El aprendizaje de la lengua de signos catal"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-19",
+      "Artículo 19. Cooperación con las universidades."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-120",
+      "Artículo 120. Medidas para el profesorado de centros pú"
     ]
   ],
   "bilingues": [
@@ -31429,6 +31459,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-22",
       "Artículo 22. Amenazas que pueden suponer un riesgo para"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las zonas de producción."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-65-bis",
+      "Artículo 65 bis. Autorización para actividad de reparqu"
     ]
   ],
   "bioensayo": [
@@ -32905,6 +32947,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "biometrico": [
@@ -34409,6 +34469,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las zonas de producción."
     ]
   ],
   "birf": [
@@ -37271,6 +37337,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 9/2006"
+    ]
+  ],
+  "biogeoquimica": [
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las zonas de producción."
     ]
   ]
 };

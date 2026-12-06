@@ -697,6 +697,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-74",
       "Artículo 74. Lealtad y veracidad en la aportación de lo"
+    ],
+    [
+      "BOE-A-2009-20659",
+      "title2",
+      "art-9",
+      "Artículo 9. Colaboración y cooperación entre empresas d"
     ]
   ],
   "lecho": [
@@ -1077,6 +1083,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones y concesiones sobre el domin"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-15",
+      "Artículo 15. Conectividad del curso."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuota tributaria y tipo de gravamen."
     ]
   ],
   "les": [
@@ -14529,6 +14553,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-28",
       "Artículo 28. Actas de la Inspección del Juego."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title4",
+      "art-24",
+      "Artículo 24. Duración."
     ]
   ],
   "lenguaje": [
@@ -16365,6 +16395,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-133",
       "Artículo 133. Cooperación con las corporaciones locales"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-29",
+      "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-120",
+      "Artículo 120. Medidas para el profesorado de centros pú"
     ]
   ],
   "legitimada": [
@@ -26309,6 +26351,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y funciones del Consejo."
     ]
   ],
   "legislador": [
@@ -28115,6 +28163,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-25",
       "Artículo 25. Otros procedimientos de revisión."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title11",
+      "art-27",
+      "Artículo 27. Revisión de oficio."
     ]
   ],
   "legados": [
@@ -33489,6 +33543,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-70",
       "Artículo 70. Presentación de la declaración responsable"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "leve": [
@@ -35959,6 +36019,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-47",
       "Artículo 47. Inmovilización y comiso de productos."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-36",
+      "Artículo 36. Transmisión."
     ]
   ],
   "levantarse": [
@@ -36477,6 +36543,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-121",
       "Artículo 121. Medida provisional de suspensión y cese d"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-95",
+      "Artículo 95. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-99",
+      "Artículo 99. Medidas cautelares en el procedimiento san"
     ]
   ],
   "levantandose": [
@@ -39529,6 +39607,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Pacto social por la lectura."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas prioritarias de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-32",
+      "Artículo 32. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title7",
+      "art-126",
+      "Artículo 126. Bibliotecas escolares en los centros públ"
     ]
   ],
   "legalizadas": [
@@ -46895,6 +46991,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-142",
       "Artículo 142. Servicio de comedor escolar."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-29",
+      "Artículo 29. Principios generales."
     ]
   ],
   "lesionan": [
@@ -50469,6 +50571,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación de las zonas de freza."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-57",
+      "Artículo 57. Sanciones accesorias."
     ]
   ],
   "levantarla": [
@@ -53551,6 +53671,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-39",
+      "Artículo 39. Circunstancias agravantes y atenuantes"
     ]
   ],
   "lesbianas": [
@@ -55499,6 +55625,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Identificación del personal de control de "
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-40",
+      "Artículo 40. Espacios destinados a reuniones, espectácu"
     ]
   ],
   "ler": [
@@ -56021,6 +56153,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-84",
       "Artículo 84. Procedimiento para la declaración de finca"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-42",
+      "Artículo 42. Definición de los aprovechamientos foresta"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-56",
+      "Artículo 56. Aprovechamientos maderables y leñosos en m"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-57",
+      "Artículo 57. Aprovechamientos maderables y leñosos en m"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-58",
+      "Artículo 58. Régimen de los aprovechamientos forestales"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-75",
+      "Artículo 75. Roturaciones en montes catalogados de util"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-88",
+      "Artículo 88. Planificación para la prevención y defensa"
     ]
   ],
   "lenosas": [
@@ -56137,6 +56305,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-38",
       "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "legibles": [
@@ -56469,6 +56643,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-58",
       "Artículo 58. Definición y tratamiento de la historia cl"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-102",
+      "Artículo 102. Prohibiciones."
     ]
   ],
   "lenguajes": [
@@ -56861,6 +57041,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-55",
       "Artículo 55. Marca de Excelencia en Igualdad."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
     ]
   ],
   "lecto": [
@@ -57873,6 +58059,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-7",
+      "Artículo 7. Proyectos de Ordenación de los Centros de O"
     ]
   ],
   "lejano": [
@@ -57893,6 +58085,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-62",
       "Artículo 62. Deducciones."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-132",
+      "Artículo 132. Proyecto educativo."
     ]
   ],
   "levantando": [
@@ -58721,6 +58919,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-46",
       "Artículo 46. Cierre de instalaciones, establecimientos,"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "leyendo": [
@@ -59827,6 +60031,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-16",
       "Artículo 16. Información y publicidad."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-27",
+      "Artículo 27. Publicidad en las carreteras."
     ]
   ],
   "lea": [
@@ -62111,6 +62321,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-38",
       "Artículo 38. Transportes turísticos."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-19",
+      "Artículo 19. Tamaños de captura de peces y de crustáceo"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-27",
+      "Artículo 27. Zona de pesca libre sin muerte."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "leonardo": [
@@ -62581,6 +62821,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-124",
       "Artículo 124. Potestad de desahucio."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-28",
+      "Artículo 28. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-62",
+      "Artículo 62. Títulos administrativos habilitantes."
     ]
   ],
   "legionaria": [
@@ -62851,6 +63103,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "lera": [
@@ -63065,6 +63323,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-137",
       "Artículo 137. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
     ]
   ],
   "levedad": [
@@ -64823,6 +65087,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-84",
       "Artículo 84. Procedimiento para la declaración de finca"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-56",
+      "Artículo 56. Aprovechamientos maderables y leñosos en m"
     ]
   ],
   "leguminosa": [
@@ -65307,6 +65577,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones de las bibliotecas de la Red de "
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas prioritarias de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-32",
+      "Artículo 32. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title7",
+      "art-126",
+      "Artículo 126. Bibliotecas escolares en los centros públ"
     ]
   ],
   "leishmaniosis": [
@@ -65393,6 +65681,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénicas y sanitarias de los"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
     ]
   ],
   "leb": [
@@ -67355,6 +67649,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
     ]
   ],
   "legislen": [
@@ -67771,6 +68071,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-99",
       "Artículo 99. Simultaneidad y aceptación de la atribució"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title4",
+      "art-32",
+      "Artículo 32. Continuidad de las actuaciones."
     ]
   ],
   "legatarias": [
@@ -69319,6 +69625,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-87",
       "Artículo 87. Nivel básico."
+    ]
+  ],
+  "leq": [
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ]
 };

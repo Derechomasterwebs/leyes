@@ -271,6 +271,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title3",
       "art-39",
       "Artículo 39. Requisitos para realizar ventas de saldos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "status": [

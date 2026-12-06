@@ -12551,6 +12551,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title14",
       "art-212",
       "Artículo 212. Infracciones en materia de ordenación de "
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de productos fitosanitarios."
     ]
   ],
   "higiene": [
@@ -33483,6 +33501,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-130",
       "Artículo 130. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-4",
+      "Artículo 4. Adquisición y reconocimiento de la condició"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsables del perro de asistencia."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-8",
+      "Artículo 8. Suspensión de la condición de perro de asis"
     ]
   ],
   "hidrologico": [
@@ -36885,6 +36927,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-56",
       "Artículo 56. Infracciones graves y muy graves."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-3",
+      "Artículo 3. Implantación de equipamientos en suelo rúst"
     ]
   ],
   "hidroelectricas": [
@@ -37255,6 +37303,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-4",
       "Artículo 4. Repotenciación."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuota tributaria y tipo de gravamen."
     ]
   ],
   "hidroelectrica": [
@@ -40923,6 +40977,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las Directrices de Ordenac"
     ]
   ],
   "higienica": [
@@ -42735,6 +42795,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-14",
       "Artículo 14. Consejo del Agua del País Vasco."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-104-bis",
+      "Artículo 104 bis. Promoción de los servicios ecosistémi"
     ]
   ],
   "hidromorfologicas": [
@@ -43827,6 +43893,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Artes."
     ]
   ],
   "hidratantes": [
@@ -47145,6 +47217,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title12",
       "art-122",
       "Artículo 122. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-136",
+      "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "hiperbarica": [
@@ -47237,6 +47321,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley de Cantabria 6/2002"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "hihi305": [
@@ -48131,6 +48221,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-15",
       "Artículo 15. Hipódromos, canódromos y frontones."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title6",
+      "art-44",
+      "Artículo 44. Régimen comercial y de horarios."
     ]
   ],
   "histidina": [
@@ -49583,6 +49679,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title12",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "his": [

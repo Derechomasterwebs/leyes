@@ -17577,6 +17577,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-35",
       "Artículo 35. Requisitos para el bienestar de los animal"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
     ]
   ],
   "alimenticias": [
@@ -20413,6 +20419,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-43",
       "Artículo 43. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-20",
+      "Artículo 20. El juego y la apuesta en los Centros de Oc"
     ]
   ],
   "algoritmos": [
@@ -47361,6 +47373,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-49",
       "Artículo 49. UGP Alta Montaña (O)."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title4",
+      "art-31",
+      "Artículo 31. Intangibilidad de los plazos administrativ"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-62",
+      "Artículo 62. Medidas provisionales previas a la apertur"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-10",
+      "Artículo 10. Exoneración del Avance de planeamiento en "
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos, competencias y funciones."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-6",
+      "Artículo 6. Hecho imponible."
     ]
   ],
   "alcaldesa": [
@@ -54099,6 +54141,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento."
     ]
   ],
   "alusiones": [
@@ -57417,6 +57465,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-55",
       "Artículo 55. Contenido del acuerdo de incorporación a l"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "alzando": [
@@ -58075,6 +58129,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-37",
       "Artículo 37. Trámite de audiencia y propuesta de resolu"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-98",
+      "Artículo 98. Actuaciones complementarias."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento."
     ]
   ],
   "alzara": [
@@ -58353,6 +58419,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-56",
       "Artículo 56. Creación del artículo 23 bis de la Ley 5/2"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-130",
+      "Artículo 130. Concurrencia de responsabilidades."
     ]
   ],
   "alcanzan": [
@@ -65087,6 +65159,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "alcohol": [
@@ -69503,6 +69581,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayuda humanitaria y de emergencia."
     ]
   ],
   "alcantarillados": [
@@ -71105,6 +71189,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-33",
       "Artículo 33. Trazabilidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alhajas": [
@@ -83241,6 +83331,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title7",
+      "art-7-2",
+      "Artículo 7. Funciones del Consejo General."
     ]
   ],
   "altamente": [
@@ -83735,6 +83831,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-23",
       "Artículo 23. Geodestinos turísticos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-97",
+      "Artículo 97. Objetivos."
     ]
   ],
   "alquilen": [
@@ -87045,6 +87147,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-56",
       "Artículo 56. Coordinación con otros planes de investiga"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title6",
+      "art-27",
+      "Artículo 27. Ayudas y subvenciones."
     ]
   ],
   "alveo": [
@@ -87369,6 +87477,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuotas y tarifas."
     ]
   ],
   "alegare": [
@@ -88159,6 +88273,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-14",
+      "Artículo 14. Ejercicio de los derechos de los usuarios "
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "almagro": [
@@ -89133,6 +89259,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-30",
       "Artículo 30. Clasificación y adscripción de los organis"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones acústicas."
     ]
   ],
   "alzadas": [
@@ -89477,6 +89609,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-39",
       "Artículo 39. Procedimiento."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-156",
+      "Artículo 156. Medidas cautelares."
     ]
   ],
   "alzo": [
@@ -90035,6 +90173,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-43",
+      "Artículo 43. Recogida de algas y argazos."
     ]
   ],
   "albergues": [
@@ -90679,6 +90823,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-21",
       "Artículo 21. Clasificación."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de los lugares, locales, est"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
     ]
   ],
   "aljibes": [
@@ -91029,6 +91185,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la legislación sobre ruido"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
     ]
   ],
   "almacenarse": [
@@ -92713,6 +92881,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Lugares de la Memoria."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-15",
+      "Artículo 15. Segregación de fincas."
     ]
   ],
   "alegaren": [
@@ -93827,6 +94001,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-13",
+      "Artículo 13. Alquiler de habitación de vivienda protegi"
     ]
   ],
   "alimentaciones": [
@@ -95339,6 +95519,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-23",
       "Artículo 23. Medio acuático."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesiones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-20",
+      "Artículo 20. Áreas de servicio."
     ]
   ],
   "alimentarias": [
@@ -102217,6 +102415,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-declaracion-de-areas-funcionales-estables",
       "Artículo único. Declaración de áreas funcionales establ"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-17",
+      "Artículo 17. Servicios de taxi."
     ]
   ],
   "albacea": [
@@ -106909,6 +107113,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de cooperativa."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "alzadamente": [
@@ -109283,6 +109493,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-30",
       "Artículo 30. Tipos de establecimientos de alojamiento t"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-33",
+      "Artículo 33. Locales en los que se produzcan ruidos de "
     ]
   ],
   "alcoholemia": [
@@ -111121,6 +111337,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de introducciones, repoblacion"
     ]
   ],
   "alfanumericas": [
@@ -113149,6 +113371,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistemas de alarma y vigilancia."
     ]
   ],
   "algoritmicos": [
@@ -113507,6 +113735,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "alicatados": [
@@ -113939,6 +114173,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "alegranza": [
@@ -115557,6 +115797,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alevosia": [
@@ -117207,6 +117453,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-63",
       "Artículo 63. Instalaciones de acuicultura continental."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-11",
+      "Artículo 11. Variación de caudales circulantes."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación de las zonas de freza."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-46",
+      "Artículo 46. Centros de recuperación de la fauna en agu"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "alcanzarian": [
@@ -117683,6 +117953,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "alacant": [
@@ -118003,6 +118279,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Limitaciones generales de acceso a los esta"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-100",
+      "Artículo 100. Infracciones."
     ]
   ],
   "alcanzaba": [
@@ -118719,6 +119001,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. De las organizaciones."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title7",
+      "art-61",
+      "Artículo 61. Voluntariado social."
     ]
   ],
   "altruistas": [
@@ -118965,6 +119253,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title3",
+      "art-37",
+      "Artículo 37. Zona Básica de servicios sociales."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title3",
+      "art-38",
+      "Artículo 38. Demarcación de servicios sociales."
     ]
   ],
   "alelicas": [
@@ -119555,6 +119855,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-69",
       "Artículo 69. Hospederías rurales."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-9",
+      "Artículo 9. Adaptación del planeamiento al texto refund"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-17",
+      "Artículo 17. Alternativas a los aprovechamientos urbaní"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las Directrices de Ordenac"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificación de la Directriz 19 del texto "
     ]
   ],
   "alumbrada": [
@@ -120335,6 +120659,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-15",
       "Artículo 15. Infracciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-26",
+      "Artículo 26. Autocontrol de las emisiones acústicas."
     ]
   ],
   "allanamientos": [
@@ -123949,6 +124279,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "alfarr": [
@@ -125743,6 +126079,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-83",
       "Artículo 83. Agencias de viaje."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley de Ordenación del T"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las Directrices de Ordenac"
     ]
   ],
   "albergarlos": [
@@ -126441,6 +126789,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-31",
       "Artículo 31. Talla mínima de peces."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-19",
+      "Artículo 19. Tamaños de captura de peces y de crustáceo"
     ]
   ],
   "alineandose": [
@@ -126829,6 +127183,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "alternantes": [
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-18-bis",
+      "Artículo 18 bis. Expedición del permiso de explotación."
     ]
   ]
 };

@@ -569,6 +569,42 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title7",
       "art-43",
       "Artículo 43. Valoración."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Agentes."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-8",
+      "Artículo 8. Financiación pública de proyectos de invest"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluación del Plan General Estratégico de"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-23",
+      "Artículo 23. Evaluación de los proyectos."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-25",
+      "Artículo 25. Evaluación ex post de los resultados."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-26",
+      "Artículo 26. Reglas de la evaluación ex post."
     ]
   ],
   "nca": [

@@ -16007,6 +16007,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-40",
       "Artículo 40. Instalación de cerramientos cinegéticos en"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-14",
+      "Artículo 14. Rejas y sistemas de protección de canales "
     ]
   ],
   "valores": [
@@ -29343,6 +29349,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "vascuence": [
@@ -33343,6 +33355,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-42",
       "Artículo 42. Aportaciones de los municipios."
+    ],
+    [
+      "BOE-A-2009-11417",
+      "title2",
+      "art-10",
+      "Artículo 10. Ordenación de sociedades participadas por "
     ]
   ],
   "valorativas": [
@@ -35067,6 +35085,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Declaraciones, plazos y lugar de presentaci"
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title3",
+      "art-13",
+      "Artículo 13. Declaración inicial."
     ]
   ],
   "validas": [
@@ -36811,6 +36835,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-20",
       "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-15",
+      "Artículo 15. Nuevas carreteras y variantes."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-16",
+      "Artículo 16. Información oficial y pública."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-26",
+      "Artículo 26. Línea límite de edificación."
     ]
   ],
   "variaran": [
@@ -41121,6 +41163,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-22",
       "Artículo 22. Memoria anual."
+    ],
+    [
+      "BOE-A-2009-20073",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
     ]
   ],
   "valenciana": [
@@ -43611,6 +43659,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-13",
       "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ],
+    [
+      "BOE-A-2009-20073",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del Observatorio."
     ]
   ],
   "valencianidad": [
@@ -45385,6 +45439,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-63",
       "Artículo 63. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-18",
+      "Artículo 18. Cooperación en la prestación del servicio "
     ]
   ],
   "valorarlo": [
@@ -46335,6 +46395,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Administración de justicia."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos para la autorización de centros"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vacacional": [
@@ -50925,6 +50997,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-34",
       "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-15",
+      "Artículo 15. Nuevas carreteras y variantes."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-38",
+      "Artículo 38. Cesión a los Ayuntamientos."
     ]
   ],
   "vaselina": [
@@ -51809,6 +51899,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "vallado": [
@@ -55607,6 +55709,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-47",
       "Artículo 47. Acciones de vacunación y programas de dete"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variados": [
@@ -55765,6 +55873,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-33",
       "Artículo 33. Principios generales de prestación de los "
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "valide": [
@@ -57307,6 +57421,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-71",
       "Artículo 71. Respeto a las prescripciones y medidas san"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-16",
+      "Artículo 16. Sanidad, identificación y bienestar animal"
     ]
   ],
   "varsovia": [
@@ -60139,6 +60259,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-92",
       "Artículo 92. Personal docente e investigador."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-7",
+      "Artículo 7. Dotación, mantenimiento y uso del equipamie"
     ]
   ],
   "varia": [
@@ -60207,6 +60333,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-90",
       "Artículo 90. Aplicación íntegra de los ingresos y gasto"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-40",
+      "Artículo 40. Tasas para la pesca deportiva en aguas con"
     ]
   ],
   "valiera": [
@@ -63157,6 +63289,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Objetivo de las medidas y campañas de sens"
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "vascos": [
@@ -65291,6 +65429,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-26",
       "Artículo 26. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "valiosa": [
@@ -65807,6 +65951,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vaciar": [
@@ -67153,6 +67303,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
     ]
   ],
   "vacunadas": [
@@ -70617,6 +70773,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-64",
       "Artículo 64. Intervención de los Servicios Sociales de "
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title9",
+      "art-149",
+      "Artículo 149. Evaluación de los centros y de los servic"
     ]
   ],
   "vagabundo": [
@@ -71222,6 +71384,22 @@ window.BOE_SEARCH_SHARDS["va"] = {
   "valdevacas": [
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "valuables": [
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-20",
+      "Artículo 20. El juego y la apuesta en los Centros de Oc"
+    ]
+  ],
+  "valdebezana": [
+    [
+      "BOE-A-2009-814",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."

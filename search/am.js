@@ -13263,6 +13263,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-105",
       "Artículo 105. Consultas previas a las administraciones "
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ampliando": [
@@ -13993,6 +14005,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-36",
       "Artículo 36. La educación en valores."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-17",
+      "Artículo 17. Abstención y recusación."
     ]
   ],
   "ampliables": [
@@ -17065,6 +17083,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Dictámenes."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la Ley Foral."
     ]
   ],
   "amplien": [
@@ -17349,6 +17373,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title7",
+      "art-125",
+      "Artículo 125. Medios materiales y humanos en los centro"
     ]
   ],
   "amarillo": [
@@ -18361,6 +18391,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-11",
+      "Artículo 11. Derecho de acceso al entorno."
     ]
   ],
   "ampliarse": [
@@ -28725,6 +28761,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-25",
       "Artículo 25. Objetivos básicos."
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "ampararan": [
@@ -30607,6 +30649,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-86",
       "Artículo 86. Protección de las vías pecuarias (B)."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-26",
+      "Artículo 26. Deslinde y amojonamiento."
     ]
   ],
   "amarres": [
@@ -32077,6 +32125,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amplian": [
@@ -43303,6 +43357,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "ambientalmente": [
@@ -44103,6 +44169,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-15",
+      "Artículo 15. Inicio del procedimiento de decisión previ"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-21",
+      "Artículo 21. El informe de sostenibilidad ambiental de "
     ]
   ],
   "amplificacion": [
@@ -44141,6 +44219,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Derecho a la intimidad y tranquilidad."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-41",
+      "Artículo 41. Actuaciones en la vía pública."
     ]
   ],
   "ampliandolas": [
@@ -47531,6 +47615,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
     ]
   ],
   "ambiciosa": [
@@ -48189,6 +48279,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-219",
       "Artículo 219. Modificaciones de trazado."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-26",
+      "Artículo 26. Deslinde y amojonamiento."
     ]
   ],
   "amojonamientos": [
@@ -49425,6 +49521,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-8",
       "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-37",
+      "Artículo 37. Contenedores."
     ]
   ],
   "amontonara": [
@@ -49903,6 +50005,22 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias generales."
+    ]
+  ],
+  "amortiguados": [
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
+    ]
+  ],
+  "amanecer": [
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
     ]
   ]
 };

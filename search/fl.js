@@ -1981,6 +1981,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-44",
+      "Artículo 44. Definición."
     ]
   ],
   "flote": [
@@ -2187,6 +2193,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-16",
+      "Artículo 16. Buques de pesca autorizados."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Artes."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-39",
+      "Artículo 39. Licencia de marisqueo."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-41",
+      "Artículo 41. Licencia de marisqueo a flote."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title6",
+      "art-73",
+      "Artículo 73. Definición."
     ]
   ],
   "flujos": [
@@ -3367,6 +3403,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-48",
+      "Artículo 48. Actuaciones."
     ]
   ],
   "flexibilidad": [
@@ -6435,6 +6477,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-12",
+      "Artículo 12. Prerrogativas y garantías."
     ]
   ],
   "fluvial": [
@@ -8973,6 +9021,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-31",
       "Artículo 31. Competencias del Área Metropolitana de Bar"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-11",
+      "Artículo 11. Variación de caudales circulantes."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-15",
+      "Artículo 15. Conectividad del curso."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-45",
+      "Artículo 45. Vigilancia."
     ]
   ],
   "fletamento": [
@@ -9703,6 +9769,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-50",
       "Artículo 50. Efectos de la integración en la Red Museís"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
     ]
   ],
   "fletamiento": [
@@ -11799,6 +11871,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-120",
       "Artículo 120. Principios de equidad."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-5",
+      "Artículo 5. El aprendizaje a lo largo de la vida."
     ]
   ],
   "fluye": [
@@ -13075,6 +13153,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-foral-11-2015-de-18-",
       "Artículo primero. Modificación de la Ley Foral 11/2015,"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "fluorado": [
@@ -14849,6 +14933,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-20",
       "Artículo 20. Renovación de instalaciones, equipos, flot"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-19",
+      "Artículo 19. Vehículos de alquiler."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-29",
+      "Artículo 29. Adaptación de la flota de las empresas aut"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title6",
+      "art-77-bis",
+      "Artículo 77 bis. Adecuación de la flota al estado de lo"
     ]
   ],
   "flojamente": [
@@ -15373,6 +15481,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Artes."
     ]
   ],
   "flag": [
@@ -15953,6 +16067,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-42",
       "Artículo 42. Prácticas educativas inclusivas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-70",
+      "Artículo 70. Régimen jurídico."
     ]
   ],
   "flamearan": [
@@ -17067,6 +17187,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-102",
       "Artículo 102. Responsabilidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-129",
+      "Artículo 129. Responsabilidad."
     ]
   ],
   "flexibilizarlos": [

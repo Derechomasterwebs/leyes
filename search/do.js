@@ -51433,6 +51433,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "doctorados": [
@@ -56535,6 +56541,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-51",
+      "Artículo 51. Inspección."
     ]
   ],
   "domina": [
@@ -58505,6 +58517,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-44",
       "Artículo 44. Conciliación en el empleo público."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-38",
+      "Artículo 38. Fuentes sonoras domésticas."
     ]
   ],
   "donantes": [
@@ -59299,6 +59317,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Código de Buenas Prácticas para el aprovech"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "dote": [
@@ -60199,6 +60223,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Obligaciones específicas del titular de la"
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "dotacionales": [
@@ -61327,6 +61357,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-69",
       "Artículo 69. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "dotacional": [
@@ -62109,6 +62145,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
     ]
   ],
   "dorado": [
@@ -62733,6 +62775,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title4",
+      "art-44",
+      "Artículo 44. Financiación de los Servicios Sociales de "
     ]
   ],
   "dotandolas": [
@@ -64919,6 +64967,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-98",
       "Artículo 98. De la Agencia de Tecnología y Certificació"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-31",
+      "Artículo 31. Refundición de dominios."
     ]
   ],
   "dorso": [
@@ -66519,6 +66573,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-13",
+      "Artículo 13. Alquiler de habitación de vivienda protegi"
     ]
   ],
   "donada": [

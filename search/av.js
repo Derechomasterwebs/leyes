@@ -11313,6 +11313,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-66",
+      "Artículo 66. Escuelas oficiales de idiomas."
     ]
   ],
   "avanzar": [
@@ -15001,6 +15007,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-15",
+      "Artículo 15. Financiación."
     ]
   ],
   "avisar": [
@@ -15279,6 +15291,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-45",
       "Artículo 45. Deberes en relación con el adecuado uso de"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "avenencia": [
@@ -23487,6 +23505,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title16",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Agentes."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title4",
+      "art-17",
+      "Artículo 17. La Conferencia General de Ciencia y Tecnol"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluación del Plan General Estratégico de"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-23",
+      "Artículo 23. Evaluación de los proyectos."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-25",
+      "Artículo 25. Evaluación ex post de los resultados."
     ]
   ],
   "avsre": [
@@ -23701,6 +23749,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title16",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Agentes."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-8",
+      "Artículo 8. Financiación pública de proyectos de invest"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title4",
+      "art-17",
+      "Artículo 17. La Conferencia General de Ciencia y Tecnol"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluación del Plan General Estratégico de"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-23",
+      "Artículo 23. Evaluación de los proyectos."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-25",
+      "Artículo 25. Evaluación ex post de los resultados."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-26",
+      "Artículo 26. Reglas de la evaluación ex post."
     ]
   ],
   "avsf": [

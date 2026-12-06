@@ -2411,6 +2411,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-39",
       "Artículo 39. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de aprobación."
     ]
   ],
   "uniformes": [
@@ -31355,6 +31361,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title3",
+      "art-12",
+      "Artículo 12. El Consejo Asesor."
     ]
   ],
   "unifamiliares": [
@@ -31921,6 +31933,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-65",
       "Artículo 65. Viviendas turísticas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
     ]
   ],
   "unir": [
@@ -32133,6 +32157,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title1",
+      "art-3",
+      "Artículo 3. La red de carreteras de titularidad de la C"
     ]
   ],
   "undecies": [
@@ -33251,6 +33281,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-56",
       "Artículo 56. Funcionarios en prácticas."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-13",
+      "Artículo 13. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title6",
+      "art-56",
+      "Artículo 56. Sistema Riojano de Información de Servicio"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title6",
+      "art-53",
+      "Artículo 53. Sistema Aragonés de Información de Servici"
     ]
   ],
   "unit": [
@@ -34939,6 +34987,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-40",
       "Artículo 40. Las actuaciones inspectoras y su formaliza"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-97",
+      "Artículo 97. Instrucción."
     ]
   ],
   "uniforme": [
@@ -35963,6 +36017,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-34",
       "Artículo 34. Acción colectiva."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title7",
+      "art-30",
+      "Artículo 30. Cooperantes."
     ]
   ],
   "unicas": [
@@ -37437,6 +37497,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-46",
       "Artículo 46. Administración electoral."
+    ],
+    [
+      "BOE-A-2009-20657",
+      "title1",
+      "art-1",
+      "Artículo 1. Prórroga de las concesiones autonómicas."
     ]
   ],
   "unira": [
@@ -41561,6 +41627,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "unicliente": [
@@ -41999,6 +42071,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-81",
+      "Artículo 81. Prohibición de usos y actividades en suelo"
     ]
   ],
   "uniformados": [

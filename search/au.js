@@ -19819,6 +19819,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-49",
       "Artículo 49. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los organizadore"
     ]
   ],
   "autonomo": [
@@ -36611,6 +36617,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-41",
       "Artículo 41. Procedimiento de recogida, autenticación, "
+    ],
+    [
+      "BOE-A-2010-658",
+      "title6",
+      "art-56",
+      "Artículo 56. Sistema Riojano de Información de Servicio"
     ]
   ],
   "aulas": [
@@ -37327,6 +37339,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-22",
       "Artículo 22. Igualdad de oportunidades en la Educación "
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-14",
+      "Artículo 14. Valores mínimos de aislamiento y acondicio"
     ]
   ],
   "audiovisuales": [
@@ -38891,6 +38921,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-153",
       "Artículo 153. Principios y objetivos de la formación pe"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-29",
+      "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-80",
+      "Artículo 80. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-116",
+      "Artículo 116. Principios básicos del modelo de formació"
     ]
   ],
   "automaticas": [
@@ -41479,6 +41527,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Función Pública."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-100",
+      "Artículo 100. Infracciones."
     ]
   ],
   "automatizados": [
@@ -58437,6 +58491,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Propiedad de las piezas."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-26",
+      "Artículo 26. Desarrollo normativo."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
     ]
   ],
   "autores": [
@@ -64119,6 +64185,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-67",
       "Artículo 67. Acampada libre."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-124",
+      "Artículo 124. Obligación de restauración del monte daña"
     ]
   ],
   "autoabastecimiento": [
@@ -66553,6 +66625,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-16-bis",
       "Artículo 16 bis. Servicios discrecionales en autobús."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-27",
+      "Artículo 27. Adaptación de las paradas utilizadas por l"
     ]
   ],
   "autotutela": [
@@ -68463,6 +68547,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-18",
       "Artículo 18. Aplicación del ICAM."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title3",
+      "art-21",
+      "Artículo 21. Órganos de colaboración."
     ]
   ],
   "ausente": [
@@ -70295,6 +70385,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "autorizan": [
@@ -72173,6 +72275,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-45",
+      "Artículo 45. Objetivo."
     ]
   ],
   "autoliquidaran": [
@@ -72803,6 +72911,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-64",
       "Artículo 64. Contenido y tipos de evaluación de la cali"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas prioritarias de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-116",
+      "Artículo 116. Principios básicos del modelo de formació"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title9",
+      "art-144",
+      "Artículo 144. Ámbito de la evaluación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title9",
+      "art-145",
+      "Artículo 145. Características de la evaluación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title9",
+      "art-149",
+      "Artículo 149. Evaluación de los centros y de los servic"
     ]
   ],
   "autosuficiencia": [
@@ -73171,6 +73309,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2010-739",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación del artículo 169 del texto re"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-49",
+      "Artículo 49. Supuestos de concesión."
     ]
   ],
   "automatizacion": [
@@ -74933,6 +75089,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-56",
       "Artículo 56. Resolución administrativa."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title7",
+      "art-10-2",
+      "Artículo 10. Funciones de la Dirección."
     ]
   ],
   "autocartera": [
@@ -75681,6 +75843,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-53",
       "Artículo 53. La calidad de los productos agrarios y ali"
+    ],
+    [
+      "BOE-A-2009-20073",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del Observatorio."
     ]
   ],
   "auna": [
@@ -83143,6 +83311,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-153",
       "Artículo 153. Principios y objetivos de la formación pe"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
     ]
   ],
   "autoaprendizaje": [
@@ -83259,6 +83433,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-93",
       "Artículo 93. Principios generales y organizativos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-73",
+      "Artículo 73. Organización."
     ]
   ],
   "automatizado": [
@@ -87147,6 +87327,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-74",
       "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-21",
+      "Artículo 21. Control de especies."
     ]
   ],
   "autoliquidando": [
@@ -88657,6 +88843,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "aumentados": [
@@ -89419,6 +89623,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Vías públicas."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de Carreteras."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-16",
+      "Artículo 16. Información oficial y pública."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-20",
+      "Artículo 20. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-24",
+      "Artículo 24. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-25",
+      "Artículo 25. Zona de afección."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-26",
+      "Artículo 26. Línea límite de edificación."
     ]
   ],
   "autopromocion": [
@@ -90757,6 +91003,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-40",
+      "Artículo 40. Espacios destinados a reuniones, espectácu"
     ]
   ],
   "autodeterminacion": [
@@ -91399,6 +91651,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-40",
       "Artículo 40. Protección de la infancia y de la adolesce"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de los menores."
     ]
   ],
   "autocopiativos": [
@@ -92801,6 +93059,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Competencias del Gobierno."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "autentificacion": [
@@ -94917,6 +95181,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-25",
       "Artículo 25. Cadena de valor del transporte y la movili"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-17",
+      "Artículo 17. Servicios de taxi."
     ]
   ],
   "aurata": [
@@ -96211,6 +96481,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-14",
       "Artículo 14. Derechos y obligaciones de los Académicos "
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones del Alto Consejo Consultivo en I"
     ]
   ],
   "autoservicio": [
@@ -96693,6 +96969,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicidad de bebidas alcohólicas en medio"
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-5",
+      "Artículo 5. Soportes y formas de difusión."
     ]
   ],
   "audiologico": [
@@ -101103,6 +101385,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "auratus": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ]
+  ],
+  "autorregeneracion": [
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-28",
+      "Artículo 28. Zona de pesca controlada."
     ]
   ]
 };

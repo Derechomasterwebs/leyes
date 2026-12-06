@@ -16453,6 +16453,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-35",
+      "Artículo 35. Prohibiciones de pescar por razón del luga"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "censo": [
@@ -29587,6 +29617,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Información objeto de publicidad."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de los artículos 76 y 77 del "
     ]
   ],
   "cedente": [
@@ -34767,6 +34803,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "cerrado": [
@@ -42953,6 +43001,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-53",
       "Artículo 53. Régimen administrativo."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-5",
+      "Artículo 5. Provisión de vacantes en el Consejo."
     ]
   ],
   "cesa": [
@@ -48281,6 +48335,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-63",
       "Artículo 63. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-59",
+      "Artículo 59. Intervención de los ejemplares capturados "
     ]
   ],
   "centralizados": [
@@ -48541,6 +48601,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-52",
       "Artículo 52. Movilidad."
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "cederan": [
@@ -48735,6 +48801,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-81",
       "Artículo 81. Medios públicos de comunicación."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesiones."
     ]
   ],
   "ceder": [
@@ -50835,6 +50907,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-37",
       "Artículo 37. Consejería competente en materia de protec"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title3",
+      "art-37",
+      "Artículo 37. Zona Básica de servicios sociales."
     ]
   ],
   "centralizacion": [
@@ -52661,6 +52739,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de la disposición adicional v"
     ]
   ],
   "cedula": [
@@ -55235,6 +55319,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-87",
       "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "cerveza": [
@@ -56663,6 +56753,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación"
     ]
   ],
   "centralicen": [
@@ -63169,6 +63265,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Transformación de Cajas de Ahorros en fund"
+    ],
+    [
+      "BOE-A-2010-739",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y funciones."
     ]
   ],
   "cesaran": [
@@ -67421,6 +67523,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Cese y designación de sustitutos."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-25",
+      "Artículo 25. Cese."
     ]
   ],
   "centralizara": [
@@ -69491,6 +69599,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-174",
       "Artículo 174. La descentralización administrativa y par"
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales de la transferencia."
     ]
   ],
   "cederse": [
@@ -70147,6 +70261,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Confidencialidad."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesiones."
     ]
   ],
   "cercanas": [
@@ -73991,6 +74111,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de la Actividad Física y el Deporte e"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title5",
+      "art-42",
+      "Artículo 42. Planes sectoriales y específicos."
     ]
   ],
   "cerrarse": [
@@ -74921,6 +75047,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios del Sistema Público Riojano de S"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva de terrenos para suelo industrial p"
     ]
   ],
   "cerramiento": [
@@ -76605,6 +76743,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title5",
+      "art-39",
+      "Artículo 39. Planificación general."
     ]
   ],
   "certificable": [
@@ -78233,6 +78377,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-160",
       "Artículo 160. Características básicas."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-36",
+      "Artículo 36. Autorizaciones."
     ]
   ],
   "cederlas": [
@@ -79577,6 +79727,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-42",
+      "Artículo 42. Permiso de pesca."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "centralizadamente": [
@@ -80897,6 +81071,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-26",
       "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-ter",
+      "Artículo 23 ter. Especies."
     ]
   ],
   "celulas": [
@@ -82639,6 +82819,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-123",
       "Artículo 123. Fecha de cierre."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen de acceso y derechos económicos po"
     ]
   ],
   "cestas": [
@@ -83841,6 +84027,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Articulo 7. Obligaciones de los promotores de actividad"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "cebados": [
@@ -84001,6 +84199,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-17",
+      "Artículo 17. Obligaciones de usuarios, propietarios, ad"
     ]
   ],
   "cepario": [
@@ -84753,6 +84957,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Modificación del artículo 6 de la Ley 2/19"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-27",
+      "Artículo 27. Publicidad en las carreteras."
     ]
   ],
   "certificante": [
@@ -88221,6 +88437,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-95",
       "Artículo 95. Comienzo y cese del abanderamiento tempora"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
     ]
   ],
   "cenirse": [
@@ -88891,6 +89113,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-35",
       "Artículo 35. Requisitos para el bienestar de los animal"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
     ]
   ],
   "cercare": [
@@ -89871,6 +90105,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-40",
       "Artículo 40. Señuelos y cebado de las aguas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-33",
+      "Artículo 33. Artes, modalidades y acciones de pesca en "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "certera": [
@@ -90635,6 +90893,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-59",
       "Artículo 59. Orden del día."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-73",
+      "Artículo 73. Entrevistas."
     ]
   ],
   "ceras": [
@@ -94685,6 +94949,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-119",
       "Artículo 119. Procedimientos de control e inspección."
+    ]
+  ],
+  "cendea": [
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
+    ]
+  ],
+  "cepeda": [
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

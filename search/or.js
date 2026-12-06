@@ -32721,6 +32721,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-18",
       "Artículo 18. Certificados y equivalencias."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-39",
+      "Artículo 39. Fomento y regulación de la pesca deportiva"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos de la integración en el Sistema de"
     ]
   ],
   "organizarse": [
@@ -33305,6 +33317,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. Establecimientos habilitados."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-18",
+      "Artículo 18. Estructura territorial del sistema público"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-66",
+      "Artículo 66. Escuelas oficiales de idiomas."
     ]
   ],
   "organizan": [
@@ -34153,6 +34177,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-41",
       "Artículo 41. Autorización."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-18",
+      "Artículo 18. Descripción."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-16",
+      "Artículo 16. Los servicios sociales especializados."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
     ]
   ],
   "ordenando": [
@@ -42831,6 +42873,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-55",
       "Artículo 55. Estructura."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-23",
+      "Artículo 23. Consultas e información pública sobre el i"
     ]
   ],
   "ordenarle": [
@@ -54509,6 +54557,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios que orientan el currículo."
     ]
   ],
   "oralmente": [
@@ -58371,6 +58425,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo de la Ley."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "originar": [
@@ -63155,6 +63215,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-30",
       "Artículo 30. Acontecimiento de Interés Artesano Regiona"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "originara": [
@@ -66173,6 +66239,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
     ]
   ],
   "ortopedias": [
@@ -69557,6 +69629,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-24",
       "Artículo 24. Pertenencia previa al inventario."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones de servicio."
     ]
   ],
   "originadas": [
@@ -72087,6 +72165,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-11",
       "Artículo 11. Fomento del crecimiento compacto."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title7",
+      "art-6-2",
+      "Artículo 6. Composición del Consejo General."
     ]
   ],
   "ordinal": [
@@ -77201,6 +77285,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-26",
       "Artículo 26. Seguimiento de prestaciones económicas y s"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-64",
+      "Artículo 64. Informe anual."
     ]
   ],
   "ordeno": [
@@ -78677,6 +78767,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-57",
       "Artículo 57. Obligaciones de los titulares de estableci"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de actuación territorial y califi"
     ]
   ],
   "ordenare": [
@@ -80103,6 +80199,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Grado de aplicación (P)."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-12",
+      "Artículo 12. Programación de actuaciones."
     ]
   ],
   "orquesta": [
@@ -81023,6 +81125,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-58",
       "Artículo 58. Inicio del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-57",
+      "Artículo 57. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title5",
+      "art-41",
+      "Artículo 41. Mapa de servicios sociales."
     ]
   ],
   "orientativo": [
@@ -82703,6 +82817,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. Campañas públicas de sensibilización."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición del Catálogo de servicios y pre"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines."
     ]
   ],
   "ortogonal": [
@@ -82813,6 +82945,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
     ]
   ],
   "orga": [
@@ -84223,6 +84361,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-169",
       "Artículo 169. Evaluaciones generales de diagnóstico."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-140",
+      "Artículo 140. El orientador en Educación infantil y Edu"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title9",
+      "art-145",
+      "Artículo 145. Características de la evaluación."
     ]
   ],
   "orientadora": [
@@ -84321,6 +84471,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-94",
+      "Artículo 94. Principios generales."
     ]
   ],
   "organigrama": [
@@ -85167,6 +85323,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-24",
       "Artículo 24. Funciones propias."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos de la persona mediadora."
     ]
   ],
   "origenes": [
@@ -85889,6 +86051,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-40",
       "Artículo 40. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2009-20073",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del Observatorio."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "orlada": [
@@ -86207,6 +86387,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-45",
       "Artículo 45. Duración y etapas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios que orientan el currículo."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-46",
+      "Artículo 46. Finalidades de estas enseñanzas."
     ]
   ],
   "ortofotografias": [
@@ -87281,6 +87473,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-28",
       "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-26",
+      "Artículo 26. Modificación de la Directriz 63 del texto "
     ]
   ],
   "ortodoxa": [
@@ -88149,6 +88347,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-57",
+      "Artículo 57. Sanciones accesorias."
     ]
   ],
   "orece": [
@@ -92319,6 +92529,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-50",
       "Artículo 50. Consejería competente en materia de servic"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title6",
+      "art-46",
+      "Artículo 46. Competencias del departamento responsable "
     ]
   ],
   "organologicas": [
@@ -92437,6 +92653,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title3",
+      "art-39",
+      "Artículo 39. Organización territorial de los Servicios "
     ]
   ],
   "ordenarlas": [
@@ -92681,6 +92903,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Calificación de países y territorios de aba"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-159",
+      "Artículo 159. Abanderamiento de conveniencia."
     ]
   ],
   "orlados": [
@@ -92913,6 +93141,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title8",
+      "art-69",
+      "Artículo 69. Investigación e innovación."
     ]
   ],
   "organizarlas": [
@@ -93447,6 +93681,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "orkoien": [
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ]
 };

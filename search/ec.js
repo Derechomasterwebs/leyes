@@ -7345,6 +7345,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-26",
       "Artículo 26. Programas para la conservación, fomento, p"
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "ecosistemas": [
@@ -8579,6 +8585,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-39",
       "Artículo 39. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "eco": [
@@ -9777,6 +9789,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-17",
       "Artículo 17. Suelo rústico protegido."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-24",
+      "Artículo 24. Clasificación de las aguas continentales e"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-46",
+      "Artículo 46. De las prescripciones técnico-facultativas"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección y conservación activa."
     ]
   ],
   "ecologicos": [
@@ -13173,6 +13209,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-5",
+      "Artículo 5. El presidente o presidenta."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-7",
+      "Artículo 7. El director general o directora general."
     ]
   ],
   "ecosistemicos": [
@@ -13505,6 +13553,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Líneas generales de actuación dentro de la "
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-104-bis",
+      "Artículo 104 bis. Promoción de los servicios ecosistémi"
     ]
   ],
   "ecoinnovacion": [

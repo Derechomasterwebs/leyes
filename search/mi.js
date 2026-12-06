@@ -16675,6 +16675,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-36",
       "Artículo 36. Asociaciones de la sociedad civil que actú"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades geográficas."
     ]
   ],
   "micromodulos": [
@@ -35147,6 +35153,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-51",
       "Artículo 51. Inclusión social."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-16",
+      "Artículo 16. Descripción."
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades sectoriales."
     ]
   ],
   "microfilmes": [
@@ -35549,6 +35573,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-49",
       "Artículo 49. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuotas y tarifas."
     ]
   ],
   "minoraciones": [
@@ -35881,6 +35911,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-16",
       "Artículo 16. Minoraciones de renta del 100 % por altera"
+    ],
+    [
+      "BOE-A-2009-20654",
+      "title1",
+      "art-2",
+      "Artículo 2. Optimización de los recursos públicos en lo"
     ]
   ],
   "milesimas": [
@@ -52963,6 +52999,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Normas de protección ambiental."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-21",
+      "Artículo 21. El informe de sostenibilidad ambiental de "
     ]
   ],
   "minimizados": [
@@ -54931,6 +54973,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-12",
       "Artículo 12. Consejo Asesor de la Ciencia, la Tecnologí"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del Consejo y designación de lo"
     ]
   ],
   "milimetro": [
@@ -60319,6 +60367,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-14",
       "Artículo 14. Adquisición y reconocimiento de la condici"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-4",
+      "Artículo 4. Adquisición y reconocimiento de la condició"
     ]
   ],
   "mimos": [
@@ -61151,6 +61211,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-23",
       "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las zonas de producción."
     ]
   ],
   "microcredencial": [
@@ -62711,6 +62777,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "mijas": [
@@ -63369,6 +63447,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-65",
       "Artículo 65. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-26",
+      "Artículo 26. Autocontrol de las emisiones acústicas."
     ]
   ],
   "militarizacion": [
@@ -63933,6 +64017,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-24",
       "Artículo 24. Entidades que conformarán el Consejo Arago"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "minetur": [
@@ -65175,6 +65265,90 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-31",
       "Artículo 31. Participación en beneficios de la explotac"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Agentes."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-5",
+      "Artículo 5. Registro de los centros de investigación y "
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-6",
+      "Artículo 6. Recursos humanos de investigación."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-7",
+      "Artículo 7. Dotación, mantenimiento y uso del equipamie"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-8",
+      "Artículo 8. Financiación pública de proyectos de invest"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-11",
+      "Artículo 11. Ejecución."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-12",
+      "Artículo 12. Fomento de la investigación básica pública"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-23",
+      "Artículo 23. Evaluación de los proyectos."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-24",
+      "Artículo 24. Reglas de la evaluación ex ante."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-25",
+      "Artículo 25. Evaluación ex post de los resultados."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-26",
+      "Artículo 26. Reglas de la evaluación ex post."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-27",
+      "Artículo 27. Investigación de calidad."
     ]
   ],
   "mineralogico": [
@@ -66971,6 +67145,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-15",
       "Artículo 15. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "minusvalida": [
@@ -66979,6 +67159,58 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ]
+  ],
+  "micropterus": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ]
+  ],
+  "microalevinaje": [
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ]
+  ],
+  "minora": [
+    [
+      "BOE-A-2009-20654",
+      "title1",
+      "art-2",
+      "Artículo 2. Optimización de los recursos públicos en lo"
+    ]
+  ],
+  "microfonos": [
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
+    ]
+  ],
+  "misic": [
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Agentes."
     ]
   ]
 };

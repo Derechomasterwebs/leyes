@@ -14109,6 +14109,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-136",
+      "Artículo 136. Infracciones leves."
     ]
   ],
   "formulados": [
@@ -50849,6 +50855,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-34",
+      "Artículo 34. Forma de presentación de las quejas y soli"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-38",
+      "Artículo 38. Supuestos de inadmisión de quejas y solici"
     ]
   ],
   "fomente": [
@@ -62129,6 +62147,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-21",
       "Artículo 21. Control por la Junta Electoral de Galicia."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title2",
+      "art-6",
+      "Artículo 6. La comisión local de pastos."
     ]
   ],
   "fotografias": [
@@ -64243,6 +64267,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-42",
       "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los organizadore"
     ]
   ],
   "forjados": [
@@ -69111,6 +69141,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
     ]
   ],
   "fotografia": [
@@ -72137,6 +72173,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Cláusulas generales."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-49",
+      "Artículo 49. Plan Anual de Aprovechamientos."
     ]
   ],
   "formalizando": [
@@ -78081,6 +78123,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "fortuita": [
@@ -79513,6 +79561,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-13",
       "Artículo 13. Cumplimiento del objetivo de estabilidad p"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title4",
+      "art-27",
+      "Artículo 27. Sujetos legitimados."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-47",
+      "Artículo 47. Información sobre las resoluciones."
     ]
   ],
   "formarlo": [
@@ -79831,6 +79891,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-37",
       "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "foso": [
@@ -82711,6 +82777,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-20",
+      "Artículo 20. Fines y contenido de los mapas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-50",
+      "Artículo 50. Medidas de restauración de la legalidad."
     ]
   ],
   "foco": [
@@ -83235,6 +83313,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-13",
+      "Artículo 13. Valores límite de inmisión y emisión."
     ]
   ],
   "fortaleciendo": [
@@ -86807,6 +86891,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas de apoyo a las comunidades extreme"
     ]
   ],
   "forros": [
@@ -87885,6 +87975,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "forzarla": [
@@ -89773,6 +89869,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Cambio de uso forestal y modificaciones de "
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-21",
+      "Artículo 21. Actuaciones sobre pastos permanentes."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-101",
+      "Artículo 101. Convenios de gestión forestal suscritos p"
     ]
   ],
   "forppa": [
@@ -92551,6 +92659,22 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-11",
       "Artículo 11. Características fotométricas de los pavime"
+    ]
+  ],
+  "fontinalis": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ]
+  ],
+  "fontana": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
     ]
   ]
 };

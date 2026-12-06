@@ -14429,6 +14429,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-32",
       "Artículo 32. Requisitos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-28",
+      "Artículo 28. Oferta de plazas y gratuidad."
     ]
   ],
   "ofertadas": [
@@ -16553,6 +16559,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-50",
       "Artículo 50. Concepto."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-48",
+      "Artículo 48. Actuaciones."
     ]
   ],
   "ofrecido": [
@@ -22185,6 +22197,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-33",
       "Artículo 33. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias del Plan."
     ]
   ],
   "ofreceran": [
@@ -23069,6 +23087,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de la Ley."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
     ]
   ],
   "ofreciera": [
@@ -23229,6 +23253,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ofrecidas": [
@@ -28569,6 +28599,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-50",
       "Artículo 50. Impulso de la I+D+i empresarial."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "ofrecerla": [
@@ -28969,6 +29005,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-71",
       "Artículo 71. Pruebas de acceso."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones de acceso."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-62-bis",
+      "Artículo 62 bis. Otorgamiento de la concesión en el sup"
     ]
   ],
   "ofrecerles": [
@@ -29199,6 +29247,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-21",
       "Artículo 21. Deberes respecto a la limitación del esfue"
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones generales."
     ]
   ],
   "ofenda": [

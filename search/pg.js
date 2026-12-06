@@ -126,5 +126,97 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
     ]
+  ],
+  "pgecyt": [
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-7",
+      "Artículo 7. Dotación, mantenimiento y uso del equipamie"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-8",
+      "Artículo 8. Financiación pública de proyectos de invest"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan General Estratégico de Ciencia y Tecno"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-11",
+      "Artículo 11. Ejecución."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-12",
+      "Artículo 12. Fomento de la investigación básica pública"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-14",
+      "Artículo 14. Estructura."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-15",
+      "Artículo 15. Financiación."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-16",
+      "Artículo 16. El marco plurianual de financiación de las"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title4",
+      "art-17",
+      "Artículo 17. La Conferencia General de Ciencia y Tecnol"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones de la Conferencia General de Cie"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title4",
+      "art-20",
+      "Artículo 20. Participación de la comunidad científica y"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones del Alto Consejo Consultivo en I"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluación del Plan General Estratégico de"
+    ]
   ]
 };

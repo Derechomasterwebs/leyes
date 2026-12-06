@@ -763,6 +763,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "rias": [
@@ -1059,6 +1071,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-127",
+      "Artículo 127. Objeto."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-129",
+      "Artículo 129. Responsabilidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "ria": [
@@ -3467,6 +3497,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-100",
+      "Artículo 100. Infracciones."
     ]
   ],
   "rigiendose": [
@@ -6519,6 +6555,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios para la catalogación, descataloga"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-26",
+      "Artículo 26. Evaluación."
     ]
   ],
   "rigen": [
@@ -13809,6 +13851,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title2",
+      "art-8",
+      "Artículo 8. Materias y competencias."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones en materia de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "rio": [
@@ -16227,6 +16287,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-121",
       "Artículo 121. Las necesidades educativas del alumnado."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las Directrices de Ordenac"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-36",
+      "Artículo 36. Principios pedagógicos."
     ]
   ],
   "rindan": [
@@ -17475,6 +17547,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "rinda": [
@@ -20045,6 +20123,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-58",
       "Artículo 58. Cotos de pesca."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-42",
+      "Artículo 42. Permiso de pesca."
     ]
   ],
   "rical": [
@@ -20253,6 +20337,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-24",
       "Artículo 24. Planes y programas de desarrollo rural."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "rigio": [
@@ -21117,6 +21213,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-7",
       "Artículo 7. Portal de la Transparencia."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title7",
+      "art-61",
+      "Artículo 61. Formas de prestación de los servicios soci"
     ]
   ],
   "riojana": [

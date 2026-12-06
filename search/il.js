@@ -4923,6 +4923,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-25",
       "Artículo 25. Socio colaborador."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-22",
+      "Artículo 22. Publicidad."
     ]
   ],
   "ilegalidades": [
@@ -5395,6 +5401,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-153",
       "Artículo 153. Sanciones en materia de ordenación del se"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-122",
+      "Artículo 122. Decomiso."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-147",
+      "Artículo 147. Sanciones en materia de ordenación del se"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-148",
+      "Artículo 148. Sanciones en materia de comercialización "
     ]
   ],
   "ilicitos": [
@@ -6219,6 +6243,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-147",
       "Artículo 147. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-55",
+      "Artículo 55. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-55",
+      "Artículo 55. Extinción de la concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-64",
+      "Artículo 64. Extinción de la concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-71",
+      "Artículo 71. Extinción del permiso de actividad."
     ]
   ],
   "ilustrisima": [
@@ -9729,6 +9783,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-25",
       "Artículo 25. Socio colaborador."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-18",
+      "Artículo 18. Licencia de pesca profesional."
     ]
   ],
   "iluminadores": [
@@ -11363,6 +11423,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-13",
       "Artículo 13. Prohibiciones generales."
+    ]
+  ],
+  "ilac": [
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-18",
+      "Artículo 18. Evaluación acústica."
     ]
   ]
 };

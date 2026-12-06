@@ -829,6 +829,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-23",
       "Artículo 23. Determinaciones del Plan director urbaníst"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-24",
+      "Artículo 24. Clasificación de las aguas continentales e"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación y categorización de suelos c"
     ]
   ],
   "clasificacion": [
@@ -3121,6 +3133,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación y categorización de suelos c"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-10",
+      "Artículo 10. Montes protectores y montes con otras figu"
     ]
   ],
   "clausulas": [
@@ -4169,6 +4193,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-14",
+      "Artículo 14. Pastos permanentes."
     ]
   ],
   "clase": [
@@ -6985,6 +7015,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-25",
       "Artículo 25. Requisitos de las máquinas de juego o disp"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-22",
+      "Artículo 22. Material para la práctica de los juegos de"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
     ]
   ],
   "cliente": [
@@ -21409,6 +21451,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title7",
+      "art-61-ter",
+      "Artículo 61 ter. El concierto social."
     ]
   ],
   "claras": [
@@ -25251,6 +25299,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Medios de información para la participación"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las zonas de producción."
     ]
   ],
   "claros": [
@@ -28535,6 +28589,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-22",
       "Artículo 22. La Administración pública consumidora."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "clinicas": [
@@ -34699,6 +34759,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación del sector público instrument"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title1",
+      "art-3",
+      "Artículo 3. La red de carreteras de titularidad de la C"
     ]
   ],
   "clasifiquen": [
@@ -35055,6 +35121,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-43",
       "Artículo 43. Planes Técnicos de Caza."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-28",
+      "Artículo 28. Zona de pesca controlada."
     ]
   ],
   "clasifique": [
@@ -36181,6 +36253,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cloro": [
@@ -40075,6 +40153,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
     ]
   ],
   "claren": [
@@ -41567,6 +41651,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "clausurarse": [
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-57",
+      "Artículo 57. Sanciones accesorias."
     ]
   ]
 };

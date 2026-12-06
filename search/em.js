@@ -3021,6 +3021,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-31",
       "Artículo 31. Ordenación urbanística de las villas."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-17",
+      "Artículo 17. Alternativas a los aprovechamientos urbaní"
     ]
   ],
   "empresario": [
@@ -19197,6 +19203,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-16",
+      "Artículo 16. Adopción de la decisión previa de evaluaci"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title3",
+      "art-17",
+      "Artículo 17. Solicitud y emisión de dictámenes."
     ]
   ],
   "empleados": [
@@ -27203,6 +27221,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16",
       "Artículo 16. Ayudas económicas a los empleadores para l"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de los profesionales de los servic"
     ]
   ],
   "empresarios": [
@@ -28947,6 +28971,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-35",
       "Artículo 35. Sistema unificado de información."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades de carga, descarga y reparto."
     ]
   ],
   "embutida": [
@@ -39513,6 +39549,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de perro de asisten"
     ]
   ],
   "emitirse": [
@@ -43641,6 +43683,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-100",
+      "Artículo 100. Infracciones."
     ]
   ],
   "empate": [
@@ -48101,6 +48149,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Prestaciones en favor de los miembros de l"
+    ],
+    [
+      "BOE-A-2010-597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title4",
+      "art-38",
+      "Artículo 38. Composición del Consejo de Comunidades Ext"
+    ],
+    [
+      "BOE-A-2010-597",
+      "title5",
+      "art-44",
+      "Artículo 44. Prestaciones y servicios a los extremeños "
     ]
   ],
   "emitan": [
@@ -56103,6 +56181,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-18",
       "Artículo 18. Duración de la campaña electoral."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-57",
+      "Artículo 57. Prescripción y caducidad."
     ]
   ],
   "emiten": [
@@ -61375,6 +61459,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de concesión y financiación."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-13",
+      "Artículo 13. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-58",
+      "Artículo 58. Objetivo."
     ]
   ],
   "emanaron": [
@@ -63193,6 +63289,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-162",
       "Artículo 162. Descalificación de la cooperativa."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-25",
+      "Artículo 25. Tramitación de las solicitudes de dictamen"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-31",
+      "Artículo 31. Tramitación de los dictámenes relativos a "
     ]
   ],
   "emano": [
@@ -63899,6 +64007,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-20",
       "Artículo 20. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title2",
+      "art-4",
+      "Artículo 4. Información."
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title3",
+      "art-13",
+      "Artículo 13. De la impugnación de actos dictados por lo"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title10",
+      "art-115-bis",
+      "Artículo 115 bis. Coordinación de las actuaciones de in"
     ]
   ],
   "eminentemente": [
@@ -64159,6 +64285,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-62",
       "Artículo 62. Concepto y competencias."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-29",
+      "Artículo 29. Principios generales."
     ]
   ],
   "emprestitos": [
@@ -67979,6 +68111,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-99",
       "Artículo 99. Funciones de la inspección turística."
+    ],
+    [
+      "BOE-A-2009-4370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "empezada": [
@@ -70465,6 +70603,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulares de los derechos a los servicios s"
     ]
   ],
   "emanar": [
@@ -74191,6 +74335,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-74",
       "Artículo 74. Actividades acuáticas (B)."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-10",
+      "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuota tributaria y tipo de gravamen."
     ]
   ],
   "embarcaderos": [
@@ -74471,6 +74627,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-6",
+      "Artículo 6. Hecho imponible."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-7",
+      "Artículo 7. Supuestos de no sujeción."
     ]
   ],
   "embalsada": [
@@ -74527,6 +74695,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-47",
       "Artículo 47. Autorización de las explotaciones de acuic"
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad del impuesto."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa de aplicación."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-6",
+      "Artículo 6. Hecho imponible."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-10",
+      "Artículo 10. Base imponible."
     ]
   ],
   "embargar": [
@@ -75677,6 +75875,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-54",
       "Artículo 54. Requisitos para adquirir la condición de g"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-12",
+      "Artículo 12. Excepciones al cumplimiento de determinado"
     ]
   ],
   "embotellado": [
@@ -76911,6 +77115,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales de la política de vivi"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-26",
+      "Artículo 26. Deslinde y amojonamiento."
     ]
   ],
   "emplazados": [
@@ -77093,6 +77303,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-66",
+      "Artículo 66. Objeto."
     ]
   ],
   "emplazara": [
@@ -78337,6 +78553,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-41",
+      "Artículo 41. Licencia de pesca recreativa en aguas cont"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-129",
+      "Artículo 129. Responsabilidad."
     ]
   ],
   "emplazando": [
@@ -80765,6 +80993,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-37",
       "Artículo 37. Tipicidad y prescripción."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas para la adaptación del sistema de "
     ]
   ],
   "embarazos": [
@@ -81765,6 +81999,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación parcial de la Ley 7/2007, de 2"
+    ],
+    [
+      "BOE-A-2010-597",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación en asuntos relacionados con l"
+    ],
+    [
+      "BOE-A-2010-597",
+      "title4",
+      "art-36",
+      "Artículo 36. Creación y adscripción del Consejo de Comu"
+    ],
+    [
+      "BOE-A-2009-4370",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "ema": [
@@ -82529,6 +82781,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Entornos amigables y forma de comunicación."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-11",
+      "Artículo 11. Deberes del personal profesional de los se"
     ]
   ],
   "emprendido": [
@@ -82881,6 +83139,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-63",
       "Artículo 63. La interlocución entre las administracione"
+    ],
+    [
+      "BOE-A-2009-4370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "emancipado": [
@@ -83919,6 +84183,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-47",
+      "Artículo 47. Centros industriales de producción de faun"
     ]
   ],
   "emolumentos": [
@@ -85197,6 +85467,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "empiricas": [
@@ -85211,6 +85487,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Agentes."
     ]
   ],
   "emigrados": [
@@ -85511,6 +85793,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Terminales, estaciones, apeaderos de los t"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-69",
+      "Artículo 69. Duración."
     ]
   ],
   "embalados": [
@@ -86555,6 +86849,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-17",
       "Artículo 17. Compensación de las tasas municipales vinc"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title3",
+      "art-18",
+      "Artículo 18. Coordinación entre los departamentos de la"
     ]
   ],
   "emprendida": [
@@ -87359,6 +87659,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-42",
       "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los organizadore"
     ]
   ],
   "embellecimiento": [
@@ -87741,6 +88047,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-94",
       "Artículo 94. Programas de cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "emporda": [
@@ -88797,6 +89115,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-170",
       "Artículo 170. Evaluación de los centros docentes."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "emir": [
@@ -89043,6 +89367,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "emitirla": [
@@ -90821,6 +91151,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-13",
+      "Artículo 13. Reserva de denominación."
     ]
   ],
   "emakunde": [
@@ -91553,6 +91889,28 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "empleaextremadura": [
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes de financiación."
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento para la aprobación de la fina"
+    ]
+  ],
+  "embalsar": [
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-6",
+      "Artículo 6. Hecho imponible."
     ]
   ]
 };

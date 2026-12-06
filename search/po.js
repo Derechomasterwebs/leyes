@@ -32559,6 +32559,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-56",
       "Artículo 56. Coordinación con otros planes de investiga"
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-5",
+      "Artículo 5. Soportes y formas de difusión."
     ]
   ],
   "porcinos": [
@@ -33601,6 +33607,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-47",
       "Artículo 47. Modalidades de evaluación."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-25",
+      "Artículo 25. Evaluación ex post de los resultados."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-26",
+      "Artículo 26. Reglas de la evaluación ex post."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos, competencias y funciones."
     ]
   ],
   "porciones": [
@@ -33891,6 +33915,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-48",
       "Artículo 48. Sujeción al régimen de autorización o de c"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-54",
+      "Artículo 54. Del aprovechamiento de pastos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-29",
+      "Artículo 29. Clasificación de las zonas de explotación "
     ]
   ],
   "porcion": [
@@ -42231,6 +42267,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-82",
       "Artículo 82. Infraestructuras para actividades producti"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "positiva": [
@@ -43429,6 +43471,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-64",
+      "Artículo 64. Organización de las enseñanzas artísticas "
     ]
   ],
   "porcentajes": [
@@ -49373,6 +49421,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones preliminares."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Tramitación de los dictámenes relativo"
     ]
   ],
   "ponderandose": [
@@ -50091,6 +50145,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-40",
       "Artículo 40. Derecho y deber de la corresponsabilidad d"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-11",
+      "Artículo 11. Deberes del personal profesional de los se"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-14",
+      "Artículo 14. Transportes de viajeros por carretera."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title5",
+      "art-39",
+      "Artículo 39. Planificación general."
     ]
   ],
   "polizas": [
@@ -51571,6 +51643,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Creación de Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-64",
+      "Artículo 64. Procedimiento y resolución."
     ]
   ],
   "portados": [
@@ -61543,6 +61621,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-120",
       "Artículo 120. Principios de equidad."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-75",
+      "Artículo 75. Enseñanzas postobligatorias."
     ]
   ],
   "positivas": [
@@ -63715,6 +63799,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-5",
       "Artículo 5. Hacia un modelo territorial más articulado."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones de servicio."
     ]
   ],
   "potestativa": [
@@ -65009,6 +65099,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-43",
       "Artículo 43. Procedimiento previo de adecuación a la le"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-40",
+      "Artículo 40. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-68",
+      "Artículo 68. Compatibilidad con la utilidad pública."
     ]
   ],
   "ponerse": [
@@ -79363,6 +79471,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-47",
       "Artículo 47. Procedimiento de autorización ambiental se"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-9",
+      "Artículo 9. Análisis del estado actual."
     ]
   ],
   "ponderados": [
@@ -79659,6 +79773,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-15",
       "Artículo 15. Representatividad de las asociaciones prof"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
     ]
   ],
   "potestativas": [
@@ -81719,6 +81839,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-135",
       "Artículo 135. Colaboración con otras entidades."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "postor": [
@@ -83147,6 +83273,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title1",
+      "art-5",
+      "Artículo 5. Carta de los derechos de los usuarios de lo"
     ]
   ],
   "ponencia": [
@@ -89287,6 +89419,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-5",
+      "Artículo 5. Soportes y formas de difusión."
     ]
   ],
   "polivalente": [
@@ -89799,6 +89937,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-29",
       "Artículo 29. Servicio social de base."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-16",
+      "Artículo 16. Descripción."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title3",
+      "art-37",
+      "Artículo 37. Zona Básica de servicios sociales."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-13",
+      "Artículo 13. Los servicios sociales generales."
     ]
   ],
   "policial": [
@@ -92985,6 +93141,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-63",
       "Artículo 63. Fomento de las asociaciones de mujeres."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-27",
+      "Artículo 27. Coordinación entre las etapas de Educación"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title7",
+      "art-126",
+      "Artículo 126. Bibliotecas escolares en los centros públ"
     ]
   ],
   "potencialmente": [
@@ -94233,6 +94407,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-129",
       "Artículo 129. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-5",
+      "Artículo 5. El aprendizaje a lo largo de la vida."
     ]
   ],
   "pospuesta": [
@@ -95073,6 +95253,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación de la Ley 4/1998, de 8 de abr"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-26",
+      "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-27",
+      "Artículo 27. Recuperación posesoria."
     ]
   ],
   "poblado": [
@@ -101561,6 +101753,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-153",
       "Artículo 153. Principios y objetivos de la formación pe"
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas de apoyo a las comunidades extreme"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades y principios generales."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-21",
+      "Artículo 21. El informe de sostenibilidad ambiental de "
     ]
   ],
   "potencialidades": [
@@ -103079,6 +103289,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-88",
       "Artículo 88. Organizaciones profesionales agrarias más "
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-39",
+      "Artículo 39. Sanciones accesorias."
     ]
   ],
   "potenciados": [
@@ -103301,6 +103517,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-51",
       "Artículo 51. Tipo de gravamen reducido para determinada"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-73",
+      "Artículo 73. Entrevistas."
     ]
   ],
   "pontificios": [
@@ -104637,6 +104859,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-97",
+      "Artículo 97. Objetivos."
     ]
   ],
   "portamerica": [
@@ -108179,6 +108413,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-126",
       "Artículo 126. Ejercicio de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-34",
+      "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-7",
+      "Artículo 7. Dotación, mantenimiento y uso del equipamie"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias básicas."
     ]
   ],
   "pormenorizada": [
@@ -109509,6 +109761,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-15",
+      "Artículo 15. Efectos jurídicos de la inclusión en el Ca"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-27",
+      "Artículo 27. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-28",
+      "Artículo 28. Desahucio administrativo."
     ]
   ],
   "poseyera": [
@@ -114263,6 +114533,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-17",
       "Artículo 17. Suelo rústico protegido."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-14",
+      "Artículo 14. Pastos permanentes."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-43",
+      "Artículo 43. Principios generales sobre los aprovechami"
     ]
   ],
   "postcombustion": [
@@ -114499,6 +114781,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-40",
+      "Artículo 40. Transición entre la etapa de Educación sec"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-90",
+      "Artículo 90. Residencias escolares y escuelas-hogar."
     ]
   ],
   "postgrados": [
@@ -117897,6 +118191,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-24",
       "Artículo 24. Modificación del anexo 1 de la Ley 6/2009."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de planes y programas someti"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title2",
+      "art-8",
+      "Artículo 8. Planes y programas sometidos a evaluación a"
     ]
   ],
   "poquer": [
@@ -117977,6 +118283,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "poblacionales": [
@@ -118795,6 +119107,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title5",
+      "art-41",
+      "Artículo 41. Mapa de servicios sociales."
     ]
   ],
   "postergara": [
@@ -119649,6 +119967,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-33",
       "Artículo 33. Disminución crítica de aguas y vaciados."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title10",
+      "art-86",
+      "Artículo 86. Estructura organizativa y medios personale"
     ]
   ],
   "pollen": [
@@ -121581,6 +121905,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-24",
       "Artículo 24. Fianza en arrendamientos urbanos."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "port": [
@@ -124885,6 +125215,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-33",
       "Artículo 33. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los Proyectos de Ordenación."
     ]
   ],
   "portando": [
@@ -132069,6 +132405,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-42",
       "Artículo 42. Instrumentos de planificación forestal (B)"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-35",
+      "Artículo 35. Planes de Ordenación de los Recursos Fores"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-38",
+      "Artículo 38. Instrumentos de ordenación forestal."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-40",
+      "Artículo 40. Efectos jurídicos de la ordenación."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-43",
+      "Artículo 43. Principios generales sobre los aprovechami"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-56",
+      "Artículo 56. Aprovechamientos maderables y leñosos en m"
     ]
   ],
   "postadoptivas": [
@@ -134059,6 +134425,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-141",
       "Artículo 141. Detección precoz."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios que orientan el currículo."
     ]
   ],
   "posadoptiva": [
@@ -135831,6 +136203,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
     ]
   ],
   "poblarlas": [

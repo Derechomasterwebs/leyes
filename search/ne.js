@@ -11479,6 +11479,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-61",
       "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-62",
+      "Artículo 62. Medidas provisionales previas a la apertur"
     ]
   ],
   "negarse": [
@@ -14679,6 +14685,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-64",
       "Artículo 64. Recogida e introducción de huevos de espec"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-71",
+      "Artículo 71. Cambio de uso forestal."
     ]
   ],
   "negociados": [
@@ -16315,6 +16327,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-48",
       "Artículo 48. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2009-4370",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y deberes en el ejercicio de la pa"
     ]
   ],
   "negociadoras": [
@@ -25151,6 +25169,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-14",
       "Artículo 14. Autorización previa para determinados cont"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title8",
+      "art-71",
+      "Artículo 71. Acreditación administrativa de centros y s"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-24",
+      "Artículo 24. Licencias y autorizaciones de pesca de rec"
     ]
   ],
   "negociadores": [
@@ -31197,6 +31227,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Red Solidaria para el Aprovechamiento de Al"
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "negase": [
@@ -33857,6 +33893,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-29",
+      "Artículo 29. Actividades sometidas a licencia o autoriz"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-47",
+      "Artículo 47. Faltas muy graves."
     ]
   ],
   "negar": [
@@ -35995,6 +36043,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. El consentimiento informado."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-25",
+      "Artículo 25. Acuerdo del órgano ambiental sobre la memo"
     ]
   ],
   "negros": [
@@ -41273,6 +41327,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-94",
       "Artículo 94. Actas de Inspección."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-51",
+      "Artículo 51. Inspección."
     ]
   ],
   "negandose": [
@@ -44395,6 +44455,32 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-19",
       "Artículo 19. Acuerdos de la Junta Técnico-Asistencial."
+    ]
+  ],
+  "neila": [
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ]
 };

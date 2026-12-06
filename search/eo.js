@@ -481,6 +481,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-6",
       "Artículo 6. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "eolicidad": [

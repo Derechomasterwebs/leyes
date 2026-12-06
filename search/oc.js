@@ -18783,6 +18783,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-56",
+      "Artículo 56. Personas responsables."
     ]
   ],
   "ocurra": [
@@ -28729,6 +28735,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-104",
       "Artículo 104. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-14",
+      "Artículo 14. Ejercicio de los derechos de los usuarios "
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-27",
+      "Artículo 27. Recuperación posesoria."
     ]
   ],
   "ocde": [
@@ -30389,6 +30407,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-29",
+      "Artículo 29. Actividades sometidas a licencia o autoriz"
     ]
   ],
   "octiesdecies": [
@@ -33427,6 +33457,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-59",
       "Artículo 59. Medidas de promoción y fomento."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas interesadas."
     ]
   ],
   "ocasionada": [
@@ -34583,6 +34619,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
     ]
   ],
   "ocultado": [
@@ -37511,6 +37553,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-56",
       "Artículo 56. Graduación."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-100",
+      "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-55",
+      "Artículo 55. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
     ]
   ],
   "ocasionara": [
@@ -38263,6 +38323,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-47",
       "Artículo 47. Prestación del servicio en segunda activid"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
     ]
   ],
   "ocvv": [
@@ -38561,6 +38627,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos exigidos a los tripulantes y per"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las zonas de producción."
     ]
   ],
   "ocular": [
@@ -38995,6 +39067,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
     ]
   ],
   "oceanografica": [
@@ -39117,6 +39195,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title11",
       "art-89",
       "Artículo 89. Destino del importe de las sanciones pecun"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title10",
+      "art-114-bis",
+      "Artículo 114 bis. Definiciones."
     ]
   ],
   "oceanos": [

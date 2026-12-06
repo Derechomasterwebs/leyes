@@ -3103,6 +3103,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-4",
       "Artículo 4. Requisitos de las candidaturas."
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "gozar": [
@@ -11437,6 +11443,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las Directrices de Ordenac"
     ]
   ],
   "gondola": [

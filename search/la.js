@@ -12015,6 +12015,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de los lugares, locales, est"
     ]
   ],
   "lagunas": [
@@ -12593,6 +12611,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación de la Ley 6/1990, de 10 de ma"
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "laboratorio": [
@@ -14865,6 +14907,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación y categorización de suelos c"
     ]
   ],
   "lanzamientos": [
@@ -15635,6 +15683,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-38",
       "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos para el reconocimiento."
     ]
   ],
   "lamina": [
@@ -18101,6 +18155,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-24",
+      "Artículo 24. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-25",
+      "Artículo 25. Zona de afección."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-26",
+      "Artículo 26. Línea límite de edificación."
     ]
   ],
   "lapso": [
@@ -18253,6 +18325,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-11",
       "Artículo 11. Procesos electorales y de referendo."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-56",
+      "Artículo 56. Reparación del daño e indemnizaciones."
     ]
   ],
   "laminada": [
@@ -18779,6 +18857,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-60",
       "Artículo 60. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-93",
+      "Artículo 93. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-126",
+      "Artículo 126. Procedimiento, prescripción y ejecución."
     ]
   ],
   "laboratoriales": [
@@ -19397,6 +19487,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8",
       "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lacteos": [
@@ -20987,6 +21083,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-91",
       "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuotas y tarifas."
     ]
   ],
   "lambert": [
@@ -21827,6 +21929,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-114",
       "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-12",
+      "Artículo 12. Alteración del volumen o el caudal de masa"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Inmersión, traslado y suelta de especie"
     ]
   ],
   "lazaretos": [
@@ -22183,6 +22297,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6. Arrendamientos exceptuados de esta ley."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de productos fitosanitarios."
     ]
   ],
   "lacradas": [
@@ -25083,6 +25203,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipos y características de prestaciones."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición del Catálogo de servicios y pre"
     ]
   ],
   "lavable": [
@@ -25997,6 +26123,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
     ]
   ],
   "law": [
@@ -26043,6 +26175,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-3",
       "Artículo 3. Índices acústicos."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
     ]
   ],
   "latigo": [
@@ -26623,6 +26761,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "lavaix": [
@@ -26929,6 +27073,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-33",
+      "Artículo 33. Artes, modalidades y acciones de pesca en "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "laxantes": [
@@ -26943,6 +27099,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
     ]
   ],
   "lanzado": [
@@ -28379,6 +28541,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "lafmax": [
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-15",
+      "Artículo 15. Valores límite de emisión sonora de vehícu"
     ]
   ]
 };

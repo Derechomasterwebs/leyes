@@ -1067,6 +1067,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "zanja": [
@@ -1735,6 +1741,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "zabala": [
@@ -2053,6 +2065,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title2",
       "art-37",
       "Artículo 37. Modalidades."
+    ]
+  ],
+  "zamanzas": [
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

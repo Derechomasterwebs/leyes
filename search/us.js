@@ -8175,6 +8175,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-24",
       "Artículo 24. Laboratorios de control."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "usufructo": [
@@ -10857,6 +10863,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos de las y los deportistas."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "usufructuario": [
@@ -14153,6 +14165,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-32",
       "Artículo 32. Indemnización de daños y perjuicios."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-27",
+      "Artículo 27. Recuperación posesoria."
     ]
   ],
   "usarlas": [
@@ -15231,6 +15249,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-127",
       "Artículo 127. Infracciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-26",
+      "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-27",
+      "Artículo 27. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-113",
+      "Artículo 113. Tipificación de infracciones."
     ]
   ],
   "usurpados": [
@@ -15269,6 +15305,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-32",
       "Artículo 32. Indemnización de daños y perjuicios."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-27",
+      "Artículo 27. Recuperación posesoria."
     ]
   ],
   "usucapion": [

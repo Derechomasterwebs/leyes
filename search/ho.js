@@ -8539,6 +8539,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title10",
+      "art-115-bis",
+      "Artículo 115 bis. Coordinación de las actuaciones de in"
     ]
   ],
   "homogeneidad": [
@@ -22899,6 +22905,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de los lugares, locales, est"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-20",
+      "Artículo 20. Áreas de servicio."
     ]
   ],
   "hostales": [
@@ -24279,6 +24297,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-67",
       "Artículo 67. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-22",
+      "Artículo 22. Publicidad."
     ]
   ],
   "hogares": [
@@ -32371,6 +32395,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a la asistencia sanitaria de calid"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-1",
+      "Artículo 1. Centros de Ocio de Alta Capacidad."
     ]
   ],
   "hologramas": [
@@ -33601,6 +33631,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-31",
       "Artículo 31. Concepto."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
     ]
   ],
   "homologables": [
@@ -37331,6 +37367,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Renta familiar estandarizada."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-60",
+      "Artículo 60. Comunicación al Síndic de Greuges de las i"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title9",
+      "art-83",
+      "Artículo 83. Participación en organizaciones internacio"
     ]
   ],
   "hoc": [
@@ -40445,6 +40493,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-34",
       "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-26",
+      "Artículo 26. Línea límite de edificación."
     ]
   ],
   "hormigon": [
@@ -43717,6 +43771,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Terminales, estaciones, apeaderos de los t"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las Directrices de Ordenac"
     ]
   ],
   "homogeneizados": [
@@ -45283,6 +45349,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Catálogo Canario de Especies Protegidas y B"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-42",
+      "Artículo 42. Definición de los aprovechamientos foresta"
     ]
   ],
   "homologandolo": [
@@ -45469,6 +45541,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "hombros": [
@@ -46017,6 +46113,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-24",
       "Artículo 24. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-1",
+      "Artículo 1. Centros de Ocio de Alta Capacidad."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de aprobación."
     ]
   ],
   "hormigonado": [
@@ -47849,6 +47957,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénicas y sanitarias de los"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
     ]
   ],
   "honorificamente": [
@@ -48865,6 +48979,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-31",
+      "Artículo 31. Cebos no autorizados."
     ]
   ],
   "homocisteina": [
@@ -49393,6 +49513,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas de colaboración interadministrativ"
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "homogeneizarse": [
@@ -49599,6 +49725,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "holgura": [
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-15",
+      "Artículo 15. Paradas de los transportes de viajeros por"
     ]
   ]
 };

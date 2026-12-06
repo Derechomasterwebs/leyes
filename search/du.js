@@ -4099,6 +4099,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales que informan la actuac"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-59",
+      "Artículo 59. Órganos sancionadores."
     ]
   ],
   "duplicidades": [
@@ -11815,6 +11821,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "articulo-duodecimo",
       "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title3",
+      "art-12",
+      "Artículo 12. El Consejo Asesor."
     ]
   ],
   "duraran": [
@@ -13499,6 +13511,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-25",
       "Artículo 25. Modalidades de personas asociadas."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-38",
+      "Artículo 38. Concurrencia de licencias y autorizaciones"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "dudar": [
@@ -16259,6 +16283,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-2",
+      "Artículo 2. De la mediación familiar y su finalidad."
     ]
   ],
   "duales": [
@@ -16849,6 +16879,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-15",
+      "Artículo 15. Nuevas carreteras y variantes."
     ]
   ],
   "duros": [
@@ -17157,6 +17193,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "duelas": [
@@ -18899,6 +18947,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
     ]
   ],
   "durables": [

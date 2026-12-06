@@ -1289,6 +1289,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-58",
+      "Artículo 58. Objetivo."
     ]
   ],
   "jardin": [
@@ -3955,6 +3961,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-20",
       "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "jarreta": [

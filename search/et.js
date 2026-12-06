@@ -6707,6 +6707,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-54",
       "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de museo."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para el reconocimiento como mus"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos para el reconocimiento como col"
     ]
   ],
   "eticos": [
@@ -9889,6 +9907,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-19",
       "Artículo 19. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-16",
+      "Artículo 16. Descripción."
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "etilico": [
@@ -10649,6 +10679,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-35",
       "Artículo 35. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas de apoyo a las comunidades extreme"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-104-bis",
+      "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "etias": [
@@ -13723,6 +13777,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las personas usuarias."
     ]
   ],
   "etnicos": [
@@ -13845,6 +13905,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-31",
       "Artículo 31. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-87",
+      "Artículo 87. Principios generales."
     ]
   ],
   "etarias": [
@@ -15129,6 +15195,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones de los museos y colecc"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-11",
+      "Artículo 11. Tramitación del planeamiento."
     ]
   ],
   "etcs": [
@@ -16803,6 +16875,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y valores."
     ]
   ],
   "etiquetamiento": [

@@ -791,6 +791,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title7",
       "art-84",
       "Artículo 84. Recuperación de construcciones tradicional"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-24",
+      "Artículo 24. Empresas de juegos de azar en los Centros "
     ]
   ]
 };

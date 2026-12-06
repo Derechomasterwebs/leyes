@@ -128,5 +128,13 @@ window.BOE_SEARCH_SHARDS["cy"] = {
       "art-65",
       "Artículo 65. Participación en la iniciativa social."
     ]
+  ],
+  "cyprinus": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ]
   ]
 };

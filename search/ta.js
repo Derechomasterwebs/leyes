@@ -14793,6 +14793,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas financieras."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-14",
+      "Artículo 14. Ejercicio de los derechos de los usuarios "
     ]
   ],
   "tabaquica": [
@@ -16065,6 +16071,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-18",
       "Artículo 18. Formas de gestión y de financiación de los"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios generales."
     ]
   ],
   "tardar": [
@@ -28545,6 +28557,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-19",
+      "Artículo 19. Tamaños de captura de peces y de crustáceo"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Obligaciones de las personas titulares"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "tacticos": [
@@ -31819,6 +31849,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-43",
       "Artículo 43. Incentivos a la contratación de mujeres."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-85",
+      "Artículo 85. Principios generales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-86",
+      "Artículo 86. Planes y programas específicos para el alu"
     ]
   ],
   "tacha": [
@@ -32621,6 +32663,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-31",
       "Artículo 31. Naturaleza, requisitos específicos y durac"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-16",
+      "Artículo 16. Cambio de régimen en las promociones desti"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title3",
+      "art-22",
+      "Artículo 22. Deducción por inversión en vivienda habitu"
     ]
   ],
   "tasan": [
@@ -33931,6 +33985,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-34",
       "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
     ]
   ],
   "talar": [
@@ -34029,6 +34089,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title14",
       "art-201",
       "Artículo 201. Infracciones en materia de concentración "
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-25",
+      "Artículo 25. Zona de afección."
     ]
   ],
   "tarifados": [
@@ -34293,6 +34359,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-14",
       "Artículo 14. Educación infantil, primaria y secundaria "
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-86",
+      "Artículo 86. Planes y programas específicos para el alu"
     ]
   ],
   "tantum": [
@@ -35253,6 +35325,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para el reconocimiento como mus"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos para el reconocimiento como col"
     ]
   ],
   "tacitos": [
@@ -37085,6 +37169,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-102",
+      "Artículo 102. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-129",
+      "Artículo 129. Responsabilidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "tallas": [
@@ -37207,6 +37315,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-12",
       "Artículo 12. Tramos de pesca sin muerte."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de conservación y gestión."
     ]
   ],
   "tacos": [
@@ -42173,6 +42287,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "taponara": [
@@ -43907,6 +44027,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación"
     ]
   ],
   "tanatologica": [

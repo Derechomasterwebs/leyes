@@ -3109,6 +3109,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-107",
       "Artículo 107. Información pública, informes sectoriales"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad de los planes y programas que h"
     ]
   ],
   "editar": [
@@ -13511,6 +13517,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-9",
       "Artículo 9. Contenido de los Programas de Actuación Edi"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesiones."
     ]
   ],
   "editores": [
@@ -14505,6 +14517,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-9",
       "Artículo 9. Paz, libertad y convivencia."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-26",
+      "Artículo 26. Prestaciones a las comunidades extremeñas."
     ]
   ],
   "editor": [
@@ -19397,6 +19415,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-17",
       "Artículo 17. Modificaciones en la Ley 4/2010, de 16 de "
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios por los que se determinará el car"
     ]
   ],
   "edificatorio": [
@@ -19687,6 +19711,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de los artículos 76 y 77 del "
     ]
   ],
   "editado": [
@@ -20391,6 +20421,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Carácter voluntario de la colegiación."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-16",
+      "Artículo 16. Descripción."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-115",
+      "Artículo 115. Finalidades."
     ]
   ],
   "educadores": [
@@ -20819,6 +20861,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-23",
       "Artículo 23. La participación de las familias en el pro"
+    ],
+    [
+      "BOE-A-2009-3856",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2009-3856",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2009-3856",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2009-3856",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "ede": [
@@ -22829,6 +22895,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones de implantación de los grandes "
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación y categorización de suelos c"
     ]
   ],
   "edificada": [
@@ -23489,6 +23561,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-16",
       "Artículo 16. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "edu": [
@@ -24093,6 +24171,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-17",
+      "Artículo 17. Alternativas a los aprovechamientos urbaní"
     ]
   ],
   "edafologia": [
@@ -25391,6 +25475,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-133",
       "Artículo 133. Cooperación con las corporaciones locales"
+    ],
+    [
+      "BOE-A-2009-3856",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2009-3856",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2009-3856",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2009-3856",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "edic": [
@@ -25484,6 +25592,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
     ],
     [
       "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -25903,6 +26017,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-75",
       "Artículo 75. Servicio de acogimiento familiar."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-18",
+      "Artículo 18. Cooperación en la prestación del servicio "
     ]
   ],
   "edulcorado": [

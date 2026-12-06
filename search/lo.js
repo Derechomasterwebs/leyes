@@ -8565,6 +8565,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-48",
       "Artículo 48. Acceso a servicios de empleo."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesiones."
     ]
   ],
   "logica": [
@@ -12283,6 +12289,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-82",
       "Artículo 82. Infraestructuras para actividades producti"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de aprobación."
     ]
   ],
   "lonjas": [
@@ -12897,6 +12909,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-96",
+      "Artículo 96. Comercialización."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-99",
+      "Artículo 99. Primera venta."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-101",
+      "Artículo 101. Comunicación de datos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-129",
+      "Artículo 129. Responsabilidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "localizados": [
@@ -13439,6 +13481,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Previsión."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-69",
+      "Artículo 69. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-28",
+      "Artículo 28. Zona de pesca controlada."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-35",
+      "Artículo 35. Prohibiciones de pescar por razón del luga"
     ]
   ],
   "localizadas": [
@@ -14031,6 +14091,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lograrse": [
@@ -15671,6 +15737,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 6/2001, de 3 de juli"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "logopedas": [
@@ -17289,6 +17361,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación de las zonas de freza."
     ]
   ],
   "lograre": [
@@ -18027,6 +18117,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Itinerarios."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Principios generales de actuación."
     ]
   ],
   "logros": [
@@ -18431,6 +18527,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-8",
+      "Artículo 8. Limitaciones."
     ]
   ],
   "locomocion": [
@@ -20495,6 +20597,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-63",
       "Artículo 63. Destinatarios de las viviendas de protecci"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de actuación territorial y califi"
     ]
   ],
   "losas": [
@@ -21079,6 +21187,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuotas y tarifas."
     ]
   ],
   "logran": [
@@ -23295,6 +23409,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-96",
+      "Artículo 96. Comercialización."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-98",
+      "Artículo 98. Transporte anterior a la primera venta."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-140",
+      "Artículo 140. Criterios de graduación."
     ]
   ],
   "logrono": [
@@ -24495,6 +24639,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "lorca": [
@@ -25357,6 +25507,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-13",
       "Artículo 13. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de aprobación."
     ]
   ],
   "logias": [
@@ -27699,6 +27855,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-138",
       "Artículo 138. Estándares en suelo urbano no consolidado"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva de terrenos para suelo industrial p"
     ]
   ],
   "lobbys": [

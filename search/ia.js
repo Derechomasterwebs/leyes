@@ -283,6 +283,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2009-11417",
+      "title2",
+      "art-12",
+      "Artículo 12. Control Parlamentario."
     ]
   ],
   "iain": [

@@ -19395,6 +19395,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-117",
       "Artículo 117. Libramientos provisionales."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-111",
+      "Artículo 111. Ejecución de las mejoras."
+    ],
+    [
+      "BOE-A-2009-4370",
+      "title3",
+      "art-6",
+      "Artículo 6. Compensaciones económicas."
     ]
   ],
   "listado": [
@@ -22715,6 +22727,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-54",
       "Artículo 54. Relación con el Espacio Europeo de Investi"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title10",
+      "art-116",
+      "Artículo 116. Colaboración del sector."
     ]
   ],
   "ligados": [
@@ -24063,6 +24081,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-58",
+      "Artículo 58. Decomiso de los materiales utilizados."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-157",
+      "Artículo 157. Destino de los productos y bienes incauta"
     ]
   ],
   "limitada": [
@@ -47971,6 +48001,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de conservación y gestión."
     ]
   ],
   "licitacion": [
@@ -58065,6 +58101,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Concepto de actividad empresarial o profesi"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de los lugares, locales, est"
     ]
   ],
   "libranzas": [
@@ -64565,6 +64607,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-35",
       "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-32",
+      "Artículo 32. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-36",
+      "Artículo 36. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios pedagógicos."
     ]
   ],
   "licitos": [
@@ -67029,6 +67089,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-49-quater",
       "Artículo 49 quater. Adopción de medidas preventivas en "
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las Directrices de Ordenac"
     ]
   ],
   "liquidatorios": [
@@ -68067,6 +68133,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito material."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-55",
+      "Artículo 55. Criterios de graduación de las sanciones."
     ]
   ],
   "libere": [
@@ -70007,6 +70079,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-41",
       "Artículo 41. Acta final de la mediación."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title4",
+      "art-44",
+      "Artículo 44. Financiación de los Servicios Sociales de "
     ]
   ],
   "liquidas": [
@@ -74605,6 +74683,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
     ]
   ],
   "ligas": [
@@ -76177,6 +76261,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Reglas de funcionamiento."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title3",
+      "art-13",
+      "Artículo 13. La persona mediadora."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-13",
+      "Artículo 13. La Secretaría General."
     ]
   ],
   "liquidan": [
@@ -79083,6 +79179,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación del artículo 8 de la Ley de C"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-60",
+      "Artículo 60. Del uso social y educativo en los montes."
     ]
   ],
   "lisboa": [
@@ -79731,6 +79833,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-20",
+      "Artículo 20. Permutas de montes catalogados de utilidad"
     ]
   ],
   "limitativos": [
@@ -81575,6 +81695,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Creación de un Registro de Órganos de Repre"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-157",
+      "Artículo 157. Destino de los productos y bienes incauta"
     ]
   ],
   "limito": [
@@ -85439,6 +85565,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-53",
+      "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "line": [
@@ -85597,6 +85735,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas de apoyo a la consolidación del pr"
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-28",
+      "Artículo 28. Servicios a los miembros de las comunidade"
     ]
   ],
   "liberalizadas": [
@@ -87829,6 +87973,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-48",
       "Artículo 48. Espacios informativos en los medios de com"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
     ]
   ],
   "licenciatario": [
@@ -94263,6 +94413,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-26",
+      "Artículo 26. Autocontrol de las emisiones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-57",
+      "Artículo 57. Potestad sancionadora."
     ]
   ],
   "limpiara": [
@@ -95049,6 +95211,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Creación de un Registro de Órganos de Repre"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-11",
+      "Artículo 11. Áreas de repoblación marina."
     ]
   ],
   "librilla": [
@@ -95315,6 +95483,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-61",
       "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-15",
+      "Artículo 15. Segregación de fincas."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-30",
+      "Artículo 30. Derechos públicos de adquisición preferent"
     ]
   ],
   "lisimetricas": [
@@ -98255,6 +98435,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-14",
+      "Artículo 14. Ejercicio de los derechos de los usuarios "
     ]
   ],
   "lig": [
@@ -98747,6 +98933,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-14",
+      "Artículo 14. Ejercicio de los derechos de los usuarios "
     ]
   ],
   "litigasen": [
@@ -99209,6 +99401,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "liturgico": [

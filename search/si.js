@@ -11961,6 +11961,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Terminales, estaciones, apeaderos de los t"
     ]
   ],
   "sindical": [
@@ -18067,6 +18073,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-20",
+      "Artículo 20. Fines y contenido de los mapas."
     ]
   ],
   "signos": [
@@ -21191,6 +21203,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-50",
       "Artículo 50. Lugares de venta."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de aprobación."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-3",
+      "Artículo 3. Tramitación de la solicitud."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de actuación territorial y califi"
     ]
   ],
   "sitio": [
@@ -23825,6 +23855,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-10",
+      "Artículo 10. Duración del mandato."
     ]
   ],
   "silvestre": [
@@ -45877,6 +45913,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-16",
       "Artículo 16. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title8",
+      "art-16",
+      "Artículo 16. Deber de sigilo."
     ]
   ],
   "similares": [
@@ -48915,6 +48957,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-77",
       "Artículo 77. El Plan de acción anual."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-67",
+      "Artículo 67. Contenido del permiso."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-26",
+      "Artículo 26. Línea límite de edificación."
     ]
   ],
   "singularidad": [
@@ -56421,6 +56475,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Uso energético sostenible de la biomasa for"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-21",
+      "Artículo 21. Actuaciones sobre pastos permanentes."
     ]
   ],
   "sindic": [
@@ -57185,6 +57245,144 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Derecho de sufragio pasivo."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y principios de actuación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title1",
+      "art-5",
+      "Artículo 5. Carta de los derechos de los usuarios de lo"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-9",
+      "Artículo 9. Toma de posesión."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de intereses."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-12",
+      "Artículo 12. Prerrogativas y garantías."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-13",
+      "Artículo 13. Tratamiento protocolario."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-14",
+      "Artículo 14. Causas de cese y suspensión."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimientos de cese y suspensión."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-16",
+      "Artículo 16. Ejercicio del cargo en funciones en caso d"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-17",
+      "Artículo 17. Clases de adjuntos."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-18",
+      "Artículo 18. Adjunto o adjunta general."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-19",
+      "Artículo 19. Adjuntos sectoriales."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-20",
+      "Artículo 20. Adjunto o adjunta para la defensa de los d"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones de elegibilidad y causas de in"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-22",
+      "Artículo 22. Nombramiento."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-24",
+      "Artículo 24. Garantías."
     ]
   ],
   "sindica": [
@@ -57793,6 +57991,174 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y principios de actuación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-9",
+      "Artículo 9. Toma de posesión."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-10",
+      "Artículo 10. Duración del mandato."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de intereses."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-12",
+      "Artículo 12. Prerrogativas y garantías."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-13",
+      "Artículo 13. Tratamiento protocolario."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-14",
+      "Artículo 14. Causas de cese y suspensión."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimientos de cese y suspensión."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-16",
+      "Artículo 16. Ejercicio del cargo en funciones en caso d"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-17",
+      "Artículo 17. Clases de adjuntos."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-18",
+      "Artículo 18. Adjunto o adjunta general."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-19",
+      "Artículo 19. Adjuntos sectoriales."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-20",
+      "Artículo 20. Adjunto o adjunta para la defensa de los d"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-22",
+      "Artículo 22. Nombramiento."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-25",
+      "Artículo 25. Cese."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-56",
+      "Artículo 56. Acceso a dependencias."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-61",
+      "Artículo 61. Falta de colaboración y obstaculización."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-62",
+      "Artículo 62. Incumplimiento de resoluciones."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-64",
+      "Artículo 64. Informe anual."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-65",
+      "Artículo 65. Informes Monográficos."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-66",
+      "Artículo 66. Comparecencias ante el Parlamento."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-76",
+      "Artículo 76. Equipo de Trabajo."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-77",
+      "Artículo 77. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title10",
+      "art-86",
+      "Artículo 86. Estructura organizativa y medios personale"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title10",
+      "art-88",
+      "Artículo 88. Régimen retributivo."
     ]
   ],
   "sindicatura": [
@@ -59635,6 +60001,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Procedimiento de evaluación ambiental estr"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title2",
+      "art-6",
+      "Artículo 6. Planes y programas sometidos a evaluación a"
     ]
   ],
   "siquiera": [
@@ -60749,6 +61121,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-58",
       "Artículo 58. Plazo de resolución de los procedimientos "
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "significativos": [
@@ -72353,6 +72731,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-44",
       "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-13",
+      "Artículo 13. Pastos provenientes de la actividad agríco"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-102",
+      "Artículo 102. Prohibiciones."
     ]
   ],
   "sillas": [
@@ -72607,6 +73009,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-39",
       "Artículo 39. Zonas saturadas."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-17",
+      "Artículo 17. Servicios de taxi."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-37",
+      "Artículo 37. Infracciones muy graves."
     ]
   ],
   "silla": [
@@ -73011,6 +73449,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-22",
       "Artículo 22. Taxis adaptados."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesibilidad universal del sistema de tran"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios generales."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "sintetizar": [
@@ -75943,6 +76417,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-45",
       "Artículo 45. Concepto."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-34",
+      "Artículo 34. Forma de presentación de las quejas y soli"
     ]
   ],
   "singularizados": [
@@ -77907,6 +78387,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-36",
       "Artículo 36. Incentivos al empleo femenino."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-134",
+      "Artículo 134. Infracciones administrativas."
     ]
   ],
   "simplificada": [
@@ -79023,6 +79515,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo de aplicación. La ciudadan"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
     ]
   ],
   "sismicos": [
@@ -85495,6 +85993,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-aprobacion-de-las-directrices-de-ordenacion-d",
       "Artículo único. Aprobación de las Directrices de Ordena"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-15",
+      "Artículo 15. Inicio del procedimiento de decisión previ"
     ]
   ],
   "sips": [
@@ -86191,6 +86695,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-14",
+      "Artículo 14. Pastos permanentes."
     ]
   ],
   "significara": [
@@ -87295,6 +87805,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-34",
       "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-26",
+      "Artículo 26. Línea límite de edificación."
     ]
   ],
   "sincrona": [
@@ -87921,6 +88437,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-60",
       "Artículo 60. Fomento de proyectos de capacitación de la"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "simuladores": [
@@ -92647,6 +93169,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones de los Jefes de Servicios Asisten"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title10",
+      "art-155",
+      "Artículo 155. Planes de actuación."
     ]
   ],
   "simultanee": [
@@ -93621,6 +94155,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-815",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "silicatos": [
@@ -95061,6 +95625,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-30",
       "Artículo 30. Educación Universitaria."
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "sinergicas": [
@@ -98139,6 +98709,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sicti": [
@@ -98587,6 +99163,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-37",
       "Artículo 37. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-31",
+      "Artículo 31. Obras de construcción."
     ]
   ],
   "sintonia": [
@@ -99683,6 +100265,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-91",
       "Artículo 91. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
     ]
   ],
   "sirenas": [
@@ -100057,6 +100645,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-18",
       "Artículo 18. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de actuación."
     ]
   ],
   "sinac": [
@@ -101957,6 +102551,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-68",
       "Artículo 68. Acceso a los montes públicos."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-54",
+      "Artículo 54. Del aprovechamiento de pastos."
     ]
   ],
   "sitex": [
@@ -102741,6 +103341,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-28",
       "Artículo 28. Simplificación y agilización de procedimie"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
     ]
   ],
   "significaron": [
@@ -103111,6 +103717,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "simultaneadas": [
@@ -103203,6 +103815,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-61",
       "Artículo 61. Adquisición mediante la ocupación."
+    ]
+  ],
+  "silenciosos": [
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipos y maquinaria."
     ]
   ]
 };

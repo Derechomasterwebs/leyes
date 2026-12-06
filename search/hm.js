@@ -253,6 +253,18 @@ window.BOE_SEARCH_SHARDS["hm"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de los aragoneses a una política a"
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-10",
+      "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuota tributaria y tipo de gravamen."
     ]
   ],
   "hmpao": [

@@ -3483,6 +3483,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2009-20657",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho de preferencia en la contratación d"
     ]
   ],
   "kilotoneladas": [

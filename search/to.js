@@ -14615,6 +14615,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-23",
       "Artículo 23. Aplicación del derecho internacional."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-69",
+      "Artículo 69. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-70",
+      "Artículo 70. Principios de actuación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-71",
+      "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-72",
+      "Artículo 72. Acceso a información."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-73",
+      "Artículo 73. Entrevistas."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-76",
+      "Artículo 76. Equipo de Trabajo."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-77",
+      "Artículo 77. Consejo Asesor."
     ]
   ],
   "totalitarismos": [
@@ -16683,6 +16725,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-7",
       "Artículo 7. Plazo del mandato."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title5",
+      "art-21",
+      "Artículo 21. Deber de secreto."
     ]
   ],
   "tomadora": [
@@ -22423,6 +22471,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "toxico": [
@@ -24139,6 +24193,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-7",
+      "Artículo 7. De los itinerarios peatonales."
     ]
   ],
   "torneo": [
@@ -25207,6 +25267,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-113",
+      "Artículo 113. Tipificación de infracciones."
     ]
   ],
   "totalizacion": [
@@ -25837,6 +25909,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento de gestión de la ayuda."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Obligaciones de las personas titulares"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "toxicidad": [
@@ -26333,6 +26417,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-41",
       "Artículo 41. Deberes."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "totalizados": [
@@ -28807,6 +28897,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-14",
       "Artículo 14. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-47",
+      "Artículo 47. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-48",
+      "Artículo 48. Faltas graves."
     ]
   ],
   "torre": [
@@ -31333,6 +31441,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-96",
       "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "totalizadas": [
@@ -32783,6 +32903,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de juegos de azar autorizados en "
     ]
   ],
   "torremolinos": [
@@ -36255,6 +36381,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-3",
       "Artículo 3. Índices acústicos."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-13",
+      "Artículo 13. Valores límite de inmisión y emisión."
     ]
   ],
   "tornos": [
@@ -36289,6 +36427,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-2",
       "Artículo 2. Accesos a los edificios."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
     ]
   ],
   "toras": [
@@ -36953,6 +37097,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-146",
       "Artículo 146. Actuaciones de los servicios sociales."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-62",
+      "Artículo 62. Medidas provisionales previas a la apertur"
     ]
   ],
   "tomasen": [
@@ -37603,6 +37753,22 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "tolerablemente": [
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
+    ]
+  ],
+  "tozo": [
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

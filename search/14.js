@@ -122,5 +122,21 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "art-6-6",
       "Artículo 6. Exigencias para cada categoría."
     ]
+  ],
+  "1406322a460": [
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación."
+    ]
+  ],
+  "1406322a469": [
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación."
+    ]
   ]
 };

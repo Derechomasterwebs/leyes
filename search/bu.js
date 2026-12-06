@@ -10789,6 +10789,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title10",
       "art-94",
       "Artículo 94. Registro general de la actividad subacuáti"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-42",
+      "Artículo 42. Explotación de los recursos específicos."
     ]
   ],
   "buscada": [
@@ -12119,6 +12125,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
     ]
   ],
   "buscaran": [
@@ -12319,6 +12331,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-21",
+      "Artículo 21. Concurrencia de declaraciones demaniales."
     ]
   ],
   "burunduky": [
@@ -13081,6 +13099,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la «Universidad Internaci"
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "burlon": [
@@ -14195,6 +14243,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-6",
       "Artículo 6. Elaboración del Plan estratégico de juventu"
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "buzon": [
@@ -15413,6 +15467,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-15",
       "Artículo 15. Recursos humanos."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-42",
+      "Artículo 42. Explotación de los recursos específicos."
     ]
   ],
   "buceadora": [
@@ -15705,6 +15765,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-64",
       "Artículo 64. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de los lugares, locales, est"
     ]
   ],
   "buteno": [
@@ -16019,6 +16085,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "burlada": [
@@ -16033,6 +16105,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "bustarviejo": [

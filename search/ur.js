@@ -12689,6 +12689,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-74",
       "Artículo 74. Requisitos para la creación de entidades l"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-22",
+      "Artículo 22. Principio general."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesiones."
     ]
   ],
   "url": [
@@ -13623,6 +13635,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-28",
       "Artículo 28. Programas de actuación urbanística municip"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación."
     ]
   ],
   "urbanas": [
@@ -17179,6 +17197,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva de terrenos para suelo industrial p"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-8",
+      "Artículo 8. Suelo industrial y Planes Territoriales Esp"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-17",
+      "Artículo 17. Alternativas a los aprovechamientos urbaní"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación del artículo 27 de la Ley 2/2"
     ]
   ],
   "urbanisticamente": [
@@ -17555,6 +17597,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-28",
       "Artículo 28. Los parques científico-tecnológicos."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-9",
+      "Artículo 9. Objetivos de calidad acústica."
     ]
   ],
   "urbanizada": [
@@ -17665,6 +17719,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Municipio Industrial Excelente."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "urbanizar": [
@@ -18093,6 +18153,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-135",
       "Artículo 135. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-26",
+      "Artículo 26. Línea límite de edificación."
     ]
   ],
   "urbanizador": [
@@ -20095,6 +20161,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-8",
       "Artículo 8. Transmisiones de suelos en el sector públic"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-13",
+      "Artículo 13. Ejecución de la urbanización."
     ]
   ],
   "urgel": [

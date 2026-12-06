@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["ld"] = {
       "title1",
       "art-9",
       "Artículo 9. Delimitación del ámbito territorial de los "
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
     ]
   ],
   "ldl": [

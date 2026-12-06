@@ -12585,6 +12585,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Clasificación."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "efectuara": [
@@ -23979,6 +23985,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-21",
+      "Artículo 21. Formas de provisión de las prestaciones de"
     ]
   ],
   "eficazmente": [
@@ -26615,6 +26627,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-44",
+      "Artículo 44. Inspecciones."
     ]
   ],
   "efectuaron": [
@@ -28351,6 +28369,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-84",
       "Artículo 84. Condiciones de los puertos de desembarco."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-15",
+      "Artículo 15. Conectividad del curso."
     ]
   ],
   "efe": [

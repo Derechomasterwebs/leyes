@@ -27875,6 +27875,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-26",
       "Artículo 26. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "habilitantes": [
@@ -32875,6 +32881,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-107",
       "Artículo 107. Escuela de Capacitación Náutico-pesquera "
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-25",
+      "Artículo 25. Validez de licencias de otras comunidades "
     ]
   ],
   "habilita": [
@@ -36361,6 +36379,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Misión y fines."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title9",
+      "art-79",
+      "Artículo 79. Actuaciones inspectoras."
     ]
   ],
   "hallandose": [
@@ -40573,6 +40597,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-74",
       "Artículo 74. Comunicación al Parlamento."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title2",
+      "art-12",
+      "Artículo 12. Cooperación técnica y científica."
     ]
   ],
   "haberle": [
@@ -41731,6 +41761,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-61",
+      "Artículo 61. Falta de colaboración y obstaculización."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-62",
+      "Artículo 62. Incumplimiento de resoluciones."
     ]
   ],
   "habilitado": [
@@ -45915,6 +45957,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-30",
       "Artículo 30. Habitaciones individuales."
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-13",
+      "Artículo 13. Alquiler de habitación de vivienda protegi"
     ]
   ],
   "haciendas": [
@@ -51731,6 +51779,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-86",
       "Artículo 86. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2009-20073",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del Observatorio."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title3",
+      "art-13",
+      "Artículo 13. Banco de datos de evaluación ambiental."
     ]
   ],
   "habersela": [
@@ -53521,6 +53581,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Autorizaciones."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-26",
+      "Artículo 26. Autorizaciones para la organización, explo"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-35",
+      "Artículo 35. Vigencia."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-37",
+      "Artículo 37. Extinción de las licencias y autorizacione"
     ]
   ],
   "habida": [
@@ -55127,6 +55205,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-34",
       "Artículo 34. Medios de caza."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-64",
+      "Artículo 64. Informe anual."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title8",
+      "art-62",
+      "Artículo 62. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-95",
+      "Artículo 95. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-4632",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes de financiación."
     ]
   ],
   "hayanse": [
@@ -55443,6 +55545,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-43",
       "Artículo 43. Conceptos."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-29",
+      "Artículo 29. Comprobaciones acústicas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-30",
+      "Artículo 30. Actividades y proyectos sujetos a autoriza"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-32",
+      "Artículo 32. Infraestructuras."
     ]
   ],
   "harinas": [
@@ -56203,6 +56323,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-50",
       "Artículo 50. Prestación por profesionales y empresas tu"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-17",
+      "Artículo 17. Censos por modalidades."
     ]
   ],
   "habiendolos": [
@@ -59435,6 +59561,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-52",
       "Artículo 52. Voto por correo."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-16",
+      "Artículo 16. Personal funcionario."
     ]
   ],
   "habitan": [
@@ -59845,6 +59977,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Catálogo Canario de Especies Protegidas y B"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones y concesiones sobre el domin"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-12",
+      "Artículo 12. Alteración del volumen o el caudal de masa"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-24",
+      "Artículo 24. Clasificación de las aguas continentales e"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-26",
+      "Artículo 26. Refugio de pesca."
     ]
   ],
   "habilitando": [
@@ -60219,6 +60381,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Acceso a los servicios públicos."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title9",
+      "art-71",
+      "Artículo 71. Principios de la financiación."
     ]
   ],
   "habilitaran": [
@@ -64755,6 +64923,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación ambiental de las modificaciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-15",
+      "Artículo 15. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "hablantes": [
@@ -65679,6 +65853,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-147",
       "Artículo 147. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-37",
+      "Artículo 37. Extinción de las licencias y autorizacione"
     ]
   ],
   "habilito": [
@@ -65815,6 +65995,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-34",
       "Artículo 34. Causas de abstención."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-37",
+      "Artículo 37. Extinción de las licencias y autorizacione"
     ]
   ],
   "habia": [
@@ -66375,6 +66561,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-53",
       "Artículo 53. Regla de mantenimiento de los bienes o der"
+    ],
+    [
+      "BOE-A-2009-20654",
+      "title1",
+      "art-2",
+      "Artículo 2. Optimización de los recursos públicos en lo"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-5",
+      "Artículo 5. Provisión de vacantes en el Consejo."
     ]
   ],
   "habitacional": [
@@ -68273,6 +68471,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-63",
       "Artículo 63. Materias."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas prioritarias de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-32",
+      "Artículo 32. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-36",
+      "Artículo 36. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title7",
+      "art-126",
+      "Artículo 126. Bibliotecas escolares en los centros públ"
     ]
   ],
   "hacerle": [
@@ -68413,6 +68641,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-26",
       "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hallazgo": [
@@ -69345,6 +69579,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-47",
+      "Artículo 47. Zonas de protección acústica especial (ZPA"
     ]
   ],
   "hallaba": [
@@ -71471,6 +71717,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de la competencia urbanística."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-24",
+      "Artículo 24. Clasificación de las aguas continentales e"
     ]
   ],
   "habersele": [
@@ -73941,6 +74193,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title4",
+      "art-20",
+      "Artículo 20. El juego y la apuesta en los Centros de Oc"
     ]
   ],
   "haciendolas": [
@@ -74647,6 +74905,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Gestión de la accesibilidad universal y des"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "hangares": [
@@ -75462,6 +75726,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
   "hayedos": [
     [
       "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."

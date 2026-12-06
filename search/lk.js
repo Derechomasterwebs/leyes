@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["lk"] = {
       "title4",
       "art-25",
       "Artículo 25. Cumplimiento de los valores límite de inmi"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
     ]
   ],
   "lkm": [

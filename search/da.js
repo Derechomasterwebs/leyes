@@ -11735,6 +11735,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-78",
       "Artículo 78. Servicio de adopción."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-64",
+      "Artículo 64. Procedimiento y resolución."
     ]
   ],
   "dada": [
@@ -16227,6 +16233,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. La acción de cazar."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de las Entidades Locales de Na"
     ]
   ],
   "dacion": [
@@ -17171,6 +17183,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-156",
+      "Artículo 156. Medidas cautelares."
     ]
   ],
   "danar": [
@@ -17881,6 +17899,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones de los espectadores"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "danando": [
@@ -20337,6 +20373,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-14",
       "Artículo 14. Daños en vehículos."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-124",
+      "Artículo 124. Obligación de restauración del monte daña"
     ]
   ],
   "damasquinados": [
@@ -20599,6 +20641,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-43",
       "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-38",
+      "Artículo 38. Instrumentos de ordenación forestal."
     ]
   ],
   "dades": [
@@ -23615,6 +23663,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-17",
+      "Artículo 17. Reconocimiento, a efectos de puntuación en"
     ]
   ],
   "danarlo": [

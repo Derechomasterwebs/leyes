@@ -4223,6 +4223,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Colectivos de especial protección en el acc"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-4",
+      "Artículo 4. Pérdida de la condición de miembro del Cons"
     ]
   ],
   "piden": [
@@ -4321,6 +4327,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-36",
       "Artículo 36. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-13",
+      "Artículo 13. Fijación de la cuantía de la financiación "
     ]
   ],
   "piscicolas": [
@@ -5061,6 +5073,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-71",
       "Artículo 71. Guías de Pesca."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición."
     ]
   ],
   "pisos": [
@@ -6857,6 +6887,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-13",
       "Artículo 13. La presidencia."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de perro de asisten"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-4",
+      "Artículo 4. Pérdida de la condición de miembro del Cons"
     ]
   ],
   "pignoracion": [
@@ -10543,6 +10585,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-61",
       "Artículo 61. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "piedra": [
@@ -10737,6 +10797,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "piezometros": [
@@ -11871,6 +11937,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de los lugares, locales, est"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-15",
+      "Artículo 15. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "pivat": [
@@ -17943,6 +18021,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades turísticas complementarias y c"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-60",
+      "Artículo 60. Del uso social y educativo en los montes."
     ]
   ],
   "pignorado": [
@@ -22217,6 +22301,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-14",
+      "Artículo 14. Ejercicio de los derechos de los usuarios "
     ]
   ],
   "piezometrica": [
@@ -23721,6 +23811,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-16",
       "Artículo 16. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-4",
+      "Artículo 4. Pérdida de la condición de miembro del Cons"
     ]
   ],
   "piadosas": [
@@ -25560,6 +25656,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
     ],
     [
       "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -27641,6 +27743,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "piscivoras": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-21",
+      "Artículo 21. Control de especies."
     ]
   ]
 };

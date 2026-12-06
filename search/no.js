@@ -14975,6 +14975,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-37",
       "Artículo 37. Consejería competente en materia de protec"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones de los espectadores"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-25",
+      "Artículo 25. Personal e instalaciones de vigilancia."
     ]
   ],
   "notificado": [
@@ -19661,6 +19673,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14",
       "Artículo 14. Valoración de la situación de dependencia."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-131",
+      "Artículo 131. Vinculación con el orden jurisdiccional p"
     ]
   ],
   "notificacion": [
@@ -25927,6 +25945,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-48",
       "Artículo 48. Tratamiento de la información sobre maltra"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-12",
+      "Artículo 12. Terminales, estaciones, apeaderos de los t"
     ]
   ],
   "notaria": [
@@ -26445,6 +26469,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-76",
       "Artículo 76. Obligación de aportación al capital social"
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-2",
+      "Artículo 2. Recurso gubernativo."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento."
     ]
   ],
   "notificar": [
@@ -30921,6 +30957,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-41",
       "Artículo 41. Clasificación."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-12",
+      "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "normalmente": [
@@ -48481,6 +48535,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-120",
       "Artículo 120. Principios de equidad."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
     ]
   ],
   "nominados": [
@@ -52331,6 +52391,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title2",
+      "art-16",
+      "Artículo 16. Educación para el desarrollo y sensibiliza"
     ]
   ],
   "noches": [
@@ -55627,6 +55693,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Compensaciones económicas. Financiación."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title4",
+      "art-44",
+      "Artículo 44. Financiación de los Servicios Sociales de "
     ]
   ],
   "notoria": [
@@ -56939,6 +57011,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-41",
       "Artículo 41. Composición."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-5",
+      "Artículo 5. El presidente o presidenta."
     ]
   ],
   "nombradas": [
@@ -60109,6 +60187,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Organización y principios del procedimiento"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-100",
+      "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-55",
+      "Artículo 55. Extinción de la concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-64",
+      "Artículo 64. Extinción de la concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-71",
+      "Artículo 71. Extinción del permiso de actividad."
     ]
   ],
   "normalizadoras": [
@@ -60409,6 +60511,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-17",
       "Artículo 17. Gobierno."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title10",
+      "art-86",
+      "Artículo 86. Estructura organizativa y medios personale"
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title2",
+      "art-11",
+      "Artículo 11. El director o directora general."
     ]
   ],
   "nominas": [
@@ -61325,6 +61445,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title7",
+      "art-8-2",
+      "Artículo 8. Funcionamiento del Consejo General."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las partes en conflicto."
     ]
   ],
   "nomenclator": [
@@ -64077,6 +64209,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-61",
       "Artículo 61. Acuerdos de valoración previa vinculante."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-8",
+      "Artículo 8. Suspensión de la condición de perro de asis"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de planes y programas someti"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-16",
+      "Artículo 16. Adopción de la decisión previa de evaluaci"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-25",
+      "Artículo 25. Acuerdo del órgano ambiental sobre la memo"
     ]
   ],
   "notificante": [
@@ -65877,6 +66033,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-97",
       "Artículo 97. Tasación."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-46",
+      "Artículo 46. De las prescripciones técnico-facultativas"
     ]
   ],
   "nomina": [
@@ -68207,6 +68369,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nociva": [
@@ -68871,6 +69039,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-47",
       "Artículo 47. Acciones y medidas de prevención."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva de terrenos para suelo industrial p"
     ]
   ],
   "novedad": [
@@ -69605,6 +69779,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-95",
       "Artículo 95. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones de los servicios sociales especi"
     ]
   ],
   "notificarselo": [
@@ -70961,6 +71141,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-69",
       "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-30",
+      "Artículo 30. Actividades y proyectos sujetos a autoriza"
     ]
   ],
   "notificarselos": [
@@ -72297,6 +72483,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-60",
       "Artículo 60. La ordenación del sistema agrario en la Mo"
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-15",
+      "Artículo 15. Financiación."
     ]
   ],
   "notificadores": [
@@ -74505,6 +74697,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "noves": [

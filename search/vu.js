@@ -2255,6 +2255,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-74",
       "Artículo 74. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-33",
+      "Artículo 33. Objeto de las quejas y solicitudes."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones constitutivas de delito o fal"
     ]
   ],
   "vuelva": [
@@ -2713,6 +2725,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-47",
+      "Artículo 47. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-48",
+      "Artículo 48. Faltas graves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-62",
+      "Artículo 62. Medidas provisionales previas a la apertur"
     ]
   ],
   "vulnera": [
@@ -2865,6 +2895,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-35",
       "Artículo 35. Excepciones al derecho a la confidencialid"
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantías."
     ]
   ],
   "vulneracion": [
@@ -8919,6 +8955,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-57",
+      "Artículo 57. Prescripción y caducidad."
     ]
   ],
   "vulnerada": [
@@ -9719,6 +9761,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-65",
       "Artículo 65. Imagen de las mujeres y de los hombres."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-52",
+      "Artículo 52. Definición."
     ]
   ],
   "vuelvan": [
@@ -11135,6 +11183,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-105",
       "Artículo 105. Actas de inspección y de infracción."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-41",
+      "Artículo 41. Actuaciones de oficio."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-46",
+      "Artículo 46. Forma y contenido de las resoluciones."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-24",
+      "Artículo 24. Forma y contenido de las solicitudes de di"
     ]
   ],
   "vulnerabilidades": [
@@ -11931,6 +11997,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-136",
       "Artículo 136. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "vuelto": [
@@ -12633,6 +12711,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
     [
       "BOE-A-2015-2339",
       "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title2",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
     ]

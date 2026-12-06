@@ -5513,6 +5513,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-41",
       "Artículo 41. Garantías de la Generalidad."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title5",
+      "art-23",
+      "Artículo 23. Los agentes de la cooperación canaria."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title5",
+      "art-24",
+      "Artículo 24. Registro de Organizaciones no Gubernamenta"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title6",
+      "art-26",
+      "Artículo 26. Las organizaciones no gubernamentales para"
     ]
   ],
   "ona2": [
@@ -5529,6 +5547,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-64-ter",
       "Artículo 64 ter. Especies catalogadas como exóticas inv"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-29",
+      "Artículo 29. Pesca controlada intensiva y escenarios de"
     ]
   ],
   "only": [
@@ -6349,6 +6379,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ]
+  ],
+  "oncorinchus": [
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de introducciones, repoblacion"
     ]
   ]
 };

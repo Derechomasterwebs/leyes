@@ -7759,6 +7759,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones administrativas."
     ]
   ],
   "irrelevante": [
@@ -10785,6 +10791,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "irrogase": [
@@ -12347,6 +12359,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-19",
       "Artículo 19. Racionalización de entes públicos y otros "
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de introducciones, repoblacion"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-29",
+      "Artículo 29. Pesca controlada intensiva y escenarios de"
     ]
   ],
   "irlanda": [
@@ -12587,6 +12617,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica del Instituto de Invest"
     ]
   ],
   "irradiation": [
@@ -12851,6 +12887,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "irixo": [
@@ -13285,6 +13327,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-147",
       "Artículo 147. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-55",
+      "Artículo 55. Criterios de graduación de las sanciones."
     ]
   ],
   "irradiaran": [

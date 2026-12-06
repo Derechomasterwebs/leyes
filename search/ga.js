@@ -6507,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-88",
       "Artículo 88. Autorizaciones provisionales de suministro"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "garantizan": [
@@ -30619,6 +30625,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "gaseosas": [
@@ -34039,6 +34051,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-105",
+      "Artículo 105. Promoción."
     ]
   ],
   "gallegas": [
@@ -37223,6 +37247,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title9",
+      "art-113",
+      "Artículo 113. Actividades."
     ]
   ],
   "ganados": [
@@ -41833,6 +41863,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Inmersión, traslado y suelta de especie"
     ]
   ],
   "garantizandoles": [
@@ -41919,6 +41955,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-159",
       "Artículo 159. Modificación del artículo 8 de la Ley 12/"
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios del Sistema Público Riojano de S"
     ]
   ],
   "gastar": [
@@ -48621,6 +48663,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
     ]
   ],
   "galegas": [
@@ -48675,6 +48723,40 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-20",
       "Artículo 20. Derechos de las mujeres víctimas de violen"
+    ]
+  ],
+  "galar": [
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
+    ]
+  ],
+  "garagueta": [
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ]
 };

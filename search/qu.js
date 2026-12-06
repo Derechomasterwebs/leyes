@@ -9121,6 +9121,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-24",
       "Artículo 24. Documentación del Plan director urbanístic"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido mínimo de los proyectos."
     ]
   ],
   "quality": [
@@ -10243,6 +10255,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-53",
       "Artículo 53. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-30",
+      "Artículo 30. Señalización."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-6",
+      "Artículo 6. Hecho imponible."
     ]
   ],
   "quorum": [
@@ -14899,6 +14923,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-42",
       "Artículo 42. Servicio turístico de restauración."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title2",
+      "art-8",
+      "Artículo 8. Materias y competencias."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones en materia de Medio Ambiente."
     ]
   ],
   "quintas": [
@@ -15513,6 +15549,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-10",
       "Artículo 10. Cese."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-14",
+      "Artículo 14. Causas de cese y suspensión."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del Consejo y designación de lo"
     ]
   ],
   "queja": [
@@ -17711,6 +17765,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones y convenios."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan General Estratégico de Ciencia y Tecno"
     ]
   ],
   "quintos": [
@@ -32011,6 +32071,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-15",
+      "Artículo 15. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "qualifications": [
@@ -32269,6 +32335,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "quieren": [
@@ -32673,6 +32745,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "quemador": [
@@ -37023,6 +37101,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-9",
       "Artículo 9. Ejercicio y disposición de acciones."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title7",
+      "art-7-2",
+      "Artículo 7. Funciones del Consejo General."
     ]
   ],
   "quem": [
@@ -37081,6 +37165,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2009-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "quote": [

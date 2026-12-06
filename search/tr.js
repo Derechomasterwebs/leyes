@@ -18409,6 +18409,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-29",
       "Artículo 29. Documentación de control."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-98",
+      "Artículo 98. Transporte anterior a la primera venta."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-140",
+      "Artículo 140. Criterios de graduación."
     ]
   ],
   "transmita": [
@@ -47565,6 +47577,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-18",
+      "Artículo 18. Gestión de los centros traspasados."
     ]
   ],
   "tratamiento": [
@@ -51327,6 +51345,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title13",
       "art-79",
       "Artículo 79. Servicios accesorios incluidos en el régim"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-104-ter",
+      "Artículo 104 ter. Tipos de establecimientos."
     ]
   ],
   "troceados": [
@@ -56421,6 +56445,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-58",
       "Artículo 58. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-19",
+      "Artículo 19. Subrogación en las competencias de planeam"
     ]
   ],
   "transcurridos": [
@@ -74217,6 +74247,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesibilidad universal del sistema de tran"
     ]
   ],
   "tradicion": [
@@ -84963,6 +84999,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "trabajarse": [
@@ -86115,6 +86157,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-41",
       "Artículo 41. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2009-20659",
+      "title2",
+      "art-11",
+      "Artículo 11. Coordinación de servicios urbanos e interu"
     ]
   ],
   "transcripcion": [
@@ -96175,6 +96223,66 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Confidencialidad de otros datos especialmen"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-69",
+      "Artículo 69. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-70",
+      "Artículo 70. Principios de actuación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-71",
+      "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-72",
+      "Artículo 72. Acceso a información."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-73",
+      "Artículo 73. Entrevistas."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-76",
+      "Artículo 76. Equipo de Trabajo."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title8",
+      "art-77",
+      "Artículo 77. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
     ]
   ],
   "transborden": [
@@ -96929,6 +97037,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-43",
       "Artículo 43. Efectos de los acuerdos adoptados durante "
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "tratados": [
@@ -98181,6 +98295,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/1991, de 4 de ene"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-104-bis",
+      "Artículo 104 bis. Las empresas de transformación."
     ]
   ],
   "transfiera": [
@@ -101051,6 +101171,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Transferencias de derechos de replantación."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title3",
+      "art-19",
+      "Artículo 19. Registros de establecimientos abiertos al "
     ]
   ],
   "transitorias": [
@@ -109457,6 +109583,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-33",
       "Artículo 33. Hacienda del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-14",
+      "Artículo 14. Traspaso de medios."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-15",
+      "Artículo 15. Valoración de los servicios traspasados."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-18",
+      "Artículo 18. Gestión de los centros traspasados."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-19",
+      "Artículo 19. Entrega de bienes y documentación, y subro"
     ]
   ],
   "tramitarse": [
@@ -115737,6 +115887,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-64",
       "Artículo 64. Medidas de promoción turística."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title3",
+      "art-11",
+      "Artículo 11. Promotor."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title3",
+      "art-12",
+      "Artículo 12. Órgano ambiental."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-22",
+      "Artículo 22. Planes y programas con incidencia exterior"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-24",
+      "Artículo 24. Elaboración de la memoria ambiental."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad de los planes y programas que h"
     ]
   ],
   "transposicion": [
@@ -124171,6 +124351,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-43",
       "Artículo 43. Retribuciones en la situación de segunda a"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title3",
+      "art-18",
+      "Artículo 18. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del plazo de reinversión en los"
     ]
   ],
   "trasmitida": [
@@ -124745,6 +124937,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-49",
       "Artículo 49. Tramitación de las solicitudes."
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title3",
+      "art-14",
+      "Artículo 14. Expediente único."
     ]
   ],
   "trazado": [
@@ -127917,6 +128115,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-76",
       "Artículo 76. Transmisión de las autorizaciones de const"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-36",
+      "Artículo 36. Transmisión."
     ]
   ],
   "tributacion": [
@@ -129607,6 +129817,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-20",
       "Artículo 20. Etiquetado."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-98",
+      "Artículo 98. Transporte anterior a la primera venta."
     ]
   ],
   "transformados": [
@@ -131627,6 +131843,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-35",
       "Artículo 35. Retirada de alimentos y deberes de comunic"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
     ]
   ],
   "transeuntes": [
@@ -131905,6 +132127,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Titulares del derecho a la asistencia sani"
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "traductores": [
@@ -143483,6 +143711,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación ambiental de las modificaciones."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-60",
+      "Artículo 60. Comunicación al Síndic de Greuges de las i"
     ]
   ],
   "transitos": [
@@ -144679,6 +144913,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-24",
+      "Artículo 24. Adaptación de los itinerarios peatonales."
     ]
   ],
   "tramitador": [
@@ -146441,6 +146681,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-53",
       "Artículo 53. Inscripción registral."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title8",
+      "art-65",
+      "Artículo 65. Inscripción registral."
     ]
   ],
   "trabajada": [
@@ -147063,6 +147309,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Zonificación de los suelos inicialmente exc"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Tramitación de los dictámenes relativo"
     ]
   ],
   "tramitarla": [
@@ -148173,6 +148425,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-65",
       "Artículo 65. Formas de transmisión de las viviendas de "
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "transcribirse": [
@@ -149187,6 +149445,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Grandes instalaciones de ocio."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuotas y tarifas."
     ]
   ],
   "trienios": [
@@ -159805,6 +160069,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-19",
       "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-15",
+      "Artículo 15. Valoración de los servicios traspasados."
     ]
   ],
   "transcurrieran": [
@@ -159975,6 +160245,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Concepto y contenidos."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen de funcionamiento y financiero."
     ]
   ],
   "transpuesto": [
@@ -160721,6 +160997,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-38",
       "Artículo 38. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-36",
+      "Artículo 36. Transmisión."
     ]
   ],
   "traiga": [
@@ -161215,6 +161497,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de acción voluntaria."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-65",
+      "Artículo 65. Uso privativo. Régimen de la concesión dem"
     ]
   ],
   "tributara": [
@@ -162087,6 +162375,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-4",
+      "Artículo 4. Resolución sobre la solicitud."
     ]
   ],
   "trabajaran": [
@@ -162401,6 +162695,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-32",
+      "Artículo 32. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-138",
+      "Artículo 138. Equipos docentes."
     ]
   ],
   "transformandose": [
@@ -165239,6 +165545,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. Aportaciones documentales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-142",
+      "Artículo 142. Régimen jurídico."
     ]
   ],
   "trb": [
@@ -166007,6 +166319,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-130",
       "Artículo 130. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "trashumante": [
@@ -167169,6 +167487,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-39",
       "Artículo 39. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-15",
+      "Artículo 15. Nuevas carreteras y variantes."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-33",
+      "Artículo 33. Definiciones."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-34",
+      "Artículo 34. Delimitación de travesías."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-35",
+      "Artículo 35. Proyectos de travesías."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-37",
+      "Artículo 37. Conservación."
     ]
   ],
   "tranquilo": [
@@ -167577,6 +167925,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-9",
+      "Artículo 9. Objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-45",
+      "Artículo 45. Fines y contenido de los planes."
     ]
   ],
   "tributa": [
@@ -169671,6 +170043,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-25",
       "Artículo 25. Socio colaborador."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-115",
+      "Artículo 115. Régimen de prescripción de las infraccion"
     ]
   ],
   "trabajase": [
@@ -169753,6 +170131,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-19",
       "Artículo 19. Actuaciones administrativas de protección."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de actuación territorial y califi"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-17",
+      "Artículo 17. Inicio del procedimiento de evaluación amb"
     ]
   ],
   "transcurriera": [
@@ -170153,6 +170543,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios del Sistema Público Riojano de S"
     ]
   ],
   "trabado": [
@@ -171853,6 +172249,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-28",
       "Artículo 28. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title2",
+      "art-16",
+      "Artículo 16. Educación para el desarrollo y sensibiliza"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de actuación territorial y califi"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-97",
+      "Artículo 97. Objetivos."
     ]
   ],
   "transpone": [
@@ -173671,6 +174085,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-70",
       "Artículo 70. Ferrocarriles en desuso (O)."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tranvia": [
@@ -173829,6 +174255,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2009-809",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de Carreteras."
     ]
   ],
   "transportan": [
@@ -174599,6 +175031,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de la ley."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-9",
+      "Artículo 9. Objetivos de calidad acústica."
     ]
   ],
   "traduzca": [
@@ -175551,6 +175995,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Aplicación del régimen de Concejo abierto."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-20",
+      "Artículo 20. Vías pecuarias."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-30",
+      "Artículo 30. Contenido y condiciones técnicas."
     ]
   ],
   "transmitirlas": [
@@ -183809,6 +184271,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-238",
       "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de conservación y gestión."
     ]
   ],
   "transitados": [
@@ -185765,6 +186233,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
     ]
   ],
   "transhumacion": [
@@ -186429,6 +186903,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-26",
       "Artículo 26. Constitución."
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del plazo de reinversión en los"
     ]
   ],
   "transmisoras": [
@@ -187381,6 +187861,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-55",
       "Artículo 55. Órganos y procedimiento."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales de la transferencia."
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title2",
+      "art-8",
+      "Artículo 8. Materias y competencias."
     ]
   ],
   "transformara": [
@@ -189063,6 +189555,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title4",
+      "art-30",
+      "Artículo 30. Reserva y protección de datos."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-38",
+      "Artículo 38. Concurrencia de licencias y autorizaciones"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuotas y tarifas."
     ]
   ],
   "traducen": [
@@ -189553,6 +190063,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-195",
       "Artículo 195. Concepto y características."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
     ]
   ],
   "triplo": [
@@ -191247,6 +191763,42 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Adición de una disposición adicional sexta "
+    ],
+    [
+      "BOE-A-2009-809",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-27",
+      "Artículo 27. Publicidad en las carreteras."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-34",
+      "Artículo 34. Delimitación de travesías."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-35",
+      "Artículo 35. Proyectos de travesías."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title4",
+      "art-36",
+      "Artículo 36. Autorizaciones."
     ]
   ],
   "tractor": [
@@ -191635,6 +192187,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Especies de interés preferente."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "trucha": [
@@ -191727,6 +192285,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de introducciones, repoblacion"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-29",
+      "Artículo 29. Pesca controlada intensiva y escenarios de"
     ]
   ],
   "traviesas": [
@@ -193443,6 +194025,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-129",
+      "Artículo 129. Responsabilidad."
     ]
   ],
   "trashumantes": [
@@ -196083,6 +196671,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación espacial."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
     ]
   ],
   "traseras": [
@@ -198907,6 +199501,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-34",
+      "Artículo 34. Forma de presentación de las quejas y soli"
     ]
   ],
   "trasmitiran": [
@@ -201843,6 +202443,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title44",
       "art-20-8",
       "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
     ]
   ],
   "transportarian": [
@@ -202551,6 +203157,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-37",
       "Artículo 37. Escisión de las entidades de previsión soc"
+    ],
+    [
+      "BOE-A-2009-11189",
+      "title3",
+      "art-19",
+      "Artículo 19. Entrega de bienes y documentación, y subro"
     ]
   ],
   "translucidas": [
@@ -203781,6 +204393,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
     ]
   ],
   "tranviarios": [
@@ -203825,6 +204443,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de prestación del servicio."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
     ]
   ],
   "tranviarias": [
@@ -203857,6 +204481,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-166",
       "Artículo 166. Licencias para obras de conservación y ma"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "transfobicos": [
@@ -205019,6 +205655,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "trasmitente": [
@@ -205923,6 +206571,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-53",
       "Artículo 53. Repoblaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de introducciones, repoblacion"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "translocaciones": [
@@ -205937,6 +206603,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-61",
       "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-22",
+      "Artículo 22. Autorización de repoblaciones, reintroducc"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de introducciones, repoblacion"
     ]
   ],
   "trucheras": [
@@ -207805,6 +208483,22 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias generales."
+    ]
+  ],
+  "trepidacion": [
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-35",
+      "Artículo 35. Actividades de carga, descarga y reparto."
+    ]
+  ],
+  "tranzon": [
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. Aprovechamientos resineros."
     ]
   ]
 };

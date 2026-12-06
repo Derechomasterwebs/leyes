@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["ff"] = {
       "art-6",
       "Artículo 6. Fórmula de reparto del Fondo de Financiació"
     ]
+  ],
+  "ffes": [
+    [
+      "BOE-A-2009-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Agentes."
+    ]
   ]
 };

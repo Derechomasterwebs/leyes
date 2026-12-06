@@ -3159,6 +3159,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title4",
+      "art-30",
+      "Artículo 30. Reserva y protección de datos."
     ]
   ],
   "omitido": [
@@ -5845,6 +5851,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-76",
       "Artículo 76. Cooperación con otros organismos y entidad"
+    ]
+  ],
+  "ombudspersons": [
+    [
+      "BOE-A-2010-735",
+      "title9",
+      "art-83",
+      "Artículo 83. Participación en organizaciones internacio"
     ]
   ]
 };

@@ -7597,6 +7597,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-128",
       "Artículo 128. Responsabilidades."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsables del perro de asistencia."
     ]
   ],
   "tutora": [
@@ -8253,6 +8265,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-122",
       "Artículo 122. Detección y planificación de la respuesta"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title5",
+      "art-49",
+      "Artículo 49. Entidades tutoras de la pesca y entidades "
     ]
   ],
   "tutor": [
@@ -19335,6 +19353,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
     ]
   ],
   "turisticas": [
@@ -21367,6 +21391,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-95",
       "Artículo 95. Programas de estancias temporales."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-3",
+      "Artículo 3. Legitimación."
     ]
   ],
   "tuteladas": [
@@ -25817,6 +25853,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-14",
+      "Artículo 14. Rejas y sistemas de protección de canales "
     ]
   ],
   "tutorial": [
@@ -26305,6 +26347,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Planes de evaluación de la función docente."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-95",
+      "Artículo 95. Niveles de actuación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title4",
+      "art-96",
+      "Artículo 96. La acción tutorial."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-120",
+      "Artículo 120. Medidas para el profesorado de centros pú"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-132",
+      "Artículo 132. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title8",
+      "art-133",
+      "Artículo 133. Proyecto curricular."
     ]
   ],
   "tutoras": [
@@ -29347,6 +29419,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "turbar": [
@@ -30919,6 +30997,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-27",
+      "Artículo 27. Definición."
     ]
   ],
   "tubuladura": [
@@ -31564,6 +31648,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
   "turegano": [
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "tubilla": [
+    [
+      "BOE-A-2009-814",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."

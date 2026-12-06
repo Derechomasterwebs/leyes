@@ -26571,6 +26571,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-49",
       "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title3",
+      "art-5",
+      "Artículo 5. Recursos económicos."
     ]
   ],
   "publicado": [
@@ -42899,6 +42905,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-23",
+      "Artículo 23. Zona de dominio público."
     ]
   ],
   "publicitarios": [
@@ -49435,6 +49447,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-14",
       "Artículo 14. Personalidad jurídica y capacidad de obrar"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title3",
+      "art-16",
+      "Artículo 16. Materias objeto de dictamen."
     ]
   ],
   "pudo": [
@@ -50757,6 +50775,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-12",
       "Artículo 12. Concepto de superficie útil para la exposi"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
     ]
   ],
   "publicitadas": [
@@ -52451,6 +52475,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-24",
       "Artículo 24. Memoria anual."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-53",
+      "Artículo 53. Publicidad de la conducta infractora."
     ]
   ],
   "publicandolas": [
@@ -53569,6 +53599,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-22",
       "Artículo 22. Garantías en la asistencia de los enfermos"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "puntuaciones": [
@@ -58025,6 +58061,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
     ]
   ],
   "putos": [
@@ -59785,6 +59827,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "pueblen": [
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-12",
+      "Artículo 12. Catálogo de Montes de Utilidad Pública."
     ]
   ]
 };

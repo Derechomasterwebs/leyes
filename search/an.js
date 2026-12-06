@@ -4819,6 +4819,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-295",
       "Artículo 295. Medidas de vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
     ]
   ],
   "anualmente": [
@@ -14671,6 +14677,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-22",
       "Artículo 22. Saldos de dudoso cobro o impagados."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento."
     ]
   ],
   "anulacion": [
@@ -23269,6 +23281,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-139",
       "Artículo 139. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "anomalias": [
@@ -28077,6 +28095,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Autorizaciones."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title3",
+      "art-14",
+      "Artículo 14. Publicidad de las actuaciones."
     ]
   ],
   "anulados": [
@@ -36947,6 +36971,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-29",
       "Artículo 29. Documentación aneja a la solicitud."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-3",
+      "Artículo 3. Tramitación de la solicitud."
     ]
   ],
   "analogica": [
@@ -37653,6 +37683,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-100",
       "Artículo 100. Deberes de comunicación."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title4",
+      "art-29",
+      "Artículo 29. Clasificación de las zonas de explotación "
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-55",
+      "Artículo 55. Extinción de la concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-64",
+      "Artículo 64. Extinción de la concesión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title5",
+      "art-71",
+      "Artículo 71. Extinción del permiso de actividad."
     ]
   ],
   "anualidades": [
@@ -39723,6 +39777,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-14",
+      "Artículo 14. Tipos de procedimientos."
     ]
   ],
   "analogas": [
@@ -43525,6 +43585,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "anuncien": [
@@ -52649,6 +52727,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-121",
       "Artículo 121. Clasificación y régimen jurídico aplicabl"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-41",
+      "Artículo 41. Licencia municipal para los espectáculos d"
     ]
   ],
   "anticipo": [
@@ -54839,6 +54923,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos de la aprobación."
     ]
   ],
   "anotaciones": [
@@ -57657,6 +57747,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-33",
       "Artículo 33. Revisión de oficio y declaración de lesivi"
+    ],
+    [
+      "BOE-A-2010-739",
+      "title11",
+      "art-27",
+      "Artículo 27. Revisión de oficio."
     ]
   ],
   "anormalmente": [
@@ -58633,6 +58729,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-26",
+      "Artículo 26. Deslinde y amojonamiento."
     ]
   ],
   "anadido": [
@@ -60199,6 +60301,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-12",
       "Artículo 12. Ejecución de las obras de construcción de "
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title3",
+      "art-20",
+      "Artículo 20. Cantidades depositadas en cuentas vivienda"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title3",
+      "art-21",
+      "Artículo 21. Ampliación del plazo de cuenta vivienda."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las Directrices de Ordenac"
     ]
   ],
   "anormales": [
@@ -60669,6 +60789,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-15",
+      "Artículo 15. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "anadirse": [
@@ -61779,6 +61905,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-41",
       "Artículo 41. Prohibiciones y limitaciones."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-4",
+      "Artículo 4. Impugnación de las resoluciones de la Direc"
     ]
   ],
   "anunciado": [
@@ -62303,6 +62435,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. El precio de los productos y servicios."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los organizadore"
     ]
   ],
   "antecedente": [
@@ -63345,6 +63483,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-30",
       "Artículo 30. Otros accesos."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-24",
+      "Artículo 24. Reglas de la evaluación ex ante."
+    ],
+    [
+      "BOE-A-2009-7515",
+      "title5",
+      "art-26",
+      "Artículo 26. Reglas de la evaluación ex post."
     ]
   ],
   "anualizado": [
@@ -72515,6 +72665,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias y funciones del Consejo Social"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-36",
+      "Artículo 36. Transmisión."
     ]
   ],
   "andalucia": [
@@ -74321,6 +74477,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Ventas con precio reducido."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-27",
+      "Artículo 27. Publicidad en las carreteras."
     ]
   ],
   "anuncie": [
@@ -78819,6 +78981,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
+    ],
+    [
+      "BOE-A-2009-20073",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del Observatorio."
     ]
   ],
   "anticipen": [
@@ -81359,6 +81527,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-84",
       "Artículo 84. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "aniversario": [
@@ -82419,6 +82593,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Normas de protección ambiental."
+    ],
+    [
+      "BOE-A-2009-10582",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "anonimizar": [
@@ -84147,6 +84327,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-14",
       "Artículo 14. Personalidad jurídica y capacidad de obrar"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-15",
+      "Artículo 15. Segregación de fincas."
     ]
   ],
   "andamios": [
@@ -84741,6 +84927,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones de interés general."
     ]
   ],
   "antieconomicos": [
@@ -87071,6 +87269,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-22",
       "Artículo 22. Taxis adaptados."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte ferroviario y tranviario."
     ]
   ],
   "anteceden": [
@@ -87899,6 +88103,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Ventas con precio reducido."
+    ],
+    [
+      "BOE-A-2009-11349",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "anunciadores": [
@@ -89013,6 +89223,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-15",
+      "Artículo 15. Paradas de los transportes de viajeros por"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "anestesico": [
@@ -89423,6 +89645,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-33",
       "Artículo 33. Comisión Especial de Cuentas."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de actuación territorial y califi"
     ]
   ],
   "anticompetitivas": [
@@ -96693,6 +96921,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-77",
       "Artículo 77. Enajenación por adjudicación directa."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones de los espectadores"
     ]
   ],
   "anada": [
@@ -97197,6 +97431,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-15",
+      "Artículo 15. Inicio del procedimiento de decisión previ"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-17",
+      "Artículo 17. Inicio del procedimiento de evaluación amb"
     ]
   ],
   "ana": [
@@ -97769,6 +98015,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-38",
       "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "anticiclicos": [
@@ -98237,6 +98489,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Artes."
     ]
   ],
   "anclaje": [
@@ -100069,6 +100327,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Medios de comunicación social y otras acci"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "antedicha": [
@@ -100553,6 +100817,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
     ]
   ],
   "antibioticos": [
@@ -101075,6 +101345,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-12",
+      "Artículo 12. Alteración del volumen o el caudal de masa"
     ]
   ],
   "anteponiendo": [
@@ -103183,6 +103459,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-43",
       "Artículo 43. La Red de calidad del aire de Galicia."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
     ]
   ],
   "antemortem": [
@@ -104041,6 +104323,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-64",
       "Artículo 64. Liquidación de los presupuestos."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-46",
+      "Artículo 46. Forma y contenido de las resoluciones."
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad."
     ]
   ],
   "anticiparle": [
@@ -105053,6 +105347,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-28",
       "Artículo 28. Actuaciones del personal inspector de la c"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "anticipan": [
@@ -107351,6 +107651,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
     ]
   ],
   "anguilla": [
@@ -107359,6 +107665,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Modalidades de primera venta."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
     ]
   ],
   "anexada": [
@@ -107495,6 +107807,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-157",
+      "Artículo 157. Destino de los productos y bienes incauta"
     ]
   ],
   "antequera": [
@@ -108175,6 +108493,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ],
   "aninon": [
@@ -110203,6 +110527,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-32",
+      "Artículo 32. Infraestructuras."
     ]
   ],
   "anciana": [
@@ -110211,6 +110541,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades sectoriales."
     ]
   ],
   "antiincendios": [
@@ -110227,6 +110563,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-34",
       "Artículo 34. Suelo rústico: categorías y subcategorías."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "andamiaje": [
@@ -110563,6 +110905,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-108",
       "Artículo 108. Contenido de la convocatoria."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title9",
+      "art-149",
+      "Artículo 149. Evaluación de los centros y de los servic"
     ]
   ],
   "animas": [
@@ -111129,6 +111477,28 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ]
+  ],
+  "anemometros": [
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-17",
+      "Artículo 17. Equipos de medida."
+    ]
+  ],
+  "antiestatutariedad": [
+    [
+      "BOE-A-2009-5085",
+      "title3",
+      "art-20",
+      "Artículo 20. Conclusiones y votos particulares."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-24",
+      "Artículo 24. Forma y contenido de las solicitudes de di"
     ]
   ]
 };

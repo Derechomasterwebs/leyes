@@ -16927,6 +16927,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2009-20073",
+      "title1",
+      "art-10",
+      "Artículo 10. Funcionamiento."
     ]
   ],
   "gratificaciones": [
@@ -21327,6 +21333,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-56",
       "Artículo 56. Graduación."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-38",
+      "Artículo 38. Cuantías y graduación."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-130",
+      "Artículo 130. Concurrencia de responsabilidades."
     ]
   ],
   "graduaran": [
@@ -22163,6 +22187,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-16",
       "Artículo 16. Sanciones."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-95",
+      "Artículo 95. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title4",
+      "art-55",
+      "Artículo 55. Criterios de graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -25281,6 +25317,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "granel": [
@@ -34363,6 +34405,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-52",
       "Artículo 52. Declaración y liquidación."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-32",
+      "Artículo 32. Extinción de servidumbres o redención de g"
     ]
   ],
   "graven": [
@@ -37427,6 +37475,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-70",
       "Artículo 70. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-118",
+      "Artículo 118. Criterios de graduación de las sanciones."
     ]
   ],
   "grabado": [
@@ -41435,6 +41489,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación y declaración de utilidad públ"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-12",
+      "Artículo 12. Catálogo de Montes de Utilidad Pública."
     ]
   ],
   "grande": [
@@ -42269,6 +42329,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación y declaración de utilidad públ"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-155",
+      "Artículo 155. Actas de inspección."
     ]
   ],
   "granada": [
@@ -43395,6 +43461,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "grua": [
@@ -46555,6 +46627,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-81",
       "Artículo 81. Las enseñanzas elementales de música y dan"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones de servicio."
     ]
   ],
   "grupaje": [
@@ -58109,6 +58187,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ]
+  ],
+  "gravaren": [
+    [
+      "BOE-A-2009-7698",
+      "title2",
+      "art-12",
+      "Artículo 12. Catálogo de Montes de Utilidad Pública."
     ]
   ]
 };

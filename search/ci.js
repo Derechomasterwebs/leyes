@@ -31291,6 +31291,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Gastos y subvenciones electorales."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title4",
+      "art-27",
+      "Artículo 27. Sujetos legitimados."
     ]
   ],
   "circunscripcion": [
@@ -34903,6 +34909,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación de la Ley 6/1990, de 10 de ma"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-41",
+      "Artículo 41. Licencia municipal para los espectáculos d"
     ]
   ],
   "cibir": [
@@ -35345,6 +35357,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-65",
       "Artículo 65. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-57",
+      "Artículo 57. Investigación de la conducta de personal d"
     ]
   ],
   "circular": [
@@ -37783,6 +37801,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-6",
+      "Artículo 6. Hecho imponible."
     ]
   ],
   "citacion": [
@@ -45409,6 +45433,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2009-811",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "ciclomotores": [
@@ -46185,6 +46215,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-15",
+      "Artículo 15. Valores límite de emisión sonora de vehícu"
     ]
   ],
   "cinegeticas": [
@@ -50707,6 +50743,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-20",
       "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title6",
+      "art-48",
+      "Artículo 48. Competencias de los municipios."
     ]
   ],
   "cinematografia": [
@@ -58899,6 +58941,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Catálogo Canario de Especies Protegidas y B"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title7",
+      "art-95-bis",
+      "Artículo 95 bis. Comité Científico Gallego de la Pesca."
     ]
   ],
   "cin": [
@@ -60055,6 +60103,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-810",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "cierres": [
@@ -64155,6 +64209,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-47",
       "Artículo 47. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-46",
+      "Artículo 46. Forma y contenido de las resoluciones."
     ]
   ],
   "circunferencia": [
@@ -67159,6 +67219,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-46",
       "Artículo 46. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "ciclologistica": [
@@ -67797,6 +67863,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-11",
+      "Artículo 11. Variación de caudales circulantes."
     ]
   ],
   "ciberresiliencia": [
@@ -67997,6 +68069,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "ciberataque": [
@@ -68839,6 +68917,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title2",
+      "art-15",
+      "Artículo 15. Valores límite de emisión sonora de vehícu"
     ]
   ],
   "cinemometros": [
@@ -71001,6 +71085,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-145",
       "Artículo 145. De los derechos y las obligaciones de las"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones de los espectadores"
     ]
   ],
   "cifrara": [
@@ -71069,6 +71159,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-88",
       "Artículo 88. Aplicación de los excedentes. El retorno c"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-125",
+      "Artículo 125. Obligación de indemnización de daños y pe"
     ]
   ],
   "civismo": [
@@ -71197,6 +71293,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-59",
       "Artículo 59. Actividades feriales."
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidad."
     ]
   ],
   "ciberamenaza": [
@@ -71643,6 +71745,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-48",
+      "Artículo 48. Inimpugnabilidad."
     ]
   ],
   "cilindricos": [
@@ -72449,6 +72557,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-24",
+      "Artículo 24. Clasificación de las aguas continentales e"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-29",
+      "Artículo 29. Pesca controlada intensiva y escenarios de"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-30",
+      "Artículo 30. Señalización."
     ]
   ],
   "ciri": [
@@ -73847,6 +73979,14 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-89",
       "Artículo 89. Control."
+    ]
+  ],
+  "cizur": [
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
     ]
   ]
 };

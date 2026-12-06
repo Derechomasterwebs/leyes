@@ -17981,6 +17981,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title2",
+      "art-6",
+      "Artículo 6. Voluntariedad."
     ]
   ],
   "volado": [
@@ -25777,6 +25783,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas usuarias de servic"
     ]
   ],
   "volviesen": [
@@ -25925,6 +25937,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2009-4368",
+      "title2",
+      "art-10",
+      "Artículo 10. Base imponible."
     ]
   ],
   "vota": [
@@ -26655,6 +26673,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-140",
       "Artículo 140. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title2",
+      "art-6",
+      "Artículo 6. Hecho imponible."
     ]
   ],
   "volcarlos": [
@@ -27369,6 +27393,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-13",
       "Artículo 13. La presidencia."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title2",
+      "art-7",
+      "Artículo 7. La presidencia del Consejo."
     ]
   ],
   "volar": [
@@ -27553,6 +27583,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-29",
       "Artículo 29. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title5",
+      "art-41",
+      "Artículo 41. De los responsables."
     ]
   ],
   "vocablos": [
@@ -28415,6 +28451,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ]
+  ],
+  "vocalistas": [
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-41",
+      "Artículo 41. Actuaciones en la vía pública."
     ]
   ]
 };

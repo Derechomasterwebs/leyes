@@ -29583,6 +29583,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-61",
       "Artículo 61.Régimen de personal."
+    ],
+    [
+      "BOE-A-2010-739",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de personal."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
     ]
   ],
   "adscritos": [
@@ -44949,6 +44961,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-97",
       "Artículo 97. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-5",
+      "Artículo 5. El aprendizaje a lo largo de la vida."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-71",
+      "Artículo 71. Principios generales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-78",
+      "Artículo 78. Redes de aprendizaje permanente."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Inmersión, traslado y suelta de especie"
     ]
   ],
   "admisible": [
@@ -57463,6 +57499,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-9",
       "Artículo 9. Asistencia jurídica."
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "adscritas": [
@@ -62055,6 +62097,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones de las bibliotecas de la Red de "
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-72",
+      "Artículo 72. Cambio de uso en los procedimientos de con"
     ]
   ],
   "adoptado": [
@@ -66363,6 +66411,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-78",
       "Artículo 78. Servicio de adopción."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "adquirido": [
@@ -72139,6 +72193,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-27",
       "Artículo 27. Empleados públicos."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title3",
+      "art-26",
+      "Artículo 26. Actuaciones de la administración."
     ]
   ],
   "adjudicara": [
@@ -75279,6 +75339,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-45",
       "Artículo 45. Perspectiva de género en el Sistema Sanita"
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes generales de los titulares de muse"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title6",
+      "art-116",
+      "Artículo 116. Principios básicos del modelo de formació"
     ]
   ],
   "adaptarlos": [
@@ -80007,6 +80079,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. El servicio educativo público de Castilla-L"
+    ],
+    [
+      "BOE-A-2010-739",
+      "title9",
+      "art-17",
+      "Artículo 17. Patrimonio."
     ]
   ],
   "adjudicador": [
@@ -88641,6 +88719,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-67",
       "Artículo 67. Contratos de explotación de bienes o derec"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-9",
+      "Artículo 9. Formas de adjudicación."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title4",
+      "art-11",
+      "Artículo 11. Adjudicación directa."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-53",
+      "Artículo 53. Aprovechamientos para uso propio de los ve"
     ]
   ],
   "aduanero": [
@@ -100875,6 +100971,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del Consejo de Administración."
     ]
   ],
   "administren": [
@@ -103229,6 +103331,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-34",
       "Artículo 34. Creación."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas educativas."
     ]
   ],
   "admitirse": [
@@ -110069,6 +110177,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-156",
+      "Artículo 156. Medidas cautelares."
     ]
   ],
   "adaptan": [
@@ -111637,6 +111751,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title5",
+      "art-16",
+      "Artículo 16. Sanidad, identificación y bienestar animal"
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-10",
+      "Artículo 10. Contratación."
     ]
   ],
   "adjudiquen": [
@@ -116013,6 +116139,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-104-bis",
+      "Artículo 104 bis. Promoción de los servicios ecosistémi"
     ]
   ],
   "admitira": [
@@ -121361,6 +121493,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-78",
       "Artículo 78. El procedimiento de desahucio administrati"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title9",
+      "art-77",
+      "Artículo 77. Exigibilidad de las aportaciones de las pe"
     ]
   ],
   "adjunte": [
@@ -124383,6 +124521,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-64",
+      "Artículo 64. Procedimiento y resolución."
     ]
   ],
   "admiten": [
@@ -126749,6 +126893,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-24",
       "Artículo 24. Refugios de fauna."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-14",
+      "Artículo 14. Ejercicio de los derechos de los usuarios "
     ]
   ],
   "adaptadores": [
@@ -127551,6 +127701,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-43",
       "Artículo 43. Procedimiento previo de adecuación a la le"
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las Directrices de Ordenac"
     ]
   ],
   "adorno": [
@@ -128435,6 +128597,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-141",
       "Artículo 141. Garantías especiales."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title2",
+      "art-11",
+      "Artículo 11. Variación de caudales circulantes."
     ]
   ],
   "administracionespublicas": [
@@ -132247,6 +132415,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-19",
       "Artículo 19. Ahorro energético y sostenibilidad."
+    ],
+    [
+      "BOE-A-2010-597",
+      "title3",
+      "art-26",
+      "Artículo 26. Prestaciones a las comunidades extremeñas."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-30",
+      "Artículo 30. Plan museológico"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y funciones del Consejo."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title3",
+      "art-30",
+      "Artículo 30. Limitaciones a la circulación."
     ]
   ],
   "adultas": [
@@ -134899,6 +135091,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-53",
       "Artículo 53. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-57",
+      "Artículo 57. Investigación de la conducta de personal d"
     ]
   ],
   "adjuntado": [
@@ -138647,6 +138845,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-44",
       "Artículo 44. Medidas obligatorias de protección."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación de los Proyectos de Ordenación"
     ]
   ],
   "advirtiere": [
@@ -139769,6 +139973,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-56",
       "Artículo 56. Principios generales."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación de las especies de peces y d"
     ]
   ],
   "adolezcan": [
@@ -140623,6 +140833,78 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-4",
       "Artículo 4. Requisitos de las candidaturas."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-17",
+      "Artículo 17. Clases de adjuntos."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-19",
+      "Artículo 19. Adjuntos sectoriales."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones de elegibilidad y causas de in"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-22",
+      "Artículo 22. Nombramiento."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-24",
+      "Artículo 24. Garantías."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title3",
+      "art-25",
+      "Artículo 25. Cese."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-55",
+      "Artículo 55. Suministro de información y documentación."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-56",
+      "Artículo 56. Acceso a dependencias."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-61",
+      "Artículo 61. Falta de colaboración y obstaculización."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title6",
+      "art-62",
+      "Artículo 62. Incumplimiento de resoluciones."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title7",
+      "art-66",
+      "Artículo 66. Comparecencias ante el Parlamento."
     ]
   ],
   "aducidos": [
@@ -141931,6 +142213,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 9/2006"
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2009-5084",
+      "title2",
+      "art-13",
+      "Artículo 13. La Secretaría General."
     ]
   ],
   "adoptarla": [
@@ -147107,6 +147401,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Cooperación y colaboración interadministrat"
+    ],
+    [
+      "BOE-A-2009-13568",
+      "title2",
+      "art-4",
+      "Artículo 4. Fijación de usos religiosos en los planes d"
     ]
   ],
   "administradas": [
@@ -147535,6 +147835,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "adhiera": [
@@ -150961,6 +151267,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-84",
       "Artículo 84. Actuación ante un riesgo de salud pública."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title5",
+      "art-30",
+      "Artículo 30. Supervisión."
     ]
   ],
   "adjuntados": [
@@ -153283,6 +153595,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-24",
       "Artículo 24. Adelanto de opción de compra para vivienda"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-50",
+      "Artículo 50. Sanciones por la comisión de faltas muy gr"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-51",
+      "Artículo 51. Sanciones por la comisión de faltas graves"
     ]
   ],
   "adjudicare": [
@@ -153953,6 +154277,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-60",
       "Artículo 60. Estatutos."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de autorización de los centr"
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-22",
+      "Artículo 22. Planes y programas con incidencia exterior"
+    ],
+    [
+      "BOE-A-2009-8329",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento."
     ]
   ],
   "aditivo": [
@@ -155541,6 +155883,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-14",
       "Artículo 14. Gobernanza del enfoque público-privado loc"
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "adscribiendose": [
@@ -157585,6 +157933,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-15",
       "Artículo 15. Los planes de vivienda en áreas rurales."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title2",
+      "art-12",
+      "Artículo 12. Flexibilidad."
     ]
   ],
   "aditividad": [
@@ -159635,6 +159989,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-96",
       "Artículo 96. Atención a personas menores extranjeras no"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias básicas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-66",
+      "Artículo 66. Escuelas oficiales de idiomas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-70",
+      "Artículo 70. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-76",
+      "Artículo 76. Otras enseñanzas."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-78",
+      "Artículo 78. Redes de aprendizaje permanente."
     ]
   ],
   "adverbios": [
@@ -167949,6 +168333,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de la persona usuaria del perr"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-4",
+      "Artículo 4. Adquisición y reconocimiento de la condició"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de perro de asisten"
     ]
   ],
   "adelgazantes": [
@@ -168213,6 +168621,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-46",
       "Artículo 46. Reposición de la situación alterada."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-36",
+      "Artículo 36. Transmisión."
     ]
   ],
   "advertirles": [
@@ -168515,6 +168929,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-30",
       "Artículo 30. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-39",
+      "Artículo 39. Falta de actuación previa ante las adminis"
     ]
   ],
   "adquiriere": [
@@ -170369,6 +170789,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la legislación sobre ruido"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones acústicas."
     ]
   ],
   "adscricpion": [
@@ -173311,6 +173737,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de las personas usuarias, per"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-17",
+      "Artículo 17. Obligaciones de usuarios, propietarios, ad"
     ]
   ],
   "admitirlas": [
@@ -173739,6 +174171,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-3",
+      "Artículo 3. Legitimación."
     ]
   ],
   "adin": [
@@ -174425,6 +174863,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title2",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "adeudase": [
@@ -174731,6 +175175,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
     [
       "BOE-A-2015-2339",
       "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-16",
+      "Artículo 16. Derecho de acceso al entorno de los adiest"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-17",
+      "Artículo 17. Obligaciones de usuarios, propietarios, ad"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title2",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
     ]
@@ -175049,6 +175511,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
     [
       "BOE-A-2015-2339",
       "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos para la autorización de centros"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title2",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
     ]
@@ -175383,6 +175863,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
     [
       "BOE-A-2015-2339",
       "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos para la autorización de centros"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title2",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
     ]
@@ -175881,6 +176379,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "adiestrando": [
@@ -176169,6 +176673,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-60",
       "Artículo 60. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2009-13502",
+      "title3",
+      "art-17",
+      "Artículo 17. Denominación."
     ]
   ],
   "adictas": [

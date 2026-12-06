@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["ez"] = {
       "art-26",
       "Artículo 26. Concepto de proyecto o actividad cultural."
     ]
+  ],
+  "ezcabarte": [
+    [
+      "BOE-A-2009-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Vivienda libre de precio limitado."
+    ]
   ]
 };

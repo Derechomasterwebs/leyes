@@ -22837,6 +22837,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-34",
       "Artículo 34. Causas de abstención."
+    ],
+    [
+      "BOE-A-2009-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuotas y tarifas."
     ]
   ],
   "velaran": [
@@ -25221,6 +25227,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title12",
       "art-54",
       "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-42",
+      "Artículo 42. Permiso de pesca."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejecución del proyecto."
     ]
   ],
   "veinticinco": [
@@ -28109,6 +28127,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-18",
       "Artículo 18. Contenido."
+    ],
+    [
+      "BOE-A-2009-20073",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "vendra": [
@@ -42201,6 +42225,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-21",
       "Artículo 21. Funciones de representación y proposición."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title3",
+      "art-22",
+      "Artículo 22. Publicidad de los dictámenes del Consejo."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-23",
+      "Artículo 23. Legitimación."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-29",
+      "Artículo 29. Tramitación de los dictámenes relativos a "
     ]
   ],
   "vehicular": [
@@ -46305,6 +46347,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Pérdida de la condición de miembro del Cons"
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-23",
+      "Artículo 23. Legitimación."
+    ],
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-29",
+      "Artículo 29. Tramitación de los dictámenes relativos a "
     ]
   ],
   "vegetal": [
@@ -47359,6 +47413,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-48",
       "Artículo 48. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de las personas en cuanto destinat"
     ]
   ],
   "verificable": [
@@ -50163,6 +50223,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
     ]
   ],
   "vencimientos": [
@@ -57713,6 +57779,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-38",
       "Artículo 38. Derechos individuales."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-156",
+      "Artículo 156. Medidas cautelares."
     ]
   ],
   "vencida": [
@@ -70155,6 +70227,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "versan": [
@@ -74191,6 +74269,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "verdad": [
@@ -75179,6 +75263,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-92",
       "Artículo 92. Requisitos de las entidades."
+    ],
+    [
+      "BOE-A-2009-13718",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen de funcionamiento y financiero."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title4",
+      "art-26",
+      "Artículo 26. Contenido de los acuerdos."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title9",
+      "art-148",
+      "Artículo 148. Evaluaciones generales de diagnóstico."
     ]
   ],
   "versado": [
@@ -80123,6 +80225,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2009-20659",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios básicos y objetivos de la regula"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de las políticas de servicios soc"
+    ],
+    [
+      "BOE-A-2009-9045",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "velando": [
@@ -81943,6 +82075,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2009-9629",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidad."
     ]
   ],
   "vendida": [
@@ -84087,6 +84231,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "vestirse": [
@@ -85347,6 +85503,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-139",
       "Artículo 139. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-102",
+      "Artículo 102. Prohibiciones."
     ]
   ],
   "vendido": [
@@ -85853,6 +86015,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
     ]
   ],
   "veleros": [
@@ -86021,6 +86189,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-65-bis",
       "Artículo 65 bis. Control de las obligaciones materiales"
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "verificarlo": [
@@ -88515,6 +88689,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-15",
       "Artículo 15. Lugares en los que se restringe el consumo"
+    ],
+    [
+      "BOE-A-2009-11125",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas acústicamente saturadas (ZAS)."
     ]
   ],
   "verdes": [
@@ -91165,6 +91345,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-82",
       "Artículo 82. Modificación de la Ley 2/1995, de 10 de fe"
+    ],
+    [
+      "BOE-A-2009-9047",
+      "title3",
+      "art-26",
+      "Artículo 26. Modificación de la Directriz 63 del texto "
     ]
   ],
   "vegetativa": [
@@ -91335,6 +91521,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-18",
       "Artículo 18. Portainjertos."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vegetativos": [
@@ -92343,6 +92535,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los viales destinados a los i"
     ]
   ],
   "venideras": [
@@ -92715,6 +92913,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-17",
+      "Artículo 17. Inicio del procedimiento de evaluación amb"
     ]
   ],
   "venciese": [
@@ -95345,6 +95549,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-25",
       "Artículo 25. Fondos mínimos y vedas."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Obligaciones de las personas titulares"
     ]
   ],
   "vestigios": [
@@ -96865,6 +97081,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "ventresca": [
@@ -100117,6 +100339,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénicas y sanitarias de los"
+    ],
+    [
+      "BOE-A-2009-20771",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2009-8274",
+      "title3",
+      "art-12",
+      "Artículo 12. El Consejo Asesor."
     ]
   ],
   "vertebrado": [
@@ -100429,6 +100663,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-23",
       "Artículo 23. Tratamiento de la información en los medio"
+    ],
+    [
+      "BOE-A-2009-13689",
+      "title11",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
     ]
   ],
   "vendedoras": [
@@ -100521,6 +100761,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-8",
       "Artículo 8. Elementos formales."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title8",
+      "art-101",
+      "Artículo 101. Comunicación de datos."
     ]
   ],
   "ventilados": [
@@ -100913,6 +101159,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-15",
       "Artículo 15. Las bibliotecas de los centros de enseñanz"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title9",
+      "art-82",
+      "Artículo 82. Relaciones de colaboración con organismos "
     ]
   ],
   "vestigio": [
@@ -101191,6 +101443,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-74",
       "Artículo 74. Acción de cesación y rectificación de la p"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-22",
+      "Artículo 22. Publicidad."
     ]
   ],
   "vertebrar": [
@@ -102133,6 +102391,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicio de control de acceso."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias municipales."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-29",
+      "Artículo 29. Actividades sometidas a licencia o autoriz"
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title4",
+      "art-42",
+      "Artículo 42. Autorizaciones para los espectáculos públi"
     ]
   ],
   "verterlas": [
@@ -103697,6 +103973,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-10",
       "Artículo 10. Vedados de pesca."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-129",
+      "Artículo 129. Responsabilidad."
     ]
   ],
   "venganza": [
@@ -103993,6 +104275,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-136",
       "Artículo 136. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title4",
+      "art-34",
+      "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-138",
+      "Artículo 138. Infracciones muy graves."
     ]
   ],
   "venturimetricos": [
@@ -104879,6 +105179,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title3",
+      "art-50",
+      "Artículo 50. Aprovechamientos extraordinarios."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-96",
+      "Artículo 96. Medidas de restauración."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title5",
+      "art-108",
+      "Artículo 108. Fondo de Mejoras."
     ]
   ],
   "verum": [
@@ -105295,6 +105613,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-44",
       "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
     ]
   ],
   "vedras": [
@@ -105801,6 +106125,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title3",
+      "art-23-quater",
+      "Artículo 23 quater. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-137",
+      "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-157",
+      "Artículo 157. Destino de los productos y bienes incauta"
     ]
   ],
   "vecindarios": [
@@ -107253,6 +107595,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-11",
       "Artículo 11. Consejo de veguería."
+    ]
+  ],
+  "veinticincoava": [
+    [
+      "BOE-A-2009-5085",
+      "title4",
+      "art-29",
+      "Artículo 29. Tramitación de los dictámenes relativos a "
     ]
   ]
 };

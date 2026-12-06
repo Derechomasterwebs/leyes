@@ -909,6 +909,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-80",
       "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-805",
+      "title14",
+      "art-159",
+      "Artículo 159. Abanderamiento de conveniencia."
     ]
   ],
   "abril": [
@@ -7853,6 +7859,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-140",
       "Artículo 140. La cooperación frente al absentismo y el "
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title6",
+      "art-122",
+      "Artículo 122. Decomiso."
     ]
   ],
   "abandono": [
@@ -14467,6 +14485,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-8",
       "Artículo 8. Líneas estratégicas de las prestaciones de "
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios pedagógicos."
     ]
   ],
   "abandona": [
@@ -20735,6 +20759,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-14",
       "Artículo 14. Medidas de acción positiva para el acceso "
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las partes en conflicto."
     ]
   ],
   "abandonar": [
@@ -23045,6 +23075,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Planes de evaluación de la función docente."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-18",
+      "Artículo 18. Cooperación en la prestación del servicio "
     ]
   ],
   "abarca": [
@@ -33163,6 +33199,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de los instrumentos de ordenació"
+    ],
+    [
+      "BOE-A-2009-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title3",
+      "art-81",
+      "Artículo 81. Concepto."
     ]
   ],
   "abonado": [
@@ -39653,6 +39701,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-65",
       "Artículo 65. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-64",
+      "Artículo 64. Procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2009-809",
+      "title1",
+      "art-7",
+      "Artículo 7. Otras vías."
     ]
   ],
   "abonarsele": [
@@ -42719,6 +42779,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los artistas, in"
     ]
   ],
   "abreviado": [
@@ -44181,6 +44247,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-24",
       "Artículo 24. Funciones propias."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-38",
+      "Artículo 38. Supuestos de inadmisión de quejas y solici"
     ]
   ],
   "absolucion": [
@@ -46891,6 +46963,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-66",
       "Artículo 66. Concurso de normas: prejudicialidad penal."
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones constitutivas de delito o fal"
     ]
   ],
   "abstenga": [
@@ -51071,6 +51149,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "abrevar": [
@@ -52225,6 +52309,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-733",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "abonasen": [
@@ -52373,6 +52463,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Personas legitimadas para intervenir en un "
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "abuelos": [
@@ -52675,6 +52771,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Personas legitimadas para intervenir en un "
+    ],
+    [
+      "BOE-A-2009-5491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "abastecimientos": [
@@ -55155,6 +55257,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-110",
       "Artículo 110. Causas de la disolución."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2010-735",
+      "title5",
+      "art-42",
+      "Artículo 42. Apertura."
+    ],
+    [
+      "BOE-A-2009-12856",
+      "title5",
+      "art-64",
+      "Artículo 64. Procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2009-8411",
+      "title4",
+      "art-22",
+      "Artículo 22. Planes y programas con incidencia exterior"
     ]
   ],
   "abastecerse": [
@@ -55567,6 +55693,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-20",
       "Artículo 20. Servicios centrales."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title2",
+      "art-28",
+      "Artículo 28. Oferta de plazas y gratuidad."
     ]
   ],
   "abrazaderas": [
@@ -57989,6 +58121,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-97",
       "Artículo 97. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2009-1174",
+      "title1",
+      "art-5",
+      "Artículo 5. El aprendizaje a lo largo de la vida."
     ]
   ],
   "abrigos": [
@@ -58363,6 +58501,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la política de servicios socia"
+    ],
+    [
+      "BOE-A-2010-739",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Principios generales de actuación."
     ]
   ],
   "aborden": [
@@ -60335,6 +60479,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios de organización y de funcionami"
+    ],
+    [
+      "BOE-A-2010-735",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
     ]
   ],
   "abastecidos": [
@@ -60739,6 +60889,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Aguas sometidas a régimen especial."
+    ],
+    [
+      "BOE-A-2009-17895",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
     ]
   ],
   "abonarlo": [
@@ -62487,6 +62643,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2010-658",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "abortos": [
@@ -66877,6 +67039,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-34",
       "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2009-20072",
+      "title2",
+      "art-11",
+      "Artículo 11. Preferencia en los asientos y plazas reser"
     ]
   ],
   "abrupta": [
@@ -67093,6 +67261,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-81",
       "Artículo 81. Modificación de la cubierta vegetal y dive"
+    ],
+    [
+      "BOE-A-2009-7698",
+      "title4",
+      "art-75",
+      "Artículo 75. Roturaciones en montes catalogados de util"
     ]
   ],
   "abertales": [
